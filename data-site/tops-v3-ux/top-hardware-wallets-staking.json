@@ -1,0 +1,252 @@
+{
+ "slug": "top-hardware-wallets-staking",
+ "apps": [
+  {
+   "slug": "tangem-wallet",
+   "uxScore": 13,
+   "confirmed": [
+    "Tap-card setup, no seed phrase: novices call it the easiest wallet",
+    "Owners report 2+ years of stable use, no battery to die",
+    "Polished app rated 4.8+ across tens of thousands of reviews"
+   ],
+   "uxFailures": [
+    "Swaps often fail with 'asset unavailable or unsupported'; few staking options",
+    "Cards stop scanning or die; ring units arrive faulty; support silent for weeks",
+    "2025 seed-generation bug leaked keys into app logs"
+   ],
+   "redFlags": [
+    "Closed source, past key-leak incident; Oct 2026 help-desk breach leaked emails, phishing wave",
+    "Support unresponsive for weeks on failing cards, ring and warranty claims",
+    "Users debate encrypted cloud backup: fear keys leave device despite assurances"
+   ],
+   "verdict": "Convenience champion: tap, no seed, years of stable use. Closed source, seed-log bug, Oct 2026 support breach and swap errors worry critics."
+  },
+  {
+   "slug": "onekey",
+   "uxScore": 12,
+   "confirmed": [
+    "Open-source multi-chain ecosystem praised as solid Trezor/Ledger alternative",
+    "SOL staking via Everstake works in-app; staking/DeFi features praised",
+    "App Store users praise fast transactions and connectivity"
+   ],
+   "uxFailures": [
+    "ETH staking removed in app V5; stakers pushed to KelePool website or old V4 app",
+    "Connection timeouts with device; support replies once a day, unhelpful",
+    "Air-gap marketing questioned: Pro relies on Bluetooth; app v5.1.2 called security risk"
+   ],
+   "redFlags": [
+    "Recurring connection-timeout complaints paired with slow, unhelpful support"
+   ],
+   "verdict": "Open-source multi-chain wallet with working SOL staking, but ETH staking cut in V5, connection timeouts and slow support sting."
+  },
+  {
+   "slug": "coolwallet",
+   "uxScore": 12,
+   "confirmed": [
+    "Credit-card size with iPhone control praised for everyday use",
+    "Fast live support answered within a day and helped recover assets",
+    "Some owners shelved their Trezor and use CoolWallet daily"
+   ],
+   "uxFailures": [
+    "In-app swap via third-party exchanges: funds taken with no explanation",
+    "New units may never pair over Bluetooth ('wasted money, paperweight')",
+    "BTC only P2SH, no Segwit; coins not all visible on card"
+   ],
+   "redFlags": [
+    "Closed-source app, reported key leaks; users warned 'not cold storage'",
+    "Defective units recur: battery replaced 3x (2016), unpairable new card (2022)"
+   ],
+   "verdict": "Handy card format, good support. Security doubts over closed source and seed handling, pairing defects, and risky third-party swaps keep it niche."
+  },
+  {
+   "slug": "d-cent-wallet",
+   "uxScore": 7,
+   "confirmed": [
+    "HBAR staking works via HashPack: rewards arrive while keys stay on device",
+    "Niche favorite for HBAR users where Ledger lacks HashPack support"
+   ],
+   "uxFailures": [
+    "Users report XRP drained after firmware update; cause disputed, possibly phishing",
+    "Company denies responsibility and pays no compensation for stolen funds"
+   ],
+   "redFlags": [
+    "Multiple independent fund-drain reports (XRP); IoTrust denies responsibility",
+    "Independent review called it one of the worst, most insecure hardware wallets"
+   ],
+   "verdict": "HBAR staking via HashPack works, but repeated fund-drain reports and denied responsibility are disqualifying for a security product."
+  },
+  {
+   "slug": "secux-wallet",
+   "uxScore": 10,
+   "confirmed": [
+    "Hardware praised: easy to use, secure, large touchscreen, NFT display",
+    "W10 called one of the easiest and most secure devices for sends"
+   ],
+   "uxFailures": [
+    "Staking only supports ADA and FIO - far below the '10,000 coins' marketing",
+    "Coins drop randomly from balance display; some held coins never shown",
+    "Bluetooth broke for many users after 2025 app update"
+   ],
+   "redFlags": [
+    "2025 update broke Bluetooth; coins randomly vanish from displayed balances"
+   ],
+   "verdict": "Solid hardware, but staking is just ADA and FIO; app bugs hide coins and a 2025 update broke Bluetooth."
+  },
+  {
+   "slug": "bitbox",
+   "uxScore": 15,
+   "confirmed": [
+    "Reddit consensus: secure, open source, Swiss-made, good support",
+    "Defective touch sensor replaced quickly: 'Bitbox Wallet is by far the best!'",
+    "Called high-quality and well balanced for small-to-medium funds"
+   ],
+   "uxFailures": [
+    "Passphrase entry on device every session is 'a pain'",
+    "Not air-gapped: USB-only connection debated, though risk seen as tiny",
+    "ETH staking via Lido in BitBoxApp exists but is barely used or discussed"
+   ],
+   "redFlags": [
+    "Fake 'security incident' phishing emails impersonate BitBox; company confirmed scams"
+   ],
+   "verdict": "Fans: open source, Swiss quality, fast support. Gripes: passphrase friction, no air-gap, no real staking story. Quiet, low-drama choice."
+  },
+  {
+   "slug": "coldcard",
+   "uxScore": 11,
+   "confirmed": [
+    "Called arguably the most secure Bitcoin storage solution available",
+    "30-day Q review praises it as far better than smaller models"
+   ],
+   "uxFailures": [
+    "Units dead on arrival or die early: 2 of 3 Q devices failed in one report",
+    "Brick risk tied to PIN/security model: 'worst product, it can go brick'",
+    "Steep learning curve; Mk4 UX flaws cited"
+   ],
+   "redFlags": [
+    "Devices dying within days or 9 months; support requests unanswered",
+    "Seed-generator distrust: stolen-funds reports tied to TRNG flows (disputed)"
+   ],
+   "verdict": "Security gold standard for Bitcoin maximalists, but dead units and unanswered support requests undercut the premium price."
+  },
+  {
+   "slug": "keepkey",
+   "uxScore": 9,
+   "confirmed": [
+    "Some owners report 4+ years of trouble-free use",
+    "Open-source firmware with large screen"
+   ],
+   "uxFailures": [
+    "Firmware updater broken for some (stuck at 7.10.0); devices bricked updating",
+    "GitHub issues and support tickets go unanswered",
+    "Stuck 'loading accounts and balances' states"
+   ],
+   "redFlags": [
+    "Maintenance doubts: broken updater, silent devs, 2021 fault-injection vulnerability window"
+   ],
+   "verdict": "Cheap and simple, but thin maintenance, broken updaters and silent devs make it hard to recommend in 2026."
+  },
+  {
+   "slug": "gridplus-lattice1",
+   "uxScore": 11,
+   "confirmed": [
+    "SafeCard smartcard system praised as innovative for secure seed storage",
+    "Considered a strong Ledger alternative; MetaMask integration valued"
+   ],
+   "uxFailures": [
+    "Bulky desktop unit: no battery, must stay plugged in, awkward keyboard",
+    "GridPlus confirmed bad firmware could extract seed - closed-source trust issue"
+   ],
+   "redFlags": [
+    "Firmware key-extraction admission; one user left citing 'they lied'"
+   ],
+   "verdict": "Strong SafeCard design and MetaMask reach, but bulk, no battery and a firmware-extraction admission dent trust."
+  },
+  {
+   "slug": "foundation-passport",
+   "uxScore": 12,
+   "confirmed": [
+    "Security design respected: open source, air-gapped, secure element",
+    "Build quality and Envoy companion well received"
+   ],
+   "uxFailures": [
+    "Passport Prime shipping delayed after long pre-order wait",
+    "Slow support: 3-5 days to answer refund requests",
+    "BTC-only firmware polarizes; no staking for altcoins"
+   ],
+   "redFlags": [],
+   "verdict": "Well-regarded Bitcoin-only security, but Prime shipping delays and slow support replies frustrate; useless for altcoin staking."
+  },
+  {
+   "slug": "arculus",
+   "uxScore": 7,
+   "confirmed": [
+    "Convenient premium metal card form factor",
+    "Long-term user since 2022: 'so far so good'"
+   ],
+   "uxFailures": [
+    "Restoring seed can yield different addresses; users report coins 'sent to nowhere'",
+    "Support unresponsive; multiple users ask if anyone ever heard back",
+    "Large UTXO sends fail on Cardano"
+   ],
+   "redFlags": [
+    "Address-mismatch after restore reported; support unreachable",
+    "Stolen XRP report; support blamed external passphrase compromise"
+   ],
+   "verdict": "Premium card feel, but restore-address mismatches, stolen-funds reports and unreachable support are alarming for a wallet."
+  },
+  {
+   "slug": "ledger-live-2",
+   "uxScore": 12,
+   "confirmed": [
+    "Hardware trusted as top cold storage, no proven break-ins",
+    "Ledger Flex praised: touchscreen, Bluetooth, phone use",
+    "Some users report fast, reachable support"
+   ],
+   "uxFailures": [
+    "Ledger Live bloated and laggy on Android and Windows after updates",
+    "Changelly swaps in-app froze funds; Ledger calls itself 'just an interface'",
+    "Support emails go unanswered"
+   ],
+   "redFlags": [
+    "Ledger Recover privacy backlash: users trust hardware, not company services",
+    "Funds frozen via in-app swap provider with no responsibility taken",
+    "Push to sell devices and subscriptions over security focus"
+   ],
+   "verdict": "Hardware trusted, staking broad. But Ledger Live is bloated and laggy, swaps froze funds, support ignores emails, Recover backlash persists."
+  },
+  {
+   "slug": "ngrave",
+   "uxScore": 12,
+   "confirmed": [
+    "Fully air-gapped QR signing praised as genuinely secure design",
+    "Trustpilot reviewers call it 'super easy to use'"
+   ],
+   "uxFailures": [
+    "EAL7 marketing called misleading; site info 'outdated more than three years'",
+    "Price $398-498 and limited coin support cited as cons"
+   ],
+   "redFlags": [
+    "EAL7 certification marketed as proof of security; community calls it misleading"
+   ],
+   "verdict": "Top-tier air-gapped security and ease, but EAL7 hype, scarce coin support and steep price limit appeal."
+  },
+  {
+   "slug": "ellipal",
+   "uxScore": 6,
+   "confirmed": [
+    "Hardware and touchscreen called 'excellent' by some users; fully air-gapped"
+   ],
+   "uxFailures": [
+    "Anti-tamper wipe triggered after a transfer wiped a funded device",
+    "Dead-on-arrival units; battery drains immediately off the dock",
+    "Seed cards hold 12 words but device generates 24; one address per seed (no HD)"
+   ],
+   "redFlags": [
+    "Dead arrivals and 'terrible' slow support reported across threads",
+    "Anti-tamper wiped funded device; fake-support phishing scams ran in official subreddit"
+   ],
+   "verdict": "Air-gapped hardware impresses on paper, but dead units, destructive tamper wipes, terrible support and seed limits are dealbreakers."
+  }
+ ],
+ "gaps": []
+}

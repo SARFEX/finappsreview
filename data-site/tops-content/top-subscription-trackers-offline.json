@@ -1,190 +1,219 @@
 {
  "slug": "top-subscription-trackers-offline",
- "title": "Best Offline Subscription Trackers 2026",
- "description": "Bobby, Cashew and PayClear lead ten freemium subscription trackers that work offline: manual entry, on-device data and no bank account required.",
- "intro": "Bobby, Cashew and PayClear lead the 2026 ranking of offline subscription trackers: all three log renewals by hand, keep data on the device with no bank account, and start free. Bobby is CNBC Select's 'Best free service' pick with 4.75 stars across 8,029 App Store ratings (iOS only, paid tiers are one-time $0.99–$2.99 unlocks), Cashew is the auditable open-source all-rounder on Android, iOS and the web (about 28,000 Google Play ratings, one-time $19.99 lifetime), and PayClear works with no account at all, covering five services free ($7.99 one-time). Seven more freemium apps follow.",
+ "title": "Best Offline Subscription Trackers 2026: Cashew, Outflow, Bills io",
+ "description": "Cashew, Outflow and Bills io top the ranking of subscription trackers that run fully offline: hand-entered renewals, on-device storage, no bank link.",
+ "intro": "An offline subscription tracker makes a simple promise: your renewal dates, amounts and warnings keep working with no network at all. In practice that means every recurring charge is entered by hand, the totals for the month and the year are computed on the device, and nothing about your spending has to pass through a bank feed or a vendor's server. The trade-off is honest: you do the data entry, and in exchange the app cannot leak what it never receives. The ranking below takes the catalog's freemium entries passing two required criteria — subscription tracking and offline mode — and none of the eleven apps in it reads your accounts, because a tracker that logs into your bank is not an offline tracker, however good its offline cache is.\n\nThe v3 methodology sets the order as a 0–100 sum. What carries the most weight here is fitness for offline subscription tracking — up to 40 points — followed by how many systems an app covers, whether its pricing is candid, if it still receives updates, and how it handles data; the remaining fifth of the score comes from a UX audit built from real user reviews, which recorded confirmed strengths, documented failures and red flags. When a private-by-design pitch collapses in practice, the entry loses its rank instead of gaining a caveat. Podium pricing and platform claims were additionally verified against official sites and store listings in November 2026, while roundup articles on other sites were used to discover candidates and contributed nothing to any score.",
+ "why": "The criteria are untouched: a freemium personal-finance app qualifies only when its card lists subscriptionTracking and offlineMode together, and that filter leaves exactly the eleven apps ranked here. The same filter explains the absences: TrackMySubs, ReSubs, Subtracker and Chronicle have no offlineMode on their cards, Fudget, Money Flow and Moon Invoice don't track subscriptions, the self-hosted Wallos costs nothing at all and so sits outside the freemium set, and Orbit's pricing is unknown. Inside the set, the v3 factor sum decides: fit for the job weighs up to 40 points, with platform coverage, honest pricing, liveness and privacy behind it, and the audited UX score replaces the base estimate. Cashew leads on the pool's best confirmed experience (15/20), the no-account picks Outflow and Bills io fill the podium, and Bobby drops to the tail on audit evidence that its reminders kept missing — paying Pro users included — until a December 2025 patch took aim at consistency. PayClear — third place in the previous ranking — is excluded outright rather than demoted: embedded AdMob ad SDKs and a Google Play data-safety disclosure of financial-information collection contradict its 'private/offline' pitch, a direct mismatch with this page's purpose.",
  "order": [
-  "bobby",
   "cashew",
-  "payclear",
-  "vento",
-  "cashjot",
-  "managesubs",
   "outflow",
+  "bills-io",
   "outlayr",
+  "vento",
   "finny",
-  "subsmind"
+  "managesubs",
+  "cashjot",
+  "subsmind",
+  "bobby",
+  "duezen"
  ],
  "top3": [
   {
-   "slug": "bobby",
-   "whyHere": "Bobby is the pick with major-outlet validation: CNBC Select named it 'Best free service', and the lemsubs roundup ranks it #1 among iPhone subscription trackers with a 35/40 rubric score after finding it in roughly 70% of sampled r/iphone threads. Every subscription is typed in by hand and stays on the device or in the user's iCloud — no registration, no bank connection — and day-to-day tracking needs no network. It has been listed on the App Store since 2016, built by the Dutch studio Yummygum, and holds 4.75 stars from 8,029 ratings, with Pro sold as one-time in-app purchases of $0.99–$2.99 (the All-in-one Pack v2 costs $2.99) instead of a subscription.",
+   "slug": "cashew",
+   "whyHere": "Cashew takes first place on the strongest verified record in the pool: the highest factor sum (85.5) and the audit's best confirmed UX (15/20). Users describe fast manual entry that beats their old spreadsheets, a freemium model that leaves the core free indefinitely, and sync, browser access and CSV import/export all hold up in use. It is a GPL-3.0 open-source Flutter app — license and code are public on GitHub — running on Android, iOS and the web — the ranking's sole web build. Data sits in a local on-device database with cloud sync optional, so the offline claim can be checked rather than trusted. Its adoption lead is unambiguous: close to 28,000 Google Play ratings averaging 4.89 stars, a 4.9 on the US App Store, and a catalog install band of 100k–1M. Subscriptions sit next to budget cycles, saving targets and paying down debt, across multiple currencies, and Pro costs $1.49/month, $11.99/year or a one-time $19.99.",
    "strengths": [
-    "Fully offline workflow: manual entry, storage on the device or in personal iCloud, no bank links and no registration",
-    "One-time pricing: Pro unlocks cost $0.99–$2.99 once (All-in-one Pack v2 at $2.99) with no recurring fee; the free core covers a limited number of subscriptions",
-    "Multi-currency entries with monthly/yearly spend totals and renewal reminders; 4.75★ from 8,029 App Store ratings for an app listed since 2016"
+    "Audit's best confirmed UX (15/20): entry so fast users compare it favorably to spreadsheets, with a free core that never expires",
+    "GPL-3.0 source public on GitHub; local on-device storage with cloud sync optional; Android, iOS and the top's only web build",
+    "Roughly 28k Play Store ratings averaging 4.89★, plus 4.9★ on the US App Store; subscriptions next to budgets, goals and debt reduction"
    ],
-   "lacked": "iOS only — no Android or web build — and the free tier caps how many subscriptions you can track before a Pro unlock."
+   "lacked": "The audit documents a data export that finishes but leaves the app frozen until force-closed, budget history for past months gated behind the roughly $20 lifetime Pro, and goal transfers that can misbehave and go negative."
   },
+  {
+   "slug": "outflow",
+   "whyHere": "Outflow is the purest no-account design on the page: a subscription and bill tracker covering iPhone, iPad, Mac and Apple Watch that computes everything on the device — no bank login, no account, nothing sent anywhere — with state in local SwiftData, no backend server, and an App Store privacy label reading 'Data Not Collected'. On-device AI pulls recurring charges out of pasted statements — 'Rocket Money's trick, without the bank login' — and the official site says smart paste works even in Airplane Mode. The audit confirmed the pitch in use: the free tier tracks 5 subscriptions with reminders and Siri included, and Pro is a one-time $4.99 — a founder price the developer states will rise as the app matures, never for buyers who already paid. Feedback is positive where it exists — an independent reviewer concluded there is no better option — but the evidence base is thin, which is what keeps it below Cashew.",
+   "strengths": [
+    "No account, no bank login, no backend server: local storage, a 'Data Not Collected' label and smart paste that works in Airplane Mode",
+    "Free tier confirmed at 5 subscriptions with reminders and Siri; Pro is one $4.99 payment the developer promises never to raise on existing buyers",
+    "Full Apple coverage — iPhone, iPad, Mac, Apple Watch — with widgets, price history and on-device AI that scans statements"
+   ],
+   "lacked": "Store evidence is a 5.0 across a single rating, so long-term reliability is unproven, it stays inside Apple's ecosystem, and the $4.99 founder price is advertised to rise for future buyers."
+  },
+  {
+   "slug": "bills-io",
+   "whyHere": "Bills io is the smallest podium app but one of the few with genuinely positive store feedback: its App Store listing holds 4.7 across 34 ratings, and reviewers call it easy to use and single out the tags ('I especially love the tags!'). The listing confirms the privacy design: no bank connection, data synced through iCloud with the claim that your financial data never touches the developer's servers, and payment reminders handled locally on the device. Every bill is entered by hand and shown on a calendar a month ahead, with shared groups covering households and a free Personal tier with no paywalls on the essentials. The Premium ladder — $0.99/month, $9.99/year or a $39.99 lifetime — is confirmed on the store listing itself.",
+   "strengths": [
+    "App Store users confirm the pitch: 4.7 across 34 ratings, praise for the tags and 'really easy to use'",
+    "No bank connection; reminders fire locally and data syncs via iCloud, with no developer servers in the middle",
+    "Store-confirmed Premium ladder — $0.99/month, $9.99/year or a one-time $39.99 — over a free Personal tier"
+   ],
+   "lacked": "The user base is tiny (34 ratings), so long-term reliability is unproven, and the company's web product prices households separately at $6.99 per group per month — a different, costlier model than the phone app's ladder."
+  }
+ ],
+ "apps": [
   {
    "slug": "cashew",
-   "whyHere": "Cashew is the open-source all-rounder: a GPL-3.0 Flutter app that runs on Android, iOS and the web — the only web build in this top — stores data locally and keeps sync through a Google account optional, so the public source code makes the local-storage claim auditable. It also carries the largest rating base in the ranking: roughly 28,000 Google Play ratings at 4.89 stars plus 4.9 on the US App Store, and the catalog places it in the 100k–1M install band. Subscriptions sit alongside budget cycles, savings goals and debt payoff in multiple currencies, and Cashew Pro costs $1.49 monthly, $11.99 yearly or a one-time $19.99.",
+   "whyHere": "Cashew takes first place on the strongest verified record in the pool: the highest factor sum (85.5) and the audit's best confirmed UX (15/20). Users describe fast manual entry that beats their old spreadsheets, a freemium model that leaves the core free indefinitely, and sync, browser access and CSV import/export all hold up in use. It is a GPL-3.0 open-source Flutter app — license and code are public on GitHub — running on Android, iOS and the web — the ranking's sole web build. Data sits in a local on-device database with cloud sync optional, so the offline claim can be checked rather than trusted. Its adoption lead is unambiguous: close to 28,000 Google Play ratings averaging 4.89 stars, a 4.9 on the US App Store, and a catalog install band of 100k–1M. Subscriptions sit next to budget cycles, saving targets and paying down debt, across multiple currencies, and Pro costs $1.49/month, $11.99/year or a one-time $19.99.",
    "strengths": [
-    "Auditable offline-first storage: data lives on the device with sync optional, and the GPL-3.0 codebase can be inspected rather than trusted",
-    "The only web build in the top, next to Android and iOS apps; roughly 28,000 Google Play ratings at 4.89★ plus 4.9★ on the US App Store",
-    "Freemium both ways: $1.49/month or $11.99/year to subscribe, or a $19.99 lifetime unlock; budgets, goals, debt payoff and subscriptions in multiple currencies"
+    "Audit's best confirmed UX (15/20): entry so fast users compare it favorably to spreadsheets, with a free core that never expires",
+    "GPL-3.0 source public on GitHub; local on-device storage with cloud sync optional; Android, iOS and the top's only web build",
+    "Roughly 28k Play Store ratings averaging 4.89★, plus 4.9★ on the US App Store; subscriptions next to budgets, goals and debt reduction"
    ],
-   "lacked": "Bill reminders are not flagged in its catalog card — subscriptions are tracked, but a dedicated renewal-alert feature is not listed — and sync runs through a Google (Firebase) account."
+   "lacked": "The audit documents a data export that finishes but leaves the app frozen until force-closed, budget history for past months gated behind the roughly $20 lifetime Pro, and goal transfers that can misbehave and go negative."
   },
   {
-   "slug": "payclear",
-   "whyHere": "PayClear covers both major mobile platforms with purely local data: subscriptions, trials and recurring bills are entered manually with no account, no sign-up and no bank connection, data stays in local storage, and reminders are stated to work offline. The free tier covers five services and everything unlocks for a one-time $7.99 — less than a single year of any subscription-priced rival here (Cashew's yearly plan costs $11.99). It runs on Android, iOS and iPadOS, while Bobby, CashJot, Outflow and Subsmind in this top have no Android build, and CSV export keeps the data portable.",
+   "slug": "outflow",
+   "whyHere": "Outflow is the purest no-account design on the page: a subscription and bill tracker covering iPhone, iPad, Mac and Apple Watch that computes everything on the device — no bank login, no account, nothing sent anywhere — with state in local SwiftData, no backend server, and an App Store privacy label reading 'Data Not Collected'. On-device AI pulls recurring charges out of pasted statements — 'Rocket Money's trick, without the bank login' — and the official site says smart paste works even in Airplane Mode. The audit confirmed the pitch in use: the free tier tracks 5 subscriptions with reminders and Siri included, and Pro is a one-time $4.99 — a founder price the developer states will rise as the app matures, never for buyers who already paid. Feedback is positive where it exists — an independent reviewer concluded there is no better option — but the evidence base is thin, which is what keeps it below Cashew.",
    "strengths": [
-    "Offline reminders and purely local data — no account, no sign-up, no bank link at any tier",
-    "Free up to 5 services, then a $7.99 one-time Lifetime Unlock; multi-currency entries, spending limits and CSV export against lock-in",
-    "Android, iOS and iPadOS coverage while Bobby, CashJot, Outflow and Subsmind here have no Android build"
+    "No account, no bank login, no backend server: local storage, a 'Data Not Collected' label and smart paste that works in Airplane Mode",
+    "Free tier confirmed at 5 subscriptions with reminders and Siri; Pro is one $4.99 payment the developer promises never to raise on existing buyers",
+    "Full Apple coverage — iPhone, iPad, Mac, Apple Watch — with widgets, price history and on-device AI that scans statements"
    ],
-   "lacked": "Launched in 2026 — next to Bobby (2016) and Cashew (2021) it has the shortest track record in the Top 3 — and the catalog publishes no ratings or install-base figures for it yet."
+   "lacked": "Store evidence is a 5.0 across a single rating, so long-term reliability is unproven, it stays inside Apple's ecosystem, and the $4.99 founder price is advertised to rise for future buyers."
+  },
+  {
+   "slug": "bills-io",
+   "whyHere": "Bills io is the smallest podium app but one of the few with genuinely positive store feedback: its App Store listing holds 4.7 across 34 ratings, and reviewers call it easy to use and single out the tags ('I especially love the tags!'). The listing confirms the privacy design: no bank connection, data synced through iCloud with the claim that your financial data never touches the developer's servers, and payment reminders handled locally on the device. Every bill is entered by hand and shown on a calendar a month ahead, with shared groups covering households and a free Personal tier with no paywalls on the essentials. The Premium ladder — $0.99/month, $9.99/year or a $39.99 lifetime — is confirmed on the store listing itself.",
+   "strengths": [
+    "App Store users confirm the pitch: 4.7 across 34 ratings, praise for the tags and 'really easy to use'",
+    "No bank connection; reminders fire locally and data syncs via iCloud, with no developer servers in the middle",
+    "Store-confirmed Premium ladder — $0.99/month, $9.99/year or a one-time $39.99 — over a free Personal tier"
+   ],
+   "lacked": "The user base is tiny (34 ratings), so long-term reliability is unproven, and the company's web product prices households separately at $6.99 per group per month — a different, costlier model than the phone app's ladder."
+  },
+  {
+   "slug": "outlayr",
+   "whyHere": "Outlayr holds fourth place as the open-source pick with the best privacy factor in the pool (3.5/5). An open-source app that tracks expenses, budgets and subscriptions, it captures a purchase in one sentence — typed, spoken or scanned from a receipt — and enters subscriptions and paychecks by itself on the day they fall due. Offline use is native; sync and an account are both optional, and the free plan carries no advertising. The Pro ladder is public: $7.99/month, $49.99/year or a $129.99 lifetime. The audit found no independent user reviews of it anywhere — too new and small to have accumulated any — so its 10/20 base UX stands unverified, and that missing real-world record is exactly what keeps it under the confirmed apps above.",
+   "strengths": [
+    "Open source, with one-sentence, voice and receipt-scan entry plus automatic scheduled entry for subscriptions and paychecks",
+    "Offline-native, with sync and an account both optional; the free plan shows no advertising and the pool's best privacy factor (3.5/5)",
+    "Fully public Pro pricing: $7.99/month, $49.99/year or a $129.99 lifetime"
+   ],
+   "lacked": "No independent user reviews exist on record, everyday reliability is therefore unverified, the platform set stops at iPhone and Android, and the Pro ladder leans on recurring pricing with the lifetime at $129.99."
+  },
+  {
+   "slug": "vento",
+   "whyHere": "Vento is the best-looking of the local-first entries in its users' own words — a 'clean modern UI' rated above competing trackers, smooth performance and a developer who ships user suggestions quickly. All data lives in a SQLite database on the device with no bank links, ads or trackers, next to two-tap entry, envelope budgets, saving targets, subscription tracking and analytics spanning heatmaps, trends and burn rate, on iOS, iPadOS and Android. Pricing is published: Core is free, Premium is $3.99 monthly or $29.99 a year, and a lifetime unlock is $79.99 once. It lands mid-table because its liveness factor (5/10) is the pool's weakest and the audit documents the doubt that matters most on this page: closed source leaves users unable to verify the '100% offline' and encryption marketing.",
+   "strengths": [
+    "SQLite storage on the device with no bank links, ads or trackers, plus two-tap entry (13/20 audited UX)",
+    "Envelope budgets, saving targets, subscription tracking and heatmap/trend/burn-rate analytics across iOS, iPadOS and Android",
+    "Early users rate the design the best among trackers and the developer as fast to respond; the price list is public"
+   ],
+   "lacked": "Closed source leaves the '100% offline' and AES-256 encryption claims unverifiable — a genuine weakness in an offline ranking — and budgets lack flexibility, with no fortnightly cycles or subcategories and no statement reconciliation."
+  },
+  {
+   "slug": "finny",
+   "whyHere": "Finny pairs a 13/20 audited UX with the most hands-free entry on the page: scanning receipts, speaking or typing entries ('coffee $5') and catching Apple Pay purchases automatically, with no bank connections and an account that stays optional. Bill reminders and subscription tracking share the card with auto-categorization and more than 150 currencies with automatic exchange rates. The core is free and Finny Pro comes as one-time purchases of $3.49 and $24.99. Users like the clean interface and the developer's responsiveness — one data-loss report was fixed generously — but the audit documents the automation failing in the field: Apple Pay auto-recording works only sometimes, a 'please rate us' popup trails transactions, and AI-slop TikTok advertising erodes trust.",
+   "strengths": [
+    "The least typing on the page: receipts, voice and text ('coffee $5'), with Apple Pay caught on its own",
+    "13/20 audited UX with a clean interface and a developer who responded generously to a data-loss case",
+    "Account optional, no bank connections; 150+ currencies; free core with one-time Pro buys of $3.49 and $24.99"
+   ],
+   "lacked": "The automation core is inconsistent — Apple Pay auto-recording misses regularly — rating popups and AI-slop ads erode goodwill, and subscription tracking rides second to an expense-first design."
+  },
+  {
+   "slug": "managesubs",
+   "whyHere": "ManageSubs is the two-platform dedicated tracker: subscriptions are added by hand on iPhone and Android with no bank connection, a monthly total is surfaced, and the app warns ahead of every charge, with privacy and local storage as stated priorities. The card carries both required features — subscriptionTracking and offlineMode — plus bill reminders and reports. The free tier holds 5 active subscriptions and allows one import, and ManageSubs Pro is paid without a published price anywhere on record. The audit found only developer launch posts and beta invitations — no independent reviews of the reminders or the limits — so its 10/20 base UX remains unverified.",
+   "strengths": [
+    "A dedicated subscription tracker on iPhone plus Android, with no bank connection and local storage",
+    "Pre-charge warnings and a monthly total; the card carries both required flags, subscriptionTracking and offlineMode",
+    "Free tier holds 5 active subscriptions and one import"
+   ],
+   "lacked": "No independent user reviews exist on record, the Pro price is unpublished anywhere, and the free tier's 5-subscription and single-import caps are the tightest among the dedicated trackers here."
+  },
+  {
+   "slug": "cashjot",
+   "whyHere": "CashJot owns the quickest capture in the tail: a private iPhone expense tracker where a purchase lands in about two seconds thanks to autocomplete, widgets surface the day's spending, and a Shortcuts automation grabs Apple Pay taps — the whole thing runs offline with no accounts or bank logins. Bill reminders and subscription tracking share the card with budgeting and multi-currency. Basic entry stays free forever, and Plus opens the rest at $2.99 monthly, $14.99 yearly or $29.99 once. The audit found one genuine independent endorsement — a recommendation on r/singaporefi for fast, easy manual logging — while the subscription module's behavior and free-tier limits otherwise go unverified.",
+   "strengths": [
+    "Entry in about two seconds with autocomplete, widgets for the day's spending and a Shortcuts automation that grabs Apple Pay taps",
+    "Fully offline with no accounts or bank logins; bill reminders and subscription tracking ride on the card",
+    "Basic entry stays free forever; Plus is $2.99 monthly, $14.99 yearly or $29.99 once"
+   ],
+   "lacked": "It is iPhone-only, the subscription module is a passenger on the wider expense tracker rather than the main event, and exactly one independent user endorsement exists on record."
+  },
+  {
+   "slug": "subsmind",
+   "whyHere": "Subsmind is the leanest dedicated tracker in the ranking: an iPhone app with no accounts, no ads and no tracking that lists recurring charges with month and year totals and nudges you ahead of each renewal, with data stored locally. Its card is deliberately narrow — the two required flags plus bill reminders, manual transactions and reports, with no budgets or goals — and basic accounting is free, with Pro at $3.99 monthly or $24.99 a year. The audit found no user reviews at all, and a rival roundup flags weekly pricing that does not line up with the advertised plans.",
+   "strengths": [
+    "No accounts, ads or tracking, with on-device storage and reminders ahead of every renewal",
+    "A focused subscription card: recurring charges with month and year totals plus reports and offline mode",
+    "Basic accounting free; Pro runs $3.99 monthly or $24.99 a year"
+   ],
+   "lacked": "No independent user reviews exist on record, a rival roundup reports weekly pricing that contradicts the advertised plans, and the card offers no budgets, goals or multi-currency."
+  },
+  {
+   "slug": "bobby",
+   "whyHere": "Bobby is the beloved minimalist iPhone subscription tracker — 4.75 stars across 8,029 App Store ratings and CNBC Select's 'Best free service' pick — with a tidy interface users praise as seamless, manual entries stored on the device or in your own iCloud, no bank connections, and Pro sold as one-time unlocks of $0.99–$2.99 (the All-in-one Pack v2 tops the list at $2.99). The audit confirms the pleasant core experience but drops it to the tail: reminder notifications repeatedly stopped arriving, including for paying Pro users, with a December 2025 patch targeting consistency, and the free tier caps at 5 subscriptions while basics like iCloud sync and dark mode are paywalled. It keeps a place because the core tracking is real, proven and loved — but in an offline tracker, a reminder that may not fire is a flaw you should know up front.",
+   "strengths": [
+    "Simple, tidy interface users love ('wonderful app'); 4.75★ across 8,029 ratings and CNBC Select's 'Best free service' pick",
+    "Pro is a one-time buy — $0.99 to $2.99 per unlock, no recurring fee; entries stay on-device or in personal iCloud with no bank links",
+    "Entries in multiple currencies, monthly and yearly spend totals, renewal alerts"
+   ],
+   "lacked": "Reminder notifications have repeatedly failed to arrive — including for paying Pro users — with a December 2025 patch targeting consistency, while the free tier caps at 5 subscriptions and paywalls basics like iCloud sync and dark mode."
+  },
+  {
+   "slug": "duezen",
+   "whyHere": "DueZen closes the ranking as the most generous free tier here: an offline iPhone app that combines a bill tracker, subscriptions, a budget and savings goals, entered manually or imported from statements, screenshots and receipts — no bank logins, accounts or servers. The free plan covers up to 10 accounts/subscriptions without advertising, and DueZen Plus unlocks the rest at $4.99/month, $29.99/year or a $34.99 lifetime. The audit found only self-promotional content — no independent user reviews — so its offline behavior and pricing claims stand unverified, which is why it finishes last despite the strongest paper spec in the tail.",
+   "strengths": [
+    "The most generous free tier in the top: up to 10 accounts/subscriptions with no advertising",
+    "Offline design with no bank logins, accounts or servers; imports from statements, screenshots and receipts",
+    "Bills, subscriptions, budget and savings goals combined in one iPhone app"
+   ],
+   "lacked": "Only self-promotional content exists on record — no independent user reviews — so the offline behavior and pricing claims are unverified, the store base is a single 5.0 rating, and it is iPhone-only."
   }
  ],
  "faq": [
   {
-   "q": "Is there an app that tracks all my subscriptions without linking a bank account?",
-   "a": "Yes — none of the Top 3 asks for a bank login. PayClear runs on Android, iOS and iPadOS with no account, no sign-up and no bank connection, keeping data in local storage with reminders stated to work offline. Cashew covers Android, iOS and the web, stores data locally and keeps Google-account sync optional. Bobby on iPhone takes every entry by hand and keeps them on the device or your iCloud — no registration, no bank connection."
+   "q": "Can I track every subscription without linking my bank account?",
+   "a": "Yes — none of the podium asks for a bank login. Cashew takes every entry by hand and stores it in a local on-device database, with Google-account sync optional and GPL-3.0 source code public on GitHub so you can verify the local-storage claim. Outflow goes further: no account at all, state in local SwiftData with no backend server, and on-device AI that finds subscriptions in pasted statements. Bills io records each bill by hand on a calendar a month ahead, syncs through iCloud, and states that your financial data never touches its servers — every app in this top works without a bank feed, manual entry is the model."
   },
   {
-   "q": "Is there a completely free subscription tracker with no limits?",
-   "a": "In this top, every free tier is capped: PayClear tracks five services before its $7.99 one-time Lifetime Unlock, Bobby's free core covers a limited number of subscriptions with Pro unlocks starting at $0.99, and Cashew keeps the core app free with Pro at $1.49 monthly, $11.99 yearly or a one-time $19.99. A free start is standard across all ten apps here — the filter admits only freemium products — but a free ride without caps is not part of the deal. Where the Top 3 charges, one-time pricing dominates: Bobby and PayClear sell their paid tiers once, and Cashew adds a $19.99 lifetime option next to its subscriptions."
+   "q": "What is the best free offline subscription tracker?",
+   "a": "Every app here starts free, but the caps differ: DueZen covers up to 10 accounts/subscriptions with no ads, Cashew keeps its full core free and charges only for extras, Outflow, ManageSubs and Bobby each limit the free tier to 5 subscriptions, and Bills io has a free Personal tier with no paywalls on the essentials. If you want unlimited for zero money, the open-source Wallos is free — but it is a self-hosted server app rather than a freemium store app, so it sits outside this ranking."
   },
   {
-   "q": "Which subscription trackers work on iPhone without a bank login?",
-   "a": "Bobby, Cashew and PayClear — the first three places in this top. Bobby is the iPhone specialist: manual entry, data on the device or your personal iCloud, no registration and no bank connection; CNBC Select named it 'Best free service' and it holds 4.75 stars from 8,029 App Store ratings. Cashew runs on iPhone with data stored locally and sync optional (4.9 on the US App Store). PayClear covers iOS and iPadOS with purely local data, free up to five services."
+   "q": "Which offline subscription trackers work on Android?",
+   "a": "Four of the eleven: Cashew (Android, iOS and the web — the ranking's sole web build), Outlayr, Vento and ManageSubs, all with manual entry and local storage. The rest of the ranking is Apple-side: Outflow, Bills io, Bobby, CashJot, Subsmind and DueZen are iPhone-first, with Outflow and Bills io also on iPad and Mac."
   },
   {
-   "q": "Are free subscription trackers safe to use?",
-   "a": "None of the Top 3 asks for bank access, and each keeps data in your control by a different mechanism: Bobby stores entries on the device or in your personal iCloud with no registration and no bank connection, PayClear holds everything in local storage with no bank link at any tier, and Cashew publishes GPL-3.0 source code you can audit, with cloud sync optional. Manual entry is the model across the Top 3 — none of them reads a bank feed."
+   "q": "Are offline subscription trackers safe to use?",
+   "a": "The model itself is the safety feature: nothing here reads a bank feed, so there are no bank credentials to leak, and your entries live on the device — or, with Bobby, in your own iCloud, and with Bills io in iCloud sync the developer says never touches its servers. Cashew adds public GPL-3.0 source you can audit, and Outflow computes everything on-device under a 'Data Not Collected' label. Check the store's data-safety label anyway: this ranking dropped a former podium app whose 'private/offline' marketing sat next to an ad SDK and a declared collection of financial information, and an offline pitch alone does not rule that out."
   },
   {
-   "q": "Is a spreadsheet good enough for tracking subscriptions?",
-   "a": "It can be, if you maintain it — the apps in this top automate what a sheet leaves to you. Bobby adds renewal reminders and monthly/yearly spend totals across currencies; PayClear adds offline reminders, spending limits and CSV export; Cashew puts subscriptions next to budget cycles, savings goals and debt payoff. All three carry the catalog's offlineMode flag, so they work without a network. Entries are still typed in by hand, though, because none of these apps reads your bank feed."
+   "q": "Why was PayClear removed from this ranking?",
+   "a": "PayClear held third place in the previous version, but the UX audit found the app contradicting its own pitch: AdMob ad SDKs were found inside, and the Play Store data-safety section declares collection of financial information. For a page whose point is tracking subscriptions without your data going anywhere, that is a mismatch with the purpose, so it was excluded rather than demoted. If you still use it, entries are stored locally — but the privacy story is not backed by the app's own disclosures."
   }
  ],
- "why": "This page answers a narrow practical question: which subscription trackers keep working when the network does not. The catalog's own criteria were kept unchanged — a freemium personal-finance app must carry both subscriptionTracking and offlineMode — and the filter was run over the entire catalog, returning exactly the ten apps ranked below. Ordering inside the set is editorial: apps that need no account and no sync at all rank above those that merely tolerate offline use, with platform coverage, free-tier limits, reminder quality and measurable adoption as tie-breakers. Auto-detecting services were assessed and rejected on the same criterion: Rocket Money reads recurring charges out of bank feeds, and TrackMySubs runs in the browser only, while self-hosted Wallos is free rather than freemium and the one-time-priced Rebills ($1.99) sells no free tier. onbalance was checked separately and excluded because the catalog lists no subscription-tracking feature for it.",
  "criteriaFeatures": [
   "subscriptionTracking",
   "offlineMode"
  ],
  "pricingModel": "freemium",
- "apps": [
-  {
-   "slug": "bobby",
-   "whyHere": "Bobby is the pick with major-outlet validation: CNBC Select named it 'Best free service', and the lemsubs roundup ranks it #1 among iPhone subscription trackers with a 35/40 rubric score after finding it in roughly 70% of sampled r/iphone threads. Every subscription is typed in by hand and stays on the device or in the user's iCloud — no registration, no bank connection — and day-to-day tracking needs no network. It has been listed on the App Store since 2016, built by the Dutch studio Yummygum, and holds 4.75 stars from 8,029 ratings, with Pro sold as one-time in-app purchases of $0.99–$2.99 (the All-in-one Pack v2 costs $2.99) instead of a subscription.",
-   "strengths": [
-    "Fully offline workflow: manual entry, storage on the device or in personal iCloud, no bank links and no registration",
-    "One-time pricing: Pro unlocks cost $0.99–$2.99 once (All-in-one Pack v2 at $2.99) with no recurring fee; the free core covers a limited number of subscriptions",
-    "Multi-currency entries with monthly/yearly spend totals and renewal reminders; 4.75★ from 8,029 App Store ratings for an app listed since 2016"
-   ],
-   "lacked": "iOS only — no Android or web build — and the free tier caps how many subscriptions you can track before a Pro unlock."
-  },
-  {
-   "slug": "cashew",
-   "whyHere": "Cashew is the open-source all-rounder: a GPL-3.0 Flutter app that runs on Android, iOS and the web — the only web build in this top — stores data locally and keeps sync through a Google account optional, so the public source code makes the local-storage claim auditable. It also carries the largest rating base in the ranking: roughly 28,000 Google Play ratings at 4.89 stars plus 4.9 on the US App Store, and the catalog places it in the 100k–1M install band. Subscriptions sit alongside budget cycles, savings goals and debt payoff in multiple currencies, and Cashew Pro costs $1.49 monthly, $11.99 yearly or a one-time $19.99.",
-   "strengths": [
-    "Auditable offline-first storage: data lives on the device with sync optional, and the GPL-3.0 codebase can be inspected rather than trusted",
-    "The only web build in the top, next to Android and iOS apps; roughly 28,000 Google Play ratings at 4.89★ plus 4.9★ on the US App Store",
-    "Freemium both ways: $1.49/month or $11.99/year to subscribe, or a $19.99 lifetime unlock; budgets, goals, debt payoff and subscriptions in multiple currencies"
-   ],
-   "lacked": "Bill reminders are not flagged in its catalog card — subscriptions are tracked, but a dedicated renewal-alert feature is not listed — and sync runs through a Google (Firebase) account."
-  },
-  {
-   "slug": "payclear",
-   "whyHere": "PayClear covers both major mobile platforms with purely local data: subscriptions, trials and recurring bills are entered manually with no account, no sign-up and no bank connection, data stays in local storage, and reminders are stated to work offline. The free tier covers five services and everything unlocks for a one-time $7.99 — less than a single year of any subscription-priced rival here (Cashew's yearly plan costs $11.99). It runs on Android, iOS and iPadOS, while Bobby, CashJot, Outflow and Subsmind in this top have no Android build, and CSV export keeps the data portable.",
-   "strengths": [
-    "Offline reminders and purely local data — no account, no sign-up, no bank link at any tier",
-    "Free up to 5 services, then a $7.99 one-time Lifetime Unlock; multi-currency entries, spending limits and CSV export against lock-in",
-    "Android, iOS and iPadOS coverage while Bobby, CashJot, Outflow and Subsmind here have no Android build"
-   ],
-   "lacked": "Launched in 2026 — next to Bobby (2016) and Cashew (2021) it has the shortest track record in the Top 3 — and the catalog publishes no ratings or install-base figures for it yet."
-  },
-  {
-   "slug": "vento",
-   "whyHere": "Vento holds position four as the local-first runner-up: a local (offline-first) expense and budget tracker for iOS, iPadOS and Android where all data lives in SQLite on the device — no bank links, ads or trackers — with two-tap quick entry, envelope budgeting, savings goals, subscription tracking and analytics down to heatmaps, trends and burn rate. Optional Google Drive sync is offered with claimed AES-256 end-to-end encryption. The pricing runs Core $0, Premium $3.99/month or $29.99/year, and a $79.99 one-time lifetime — but it needs the sync option to match the no-account designs above it, which is what holds it out of the podium.",
-   "strengths": [
-    "All data in SQLite on the device — no bank links, ads or trackers; two-tap quick entry",
-    "Envelope budgeting, savings goals, subscription tracking and analytics with heatmaps, trends and burn rate",
-    "Priced publicly: Core $0; Premium $3.99/month or $29.99/year; $79.99 one-time lifetime"
-   ],
-   "lacked": "Sync is optional Google Drive with claimed — not independently verified — AES-256 end-to-end encryption, so it tolerates offline use rather than requiring nothing at all; the catalog records no store ratings."
-  },
-  {
-   "slug": "cashjot",
-   "whyHere": "CashJot takes position five as the fastest capture of the tail: a private expense tracker for iPhone where a purchase logs in two seconds with autocomplete, home-screen widgets show today's spending, and a Shortcuts automation captures Apple Pay taps — everything offline with no accounts or bank logins. Subscription tracking and bill reminders are on the card, alongside budgeting and multi-currency. Basic entry is free forever; Plus unlocks the full set at $2.99/month, $14.99/year or a $29.99 lifetime. It ranks below Vento because it is iPhone-only and its subscription module rides on the wider expense tracker rather than leading it.",
-   "strengths": [
-    "Two-second entry with autocomplete, home-screen widgets and Shortcuts automation that captures Apple Pay taps",
-    "Works offline with no accounts or bank logins; subscription tracking and bill reminders on the card",
-    "Basic entry free forever; Plus at $2.99/month, $14.99/year or $29.99 lifetime"
-   ],
-   "lacked": "It is iPhone-only — no Android, web or desktop build on the card — and the catalog records no store ratings or adoption figures."
-  },
-  {
-   "slug": "managesubs",
-   "whyHere": "ManageSubs holds position six as the two-platform reminder tracker: a subscription and renewal-reminder tracker for iPhone and Android with no bank connection — subscriptions are added manually, a monthly spending total is shown, and the app warns you before charges, with the emphasis on privacy and local storage. It passes the filter on both required features, subscriptionTracking and offlineMode, and adds bill reminders and reports. The free tier caps at 5 active subscriptions with one import; ManageSubs Pro is paid but its price is not published. It ranks below CashJot because the free cap is tighter and the price list is incomplete.",
-   "strengths": [
-    "Runs on both iPhone and Android with no bank connection and manual entry, focused on privacy and local storage",
-    "Renewal reminders before charges plus a monthly spending total; subscriptionTracking and offlineMode both on the card",
-    "Free tier: up to 5 active subscriptions with one import"
-   ],
-   "lacked": "The Pro price is not published anywhere on record, the free tier stops at 5 active subscriptions with a single import, and the catalog lists no store ratings."
-  },
-  {
-   "slug": "outflow",
-   "whyHere": "Outflow takes position seven as the Apple-ecosystem privacy pick: a private subscription and bill tracker for iPhone, iPad, Mac and Apple Watch with no bank login, no account and no data leaving the device — everything is computed on-device, and on-device AI finds subscriptions in statements. Widgets, price history and a FIRE goal round out the card, which also carries subscriptionTracking, bill reminders and offline mode alongside receipt scanning. The free tier covers up to 5 subscriptions; Pro is a one-time $4.99 purchase, with a Fall 2026 free-Pro promo-code giveaway on record. Its store evidence is the thinnest of the top — 5.0 stars across a single rating — which keeps it below ManageSubs.",
-   "strengths": [
-    "No bank login, no account, no data leaving the device — everything computed on-device, with on-device AI finding subscriptions in statements",
-    "Covers the full Apple set: iPhone, iPad, Mac and Apple Watch, with widgets and price history",
-    "Pro is a one-time $4.99 purchase over a 5-subscription free tier"
-   ],
-   "lacked": "The recorded verdict is 5.0 across one App Store rating — no measurable adoption — the platform set is Apple-only, and the on-device AI has no third-party validation on record."
-  },
-  {
-   "slug": "outlayr",
-   "whyHere": "Outlayr holds position eight as the open-source all-rounder: an open-source tracker for expenses, budgets and subscriptions where a purchase logs with one sentence, by voice, or by scanning a receipt, while subscriptions and paychecks are entered automatically on their scheduled day. It works offline, with sync and an account optional, and the card carries subscriptionTracking, bill reminders, budgets, goals, income tracking and multi-currency. The free plan has no advertising; Pro costs $7.99/month, $49.99/year or a $129.99 lifetime. It ranks below Outflow because its evidence is the same single 5.0 rating and its sync-optional design trails the no-account picks above.",
-   "strengths": [
-    "Open source, with one-sentence, voice or receipt-scan entry and automatic scheduled entry for subscriptions and paychecks",
-    "Works offline with sync and account optional; free plan without advertising",
-    "Public Pro ladder: $7.99/month, $49.99/year or $129.99 lifetime"
-   ],
-   "lacked": "The recorded store evidence is 5.0 across a single App Store rating, there is no desktop build on the card, and the Pro ladder is recurring-priced with the lifetime at $129.99."
-  },
-  {
-   "slug": "finny",
-   "whyHere": "Finny takes position nine as the AI-assisted entry of the tail: an AI expense tracker for iPhone that logs spending with almost no manual entry — receipt scanning, voice and text input ('coffee $5') and automatic recognition of Apple Pay purchases — with no bank connections required and an account optional. Subscription tracking and bill reminders sit on the card next to auto-categorization, multi-currency (150+ currencies with automatic exchange rates) and offline mode. It is free, with Finny Pro as in-app purchases of $3.49 and $24.99. It ranks below Outlayr because its tracking is expense-led with the subscription module secondary, and its verdict base is small: 4.47 stars across 36 ratings.",
-   "strengths": [
-    "Almost hands-free logging: receipt scanning, voice and text input ('coffee $5'), automatic Apple Pay recognition",
-    "No bank connections required and account optional; 150+ currencies with automatic exchange rates",
-    "Free core with Finny Pro one-time in-app purchases of $3.49 and $24.99"
-   ],
-   "lacked": "The verdict rests on 4.47 stars across 36 App Store ratings, it is iPhone-only, and the AI layer is an explainer rather than a planner — no budgeting feature is on the card."
-  },
-  {
-   "slug": "subsmind",
-   "whyHere": "Subsmind closes the top as the leanest tracker: an iPhone subscription tracker with no accounts, ads or tracking that shows recurring payments with monthly and yearly totals and reminds you before renewals, with data stored locally on the device. Its card is focused — subscriptionTracking, bill reminders, manual transactions, reports and offline mode — and that focus, without budgets or goals, is part of why it ranks last. Basic accounting is free; Pro costs $3.99/month or $24.99/year. The catalog records no store ratings, so it trails Outflow and Outlayr even on the thin evidence they have.",
-   "strengths": [
-    "No accounts, ads or tracking — recurring payments with monthly and yearly totals and pre-renewal reminders",
-    "Local on-device storage; subscriptionTracking and offlineMode on the card",
-    "Free basic accounting; Pro at $3.99/month or $24.99/year"
-   ],
-   "lacked": "The card has no budgets, goals or multi-currency support, it is iPhone-only, and the catalog records no store ratings at all."
-  }
- ],
+ "criteriaCategory": "personal-finance",
  "sources": [
   "https://www.cnbc.com/select/best-subscription-trackers",
-  "https://lemsubs.com/best/best-subscription-tracker-reddit",
-  "https://lemsubs.com/alternatives/trackmysubs-alternatives",
-  "https://subtracker.io/best/best-subscription-tracker-apps",
-  "https://trackallsubs.com",
-  "https://www.pay-clear.com/",
-  "https://apps.apple.com/us/app/bobby-track-subscriptions/id1059152023",
-  "https://apps.apple.com/us/app/managesubs-track-subscriptions/id6758069380"
- ]
+  "https://www.reddit.com/r/micro_saas/comments/1npdacl",
+  "https://github.com/ellite/wallos",
+  "https://github.com/jameskokoska/Cashew",
+  "https://cashewapp.web.app",
+  "https://outflowapp.org/",
+  "https://billsio.com/",
+  "https://apps.apple.com/us/app/bills-io-subscription-tracker/id1499730119",
+  "https://bobbyapp.co"
+ ],
+ "relatedTops": [
+  {
+   "slug": "top-best-bill-reminder-apps",
+   "note": "bill reminders with and without bank sync"
+  },
+  {
+   "slug": "top-free-offline-finance-trackers",
+   "note": "fully free trackers that work offline"
+  },
+  {
+   "slug": "top-offline-budget-trackers-freemium",
+   "note": "offline budgeting siblings"
+  }
+ ],
+ "datePublished": "2026-11-27",
+ "lastUpdated": "2026-11-27"
 }

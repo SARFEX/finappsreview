@@ -1,0 +1,288 @@
+{
+  "slug": "top-free-budgeting-with-goals",
+  "apps": [
+    {
+      "slug": "fingrom",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Open-source multi-platform app; no meaningful independent user feedback found."
+    },
+    {
+      "slug": "firefly-iii",
+      "uxScore": 12,
+      "confirmed": [
+        "Actively maintained: dev fixes bugs and takes feature requests",
+        "Powerful double-entry bookkeeping, rules engine, REST API"
+      ],
+      "uxFailures": [
+        "Budgeting feature unreliable for some: 'just doesn't work at all'",
+        "GitHub bug: auto-budget amount does not apply",
+        "Workflow friction: a year-long user calls it maintainability nightmare"
+      ],
+      "redFlags": [],
+      "verdict": "Great self-hosted bookkeeping engine, but the budgeting layer frustrates some long-term users."
+    },
+    {
+      "slug": "paisa",
+      "uxScore": 13,
+      "confirmed": [
+        "Solid double-entry ledger base, good investment tracking",
+        "Open-source and self-hosted as promised"
+      ],
+      "uxFailures": [
+        "Manual setup burden: every transaction and category created by hand",
+        "Imports limited depending on bank and country"
+      ],
+      "redFlags": [],
+      "verdict": "Decent ledger-based tracker for hands-on users; manual entry and limited imports are the cost."
+    },
+    {
+      "slug": "zerro",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Unofficial ZenMoney envelope planner; no independent user reviews found, only ZenMoney's own."
+    },
+    {
+      "slug": "budget-board",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Self-hosted Mint-style alternative, well received on r/selfhosted but no detailed user reviews."
+    },
+    {
+      "slug": "banzai",
+      "uxScore": 15,
+      "confirmed": [
+        "Teachers praise easy grading, administration and engaging scenarios",
+        "Free for schools via bank sponsors, as claimed"
+      ],
+      "uxFailures": [
+        "Content too basic for students with prior financial knowledge"
+      ],
+      "redFlags": [],
+      "verdict": "Well-liked free classroom financial literacy game; little independent criticism found."
+    },
+    {
+      "slug": "futuresmart",
+      "uxScore": 15,
+      "confirmed": [
+        "Engaging for students; 90% showed knowledge gains in study",
+        "Genuinely free for schools via MassMutual Foundation"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Free school program with evidence of impact; feedback is mostly promotional but positive."
+    },
+    {
+      "slug": "mydoh",
+      "uxScore": 13,
+      "confirmed": [
+        "Good tool for kids' financial literacy, now free as claimed",
+        "Safe: banking info not stored in app, password verification"
+      ],
+      "uxFailures": [
+        "Smart Cash Card not usable for online shopping",
+        "Task approval features awkward and overly restrictive"
+      ],
+      "redFlags": [],
+      "verdict": "Useful free kids money app from RBC; card limits and fussy controls are the main gripes."
+    },
+    {
+      "slug": "budgetpulse",
+      "uxScore": 14,
+      "confirmed": [
+        "Simple to set up and easy to use, clean quick interface",
+        "Completely free with manual entry, as claimed"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Basic free manual budgeting site, positively reviewed though feedback is dated and sparse."
+    },
+    {
+      "slug": "anyfin",
+      "uxScore": 13,
+      "confirmed": [
+        "App Store 4.85/5 from 12.6k ratings shows strong satisfaction",
+        "Budget and debt counseling tools bundled with refinancing"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "High ratings but thin qualitative user feedback; budgeting angle is secondary to refinancing."
+    },
+    {
+      "slug": "atom-bank",
+      "uxScore": 17,
+      "confirmed": [
+        "App well laid out with good security; 5/5 Trustpilot, 22k reviews",
+        "Account setup easy (~15 minutes), clear guidance at every step",
+        "Human advisors actually reachable when problems occur"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Highly rated app-only bank: easy setup, human support praised; isolated complaints about hardship terms."
+    },
+    {
+      "slug": "money-manager-ex",
+      "uxScore": 14,
+      "confirmed": [
+        "Free, cross-platform, solid: 'almost a no brainer' for basic tracking",
+        "Called a hidden gem; reliable MS Money-style manager"
+      ],
+      "uxFailures": [
+        "Dated clunky interface, limited reports",
+        "Mobile app weak for entering data on the go"
+      ],
+      "redFlags": [],
+      "verdict": "Reliable free veteran desktop tracker; polish and mobile UX lag behind modern apps."
+    },
+    {
+      "slug": "foreseenly",
+      "uxScore": 15,
+      "confirmed": [
+        "Users love bill forecasting: 'incredibly useful', better cash flow",
+        "Very user friendly; 'amazing customer service' reported"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Small but genuinely loved forecasting app: useful bill planning, responsive developer support."
+    },
+    {
+      "slug": "piggyvest",
+      "uxScore": 10,
+      "confirmed": [
+        "4.7/5 on Google Play from 101k ratings; savings goals popular"
+      ],
+      "uxFailures": [
+        "Withdrawals delayed or failed: debited but not credited",
+        "Verification mismatches (BVN, secret questions) block withdrawals",
+        "3.5% fee for withdrawing outside free dates catches users off guard"
+      ],
+      "redFlags": [
+        "Multiple Trustpilot reviews report failed withdrawals and slow support"
+      ],
+      "verdict": "Mass-market savings app praised for goals automation, but withdrawal failures and penalties draw serious complaints."
+    },
+    {
+      "slug": "step",
+      "uxScore": 10,
+      "confirmed": [
+        "Free teen account and card work well and fill a real need",
+        "Secured-credit model builds credit safely, spend only what you have"
+      ],
+      "uxFailures": [
+        "Cash advances clawed back automatically with no support help",
+        "Step Black paid tier widely advised against"
+      ],
+      "redFlags": [
+        "Accounts closed without clear reason (Trustpilot cluster)",
+        "Reports of withheld funds and clawbacks, support unresponsive"
+      ],
+      "verdict": "Free teen account works, but fund holds, clawbacks and unexplained closures raise trust concerns."
+    },
+    {
+      "slug": "tonik",
+      "uxScore": 11,
+      "confirmed": [
+        "Competitive interest rates and convenient app praised in PH community"
+      ],
+      "uxFailures": [
+        "App crashes constantly and is buggy, per App Store reviews",
+        "Customer service delays reported"
+      ],
+      "redFlags": [],
+      "verdict": "Legit digital bank with good rates; app instability and slow support are the recurring complaints."
+    },
+    {
+      "slug": "everydollar",
+      "uxScore": 13,
+      "confirmed": [
+        "Simple intuitive interface; many use it for years, easier than YNAB",
+        "Free tier is enough for basic manual budgeting, builds the habit",
+        "Paid bank sync pulls transactions in real time for many users"
+      ],
+      "uxFailures": [
+        "Bank sync unreliable: duplicates, disconnects, once a day, not weekends",
+        "Login loops force frequent password resets; linked accounts deleted",
+        "Users report glitches after updates; past months locked from editing"
+      ],
+      "redFlags": [],
+      "verdict": "Interface praised and free tier works, but bank syncing is notoriously flaky and support thin."
+    },
+    {
+      "slug": "pocketguard",
+      "uxScore": 11,
+      "confirmed": [
+        "Custom categories and merchant rules praised for personalization",
+        "Bank syncing works well on the whole",
+        "Good feature set even critics acknowledge"
+      ],
+      "uxFailures": [
+        "Transactions stuck pending for months skew all numbers",
+        "Web version opens blank page; no monthly rollover",
+        "Sync glitch can duplicate account and wipe categorization work"
+      ],
+      "redFlags": [
+        "Multiple 1-star reviews report unrequested subscription charges"
+      ],
+      "verdict": "Good spending insights undermined by pending-transaction bugs, no rollover and sketchy charges."
+    },
+    {
+      "slug": "goodbudget",
+      "uxScore": 12,
+      "confirmed": [
+        "Envelope system with flexible fills and goal envelopes is loved",
+        "Free tier workable: ~10 envelopes enough for a full budget",
+        "No bank linking seen as a security plus, manual entry builds focus"
+      ],
+      "uxFailures": [
+        "Dated, unintuitive interface; glitchy reporting, no printing",
+        "Credit-card users find it infeasible; cycle tied to shortest fill",
+        "Android sync bugs: stale balances, missing transactions, reinstall needed"
+      ],
+      "redFlags": [],
+      "verdict": "Envelope system loved by fans, but dated UI, free-tier limits and Android sync bugs persist."
+    },
+    {
+      "slug": "finny",
+      "uxScore": 15,
+      "confirmed": [
+        "Clean cute interface; expense logging becomes an effortless daily habit",
+        "Apple Pay auto-logging and AI input remove manual typing",
+        "Responsive developer fixes bugs fast, cheap premium"
+      ],
+      "uxFailures": [
+        "Apple Pay auto-recording works only sometimes, automation fails",
+        "Rate-us popup after every transaction annoys users"
+      ],
+      "redFlags": [],
+      "verdict": "Well-liked lightweight tracker with responsive dev; automation flaky and marketing spam irks users."
+    },
+    {
+      "slug": "rocket-money",
+      "uxScore": 11,
+      "confirmed": [
+        "Finding recurring charges works well, praised even by skeptics",
+        "Convenient interface and all-in-one features (budget, net worth)",
+        "Bill negotiation saves some users real money"
+      ],
+      "uxFailures": [
+        "Advertised subscription-cancellation is paywalled behind Premium",
+        "Lists subscriptions that do not exist, wasted user time"
+      ],
+      "redFlags": [
+        "Multiple Reddit threads accuse pricing and marketing of scam practices"
+      ],
+      "verdict": "Useful subscription finder and tracker, but heavy distrust of its paywalled, ad-driven model."
+    }
+  ],
+  "gaps": [
+    "fingrom",
+    "zerro",
+    "budget-board"
+  ]
+}

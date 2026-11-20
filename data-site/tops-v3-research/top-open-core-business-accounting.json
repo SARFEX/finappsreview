@@ -1,0 +1,109 @@
+{
+  "slug": "top-open-core-business-accounting",
+  "candidates": [
+    {
+      "name": "GnuCash",
+      "domain": "gnucash.org",
+      "note": "Десктопная double-entry классика; US Chamber называет «best free open-source accounting»; присутствует почти во всех подборках open-source бухгалтерии. Минус — ограниченная автоматизация, не web-based.",
+      "slugIfKnown": "gnucash"
+    },
+    {
+      "name": "Akaunting",
+      "domain": "akaunting.com",
+      "note": "Самая частая self-hosted рекомендация на r/selfhosted как бесплатная альтернатива QuickBooks (инвойсы, расходы, банкинг); в некоторых тредах есть честные предупреждения о монетизации/качестве.",
+      "slugIfKnown": "akaunting"
+    },
+    {
+      "name": "Bigcapital",
+      "domain": "bigcapital.app",
+      "note": "AGPL open-source «AI-native» бухгалтерия с инвентарём и отчётностью в реальном времени; обсуждается в r/selfhosted (v0.18 с bank rules для автокатегоризации транзакций).",
+      "slugIfKnown": "bigcapital"
+    },
+    {
+      "name": "ERPNext",
+      "domain": "erpnext.com",
+      "note": "Полноценный open-source ERP с сильным бухгалтерским ядром; Appvizer (окт 2025) называет самым убедительным альтернативным Odoo; reddit: «huge, very powerful feature set».",
+      "slugIfKnown": "erpnext"
+    },
+    {
+      "name": "Odoo Community",
+      "domain": "odoo.com",
+      "note": "Модульный open-source ERP, собирается из приложений; в подборках Open Innovation Projects и сравнениях ERP (Gitnux). Отличать от платной Odoo Enterprise.",
+      "slugIfKnown": "odoo"
+    },
+    {
+      "name": "Frappe Books",
+      "domain": "frappe.io",
+      "note": "Бесплатный open-source desktop bookkeeping для малого бизнеса/фрилансеров (double-entry, инвойсы, отчёты); в сравнении Crater vs Frappe Books выигрывает по зрелости и активности развития.",
+      "slugIfKnown": "frappe-books"
+    },
+    {
+      "name": "Invoice Ninja",
+      "domain": "invoiceninja.com",
+      "note": "Open-source инвойсинг с self-host вариантом; регулярный участник сравнений «QuickBooks alternatives» в нише инвойсов.",
+      "slugIfKnown": "invoice-ninja"
+    },
+    {
+      "name": "InvoiceShelf",
+      "domain": "invoiceshelf.com",
+      "note": "Активно поддерживаемый форк заброшенного Crater; self-hosted инвойсинг и расходы. Reddit рекомендует Crater/форк как «very similar to Akaunting».",
+      "slugIfKnown": "invoiceshelf"
+    },
+    {
+      "name": "Firefly III",
+      "domain": "firefly-iii.org",
+      "note": "Популярный self-hosted менеджер личных финансов/бюджетов; в r/selfhosted часто упоминается парой с Akaunting, хотя это personal finance, а не бизнес-бухгалтерия.",
+      "slugIfKnown": "firefly-iii"
+    },
+    {
+      "name": "Dolibarr",
+      "domain": "dolibarr.org",
+      "note": "ERP/CRM для малого бизнеса с бухгалтерскими модулями; стабильно фигурирует в open-source сравнениях (Open Innovation Projects, Gitnux).",
+      "slugIfKnown": "dolibarr"
+    },
+    {
+      "name": "FrontAccounting",
+      "domain": "frontaccounting.com",
+      "note": "Неказистая, но по отзывам «rock solid» double-entry система на MySQL; reddit-рекомендация для простого self-hosted двойного учёта.",
+      "slugIfKnown": "frontaccounting"
+    },
+    {
+      "name": "LedgerSMB",
+      "domain": "ledgersmb.org",
+      "note": "Зрелый self-hosted double-entry для малого бизнеса (форк-наследник SQL-Ledger); встречается в списке «four open-source accounting packages» (GnuCash, Akaunting, PostBooks, Grisbi).",
+      "slugIfKnown": "ledgersmb"
+    },
+    {
+      "name": "hledger",
+      "domain": "hledger.org",
+      "note": "Haskell-CLI plain-text accounting (double-entry в текстовых журналах); участник «Plain Text Accounting Showdown 2025» (beancount.io форум).",
+      "slugIfKnown": "hledger"
+    },
+    {
+      "name": "Beancount",
+      "domain": "beancount.io",
+      "note": "Строгий Python-инструмент plain-text double-entry учёта; главный конкурент hledger/Ledger CLI в нише plaintext accounting (hub plaintextaccounting.org).",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "Ledger CLI",
+      "domain": "ledger-cli.org",
+      "note": "Оригинальный консольный инструмент double-entry учёта (text-journal based); упоминается во всех plaintext-accounting подборках 2025.",
+      "slugIfKnown": ""
+    }
+  ],
+  "sponsorshipNotes": "Ниша open-source, но коммерческие interestы есть: Akaunting и Odoo продвигают freemium-тарифы и пишут собственные сравнения в свою пользу; Appvizer и Gitnux — контент-платформы с партнёрскими ссылками на платные ERP (Odoo Enterprise и др.); bigcapital.app — сам vendor, его «AI-native» маркетинг считать рекламой. Reddit r/selfhosted и plaintextaccounting.org — самые нейтральные источники.",
+  "sources": [
+    "https://www.uschamber.com/co/run/finance/free-accounting-tools-for-small-businesses",
+    "https://www.reddit.com/r/selfhosted/comments/134zhr0/selfhosted_financial_accounting_software",
+    "https://www.reddit.com/r/selfhosted/comments/1hkrhl5/accounting_system",
+    "https://www.reddit.com/r/opensource/comments/12b1ds4/i_was_looking_for_open_source_accounting_software",
+    "https://open-innovation-projects.org/projects/discover-the-best-open-source-accounting-software-used-by-millions-around-the-world",
+    "https://www.appvizer.com/magazine/operations/erp/odoo-alternatives",
+    "https://github.com/bigcapitalhq/bigcapital",
+    "https://frappe.io/books",
+    "https://invoiceshelf.com",
+    "https://plaintextaccounting.org",
+    "https://beancount.io/forum/t/plain-text-accounting-showdown-2025-beancount-v3-hledger-or-ledger/42"
+  ]
+}

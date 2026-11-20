@@ -1,215 +1,254 @@
 {
  "slug": "top-expense-report-scanners",
- "title": "Best Receipt Scanner Apps 2026: Expensify",
- "description": "Expensify, Ramp and SAP Concur are the best receipt scanner apps of 2026: unlimited free SmartScan, a free card-funded platform, and per-report pricing from $7.",
- "intro": "Expensify, Ramp and SAP Concur are the best receipt scanner apps of 2026: Expensify turns receipt photos into approved reports with unlimited free SmartScan and flat $5-per-member pricing, Ramp attaches AI-assembled expense reports to a free card-funded spend platform, and SAP Concur bills enterprises per report from $7 while plugging into SAP ERP. Twelve of the nineteen qualifying catalog services are ranked below by scanning quality, approval workflow, accounting integrations and price; top-three prices were re-checked in November 2026.",
+ "title": "Best Receipt Scanner Apps 2026: Bakuraku",
+ "description": "Bakuraku, Dext and Veryfi are the best receipt scanner apps of 2026: near-zero-correction AI-OCR, crumpled-receipt capture and superb extraction accuracy.",
+ "intro": "A receipt scanner's job is turning a shoebox of paper and an inbox of PDFs into expense reports an accountant can accept: photograph, email or mail a receipt, and accurate OCR pulls the merchant, date, amount and tax lines into categorized expenses. This page ranks the catalog's expense-management services for exactly that job — receiptScanning and expenseReports are the two required features every ranked service is scored against, on web and mobile.\n\nScoring follows method v3: purpose fit 0-40 for accurate scan-to-report OCR, platforms 0-10, price 0-15, a real-user UX audit 0-20, liveness 0-10 and privacy 0-5, summed to 100. Systemic failures — broken sync, failed auto capture, billing after cancellation — remove an app from the order outright, and editorial red flags such as unreachable support lower a placement. Prices and plan limits for the top three were re-checked on vendor sites in November 2026.",
+ "why": "The criteria pair mirrors the scan-to-report job: a scanner without expense reports leaves approved data to be retyped, and an expense module without capture lets paper back in at the first card transaction. Method v3 swaps editorial impressions for a real-user UX audit — the audited uxScore replaces the base score, systemic failures remove apps outright, and red flags push placements down. That audit reshaped the ranking around confirmed extraction accuracy: services whose OCR real users and bookkeepers verify now lead, while big spend platforms dropped after users reported broken capture flows, forced plan changes and support that stopped answering.",
  "order": [
-  "expensify",
-  "ramp",
-  "sap-concur",
+  "bakuraku",
   "dext",
-  "shoeboxed",
   "veryfi",
-  "sparkreceipt",
-  "autoentry",
-  "wellybox",
+  "marginedge",
   "smart-receipts",
+  "shoeboxed",
+  "ramp",
+  "wellybox",
+  "bill-dock",
+  "autoentry",
   "foreceipt",
-  "receipt-ai"
+  "sparkreceipt",
+  "expensify",
+  "sap-concur"
  ],
  "top3": [
   {
-   "slug": "expensify",
-   "whyHere": "The roundups we read agree on the winner: Expensify's own guide, Bill.com, People Managing People and OFX each rank it first or best overall for expense management. The catalog card bundles the whole receipt-to-reimbursement path — scanning, expense reports, approvals, plus invoicing and spend management — in one product sold from freelancers to large companies, a reach Expensify puts at 200+ countries and territories. The free Submit plan carries unlimited SmartScan, so capture is not gated behind a trial or a scan count.",
+   "slug": "bakuraku",
+   "whyHere": "Bakuraku takes first place because its AI-OCR accuracy is the best-confirmed in the pool: reviewers on ITreview and BOXIL report rare recognition errors with manual fixes close to zero, and AI-run intake and approvals demonstrably save time — vendor case studies report monthly closing cut by a day and manual entry halved. The LayerX platform covers the full corporate loop — invoice receiving, expense reimbursement, approvals and corporate cards — and the vendor counts more than 20,000 organizations as of June 2026, with a 2026 release across web, iOS and Android. Against rivals whose extraction quality rests on marketing claims, bakuraku's is documented by the people who use it daily.",
    "strengths": [
-    "Unlimited SmartScan receipt scanning on the free Submit plan — capture works from day one, not on a scan-count or time-limited trial",
-    "Collect costs a flat $5 per member per month, so a heavy filer costs the same as a light one; Control is $18 annual or $36 pay-per-use",
-    "One product covers scan, report, approval and ACH reimbursement, with the Expensify Card, bill pay and invoicing alongside, on web, iOS and Android"
+    "AI-OCR confirmed accurate by ITreview and BOXIL reviewers: rare recognition errors, manual fixes near zero",
+    "AI handles invoice receipt, journal drafting and approval review; the invoice-receiving plan covers up to 100 supplier accounts a month",
+    "20,000+ organizations as of June 2026 on web, iOS and Android; case studies report monthly closing cut by a day and manual entry halved"
    ],
-   "lacked": "The advanced Control tier is self-serve rather than custom-priced: $18 per member per month on an annual subscription or $36 pay-per-use, softened to a $9 floor only for annual Expensify Card users via a discount of up to 50%. Against Collect's flat $5, that is $4 more per member at best and $31 more at pay-per-use."
+   "lacked": "Pricing is set after a consultation — the catalog records subscription upon request — and the platform is Japan-centric, so a US or EU team faces a sales cycle and localization friction before the first scan."
+  },
+  {
+   "slug": "dext",
+   "whyHere": "Dext is the bookkeeper-confirmed runner-up: reviewers report OCR that stays accurate even on crumpled receipts, and the vendor claims over 99% extraction accuracy with data that posts straight into 36+ accounting systems. Formerly Receipt Bank, it captures line items and supplier details, not just header totals, and syncs with feeds from 11,500+ banks. Its weakness is commercial rather than technical — renewal-time price jumps are the complaint users repeat most.",
+   "strengths": [
+    "OCR praised as accurate even on crumpled receipts; the vendor claims over 99% extraction accuracy",
+    "Line items and supplier details captured, not just receipt totals, and published into 36+ accounting systems including Xero, QuickBooks and Sage",
+    "Customer service rated overwhelmingly positive across ~134 Trustpilot reviews; bank feeds from 11,500+ institutions; 2026 release"
+   ],
+   "lacked": "Renewal pricing shocks — first-year discounts of up to 50% vanish, per user reports — and entry business plans run ~$25.21/month billed annually (~$31.50 month-to-month) for 5 users and 250 documents, with no free tier."
+  },
+  {
+   "slug": "veryfi",
+   "whyHere": "Veryfi's extraction is the best pure-OCR show in the ranking: users call the accuracy superb even on hard receipts and the processing fast — the vendor's own pages clock 2.6 seconds per receipt — with the same engine returning structured JSON for developers. It stays third rather than first because access is walled: the app has no ongoing free tier (a 14-day trial, then $17.50-$19.99 per active user for up to 300 documents a month), and the API's paid entry point starts at $500/month. The OCR is genuinely best-in-class; the pricing around it is not.",
+   "strengths": [
+    "OCR accuracy superb even on hard receipts — extraction almost always correct per user reviews; the vendor clocks 2.6 seconds per receipt",
+    "One engine serves the mobile app and the developer API, returning structured JSON with fraud detection in the same call",
+    "Receipts, invoices and bank statements recognized in any format, language and currency; the API's free tier covers 100 documents a month"
+   ],
+   "lacked": "No ongoing free tier on the app — a 14-day trial, then $17.50-$19.99 per active user/month for 300 documents — plus a $500/month API Starter floor and a 10-line-item cap per document."
+  }
+ ],
+ "apps": [
+  {
+   "slug": "bakuraku",
+   "whyHere": "Bakuraku takes first place because its AI-OCR accuracy is the best-confirmed in the pool: reviewers on ITreview and BOXIL report rare recognition errors with manual fixes close to zero, and AI-run intake and approvals demonstrably save time — vendor case studies report monthly closing cut by a day and manual entry halved. The LayerX platform covers the full corporate loop — invoice receiving, expense reimbursement, approvals and corporate cards — and the vendor counts more than 20,000 organizations as of June 2026, with a 2026 release across web, iOS and Android. Against rivals whose extraction quality rests on marketing claims, bakuraku's is documented by the people who use it daily.",
+   "strengths": [
+    "AI-OCR confirmed accurate by ITreview and BOXIL reviewers: rare recognition errors, manual fixes near zero",
+    "AI handles invoice receipt, journal drafting and approval review; the invoice-receiving plan covers up to 100 supplier accounts a month",
+    "20,000+ organizations as of June 2026 on web, iOS and Android; case studies report monthly closing cut by a day and manual entry halved"
+   ],
+   "lacked": "Pricing is set after a consultation — the catalog records subscription upon request — and the platform is Japan-centric, so a US or EU team faces a sales cycle and localization friction before the first scan."
+  },
+  {
+   "slug": "dext",
+   "whyHere": "Dext is the bookkeeper-confirmed runner-up: reviewers report OCR that stays accurate even on crumpled receipts, and the vendor claims over 99% extraction accuracy with data that posts straight into 36+ accounting systems. Formerly Receipt Bank, it captures line items and supplier details, not just header totals, and syncs with feeds from 11,500+ banks. Its weakness is commercial rather than technical — renewal-time price jumps are the complaint users repeat most.",
+   "strengths": [
+    "OCR praised as accurate even on crumpled receipts; the vendor claims over 99% extraction accuracy",
+    "Line items and supplier details captured, not just receipt totals, and published into 36+ accounting systems including Xero, QuickBooks and Sage",
+    "Customer service rated overwhelmingly positive across ~134 Trustpilot reviews; bank feeds from 11,500+ institutions; 2026 release"
+   ],
+   "lacked": "Renewal pricing shocks — first-year discounts of up to 50% vanish, per user reports — and entry business plans run ~$25.21/month billed annually (~$31.50 month-to-month) for 5 users and 250 documents, with no free tier."
+  },
+  {
+   "slug": "veryfi",
+   "whyHere": "Veryfi's extraction is the best pure-OCR show in the ranking: users call the accuracy superb even on hard receipts and the processing fast — the vendor's own pages clock 2.6 seconds per receipt — with the same engine returning structured JSON for developers. It stays third rather than first because access is walled: the app has no ongoing free tier (a 14-day trial, then $17.50-$19.99 per active user for up to 300 documents a month), and the API's paid entry point starts at $500/month. The OCR is genuinely best-in-class; the pricing around it is not.",
+   "strengths": [
+    "OCR accuracy superb even on hard receipts — extraction almost always correct per user reviews; the vendor clocks 2.6 seconds per receipt",
+    "One engine serves the mobile app and the developer API, returning structured JSON with fraud detection in the same call",
+    "Receipts, invoices and bank statements recognized in any format, language and currency; the API's free tier covers 100 documents a month"
+   ],
+   "lacked": "No ongoing free tier on the app — a 14-day trial, then $17.50-$19.99 per active user/month for 300 documents — plus a $500/month API Starter floor and a 10-line-item cap per document."
+  },
+  {
+   "slug": "marginedge",
+   "whyHere": "MarginEdge is the OCR-quality wildcard of this ranking: a human review layer catches machine errors, restaurant users confirm fewer mistakes than competitors, and App Store ratings sit at 4.9 across 754 reviews. Supplier invoices are digitized line by line from phone photos, feeding real-time dish costs and a daily P&L. It ranks fourth despite a partial feature match because this top's core purpose is accurate capture — and MarginEdge's is the best-verified in the pool — but it is a restaurant platform, not a general expense-report tool, and it prices accordingly.",
+   "strengths": [
+    "Human review layer catches OCR errors — fewer mistakes than competitors, confirmed by restaurant users",
+    "Supplier invoices digitized line by line feed real-time dish costing and a daily P&L",
+    "App Store 4.9 across 754 ratings; 2026 release on web, iOS, Android and iPadOS"
+   ],
+   "lacked": "$350 per location per month and a restaurant-only scope — there is no expense-report workflow for general teams."
+  },
+  {
+   "slug": "smart-receipts",
+   "whyHere": "Smart Receipts is the mobile-first free pick with the most loyal user base in the pool: 4.8 on the App Store across 13,000 ratings, a free tier that works without an account, and on-device data storage users explicitly praise. Receipt photos become categorized expenses grouped into folders and export as customizable PDF and CSV reports. It stays out of the top three because its OCR captures receipt totals only — line-item extraction is weak — and a recent update plus Pro paywall creep drew visible user backlash.",
+   "strengths": [
+    "Free tier that needs no account and keeps data on-device, per long-time users; 4.8 on the App Store across 13,000 ratings",
+    "Receipts group into folders and categories, then export as customizable PDF and CSV reports",
+    "2026 release across Android, iOS, iPadOS and web"
+   ],
+   "lacked": "OCR captures receipt totals only — line-item extraction is weak per reviewers — and Pro at $99.99/year with creeping paywalls disappointed long-time users."
+  },
+  {
+   "slug": "shoeboxed",
+   "whyHere": "Shoeboxed earns its place with the other human-review workflow: paper receipts go out in the company's prepaid Magic Envelope, humans scan and categorize them, and the output is IRS-accepted — accuracy praise is consistent among paper-heavy users. Self-scanning through the app covers anyone unwilling to wait for the mail. The friction that holds it back is administrative, not extraction quality: cancellation requires a phone call and an unexpected $104.80 overage fee was reported.",
+   "strengths": [
+    "Human-verified Magic Envelope scanning praised for accuracy; output is IRS-accepted",
+    "Prepaid mail-in envelope eliminates scanning work for paper-heavy users",
+    "Four published tiers run $9, $29, $79 and $179 per month (Starter to Paper Plus), with discounted annual rates"
+   ],
+   "lacked": "Cancellation is phone-only, an unexpected $104.80 overage fee stung users, and mail-in turnaround takes days to weeks."
   },
   {
    "slug": "ramp",
-   "whyHere": "Ramp is the card-first counterpoint: Bill.com names it best for a broad spend platform, OFX picks it for US businesses, and Fyle's 2026 Ramp-vs-Expensify comparison keeps it in the same conversation as the leader. The core platform costs nothing because Ramp earns on card interchange, and the required features — receipt scanning, AI-assembled expense reports, savings detection — sit on top of unlimited virtual and physical cards. The paid Ramp Plus layer is $15 per user per month plus a platform fee scaled to team size.",
+   "whyHere": "Ramp pairs a free spend platform — funded by card interchange rather than subscriptions — with automatic receipt collection from email that users confirm works well, and accountants call its interface miles beyond Concur. Its fraud alerts are credited with saving companies and disputes are easy to handle, both confirmed strengths. What holds it down in this ranking is support: when fraud or billing goes wrong, users report no phone line, a chat that never loads and ignored emails.",
    "strengths": [
-    "A genuinely free core with unlimited virtual and physical corporate cards; the paid Ramp Plus layer costs $15 per user per month",
-    "Ramp's AI assistant carries a company-claimed ~5% average saving on company spend — savings detection runs beside the scanner, not as an add-on",
-    "Receipt capture, expense reports and spend management on web, iOS and Android; the Enterprise plan adds local-currency card issuing in 30+ countries"
+    "Genuinely free core with receipt capture and AI-assembled expense reports; paid Ramp Plus layer at $15/user/month",
+    "Fraud alerts credited with saving companies; disputes easy to handle per user reports",
+    "Interface called user friendly — miles beyond Concur — by accountants"
    ],
-   "lacked": "Coverage is weighted to North America and Western Europe: cards come from Peoples Trust in Canada and Stripe entities in the UK and EEA, and local-currency issuing in 30+ countries sits behind the Enterprise plan. The Plus platform fee is also unpublished — Ramp scales it to team size — so the $15-per-user list price is not the full cost."
+   "lacked": "Support is unreachable on fraud and billing issues — no phone, chat never loads, emails ignored — and one user's data-deletion request went unanswered."
+  },
+  {
+   "slug": "wellybox",
+   "whyHere": "WellyBox flips the capture workflow: instead of photographing receipts, it finds them automatically in Gmail and Office 365, collects paper ones through a WhatsApp chatbot, and users confirm it surfaces receipts they had missed, easing tax-time prep. It is recommended as a Wave companion, and the snap-and-sync workflow works as promised. The costs are duplicate clutter — 2-3 receipt emails per purchase need manual cleanup — and the absence of a mobile app for a product positioned as a receipt scanner.",
+   "strengths": [
+    "Email scanning finds receipts users missed, confirmed easing tax-time prep",
+    "Paper receipts arrive through a WhatsApp chatbot, with AI and OCR extracting the data",
+    "Recommended as a Wave companion; snap-and-sync workflow works"
+   ],
+   "lacked": "Web only — no mobile app despite the scanner positioning — and 2-3 duplicate receipt emails per purchase need manual cleanup."
+  },
+  {
+   "slug": "bill-dock",
+   "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks ninth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
+   "strengths": [
+    "Photo-to-categorized-transaction workflow with ready expense reports and no manual entry",
+    "Published tiers: Starter €9.90/month (10 scans), Pro €29.90/month (unlimited); 2026 release",
+    "Multi-currency and auto-categorization in the feature set"
+   ],
+   "lacked": "No independent user feedback exists yet — the claimed 95%+ extraction accuracy is unverified, and even the 7-day trial costs €2.99."
+  },
+  {
+   "slug": "autoentry",
+   "whyHere": "AutoEntry, a Sage service, gets the fundamentals right: bookkeepers confirm extraction works fine for routine invoices — including line-level detail — and support is responsive, refunding credits when recognition fails. Documents arrive by photo, email or upload and post into Sage, Xero or QuickBooks. What users dislike is the meter: credit-based pricing is hard to manage and predict, and costs add up against alternatives.",
+   "strengths": [
+    "Extraction confirmed fine for routine invoices by bookkeepers, including line-level detail",
+    "Support responsive — credits refunded when recognition failed",
+    "Documents arrive by photo, email or upload and post into Sage, Xero or QuickBooks"
+   ],
+   "lacked": "Credit-based pricing (1 credit per invoice, 2 with line positions, 3 per statement page) is a headache to predict and seen as expensive versus Dext."
+  },
+  {
+   "slug": "foreceipt",
+   "whyHere": "Foreceipt covers the cheap end credibly: a free tier of 100 receipts with 12 months of storage, an Individual plan at $5/month billed annually, and users confirm the email-in workflow, Excel/PDF exports and device sync all work as promised. The Canadian developer Relayin Corporation has run it since 2014. The recurring review complaint, though, hits this top's core purpose — OCR accuracy 'needs work' on messy receipts.",
+   "strengths": [
+    "Free tier covers 100 receipts for 12 months — the full scan-to-report path at zero cost",
+    "Email-in receipts workflow greatly simplifies expense capture, per users",
+    "Excel/PDF report export and device-to-web sync work as reviewers describe"
+   ],
+   "lacked": "OCR accuracy 'needs work' per App Store reviewers, and the free tier caps at 100 receipts with 12 months of storage."
+  },
+  {
+   "slug": "sparkreceipt",
+   "whyHere": "SparkReceipt carries the highest pre-score in the pool and genuinely fast bulk scanning — small businesses on Trustpilot confirm bulk intake speed, and one bookkeeper called it amazing for clearing an overwhelming invoice backlog. It drops down the order on the audit's evidence: bookkeepers report line-item extraction is missing or inaccurate, scanning quality falls short of what was advertised, uploads fail on roughly 1 in 50-100 receipts with full scanning outages, and there is no free tier — a 7-day trial, then a single Elite plan billed at $199.98/year.",
+   "strengths": [
+    "Fast bulk receipt scanning praised by small business users on Trustpilot",
+    "Handled a bookkeeper's overwhelming invoice backlog — called amazing",
+    "190 currencies, bank statement reconciliation and tax reports, with 4.8 on the App Store and 4.6 on Google Play"
+   ],
+   "lacked": "Line-item extraction is weak per bookkeepers, 1 in 50-100 receipts fails to upload with full outages, and the single Elite plan costs $199.98/year after a 7-day trial — no free tier."
+  },
+  {
+   "slug": "expensify",
+   "whyHere": "Expensify remains the most complete receipt-to-reimbursement platform — a free Submit plan with unlimited SmartScan and flat $5-per-member Collect pricing — and long-time users still confirm the automation cut expense paperwork in more than half. It ranks near the bottom here because the 2025-2026 AI revamp broke the basics this top depends on: adding receipts to reports fails, mileage entry is broken, duplicate reports appear in error, and workspaces cannot be deleted. Support went quiet at the same time, and one user was switched onto an annual plan without consent.",
+   "strengths": [
+    "Unlimited SmartScan on the free Submit plan; Collect at a flat $5 per member per month",
+    "A single product runs scan, report, approval and ACH reimbursement, with corporate card, bill pay and invoicing alongside",
+    "Automation cut expense paperwork time in more than half for one confirmed team"
+   ],
+   "lacked": "The AI revamp broke core flows — adding receipts to reports fails, mileage entry is broken, duplicate reports appear — and support is unresponsive, with one user forced onto an annual plan without consent."
   },
   {
    "slug": "sap-concur",
-   "whyHere": "For large organizations, SAP Concur is the pick in both comparisons we read: Bill.com's table names it best for large enterprises and OFX selects it for complex travel-and-expense workflows. The scope is wider than a single report — receipt capture, report approval, corporate travel, invoice processing and an AI assistant, with integration into SAP ERP and other financial systems. Pricing meters output rather than seats: from $7 per expense report on Base and $11 on Plus, with unlimited users on every tier.",
+   "whyHere": "SAP Concur is the enterprise standard — receipt capture, approvals, corporate travel and invoices consolidated with SAP ERP integration, metered per expense report from $7 with unlimited users — and some users still call report submission easy, even fun. It finishes last on a decade of UX evidence: pages take 30-60 seconds to load, the mobile app throws generic errors, custom reports come back inaccurate or outdated, and support has been unresponsive for years, with tickets expiring and no callbacks.",
    "strengths": [
-    "Enterprise T&E depth since SAP's $8.3B acquisition in 2014: receipt capture, approvals, travel and invoices in one system",
-    "Per-report pricing from $7 (Base) / $11 (Plus) with unlimited users, so cost tracks report volume instead of headcount",
-    "SAP ERP integration plus web, iOS and Android clients for the filers and approvers on both ends"
+    "Enterprise T&E scope rooted in SAP's 2014, $8.3B acquisition: receipt capture, approvals, corporate travel and invoices in one system",
+    "Per-report pricing from ~$7 (Base) and ~$11 (Plus) with unlimited users, so cost follows report volume rather than headcount",
+    "SAP ERP/S/4HANA integration plus web, iOS and Android clients; the largest player in the T&E segment"
    ],
-   "lacked": "The Premium tier moves to a custom quote that depends on configuration and integrations, so budgeting requires a sales cycle. Per-report fees also scale with filing habits: at $7 per report, one employee filing four reports a month costs $28 — more than five Expensify Collect seats at $5 each."
+   "lacked": "Pages load for 30-60 seconds, the mobile app throws generic errors, custom reports are unreliable, and support has not answered across years — tickets expire with no callbacks."
   }
  ],
  "faq": [
   {
    "q": "What is the best app to scan receipts for business expenses?",
-   "a": "Expensify — it takes first place in our ranking, and the expert roundups we read (Expensify's own guide, Bill.com, People Managing People and OFX) each rate it first or best overall for expense management. The free Submit plan carries unlimited SmartScan, so receipt capture works from day one rather than on a trial, and one product covers the whole path from scan to expense report, approval and ACH reimbursement — with Collect priced at a flat $5 per member per month. Ramp and SAP Concur complete the top three."
+   "a": "Bakuraku — first in our ranking on the strength of the best-confirmed OCR accuracy in the pool: ITreview and BOXIL reviewers report rare recognition errors and near-zero manual fixes. Dext follows for crumpled-receipt accuracy and line-item capture into accounting systems, and Veryfi third for extraction users call superb. All three earn their places on user-confirmed scanning quality rather than vendor marketing."
   },
   {
    "q": "How do receipt scanner apps work?",
-   "a": "You photograph a receipt and the app's scanner reads it into an expense, and in the strongest products the scan feeds a full report workflow rather than stopping at a digital copy: Expensify bundles the whole receipt-to-reimbursement path — scanning, expense reports, approvals, plus invoicing and spend management — in one product; Ramp attaches receipt scanning and AI-assembled expense reports to unlimited corporate cards; SAP Concur pairs receipt capture with report approval and connects to SAP ERP and other financial systems."
+   "a": "You photograph, email or mail a receipt and the app's OCR extracts the merchant, date, amount and tax lines into a categorized expense that flows into a report. The strongest products add a verification layer on top of the machine reading: bakuraku's AI-OCR is tuned until users report near-zero corrections, Dext pairs 99% claimed accuracy with bank feeds from 11,500+ institutions, and Shoeboxed and MarginEdge put a human review step between the scanner and your books so errors are caught before they land."
   },
   {
    "q": "What is the best free receipt scanner app?",
-   "a": "Expensify — its free Submit plan includes unlimited SmartScan, so scanning is not gated behind a scan count or a time-limited trial. Ramp's core platform is also free, funded by card interchange instead of subscriptions, with receipt scanning and AI-assembled expense reports included and its paid Plus layer at $15 per user per month. Neither is a purely free product — Expensify sells Collect at $5 per member per month — but both let you scan at zero cost from day one."
+   "a": "Smart Receipts — its free tier needs no account, keeps data on-device and produces customizable PDF and CSV expense reports, backed by a 4.8 App Store rating across 13,000 ratings. Foreceipt is the other genuinely free option (100 receipts with 12 months of storage), and Ramp's interchange-funded core includes receipt capture at no cost. Expect limits at zero cost: Smart Receipts' OCR captures totals only, and Foreceipt's accuracy needs work on messy receipts."
   },
   {
-   "q": "How do I scan receipts for expense reports?",
-   "a": "In our top three it is the same basic path — photograph the receipt, let the scanner turn it into an expense, submit the report. With Expensify, a receipt photo runs through SmartScan into an expense report that continues to approval and ACH reimbursement inside one product; with Ramp, receipt capture sits alongside unlimited corporate cards and AI assembles the expense reports for you; with SAP Concur, receipt capture and report approval live in one system that filers and approvers reach on web, iOS and Android."
+   "q": "Are paid receipt scanners more accurate than free ones?",
+   "a": "Usually yes at the line-item level: the paid leaders in this ranking earn their fees on confirmed extraction depth — bakuraku's near-zero-correction AI-OCR, Dext's line items and tax breakdown on crumpled receipts, MarginEdge's human review that catches machine errors. Free tools like Smart Receipts cap extraction at receipt totals, which is fine for expense logs but not for itemized reconciliation."
   },
   {
-   "q": "Are receipt scanner apps worth it?",
-   "a": "Yes, because the leaders let you measure the payoff before paying: Expensify's free Submit plan gives unlimited SmartScan at zero cost, Ramp's free core comes with a company-claimed ~5% average saving on company spend, and SAP Concur's per-report pricing starts at $7 with unlimited users, so cost tracks report volume instead of headcount. The trade-offs are real: Expensify's advanced Control tier steps up to $18 annual or $36 pay-per-use per member, and Ramp's coverage is weighted to North America and Western Europe."
+   "q": "Which receipt scanner should restaurants or paper-heavy businesses use?",
+   "a": "MarginEdge for restaurants — supplier invoices are digitized line by line with a human review layer, feeding real-time dish costs and a daily P&L, at $350 per location per month. For paper-heavy businesses elsewhere, Shoeboxed's prepaid Magic Envelope replaces scanning entirely: mail the receipts in, humans scan and categorize them, and the output is IRS-accepted."
   }
  ],
  "criteriaFeatures": [
   "receiptScanning",
   "expenseReports"
  ],
- "criteriaCategory": "expense-management",
  "pricingModel": "subscription",
- "why": "The pair of required features mirrors the job to be done: a scanner without expense reports leaves employees retyping approved data, and an expense module without receipt capture lets paper back in at the first corporate card transaction. Nineteen active catalog services in expense-management clear both bars (receiptScanning + expenseReports); the editorial order ranks twelve of them, and the page's 'Full catalog match' tail shows three more (bakuraku, bill-dock, minute7). The tail applies the catalog's subscription-only pricing filter, so it lists only those three: the freemium services outside the order — receiptsai, simplywise, nqoodlet — and itemize, whose pricing model the catalog leaves unknown, do not appear there. The ranked twelve mixes five freemium and seven subscription services, every one sells a paid plan, and no purely free app enters the ranking. onbalance marks the opposite edge: a free, offline cash-flow planner for solopreneurs whose catalog card lists manual entry but neither required feature, so it stays out.",
+ "criteriaCategory": "expense-management",
  "sources": [
-  "https://www.bill.com/blog/best-receipt-scanning-app",
-  "https://peoplemanagingpeople.com/tools/pmp-best-receipt-scanner-app",
-  "https://www.ofx.com/en-us/blog/best-expense-management-software",
   "https://www.forbes.com/advisor/business/best-receipt-scanner-apps",
-  "https://use.expensify.com/resource-center/guides/best-expense-management-software",
-  "https://www.fylehq.com/blog/ramp-vs-expensify",
-  "https://ramp.com/pricing",
-  "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Understand-Expensify-Pricing.html",
-  "https://www.concur.com/about/pricing"
+  "https://www.reddit.com/r/Bookkeeping/comments/1ijzqx4/recommendations_for_receipt_scanning_app",
+  "https://www.reddit.com/r/FreelancerAccounting/comments/1r89jkn/dext_vs_expensify_my_transition_from_expense",
+  "https://www.auritrack.com/compare/dext-vs-expensify",
+  "https://managereceipt.com/blog/expensify-alternatives",
+  "https://bakuraku.jp/",
+  "https://dext.com/",
+  "https://www.veryfi.com/",
+  "https://www.marginedge.com/",
+  "https://www.shoeboxed.com/",
+  "https://ramp.com/"
  ],
- "apps": [
+ "relatedTops": [
   {
-   "slug": "expensify",
-   "whyHere": "The roundups we read agree on the winner: Expensify's own guide, Bill.com, People Managing People and OFX each rank it first or best overall for expense management. The catalog card bundles the whole receipt-to-reimbursement path — scanning, expense reports, approvals, plus invoicing and spend management — in one product sold from freelancers to large companies, a reach Expensify puts at 200+ countries and territories. The free Submit plan carries unlimited SmartScan, so capture is not gated behind a trial or a scan count.",
-   "strengths": [
-    "Unlimited SmartScan receipt scanning on the free Submit plan — capture works from day one, not on a scan-count or time-limited trial",
-    "Collect costs a flat $5 per member per month, so a heavy filer costs the same as a light one; Control is $18 annual or $36 pay-per-use",
-    "One product covers scan, report, approval and ACH reimbursement, with the Expensify Card, bill pay and invoicing alongside, on web, iOS and Android"
-   ],
-   "lacked": "The advanced Control tier is self-serve rather than custom-priced: $18 per member per month on an annual subscription or $36 pay-per-use, softened to a $9 floor only for annual Expensify Card users via a discount of up to 50%. Against Collect's flat $5, that is $4 more per member at best and $31 more at pay-per-use."
+   "slug": "top-corporate-spend-management",
+   "note": "spend platforms with policy checks and approvals"
   },
   {
-   "slug": "ramp",
-   "whyHere": "Ramp is the card-first counterpoint: Bill.com names it best for a broad spend platform, OFX picks it for US businesses, and Fyle's 2026 Ramp-vs-Expensify comparison keeps it in the same conversation as the leader. The core platform costs nothing because Ramp earns on card interchange, and the required features — receipt scanning, AI-assembled expense reports, savings detection — sit on top of unlimited virtual and physical cards. The paid Ramp Plus layer is $15 per user per month plus a platform fee scaled to team size.",
-   "strengths": [
-    "A genuinely free core with unlimited virtual and physical corporate cards; the paid Ramp Plus layer costs $15 per user per month",
-    "Ramp's AI assistant carries a company-claimed ~5% average saving on company spend — savings detection runs beside the scanner, not as an add-on",
-    "Receipt capture, expense reports and spend management on web, iOS and Android; the Enterprise plan adds local-currency card issuing in 30+ countries"
-   ],
-   "lacked": "Coverage is weighted to North America and Western Europe: cards come from Peoples Trust in Canada and Stripe entities in the UK and EEA, and local-currency issuing in 30+ countries sits behind the Enterprise plan. The Plus platform fee is also unpublished — Ramp scales it to team size — so the $15-per-user list price is not the full cost."
+   "slug": "top-freelance-invoicing-time-tracking",
+   "note": "bill clients for the expenses you capture"
   },
   {
-   "slug": "sap-concur",
-   "whyHere": "For large organizations, SAP Concur is the pick in both comparisons we read: Bill.com's table names it best for large enterprises and OFX selects it for complex travel-and-expense workflows. The scope is wider than a single report — receipt capture, report approval, corporate travel, invoice processing and an AI assistant, with integration into SAP ERP and other financial systems. Pricing meters output rather than seats: from $7 per expense report on Base and $11 on Plus, with unlimited users on every tier.",
-   "strengths": [
-    "Enterprise T&E depth since SAP's $8.3B acquisition in 2014: receipt capture, approvals, travel and invoices in one system",
-    "Per-report pricing from $7 (Base) / $11 (Plus) with unlimited users, so cost tracks report volume instead of headcount",
-    "SAP ERP integration plus web, iOS and Android clients for the filers and approvers on both ends"
-   ],
-   "lacked": "The Premium tier moves to a custom quote that depends on configuration and integrations, so budgeting requires a sales cycle. Per-report fees also scale with filing habits: at $7 per report, one employee filing four reports a month costs $28 — more than five Expensify Collect seats at $5 each."
-  },
-  {
-   "slug": "dext",
-   "whyHere": "Dext (formerly Receipt Bank) is the accountant-facing pick: receipts and invoices arrive by photo or email, the data is extracted, and it flows automatically into accounting systems. The card names accounting and bookkeeping firms and their small-business clients as the main users.",
-   "strengths": [
-    "Capture by photo or email with extraction that publishes straight into accounting systems",
-    "Business plans from ~$31.50/month (5 users, 250 documents/month); practice plans run ~$17.70–$25.64 per client/month with a 10-client minimum",
-    "Multi-currency and auto-categorization in the feature set; annual payment cuts the price by up to 20%"
-   ],
-   "lacked": "Subscription only — no free tier — and the entry business plan caps volume at 250 documents a month for 5 users."
-  },
-  {
-   "slug": "shoeboxed",
-   "whyHere": "Shoeboxed covers the paper end of the problem: receipts can go out in the company's prepaid Magic Envelope, where humans scan and categorize them, or you scan them yourself with the app. The output is positioned as IRS-ready reports for freelancers and small businesses.",
-   "strengths": [
-    "Prepaid Magic Envelope turns paper receipts into scanned, categorized data without your own scanner work",
-    "Four published tiers: Starter $9/month, Pro $29/month, Plus $79/month, Paper Plus $179/month, each with a discounted annual price",
-    "Auto-categorization plus reports and charts on web, Android and iOS"
-   ],
-   "lacked": "Subscription only — the catalog lists no free tier, and the cheapest entry is Starter at $9/month ($97/year); multi-currency support is also absent from the feature set."
-  },
-  {
-   "slug": "veryfi",
-   "whyHere": "Veryfi is the developer-facing option: an OCR platform whose mobile app and API recognize receipts, invoices and bank statements in any format, language and currency, returning structured JSON. It serves expense teams and developers through the same extraction engine.",
-   "strengths": [
-    "API and app recognize receipts, invoices and bank statements and return structured JSON",
-    "Multi-currency, auto-categorization and bank reconciliation in the feature set",
-    "Free plan for API evaluation; API Starter from $500/month (~$0.16 per invoice per third-party reviews)"
-   ],
-   "lacked": "The API entry point starts at $500/month, and the consumer app's subscription price is not published by Veryfi — the catalog quotes ~$13.75/month 'according to reviews'."
-  },
-  {
-   "slug": "sparkreceipt",
-   "whyHere": "SparkReceipt is an AI scanner built for freelancers and the self-employed: it scans paper and PDF receipts, auto-categorizes spending and prepares tax reports, with 190 currencies, bank statement reconciliation and mileage tracking. The founder first built it for his own bookkeeping.",
-   "strengths": [
-    "Catalog store ratings: 4.8 on the App Store and 4.6 on Google Play",
-    "One Elite plan at $16.65/month billed annually ($199.98/year) already includes 3 seats; an extra user costs $58/year",
-    "190 currencies, bank statement reconciliation and mileage tracking beside receipt scanning"
-   ],
-   "lacked": "No free tier — a 7-day trial, then a single Elite plan billed annually at $199.98/year, with no month-to-month option in the catalog."
-  },
-  {
-   "slug": "autoentry",
-   "whyHere": "AutoEntry, a Sage service, extracts data from receipts, invoices, bank statements and expense reports — including line-level detail — and publishes it into Sage, Xero or QuickBooks. Documents go in by photo, email or file upload.",
-   "strengths": [
-    "Line-level recognition for invoices and statements, published straight into Sage, Xero or QuickBooks",
-    "Credit pricing from ~$17/month (£14) for 50 credits — 1 credit per invoice, 2 with line positions, 3 per statement page",
-    "One-time packages exist beside the monthly credit plans"
-   ],
-   "lacked": "Credit accounting makes cost uneven: a statement page costs 3 credits and an invoice with line positions 2, so heavy months can burn the 50-credit base plan (~$17/month) quickly."
-  },
-  {
-   "slug": "wellybox",
-   "whyHere": "WellyBox flips the workflow: instead of photographing receipts, it finds them automatically in your email (Gmail, Office 365), collects paper ones through a WhatsApp chatbot, and extracts the data with AI and OCR. It targets freelancers, small businesses and accountants.",
-   "strengths": [
-    "Automatic document collection from email and portals (Amazon, eBay) with no manual scanning",
-    "Paper receipts come in through a WhatsApp chatbot",
-    "Published tiers: Basic $19/month, Business $49/month, Enterprise $99/month on annual billing ($59/$124 month-to-month above Basic)"
-   ],
-   "lacked": "Web only — the catalog lists no mobile apps — and there is no free tier, just a trial period before the $19/month Basic plan."
-  },
-  {
-   "slug": "smart-receipts",
-   "whyHere": "Smart Receipts is the mobile-first budget pick: a free app for Android and iOS with manual entry and basic reports, known for customizable PDF and CSV reports for business trips, taxes and hand-offs to an accountant. The catalog shows a 2026 release and a 4.8 App Store rating.",
-   "strengths": [
-    "Free tier covers receipt scanning with manual entry and basic reports; 4.8 App Store rating in the catalog",
-    "Customizable PDF and CSV reports group expenses from 'folders' and categories",
-    "Pro at $99.99/year ($8.33/month) or $12.99/month; Max at $139/year ($11.58/month) or $17.99/month"
-   ],
-   "lacked": "The free tier runs on the mobile apps only and stops at basic reports; Pro costs $99.99/year — $40/year more than one Expensify Collect seat at $5/month — and the catalog lists no bank reconciliation."
-  },
-  {
-   "slug": "foreceipt",
-   "whyHere": "Foreceipt turns photos of receipts, invoices and slips into structured expenses for reporting and taxes, with data synced between the mobile apps and the web version and reports exported to Excel/PDF. The Canadian developer Relayin Corporation has run it since 2014.",
-   "strengths": [
-    "Free tier: 100 receipts with 12 months of storage — the full scan-to-report path at zero cost",
-    "Individual $5/month billed annually (or $6.99 month-to-month) raises the cap to 200 receipts per month; Business $12/month covers 2 participants with unlimited receipts",
-    "Reports export to Excel/PDF; sync between mobile devices and the web version"
-   ],
-   "lacked": "The free tier caps receipts at 100 and storage at 12 months, and the feature set lists no bank reconciliation."
-  },
-  {
-   "slug": "receipt-ai",
-   "whyHere": "Receipt-AI takes input by SMS and email: you text a photo of a receipt, the AI extracts the data and syncs the expense into Xero and QuickBooks Online. The catalog names duplicate detection as the other distinguishing feature, and the service targets small businesses and finance teams.",
-   "strengths": [
-    "Receipts submitted by SMS or email — no capture app step required",
-    "Syncs with Xero and QuickBooks Online; duplicate detection included",
-    "Free start with 10 receipts; Pro $29/user/month covers 100 receipts, with higher plans up to $299/month"
-   ],
-   "lacked": "Web only — the catalog lists no mobile apps — and the free tier stops at 10 receipts, so ongoing use requires Pro at $29/user/month."
+   "slug": "top-best-corporate-finance-tools",
+   "note": "where the finished reports land in the finance stack"
   }
  ],
- "lastUpdated": "2026-11-13"
+ "datePublished": "2026-11-27",
+ "lastUpdated": "2026-11-27"
 }

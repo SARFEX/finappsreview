@@ -1,73 +1,227 @@
 {
  "slug": "top-best-corporate-finance-tools",
- "title": "Best Corporate Finance Tools 2026: ERP Suites",
- "description": "The best corporate finance tools are Dynamics 365 Finance, Oracle Fusion Cloud ERP and Workday Financial Management — ERP-grade suites for GL, budgets and forecasting.",
- "intro": "The best corporate finance tools in 2026 are Dynamics 365 Finance, Oracle Fusion Cloud ERP and Workday Financial Management — three ERP-grade cloud suites that run the full record-to-report cycle for midsize and large companies. Dynamics 365 Finance publishes its prices ($210 per user per month, Premium at $300), Oracle's list rates sit in a gated price list (about $625 per user per month by third-party readings), and Workday quotes every deal. All three embed AI agents; pricing and feature claims were re-verified on the vendors' own pages in November 2026.",
+ "title": "Best Corporate Finance Tools 2026: ERP Suites & FP&A",
+ "description": "Workday, Dynamics 365 Finance and Sage Intacct lead the best corporate finance tools of 2026 — v3-scored suites and FP&A platforms ranked on real-user UX audits.",
+ "intro": "Corporate finance tools run the record-to-report cycle: the general ledger, payables and receivables, budgets and rolling forecasts, consolidation, and board reporting. This ranking applies one entry bar — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation — and scores every suite and platform that clears it with the catalog's v3 method: a 0–100 rating across purpose fit, platform coverage, price transparency, release liveness and privacy, plus a 0–20 UX factor built from audited real-user feedback rather than vendor marketing.\n\nThe pool is mixed by design: ERP-grade accounting suites share this page with planning-first FP&A platforms, so a buyer can see where a transactional core ends and a modelling layer begins. Pricing and feature claims for the podium were re-checked on the vendors' own pages in November 2026, and complaint patterns found in the audits — bait pricing at renewal, support that never calls back, forced bundling — move a product down or out of the ranking entirely.",
+ "why": "The v3 weights set the ranking: purpose fit for corporate finance work is scored out of 40, platforms out of 10, price transparency out of 15, release liveness out of 10 and privacy out of 5; the final 20 points come from a UX factor measured in real-user audits in place of the baseline, and vendor 'best of' lists are kept out of the score. Workday Financial Management leads on the best combination of full purpose fit and audited UX, Dynamics 365 Finance follows as the only suite with published per-user pricing, and Sage Intacct's support red flag keeps its well-regarded core at third; Oracle NetSuite is excluded outright over 25–170% renewal price hikes after bait discounts, and Oracle Fusion Cloud ERP drops to fifth on forced-bundling complaints. SAP S/4HANA stays unranked — implementations run into the millions with consulting dwarfing license fees — and six-figure, consultant-heavy planning platforms (Anaplan) and Excel-bound planners with scaling complaints (Vena) fell below the cut.",
  "order": [
-  "microsoft-dynamics-365-finance",
-  "oracle-fusion-cloud-erp",
   "workday-financial-management",
+  "microsoft-dynamics-365-finance",
   "sage-intacct",
-  "ifs-cloud"
+  "ifs-cloud",
+  "oracle-fusion-cloud-erp",
+  "pigment",
+  "datarails",
+  "cch-tagetik",
+  "onestream",
+  "planfakt",
+  "centage",
+  "prophix",
+  "lucanet",
+  "jedox"
  ],
  "top3": [
   {
-   "slug": "microsoft-dynamics-365-finance",
-   "whyHere": "Dynamics 365 Finance takes the first place as the only suite in this top with headline prices on the vendor's own product pages: $210 per user per month paid yearly for a full Finance user, Finance Premium at $300 per user per month, and a Team Member seat at $8 per user per month in Microsoft's licensing documentation — the rise from $180 to $210 was announced in Microsoft's April 2024 pricing post and took effect October 1, 2024. The official product page lists the six zones the module covers: financial planning and analysis, accounting and financial close, tax management, quote to cash, cash management and business performance management. It outranks Oracle and Workday on verifiability — a buying team can cost a deployment from published numbers before the first vendor call — and the module integrates with Power Platform, Excel and Copilot Studio inside the Microsoft ecosystem.",
+   "slug": "workday-financial-management",
+   "whyHere": "Workday Financial Management takes the first place on the strongest v3 sum in the pool: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
    "strengths": [
-    "Published US pricing: $210/user/month paid yearly for Finance, Finance Premium at $300/user/month, and a Team Member seat at $8/user/month per Microsoft's licensing documentation — the only pick here priced without a quote",
-    "Finance-office coverage verified on the official product page: financial planning and analysis, accounting and financial close, tax management, quote to cash, cash management, business performance management",
-    "Copilot built in: the product page names an Account Reconciliation Agent and a Finance Agent inside Microsoft 365 Copilot (both in preview), and expense management is documented on Microsoft Learn",
-    "Twelve features in the catalog record, including expense reports and bank reconciliation, plus deep ties to Power Platform, Excel and Copilot Studio"
+    "Full 40/40 purpose fit and the best audited UX among the ERP suites (12/20): users rate its functionality deeper than NetSuite and Great Plains, with praised month-end close automation and real-time reporting",
+    "One data model for financial, operational and workforce data with real-time consolidation; the worktag-based ledger attaches every transaction to projects, grants and cost centers",
+    "Multicurrency, multilanguage and multibook in the core, and the only top-three suite with native iOS and Android clients",
+    "Twelve features in the catalog record — all six criteria features plus invoicing, expense tracking and expense reports — with finance AI agents (Accounting Agent, Self-Service Agent) named on the official page"
    ],
-   "lacked": "Finance Premium costs $300/user/month — nearly half again the $210 base plan — and the $8 Team Member seat is not a full-user license, so the seat mix needs checking against Microsoft's licensing guide before budgeting. The $8 figure comes from Microsoft's licensing documentation and partner write-ups rather than the product page itself, which lists only the $210 and $300 rates. As a full ERP module it deploys through the partner channel, and none of the published prices covers implementation."
+   "lacked": "Workday publishes no prices (the ~$100/user/month list estimate and $30–60 discounted range are third-party figures), auditors found no dashboard with search-only navigation and severely tedious report building, and it carries the most expensive implementations of the compared ERPs — large projects have failed."
+  },
+  {
+   "slug": "microsoft-dynamics-365-finance",
+   "whyHere": "Microsoft Dynamics 365 Finance holds the second place as the only suite a buyer can cost before the first vendor call: $210 per user per month for a full Finance user and $300 for Finance Premium on Microsoft's product page (the rise from $180 took effect October 1, 2024), with a Team Member seat around $30 per month per the catalog record. The official page covers the full finance office — planning and analysis, accounting and close, tax, quote to cash, cash management and business performance management — and Copilot agents for account reconciliation and finance are named on the product page. The audited UX (11/20) is two-sided: developers and finance controllers call it more customizable and friendlier than SAP or Oracle, with strong finance control, intercompany accounting and real-time reporting, while end users report slow, overcomplicated screens and a heavy dependence on consultants.",
+   "strengths": [
+    "Published pricing: $210/user/month for Finance and $300 for Finance Premium on Microsoft's product page, Team Member ~$30/user/month per the catalog — the only ranked suite priced without a quote",
+    "Full finance-office coverage verified on the official page: planning and analysis, accounting and close, tax, quote to cash, cash management, business performance management",
+    "Copilot agents (Account Reconciliation, Finance) named on the product page; deep ties to Power Platform, Excel and the Microsoft ecosystem",
+    "Auditors credit strong finance control, intercompany accounting and real-time reporting, and call it more customizable and friendlier than SAP or Oracle"
+   ],
+   "lacked": "End users call the UX slow and overcomplicated and describe a 'pay a fortune, then hire an army of consultants' reality, the mobile expense module fails half the time per auditors, Finance Premium costs nearly 50% above base, and no published price covers implementation."
+  },
+  {
+   "slug": "sage-intacct",
+   "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What keeps it below the podium is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
+   "strengths": [
+    "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations — the accounting core users explicitly praise",
+    "Four releases a year adding AP automation and month-end close automation that auditors confirmed users value",
+    "Clears the full six-feature bar including tax estimates and bank reconciliation, with invoicing and expense reports also on the catalog card",
+    "Most concrete entry price after Dynamics: from about $400/month for the basic Financials module per catalog data"
+   ],
+   "lacked": "Support is the red flag — repeatedly called unhelpful and slow across years of threads ('nobody calls back') — while add-on modules are expensive with costs scaling by entity, user and module, the modular total typically lands at $15,000–$50,000+ per year, and the product is web-only."
+  }
+ ],
+ "apps": [
+  {
+   "slug": "workday-financial-management",
+   "whyHere": "Workday Financial Management takes the first place on the strongest v3 sum in the pool: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
+   "strengths": [
+    "Full 40/40 purpose fit and the best audited UX among the ERP suites (12/20): users rate its functionality deeper than NetSuite and Great Plains, with praised month-end close automation and real-time reporting",
+    "One data model for financial, operational and workforce data with real-time consolidation; the worktag-based ledger attaches every transaction to projects, grants and cost centers",
+    "Multicurrency, multilanguage and multibook in the core, and the only top-three suite with native iOS and Android clients",
+    "Twelve features in the catalog record — all six criteria features plus invoicing, expense tracking and expense reports — with finance AI agents (Accounting Agent, Self-Service Agent) named on the official page"
+   ],
+   "lacked": "Workday publishes no prices (the ~$100/user/month list estimate and $30–60 discounted range are third-party figures), auditors found no dashboard with search-only navigation and severely tedious report building, and it carries the most expensive implementations of the compared ERPs — large projects have failed."
+  },
+  {
+   "slug": "microsoft-dynamics-365-finance",
+   "whyHere": "Microsoft Dynamics 365 Finance holds the second place as the only suite a buyer can cost before the first vendor call: $210 per user per month for a full Finance user and $300 for Finance Premium on Microsoft's product page (the rise from $180 took effect October 1, 2024), with a Team Member seat around $30 per month per the catalog record. The official page covers the full finance office — planning and analysis, accounting and close, tax, quote to cash, cash management and business performance management — and Copilot agents for account reconciliation and finance are named on the product page. The audited UX (11/20) is two-sided: developers and finance controllers call it more customizable and friendlier than SAP or Oracle, with strong finance control, intercompany accounting and real-time reporting, while end users report slow, overcomplicated screens and a heavy dependence on consultants.",
+   "strengths": [
+    "Published pricing: $210/user/month for Finance and $300 for Finance Premium on Microsoft's product page, Team Member ~$30/user/month per the catalog — the only ranked suite priced without a quote",
+    "Full finance-office coverage verified on the official page: planning and analysis, accounting and close, tax, quote to cash, cash management, business performance management",
+    "Copilot agents (Account Reconciliation, Finance) named on the product page; deep ties to Power Platform, Excel and the Microsoft ecosystem",
+    "Auditors credit strong finance control, intercompany accounting and real-time reporting, and call it more customizable and friendlier than SAP or Oracle"
+   ],
+   "lacked": "End users call the UX slow and overcomplicated and describe a 'pay a fortune, then hire an army of consultants' reality, the mobile expense module fails half the time per auditors, Finance Premium costs nearly 50% above base, and no published price covers implementation."
+  },
+  {
+   "slug": "sage-intacct",
+   "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What keeps it below the podium is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
+   "strengths": [
+    "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations — the accounting core users explicitly praise",
+    "Four releases a year adding AP automation and month-end close automation that auditors confirmed users value",
+    "Clears the full six-feature bar including tax estimates and bank reconciliation, with invoicing and expense reports also on the catalog card",
+    "Most concrete entry price after Dynamics: from about $400/month for the basic Financials module per catalog data"
+   ],
+   "lacked": "Support is the red flag — repeatedly called unhelpful and slow across years of threads ('nobody calls back') — while add-on modules are expensive with costs scaling by entity, user and module, the modular total typically lands at $15,000–$50,000+ per year, and the product is web-only."
+  },
+  {
+   "slug": "ifs-cloud",
+   "whyHere": "IFS Cloud ranks fourth as the finance core inside a wider operational platform: ERP, service management, asset management and projects in one composable cloud system built for project-driven, manufacturing and service organizations. The finance core clears the full six-feature bar — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation — plus time tracking, and G2 reviewers call the platform flexible and adaptable and strong for asset- and service-driven operations. It keeps a top-five seat on purpose fit and release cadence (quarterly updates since the 2021 launch), not on implementation experience: auditors flagged bad implementations with partners lacking delivery depth, and a red flag that consultants were repeatedly unsure of their own system.",
+   "strengths": [
+    "ERP, service management, asset management and projects in one composable cloud platform, with a finance core that clears all six criteria features plus time tracking",
+    "G2 reviewers call it flexible and adaptable and strong for asset- and service-driven operations",
+    "Quarterly release cycle with AI features since the 2021 launch; 2026 release recorded"
+   ],
+   "lacked": "Auditors found finance depth below dedicated finance ERPs and implementation partner quality repeatedly criticized — consultants reportedly unsure of their own system — with no published pricing (third-party estimates ~$500/user/month and $25,000–500,000+ implementations) and a web-only product."
   },
   {
    "slug": "oracle-fusion-cloud-erp",
-   "whyHere": "Oracle Fusion Cloud ERP holds the second place: its financials core — general ledger, receivables, payables and assets — sits in one system with procurement, projects and risk management, built for large companies and international groups. Oracle's own documentation covers the ledger in the 26B financials library and the GL-balances feed into Oracle EPM Cloud, and the quarterly update cadence ships AI into finance processes: release 26B made four agents generally available for the ledger, expenses, payables and payments, and 26D is scheduled for November 2026. It ranks below Microsoft on self-serve pricing: third-party readings of Oracle's global price list put the full Fusion Cloud ERP suite at $625 per hosted named user per month and the Financials module alone at about $175 per user per month — the PDF blocks automated access, so neither figure is confirmed on Oracle's own pages, and closing prices follow negotiation.",
+   "whyHere": "Oracle Fusion Cloud ERP holds fifth place — demoted by the UX audit despite a full 40/40 purpose fit. The financial core (general ledger, receivables, payables, assets) sits with procurement, projects and risk management in one suite for large and multinational companies, and quarterly updates ship AI agents for the ledger, expenses, payables and payments (release 26B). The audit is the roughest of the top five: a two-year implementation ended with users calling it 'horrible' and reporting forced through FDI, an implementer describes daily frustration, and Oracle refused to sell SCM without its finance software — forced bundling that pushed it below Sage Intacct and IFS Cloud.",
    "strengths": [
-    "One suite spans finance and operations: GL, receivables, payables and assets, plus procurement, projects and risk management — built for large and multinational organizations",
-    "Quarterly updates carry AI into the finance core: release 26B made the Ledger, Expenses, Payables and Payments agents generally available, and 26D is scheduled for November 2026",
-    "Documented integration paths with Oracle EPM Cloud (GL balances) and SCM, per Oracle's financials documentation",
-    "List rates in the Fusion Cloud Global Price List per third-party readings: $625/user/month for the full ERP suite and about $175/user/month for the Financials module — the gated PDF blocks automated verification"
+    "Full-purpose ERP finance core — GL, receivables, payables and assets — plus procurement, projects and risk management for large and multinational organizations",
+    "Quarterly updates carry AI into finance: release 26B made the Ledger, Expenses, Payables and Payments agents generally available",
+    "All six criteria features matched in the catalog record; some reviewers praise the financial modules and cite effective support"
    ],
-   "lacked": "Pricing transparency stops at the gated price list: Oracle's product pages and the price-list PDF block automated access, and the $625 full-suite and $175 Financials figures rest on third-party readings rather than Oracle's own statements. The often-cited \"annual contracts from about $75,000\" is derived arithmetic — a ten-user minimum at the full-suite rate — not an Oracle statement, and closing prices are negotiated with no published benchmarks for midsize deployments. Third-party readings even disagree on the module split: some price Financials alone at $375–475/user/month, against the ~$175 reading above."
+   "lacked": "The audit records forced bundling (an SCM sale refused without finance software), reporting forced through FDI, clunky mobile sign-in and timecards, and pricing gated behind a price-list PDF (~$625/user/month list for the Financials core per the catalog card, unconfirmed by Oracle)."
   },
   {
-   "slug": "workday-financial-management",
-   "whyHere": "Workday Financial Management is the third pick for the finance-and-HR coupling: general ledger, payables, receivables, assets, cash and reporting run on one data model that also carries workforce data, so consolidation is real-time and organizational change flows straight into the books. Workday's official pages confirm the setup — one data model for financial, operational and workforce data, with multicurrency, multilanguage and multibook in the core — and worktags, the labels that tie transactions to projects, grants and cost centers, are documented in Workday's education materials. AI agents for finance and HR were announced in 2025 under the Workday Illuminate name (Workday Newsroom). It ranks third on commercial terms, not capability: Workday publishes no prices, and the third-party estimates of roughly $100 per user per month at list, $30–60 discounted and Adaptive Planning contracts around $100k+ per year have no official Workday source behind them.",
+   "slug": "pigment",
+   "whyHere": "Pigment is the highest-ranked pure planning platform and one of the three confirmed UX leaders of this pool (14/20): auditors describe a modern, flexible planner that users say is winning over unhappy Anaplan customers, who rave about its flexibility and speed of change. The card shows multidimensional modelling, what-if scenarios, consolidation and dashboards for finance, sales and HR teams, positioned as a faster, more modern alternative to Anaplan, with the 2026 release current. It sits below the ERP suites because the card carries planning features rather than a transactional accounting core — no multi-currency, tax estimates or bank reconciliation on the feature list.",
    "strengths": [
-    "One data foundation for financial, operational, workforce and external data, with real-time consolidation — confirmed on the official product pages",
-    "Multicurrency, multilanguage and multibook in the core; worktags attach every transaction to projects, grants and cost centers per Workday's education documentation",
-    "The only catalog record in this top with native mobile apps: iOS and Android clients ship alongside the web",
-    "AI agents for finance and HR announced in 2025 under the Workday Illuminate name (Workday Newsroom)"
+    "Top-tier audited UX (14/20): users rave about flexibility and speed of change, and reviewers say it is winning over unhappy Anaplan customers",
+    "Multidimensional modelling with what-if scenarios, consolidation and dashboards for finance, sales and HR teams; AI assistant and shared access on the card",
+    "Current 2026 release; positioned as a faster, more modern alternative to Anaplan"
    ],
-   "lacked": "No published pricing at all: the product page offers only Request a Demo and Contact Sales, so the ~$100/user/month list estimate, the $30–60 discounted range and the ~$100k+/year Adaptive Planning contracts circulating in third-party reviews remain unverified estimates, not Workday statements. The product page no longer names Illuminate directly, and procurement and expenses sit under the Spend Management umbrella rather than itemized modules. The catalog record targets midsize and large organizations, especially those already using Workday HCM."
+   "lacked": "Pricing is quote-only (contact sales), the card lacks multi-currency, tax estimates and bank reconciliation, and auditors note an Excel re-learning curve plus implementation effort that remains substantial."
+  },
+  {
+   "slug": "datarails",
+   "whyHere": "Datarails is the Excel-native route into this ranking: its FinanceOS runs on top of Excel, consolidating data from 600+ sources into planning, budgeting and reporting with an AI assistant (FP&A Genius), so the finance team keeps its familiar spreadsheets. The card matches five of the six criteria features (all but tax estimates) and adds bank reconciliation, subscription tracking, spend management and mobile apps. Auditors confirmed capable Excel-native reporting and consolidation, but the UX score (11/20) carries heavy complaints: admins and budget users call the UI awful and unintuitive, larger datasets run slow, support suffers rep turnover, and value is questioned at $34,000–$74,000 per year.",
+   "strengths": [
+    "Excel-native FinanceOS with consolidation from 600+ sources, planning, budgeting and reporting plus the FP&A Genius AI assistant",
+    "Five of six criteria features matched, with bank reconciliation, subscription tracking and spend management on the card; web plus iOS and Android apps",
+    "Auditors confirm capable Excel-native reporting and consolidation"
+   ],
+   "lacked": "Users call the UI awful and unintuitive, larger datasets run slow, support suffers rep turnover, and value is questioned at $34,000–$74,000 per year (some cite ~$100,000)."
+  },
+  {
+   "slug": "cch-tagetik",
+   "whyHere": "CCH Tagetik takes eighth as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
+   "strengths": [
+    "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
+    "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
+    "GenAI assistant (Ask AI) built into analytics"
+   ],
+   "lacked": "Report creation is overly difficult (a six-year user would never implement again), implementations and upgrades require costly external consultants, the Excel add-in is glitchy, and no 2026 release is recorded."
+  },
+  {
+   "slug": "onestream",
+   "whyHere": "OneStream is the unified EPM pick for large organizations: financial close, consolidation, planning, reporting and ESG in one space, with the vendor claiming 1,900+ companies and a current 2026 release. FP&A users confirm a powerful unified consolidation and close platform. The audit (11/20) mirrors the enterprise-EPM pattern: long implementations heavily dependent on consultants, a system that is not very intuitive with little learning content online, and high cost below enterprise scale — and the record carries no privacy signals (unknown encryption, closed source).",
+   "strengths": [
+    "Unified EPM: close, consolidation, planning, reporting and ESG in one platform, confirmed powerful by FP&A users",
+    "Five of six criteria features matched (all but tax estimates); current 2026 release",
+    "Vendor claims 1,900+ companies; AI assistant and shared access on the card"
+   ],
+   "lacked": "Implementations run long and consultant-dependent, the platform is not very intuitive with thin learning content, costs stay high below enterprise scale, and pricing is quote-only (~$700 for 10 users/month is a third-party starting point)."
+  },
+  {
+   "slug": "planfakt",
+   "whyHere": "PlanFact is the cleanest UX record in the pool — the only ranked app with zero user complaints in the audit (14/20): Russian users praise the payment calendar for warning of cash gaps in advance, report eliminating cash gaps over two years of use, and call support responsive and the interface intuitive. It automatically builds the three core management reports — cash flow, P&L and balance sheet — maintains a payment calendar and integrates with Russian banks, with published ruble pricing from 2,050 to 11,933 ₽ per month and an App Store rating of 4.38. It ranks mid-table because it covers management accounting and planning for small and mid-sized businesses, not the full accounting-suite bar: the card matches three of six criteria and carries no tax estimates or bank reconciliation.",
+   "strengths": [
+    "Zero complaints in the UX audit (14/20): the payment calendar warns of cash gaps in advance, and users report eliminating them over two years",
+    "Automatically builds cash flow, P&L and balance sheet; bank integrations and offline mode on the card; web plus Android and iOS apps",
+    "Published pricing from 2,050 to 11,933 ₽/month with 3/6/12/24-month terms; App Store rated 4.38"
+   ],
+   "lacked": "The card matches only three of the six criteria features — no tax estimates or bank reconciliation — and the product targets Russian SMBs with ruble-denominated pricing rather than multinational finance teams."
+  },
+  {
+   "slug": "centage",
+   "whyHere": "Centage ranks eleventh with the second-best audited UX (13/20): budgeting and forecasting automation is praised, and support and training get called responsive and strong. The card covers budgeting, rolling forecasts, workforce planning, multi-entity consolidation and board-ready reporting from $699 per month published. Auditors' reservations are practical rather than structural: getting data out to Excel is cumbersome and slow, report customization has limits such as collapsing rows, and initial setup takes time.",
+   "strengths": [
+    "Audited UX 13/20: budgeting and forecasting automation praised, support responsive and training strong",
+    "Published pricing from $699/month depending on the number of organizations, chart-of-accounts depth and users",
+    "Budgeting, rolling forecasts, workforce planning and multi-entity consolidation with board-ready reporting; four of six criteria matched"
+   ],
+   "lacked": "Getting data out to Excel is cumbersome and slow, report customization has limits (for example collapsing rows), setup takes time, and the card has no tax estimates or bank reconciliation."
+  },
+  {
+   "slug": "prophix",
+   "whyHere": "Prophix One is the mid-market 'Autonomous Finance Platform': planning and budgeting, consolidation, account reconciliation, lease accounting and cash management with AI agents in development, and a current 2026 release. Auditors confirm strong automated budgeting, forecasting and reporting and responsive support for existing customers (12/20). It lands below Centage on the tie-broken score because users report slow processing that complicates budget cycles and weak data manipulation for the price, and pricing is quote-only from tens of thousands of dollars a year.",
+   "strengths": [
+    "Strong automated budgeting, forecasting and reporting confirmed by auditors; responsive support for existing customers",
+    "Broad mid-market coverage: planning, consolidation, account reconciliation, lease accounting and cash management; current 2026 release",
+    "AI agents for finance in development on the Autonomous Finance Platform"
+   ],
+   "lacked": "Users report slow processing that complicates budget cycles and weak data manipulation for the price; pricing is quote-only (tens of thousands of USD per year), with no tax estimates or bank reconciliation on the card."
+  },
+  {
+   "slug": "lucanet",
+   "whyHere": "Lucanet is the German CFO Solution Platform — consolidation, planning and budgeting, reporting, ESG and tax reporting for mid-sized and large European companies — and one of the three confirmed UX leaders (14/20): implementations run fast with BARC rating project success excellent, the platform reduces manual work in consolidation, planning and reporting, and Capterra and OMR users call it good value for money. It sits below the 59-point tier only on the sum of factors: the card matches four of six criteria (no cash-flow projection or bank reconciliation), the latest recorded release is 2025, and UI and report flexibility draw the main criticism.",
+   "strengths": [
+    "Top-tier audited UX (14/20): fast implementations with BARC-rated excellent project success and reduced manual consolidation work",
+    "Good value for money per Capterra and OMR users; free demo available",
+    "Consolidation, planning, reporting, ESG and tax in one platform; four of six criteria matched including tax estimates"
+   ],
+   "lacked": "The UI is called less intuitive and report creation has limitations, pricing is unpublished (case studies start around €15,000/year), the latest recorded release is 2025, and the card lacks cash-flow projection and bank reconciliation."
+  },
+  {
+   "slug": "jedox",
+   "whyHere": "Jedox closes the ranking with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). It ranks last of the fourteen on purpose fit: the card matches three of six criteria with no financial statements or tax estimates, and users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "strengths": [
+    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
+    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
+    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+   ],
+   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup, and only three of six criteria features matched."
   }
  ],
  "faq": [
   {
    "q": "What is a good financial management system?",
-   "a": "A good financial management system covers the accounting core first: financial statements, budgeting, multi-currency accounts, cash-flow projection, tax estimates and bank reconciliation — the entry bar this ranking applies. The three suites that clear it in full are ERP-grade cloud platforms built around the general ledger and the record-to-report cycle for midsize and large companies: Dynamics 365 Finance, Oracle Fusion Cloud ERP and Workday Financial Management. None of them is a planning-only FP&A tool or a single-purpose cash-flow tracker, and all three embed AI agents inside their own platforms."
+   "a": "One that covers the accounting core first — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation, the six-feature bar this ranking applies — and holds up in a real-user UX audit, not just in vendor marketing. The ERP-grade suites in this ranking (Workday Financial Management, Dynamics 365 Finance, Sage Intacct, IFS Cloud, Oracle Fusion Cloud ERP) clear the bar in full; planning-first platforms such as Pigment, Lucanet and PlanFact cover budgeting, forecasting and consolidation but not a transactional accounting core. The v3 score weights purpose fit, platforms, price transparency, release liveness and privacy, with a 0–20 UX factor from audited user feedback."
   },
   {
    "q": "What's the best financial reporting software for multi-entity companies?",
-   "a": "This ranking's strongest multi-entity cases are Oracle Fusion Cloud ERP and Workday Financial Management: Oracle's financials module — general ledger, receivables, payables and assets — extends into procurement, projects and risk management in one system built for large companies and international groups, and Workday runs ledger, payables, receivables, assets, cash and reporting on one data model that also carries workforce data, so consolidation is real-time. Dynamics 365 Finance runs the same record-to-report cycle with consolidations and is the easiest of the three to budget, because its prices are published."
+   "a": "Workday Financial Management leads for multi-entity: ledger, payables, receivables, assets, cash and reporting run on one data model that also carries workforce data, so consolidation is real-time. Dynamics 365 Finance runs the same record-to-report cycle with strong intercompany accounting and published prices, and Oracle Fusion Cloud ERP spans finance plus procurement, projects and risk for international groups. Below the ERP tier, Sage Intacct handles multi-entity consolidations for midsize companies, and consolidation specialists OneStream, Lucanet and CCH Tagetik serve close-heavy groups — expect consultant-dependent implementations at the last three."
   },
   {
    "q": "What is the best corporate finance software for small business?",
-   "a": "None of the three suites in this ranking is built for small business: Dynamics 365 Finance, Oracle Fusion Cloud ERP and Workday Financial Management target midsize and large companies rather than small teams, and all three are bought the enterprise way — Dynamics deploys through the partner channel, Oracle and Workday price every deal through sales. A company that needs only simple bookkeeping sits below this ranking's entry bar: financial statements, budgeting, multi-currency accounts, cash-flow projection, tax estimates and bank reconciliation."
+   "a": "None of the ERP suites here is built for small business — Workday, Dynamics 365 Finance, Oracle Fusion, Sage Intacct and IFS Cloud target midsize and large companies and are bought the enterprise way. The accessible picks in this ranking are PlanFact, from 2,050 ₽ per month with a payment calendar that warns of cash gaps in advance, and Centage, from $699 per month for budgeting and rolling forecasts. A company that needs only simple bookkeeping sits below this ranking's six-feature bar."
   },
   {
    "q": "How do you choose the right financial management tool for your business?",
-   "a": "The accounting core comes first, and what a buyer can verify before the first vendor call decides the rest. This ranking's entry bar is financial statements, budgeting, multi-currency accounts, cash-flow projection, tax estimates and bank reconciliation. On verifiability: Dynamics 365 Finance publishes headline prices on its own pages ($210 per user per month for Finance, $300 for Finance Premium, an $8 Team Member seat per Microsoft's licensing documentation), Oracle's list rate of $625 per user per month for the full suite sits in a gated price list, and Workday quotes every deal. Fit decides last: Microsoft's ecosystem extends Dynamics, Oracle spans finance plus procurement, projects and risk, and Workday couples finance with HR on one data model."
+   "a": "Fix the feature bar first (financial statements, budgeting, multi-currency, cash-flow projection, tax estimates, bank reconciliation), then check what you can verify before the first vendor call: only Dynamics 365 Finance publishes per-user prices ($210, $300 for Premium), while Oracle gates its price list and Workday, Sage Intacct and IFS quote every deal. Then read real-user audits: support reputation matters (Sage Intacct's 'nobody calls back' threads demoted it), renewal terms matter (Oracle NetSuite is excluded from this ranking over 25–170% renewal hikes after bait discounts), and consultant dependence adds cost (IFS, CCH Tagetik, OneStream)."
   },
   {
    "q": "Which software is most used in finance?",
-   "a": "At the ERP level of corporate finance, the head three of this ranking are the flagship finance suites of Microsoft, Oracle and Workday: Dynamics 365 Finance, Oracle Fusion Cloud ERP and Workday Financial Management. This ranking does not track install bases, so it orders the three by what a buyer can verify before the first vendor call — published pricing first, a gated list price second, quote-only third — and on that order Dynamics 365 Finance leads."
+   "a": "This ranking does not track install bases. At the ERP level of corporate finance, the flagship suites of Microsoft, Oracle, Workday and SAP dominate the conversation, and planning teams gravitate to Excel-native tools (Datarails, Vena) or modern planners (Pigment). The order on this page reflects the v3 sum of purpose fit, platforms, price transparency, liveness and privacy plus audited UX — not market share."
   }
  ],
- "why": "This top applies the catalog's corporate-finance category with a subscription-pricing filter and requires the accounting-suite core: financial statements, budgeting, multi-currency accounts, cash-flow projection, tax estimates and bank reconciliation. The three picks clear that bar in full, and each is its vendor's flagship finance suite — an ERP-grade system whose core is the general ledger and the record-to-report cycle for midsize and large companies, not planning-only FP&A tools or single-purpose cash-flow trackers. The order weighs what a buyer can verify before the first vendor call: Dynamics 365 Finance first as the only one of the three with headline prices on its own product pages, Oracle Fusion Cloud ERP second with list rates in a gated price list, Workday Financial Management third with quote-only pricing. The next catalog picks in the same category are Sage Intacct (cloud financials for midsize companies, from about $400/month for the basic Financials module per catalog data) and IFS Cloud (a finance core inside a project-driven ERP) — both follow catalog records and were not site-verified for this page. Pricing, feature and availability claims for the top three were re-checked in November 2026 on the vendors' own pages: the Dynamics 365 prices on Microsoft's product page, the quote-only model on Workday's page; Oracle's price-list PDF blocks automated access, so its module-level rates rest on third-party readings of that list, and Workday's price estimates have no official source.",
  "criteriaFeatures": [
   "financialStatements",
   "budgeting",
@@ -78,6 +232,18 @@
  ],
  "pricingModel": "subscription",
  "criteriaCategory": "corporate-finance",
+ "sources": [
+  "https://www.reddit.com/r/FPandA/comments/1rs109h/fpa_software_recommendations",
+  "https://www.reddit.com/r/CFO/",
+  "https://www.getaleph.com/answers/top-fpa-software-2026",
+  "https://learn.g2.com/best-financial-close-software",
+  "https://www.workday.com/en-us/products/financial-management.html",
+  "https://www.microsoft.com/en-us/dynamics-365/products/finance",
+  "https://www.sageintacct.com/",
+  "https://www.ifs.com/",
+  "https://www.oracle.com/erp/",
+  "https://www.pigment.com/"
+ ],
  "relatedTops": [
   {
    "slug": "top-best-cashflow-forecast-apps",
@@ -85,74 +251,5 @@
   }
  ],
  "datePublished": "2026-11-11",
- "lastUpdated": "2026-11-13",
- "sources": [
-  "https://www.microsoft.com/en-us/dynamics-365/products/finance",
-  "https://www.microsoft.com/en-us/dynamics-365/products/finance/pricing",
-  "https://www.microsoft.com/en-us/dynamics-365/blog/no-audience/2024/04/12/new-pricing-for-microsoft-dynamics-365-effective-october-2024",
-  "https://learn.microsoft.com/en-us/dynamics365/project-operations/prod-exp/expense-management",
-  "https://www.oracle.com/erp/",
-  "https://www.oracle.com/a/ocom/docs/corporate/pricing/oracle-fusion-cloud-global-price-list.pdf",
-  "https://docs.oracle.com/en/cloud/saas/financials/26b/faugl/",
-  "https://blogs.oracle.com/fusioninsider/agentic-ai-in-erp-four-agents-you-can-use-today",
-  "https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/fins26d/wn.htm",
-  "https://www.workday.com/en-us/products/financial-management.html",
-  "https://www.workday.com/en-us/products/financial-management/accounting-finance.html",
-  "https://newsroom.workday.com/2025-09-16-Workday-Illuminate-TM-Expands-with-New-AI-Agents-for-HR,-Finance,-and-Industry"
- ],
- "apps": [
-  {
-   "slug": "microsoft-dynamics-365-finance",
-   "whyHere": "Dynamics 365 Finance takes the first place as the only suite in this top with headline prices on the vendor's own product pages: $210 per user per month paid yearly for a full Finance user, Finance Premium at $300 per user per month, and a Team Member seat at $8 per user per month in Microsoft's licensing documentation — the rise from $180 to $210 was announced in Microsoft's April 2024 pricing post and took effect October 1, 2024. The official product page lists the six zones the module covers: financial planning and analysis, accounting and financial close, tax management, quote to cash, cash management and business performance management. It outranks Oracle and Workday on verifiability — a buying team can cost a deployment from published numbers before the first vendor call — and the module integrates with Power Platform, Excel and Copilot Studio inside the Microsoft ecosystem.",
-   "strengths": [
-    "Published US pricing: $210/user/month paid yearly for Finance, Finance Premium at $300/user/month, and a Team Member seat at $8/user/month per Microsoft's licensing documentation — the only pick here priced without a quote",
-    "Finance-office coverage verified on the official product page: financial planning and analysis, accounting and financial close, tax management, quote to cash, cash management, business performance management",
-    "Copilot built in: the product page names an Account Reconciliation Agent and a Finance Agent inside Microsoft 365 Copilot (both in preview), and expense management is documented on Microsoft Learn",
-    "Twelve features in the catalog record, including expense reports and bank reconciliation, plus deep ties to Power Platform, Excel and Copilot Studio"
-   ],
-   "lacked": "Finance Premium costs $300/user/month — nearly half again the $210 base plan — and the $8 Team Member seat is not a full-user license, so the seat mix needs checking against Microsoft's licensing guide before budgeting. The $8 figure comes from Microsoft's licensing documentation and partner write-ups rather than the product page itself, which lists only the $210 and $300 rates. As a full ERP module it deploys through the partner channel, and none of the published prices covers implementation."
-  },
-  {
-   "slug": "oracle-fusion-cloud-erp",
-   "whyHere": "Oracle Fusion Cloud ERP holds the second place: its financials core — general ledger, receivables, payables and assets — sits in one system with procurement, projects and risk management, built for large companies and international groups. Oracle's own documentation covers the ledger in the 26B financials library and the GL-balances feed into Oracle EPM Cloud, and the quarterly update cadence ships AI into finance processes: release 26B made four agents generally available for the ledger, expenses, payables and payments, and 26D is scheduled for November 2026. It ranks below Microsoft on self-serve pricing: third-party readings of Oracle's global price list put the full Fusion Cloud ERP suite at $625 per hosted named user per month and the Financials module alone at about $175 per user per month — the PDF blocks automated access, so neither figure is confirmed on Oracle's own pages, and closing prices follow negotiation.",
-   "strengths": [
-    "One suite spans finance and operations: GL, receivables, payables and assets, plus procurement, projects and risk management — built for large and multinational organizations",
-    "Quarterly updates carry AI into the finance core: release 26B made the Ledger, Expenses, Payables and Payments agents generally available, and 26D is scheduled for November 2026",
-    "Documented integration paths with Oracle EPM Cloud (GL balances) and SCM, per Oracle's financials documentation",
-    "List rates in the Fusion Cloud Global Price List per third-party readings: $625/user/month for the full ERP suite and about $175/user/month for the Financials module — the gated PDF blocks automated verification"
-   ],
-   "lacked": "Pricing transparency stops at the gated price list: Oracle's product pages and the price-list PDF block automated access, and the $625 full-suite and $175 Financials figures rest on third-party readings rather than Oracle's own statements. The often-cited \"annual contracts from about $75,000\" is derived arithmetic — a ten-user minimum at the full-suite rate — not an Oracle statement, and closing prices are negotiated with no published benchmarks for midsize deployments. Third-party readings even disagree on the module split: some price Financials alone at $375–475/user/month, against the ~$175 reading above."
-  },
-  {
-   "slug": "workday-financial-management",
-   "whyHere": "Workday Financial Management is the third pick for the finance-and-HR coupling: general ledger, payables, receivables, assets, cash and reporting run on one data model that also carries workforce data, so consolidation is real-time and organizational change flows straight into the books. Workday's official pages confirm the setup — one data model for financial, operational and workforce data, with multicurrency, multilanguage and multibook in the core — and worktags, the labels that tie transactions to projects, grants and cost centers, are documented in Workday's education materials. AI agents for finance and HR were announced in 2025 under the Workday Illuminate name (Workday Newsroom). It ranks third on commercial terms, not capability: Workday publishes no prices, and the third-party estimates of roughly $100 per user per month at list, $30–60 discounted and Adaptive Planning contracts around $100k+ per year have no official Workday source behind them.",
-   "strengths": [
-    "One data foundation for financial, operational, workforce and external data, with real-time consolidation — confirmed on the official product pages",
-    "Multicurrency, multilanguage and multibook in the core; worktags attach every transaction to projects, grants and cost centers per Workday's education documentation",
-    "The only catalog record in this top with native mobile apps: iOS and Android clients ship alongside the web",
-    "AI agents for finance and HR announced in 2025 under the Workday Illuminate name (Workday Newsroom)"
-   ],
-   "lacked": "No published pricing at all: the product page offers only Request a Demo and Contact Sales, so the ~$100/user/month list estimate, the $30–60 discounted range and the ~$100k+/year Adaptive Planning contracts circulating in third-party reviews remain unverified estimates, not Workday statements. The product page no longer names Illuminate directly, and procurement and expenses sit under the Spend Management umbrella rather than itemized modules. The catalog record targets midsize and large organizations, especially those already using Workday HCM."
-  },
-  {
-   "slug": "sage-intacct",
-   "whyHere": "Sage Intacct holds position four as the midsize specialist of the category: a cloud financial management system built around a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits. Its feature set clears the same accounting-suite bar as the top three — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation are all on the card — and four releases a year bring AP and month-end close automation. It ranks below the podium on verifiability: pricing starts at about $400/month for the basic Financials module per catalog data, with the modular total quoted on request (typically $15,000–$50,000+/year), and these figures follow catalog records rather than a site-verified price page.",
-   "strengths": [
-    "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations for midsize companies and nonprofits",
-    "Clears the full accounting-suite bar: financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation",
-    "Four releases a year, adding AP automation and month-end close automation"
-   ],
-   "lacked": "Pricing is only partly public — about $400/month for the basic Financials module per catalog data, with the modular total on request (typically $15,000–$50,000+/year) — and these figures were not site-verified for this page. The card lists no store ratings, and the product is web-only."
-  },
-  {
-   "slug": "ifs-cloud",
-   "whyHere": "IFS Cloud takes position five as the finance core inside a wider operational platform: IFS's composable cloud system combines ERP with service management, asset management and projects, which makes it the pick for project-driven, manufacturing and service organizations rather than for pure finance teams. The finance core itself carries the same accounting-suite features as the rest of the top — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates, bank reconciliation — plus time tracking. It ranks last on cost transparency: the subscription is quoted on request, with third-party estimates around $500/user/month and implementations from $25,000 to $500,000+, and the platform launched in 2021, so it is the youngest of the five.",
-   "strengths": [
-    "ERP, service management, asset management and projects in one composable cloud platform, with the finance core inside — built for project-driven, manufacturing and service organizations",
-    "The finance core carries the full suite: financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation, plus time tracking",
-    "Quarterly release cycle with AI features since the 2021 launch"
-   ],
-   "lacked": "There is no published price list — the subscription is quoted on request, and the ~$500/user/month figure and $25,000–$500,000+ implementation ranges are third-party estimates, not vendor figures. The product is web-only and carries no store ratings."
-  }
- ]
+ "lastUpdated": "2026-11-27"
 }

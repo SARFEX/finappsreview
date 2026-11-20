@@ -1,0 +1,96 @@
+{
+  "slug": "top-hardware-wallets-staking",
+  "candidates": [
+    {
+      "name": "Ledger (Nano S Plus / Flex)",
+      "domain": "ledger.com",
+      "note": "Самый частый «top pick» для стейкинга: нативный стейкинг ETH, SOL, DOT, ATOM, ADA прямо в Ledger Live; крупнейшая экосистема приложений. Минусы — закрытая прошивка и прошлые утечки данных маркетинга. Встречается во всех подборках (NGRAVE, Medium, Ledger Academy, Forbes).",
+      "slugIfKnown": "ledger-live-2"
+    },
+    {
+      "name": "Trezor (Safe 5 / Model T)",
+      "domain": "trezor.io",
+      "note": "Полностью open-source, любимец security-пуристов; стейкинг ETH/SOL/ADA через Trezor Suite. Присутствует в NGRAVE-сравнении (best open-source value), Medium top-9, reddit-тредах r/ledgerwallet и r/Bitcoin.",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "Tangem",
+      "domain": "tangem.com",
+      "note": "NFC-карты без батареи, 16000+ токенов на 87+ сетях, стейкинг через приложение; 25-летняя гарантия. В подборках Paybis, NGRAVE, Spark.money; часто «best for simplicity».",
+      "slugIfKnown": "tangem-wallet"
+    },
+    {
+      "name": "BitBox02",
+      "domain": "bitbox.swiss",
+      "note": "Швейцарский open-source кошелёк; в reddit-сравнениях хвалят за простоту и надёжность, стейкинг в основном через сторонние интерфейсы. Ведёт собственные сравнительные таблицы с Ledger/Trezor.",
+      "slugIfKnown": "bitbox"
+    },
+    {
+      "name": "Keystone 3 Pro",
+      "domain": "keyst.one",
+      "note": "Airgapped QR-подпись, популярна у multi-sig и privacy-ориентированных пользователей; стейкинг через сторонние фронтенды. В подборках Paybis (long-term SOL holders) и reddit-сравнениях.",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "SafePal S1",
+      "domain": "safepal.com",
+      "note": "Бюджетный (~$70) air-gapped подписывающий с камерой; стейкинг через интеграции в приложении SafePal. Forbes 4.4/5 «best budget hardware»; в Medium top-9 и reddit-списках.",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "NGRAVE ZERO",
+      "domain": "ngrave.io",
+      "note": "Полностью air-gapped с биометрией и EAL7 secure element; стейкинг через Liquid Vault и партнёров. Сам публикует «7 wallets compared», где лидирует; фигурирует в Nuri-прайс-сравнениях.",
+      "slugIfKnown": "ngrave"
+    },
+    {
+      "name": "D'CENT Biometric",
+      "domain": "dcentwallet.com",
+      "note": "Единственный с отпечатком пальца + Bluetooth + Blockaid-защитой; нативный стейкинг в приложении. Продвигает свои гайды «best cold wallet for beginners 2026».",
+      "slugIfKnown": "d-cent-wallet"
+    },
+    {
+      "name": "CoolWallet Pro",
+      "domain": "coolwallet.io",
+      "note": "Кредиткарточный формат, AES-256 Bluetooth; нативный стейкинг ETH, DOT, TRX, SOL, ATOM, ADA, XTZ в приложении (страница CoolWallet Earn, гайды Everstake). Один из самых «стейкинг-дружелюбных» мобильных вариантов.",
+      "slugIfKnown": "coolwallet"
+    },
+    {
+      "name": "GridPlus Lattice1",
+      "domain": "gridplus.com",
+      "note": "Премиум-устройство с сильной архитектурой безопасности (~3.6/5 в обзорах); SOL-стейкинг через сторонние фронтенды типа NUFI. Дорогой, поддержка в основном EVM+BTC+SOL.",
+      "slugIfKnown": "gridplus-lattice1"
+    },
+    {
+      "name": "ELLIPAL Titan",
+      "domain": "ellipal.com",
+      "note": "Полностью air-gapped (без USB/Bluetooth), QR-подписи; регулярно попадает в top-9/top-10 списки hardware-кошельков и reddit-сравнения.",
+      "slugIfKnown": "ellipal"
+    },
+    {
+      "name": "Solflare Shield",
+      "domain": "solflare.com",
+      "note": "Solana-специфичная карточная холодная «tap-to-use» защита; глубоко интегрирована со стейкингом, свопами и NFT внутри Solflare. Reddit r/solana называет «by far the best hardware wallet» для Solana.",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "OneKey Pro",
+      "domain": "onekey.so",
+      "note": "Премиум air-gapped с отпечатком и 4× EAL6+; изначально провалил проверку WalletScrutiny, теперь прошёл open-source верификацию. В подборках «best overall SOL custody» и Medium top-9.",
+      "slugIfKnown": "onekey"
+    }
+  ],
+  "sponsorshipNotes": "Крипто-ниша, партнёрские ссылки почти повсеместно: NGRAVE и D'CENT публикуют собственные «best hardware wallets 2026» подборки, где сами занимают верхние места; Ledger Academy пишет сравнение Ledger vs Trezor в свою пользу; Nuri — магазин с партнёрскими ценами; Spark.money и Paybis — сравнители с вероятными аффилиатными ссылками. Порядок мест в этих источниках игнорировать; относительно надёжны reddit-треды и независимый обзорpatrickalphac на Medium.",
+  "sources": [
+    "https://patrickalphac.medium.com/top-9-cryptocurrency-hardware-wallets-for-2025-security-researcher-review-9fcb16d771e0",
+    "https://www.ngrave.io/en/best-hardware-wallet",
+    "https://store.dcentwallet.com/blogs/post/best-cold-wallet-for-beginners-2026",
+    "https://paybis.com/blog/best-solana-wallets-for-long-term-holders-2026",
+    "https://www.reddit.com/r/Bitcoin/comments/1n8syoa/best_hardware_wallet_in_2025_ledger_vs_trezor_vs",
+    "https://www.reddit.com/r/ledgerwallet/comments/13lp0vx/ledger_vs_bitbox_vs_trezor",
+    "https://www.solflare.com/blog/introducing-solflare-shield-solflares-hardware-wallet",
+    "https://cryptoslate.com/crypto-wallets/solflare-wallet-review",
+    "https://www.forbes.com/advisor/money-management/best-crypto-wallets/",
+    "https://www.coolwallet.io/pages/staking"
+  ]
+}

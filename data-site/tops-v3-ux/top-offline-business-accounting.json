@@ -1,0 +1,297 @@
+{
+ "slug": "top-offline-business-accounting",
+ "apps": [
+  {
+   "slug": "gnucash",
+   "uxScore": 14,
+   "confirmed": [
+    "Double-entry core called near-flawless; users replaced paid QuickBooks and Sage",
+    "Powerful and truly free; users stay for years, runs fully offline on desktop"
+   ],
+   "uxFailures": [
+    "Bank sync does not work for many: statements downloaded manually",
+    "Mobile companion rough: broken import, wrong export signs",
+    "No classes/cost centers, no bulk editing; corrections by hand"
+   ],
+   "redFlags": [],
+   "verdict": "Long-time users praise the free double-entry core; steep interface, weak bank sync and a rough mobile app are the price."
+  },
+  {
+   "slug": "onbalance",
+   "uxScore": 13,
+   "confirmed": [
+    "Simple, fast tracking; on-device storage valued",
+    "Balance forecasting from recurring items; offline export for tax time"
+   ],
+   "uxFailures": [
+    "Forced re-logins undermine offline/on-device claim",
+    "Card lists sharedAccess but users ask for invite option - missing",
+    "Export exists but not CSV as users expect"
+   ],
+   "redFlags": [
+    "3 of 4 Reddit quotes from promo-pattern accounts; independent picture unclear"
+   ],
+   "verdict": "Young solo-business tracker praised for simplicity and privacy, but review trust is weakened by promo accounts and forced logins annoy."
+  },
+  {
+   "slug": "manager",
+   "uxScore": 13,
+   "confirmed": [
+    "Free desktop is genuinely full-featured; bookkeepers run many clients on it",
+    "Cloud $59/mo with unlimited businesses and users seen as fair"
+   ],
+   "uxFailures": [
+    "Updates ship untested and break reports/workflows",
+    "Non-intuitive UI, redundant steps, steep learning curve",
+    "Closed source disqualifies it for some; squeeze fears"
+   ],
+   "redFlags": [
+    "Updates broke submitted reports; developer would not acknowledge or provide diffs"
+   ],
+   "verdict": "Free and feature-rich with real offline desktop use, but untested updates, an unconventional UI and closed source frustrate many."
+  },
+  {
+   "slug": "frappe-books",
+   "uxScore": 14,
+   "confirmed": [
+    "Free offline-first desktop accounting with open data formats",
+    "Intuitive interface on a simple local database; fits small business"
+   ],
+   "uxFailures": [
+    "Documentation weak per users",
+    "No bank sync; no web-hosted edition with per-user fees unlike rivals"
+   ],
+   "redFlags": [],
+   "verdict": "Well-liked free offline-first open-source desktop accounting; main gripe is weak documentation, community still small."
+  },
+  {
+   "slug": "pohoda",
+   "uxScore": 13,
+   "confirmed": [
+    "Comprehensive Czech system: bookkeeping, VAT, inventory, payroll in one",
+    "Suits everyone from VAT non-payers to large firms; regular updates"
+   ],
+   "uxFailures": [
+    "Support unreachable even with VIP contracts",
+    "Contract/licence terms change annually mid-year"
+   ],
+   "redFlags": [
+    "VIP-contract holders report cannot get support; conditions changed mid-year"
+   ],
+   "verdict": "Proven Czech desktop accounting praised for coverage, but slow paid support and annually shifting contract terms irritate loyal users."
+  },
+  {
+   "slug": "microsoft-dynamics-gp",
+   "uxScore": 10,
+   "confirmed": [
+    "Long-serving on-premise ERP; users value stability and tax updates to 2029"
+   ],
+   "uxFailures": [
+    "End of life: no new licences since 2025, support ends 2029",
+    "Microsoft pushes migration to Business Central; partner ecosystem shrinking"
+   ],
+   "redFlags": [
+    "Forced migration wave expected; partners may lack capacity before 2029"
+   ],
+   "verdict": "Solid on-premise ERP but end-of-life makes it a dead end: sales stopped and users face a costly migration race before 2029."
+  },
+  {
+   "slug": "tallyprime",
+   "uxScore": 14,
+   "confirmed": [
+    "Structured, audit-friendly books; huge installed base in India",
+    "Works locally offline; perpetual licence truly perpetual"
+   ],
+   "uxFailures": [
+    "Annual TSS fee needed for updates, remote access and support",
+    "Multi-user Gold and cloud/mobile hosting cost extra"
+   ],
+   "redFlags": [],
+   "verdict": "Battle-tested offline accounting users rely on for audit-ready books; recurring TSS fees and paid extras raise total cost beyond the licence."
+  },
+  {
+   "slug": "landlordy",
+   "uxScore": 15,
+   "confirmed": [
+    "Simple on-device rent and expense tracking; one-time $40 fee praised",
+    "Responsive support; receipt photos and rent receipts work well"
+   ],
+   "uxFailures": [
+    "No online rent collection; some landlords pick Innago instead",
+    "Free tier limited to one property and current-month export"
+   ],
+   "redFlags": [],
+   "verdict": "Small landlords like the flat-fee, offline, on-device simplicity; lacks rent collection and multi-property scale beyond that."
+  },
+  {
+   "slug": "wave",
+   "uxScore": 6,
+   "confirmed": [
+    "Free core bookkeeping is fine for simple needs"
+   ],
+   "uxFailures": [
+    "Cloud-only: no true offline access despite appearing in offline lists",
+    "Payroll and payments called terrible by users",
+    "Receipt scanning blurry; sparse templates and no auto-categorization"
+   ],
+   "redFlags": [
+    "Support unresponsive: promised replies never arrive; chat queue reset claims"
+   ],
+   "verdict": "Free bookkeeping only; cloud-only with no offline mode, poor support and broken payroll make it a poor fit for offline-first users."
+  },
+  {
+   "slug": "odoo",
+   "uxScore": 10,
+   "confirmed": [
+    "Affordable modular all-in-one with good price-to-feature ratio"
+   ],
+   "uxFailures": [
+    "Accounting module weak for some; standard processes need workarounds",
+    "Steep learning curve and complex configuration"
+   ],
+   "redFlags": [
+    "Paid partner implementations can fail: 150 support hours without working setup"
+   ],
+   "verdict": "Mixed: modular and affordable but accounting disappoints, setup is hard and paid implementations often burn money without a working result."
+  },
+  {
+   "slug": "blueseer",
+   "uxScore": 10,
+   "confirmed": [
+    "Free open-source ERP/EDI that works for simple SMB cases"
+   ],
+   "uxFailures": [
+    "Accounting basic; functional but dated interface",
+    "Few in-depth user reviews to judge long-term reliability"
+   ],
+   "redFlags": [],
+   "verdict": "Functional but dated free ERP; users call it acceptable for simple cases, with thin review base and basic accounting."
+  },
+  {
+   "slug": "giddh",
+   "uxScore": 12,
+   "confirmed": [
+    "Affordable with real-time data and multi-user collaboration"
+   ],
+   "uxFailures": [
+    "Reporting limited; users want more reports",
+    "Too many clicks to complete tasks"
+   ],
+   "redFlags": [],
+   "verdict": "Ratings are positive but based on tiny review volume; mild gripes about limited reports and click-heavy workflows."
+  },
+  {
+   "slug": "quickfile",
+   "uxScore": 14,
+   "confirmed": [
+    "Genuinely free under 1,000 ledger entries; cheap upgrade above",
+    "Reddit consensus: best overlooked free MTD option for UK Ltds"
+   ],
+   "uxFailures": [
+    "Bank feeds are a paid add-on; manual imports only on free tier",
+    "Less polished UX and fewer integrations than Xero/QBO"
+   ],
+   "redFlags": [],
+   "verdict": "Loved free UK cloud accounting with MTD filing; paywall on bank feeds and a less polished interface are the main trade-offs."
+  },
+  {
+   "slug": "erp5",
+   "uxScore": 10,
+   "confirmed": [],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "Only vendor materials found; no independent user experience data available to judge."
+  },
+  {
+   "slug": "frontaccounting",
+   "uxScore": 12,
+   "confirmed": [
+    "Powerful, flexible and well-developed for SME once configured"
+   ],
+   "uxFailures": [
+    "Poor, outdated docs frustrate even technical users at setup",
+    "Dated UI; rough out-of-the-box experience"
+   ],
+   "redFlags": [],
+   "verdict": "Capable free self-hosted accounting after a painful setup: weak docs and dated UI demand patience and technical skill."
+  },
+  {
+   "slug": "weberp",
+   "uxScore": 9,
+   "confirmed": [],
+   "uxFailures": [
+    "Login problems reported; one user calls it all promise, little delivery"
+   ],
+   "redFlags": [],
+   "verdict": "Thin evidence: a dated legacy ERP with one frustrated review citing login problems; essentially no active user discussion found."
+  },
+  {
+   "slug": "adempiere",
+   "uxScore": 10,
+   "confirmed": [
+    "Free, flexible open-source ERP+CRM praised in older reviews"
+   ],
+   "uxFailures": [
+    "Slow community support; reviewers point to fork iDempiere instead",
+    "No fresh 2024-2025 reviews; latest release 2023"
+   ],
+   "redFlags": [],
+   "verdict": "Older reviews like it, but a slow community and stale releases push users toward the more active iDempiere fork."
+  },
+  {
+   "slug": "accountedge",
+   "uxScore": 12,
+   "confirmed": [
+    "Reliable desktop accounting; popular QuickBooks Desktop replacement",
+    "Easy dashboard for invoicing, purchases and payments; ~$20/mo seen as fair"
+   ],
+   "uxFailures": [
+    "Performance lag and remote-desktop need for remote access",
+    "Weak search; idiosyncrasies for QuickBooks migrants",
+    "Poor customer service per reviewers"
+   ],
+   "redFlags": [],
+   "verdict": "One of the last true desktop options users still recommend, but lag, weak search and support complaints temper the enthusiasm."
+  },
+  {
+   "slug": "turbocash",
+   "uxScore": 12,
+   "confirmed": [
+    "Recommended free open-source QuickBooks alternative; active subreddit",
+    "Robust basic financial accounting with community support"
+   ],
+   "uxFailures": [
+    "Dated UI and steep learning curve",
+    "$60 fee to unlock some features like password protection"
+   ],
+   "redFlags": [],
+   "verdict": "Solid free desktop accounting for basic needs, held back by a dated interface and paid unlocks inside a free product."
+  },
+  {
+   "slug": "drake-tax",
+   "uxScore": 13,
+   "confirmed": [
+    "Affordable, handles most return types; support rated 4.6/5",
+    "Preparers report no complaints since starting their practice"
+   ],
+   "uxFailures": [
+    "Drake Accounting module clunky and less polished than tax side",
+    "Weak diagnostics; dated entry/view toggling; batch extensions missing"
+   ],
+   "redFlags": [],
+   "verdict": "Preparers praise affordable, reliable tax processing; the bundled accounting module is clunky and diagnostics fall short for complex work."
+  },
+  {
+   "slug": "moneybook",
+   "uxScore": 10,
+   "confirmed": [],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "Multiple apps share this name; no verifiable user reviews for the shop-ledger MoneyBook found."
+  }
+ ],
+ "gaps": [
+  "erp5",
+  "moneybook"
+ ]
+}

@@ -1,0 +1,304 @@
+{
+  "slug": "top-expense-report-scanners",
+  "apps": [
+    {
+      "slug": "sparkreceipt",
+      "uxScore": 13,
+      "confirmed": [
+        "Fast bulk receipt scanning praised by small business users on Trustpilot",
+        "Handled a bookkeeper's overwhelming invoice backlog, called amazing"
+      ],
+      "uxFailures": [
+        "Line-item extraction missing or inaccurate per bookkeepers",
+        "Scanning/categorization quality below what was advertised",
+        "Free plan capped at 20 scans/month; extra scans cost credits",
+        "1 in 50-100 receipts fails to upload; scanning had full outages"
+      ],
+      "redFlags": [],
+      "verdict": "Fast scanning that works for bulk intake, but line-item extraction is weak, the free tier is tiny, and reliability wobbles."
+    },
+    {
+      "slug": "bakuraku",
+      "uxScore": 15,
+      "confirmed": [
+        "Users report rare OCR errors; manual fixes nearly zero (ITreview/BOXIL)",
+        "Batch scanning up to 100 receipts and mobile approvals save time"
+      ],
+      "uxFailures": [
+        "Non-standard receipt formats scan less accurately than typical ones"
+      ],
+      "redFlags": [],
+      "verdict": "Japanese reviewers confirm high AI-OCR accuracy and time savings; only non-standard receipt formats still trip up recognition."
+    },
+    {
+      "slug": "bill-dock",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user feedback found yet; marketing claims of 95%+ extraction accuracy remain unverified by real users."
+    },
+    {
+      "slug": "dext",
+      "uxScore": 13,
+      "confirmed": [
+        "OCR accurate even on crumpled receipts; matches receipts to bank cards",
+        "Customer service rated overwhelmingly positive across ~134 Trustpilot reviews"
+      ],
+      "uxFailures": [
+        "Renewal-time price shocks: 50% first-year discounts disappear",
+        "Priced too high for low-volume freelancers; users feel pay-to-play"
+      ],
+      "redFlags": [],
+      "verdict": "Bookkeepers trust Dext's OCR accuracy and support, but renewal price jumps and steep costs for small volumes anger Reddit users."
+    },
+    {
+      "slug": "minute7",
+      "uxScore": 7,
+      "confirmed": [
+        "QBO sync praised when it works; some call timekeeping streamlined"
+      ],
+      "uxFailures": [
+        "QuickBooks sync breaks for some users; resolution took days",
+        "Buggy mobile app: 'invalid date' errors and calendar crashes",
+        "Time entry cumbersome with multiple or similar entries"
+      ],
+      "redFlags": [
+        "Support slow or frustrating; users stopped paying over unresolved failures"
+      ],
+      "verdict": "Cheap QuickBooks sync that works for some, but widespread app bugs, sync failures and weak support push users away."
+    },
+    {
+      "slug": "veryfi",
+      "uxScore": 12,
+      "confirmed": [
+        "OCR accuracy superb even on hard receipts; extraction almost always correct",
+        "Fast processing praised in Capterra/G2-style reviews"
+      ],
+      "uxFailures": [
+        "App free tier after trial: only 10 documents/month",
+        "API paid floor of $500/month locks out small users despite praised OCR"
+      ],
+      "redFlags": [],
+      "verdict": "Best-in-class OCR that users genuinely praise, but the 10-scan free tier and $500/month API floor make it costly."
+    },
+    {
+      "slug": "wellybox",
+      "uxScore": 12,
+      "confirmed": [
+        "Email scanning finds receipts users missed, easing tax-time prep",
+        "Recommended as Wave companion; snap-and-sync workflow works"
+      ],
+      "uxFailures": [
+        "Duplicate grabbing: 2-3 receipt emails per purchase need manual cleanup",
+        "No mobile app despite receipt-scanner positioning; email capture only",
+        "Catches non-receipt emails that must be filtered by hand"
+      ],
+      "redFlags": [],
+      "verdict": "Email-based receipt collection genuinely saves tax-time pain, but duplicate clutter and the lack of a mobile app frustrate users."
+    },
+    {
+      "slug": "shoeboxed",
+      "uxScore": 13,
+      "confirmed": [
+        "Human-verified Magic Envelope scanning praised for accuracy; IRS-accepted",
+        "Prepaid mail-in envelope eliminates scanning hassle for paper-heavy users"
+      ],
+      "uxFailures": [
+        "Cancellation requires calling the billing team; no self-service option",
+        "Unexpected $104.80 overage fee reported as not customer friendly",
+        "Mail-in turnaround takes days to weeks; photo upload is faster"
+      ],
+      "redFlags": [],
+      "verdict": "Human-reviewed scanning earns real accuracy praise, but phone-only cancellation and surprise overage fees sour the subscription."
+    },
+    {
+      "slug": "autoentry",
+      "uxScore": 12,
+      "confirmed": [
+        "Extraction works fine for routine invoices per bookkeepers",
+        "Support responsive; credits refunded when recognition failed"
+      ],
+      "uxFailures": [
+        "Credit-based pricing a headache to manage and predict",
+        "Seen as expensive vs alternatives like Dext and Hubdoc"
+      ],
+      "redFlags": [],
+      "verdict": "Sage's capture tool gets the job done and support makes amends, but credit accounting puzzles users and costs add up."
+    },
+    {
+      "slug": "sap-concur",
+      "uxScore": 9,
+      "confirmed": [
+        "Step-by-step report submission called easy, even fun, by some users",
+        "All travel and meal spending consolidates in one system for finance"
+      ],
+      "uxFailures": [
+        "Pages take 30-60s to load; flight searches hang for minutes",
+        "Mobile app throws generic errors; phone reconciliation screws up",
+        "Custom reports inaccurate or outdated; not trustworthy for finance",
+        "Sync to NetSuite intermittently fails"
+      ],
+      "redFlags": [
+        "Support unresponsive across years: tickets expire, no callbacks, script-only L1 reps"
+      ],
+      "verdict": "Enterprise standard that consolidates spend, but users across a decade report slowness, broken mobile flow and unresponsive support."
+    },
+    {
+      "slug": "marginedge",
+      "uxScore": 15,
+      "confirmed": [
+        "Human review layer catches OCR errors; fewer mistakes than competitors",
+        "Real-time dish costing and daily P&L valued by restaurant owners",
+        "App Store 4.9 across 754 ratings"
+      ],
+      "uxFailures": [
+        "Initial setup tedious; many invoices rejected in early weeks",
+        "$350/location/month seen as steep for smaller restaurants"
+      ],
+      "redFlags": [],
+      "verdict": "Restaurants confirm human-checked invoice processing and daily cost visibility justify the price, despite tedious onboarding."
+    },
+    {
+      "slug": "hh2",
+      "uxScore": 12,
+      "confirmed": [
+        "Field time entry with cost codes called indispensable by construction users"
+      ],
+      "uxFailures": [
+        "Pricing/refund transparency criticized; one user denied any refund"
+      ],
+      "redFlags": [],
+      "verdict": "Construction crews like mobile time and cost coding, but review volume is thin and refund handling drew a harsh complaint."
+    },
+    {
+      "slug": "candis",
+      "uxScore": 13,
+      "confirmed": [
+        "Solid ratings: 4.2 G2 (6 reviews), 4.0 Trustpilot (58 reviews)",
+        "Invoice capture-to-approval workflow fits finance team expectations"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Aggregate ratings are positive with no prominent complaint themes, though independent detail on daily use remains sparse."
+    },
+    {
+      "slug": "lucca",
+      "uxScore": 13,
+      "confirmed": [
+        "Support responsiveness praised repeatedly on Trustpilot",
+        "Mobile expense submission called user-friendly for employees"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "French users report friendly expense submission and responsive support; no recurring complaints surfaced in available reviews."
+    },
+    {
+      "slug": "neat",
+      "uxScore": 7,
+      "confirmed": [],
+      "uxFailures": [
+        "Mobile auto-capture called 'awful' in App Store reviews",
+        "Receipt folder organization confusing for users",
+        "Backend changes broke sync for legacy Neat hardware users"
+      ],
+      "redFlags": [
+        "Users report being billed after cancelling; company later promised to stop"
+      ],
+      "verdict": "Core receipt capture disappoints and legacy users report broken sync plus billing-after-cancellation; Neat's reputation has degraded badly."
+    },
+    {
+      "slug": "substly",
+      "uxScore": 14,
+      "confirmed": [
+        "Easy setup and intuitive interface confirmed across 37 Capterra reviews",
+        "Renewal and license cost visibility valued by small businesses"
+      ],
+      "uxFailures": [
+        "Not a receipt scanner: no OCR capture, outside this top's core use"
+      ],
+      "redFlags": [],
+      "verdict": "Well-liked SaaS subscription manager (Capterra 5.0), but it has no receipt scanning and fails this top's core purpose."
+    },
+    {
+      "slug": "expensify",
+      "uxScore": 11,
+      "confirmed": [
+        "Automation cut expense paperwork time in more than half for one team",
+        "Simple expense tracking and client-ready reports praised by long-time users"
+      ],
+      "uxFailures": [
+        "AI revamp broke core tasks: adding receipts to reports fails",
+        "Mileage entry broken; duplicate reports created in error",
+        "Workspace cannot be deleted; annual plan forced without consent"
+      ],
+      "redFlags": [
+        "Support unresponsive: concierge unreachable, integration help lacking"
+      ],
+      "verdict": "Long praised for simple automation, but 2025-2026 users report the AI revamp broke core flows and support went silent."
+    },
+    {
+      "slug": "ramp",
+      "uxScore": 12,
+      "confirmed": [
+        "Interface called user friendly, miles beyond Concur by accountants",
+        "Fraud alerts credited with saving companies; disputes easy to handle",
+        "Automatic receipt collection from email works well"
+      ],
+      "uxFailures": [
+        "Daily glitches and errors reported by an accounting team",
+        "No bulk edit in expense workflow; sent invoices cannot be voided",
+        "Support unreachable: no phone, chat never loads, emails ignored"
+      ],
+      "redFlags": [
+        "Support unreachable on fraud and billing issues; data deletion ignored once"
+      ],
+      "verdict": "Sleek free platform with working fraud controls, but daily glitches, rampant card fraud and dead support channels worry users."
+    },
+    {
+      "slug": "smart-receipts",
+      "uxScore": 13,
+      "confirmed": [
+        "Long-loyal user base: 4.8 App Store rating across 13k ratings",
+        "Free tier with no account and on-device data praised"
+      ],
+      "uxFailures": [
+        "OCR captures receipt totals only; line-item extraction weak",
+        "Update called 'a huge step backwards' by iOS users",
+        "Pro paywall creep: 'disappointed at the pay'"
+      ],
+      "redFlags": [],
+      "verdict": "Beloved free offline receipt reporter, but line-item OCR is weak and recent updates with paywalls drew user backlash."
+    },
+    {
+      "slug": "foreceipt",
+      "uxScore": 12,
+      "confirmed": [
+        "Email-in receipts workflow greatly simplifies expense capture",
+        "Excel/PDF export and device sync work as promised"
+      ],
+      "uxFailures": [
+        "OCR accuracy 'needs work' per App Store reviewers"
+      ],
+      "redFlags": [],
+      "verdict": "Email-in workflow and exports satisfy users, though reviewers consistently note OCR needs work on messy receipts."
+    },
+    {
+      "slug": "wave",
+      "uxScore": 10,
+      "confirmed": [
+        "Unlimited free receipt scanning is a real perk of Wave accounting"
+      ],
+      "uxFailures": [
+        "Receipts app showed server errors; OCR stopped auto-filling fields",
+        "Scanning clunky and slow at ~30 seconds per receipt",
+        "Feature support uncertain; users fear receipts being deprecated"
+      ],
+      "redFlags": [],
+      "verdict": "Free unlimited scanning attracts users, but server errors, slow OCR and fears of feature abandonment undercut reliability."
+    }
+  ],
+  "gaps": [
+    "bill-dock"
+  ]
+}

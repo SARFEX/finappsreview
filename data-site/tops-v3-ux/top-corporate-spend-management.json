@@ -1,0 +1,304 @@
+{
+  "slug": "top-corporate-spend-management",
+  "apps": [
+    {
+      "slug": "ramp",
+      "uxScore": 14,
+      "confirmed": [
+        "Users call it user friendly, miles beyond Concur; a 500-person firm calls it best software of their career",
+        "Virtual cards created on demand with custom per-employee limits",
+        "Fraud alerts credited with saving a company; disputes were easy to work through"
+      ],
+      "uxFailures": [
+        "Users report rampant fraudulent charges and daily glitches despite promised fraud protection",
+        "Support unreachable on a fraudulent charge: no phone, chat never loads, emails unanswered",
+        "Account locked when moving banking setup: think twice before moving even $1"
+      ],
+      "redFlags": [
+        "Support unreachable: no phone, dead chat, unanswered emails (reddit + Trustpilot independently)",
+        "High fraud charge levels reported by multiple users across threads"
+      ],
+      "verdict": "Simplicity and virtual cards win praise, but frequent fraud, unreachable support and onboarding locks undermine the free-platform promise."
+    },
+    {
+      "slug": "brex",
+      "uxScore": 13,
+      "confirmed": [
+        "Users call it the most useful, easy-to-navigate banking solution with strong cards and rewards",
+        "Tiered rewards (8x rideshare, 5x travel, 4x restaurants) and multi-account management praised"
+      ],
+      "uxFailures": [
+        "Unfunded small businesses rejected after a full application; condition disclosed only at the end",
+        "Weeks-long onboarding: slowest application review users experienced with a bank",
+        "Rewards conversion devalued 1:1 to 1:0.6 with zero notice; laggy app, slow receipt uploads"
+      ],
+      "redFlags": [
+        "Account closed without notice or explanation; cards stayed open to charges after closure (2 Trustpilot reviewers)"
+      ],
+      "verdict": "Strong cards and rewards for funded startups, but unexplained closures, weeks-long onboarding and reward devaluations hurt trust."
+    },
+    {
+      "slug": "sap-concur",
+      "uxScore": 10,
+      "confirmed": [
+        "Step-by-step report submission praised as easy, even fun; all spend types consolidated in one system",
+        "Card and loyalty-program spending flows in automatically, convenient for accounting teams"
+      ],
+      "uxFailures": [
+        "Pages take 30-60s to load, flight searches hang for 10+ minutes: software stuck in the 90s",
+        "Mobile app unreliable: generic errors on expense entry, reconciliation fails, desktop required",
+        "Custom reports return inaccurate, out-of-date data; NetSuite sync intermittently fails"
+      ],
+      "redFlags": [
+        "Support silent: tickets expire without answers, no callbacks, script-reading L1 reps (2 independent reddit users)"
+      ],
+      "verdict": "Enterprise veteran praised for consolidation and step-by-step reports, but users cite glacial speed, broken mobile app and weak support."
+    },
+    {
+      "slug": "expensify",
+      "uxScore": 12,
+      "confirmed": [
+        "Automation genuinely saves time: one team cut expense paperwork time by more than half",
+        "Client-ready reports and auto-captured receipts from connected cards praised"
+      ],
+      "uxFailures": [
+        "AI revamp broke basics: multiple reports created in error, mileage entry broken, AI fails at adding receipts",
+        "Annual subscription signed up without permission and cannot be cancelled; workspace undeletable",
+        "Concierge support impossible to communicate with, especially during integration"
+      ],
+      "redFlags": [
+        "Support unreachable: concierge uncommunicative per 2 independent users in one thread plus integration complaints"
+      ],
+      "verdict": "Real automation wins aside, the AI redesign broke core flows and users report forced subscriptions and unresponsive support."
+    },
+    {
+      "slug": "onbalance",
+      "uxScore": 14,
+      "confirmed": [
+        "Simple interface without unnecessary features; balance forecasting from recurring bills praised",
+        "On-device storage and offline CSV export valued for tax season"
+      ],
+      "uxFailures": [
+        "Forced re-logins every few days annoy users; no API for automation",
+        "No web interface, no multiuser/family budget; export exists but not in CSV"
+      ],
+      "redFlags": [],
+      "verdict": "Young solo-finance tracker praised for simplicity and privacy; users want web, API and multiuser. Some Reddit promo accounts noted."
+    },
+    {
+      "slug": "bakuraku",
+      "uxScore": 17,
+      "confirmed": [
+        "Japanese reviews (ITreview, BOXIL) praise fast, accurate AI-OCR and big time savings",
+        "Support rated quick and polite; intuitive enough to skip creating manuals",
+        "Mistake and fraud prevention alerts, invoicing-law compliance valued"
+      ],
+      "uxFailures": [
+        "Applicant input quality varies, forcing finance team rework",
+        "Invoice-receiving product lacks expense workflow features (separate product)"
+      ],
+      "redFlags": [],
+      "verdict": "Japanese users praise accurate AI-OCR, responsive support and mistake prevention; minor gripe is uneven applicant input needing rework."
+    },
+    {
+      "slug": "bill-dock",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Micro-SaaS AI receipt scanner with no independent user reviews found; paid trial, unproven track record."
+    },
+    {
+      "slug": "substly",
+      "uxScore": 15,
+      "confirmed": [
+        "G2 users praise intuitive interface, cost visibility and renewal alerts that stop auto-renewals",
+        "Easy onboarding with responsive support during setup; G2 SaaS Management Leader"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Small but consistently positive review base: easy setup, renewal alerts and SaaS cost visibility; G2 Leader badge."
+    },
+    {
+      "slug": "candis",
+      "uxScore": 15,
+      "confirmed": [
+        "Trustpilot 4.0/5 (~58 reviews); automated invoice capture and approval workflows save manual effort",
+        "G2 4.2/5: extraction, pre-accounting and approvals praised for ease of use"
+      ],
+      "uxFailures": [
+        "Company site advertises 4.7/5 on Trustpilot while the live profile shows 4.0/5"
+      ],
+      "redFlags": [],
+      "verdict": "Solid ratings on Trustpilot and G2 for invoice automation, but review volume is small and marketing inflates the score."
+    },
+    {
+      "slug": "lucca",
+      "uxScore": 16,
+      "confirmed": [
+        "Trustpilot 4.4/5: ease of use across leave, time and expense modules, quick onboarding",
+        "Collaborative expense submission and approval workflow praised on Capterra"
+      ],
+      "uxFailures": [
+        "Per-declarant pricing (about 6 EUR excl. VAT monthly) adds up for larger teams"
+      ],
+      "redFlags": [],
+      "verdict": "French users rate Lucca 4.4/5 on Trustpilot for easy expense and HR modules; per-employee pricing is the main gripe."
+    },
+    {
+      "slug": "marginedge",
+      "uxScore": 16,
+      "confirmed": [
+        "Capterra 4.7/5: invoice capture, recipe costing and daily food cost tracking praised",
+        "Customer service repeatedly called great and receptive to feedback"
+      ],
+      "uxFailures": [
+        "Users report many invoices rejected during processing for one reason or another"
+      ],
+      "redFlags": [],
+      "verdict": "Restaurants love the line-by-line invoice digitization and responsive support; some invoices get rejected and need rework."
+    },
+    {
+      "slug": "sparkreceipt",
+      "uxScore": 15,
+      "confirmed": [
+        "Trustpilot reviewers overwhelmingly had a great experience (39 reviews)",
+        "Bookkeepers call the scanner amazing for taming invoice overload"
+      ],
+      "uxFailures": [
+        "Extracted line items sometimes missing or inaccurate per bookkeepers",
+        "Plan limitations push some users to look for alternatives"
+      ],
+      "redFlags": [],
+      "verdict": "Mostly positive: fast AI receipt scanning and tax reports, but line-item extraction can miss or misread data."
+    },
+    {
+      "slug": "dext",
+      "uxScore": 12,
+      "confirmed": [
+        "Core receipt extraction into accounting software well-regarded; saves hours of data entry"
+      ],
+      "uxFailures": [
+        "Aggressive pricing changes: unlimited plans scrapped globally, per-client billing, discounts phased out",
+        "Pay-to-play: too expensive for freelancers with low receipt volumes"
+      ],
+      "redFlags": [
+        "Pricing practices widely called greedy and unethical by bookkeepers across 2+ independent threads"
+      ],
+      "verdict": "Extraction quality wins fans, but repeated pricing overhauls (unlimited plans scrapped, per-client billing) alienated bookkeepers."
+    },
+    {
+      "slug": "hh2",
+      "uxScore": 11,
+      "confirmed": [
+        "Construction firms report payroll errors cut by over 99% and smooth job-costing integration"
+      ],
+      "uxFailures": [
+        "Android app 1.7 stars: does not work, calendar crashes, major breakdowns in the platform",
+        "Users report frequent password resets and the system stopping mid-work",
+        "G2 reviewer says refunds refused and support became unresponsive"
+      ],
+      "redFlags": [],
+      "verdict": "Payroll accuracy wins over construction firms on desktop, but the 1.7-star Android app and support complaints drag it down."
+    },
+    {
+      "slug": "minute7",
+      "uxScore": 10,
+      "confirmed": [
+        "QuickBooks App Store users praise QBO sync that streamlined their timekeeping"
+      ],
+      "uxFailures": [
+        "Android app broken for months: invalid date errors and calendar crashes",
+        "iOS App Store rating near 1.9 stars; sync limits by customer/job frustrate users"
+      ],
+      "redFlags": [],
+      "verdict": "QuickBooks sync works well on desktop, but mobile apps are broken or rated near 2 stars; only for desktop-first teams."
+    },
+    {
+      "slug": "veryfi",
+      "uxScore": 15,
+      "confirmed": [
+        "OCR called fantastic, almost perfect: best receipt capture app found, by far"
+      ],
+      "uxFailures": [
+        "OCR struggles with crumpled receipts and faint or light-colored text",
+        "Full accuracy effectively requires a paid plan, per user reviews"
+      ],
+      "redFlags": [],
+      "verdict": "Users rate the OCR near-perfect for clean receipts; crumpled or faint documents and paid-tier limits are the friction points."
+    },
+    {
+      "slug": "wellybox",
+      "uxScore": 14,
+      "confirmed": [
+        "Users call automatic receipt collection fantastic; AppSumo 4.3/5 from 56 verified buyers"
+      ],
+      "uxFailures": [
+        "Syncing issues flagged in negative AppSumo reviews",
+        "Misses or mis-categorizes some receipts, needing manual review",
+        "Email lookback limited to 4-6 years versus unlimited competitors"
+      ],
+      "redFlags": [],
+      "verdict": "Automatic Gmail/Outlook receipt collection earns real praise; syncing hiccups, occasional misses and a lookback cap annoy some."
+    },
+    {
+      "slug": "shoeboxed",
+      "uxScore": 15,
+      "confirmed": [
+        "Magic Envelope hands-off digitization with human review praised for convenience",
+        "IRS-compliant records valued by users at tax time"
+      ],
+      "uxFailures": [
+        "Returned envelopes hard to open due to strong glue",
+        "Tracking which envelope number was returned causes friction"
+      ],
+      "redFlags": [],
+      "verdict": "Mail-in Magic Envelope digitization is genuinely loved; gripes are physical: envelope glue and return-tracking friction."
+    },
+    {
+      "slug": "autoentry",
+      "uxScore": 10,
+      "confirmed": [
+        "Trustpilot user notes support was quick and credited back failed extractions"
+      ],
+      "uxFailures": [
+        "Invoices get stuck or delayed; monthly processing problems called costly and time-consuming",
+        "Wrong fields extracted: supplier matches but other data needs manual fixes",
+        "Credits consumed on failed extractions; Sage 50 publishing sometimes fails"
+      ],
+      "redFlags": [],
+      "verdict": "Credit-based extraction suffers delays, stuck invoices and wrong fields; support refunds credits but reliability frustrates monthly."
+    },
+    {
+      "slug": "neat",
+      "uxScore": 9,
+      "confirmed": [],
+      "uxFailures": [
+        "OCR unreliable: struggles to recognize receipt data, forcing manual entry",
+        "Backend changes broke syncing for a 16-year legacy user's setup",
+        "Limited beyond receipt scanning; subscription-only at about $200/year"
+      ],
+      "redFlags": [],
+      "verdict": "Legacy users report broken sync after backend changes and OCR that misses receipt data; weak value at $200 per year."
+    },
+    {
+      "slug": "navan",
+      "uxScore": 12,
+      "confirmed": [
+        "Generally seen as reliable with good tracking and spend control when it works"
+      ],
+      "uxFailures": [
+        "Hotel refunds never reach the company: they go back to Priceline-style intermediaries",
+        "Getting help with complicated bookings described as extremely frustrating and time-consuming",
+        "Missing receipts and out-of-policy bookings scattered; hours spent fixing reimbursements"
+      ],
+      "redFlags": [
+        "Refunds routed to third-party intermediaries: companies never get the money (repeated Reddit criticism)"
+      ],
+      "verdict": "Spend control works, but refund routing through intermediaries loses company money and complex-booking support frustrates users."
+    }
+  ],
+  "gaps": [
+    "bill-dock"
+  ]
+}

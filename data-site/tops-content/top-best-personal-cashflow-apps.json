@@ -1,190 +1,237 @@
 {
  "slug": "top-best-personal-cashflow-apps",
  "title": "Best Cash Flow Forecast Apps for Personal Finance in 2026",
- "description": "Best cash flow forecast apps for personal finance in 2026: onbalance, PocketSmith and Monarch Money lead — free offline planning, 60-year forecasts, freelance tools.",
- "intro": "onbalance, PocketSmith and Monarch Money are the best cash flow forecast apps for personal finance in 2026: onbalance is a free offline-first planner with manual entry and end-to-end encryption, PocketSmith projects daily account balances up to 60 years ahead, and Monarch Money adds cash flow projection to the largest review base in this top — 4.89 stars across 116,321 App Store ratings. Behind the top three: ProjectionLab's decade-scale scenarios, Cushion's freelance forecasts, the Apple-first Copilot Money and more.",
+ "description": "Best cash flow forecast apps for personal finance in 2026, re-ranked on a 0–100 methodology with a real-user UX audit: free offline planners and bank-synced suites.",
+ "intro": "A personal cash flow forecast answers the question a budget rarely does: not where the money went, but whether your balance survives the coming weeks — paydays, rent, bills and the gaps between them. The apps in this ranking draw exactly that picture: a dated projection of your future balance, built from income, recurring bills and plans you enter by hand or sync from banks and brokers.\n\nEvery candidate carries the catalog's cashflowProjection feature and is rescored 0–100 on the v3 methodology: purpose fit worth up to 40 points, plus platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the catalog's baseline UX score. Documented failure patterns subtract points, verified red flags cost places, and outside roundups do not influence the order.",
+ "why": "This top takes the consumer side of the catalog's cashflowProjection flag — 143 eligible apps — and re-ranks it on the v3 methodology: the factor sum decides the order, the real-user UX audit replaces the baseline UX score, documented failures subtract points and verified red flags cost places. onbalance keeps the lead as the strongest audited pick — free, offline-first, end-to-end encrypted, with the highest UX score in this top (16/20) — and hledger ties it on the sum with a working, zero-cost plain-text forecast. The mid-table favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails (45–90-day withdrawals, bank connections that break), ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
  "order": [
   "onbalance",
-  "pocketsmith",
-  "monarch-money",
-  "projectionlab",
-  "cushion",
-  "copilot-money",
-  "moneywiz",
-  "toshl",
+  "hledger",
+  "fingrom",
   "foreseenly",
+  "dealcheck",
+  "pocketsmith",
+  "myfin-budget",
+  "zenmoney",
+  "snowball-analytics",
+  "plans-theapp",
+  "copilot-money",
   "calendarbudget",
-  "zenmoney"
+  "monarch-money",
+  "moneywiz"
  ],
  "top3": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance takes first place as the only app here that is free with no in-app purchases and no ads — price 0 on both the App Store and Google Play, with a 2026 release on iOS, iPadOS and Android. It is built for private finance tracking and cash-flow planning: transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Multi-currency support includes crypto, and shared access lets more than one person work with the same records.",
+   "whyHere": "onbalance holds first place on the v3 sum — and on the UX audit, where its 16/20 is the highest score in this top. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
    "strengths": [
-    "Completely free: no in-app purchases and no advertising, listed at price 0 on the App Store and Google Play, with a 2026 release",
-    "Offline-first with manual entry; data is protected with end-to-end encryption and never shared with third parties",
-    "Multi-currency support including crypto, plus shared access, on iOS, iPadOS and Android"
+    "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
+    "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
+    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+    "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
    ],
-   "lacked": "No reporting layer: the catalog lists no reportsAndCharts feature, so summaries and charts are not part of the package. There is no desktop version either — platforms are iOS, iPadOS and Android only — and no store ratings yet on either store."
+   "lacked": "Long-term users report forced re-logins every few days, and there is no web interface or API — iOS, iPadOS and Android only, with no store ratings yet."
   },
   {
-   "slug": "pocketsmith",
-   "whyHere": "PocketSmith holds second place on forecasting depth: it projects daily account balances up to 60 years ahead and lays them on a transactions calendar — the longest stated horizon in this top. Unlike the subscription-only apps here, it ships a real free plan: manual import, two accounts, 12 budgets and a six-month forecast. Paid tiers start at $9.99 a month billed annually, with a 14-day return guarantee. Bank feeds cover Australia, New Zealand, the UK, Canada, the US and global accounts, and a public API plus an MCP server let AI assistants connect to the data.",
+   "slug": "hledger",
+   "whyHere": "hledger ties the leader on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
    "strengths": [
-    "Daily account balances projected up to 60 years ahead on a transactions calendar — the longest stated horizon in this top",
-    "A real free tier (manual import, 2 accounts, 12 budgets, 6-month forecast) and paid plans from $9.99/month billed annually, with a 14-day return guarantee",
-    "Multi-currency budgets, reports and net worth, with bank feeds in six regions, a public API and an MCP server for AI assistants"
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
    ],
-   "lacked": "The free plan's forecast stops at six months — the decades-long views sit behind paid tiers — and bank syncing covers six regions only. The catalog lists no App Store or Google Play ratings for PocketSmith."
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
   },
   {
-   "slug": "monarch-money",
-   "whyHere": "Monarch Money is third on user proof: an App Store rating of 4.89 across 116,321 ratings, the largest review base in this top. It is positioned as the go-to replacement for the discontinued Mint. The service pulls accounts from banks, cards and investment platforms automatically and adds budgeting, goals and a net worth timeline, with cash flow projection on the feature list. It is subscription-only: no free plan, a 7-day trial, and Core at $14.99 a month or $99.99 a year.",
+   "slug": "fingrom",
+   "whyHere": "Fingrom lands third on the strongest non-UX profile in this top: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
    "strengths": [
-    "App Store rating of 4.89 across 116,321 ratings — the largest review base in this top",
-    "Automatic syncing from banks, cards and investment platforms, plus budgets, goals, a net worth timeline and cash flow projection",
-    "Runs on web, iOS, iPadOS and Android; Core costs $14.99/month or $99.99/year after a 7-day trial"
+    "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
+    "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
+    "Data stays local with P2P sync between devices and encryption, on a 2026 release"
    ],
-   "lacked": "There is no free plan — the 7-day trial is all you get before paying — and the Plus tier is annual-only at $199.99. The catalog lists no offline mode, so the app depends on account syncing."
+   "lacked": "No independent user reviews exist yet — only store listings and developer materials — so there is no real-user evidence behind the forecast, and the CC BY-NC-ND license bars commercial reuse and outside modification."
   }
  ],
  "apps": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance takes first place as the only app here that is free with no in-app purchases and no ads — price 0 on both the App Store and Google Play, with a 2026 release on iOS, iPadOS and Android. It is built for private finance tracking and cash-flow planning: transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Multi-currency support includes crypto, and shared access lets more than one person work with the same records.",
+   "whyHere": "onbalance holds first place on the v3 sum — and on the UX audit, where its 16/20 is the highest score in this top. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
    "strengths": [
-    "Completely free: no in-app purchases and no advertising, listed at price 0 on the App Store and Google Play, with a 2026 release",
-    "Offline-first with manual entry; data is protected with end-to-end encryption and never shared with third parties",
-    "Multi-currency support including crypto, plus shared access, on iOS, iPadOS and Android"
+    "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
+    "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
+    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+    "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
    ],
-   "lacked": "No reporting layer: the catalog lists no reportsAndCharts feature, so summaries and charts are not part of the package. There is no desktop version either — platforms are iOS, iPadOS and Android only — and no store ratings yet on either store."
+   "lacked": "Long-term users report forced re-logins every few days, and there is no web interface or API — iOS, iPadOS and Android only, with no store ratings yet."
   },
   {
-   "slug": "pocketsmith",
-   "whyHere": "PocketSmith holds second place on forecasting depth: it projects daily account balances up to 60 years ahead and lays them on a transactions calendar — the longest stated horizon in this top. Unlike the subscription-only apps here, it ships a real free plan: manual import, two accounts, 12 budgets and a six-month forecast. Paid tiers start at $9.99 a month billed annually, with a 14-day return guarantee. Bank feeds cover Australia, New Zealand, the UK, Canada, the US and global accounts, and a public API plus an MCP server let AI assistants connect to the data.",
+   "slug": "hledger",
+   "whyHere": "hledger ties the leader on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
    "strengths": [
-    "Daily account balances projected up to 60 years ahead on a transactions calendar — the longest stated horizon in this top",
-    "A real free tier (manual import, 2 accounts, 12 budgets, 6-month forecast) and paid plans from $9.99/month billed annually, with a 14-day return guarantee",
-    "Multi-currency budgets, reports and net worth, with bank feeds in six regions, a public API and an MCP server for AI assistants"
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
    ],
-   "lacked": "The free plan's forecast stops at six months — the decades-long views sit behind paid tiers — and bank syncing covers six regions only. The catalog lists no App Store or Google Play ratings for PocketSmith."
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
   },
   {
-   "slug": "monarch-money",
-   "whyHere": "Monarch Money is third on user proof: an App Store rating of 4.89 across 116,321 ratings, the largest review base in this top. It is positioned as the go-to replacement for the discontinued Mint. The service pulls accounts from banks, cards and investment platforms automatically and adds budgeting, goals and a net worth timeline, with cash flow projection on the feature list. It is subscription-only: no free plan, a 7-day trial, and Core at $14.99 a month or $99.99 a year.",
+   "slug": "fingrom",
+   "whyHere": "Fingrom lands third on the strongest non-UX profile in this top: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
    "strengths": [
-    "App Store rating of 4.89 across 116,321 ratings — the largest review base in this top",
-    "Automatic syncing from banks, cards and investment platforms, plus budgets, goals, a net worth timeline and cash flow projection",
-    "Runs on web, iOS, iPadOS and Android; Core costs $14.99/month or $99.99/year after a 7-day trial"
+    "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
+    "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
+    "Data stays local with P2P sync between devices and encryption, on a 2026 release"
    ],
-   "lacked": "There is no free plan — the 7-day trial is all you get before paying — and the Plus tier is annual-only at $199.99. The catalog lists no offline mode, so the app depends on account syncing."
-  },
-  {
-   "slug": "projectionlab",
-   "whyHere": "ProjectionLab is the scenario planner: it simulates a financial future decades ahead, modeling life events, historical strategies and Monte Carlo simulations, and outputs balances, cash flow and taxes. No bank linking is required — data is entered manually, which the product presents as a privacy principle. The Basic plan is free, Premium costs $129 a year, and Pro at $549 a year targets consultants with ten client places and additional clients at $2 a month.",
-   "strengths": [
-    "Decades-long simulation of balances, cash flow and taxes with life events, historical strategies and Monte Carlo scenarios",
-    "Works on manual input with no bank linking; the Basic plan is free and Premium is $129/year",
-    "A Pro tier for consultants: $549/year with 10 client places, additional clients $2/month"
-   ],
-   "lacked": "Its privacy policy allows sharing information with online advertising partners, with an opt-out — a contrast with the privacy-first manual-entry pitch. It is web-only: no mobile apps and no bank sync."
-  },
-  {
-   "slug": "cushion",
-   "whyHere": "Cushion is the freelancer's entry: a web app that forecasts potential income from projects and retainers and tracks invoices and each client's payment habits, with financial goals, budget and work schedule combined in a single timeline. It does not connect to banks — all data is entered manually. Pro costs $18 a month ($15 billed annually), with Supporter at $24/$20 and a Subsidized tier at $12/$10, and a 14-day free trial precedes payment.",
-   "strengths": [
-    "Income forecasting built for freelancers: potential earnings from projects and retainers, plus invoice and client payment-habit tracking",
-    "Financial goals, budget and work schedule combined in a single timeline",
-    "Tiered pricing from $12 to $24 a month (cheaper billed annually) with a 14-day free trial"
-   ],
-   "lacked": "Web-only — the catalog lists no mobile apps — and with no bank connections everything is typed in by hand, so the forecast depends on up-to-date manual entry."
-  },
-  {
-   "slug": "copilot-money",
-   "whyHere": "Copilot Money is the Apple-first pick: budgets, transactions, investments and net worth with automatic syncing from more than 16,000 banks and financial institutions, on iPhone, iPad, Mac and the web. A built-in AI assistant cleans up transactions, watches trends and suggests budget changes, but only acts with the user's approval. Its App Store rating is 4.8 across 31,000 ratings — the second-largest review base here. It is sold as a single subscription: $9 a month or $109 a year under the site's current offer.",
-   "strengths": [
-    "App Store rating of 4.8 across 31,000 ratings — the second-largest review base in this top",
-    "An AI assistant that tidies transactions and suggests budget changes, acting only with user approval",
-    "Automatic sync from 16,000+ banks and financial institutions across iPhone, iPad, Mac and the web"
-   ],
-   "lacked": "No Android app — iPhone, iPad, Mac and web only. The single subscription has no tiers, and its price moves: the site lists $9/month or $109/year as a limited offer while the App Store card shows $18/month, so verify before subscribing."
-  },
-  {
-   "slug": "moneywiz",
-   "whyHere": "MoneyWiz is the Apple-ecosystem suite: accounts, budgets, recurring payments, investments and reports on iPhone, iPad, Mac and Apple Watch, with sync through the built-in SYNCbits platform and iCloud. Cash flow projection, multi-currency, an AI assistant and shared access are on the feature list, and the Premium plan adds bank connections. Pricing is published: Standard $29.99 a year, Premium $59.99 a year or $5.99 a month. The App Store rating is 4.6 across 2,200 ratings.",
-   "strengths": [
-    "Accounts, budgets, recurring payments, investments and reports across iPhone, iPad, Mac and Apple Watch, synced via SYNCbits and iCloud",
-    "Published pricing — Standard $29.99/year, Premium $59.99/year or $5.99/month — and an App Store rating of 4.6 across 2,200 ratings",
-    "Multi-currency, cash flow projection, an AI assistant and shared access on the feature list; Premium adds bank connections"
-   ],
-   "lacked": "Apple-only: no Android or web version. Bank connections are reserved for the Premium plan, and outside demo mode there is no free tier."
-  },
-  {
-   "slug": "toshl",
-   "whyHere": "Toshl is the playful option: expense and income tracking, budgets and visual cash flow graphs (\"River flow\") on Android, iOS and the web, with multi-currency support. Core features are free — Pro costs $4.99 a month or $39.99 a year — and bank connections sit on the paid Medici tier. Its tagline sets the tone: \"Know your finances. Have fun!\".",
-   "strengths": [
-    "Core tracking, budgets and cash flow graphs are free; Pro is $4.99/month or $39.99/year",
-    "Multi-currency support, with bank connections on the paid Medici tier",
-    "Runs on Android, iOS and the web"
-   ],
-   "lacked": "Prices for the Medici tier (the one with bank connections) are listed as to be confirmed, and the catalog shows no store ratings for Toshl."
+   "lacked": "No independent user reviews exist yet — only store listings and developer materials — so there is no real-user evidence behind the forecast, and the CC BY-NC-ND license bars commercial reuse and outside modification."
   },
   {
    "slug": "foreseenly",
-   "whyHere": "Foreseenly is a dedicated cash flow forecaster for Apple devices — iPhone, iPad, Mac and Apple Watch — that shows your future balance day by day based on income, bills and plans. It needs no bank connections and carries no ads, and the full functionality is free: the in-app purchases ($4.99 a month to $49.99 a year) are voluntary developer support that unlock nothing. The App Store rating is 4.7 across 171 ratings.",
+   "whyHere": "Foreseenly is a dedicated cash flow forecaster for Apple devices — iPhone, iPad, Mac and Apple Watch — showing your future balance day by day from income, bills and plans. Full functionality is free: the listed in-app purchases ($4.99 a month to $49.99 a year) are voluntary developer support that unlock nothing, with no ads and no bank connections. The App Store rating is 4.7 across 171 ratings, with a 2026 release; the audit found too few ratings for a meaningful user-evidence overview, so its UX score stays at the catalog baseline.",
    "strengths": [
-    "Full functionality for free — the in-app purchases are voluntary developer support and unlock nothing",
-    "Day-by-day future balance built from income, bills and plans, with no bank connections and no ads",
-    "App Store rating of 4.7 across 171 ratings"
+    "Everything works without paying: the in-app purchases ($4.99/month to $49.99/year) are voluntary developer support that unlock no features",
+    "Day-by-day future balance built from income, bills and plans, with no bank connections required and no ads",
+    "App Store rating of 4.7 across 171 ratings; runs on iPhone, iPad, Mac and Apple Watch, with a 2026 release"
    ],
-   "lacked": "Apple-only: no Android or web version. With no bank connections, everything is entered by hand — the app suits hands-on planners rather than auto-sync users."
+   "lacked": "Apple-only — no Android or web version — and everything is entered by hand, so the forecast depends on manual upkeep."
   },
   {
-   "slug": "calendarbudget",
-   "whyHere": "CalendarBudget puts the budget on a calendar: income and expenses are placed on days, the app shows your future balance day by day, and payment reminders sit in the same calendar. It runs in the browser and in iOS and Android apps, and has been around since 2008, when founder Eric Poulin built it. A 30-day trial precedes $11.99 a month or $89.99 a year. The App Store rating is 4.0 across 43 ratings.",
+   "slug": "dealcheck",
+   "whyHere": "DealCheck is the investment-side entry: it projects cash flow for rental deals, BRRRR, flips and wholesale alongside ROI and rental-yield analysis, claiming more than 350,000 investor users and holding a 4.8 App Store rating across about 1,700 ratings. It runs on web, iOS and Android with a 2026 release, works without bank connections, and the free Starter tier covers up to 15 properties. The audit credits its popularity and fair price, but penalizes the forecast plumbing: comps sometimes include properties that never sold, and the default 10% expense assumption skews cash flow estimates.",
    "strengths": [
-    "A day-by-day future balance laid out on a calendar, with payment reminders built in",
-    "Cross-platform: browser plus iOS and Android apps",
-    "Established product, founded in 2008, with a 30-day free trial"
+    "Most popular US property analysis tool, with fair pricing praised by a large user base",
+    "Cash flow, ROI and rental-yield projections for rentals, BRRRR, flips and wholesale deals on web, iOS and Android",
+    "Free Starter tier (up to 15 properties); no bank connections required"
    ],
-   "lacked": "The rating base is small: 4.0 from 43 ratings. The price list varies between the site and the App Store ($5.99–$11.99 a month on the store side), and the subscription starts after the 30-day trial."
+   "lacked": "Comps sometimes include properties that never actually sold and the default 10% expense assumption misleads cash flow estimates — verify both before trusting the numbers; it is a deal analyzer, not a household balance forecaster."
+  },
+  {
+   "slug": "pocketsmith",
+   "whyHere": "PocketSmith is the longest-horizon forecaster here: daily account balances projected up to 60 years ahead on a transactions calendar. Users in the audit call the forecasting vital and rely on it daily for years, and automatic bank import across Australia, New Zealand, the UK, Canada, the US and global accounts is the reason they pay. It ships a real free tier — manual import, two accounts, 12 budgets and a six-month forecast — with paid tiers from $9.99/month billed annually, plus a public API and an MCP server for AI assistants.",
+   "strengths": [
+    "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
+    "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
+    "Real free tier (manual import, 2 accounts, 12 budgets, 6-month forecast) and paid tiers from $9.99/month billed annually, plus a public API and an MCP server"
+   ],
+   "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
+  },
+  {
+   "slug": "myfin-budget",
+   "whyHere": "MyFin Budget is the self-hosted option: a free, open-source (GPL-3.0) web platform for budgeting, income and expense tracking and forecasting your financial future, with an Android client. It runs either in a cloud demo mode or on your own infrastructure, with auto-categorization, goals, investments, multi-currency and offline mode on the feature list. No independent user reviews exist yet, so its UX score is the catalog baseline.",
+   "strengths": [
+    "Free and open source (GPL-3.0), self-hosted or cloud demo, with no subscription",
+    "Forecasting plus budgets, auto-categorization, goals, investments and multi-currency in one platform",
+    "Web platform with an Android client and offline mode"
+   ],
+   "lacked": "No independent user reviews found — only the project site and creator blogs — and there is no iOS app."
   },
   {
    "slug": "zenmoney",
-   "whyHere": "Zenmoney closes the top as the automation-heavy option: automatic sync across 3,300+ banks worldwide, bank SMS parsing and quick manual entry. It shows the full asset picture — accounts, loans, deposits, investments, cryptocurrency — and builds budgets and forecasts spending by category. The core is free; the Full Zen subscription runs about 250 ₽ a month or 1,500 ₽ a year, with a one-time \"forever\" purchase as an alternative.",
+   "whyHere": "Zenmoney is the automation-heavy pick: automatic sync across 3,300+ banks worldwide, bank SMS parsing and quick manual entry, with budgets and category spending forecasts on top of the full asset picture — accounts, loans, deposits, investments and cryptocurrency. The audit's confirmed side is strong: many users call it the only app with trouble-free bank sync, support is praised, and it holds 4.5 on the App Store and 4.2 on Google Play across tens of thousands of ratings.",
    "strengths": [
-    "Automatic sync with 3,300+ banks worldwide plus bank SMS parsing",
-    "Full asset picture: accounts, loans, deposits, investments and cryptocurrency",
-    "Free core with a regional subscription (~250 ₽/month) or a one-time lifetime purchase"
+    "Bank sync across 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry",
+    "Users call it the only app with trouble-free bank sync; support is praised",
+    "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
    ],
-   "lacked": "Pricing is quoted in rubles and varies by platform and region, and the catalog lists no store ratings. Its forecast is spending by category, not a dated balance projection."
+   "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, and pricing is quoted in rubles and varies by platform and region."
+  },
+  {
+   "slug": "snowball-analytics",
+   "whyHere": "Snowball Analytics forecasts investment income: broker account connections, dividend projections, real returns (TWR/MWR) and rebalancing tools on web, iOS and Android, with 4.8 ratings on both stores across about 7,100 ratings. Paid users confirm the multi-portfolio dividend projections are cleaner than spreadsheets. The audit's failure line hits the same sync the forecast runs on: brokerage connections are called buggy and unreliable, with a data-security warning thread.",
+   "strengths": [
+    "Dividend income forecasting and real returns (TWR/MWR) across multiple portfolios; paid users call it cleaner than spreadsheets",
+    "4.8 rating on both the App Store and Google Play, across about 7,100 ratings",
+    "Broker account connections and rebalancing tools on web, iOS and Android"
+   ],
+   "lacked": "Brokerage connections and syncing are called buggy and unreliable, with a data-security warning thread — verify connections before trusting the forecast; it is an investment tracker, not a household cash flow planner."
+  },
+  {
+   "slug": "plans-theapp",
+   "whyHere": "Plans.TheApp is the scenario planner for iOS: cash flow and net worth projections up to 30 years ahead, with up to 50 comparable what-if scenarios, loan and investment simulators, shared plans and PDF/CSV reports. Basic functions are free and Premium costs $4.99/month. Evidence is thin — the audit found no notable independent reviews and a single 5-star App Store rating — so its UX score stays at the catalog baseline.",
+   "strengths": [
+    "Cash flow and net worth projections up to 30 years ahead, with up to 50 what-if scenario comparisons",
+    "Loan and investment simulators, shared plans and PDF/CSV reports",
+    "Basic functions free; Premium $4.99/month; 5-star App Store rating"
+   ],
+   "lacked": "No notable independent reviews and a single App Store rating to date; iOS and iPadOS only, with all inputs entered by hand."
+  },
+  {
+   "slug": "copilot-money",
+   "whyHere": "Copilot Money is the design-first Apple pick: budgets, transactions, investments and net worth synced from more than 16,000 banks and financial institutions, on iPhone, iPad, Mac and the web, with a built-in AI assistant that acts only with user approval. The audit is glowing on UX — users call the UI best-in-class and stay for 3+ years without a single problem — which earns 15/20 and offsets the paid-only model ($9/month or $109/year on the current site offer).",
+   "strengths": [
+    "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
+    "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
+    "4.8 App Store rating across 31,000 ratings"
+   ],
+   "lacked": "Category rules cannot be edited or deleted without contacting support and there is no transaction import, so old history cannot seed budgets and forecasts; there is no Android app."
+  },
+  {
+   "slug": "calendarbudget",
+   "whyHere": "CalendarBudget does one job well: income and expenses sit on calendar days and the app shows your future balance day by day, so you see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year.",
+   "strengths": [
+    "Day-by-day future balance on a calendar: shows how today's purchase changes next month's balance",
+    "Confirmed easy to adopt: extremely functional, no steep learning curve",
+    "Cross-platform (browser, iOS, Android), established since 2008, with a 30-day free trial"
+   ],
+   "lacked": "The calendar shows one month at a time — users wanted the current week plus 3–4 weeks ahead — and the rating base is small (4.0 from 43 ratings) with subscription-only pricing."
+  },
+  {
+   "slug": "monarch-money",
+   "whyHere": "Monarch Money is the scale pick: an App Store rating of 4.89 across 116,321 ratings — no other app here comes close on review volume — with automatic bank, card and investment sync, budgets, goals, a net worth timeline and cash flow projection. Migrants from Mint call it everything Mint should have been and keep paying, and one user found unused charges and recovered over $500 in three months. But the audit holds it down: bank connections break constantly — nightly 2FA texts, endless reconnections, a Fidelity link dead for over a year — and unstable sync undermines exactly the data a forecast runs on.",
+   "strengths": [
+    "App Store rating of 4.89 across 116,321 ratings — no other app here comes close on review volume",
+    "Best Mint replacement in users' words; one user found unused charges and recovered over $500 in 3 months",
+    "Bank, card and investment sync plus budgets, goals, a net worth timeline and cash flow projection on web, iOS, iPadOS and Android"
+   ],
+   "lacked": "Bank connections break constantly — a Fidelity link has been dead for over a year, with nightly 2FA texts and endless reconnections — debt payoff is poorly integrated with the budget, and leaving is hard: exporting your data is, in one Trustpilot reviewer's words, a horrendous task."
+  },
+  {
+   "slug": "moneywiz",
+   "whyHere": "MoneyWiz bundles accounts, budgets, recurring payments, investments and reports across iPhone, iPad, Mac and Apple Watch, with sync through the built-in SYNCbits platform — praised as amazing in early trials — plus cash flow projection, multi-currency and an AI assistant on the feature list. Pricing is published: Standard $29.99/year, Premium $59.99/year or $5.99/month, with bank connections reserved for Premium. The App Store rating is 4.6 across 2,200 ratings.",
+   "strengths": [
+    "Rich all-in-one feature set on iPhone, iPad, Mac and Apple Watch with a long history; SYNCbits device sync praised in early trials",
+    "Cash flow projection, budgets, investments, multi-currency and an AI assistant in one app",
+    "Pricing is public — Standard $29.99/year, Premium $59.99/year or $5.99/month in the US — with a 4.6 App Store rating across 2,200 ratings"
+   ],
+   "lacked": "Recent bank synchronization issues broke long-term setups and Canadian banks are unsupported; the Standard price rose from $19.99 to $29.99 a year, and bank connections sit behind the Premium tier."
   }
  ],
  "faq": [
   {
    "q": "What is the best free cash flow forecast app for personal finance?",
-   "a": "onbalance is the best free pick in 2026: it costs nothing — no in-app purchases and no ads, listed at price 0 on both the App Store and Google Play — and it plans cash flow offline with manual entry, handles multiple currencies including crypto, and protects data with end-to-end encryption. Foreseenly is the other fully free pick: full functionality at no charge (its in-app purchases unlock nothing), a 4.7 App Store rating across 171 ratings, on iPhone, iPad, Mac and Apple Watch."
+   "a": "onbalance leads this top and is completely free — no ads, no in-app purchases — with an offline balance forecast from recurring bills and income that earned the highest UX score in the audit (16/20). hledger is free too: an open-source plain-text forecaster whose --forecast option projects transactions as far ahead as you define them (six months by default). Fingrom adds a free, ad-less forecast across Windows, macOS, Linux, web, Android and iOS."
   },
   {
-   "q": "Which personal finance app projects cash flow the furthest ahead?",
-   "a": "PocketSmith projects daily account balances up to 60 years ahead — the longest stated horizon in this top — and lays them on a transactions calendar. The free plan caps the forecast at six months with two accounts and 12 budgets; the decades-long views come with paid tiers from $9.99 a month billed annually. ProjectionLab also models balances, cash flow and taxes decades ahead, replacing bank feeds with life events, historical strategies and Monte Carlo simulations."
+   "q": "Which app projects personal cash flow the furthest ahead?",
+   "a": "PocketSmith projects daily account balances up to 60 years ahead on a transactions calendar — the longest stated horizon here; the free plan caps the forecast at six months, and the decades-long views come with paid tiers from $9.99/month billed annually. Plans.TheApp models cash flow and net worth up to 30 years ahead with up to 50 what-if scenarios, and hledger's --forecast runs periodic rules over any period you set (six months by default)."
   },
   {
    "q": "Can I forecast cash flow without connecting my bank account?",
-   "a": "Yes — four picks in this top run on manual entry alone: onbalance works offline with hand-entered transactions, Cushion forecasts freelancer income from projects and retainers you type in, ProjectionLab treats manual input as a privacy principle, and Foreseenly builds a day-by-day balance from income, bills and plans. PocketSmith's free plan runs on manual import, and Toshl's free core tracks spending without a bank link."
+   "a": "Yes. onbalance and Foreseenly run entirely on manual entry — Foreseenly needs no bank connections and is free with full functionality on Apple devices — and hledger, Fingrom and MyFin Budget keep your data in local or self-hosted files. DealCheck needs no bank links either, and PocketSmith's free tier works on manual import."
   },
   {
-   "q": "What is the best cash flow app for freelancers?",
-   "a": "Cushion is built for freelance income: it forecasts what projects and retainers will bring in, tracks invoices and each client's payment habits, and combines goals, budget and work schedule on one timeline. Pro costs $18 a month ($15 billed annually) after a 14-day free trial. It is web-only with no bank connections, so everything is entered by hand. onbalance targets solopreneurs and covers similar manual-entry planning for free on iOS, iPadOS and Android."
+   "q": "Which bank-synced app is the most reliable for forecasting?",
+   "a": "Zenmoney has the strongest sync record in the audit — many users call it the only app with trouble-free bank sync, across 3,300+ banks — though some banks break and stay broken. PocketSmith's multi-country feeds are the reason users pay, while Monarch Money and Copilot Money offer the biggest suites with 16,000+ institutions; the audit documents broken connections and nightly 2FA for Monarch, so keep an eye on the data your forecast depends on."
   },
   {
    "q": "How safe is my financial data in these apps?",
-   "a": "Onbalance encrypts records on the device itself, sends nothing to anyone and runs fully offline, so your ledger never has to leave the phone. ProjectionLab asks for no bank linking, but its privacy policy allows sharing information with online advertising partners, with an opt-out. Monarch Money, Copilot Money and Zenmoney sync through bank connections — 3,300+ banks for Zenmoney, 16,000+ institutions for Copilot — trading some of that privacy for automation."
+   "a": "onbalance encrypts records on the device with end-to-end encryption and works offline, so the ledger never has to leave your phone; hledger and Fingrom keep data in local or self-hosted files you control. Bank-synced picks — Monarch Money, Copilot Money, Zenmoney, Snowball Analytics — trade some of that privacy for automation, and the audit flags a data-security warning thread around Snowball's broker connections."
   }
  ],
- "why": "This top takes the consumer side of the catalog's cashflowProjection flag — 143 apps carry it — with no pricing or category filter: household budgets, solopreneur and freelance income planning. onbalance heads it as the only pick that is free with no in-app purchases and no ads; dedicated forecasters and large budgeting suites follow. Facts come from the catalog's digest cards; the top-3 pricing and platform claims were additionally verified against the vendors' own pages during fact-check (see sources).",
  "criteriaFeatures": [
   "cashflowProjection"
+ ],
+ "sources": [
+  "https://www.reddit.com/r/actualbudgeting/comments/1t48xwf/what_do_you_use_for_future_cashflow_forecasting",
+  "https://www.reddit.com/r/personalfinance/comments/wy9x0v/are_there_any_budgeting_apps_that_use_income_and",
+  "https://www.pcmag.com/picks/best-personal-finance-apps",
+  "https://onbalance.app",
+  "https://github.com/lyskouski/app-finance",
+  "https://hledger.org",
+  "https://hledger.org/hledger.html",
+  "https://www.pocketsmith.com"
  ],
  "relatedTops": [
   {
@@ -196,11 +243,6 @@
    "note": "the wider budgeting picture around the forecast"
   }
  ],
- "sources": [
-  "https://www.pocketsmith.com",
-  "https://my.pocketsmith.com/plans",
-  "https://www.monarch.com/pricing",
-  "https://apps.apple.com/us/app/onbalance-cash-flow-tracker/id6748141364",
-  "https://onbalance.app"
- ]
+ "datePublished": "2026-11-27",
+ "lastUpdated": "2026-11-27"
 }

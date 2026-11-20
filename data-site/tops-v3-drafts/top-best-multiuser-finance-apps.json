@@ -1,0 +1,211 @@
+{
+  "slug": "top-best-multiuser-finance-apps",
+  "title": "Best Budgeting Apps for Couples 2026: Actual Budget",
+  "description": "The best budgeting apps for couples in 2026 are Actual Budget, Monee and Tricount: free shared budgets and bill splitting that held up under a real-user UX audit.",
+  "intro": "Running money as a couple or a family is a different job from tracking your own spending: two people earn, spend and save against the same accounts, and a plan only holds if both partners see the same numbers at the same time. A shared-finance app replaces the argue-and-reconcile cycle with one live household budget — or, for pairs who keep their accounts separate, a clean ledger of who paid for what and who owes whom.\n\nThis ranking screens the catalog for one thing first: real shared access, meaning more than one person working with the same budget, envelopes or expense groups — a joint household budget, a partner invited onto one subscription, or a shared count of common expenses. Because the audience is two people, price fairness weighs heavily: a second seat or a second license should not double the bill, so free and one-time-purchase tools compete on equal terms with subscriptions. Platform coverage, an alive release cadence and privacy handling complete the formal criteria.\n\nThe order is the v3 factor sum on a 0–100 scale: purpose fit for couples and families worth up to 40 points, then platforms, honest pricing, liveness and privacy from the catalog breakdown, plus a 0–20 score from a UX audit built on real user reviews that replaces the base estimate. Documented failures and red flags — frozen funds, paid sync that loses transactions, sharing claims that reviews contradict — push entries down or out of the ranking, and every claim in the write-ups below comes from the auditors or the vendors, never from us.",
+  "why": "This top exists for one catalog flag: sharedAccess — apps that more than one person can use as a household, couple or team — carried by 239 live apps across budgeting, expense splitting and family tracking. The v3 rerank adds a 0–20 UX score from a real-user audit on top of the pool breakdown, so products whose sharing is confirmed by couples — one synced budget file, a partner invite that works, six seats on one subscription — rank above apps whose sharing is only claimed. Documented failures and red flags move entries down or out, and the one pick that formally matches the criterion while users dispute the claim stays in, honestly ranked last.",
+  "order": [
+    "actual-budget",
+    "monee",
+    "tricount",
+    "settle-up",
+    "splid",
+    "homebudget",
+    "ynab",
+    "monarch-money",
+    "suishouji",
+    "onbalance"
+  ],
+  "top3": [
+    {
+      "slug": "actual-budget",
+      "whyHere": "Actual Budget takes first place as the only completely free, open-source system in the ranking, and the one whose sharing model couples confirm themselves: the audit's strongest evidence is partners running one synced budget file as a daily driver, with ex-YNAB users calling it the free local-first heir to envelope budgeting. The budget database lives on your own device and syncs end-to-end encrypted through your own server or managed hosting at about $1.50/month, which earns it the top privacy score in the pool (5/5). It leads the v3 factor sum at 94/100: maximum price and privacy factors, 2026 release activity, and the audit's highest UX score (15/20).",
+      "strengths": [
+        "Completely free and open source (MIT, ~30,000 GitHub stars): no subscriptions or ads — the only cost is your own sync server or about $1.50/month managed hosting",
+        "Couples share one envelope budget that syncs end-to-end encrypted between their devices — confirmed by the UX audit as a working daily-driver setup",
+        "Local-first and private: the database lives on the user's device, not on someone else's server — the strongest privacy score (5/5) in this ranking",
+        "Easy Docker deployment and a smooth YNAB import per the audit; runs in any browser plus native Windows, macOS and Linux builds"
+      ],
+      "lacked": "There are no native mobile apps (phones get the web interface), bank-sync setup through SimpleFin or GoCardless trips users up, and there are no per-user permissions — both partners see everything in the one shared budget file."
+    },
+    {
+      "slug": "monee",
+      "whyHere": "Monee holds second place as the no-catch option: a shared household budget with chat-style quick entry — type an amount, pick a category, done — where every feature, including shared access for family or roommates, device sync and recurring transactions, is free with no ads, no subscription, no sign-up and no tracking. The UX audit confirms the core promise: real-time shared budgets for couples work, and the quick-entry flow is loved enough to make it a top iOS budget app in the DACH region at 4.91 App Store stars. It scores 88/100 on the v3 sum, held back only by a small rating base (about 2,500 ratings) and manual-only entry.",
+      "strengths": [
+        "Free with every feature included: no ads, subscriptions, sign-up or tracking — the developer monetizes through optional tips ($1.29–$14.49)",
+        "Real-time shared household budget for couples confirmed by the UX audit, with chat-style quick entry users love",
+        "4.91 on the App Store and 4.6 on Google Play, across iPhone, iPad, Mac and Android"
+      ],
+      "lacked": "There is no bank sync — everything is entered by hand — the rating base is small (about 2,500 ratings), and shared-budget sync on older iOS 16 devices broke until an OS update fixed it."
+    },
+    {
+      "slug": "tricount",
+      "whyHere": "Tricount takes third place as the splitter for couples who keep separate accounts: shared expenses with automatic minimization of who-owes-whom transfers, free with no ads, and participants do not even need to install the app. The audit confirms scale and reliability — 17M+ users and EUR 16.4B split in 2024, with the minimal-settlement logic praised and users converting from Splitwise — for a UX score of 14/20. It stays third rather than higher because the audit documents creeping monetization under owner bunq: an account is now required beyond 2 groups despite the 'no limits' claim, and the bank's terms reserve the right to change them at any time.",
+      "strengths": [
+        "Free splitting with no ads and no daily limits at scale: 17M+ users and EUR 16.4B split in 2024 per the audit",
+        "Participants don't need to install the app — a couple can share one count by link, with multi-currency and offline support",
+        "Minimal-transfer settlement logic praised by users, including converts from Splitwise; 4.8 on the App Store and 4.9 on Google Play across ~280,000 ratings"
+      ],
+      "lacked": "Ownership by bunq is showing: an account is now required beyond 2 groups despite the 'no limits' claim, cross-promotion is creeping in, and the bank reserves the right to change terms at any time."
+    }
+  ],
+  "apps": [
+    {
+      "slug": "actual-budget",
+      "whyHere": "First place: the factor sum is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption) and the audit's highest UX score (15/20). The sharing model is exactly what this top is about: partners run one envelope budget file that syncs between their devices, and the audit confirms it as a daily-driver setup for ex-YNAB users, with easy Docker deployment and a smooth YNAB import. Bank sync exists (card: yes, via SimpleFin/GoCardless) but its setup is the audit's one documented friction point.",
+      "strengths": [
+        "Completely free, open-source envelope budgeting (MIT, ~30,000 GitHub stars): costs are limited to your own sync server or ~$1.50/month managed hosting",
+        "Couples confirmed sharing one synced budget file; local-first database with end-to-end encryption — the strongest privacy factor in the top",
+        "Audit-confirmed reliability: easy Docker deployment, smooth YNAB budget import, daily driver for ex-YNAB users (uxScore 15/20)",
+        "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
+      ],
+      "lacked": "No native mobile apps (phones get the web interface), bank-sync setup via SimpleFin/GoCardless trips users up, and there are no per-user permissions — partners share one budget file with full mutual visibility, so self-hosting or managed hosting is part of the deal."
+    },
+    {
+      "slug": "monee",
+      "whyHere": "Second place: the price factor is maxed (every feature free, no ads, no subscription, no sign-up, no tracking — financed by optional tips of $1.29–$14.49) and the audit confirms the couple use case works: real-time shared budgets, with chat-style quick entry praised and a top-iOS-app verdict in the DACH region at 4.91 stars. It beats the subscription picks on honesty of pricing and trails Actual Budget only on privacy credentials and the small rating base (~2,500 ratings). Sync between partners' devices is included, with one documented blemish: older iOS 16 devices needed an OS update to restore shared-budget sync.",
+      "strengths": [
+        "Free with every feature included: no advertising, subscriptions, sign-up or tracking; the developer monetizes through optional tips ($1.29–$14.49)",
+        "Shared budget access for family or roommates with sync between devices, recurring transactions, multi-currency and CSV import/export — audit-confirmed for couples",
+        "4.91 on the App Store and 4.6 on Google Play across iPhone, iPad, Mac and Android"
+      ],
+      "lacked": "Everything is entered by hand — there is no bank sync — the rating base is small (about 2,500 ratings), and shared-budget sync on older iOS 16 devices broke until an OS update fixed it."
+    },
+    {
+      "slug": "tricount",
+      "whyHere": "Third place and the first splitter: shared group expenses with automatic minimization of mutual transfers, free with no ads and no daily limits, and participants can join without installing anything — a fit for couples who keep separate accounts and just need to settle common costs. The audit confirms scale (17M+ users, EUR 16.4B split in 2024) and quality (minimal-settlement logic praised, Splitwise converts), for a UX score of 14/20 and ~280,000 store ratings at 4.8/4.9. The bunq ownership keeps it out of the top two on trust: account walls beyond 2 groups despite the 'no limits' claim and reserved rights to change terms are documented red flags.",
+      "strengths": [
+        "Free, no-ads splitting at scale: 17M+ users and EUR 16.4B split in 2024 per the audit",
+        "Participants don't need to install the app; multi-currency, offline mode and reports on board",
+        "Minimal-transfer settlement logic praised by users, including converts from Splitwise; 4.8 on the App Store and 4.9 on Google Play across ~280,000 ratings"
+      ],
+      "lacked": "An account is now required beyond 2 groups despite the 'no limits' claim, bunq cross-promotion is growing, and the bank-owned app reserves the right to change terms at any time; it settles spending after the fact rather than planning a joint budget."
+    },
+    {
+      "slug": "settle-up",
+      "whyHere": "Fourth place: a who-owes-whom shared expense tracker for couples, roommates and events, where expenses sync between group members and the app suggests who should pay next. The audit found no documented failures — recurring payments are handled properly, offline mode and unlimited transactions are praised, and it is a frequent Splitwise-escape recommendation in Reddit threads — for a UX score of 13/20 and 4.8 ratings across ~50,800 store reviews. It sits below the top three on the price factor (freemium: the free tier is ad-gated and Premium is a subscription) and on platform coverage (Android, iOS and web only).",
+      "strengths": [
+        "Recurring shared expenses done properly, with offline mode and unlimited transactions praised by users",
+        "A frequent Splitwise-escape recommendation in Reddit threads; 4.8 ratings across ~50,800 store reviews",
+        "Multi-currency support plus a web version and a public API"
+      ],
+      "lacked": "The free tier is ad-gated with restrictions and Premium is a subscription; there is no bank sync, and app-specific complaint data is thin, so the long-term verdict rests on a smaller evidence base."
+    },
+    {
+      "slug": "splid",
+      "whyHere": "Fifth place and the offline-first splitter: groups work with no account and no internet, and an offline group syncs to partners later — the audit praises exactly that flow for trips and shared living, with live shared entry working well. The free version covers the core with a limited number of active groups, and Splid Plus removes the caps for a one-time $3.99 rather than a subscription, which keeps the price factor respectable. It ranks behind Settle Up on platform coverage (iOS and Android only) and minor friction: a mandatory payer field annoys users and the free tier's group caps are the unlock's whole reason.",
+      "strengths": [
+        "Fully offline groups with no account required — an offline group syncs to partners later; praised by the audit for trips and shared living",
+        "Fair pricing: Splid Plus is a one-time $3.99 that removes the free tier's group caps, not a subscription",
+        "4.9 on the App Store, with multi-currency support and live shared entry confirmed working"
+      ],
+      "lacked": "A mandatory payer field annoys users, the free tier caps active groups, and there is no web or desktop version — iOS and Android only."
+    },
+    {
+      "slug": "homebudget",
+      "whyHere": "Sixth place and the one-time-purchase household tracker: expenses, income, bills and category budgets with Family Sync exchanging data between partners' devices automatically, sold as 'HomeBudget with Sync' at $4.99 per platform with a free Lite version. The audit confirms the workflow — 'best budget app' per long-term users, instant cross-device sync between partners when it works — but also its weakest point: sync issues are the most common complaint despite the branding, which costs it places in a ranking where sharing is the criterion. It still outscores the subscription picks on price (a one-time $4.99, no subscription) and platforms (five, including Windows and Mac).",
+      "strengths": [
+        "One-time $4.99 per platform with no subscription (a free Lite version exists), covering expenses, income, bill reminders and category budgets",
+        "Family Sync exchanges data between partners' devices automatically — instant partner-to-partner sync confirmed when it works",
+        "Runs on iOS, iPadOS, Android, macOS and Windows"
+      ],
+      "lacked": "Sync issues are the most common complaint despite the 'with Sync' branding, each platform is sold separately so a couple on different platforms pays twice, and the rating base is small (~1,256 ratings)."
+    },
+    {
+      "slug": "ynab",
+      "whyHere": "Seventh place and the multi-seat subscription pick: YNAB Together shares one subscription with up to six people, each with their own login, so a couple pays once — the audit confirms it works and couples don't pay twice. The method is the product: four-rule zero-based budgeting taught in the vendor's own guides, with real outcomes documented ($70k of debt paid off in three years, users loyal since 2014, support called fabulous) for a UX score of 14/20. It ranks below the free and one-time picks on price — $14.99/month or $109/year with no free plan — plus the audit's red flag of repeated price hikes ($50 in 2016 to $109 in 2025) and a learning curve that churns even tech-savvy newcomers.",
+      "strengths": [
+        "YNAB Together: one subscription covers up to 6 people, each with their own login — audit-confirmed; couples don't pay twice",
+        "The taught four-rule zero-based method with real results: users report $70k of debt paid off in 3 years and loyalty since 2014",
+        "34-day trial that needs no credit card; 4.8 on the App Store and 4.6 on Google Play across ~25,400 ratings"
+      ],
+      "lacked": "There is no free plan beyond the 34-day trial, the price has climbed repeatedly ($50 in 2016 to $109 in 2025), the learning curve repels newcomers, bank sync has limits (Amex users told to avoid YNAB, variable income unsupported), and there is no net worth or investment tracking."
+    },
+    {
+      "slug": "monarch-money",
+      "whyHere": "Eighth place and the full-household pick: budgets, goals, a net worth timeline, investment and crypto tracking, with unlimited partner or household members added at no extra cost — the audit confirms partner access works and couples praise it, and its 4.89 App Store verdict across more than 116,000 ratings is the largest rating base in this ranking. It ranks eighth because the audit documents fragile bank connections (constant reconnects, nightly 2FA texts, one connection dead for over a year), red flags on cost ($100–200/year is the top recurring complaint) and export lock-in — moving data out is described as a horrendous task — and couple-specific tooling such as split-transaction management is thin.",
+      "strengths": [
+        "Unlimited partner/household members at no extra cost — audit-confirmed and praised by couples",
+        "The broadest tracking set here: budgets, goals, net worth timeline, investment and crypto tracking, bills and subscription monitoring",
+        "4.89 on the App Store across 116,000+ ratings — the largest verdict base in this ranking"
+      ],
+      "lacked": "There is no free plan ($14.99/month or $99.99/year after a 7-day trial, Plus only at $199.99/year), bank connections break regularly enough to exhaust users, leaving is hard because export is a horrendous task, and split-transaction management between partners is thin."
+    },
+    {
+      "slug": "suishouji",
+      "whyHere": "Ninth place and the collaborative family-ledger platform: hundreds of book (账本) templates, budgeting, spending analysis and multi-person collaborative bookkeeping that the audit confirms is central to its appeal, backed by a 4.9 App Store verdict across 670,000 ratings. It ranks ninth because the audit's red flags are about money handling: opaque monetization with free features moved into paid membership without notice (2019–2025), ledger export paywalled after an update, ads pushed into the app, and a 2020 collective complaint over a linked wealth product that failed to pay out. It stays in the ranking on confirmed collaborative ledgers and a massive satisfied base; it is a Chinese-market platform priced in yuan.",
+      "strengths": [
+        "Collaborative multi-person family bookkeeping — ledgers shared and maintained by several people, confirmed as central to its appeal",
+        "Hundreds of ledger templates plus budgeting, goals, auto-categorization and spending reports",
+        "4.9 on the App Store across ~670,000 ratings, with 10M+ users claimed"
+      ],
+      "lacked": "Monetization is opaque: free features moved into paid membership without notice, export became members-only, ads were pushed into the app, paid templates billed without warning, and a 2020 collective complaint concerns a linked wealth product that failed to pay out."
+    },
+    {
+      "slug": "onbalance",
+      "whyHere": "Tenth place and the ranking's cautionary pick: a free offline cash-flow planner with end-to-end encryption, no bank connections and no external integrations by design, balance forecasting from recurring bills, and a simple interface praised in RU/KZ App Store reviews. It stays in the ranking because it formally matches this top's catalog criterion — its card lists shared access — but the audit scores it 7/20 and does not confirm the claim: reviews contain a user asking for the ability to invite a partner to a family budget, no partner-invite flow is confirmed in the wild, and three of four Reddit praise quotes show astroturf-like patterns. Treat it as a solo offline tracker with a sharing claim to verify yourself, not a proven couples app.",
+      "strengths": [
+        "Free with no in-app purchases and no advertising, per the App Store and Google Play listings",
+        "Offline-first with end-to-end encryption and no bank connections or external data sharing by design",
+        "Balance forecasting from recurring bills, valued by users for planning ahead"
+      ],
+      "lacked": "The catalog card lists shared access, but user reviews do not confirm it — a reviewer asks for partner invites for a family budget and no multiuser flow is documented; there is no bank sync, no web interface, no CSV export and no store ratings yet, and independent praise is scarce (astroturf-like patterns in Reddit quotes)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do both partners need their own subscription?",
+      "a": "No. YNAB's YNAB Together covers up to six people on one subscription with separate logins, Monarch Money adds unlimited partner or household members at no extra cost, and the free picks need no subscription at all: Actual Budget, Monee and Tricount cost nothing, while HomeBudget is a one-time $4.99 per platform — the one case where a couple on different platforms pays twice."
+    },
+    {
+      "q": "What is the best free budgeting app for couples?",
+      "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free, open-source, end-to-end encrypted, synced through your own or a hosted server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
+    },
+    {
+      "q": "Shared budget or expense-splitting app — which does a couple need?",
+      "a": "A shared budget (Actual Budget, Monee, YNAB) plans money before it is spent: envelopes, categories and goals both partners work from. A splitter (Tricount, Settle Up, Splid) settles money after it is spent: it records who paid and minimizes who-owes-whom transfers. Many couples run one of each — a joint budget for household spending and a splitter for irregular shared costs."
+    },
+    {
+      "q": "Is it safe to share a budgeting app with your partner?",
+      "a": "The privacy-first options avoid bank connections entirely: Actual Budget keeps the budget file on your own devices and encrypts sync end-to-end, and onbalance works offline with end-to-end encryption. The subscription picks YNAB and Monarch Money connect to banks through aggregation services — convenient, but the audit documents broken connections and repeated reconnects at Monarch, so weigh how much automation you want against how much data flows through a third party."
+    },
+    {
+      "q": "What if an app claims shared access but reviews say otherwise?",
+      "a": "Check the 'lacked' notes. onbalance is this ranking's cautionary example: its catalog card lists shared access, but user reviews ask for partner invites to exist, so it is ranked last with the gap spelled out rather than presented as a confirmed feature. The same audit excluded apps outright — Wallet by BudgetBakers (paid bank sync users call unusable) and Beem and PiggyVest (frozen funds and held withdrawals) do not appear here at all."
+    }
+  ],
+  "criteriaFeatures": [
+    "sharedAccess"
+  ],
+  "pricingModel": null,
+  "criteriaCategory": null,
+  "sources": [
+    "https://www.wsj.com/buyside/personal-finance/financial-tips/best-budgeting-apps",
+    "https://www.cnbc.com/select/best-budgeting-apps",
+    "https://www.reddit.com/r/PersonalFinanceCanada/comments/1hvqefv/couples_budgeting_apps_overwhelmed_with_decision",
+    "https://www.reddit.com/r/ynab/comments/1mem33g/opinions_on_monarch_vs_ynab",
+    "https://www.reddit.com/r/MonarchMoney/comments/1ep0e4o/monarch_vs_ynab_anyone_who_has_used_both",
+    "https://actualbudget.org",
+    "https://monee-app.com",
+    "https://tricount.com",
+    "https://www.ynab.com",
+    "https://support.ynab.com/en_us/ynab-together-B1nS78Cki",
+    "https://www.monarch.com"
+  ],
+  "datePublished": "2026-11-11",
+  "lastUpdated": "2026-11-27",
+  "relatedTops": [
+    {
+      "slug": "top-best-budgeting-apps",
+      "note": "household budgeting picks that pair well with shared finance apps"
+    },
+    {
+      "slug": "top-best-bill-reminder-apps",
+      "note": "shared households also need reminders before bills hit"
+    },
+    {
+      "slug": "top-free-budgeting-with-goals",
+      "note": "free goal-based budgeting for couples starting out"
+    }
+  ]
+}

@@ -190,11 +190,25 @@ const sourceItems = topSources.map((u) => {
     if ((sourcesByHost.get(label) ?? 0) > 1 && parsed.pathname.replace(/\/$/, '')) {
       label += parsed.pathname.replace(/\/$/, '');
     }
-    return { href: u, label };
+    return { href: u, label, external: isExternalHttp(u) };
   } catch {
-    return { href: u, label: u };
+    return { href: u, label: u, external: false };
   }
 });
+
+// Внешние http(s)-ссылки (блок Sources, сайты вендоров) — rel="nofollow noopener",
+// как обещано на /about/ и как сделано в карточках приложений и сравнениях.
+// Внутренние ссылки (/app/, /compare/, /top/) не трогаем.
+function isExternalHttp(href: string): boolean {
+  try {
+    const siteHost = Astro.site ? new URL(Astro.site).hostname : null;
+    const parsed = new URL(href, Astro.site ?? undefined);
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return false;
+    return siteHost === null ? true : parsed.hostname !== siteHost;
+  } catch {
+    return false;
+  }
+}
 ---
 <BaseLayout
   title={`${top.title} | ${SITE.name}`}
@@ -463,9 +477,9 @@ const sourceItems = topSources.map((u) => {
           documentation pages.
         </p>
         <ul class="sources-list">
-          {sourceItems.map(({ href, label }) => (
+          {sourceItems.map(({ href, label, external }) => (
             <li>
-              <a href={href} rel="noopener">{label}</a>
+              <a href={href} rel={external ? 'nofollow noopener' : null} target={external ? '_blank' : null}>{label}</a>
             </li>
           ))}
         </ul>

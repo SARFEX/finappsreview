@@ -1,71 +1,186 @@
 {
  "slug": "top-net-worth-investment-trackers",
- "title": "Best Net Worth Tracker Apps 2026: Kubera",
- "description": "The best net worth tracker app is Kubera: one balance sheet for brokerage, private, crypto and real-estate assets, with Monarch Money and free Empower close behind.",
- "intro": "Kubera is the best net worth tracker app in 2026: one balance sheet for brokerage tickers, private and LP positions with IRR, crypto across exchanges, wallets, DeFi and NFTs, plus real estate and vehicles, at a flat $250 a year. Monarch Money follows with the largest rating base in this top — 4.89 stars across 116,321 App Store ratings — at $99.99/year, and Empower Personal Dashboard runs portfolio analysis and a retirement planner free. Copilot Money, Quicken Simplifi and more follow below; for the crypto side in depth, see the [crypto portfolio tracking](/articles/crypto-portfolio-tracking/) guide.",
+ "title": "Best Net Worth Tracker Apps 2026: PocketSmith, Copilot Money",
+ "description": "Best net worth tracker apps of 2026, ranked by the v3 method and a real-user UX audit: PocketSmith, Copilot Money and Monarch Money lead the factor-sum ranking.",
+ "intro": "A net worth tracker exists to answer one question: is my total wealth actually growing. It merges the two sides of a personal balance sheet — bank and brokerage accounts, retirement funds, crypto, property, vehicles and private positions on the asset side; mortgages and loans on the liability side — into a single total that updates as money and markets move, in the currencies and countries you actually hold them in. That is a different job from budgeting: a budget watches this month's spending, a net worth tracker watches the whole sheet over years.\n\nThis ranking starts from the catalog filter for that job — the netWorth and investmentTracking feature tags on subscription-priced products — and widens it with candidates from organic Reddit mega-threads (r/Fire, r/personalfinance, r/RichPeoplePF) and independent comparisons. What matters in practice: whether both sides of the sheet are covered, whether unusual assets — real estate, crypto, private equity — can be recorded, how many currencies and countries the sync handles, and what the product costs as wealth grows.\n\nThe order follows the v3 method: purpose fit (up to 40 points), platform coverage, price, liveness and privacy come from the catalog pool, and a fifth of the score — 0–20 — comes from a real-user UX audit whose score replaces the catalog estimate. Documented failures subtract from an entry's place and are spelled out in its 'lacked' notes; red flags demote it further. Products with systemic failures were removed from the order entirely — robo-advisors and neobanks that only track the money invested with themselves fail the purpose test of consolidating a whole balance sheet, and one robo whose portfolios systematically trailed its own benchmarks in 2022–2023 was cut outright — which is why the closing entries here carry their warnings in plain sight instead of padding the roster. Reddit mega-threads and independent comparison sites fed the candidate search; no point in any score comes from them.",
+ "why": "This top applies the catalog's net-worth filter — the netWorth and investmentTracking tags on subscription products — to a pool of shortlist entries plus research candidates (PocketSmith, Tiller, ProjectionLab) and ranks the eleven entries above by the v3 factor sum, with the 0–20 UX score from the real-user audit replacing the catalog estimate. Robo-advisors, neobanks and pocket-money apps were cut on purpose fit because they track only the money invested with themselves rather than a whole assets-plus-liabilities balance sheet, and StashAway was excluded outright after users documented its ERAA portfolios systematically trailing benchmarks through 2022–2023. Empower Personal Dashboard carries a raw factor sum high enough for mid-table but is demoted to the tail on red flags — unsolicited advisor sales calls and a dashboard that disclaims its own numbers may not be accurate — while red-flag-free entries with the best audit results, PocketSmith and Copilot Money, take the lead.",
  "order": [
-  "kubera",
-  "monarch-money",
-  "empower-personal-dashboard",
-  "onbalance",
+  "pocketsmith",
   "copilot-money",
-  "quicken-simplifi",
+  "monarch-money",
   "moneywiz",
+  "quicken-simplifi",
+  "origin",
+  "kubera",
+  "tiller-3",
+  "projectionlab",
   "capitally",
-  "origin"
+  "empower-personal-dashboard"
  ],
  "top3": [
   {
-   "slug": "kubera",
-   "whyHere": "Kubera takes first place on asset breadth: bank and brokerage connections sit next to private and LP positions valued with IRR, crypto across exchanges, wallets, DeFi protocols, NFTs and staking, and physical assets such as real estate and vehicles, all displayed in any currency side by side. Pricing is flat rather than proportional to wealth — $250 a year for Essentials or $2,500 for Black, which adds trusts and entities — and the 14-day trial covers every feature. The trade-off is the delivery format: Kubera is a web application, and the vendor publishes guides for adding it to an iPhone or Android home screen instead of shipping native apps.",
+   "slug": "pocketsmith",
+   "whyHere": "PocketSmith tops the factor sum (82/100) on a combination nobody else in the pool matches: automatic bank sync across several countries — confirmed by multi-year users — with net worth statements, multi-currency balances and long-range forecasting under one subscription. The audit scores it 13/20 with no red flags: users say they rely on its reports and forecasting for years, and a genuinely usable free tier (manual import, 2 accounts, 12 budgets, 6-month projection) lets you test the workflow before paying $9.99/month billed annually. The audit's complaints are friction, not concept: fiddly bank connections, a mobile app severely stripped down next to the web version, and mortgage payment and interest handling that confuses users.",
    "strengths": [
-    "Private and LP positions with IRR, brokerage tickers, real estate and vehicles in one balance sheet — asset classes the budgeting apps in this top do not model",
-    "Crypto coverage spans exchanges, wallets, DeFi, NFTs and staking, with multi-currency display plus manual tracking and Web Sync for assets without automatic feeds",
-    "Flat pricing with no commission on assets: $250/year Essentials or $2,500/year Black for trusts and entities, with a 14-day trial covering all features"
+    "Multi-country bank sync and multi-currency net worth statements — the core balance-sheet job — confirmed by users on multi-year timelines",
+    "Forecasting horizons run from 6 months on the free plan up to 60 years on paid tiers, with cashflow projection and reports users rely on for years (UX audit 13/20, no red flags)",
+    "Freemium ladder with a working free tier (manual import, 2 accounts, 12 budgets, 6-month projection); Foundation $9.99/month billed annually, Flourish $16.66/month, Fortune $26.66/month (annual billing), 14-day money-back guarantee",
+    "2026 releases on web, iOS and Android"
    ],
-   "lacked": "No native iOS or Android applications — the product is web-only, installable to a home screen — and at $250 a year its entry price is the highest in this top."
+   "lacked": "Bank integrations can be fiddly to maintain, the mobile app is severely stripped down versus the web version, and mortgage payment and interest handling confuses users."
+  },
+  {
+   "slug": "copilot-money",
+   "whyHere": "Copilot Money takes second on the best Apple experience in the pool (80/100): native iPhone, iPad and Mac apps plus the web, rated 4.8 across 31,000 App Store ratings, with audit users calling it still the best after 3+ years without a problem. Daily net worth and investment tracking pull from more than 16,000 banks and financial institutions, with budgets, subscription detection and an AI assistant that only acts on the user's approval, at $9/month or $109/year under the limited offer on copilot.money/pricing. The audit docks it for net worth accuracy — there is no fractional ownership or liability split, so co-owned homes and mortgages throw off the total — and for the absence of transaction import.",
+   "strengths": [
+    "Best-in-class native UI on iPhone, iPad, Mac and web; users stay for years and call it still the best (UX audit 14/20)",
+    "Daily net worth and investment tracking synced from 16,000+ banks and financial institutions, with auto-categorization, subscription detection and cashflow projection",
+    "4.8 stars across 31,000 App Store ratings; one plan at $9/month or $109/year (limited-time offer, down from $119, per copilot.money/pricing)"
+   ],
+   "lacked": "Net worth accuracy breaks on shared ownership — no fractional ownership or liability split, so co-owned homes and mortgages throw off the total — and there is no transaction import (categorization rules are editable only via support)."
   },
   {
    "slug": "monarch-money",
-   "whyHere": "Monarch Money pairs net worth and investment tracking — individual stocks, mutual funds, ETFs, 401(k)s and crypto — with budgets that categorize spending automatically, goals, recurring-charge detection, and partner or advisor sharing included in the price. Its rating base is the largest in this top: the App Store listing shows 4.89 stars across 116,321 ratings, with clients on web, iPhone, iPad and Android. Core costs $14.99 a month or $99.99 a year, and the subscription comes with a 7-day free trial.",
+   "whyHere": "Monarch Money is the largest product in the pool — 4.89 stars across 116,321 App Store ratings — and consolidates net worth and investment tracking (stocks, ETFs, mutual funds, 401(k)s, crypto) with budgets, goals and partner or advisor sharing under one $99.99/year Core subscription on web, iPhone, iPad and Android (79/100). The audit confirms it delivers as the Mint replacement migrants wanted: it categorizes spending automatically, and one user cites $500 of recovered unused charges in three months. Its 2026 complaints are dominated by bank sync — constant reconnections, Fidelity broken for over a year, nightly 2FA texts — which is why it sits third rather than first.",
    "strengths": [
-    "4.89 stars across 116,321 App Store ratings — the largest rating base in this top (App Store listing data)",
-    "Investments (stocks, ETFs, mutual funds, 401(k)s, crypto) inside a full household app with budgets, goals and recurring-charge detection under one subscription",
-    "Web, iPhone, iPad and Android coverage; sharing with partners or advisors is included at no extra cost"
+    "4.89 stars from 116,321 App Store ratings — the deepest review base in this ranking (App Store listing data)",
+    "Net worth, investments (stocks, ETFs, mutual funds, 401(k)s, crypto) and portfolio analytics inside a full household app, with partner and advisor sharing included at no extra cost",
+    "Web, iOS, iPadOS and Android coverage; audit users confirm it pays for itself — one saved $500 in 3 months on unused charges"
    ],
-   "lacked": "Access starts at the paid Core tier with no free plan, and the higher Plus level is sold on annual billing only."
+   "lacked": "Bank sync is the weak point: connections need constant reauthentication, Fidelity has been broken for over a year, debt payoff sits awkwardly outside the budget, and exporting your data out of Monarch is described as a horrendous task."
+  }
+ ],
+ "apps": [
+  {
+   "slug": "pocketsmith",
+   "whyHere": "PocketSmith is the multi-country net worth tracker of the pool (82/100): it syncs accounts across several countries — confirmed by the audit's multi-year users — into net worth statements with multi-currency balances, long-range forecasting and cashflow projection, on web, iOS and Android with 2026 releases. Pricing runs from a working free tier (manual import, 2 accounts, 12 budgets, 6-month projection) through Foundation $9.99/month billed annually to Fortune $26.66/month (annual), with a 14-day money-back guarantee. The audit scores it 13/20 with no red flags; the documented costs are fiddly bank integrations, a severely stripped-down mobile app and mortgage payment and interest handling that confuses users.",
+   "strengths": [
+    "Multi-country bank sync and multi-currency net worth statements — the core balance-sheet job — confirmed by users on multi-year timelines",
+    "Forecasting horizons run from 6 months on the free plan up to 60 years on paid tiers, alongside cashflow projection and clear reports (UX audit 13/20, no red flags)",
+    "Freemium with a usable free tier (manual import, 2 accounts, 12 budgets, 6-month projection); paid plans from Foundation $9.99/month billed annually; 14-day money-back guarantee"
+   ],
+   "lacked": "Bank integrations can be fiddly to maintain, the mobile app is severely stripped down versus the web version, and mortgage payment and interest handling confuses users."
+  },
+  {
+   "slug": "copilot-money",
+   "whyHere": "Copilot Money is the Apple-first subscription of the top (80/100): budgets, transactions, investments and daily net worth synced from more than 16,000 banks and financial institutions, on native iPhone, iPad and Mac apps plus the web, with a built-in AI assistant that acts only on the user's approval. The audit gives it 14/20 — users stay for years, one reports 3+ years without a problem, and 4.8 stars across 31,000 App Store ratings back that up. Its net worth has a documented accuracy gap: no fractional ownership or liability split, so co-owned homes and mortgages throw off the total.",
+   "strengths": [
+    "Best-in-class native UI on iPhone, iPad, Mac and web; users stay for years and call it still the best (UX audit 14/20)",
+    "Daily net worth and investment tracking from 16,000+ banks and financial institutions with auto-categorization, subscription detection and cashflow projection",
+    "4.8 stars across 31,000 App Store ratings; one plan at $9/month or $109/year under the limited-time offer on copilot.money/pricing (down from $119)"
+   ],
+   "lacked": "No fractional ownership or liability split, so co-owned homes and mortgages throw off the net worth total; no transaction import, and categorization rules are editable only via support."
+  },
+  {
+   "slug": "monarch-money",
+   "whyHere": "Monarch Money is the largest all-in-one of the pool (79/100): it consolidates net worth with investments spanning stocks, ETFs, mutual funds, 401(k)s and crypto, under budgets that auto-categorize spending, plus goals, recurring-charge detection and partner or advisor sharing included at no extra cost. The App Store listing shows 4.89 stars across 116,321 ratings, with clients on web, iPhone, iPad and Android; Core costs $14.99 per month, or $99.99 for a full year; a 7-day trial is available. The audit confirms the substance (one user recovered $500 of unused charges in 3 months) while flagging bank sync as the 2026 pain: constant reconnections, Fidelity broken for over a year and nightly 2FA texts.",
+   "strengths": [
+    "4.89 stars from 116,321 App Store ratings — the deepest review base in this ranking (App Store listing data)",
+    "Investments and crypto inside a full household app with budgets, goals, recurring-charge detection and sharing included at no extra cost",
+    "Web, iOS, iPadOS and Android coverage; audit users confirm it pays for itself — one saved $500 in 3 months"
+   ],
+   "lacked": "Bank sync reliability dominates 2026 complaints — constant reconnections, Fidelity broken over a year, nightly 2FA texts — and exporting your data out of Monarch is a horrendous task."
+  },
+  {
+   "slug": "moneywiz",
+   "whyHere": "MoneyWiz is the Apple-ecosystem all-rounder of the pool (77/100): accounts, budgets, recurring payments, investments, net worth and reports across iPhone, iPad and Mac, synced across devices by the built-in SYNCbits platform the audit praises as amazing. Multi-currency support with CSV/OFX/QIF import covers the manual side, a free demo mode lets you try before paying, and Standard costs $29.99/year (Premium $59.99/year or $5.99/month adds bank connections). The audit's caveat is sync reliability: bank sync issues have broken long-term setups, and Canadian banks are unsupported.",
+   "strengths": [
+    "Built-in SYNCbits device sync praised as amazing; rich all-in-one Apple feature set with a long history (UX audit 13/20)",
+    "Handles multiple currencies and imports CSV/OFX/QIF files, per the vendor's switch documentation",
+    "Standard $29.99/year or Premium $59.99/year ($5.99/month); free demo mode; 4.6 stars across 2,200 App Store ratings"
+   ],
+   "lacked": "Bank sync issues have broken long-term setups and Canadian banks are unsupported; the Standard price rose from $19.99 to $29.99 a year, frustrating users."
+  },
+  {
+   "slug": "quicken-simplifi",
+   "whyHere": "Quicken Simplifi is the budget-first net worth tracker that won the r/Fire mega-thread where a user tried every net worth tracking app: it tracks accounts, investments, property, other assets and liabilities with multiple currencies, syncing with more than 14,000 banks and investment platforms (76/100). The audit rates it a solid workhorse since the Mint shutdown — it forecasts upcoming spending and was rated above YNAB and Monarch by its users — at $3.99/month for the first year when ordered directly from Quicken (offer valid through November 29, 2026). The price of cheapness shows in connections: Vanguard and TIAA unresolved for months, some banks never connect, and one user lost most historical data resetting connections.",
+   "strengths": [
+    "Winner of the r/Fire 'I tried every net worth tracking app' mega-thread; tracks accounts, investments, property, other assets and liabilities, multiple currencies",
+    "Solid workhorse since Mint shutdown; forecasts upcoming spending; rated above YNAB and Monarch by users (UX audit 13/20)",
+    "$3.99/month for the first year via Quicken (offer through November 29, 2026); 4.54 stars across 11,958 App Store ratings; web, iOS and Android"
+   ],
+   "lacked": "Connections break constantly — Vanguard and TIAA went unresolved for months and some banks never connect — one user lost most historical data resetting connections, and Canadian banks are not as advertised."
+  },
+  {
+   "slug": "origin",
+   "whyHere": "Origin bundles net worth, budgets, spending, investments and financial planning into one US dashboard with live CFP advisors and a built-in AI advisor, on a $1 first year (then $99/year or $12.99/month) subscription (70/100). The audit credits it with a simple, stress-reducing approach and couples' access with separate logins to shared accounts, but finds the investment, planning and allocation tools bare bones — weak for a net worth app — and records a client who says Origin gave wrong tax advice. The catalog lists no store ratings, an unknown encryption posture and a latest release dated 2025.",
+   "strengths": [
+    "All-in-one US dashboard: budgets, spending, investments, net worth and planning with live CFP advisors and an AI advisor",
+    "Couples get separate logins with full access to shared accounts; interface some users find nicer than Monarch (UX audit)",
+    "Year one costs $1 (promotion), then $99/year or $12.99/month; a CFP session is billed at $119; web, iOS and Android"
+   ],
+   "lacked": "Investment, planning and allocation tools are bare bones for a net worth app, advice quality is questioned (one client reports wrong tax advice; an ex-employee calls the app buggy at best), and the catalog lists no store ratings."
+  },
+  {
+   "slug": "kubera",
+   "whyHere": "Kubera is the purpose-fit standout of this top (69/100, the best UX score of the audit at 15/20): the audit confirms it is the only product here with verified coverage of crypto, real estate, private notes and equity — the unusual assets rivals miss — refreshed reliably across countries, with fiat and crypto side by side in any currency on one personal balance sheet. Multi-year users call it worth $250/year, and flat pricing (Essentials $250/year for 2 users; Black $2,500/year with unlimited portfolios for trusts and entities) never scales with your wealth. It loses places on delivery, not substance: web-only with no native mobile app in 2026, no transaction import at all, and weak Canadian bank coverage.",
+   "strengths": [
+    "Confirmed coverage of crypto, real estate, private notes and equity in one balance sheet — asset classes the budgeting apps in this top do not model (UX audit 15/20, the best in this pool)",
+    "Refresh reliably repopulates accounts across countries; international accounts with any currencies, fiat and crypto side by side",
+    "Pricing is flat, never proportional to wealth: Essentials $250/year (2 portfolios, 2 users) or Black $2,500/year (unlimited portfolios, trusts and entities), with a 14-day trial covering all features"
+   ],
+   "lacked": "No native mobile app in 2026 — the product is web-only, a dealbreaker for some — there is no transaction import at all, Canadian bank coverage is weak, and the $250/year entry price is the steepest in this ranking."
+  },
+  {
+   "slug": "tiller-3",
+   "whyHere": "Tiller is the spreadsheet pick of the research pool (69/100): personal finance on Google Sheets and Excel with automatic bank feeds and net worth templates, giving full manual control over assets and liabilities for $79/year after a 30-day trial. The audit confirms spreadsheet lovers get exactly that control with fast ticket support, while users who want a polished hands-off app are frustrated: there is no native app, setup and manual categorization take real time, and Yodlee bank sync glitches occasionally.",
+   "strengths": [
+    "Full manual control over assets and liabilities in Google Sheets/Excel with automatic bank feeds and net worth templates",
+    "Support resolves tickets fast (UX audit 13/20)",
+    "$79/year with a 30-day free trial; works on web, Windows and macOS"
+   ],
+   "lacked": "No native app, setup and manual categorization take real time, and occasional Yodlee bank sync glitches interrupt the feeds."
+  },
+  {
+   "slug": "projectionlab",
+   "whyHere": "ProjectionLab is the scenario planner of the pool (66/100): net worth projection and FIRE modeling on manual asset and liability inputs, with flexible what-if tools that real-estate-heavy users in the audit found unmatched even against dedicated planners, plus constant updates and an active Discord community. It enters this ranking from research as the recurring FIRE-community recommendation, but the audit is blunt about the fit: it is not a tracker — it records no transactions, there is no bank sync, and near-identical scenarios produced radically different results. The lifetime plan's jump from $400 to about $1,200 is flagged in the audit as nuts even by fans, which lowers its place.",
+   "strengths": [
+    "Flexible what-if modeling on manual asset and liability inputs; real-estate-heavy users found nothing close, even versus planners (UX audit 12/20)",
+    "Net worth projection, retirement planning and tax estimates with constant updates and an active Discord community",
+    "Basic tier free; Premium $129/year; Pro $549/year for consultants with 10 client places"
+   ],
+   "lacked": "It is a planner, not a tracker: no transactions, no bank sync, a paywall hits after setup, near-identical scenarios gave radically different results, and the lifetime price jumped from $400 to about $1,200."
+  },
+  {
+   "slug": "capitally",
+   "whyHere": "Capitally is the analytics specialist of the pool (64/100): TWR/MWR/IRR metrics and a comparison of your actual decisions against a counterfactual frozen buy-and-hold version of the same portfolio, with multi-currency portfolios and net worth on one web balance sheet. It is this ranking's declared gap: the audit found too few independent user reviews to verify anything beyond editorial praise, so it takes a neutral place on catalog facts alone. Subscription-only with a 14-day trial; third-party reviews mention a Founders plan around $5/month, but official prices are not published.",
+   "strengths": [
+    "Returns analytics (TWR, MWR, IRR) with a comparison against a frozen buy-and-hold twin of the same portfolio, built for self-directed long-term investors",
+    "Multi-currency portfolios and net worth in one balance sheet; 14-day free trial"
+   ],
+   "lacked": "No independent user reviews exist to verify the product beyond editorial praise; it is web-only with no mobile apps, no store ratings and no officially published prices (third-party reviews mention a Founders plan around $5/month)."
   },
   {
    "slug": "empower-personal-dashboard",
-   "whyHere": "Empower Personal Dashboard is the free counterweight of this top: net worth, budgets, cash flow, individual transactions, portfolio analysis and a retirement planner run at no charge on the web, iPhone and Android. Nothing is donated — the dashboards feed Empower's wealth management, where advisory services carry asset-based fees and Personal Strategy starts at $100,000 invested (Private Client at $1,000,000). onbalance, the other free product here, tracks money by hand with no portfolio analytics, so this is the only free pick that includes investment and retirement analytics.",
+   "whyHere": "Empower Personal Dashboard is the free heavyweight of the pool (raw factor sum 78/100): net worth, budgets, cash flow, portfolio analysis and a retirement planner at no charge on web, iPhone and Android, with a 1M-10M user scale and the most-cited name in Reddit net worth threads. It sits last on red flags, not features: the audit documents unsolicited advisor sales calls after sign-up and even after each login, support that essentially does not exist (dozens of tickets go nowhere), bank sync leaving transactions stuck pending or missing, and a dashboard that disclaims its numbers may not be accurate with no visible improvements since 2023. The free dashboards are the doorway into Empower's wealth management, where advisory services carry asset-based fees and Personal Strategy starts at $100,000 invested (Private Client at $1,000,000).",
    "strengths": [
-    "No-charge access to net worth, budgeting, cash flow, transactions, portfolio analysis and a retirement planner",
-    "Free apps on the web and on iOS (iPhone, iPad, Apple Watch) and Android",
-    "The revenue model is disclosed up front: income comes from wealth management, while the dashboard itself carries no fee"
+    "No-charge net worth, budgeting, cash flow, transactions, portfolio analysis and a retirement planner on web, iOS and Android; a fast mobile app users open daily",
+    "The largest established user base in this top (1M-10M scale) and the most-cited pick across Reddit net worth threads and roundups",
+    "The business model is transparent: the free dashboards funnel users toward Empower's advisory service, where asset-based fees begin at $100,000 invested"
    ],
-   "lacked": "Account aggregation is built on US banks and brokers, and the free dashboards double as the doorway into Empower's paid advisory services."
+   "lacked": "Unsolicited advisor sales calls after sign-up and even after each login, near-non-existent support, broken bank sync with transactions stuck pending or missing, and a disclaimer that the numbers may not be accurate."
   }
  ],
  "faq": [
   {
-   "q": "How do I calculate my net worth?",
-   "a": "A net worth tracker does the counting: it merges bank accounts, brokerage portfolios, crypto and physical property into a single balance sheet and shows whether the total is actually growing. Kubera covers the widest asset range — brokerage tickers, private and LP positions valued with IRR, crypto across exchanges, wallets, DeFi and NFTs, plus real estate and vehicles. Monarch Money tracks stocks, ETFs, mutual funds, 401(k)s and crypto inside a full household app, and onbalance keeps an offline record of money in and money out: every entry is typed by hand and stays on the device under end-to-end encryption (with no automatic net worth from linked accounts)."
+   "q": "What is the best net worth tracker app in 2026?",
+   "a": "PocketSmith leads this ranking on the v3 factor sum (82/100): automatic bank sync across several countries, multi-currency net worth statements and long-range forecasting, with a working free tier before Foundation at $9.99/month billed annually. Copilot Money follows as the best Apple-native option (4.8 stars across 31,000 ratings) and Monarch Money as the largest all-in-one household product (4.89 stars across 116,321 ratings). Kubera stays the purpose standout — the audit's only product with confirmed crypto, real estate and private-asset coverage — but its web-only delivery, missing transaction import and $250/year price hold it in mid-table."
   },
   {
-   "q": "Are net worth tracker apps safe to use?",
-   "a": "onbalance is the only pick here with no account connections at all: it never connects to institutions, every entry is typed by hand, and data stays on the device under on-device end-to-end encryption. Among the connected apps, the ranked subscriptions charge fees — from $29.99 a year for MoneyWiz to $250 a year for Kubera. Copilot Money's AI assistant acts only with the user's approval. The model to read closely is Empower Personal Dashboard: its free dashboards feed a wealth-management business whose advisory services carry asset-based fees starting at $100,000 invested."
+   "q": "How do I calculate my net worth?",
+   "a": "A net worth tracker merges both sides of the balance sheet for you: bank and brokerage accounts, investments, crypto, property and vehicles on the asset side; mortgages and loans on the liability side — then shows whether the total is growing. Kubera covers the widest asset range in this top (crypto across exchanges and wallets, real estate, private notes and equity, any currency), Monarch Money and Quicken Simplifi track investments and property alongside spending, and Tiller gives you the same balance sheet in your own spreadsheet. ProjectionLab models the future of that balance sheet with manual inputs rather than tracking it automatically."
   },
   {
    "q": "What is the difference between a net worth tracker and a budgeting app?",
-   "a": "A net worth tracker has one task: merge bank accounts, brokerage portfolios, crypto and physical property into a single balance sheet and show whether the total is actually growing. A budgeting app starts from spending — categories, bills and cash flow. Several products here do both: Quicken Simplifi runs a budget-first dashboard with a Spending Plan, bill reminders and savings goals across 14,000-plus institutions while still tracking net worth, and Monarch Money pairs investment and net worth tracking with budgets that categorize spending automatically. Kubera focuses on asset consolidation on one sheet."
+   "a": "A net worth tracker answers 'is my total wealth growing': assets minus liabilities on one balance sheet over time. A budgeting app starts from spending — categories, bills and cash flow. Several products here do both: Monarch Money and Quicken Simplifi pair net worth with budgets, and PocketSmith adds long-range forecasting on top of its net worth statements. ProjectionLab sits on the planning side of the line — brilliant what-if modeling, but it records no transactions, which is why it ranks below the trackers."
   },
   {
-   "q": "What is the best free portfolio tracker?",
-   "a": "Empower Personal Dashboard is the free option here: portfolio analysis and a retirement planner run at no charge alongside net worth, budgets and cash flow, on the web, iPhone and Android. Nothing is donated — the dashboards feed Empower's wealth management, where advisory services carry asset-based fees starting at $100,000 invested. If you want free without any connections, onbalance is a fully offline manual tracker, but it offers no portfolio analytics, which is why it takes an editorial slot in this ranking rather than passing the subscription filter."
+   "q": "Are net worth tracker apps safe to use?",
+   "a": "Safety splits into data handling and business model. None of the ranked subscriptions advertises end-to-end encryption; Tiller keeps your data in your own Google Sheets or Excel files, while MoneyWiz syncs via its built-in SYNCbits platform. Read the business model as carefully as the encryption: Empower Personal Dashboard is free because it feeds a wealth-management service — the audit documents unsolicited advisor sales calls after sign-up and even after each login — while Kubera, at the other end, charges a flat $250/year with no commission on assets and no upsell."
   },
   {
-   "q": "What is the best investment tracking app?",
-   "a": "In this ranking Kubera takes first place on asset breadth: brokerage tickers, private and LP positions with IRR, crypto across exchanges, wallets, DeFi, NFTs and staking, plus real estate and vehicles, on one sheet for a flat $250 a year. For analytics depth, Capitally targets self-directed investors with TWR/MWR/IRR and a comparison of your decisions against a frozen buy-and-hold version of the same portfolio. Monarch Money is the all-rounder — stocks, ETFs, mutual funds, 401(k)s and crypto inside a 4.89-star app at $99.99 a year."
+   "q": "What is the best free net worth tracker?",
+   "a": "Empower Personal Dashboard is the only fully free option with portfolio analytics, but it ranks last here on red flags: advisor sales calls, near-non-existent support and a dashboard that disclaims its own numbers may not be accurate. PocketSmith's free tier is the safer start — manual import, 2 accounts and a 6-month forecast at no charge — and ProjectionLab's Basic tier is free for manual planning. Kubera is the opposite model: $250/year flat, no commission on assets."
   }
  ],
  "criteriaFeatures": [
@@ -73,98 +188,23 @@
   "investmentTracking"
  ],
  "pricingModel": "subscription",
- "why": "This top applies a three-part filter from the catalog — net worth, investment tracking and subscription pricing — and seven services pass all three conditions. The order weighs how many asset classes a service consolidates, which platforms it covers and how proven its adoption is; ratings are catalog data. Two free products take marked editorial slots inside the order: Empower Personal Dashboard in third place shows what a free dashboard charges elsewhere — its wealth-management tiers carry asset-based fees starting at $100,000 invested — while onbalance in fourth place shows how far a manual, no-connection tracker goes, keeping data on the device under on-device encryption instead of aggregating accounts. Ranking either of them on price against paid subscriptions would compare different product models. Headline prices (Kubera, Monarch Money, Empower, onbalance) were verified on vendor and store pages; the remaining entries follow catalog data.",
- "apps": [
-  {
-   "slug": "kubera",
-   "whyHere": "Kubera takes first place on asset breadth: bank and brokerage connections sit next to private and LP positions valued with IRR, crypto across exchanges, wallets, DeFi protocols, NFTs and staking, and physical assets such as real estate and vehicles, all displayed in any currency side by side. Pricing is flat rather than proportional to wealth — $250 a year for Essentials or $2,500 for Black, which adds trusts and entities — and the 14-day trial covers every feature. The trade-off is the delivery format: Kubera is a web application, and the vendor publishes guides for adding it to an iPhone or Android home screen instead of shipping native apps.",
-   "strengths": [
-    "Private and LP positions with IRR, brokerage tickers, real estate and vehicles in one balance sheet — asset classes the budgeting apps in this top do not model",
-    "Crypto coverage spans exchanges, wallets, DeFi, NFTs and staking, with multi-currency display plus manual tracking and Web Sync for assets without automatic feeds",
-    "Flat pricing with no commission on assets: $250/year Essentials or $2,500/year Black for trusts and entities, with a 14-day trial covering all features"
-   ],
-   "lacked": "No native iOS or Android applications — the product is web-only, installable to a home screen — and at $250 a year its entry price is the highest in this top."
-  },
-  {
-   "slug": "monarch-money",
-   "whyHere": "Monarch Money pairs net worth and investment tracking — individual stocks, mutual funds, ETFs, 401(k)s and crypto — with budgets that categorize spending automatically, goals, recurring-charge detection, and partner or advisor sharing included in the price. Its rating base is the largest in this top: the App Store listing shows 4.89 stars across 116,321 ratings, with clients on web, iPhone, iPad and Android. Core costs $14.99 a month or $99.99 a year, and the subscription comes with a 7-day free trial.",
-   "strengths": [
-    "4.89 stars across 116,321 App Store ratings — the largest rating base in this top (App Store listing data)",
-    "Investments (stocks, ETFs, mutual funds, 401(k)s, crypto) inside a full household app with budgets, goals and recurring-charge detection under one subscription",
-    "Web, iPhone, iPad and Android coverage; sharing with partners or advisors is included at no extra cost"
-   ],
-   "lacked": "Access starts at the paid Core tier with no free plan, and the higher Plus level is sold on annual billing only."
-  },
-  {
-   "slug": "empower-personal-dashboard",
-   "whyHere": "Empower Personal Dashboard is the free counterweight of this top: net worth, budgets, cash flow, individual transactions, portfolio analysis and a retirement planner run at no charge on the web, iPhone and Android. Nothing is donated — the dashboards feed Empower's wealth management, where advisory services carry asset-based fees and Personal Strategy starts at $100,000 invested (Private Client at $1,000,000). onbalance, the other free product here, tracks money by hand with no portfolio analytics, so this is the only free pick that includes investment and retirement analytics.",
-   "strengths": [
-    "No-charge access to net worth, budgeting, cash flow, transactions, portfolio analysis and a retirement planner",
-    "Free apps on the web and on iOS (iPhone, iPad, Apple Watch) and Android",
-    "The revenue model is disclosed up front: income comes from wealth management, while the dashboard itself carries no fee"
-   ],
-   "lacked": "Account aggregation is built on US banks and brokers, and the free dashboards double as the doorway into Empower's paid advisory services."
-  },
-  {
-   "slug": "onbalance",
-   "whyHere": "onbalance is the free, fully offline reference point of this top: it does not meet the formal subscription criterion, so it is placed here by editorial call rather than by the filter — and it shows how far manual, no-connection tracking gets you. Entries are typed by hand, data is stored on the device with on-device end-to-end encryption, and accounts cover multiple currencies including crypto with cash-flow projection.",
-   "strengths": [
-    "Completely free with no in-app purchases and no advertising, per its App Store and Google Play listings",
-    "Offline-first with on-device E2E encryption; no external connections, tracking or AI by design",
-    "Multiple currencies including crypto; cash-flow forecasting and partner sharing via invite links"
-   ],
-   "lacked": "It is a manual tracker without bank aggregation or portfolio analytics: no automatic net worth from linked institutions, and no web app."
-  },
-  {
-   "slug": "copilot-money",
-   "whyHere": "Copilot Money is the Apple-first subscription of the top: budgets, transactions, investments and net worth synced from more than 16,000 banks and financial institutions, with a built-in AI assistant that only acts on the user's approval.",
-   "strengths": [
-    "Single subscription at $9/month or $109/year (limited-offer pricing per copilot.money/pricing) with a 1-month trial",
-    "Auto-categorization, subscription tracking and cashflow projection next to investment tracking and net worth",
-    "4.8 stars across 31,000 App Store ratings; apps on iPhone, iPad, Mac and the web"
-   ],
-   "lacked": "No Android app, and the App Store card also shows subscription products at $18/month and $109/year — check the final price at checkout."
-  },
-  {
-   "slug": "quicken-simplifi",
-   "whyHere": "Quicken Simplifi is the budget-first net worth tracker of the top (launched by Quicken in 2020): all accounts, bills and subscriptions on one dashboard, plus a Spending Plan and savings goals.",
-   "strengths": [
-    "$3.99/month for the first year with annual billing when ordered directly from Quicken (offer valid through November 29, 2026), renewing at $6.99/month; no free plan",
-    "Syncs with more than 14,000 banks and investment platforms; web plus iOS and Android apps",
-    "Budgets, bill reminders, subscription tracking and goals next to net worth and investment tracking"
-   ],
-   "lacked": "Investment analytics stop at tracking: the catalog lists no portfolio analytics for Simplifi, unlike Monarch Money, Empower Personal Dashboard or Capitally."
-  },
-  {
-   "slug": "moneywiz",
-   "whyHere": "MoneyWiz is the Apple-ecosystem subscription of the top: accounts, budgets, recurring payments, investments and reports in one app, synced across devices via the built-in SYNCbits platform and iCloud.",
-   "strengths": [
-    "Standard $29.99/year or Premium $59.99/year ($5.99/month); a free demo mode lets you try it first",
-    "Multi-currency support with CSV/OFX/QIF import, documented on the vendor's switch page",
-    "4.6 stars across 2,200 App Store ratings; iPhone, iPad, Mac and Apple Watch"
-   ],
-   "lacked": "Bank connections require the Premium plan, and there is no Android or web version."
-  },
-  {
-   "slug": "capitally",
-   "whyHere": "Capitally is the investor's web tool of the top: portfolio and net-worth tracking with TWR/MWR/IRR analytics and a comparison of your actual decisions against a counterfactual frozen buy-and-hold version of the same portfolio.",
-   "strengths": [
-    "TWR/MWR/IRR analytics and a decision-versus-buy-and-hold comparison, aimed at self-directed long-term investors",
-    "Multi-currency portfolios and net worth in one balance sheet",
-    "14-day free trial before the subscription"
-   ],
-   "lacked": "Web-only with no mobile apps; official prices are not published (third-party reviews mention a Founders plan around $5/month), and there are no store ratings."
-  },
-  {
-   "slug": "origin",
-   "whyHere": "Origin is the all-in-one US platform of the top: budgets, spending, investments, net worth and financial planning in one dashboard, with access to live financial advisors and a built-in AI advisor.",
-   "strengths": [
-    "First year $1 (promotional), then $99/year or $12.99/month; a session with a CFP costs $119",
-    "Live financial advisors (CFPs) and an AI advisor next to budgets, investments and planning",
-    "Web plus iOS and Android apps with shared access for couples"
-   ],
-   "lacked": "It is US-focused, its latest release in the catalog dates to 2025, and no store ratings are listed."
-  }
+ "sources": [
+  "https://www.reddit.com/r/Fire/comments/1i0lfbr/i_tried_every_net_worth_tracking_app_so_you_dont",
+  "https://www.reddit.com/r/ChubbyFIRE/comments/1pwjr6f/recommended_finance_tracking_tools_for",
+  "https://www.reddit.com/r/RichPeoplePF/comments/1ubsaqt/app_to_update_net_worth_constantly",
+  "https://www.reddit.com/r/personalfinance/comments/1r10lbl/net_worth_tracking_recommendations",
+  "https://wealthtender.com/insights/money-management/wealth-tracker-apps-and-websites-know-your-net-worth",
+  "https://cfosilvia.com/best-kubera-alternatives",
+  "https://www.sharesight.com/us/",
+  "https://pocketsmith.com",
+  "https://copilot.money/pricing",
+  "https://www.monarchmoney.com",
+  "https://simplifi.quicken.com",
+  "https://kubera.com",
+  "https://www.tillerhq.com",
+  "https://projectionlab.com",
+  "https://empower.com",
+  "https://wiz.money/switch"
  ],
  "relatedTops": [
   {
@@ -180,21 +220,6 @@
    "note": "subscription trackers that also work offline"
   }
  ],
- "lastUpdated": "2026-11-13",
  "datePublished": "2026-11-08",
- "sources": [
-  "https://kubera.com",
-  "https://kubera.com/net-worth-tracker",
-  "https://www.monarch.com",
-  "https://www.monarch.com/pricing/",
-  "https://www.monarch.com/features/investments/",
-  "https://empower.com",
-  "https://onbalance.app",
-  "https://apps.apple.com/us/app/onbalance/id6748141364",
-  "https://play.google.com/store/apps/details?id=digital.smarthead.onbalance.production",
-  "https://apps.apple.com/us/app/empower/id1001257338",
-  "https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842",
-  "https://copilot.money/pricing",
-  "https://wiz.money/switch"
- ]
+ "lastUpdated": "2026-11-27"
 }

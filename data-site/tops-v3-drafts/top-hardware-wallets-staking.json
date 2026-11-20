@@ -1,0 +1,181 @@
+{
+  "slug": "top-hardware-wallets-staking",
+  "title": "Best Hardware Wallets for Staking 2026: Ledger, OneKey",
+  "description": "Best hardware wallets for staking in 2026, re-ranked by the v3 factor method and a real-user UX audit: Ledger, OneKey and CoolWallet lead the order.",
+  "intro": "Staking from cold storage means the keys that control your coins never touch an internet-connected device: the companion app prepares the delegation or validator transaction, the hardware signs it internally, and only a signed transaction ever reaches the network. This page ranks hardware wallets that make that loop work in practice — real staking for proof-of-stake chains, a free companion app, and one upfront payment for the device itself.\n\nThe v3 methodology scores every candidate out of 100 across six factors: fit for the staking job (up to 40 points), platform coverage (10), honest one-time pricing (15), whether the product is alive and maintained (10) and privacy (5) — with the remaining 20 points reserved for how a wallet actually behaves for real users, judged from a UX audit of confirmed strengths, documented failures and red flags in owner reports. Documented failures subtract further points, and wallets with systemic failures — lost or drained funds, seed recovery that does not work, destructive wipes — are removed from the order entirely. Where a candidate's pool row carried no factor breakdown, the curator derived one from the catalog card, research and audit facts, and that derivation is noted below. The staking claim itself is audited, not taken from marketing: this page's review caught a vendor advertising 10,000-plus coins while real staking covered two.\n\nExternal roundups were consulted for candidates but deliberately kept out of the scoring: the crypto niche is saturated with affiliate-driven lists in which vendors rank themselves first, so the order below is the factor sum and the UX audit, nothing else.",
+  "why": "This rerank applies the v3 method — purpose, platforms, price, liveness and privacy from the pool breakdown plus a 20-point UX block in which the auditors' uxScore replaces the base and each documented uxFailure subtracts further — which lifts OneKey to second on open-source breadth and in-app SOL staking, seats CoolWallet third over Tangem on a factor tie broken by native seven-chain staking breadth, and keeps BitBox fifth as the audit's best-confirmed UX (15/20) with a purpose score capped by its thin Lido-only staking story. ELLIPAL (uxScore 6, an anti-tamper wipe destroyed a funded device), DCENT (independent XRP fund drains with responsibility denied) and Arculus (seed restoration yielding different addresses) are removed for systemic failures, and COLDCARD with Foundation Passport drop off as Bitcoin-only devices that cannot stake at all, while SecuX falls to last after the audit proved its real staking is ADA and FIO against '10,000 coins' marketing. Ledger keeps first place on the same editorial call as the previous package — the catalog prices its app free, but nothing pushes a subscription and the one-time cost lands on the device it pairs with — and for Ledger and NGRAVE, whose pool rows carried no factor breakdown, the curator derived one from the catalog cards, research and audit facts.",
+  "order": [
+    "ledger-live-2",
+    "onekey",
+    "coolwallet",
+    "tangem-wallet",
+    "bitbox",
+    "gridplus-lattice1",
+    "keepkey",
+    "ngrave",
+    "secux-wallet"
+  ],
+  "top3": [
+    {
+      "slug": "ledger-live-2",
+      "whyHere": "Ledger keeps the lead on staking breadth: native staking for ETH, SOL, DOT, ATOM, ADA and more runs directly in the free Ledger Wallet app on Windows, macOS, Linux, Android and iOS — the widest set on this page — while keys stay in the paired signer's Secure Element. The code is open source under MIT and development is demonstrably alive, with releases 4.26.0–4.28.0 shipping November 2–12, 2026. The UX audit confirms the hardware as trusted cold storage with no proven break-ins, but also documents a bloated, laggy app on Android and Windows, in-app Changelly swaps that froze user funds while Ledger called itself 'just an interface', and support emails going unanswered.",
+      "strengths": [
+        "Widest staking coverage on the page: ETH, SOL, DOT, ATOM, ADA and more stake natively in the app, alongside buying from 50+ providers and cross-chain swaps",
+        "Free app on desktop and mobile with no subscription; open source under MIT (LedgerHQ/ledger-live), with releases continuing into November 2026",
+        "Hardware trusted as top cold storage with no proven break-ins; the Flex is praised for its touchscreen and Bluetooth phone use",
+        "dApps connect without a browser or extension, per the official page"
+      ],
+      "lacked": "Ledger Recover remains a privacy backlash the company never fully answered, in-app Changelly swaps have frozen user funds with no responsibility taken, and the app is bloated and laggy after updates while support emails go unanswered."
+    },
+    {
+      "slug": "onekey",
+      "whyHere": "OneKey posts the second-highest factor sum: open-source devices on the widest platform coverage in this top — Windows, macOS, Linux, Android, iOS and a web version — with catalog certifications including ISO/IEC 27001, EN 18031 (EU NB), an EAL6+ secure element and a SlowMist audit. The UX audit confirms SOL staking via Everstake works in-app and praises the multi-chain ecosystem as a solid Trezor/Ledger alternative, with App Store users noting fast transactions and connectivity. It ranks behind Ledger because the same audit found ETH staking removed from app V5 — stakers pushed to the KelePool website or the old V4 app — plus recurring device-connection timeouts and once-a-day, unhelpful support replies.",
+      "strengths": [
+        "Open-source multi-chain ecosystem praised as a solid Trezor/Ledger alternative; SOL staking via Everstake works in-app",
+        "Widest platform coverage in this top: Windows, macOS, Linux, Android, iOS and a web version, all free, with QR air-gap, USB and Bluetooth device links",
+        "Catalog certifications: ISO/IEC 27001, EN 18031 (EU NB certification), EAL6+ secure element, SlowMist audit",
+        "One-time device prices from about $59 (Classic 1S) to the Pro 2, with the apps free"
+      ],
+      "lacked": "ETH staking was removed from app V5 — stakers are pushed to the KelePool website or the old V4 app — and the audit documents connection timeouts with the device, slow one-reply-per-day support and air-gap marketing questioned because the Pro relies on Bluetooth."
+    },
+    {
+      "slug": "coolwallet",
+      "whyHere": "CoolWallet takes third on a factor tie with Tangem that its staking breadth breaks: the official staking page and Everstake guides cover ETH, DOT, TRX, SOL, ATOM, ADA and XTZ natively in the app — one of the most staking-friendly mobile signers — from a credit-card-sized device whose keys stay in a secure element and never travel over Bluetooth, which is end-to-end encrypted. The UX audit credits fast live support that answered within a day and helped recover assets, and owners who shelved a Trezor to use CoolWallet daily. It stays behind the top two because the audit documents in-app third-party swaps where funds were taken with no explanation, new units that never pair over Bluetooth at all, and closed-source code with reported key leaks.",
+      "strengths": [
+        "Native in-app staking for ETH, DOT, TRX, SOL, ATOM, ADA and XTZ per the official staking page — one of the most staking-friendly mobile signers around",
+        "Battery-free NFC signing on the Go set ($69 for two cards) and a secure element in the Pro ($149) whose keys the maker says never travel over Bluetooth or any network",
+        "Fast live support answered within a day and documented as helping recover assets; the line has shipped since 2014"
+      ],
+      "lacked": "The code is closed source with reported key leaks and users warning it is 'not cold storage', in-app swaps route to third-party exchanges that have taken funds without explanation, and some new units never pair over Bluetooth."
+    }
+  ],
+  "apps": [
+    {
+      "slug": "ledger-live-2",
+      "whyHere": "Ledger keeps the lead on staking breadth: native staking for ETH, SOL, DOT, ATOM, ADA and more runs directly in the free Ledger Wallet app on Windows, macOS, Linux, Android and iOS — the widest set on this page — while keys stay in the paired signer's Secure Element. The code is open source under MIT and development is demonstrably alive, with releases 4.26.0–4.28.0 shipping November 2–12, 2026. The UX audit confirms the hardware as trusted cold storage with no proven break-ins, but also documents a bloated, laggy app on Android and Windows, in-app Changelly swaps that froze user funds while Ledger called itself 'just an interface', and support emails going unanswered.",
+      "strengths": [
+        "Widest staking coverage on the page: ETH, SOL, DOT, ATOM, ADA and more stake natively in the app, alongside buying from 50+ providers and cross-chain swaps",
+        "Free app on desktop and mobile with no subscription; open source under MIT (LedgerHQ/ledger-live), with releases continuing into November 2026",
+        "Hardware trusted as top cold storage with no proven break-ins; the Flex is praised for its touchscreen and Bluetooth phone use",
+        "dApps connect without a browser or extension, per the official page"
+      ],
+      "lacked": "Ledger Recover remains a privacy backlash the company never fully answered, in-app Changelly swaps have frozen user funds with no responsibility taken, and the app is bloated and laggy after updates while support emails go unanswered."
+    },
+    {
+      "slug": "onekey",
+      "whyHere": "OneKey posts the second-highest factor sum: open-source devices on the widest platform coverage in this top — Windows, macOS, Linux, Android, iOS and a web version — with catalog certifications including ISO/IEC 27001, EN 18031 (EU NB), an EAL6+ secure element and a SlowMist audit. The UX audit confirms SOL staking via Everstake works in-app and praises the multi-chain ecosystem as a solid Trezor/Ledger alternative, with App Store users noting fast transactions and connectivity. It ranks behind Ledger because the same audit found ETH staking removed from app V5 — stakers pushed to the KelePool website or the old V4 app — plus recurring device-connection timeouts and once-a-day, unhelpful support replies.",
+      "strengths": [
+        "Open-source multi-chain ecosystem praised as a solid Trezor/Ledger alternative; SOL staking via Everstake works in-app",
+        "Widest platform coverage in this top: Windows, macOS, Linux, Android, iOS and a web version, all free, with QR air-gap, USB and Bluetooth device links",
+        "Catalog certifications: ISO/IEC 27001, EN 18031 (EU NB certification), EAL6+ secure element, SlowMist audit",
+        "One-time device prices from about $59 (Classic 1S) to the Pro 2, with the apps free"
+      ],
+      "lacked": "ETH staking was removed from app V5 — stakers are pushed to the KelePool website or the old V4 app — and the audit documents connection timeouts with the device, slow one-reply-per-day support and air-gap marketing questioned because the Pro relies on Bluetooth."
+    },
+    {
+      "slug": "coolwallet",
+      "whyHere": "CoolWallet takes third on a factor tie with Tangem that its staking breadth breaks: the official staking page and Everstake guides cover ETH, DOT, TRX, SOL, ATOM, ADA and XTZ natively in the app — one of the most staking-friendly mobile signers — from a credit-card-sized device whose keys stay in a secure element and never travel over Bluetooth, which is end-to-end encrypted. The UX audit credits fast live support that answered within a day and helped recover assets, and owners who shelved a Trezor to use CoolWallet daily. It stays behind the top two because the audit documents in-app third-party swaps where funds were taken with no explanation, new units that never pair over Bluetooth at all, and closed-source code with reported key leaks.",
+      "strengths": [
+        "Native in-app staking for ETH, DOT, TRX, SOL, ATOM, ADA and XTZ per the official staking page — one of the most staking-friendly mobile signers around",
+        "Battery-free NFC signing on the Go set ($69 for two cards) and a secure element in the Pro ($149) whose keys the maker says never travel over Bluetooth or any network",
+        "Fast live support answered within a day and documented as helping recover assets; the line has shipped since 2014"
+      ],
+      "lacked": "The code is closed source with reported key leaks and users warning it is 'not cold storage', in-app swaps route to third-party exchanges that have taken funds without explanation, and some new units never pair over Bluetooth."
+    },
+    {
+      "slug": "tangem-wallet",
+      "whyHere": "Tangem lands fourth: tap-to-sign card setup with no seed phrase is the audit's easiest onboarding, owners report two-plus years of stable battery-free use, and the app holds 4.89 (App Store) and 4.8 (Google Play) across some 37,000 ratings, with keys generated and sealed inside a certified Samsung EAL6+ chip on each card. Its factor sum ties CoolWallet's, but the audit documents few staking options and swaps that often fail with 'asset unavailable or unsupported' — a purpose-level miss for a staking ranking that tips the tie the other way. Red flags, including a 2025 seed-generation bug that leaked keys into app logs and an October 2026 help-desk breach that set off a phishing wave while failing-card owners waited weeks for support, cost it further placement.",
+      "strengths": [
+        "Tap-card setup with no seed phrase — the audit's easiest onboarding — with two-plus years of stable, battery-free use reported",
+        "Keys are generated and stay inside a certified Samsung EAL6+ chip on each card; Kudelski Security and Riscure audited the approach",
+        "Polished free app rated 4.89 (App Store) and 4.8 (Google Play) across some 37,000 ratings; one-time prices from $54.90 for two cards"
+      ],
+      "lacked": "Staking options are few and in-app swaps often fail with 'asset unavailable or unsupported'; a 2025 seed-generation bug leaked keys into app logs, the October 2026 help-desk breach leaked emails and triggered a phishing wave, and owners of failing cards report weeks of silent support."
+    },
+    {
+      "slug": "bitbox",
+      "whyHere": "BitBox records the best UX score of the audit — 15 of 20 — with Reddit consensus on secure, open-source, Swiss-made hardware, a defective touch sensor replaced quickly and support called excellent. Its purpose score is capped because the staking story is thin: ETH staking via Lido exists in the BitBoxApp but is barely used or discussed, and most staking still happens through third-party interfaces. A superbly built wallet thus sits fifth on this particular page, held back by passphrase re-entry on the device every session, a USB-only non-air-gapped link and that weak staking story.",
+      "strengths": [
+        "Highest UX score in the audit (15/20): secure, open-source, Swiss-made hardware with fast, well-regarded support",
+        "ETH staking via Lido exists directly in the BitBoxApp; firmware and app code are fully open source",
+        "Defective hardware replaced quickly — 'Bitbox Wallet is by far the best!' — and devices called high-quality and well balanced for small-to-medium funds"
+      ],
+      "lacked": "The staking story is thin — Lido ETH staking in the BitBoxApp is barely used or discussed — and the audit adds passphrase entry on the device every session, a USB-only non-air-gapped connection and fake 'security incident' phishing emails impersonating the brand."
+    },
+    {
+      "slug": "gridplus-lattice1",
+      "whyHere": "GridPlus Lattice1 earns a mid-table place on an innovative SafeCard design — removable PIN-protected secure modules, one screen, unlimited wallets — and MetaMask integration that reaches every network MetaMask supports, with SOL staking reachable through third-party frontends. The audit praises the SafeCard system as genuinely innovative for seed storage and considers the device a strong Ledger alternative. A $397 plugged-in desktop unit with no battery and an awkward keyboard, and a firmware flaw the company itself confirmed could have extracted the seed, hold it down.",
+      "strengths": [
+        "SafeCard smartcard system praised as innovative for secure seed storage: removable PIN-protected modules, one screen, unlimited wallets",
+        "Connects to MetaMask and every network MetaMask supports, plus Bitcoin; SOL staking reachable via third-party frontends"
+      ],
+      "lacked": "The audit documents a bulky $397 desktop unit with no battery that must stay plugged in, and GridPlus itself confirmed bad firmware could have extracted the seed — a closed-source trust issue one user left over, citing 'they lied'."
+    },
+    {
+      "slug": "keepkey",
+      "whyHere": "KeepKey stays in the order as the budget entry at about $49 with open-source, reproducibly built firmware, a large screen and owners reporting four-plus years of trouble-free use. The catalog card records no staking support and the audit surfaced no working staking flow, so its role on a staking page is deliberately narrow. What keeps it in at all is the price and simplicity; what holds it to seventh is a broken firmware updater, silent developers and stuck 'loading accounts and balances' states.",
+      "strengths": [
+        "About $49 with open-source, reproducibly built firmware and free updates; large screen",
+        "Some owners report four-plus years of trouble-free use"
+      ],
+      "lacked": "The firmware updater is broken for some users and has bricked devices, GitHub issues and support tickets go unanswered, and the audit surfaced no working staking flow — maintenance doubts and a 2021 fault-injection vulnerability window cap trust."
+    },
+    {
+      "slug": "ngrave",
+      "whyHere": "NGRAVE ZERO brings genuinely respected security design — fully air-gapped QR signing with a fingerprint scanner, no USB, Bluetooth or network connections, and a steel Graphene seed backup — and Trustpilot reviewers call it super easy to use. The audit counters with EAL7 certification marketing the community calls misleading (the certificate covers the operating system, not the wallet), official site information outdated by more than three years, a $398–498 price and limited coin support. Staking runs through the Liquid Vault and partners rather than broad native coverage, which caps its purpose score.",
+      "strengths": [
+        "Fully air-gapped QR signing with biometrics and a steel Graphene seed backup, praised as a genuinely secure design",
+        "Trustpilot reviewers call it 'super easy to use'"
+      ],
+      "lacked": "EAL7 certification is marketed as security proof while critics note it certifies the operating system, not the wallet, the official site's information is outdated by more than three years, and the $398–498 price buys limited coin support with staking only via the Liquid Vault and partners."
+    },
+    {
+      "slug": "secux-wallet",
+      "whyHere": "SecuX closes the order: the hardware itself is praised — easy to use, secure, with a large touchscreen — but the audit's key finding demotes it to last: real staking supports only ADA and FIO, far below the 'more than 10,000 coins' its listing leans on. Coins also drop randomly from the balance display, some held coins never appear at all, and a 2025 app update broke Bluetooth for many users. It keeps a slot on confirmed ADA and FIO staking from a well-built device, at the bottom where that limitation is visible.",
+      "strengths": [
+        "Hardware praised as easy to use and secure, with a large touchscreen; the W10 called one of the easiest devices for sends",
+        "Real staking confirmed for ADA and FIO while keys stay on the device; one-time prices from $69 (W10) to $199 (Nifty)"
+      ],
+      "lacked": "Actual staking covers only ADA and FIO — far below the 10,000-coin marketing — and the audit documents coins randomly vanishing from the balance display and Bluetooth breaking for many users after a 2025 app update."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you stake crypto from a hardware wallet?",
+      "a": "Yes — on every wallet in this ranking the companion app prepares the delegation or validator transaction and the hardware signs it internally, so private keys never leave the device's secure chip. Ledger stakes ETH, SOL, DOT, ATOM and ADA natively in its free app, CoolWallet covers ETH, DOT, TRX, SOL, ATOM, ADA and XTZ per its official staking page, and OneKey stakes SOL in-app via Everstake. Rewards come from third-party validators whose commissions vary and are not assured."
+    },
+    {
+      "q": "Do my coins have to leave my cold wallet to stake?",
+      "a": "No — coins stay in the wallet and keys stay offline. The app builds the staking transaction, the device signs it, and the network only ever sees the signed result: Ledger's keys stay in the signer's Secure Element, Tangem's are sealed in certified Samsung EAL6+ chips on the cards, and CoolWallet states its keys are never transmitted over Bluetooth or any network. What you accept instead is the third-party validator's or provider's own fees and commission."
+    },
+    {
+      "q": "Which hardware wallet in this top stakes the most coins?",
+      "a": "Ledger — native staking for ETH, SOL, DOT, ATOM, ADA and more runs inside the free Ledger Wallet app, the widest set on this page. CoolWallet follows with seven major proof-of-stake chains on its official staking page, and OneKey stakes SOL in-app via Everstake, though ETH staking was removed from its V5 app. Check the current supported list before buying: this page's audit caught vendors advertising far more than they deliver — SecuX markets 10,000-plus coins while real staking covers only ADA and FIO."
+    },
+    {
+      "q": "Why are DCENT, Arculus and ELLIPAL not ranked here?",
+      "a": "The UX audit disqualified all three on systemic failures. DCENT users reported XRP funds drained, with multiple independent reports and the company denying responsibility and paying no compensation; Arculus seed restoration could produce different addresses, with coins reported 'sent to nowhere'; and an ELLIPAL anti-tamper wipe destroyed a funded device after a routine transfer. A security product that loses funds or breaks recovery does not belong in a ranking, whatever its specification sheet says."
+    },
+    {
+      "q": "Is staking from a hardware wallet safer than staking on an exchange?",
+      "a": "The key risk is lower: on an exchange the custodian holds your keys, while here the device holds them and only a signed transaction leaves it. The trade-offs are convenience and provider risk — this audit documented frozen funds in in-app swap providers at both Ledger (Changelly) and CoolWallet, so prefer native staking flows over swap detours. Validator commissions and network slashing rules still apply, and no return is assured anywhere."
+    }
+  ],
+  "criteriaFeatures": [
+    "stakingDeFi",
+    "offlineMode"
+  ],
+  "pricingModel": "onetime",
+  "criteriaCategory": "crypto",
+  "sources": [
+    "https://patrickalphac.medium.com/top-9-cryptocurrency-hardware-wallets-for-2025-security-researcher-review-9fcb16d771e0",
+    "https://www.reddit.com/r/ledgerwallet/comments/13lp0vx/ledger_vs_bitbox_vs_trezor",
+    "https://shop.ledger.com/pages/ledger-wallet",
+    "https://github.com/LedgerHQ/ledger-live",
+    "https://www.coolwallet.io/pages/staking",
+    "https://onekey.so",
+    "https://tangem.com",
+    "https://bitbox.swiss"
+  ],
+  "lastUpdated": "2026-11-27"
+}

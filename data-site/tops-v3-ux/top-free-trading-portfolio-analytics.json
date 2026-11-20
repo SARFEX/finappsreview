@@ -1,0 +1,327 @@
+{
+ "slug": "top-free-trading-portfolio-analytics",
+ "apps": [
+  {
+   "slug": "metatrader-5",
+   "uxScore": 14,
+   "confirmed": [
+    "Multi-core tick backtesting and quality historical data praised",
+    "Strong algo trading: MQL5, Python integration, free EAs",
+    "Many traders prefer MT5 over TradingView/MT4 and stay"
+   ],
+   "uxFailures": [
+    "Desktop orders: no drag-and-drop SL/TP without an EA; no mobile trailing stop",
+    "Terminal crashes after the 2026 update; UI lags in volatility",
+    "Free platform pushes EA-store monetization; recommended broker lacks stocks",
+    "Backtests diverge from live results for many strategies"
+   ],
+   "redFlags": [
+    "Crashes and UI lag in volatile moments reported repeatedly; no vendor response"
+   ],
+   "verdict": "Confirmed free algo-trading workhorse: top tester and automation, but dated manual UX, update crashes and EA-store monetization."
+  },
+  {
+   "slug": "webull",
+   "uxScore": 11,
+   "confirmed": [
+    "Customizable watchlists and quality charting praised on desktop",
+    "Desktop app stable and preferred over Schwab/Ally by users",
+    "Rich data: most info users need in one platform"
+   ],
+   "uxFailures": [
+    "$5/month inactivity fee announced for 2026 despite free claims",
+    "Oct 2025 futures outage: stop losses failed, positions switched, no reimbursement",
+    "Users report bad order fills and denied sell-side exits",
+    "Mobile app cluttered with promos; no direct market access"
+   ],
+   "redFlags": [
+    "Outage wiped accounts during trading hours; support silent, reimbursement refused",
+    "Unresponsive template-only customer support reported repeatedly"
+   ],
+   "verdict": "Great free tools and charting, but 2025 futures outage, failed stops, poor fills, new inactivity fee and weak support hurt trust."
+  },
+  {
+   "slug": "moomoo",
+   "uxScore": 14,
+   "confirmed": [
+    "Stable app; users report no crashes",
+    "Fast, responsive support reported by many users",
+    "SIPC-insured regulated broker; promotions seen as genuine"
+   ],
+   "uxFailures": [
+    "High fees for Canada/Australia users despite $0 US commissions",
+    "Deposits take 4+ days on bank name mismatch, not promised 5 minutes",
+    "Support goes silent despite praised responsiveness"
+   ],
+   "redFlags": [
+    "Unanswered support requests after multiple attempts reported"
+   ],
+   "verdict": "Stable, well-supported free platform for US users; fees rise sharply outside US, deposits can stall, support inconsistent."
+  },
+  {
+   "slug": "saxo",
+   "uxScore": 14,
+   "confirmed": [
+    "Interface quality praised over IBKR by long-term users",
+    "Knowledgeable support; users report no problems after 2024 fee cuts"
+   ],
+   "uxFailures": [
+    "Fees remain the dominant complaint versus IBKR/DEGIRO",
+    "BinckBank migration issues reported by former clients (legacy)"
+   ],
+   "redFlags": [],
+   "verdict": "Users praise interface and support; fees stay the main gripe versus low-cost rivals. Solid premium broker, not a bargain."
+  },
+  {
+   "slug": "tastytrade",
+   "uxScore": 11,
+   "confirmed": [
+    "Competitive pricing for high-volume options sellers",
+    "Good margin rates; popular with thetagang options sellers"
+   ],
+   "uxFailures": [
+    "Poor option order fills: stuck at mid, limits unfilled, missed exits",
+    "Desktop 2.0 redesign widely called confusing downgrade",
+    "Fees higher than zero-commission rivals like Robinhood"
+   ],
+   "redFlags": [],
+   "verdict": "Popular with options sellers for pricing and margin, but poor fills, divisive Desktop 2.0 redesign and higher fees draw complaints."
+  },
+  {
+   "slug": "tradestation",
+   "uxScore": 13,
+   "confirmed": [
+    "Charts, layout, order entry and EasyLanguage automation praised",
+    "Fill speed and slippage rated better than peers by some users"
+   ],
+   "uxFailures": [
+    "PFOF means users do not get the fastest/best fills",
+    "Data synchronization glitches reported",
+    "Traders restricted after ~390 trades/day exploiting PFOF",
+    "Some orders require client online, not server-side trigger"
+   ],
+   "redFlags": [],
+   "verdict": "Strong charts and automation; users note PFOF fill trade-offs, data sync glitches and restrictions for hyperactive trading."
+  },
+  {
+   "slug": "alor",
+   "uxScore": 11,
+   "confirmed": [
+    "Transparent commissions and fast terminal in calm markets praised",
+    "Responsive support reported"
+   ],
+   "uxFailures": [
+    "Terminal lags exactly during sharp market moves; orders hang (Oct 2025)",
+    "USD withdrawals discontinued citing correspondent bank requirements"
+   ],
+   "redFlags": [
+    "USD withdrawals halted; withdrawal delays reported pending data updates"
+   ],
+   "verdict": "Decent commissions and support, but terminal lags during volatility, USD withdrawals halted and affiliate license loss adds uncertainty."
+  },
+  {
+   "slug": "renta-4",
+   "uxScore": 9,
+   "confirmed": [
+    "Personal advisor and service quality valued by some clients"
+   ],
+   "uxFailures": [
+    "Custody fees extended to money-market funds angered existing clients",
+    "Fees charged on accounts without movement; called abusive",
+    "Low app store rating (3.04)"
+   ],
+   "redFlags": [],
+   "verdict": "Advisor-led service with a free app, but repeated fee surprises (custody, inactive accounts) and a low app rating erode trust."
+  },
+  {
+   "slug": "freedom-broker",
+   "uxScore": 7,
+   "confirmed": [
+    "Analytics and research praised by some users"
+   ],
+   "uxFailures": [
+    "Withdrawals delayed with unclear processing timelines",
+    "Manual asset-recovery process; small sums eaten by transfer fees"
+   ],
+   "redFlags": [
+    "Withdrawal delays reported repeatedly across sources",
+    "Manual fund-return process after regulatory issues; not all clients made whole"
+   ],
+   "verdict": "Withdrawal delays and a manual asset-recovery process dominate feedback; risky for funds you may need on short notice."
+  },
+  {
+   "slug": "itinvest",
+   "uxScore": 11,
+   "confirmed": [
+    "Reliability rated AAA; users report no withdrawal problems",
+    "Adequate commissions per user reviews"
+   ],
+   "uxFailures": [
+    "Few 2025-specific reviews; structured product returns criticized harshly"
+   ],
+   "redFlags": [],
+   "verdict": "Reputable Russian broker with solid reliability feedback, but recent user data is thin and product-return complaints exist."
+  },
+  {
+   "slug": "thinktrader",
+   "uxScore": 11,
+   "confirmed": [
+    "Fast withdrawals, tight spreads, stable platform per Trustpilot"
+   ],
+   "uxFailures": [
+    "Withdrawal-delay complaints largely unanswered and unresolved",
+    "Slippage claims: stops hit on wicks"
+   ],
+   "redFlags": [
+    "Batch of withdrawal-delay complaints with no resolution or replies"
+   ],
+   "verdict": "Generally positive on spreads and withdrawals, but unanswered withdrawal-delay complaints and stop-slippage claims warrant caution."
+  },
+  {
+   "slug": "forex-com",
+   "uxScore": 13,
+   "confirmed": [
+    "Widely regarded as legit and regulated, safe for US traders",
+    "Good platform quality and pricing per expert reviews"
+   ],
+   "uxFailures": [
+    "Withdrawal delays reported despite 2-5 day promises",
+    "Slippage concerns during volatile sessions"
+   ],
+   "redFlags": [],
+   "verdict": "Legit regulated broker users consider safe; watch withdrawal delays and volatile-session slippage despite solid platforms."
+  },
+  {
+   "slug": "ig",
+   "uxScore": 12,
+   "confirmed": [
+    "Highly trusted, long-regulated broker",
+    "Competitive FX spreads on DMA/agency account (~0.55 pips)"
+   ],
+   "uxFailures": [
+    "Equity/stock CFD spreads called insane",
+    "Pricing data complaints: inaccurate, delayed quotes",
+    "Forced minimum stop distances block scalping"
+   ],
+   "redFlags": [],
+   "verdict": "Strongly regulated with competitive FX pricing, but users slam equity spreads, quote accuracy and stop-distance rules."
+  },
+  {
+   "slug": "oanda",
+   "uxScore": 14,
+   "confirmed": [
+    "Fast execution and transparent pricing; popular with scalpers",
+    "Strong regulation; high trust score"
+   ],
+   "uxFailures": [
+    "NFA fined OANDA $600k (2025) over pricing display error",
+    "User complaint: profitable longs closed and orders missing"
+   ],
+   "redFlags": [],
+   "verdict": "Fast execution and solid regulation; a 2025 NFA fine over pricing display and isolated order complaints are the blemishes."
+  },
+  {
+   "slug": "investmate",
+   "uxScore": 15,
+   "confirmed": [
+    "Praised as clear, simple beginner education with quizzes",
+    "Demo mode lets users learn without risking money"
+   ],
+   "uxFailures": [
+    "No real portfolio analytics: education app, not a trading tool"
+   ],
+   "redFlags": [],
+   "verdict": "Free, well-rated Capital.com education app; good for learning basics but offers no actual portfolio analytics."
+  },
+  {
+   "slug": "fusion-markets",
+   "uxScore": 15,
+   "confirmed": [
+    "Low commissions ($2.25/side) and tight spreads praised",
+    "Withdrawals approved in minutes, arrive same/next day, no internal fees"
+   ],
+   "uxFailures": [
+    "Demo/test environment considered poor",
+    "Crypto spreads wider than competitors",
+    "Some entities offshore-regulated, raising protection questions"
+   ],
+   "redFlags": [],
+   "verdict": "Users confirm genuinely low-cost trading and fast withdrawals; weak demo, mediocre crypto spreads and offshore entities are caveats."
+  },
+  {
+   "slug": "tradingview",
+   "uxScore": 12,
+   "confirmed": [
+    "Best-in-class web charting; huge indicator/community ecosystem",
+    "Continuous development; paid tiers seen as fair by many"
+   ],
+   "uxFailures": [
+    "Free plan cut to 2 indicators and 1 chart per tab; seen as a squeeze",
+    "Price hikes and aggressive paywalling to force upgrades",
+    "Free users get essentially no support"
+   ],
+   "redFlags": [],
+   "verdict": "Superb charting loved by traders, but free tier keeps shrinking (2 indicators, 1 chart) and paywall pressure grows."
+  },
+  {
+   "slug": "interactive-brokers",
+   "uxScore": 14,
+   "confirmed": [
+    "Excellent execution quality (~97.5% fill price) and rock-solid stability",
+    "Trusted, financially strong; users rely on it for long-term custody"
+   ],
+   "uxFailures": [
+    "Clunky UI, buggy account opening, unhelpful error messages",
+    "Slow, unhelpful customer support reported",
+    "Frozen prices during volatile sessions reported"
+   ],
+   "redFlags": [],
+   "verdict": "Top execution and trust, but clunky UX, slow support and occasional price freezes in volatility; not for beginners."
+  },
+  {
+   "slug": "ninjatrader",
+   "uxScore": 8,
+   "confirmed": [
+    "Lifetime license valued; technical support praised by some users"
+   ],
+   "uxFailures": [
+    "Outage left traders unable to manage trades; stop-losses failed",
+    "Accounts frozen for compliance; user with $500k got no reply",
+    "Expensive without lifetime license; $25/month inactivity fee"
+   ],
+   "redFlags": [
+    "Stop-losses failed during outage; traders trapped in positions",
+    "Account frozen with funds held, compliance unresponsive"
+   ],
+   "verdict": "Capable futures platform, but outage reports with failed stop-losses, compliance freezes and licensing costs are serious risks."
+  },
+  {
+   "slug": "stockcharts",
+   "uxScore": 15,
+   "confirmed": [
+    "Respected technical-analysis toolset; SharpCharts and scans praised",
+    "Trustpilot: overwhelmingly great customer experience"
+   ],
+   "uxFailures": [
+    "Free plan limited; full value needs the $14.95/month Basic tier"
+   ],
+   "redFlags": [],
+   "verdict": "Respected charting with strong user satisfaction; the free plan is limited and real value starts at $14.95/month."
+  },
+  {
+   "slug": "koyfin",
+   "uxScore": 15,
+   "confirmed": [
+    "Affordable fundamentals and dashboards; good price-to-data balance",
+    "Recommended in value-investing circles as budget research tool"
+   ],
+   "uxFailures": [
+    "Free plan limits historical data depth and dashboards",
+    "Web-only, no mobile app; some data lags premium terminals"
+   ],
+   "redFlags": [],
+   "verdict": "Well-liked budget fundamentals tool; free tier is shallow and web-only, paid plans from $39/month."
+  }
+ ],
+ "gaps": []
+}

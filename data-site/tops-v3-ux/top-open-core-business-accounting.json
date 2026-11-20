@@ -1,0 +1,272 @@
+{
+  "slug": "top-open-core-business-accounting",
+  "apps": [
+    {
+      "slug": "akaunting",
+      "uxScore": 5,
+      "confirmed": [
+        "Clean, pleasant interface and easy onboarding praised by users",
+        "Free self-hosted core covers basic small-business needs; Docker images decent"
+      ],
+      "uxFailures": [
+        "'Open source' free tier capped at 1 user/1000 invoices; double-entry, payroll, banking are paid add-ons",
+        "License switched GPL to BSL after years of use; users call it bait-and-switch",
+        "Paid modules buggy: Payroll unfit for use, false overdue reminders sent to paid clients",
+        "No trial, no refunds; support ignores paying customers"
+      ],
+      "redFlags": [
+        "License change GPL to BSL against existing users (2023), called 'bait and switch scam'",
+        "Support ignores paying users; charging continued for a discontinued app"
+      ],
+      "verdict": "Interface praised, but paywalled features, BSL license switch and broken paid modules make open source feel deceptive."
+    },
+    {
+      "slug": "bigcapital",
+      "uxScore": 12,
+      "confirmed": [
+        "Looks great, 'really robust'; deployed in 35 minutes via Docker guide",
+        "Adopted as Wave/Xero replacement; rare self-hosted QuickBooks alternative"
+      ],
+      "uxFailures": [
+        "Self-hosting stack overkill: Mongo + MySQL + Redis, upgrades feel unsettling",
+        "API docs 'severely lacking'; no standard bank connectivity ('unusable toy')",
+        "Immature: 'glaring holes', not ready for a typical QuickBooks organization"
+      ],
+      "redFlags": [
+        "2025: domain vanished and releases paused, users asked if project was abandoned; activity resumed by 2026"
+      ],
+      "verdict": "Good-looking, promising self-hosted accounting; heavy stack, immaturity and an abandonment scare undermine trust."
+    },
+    {
+      "slug": "erpnext",
+      "uxScore": 13,
+      "confirmed": [
+        "All-in-one scope praised: accounting, inventory, HR, manufacturing in one place",
+        "Customization above Odoo; implementers ran 18+ client projects without issues",
+        "Free and cost-effective for SMBs (G2 4.5/5)"
+      ],
+      "uxFailures": [
+        "Thin reporting: only minimal accounting reports, 'never feels like complete software'",
+        "v16 'easily the buggiest software'; bugs linger even for paying users",
+        "Documentation immature; navigation confusing and dated vs Odoo"
+      ],
+      "redFlags": [],
+      "verdict": "Powerful free all-in-one ERP loved for scope and customization, but bugs, weak docs and thin reporting tax users."
+    },
+    {
+      "slug": "gnucash",
+      "uxScore": 15,
+      "confirmed": [
+        "Near-flawless double-entry core that deepens understanding of the business",
+        "Replaces paid QuickBooks and Sage for small-business needs"
+      ],
+      "uxFailures": [
+        "Bank sync effectively broken; statements downloaded manually",
+        "No classes/cost centers or bulk editing; reconciliation fixes done by hand",
+        "Mobile app rough: wrong export signs, broken import"
+      ],
+      "redFlags": [],
+      "verdict": "Double-entry workhorse with a flawless core; dated UI, manual bank downloads and a rough mobile app are the price."
+    },
+    {
+      "slug": "icehrm",
+      "uxScore": 9,
+      "confirmed": [
+        "Project alive again: regular 2025 releases, self-updater; some modules moved into open edition"
+      ],
+      "uxFailures": [
+        "Paid self-hosted Pro licence stopped working; email support silent",
+        "Sept 2024 'IceHRM is dead' scare on r/selfhosted pushed users to alternatives",
+        "Poor API and developer documentation"
+      ],
+      "redFlags": [
+        "Paying customers report unresponsive vendor support across multiple reviews",
+        "Community perceived the project abandoned in 2024"
+      ],
+      "verdict": "Community edition revived and improving, but paying self-hosted users hit broken licenses and silence from support."
+    },
+    {
+      "slug": "timetrex",
+      "uxScore": 11,
+      "confirmed": [
+        "Full-featured workforce suite; offline mobile attendance valued in care/trades"
+      ],
+      "uxFailures": [
+        "Steep setup curve; recurring bug complaints",
+        "Pricing opaque: quote-only with mandatory annual contract"
+      ],
+      "redFlags": [],
+      "verdict": "Capable workforce suite per scarce reviews, but steep setup, bugs and opaque quote-only pricing make commitment risky."
+    },
+    {
+      "slug": "orangehrm",
+      "uxScore": 12,
+      "confirmed": [
+        "Easy to deploy; open-source status an 'easy sell' for admins"
+      ],
+      "uxFailures": [
+        "Free Starter edition gated: advanced reporting, projects, time/travel are paid",
+        "Aging UI; mobile app lacks desktop features",
+        "Setup buggy and slow at times; support 'uncaring, slow to respond'"
+      ],
+      "redFlags": [],
+      "verdict": "Solid basic HR that self-hosts easily, but the free edition is thin, UI dated and support mostly for paying customers."
+    },
+    {
+      "slug": "horilla",
+      "uxScore": 11,
+      "confirmed": [
+        "Recommended in r/selfhosted threads as a free HRMS for 40-50 person teams"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Young Django HRMS with genuinely free code and cloud option; real user reviews scarce, so track record is unproven."
+    },
+    {
+      "slug": "compiere",
+      "uxScore": 7,
+      "confirmed": [],
+      "uxFailures": [
+        "Community edition dormant; development now lives in the commercial Aptean product",
+        "Users seeking living software are pointed to forks (ADempiere, iDempiere)"
+      ],
+      "redFlags": [
+        "Community edition effectively abandoned; project overtaken by its own forks"
+      ],
+      "verdict": "Historic ERP whose free community edition is dormant; those wanting living software are sent to its forks."
+    },
+    {
+      "slug": "axelor",
+      "uxScore": 13,
+      "confirmed": [
+        "Praised for flexibility and low-code customization; credible open-source Odoo alternative"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Open AGPL suite praised for flexibility and low-code customization; user feedback sparse but no red flags surfaced."
+    },
+    {
+      "slug": "etendo",
+      "uxScore": 11,
+      "confirmed": [
+        "Ex-Openbravo engineers provide continuity and a migration path for stranded Openbravo users"
+      ],
+      "uxFailures": [
+        "New FUTIT components distributed commercially; independent user reviews essentially absent"
+      ],
+      "redFlags": [],
+      "verdict": "Openbravo continuation by ex-Openbravo engineers; promising for migrants, but user experience is undocumented."
+    },
+    {
+      "slug": "flectra",
+      "uxScore": 8,
+      "confirmed": [
+        "Small formal review base finds the interface intuitive and implementation easy"
+      ],
+      "uxFailures": [
+        "Fork of Odoo 11 (2017) fallen years behind; 'no development or expertise coming'"
+      ],
+      "redFlags": [
+        "Community consensus: development effectively stalled, fork cannot keep up with Odoo"
+      ],
+      "verdict": "An Odoo 11 fork widely seen as stalled; reviewers find it easy, but the community sees no development momentum."
+    },
+    {
+      "slug": "openbravo",
+      "uxScore": 10,
+      "confirmed": [
+        "Strong retail reviews: fastest ERP-POS sync, dependable community and support"
+      ],
+      "uxFailures": [
+        "Classic ERP modules withdrawn from the free edition; product pivoted to retail commerce",
+        "General accounting users pushed to commercial tiers or the Etendo fork"
+      ],
+      "redFlags": [
+        "Classic ERP declared EOS/EOL for non-retail customers; continuation only via Etendo fork"
+      ],
+      "verdict": "Now a retail commerce platform; classic free ERP withdrawn, leaving accounting users to migrate to Etendo."
+    },
+    {
+      "slug": "metasfresh",
+      "uxScore": 7,
+      "confirmed": [
+        "ADempiere heritage and feature depth praised for food and wholesale SMEs"
+      ],
+      "uxFailures": [
+        "Community edition development slowed; last release 2023; issue triage reduced",
+        "Complex setup; forum troubleshooting threads date back years"
+      ],
+      "redFlags": [
+        "Vendor focus shifted to commercial hosting; community edition stale since 2023"
+      ],
+      "verdict": "Deep food-industry ERP whose community edition has stalled since 2023; vendor energy now sits in commercial hosting."
+    },
+    {
+      "slug": "turbocash",
+      "uxScore": 12,
+      "confirmed": [
+        "Solid double-entry ledger core; some users praise ease of use and support"
+      ],
+      "uxFailures": [
+        "Dated, clunky interface; corrupt downloads reported on SourceForge",
+        "'Free' but support and plugins add costs; 'it is rather costly' per G2 reviewer"
+      ],
+      "redFlags": [],
+      "verdict": "Free Windows double-entry veteran with a solid core; dated UI, corrupt downloads and paid extras dim the promise."
+    },
+    {
+      "slug": "odoo",
+      "uxScore": 12,
+      "confirmed": [
+        "Strong price-to-feature ratio versus SaaS rivals; modular app ecosystem valued"
+      ],
+      "uxFailures": [
+        "Community edition hobbled by design: accounting localization and key workflows Enterprise-only",
+        "Configuration called 'a nightmare'; users report deep regret after implementations",
+        "Community edition has no official support: self-service or paid partner"
+      ],
+      "redFlags": [],
+      "verdict": "Capable ERP with real value, but the free Community edition is deliberately limited and setup complexity drives regret."
+    },
+    {
+      "slug": "frappe-books",
+      "uxScore": 15,
+      "confirmed": [
+        "Genuinely free with open data formats; called 'best free option' for self-hosters",
+        "Easier to learn than ERPNext; suits freelancers and small business"
+      ],
+      "uxFailures": [
+        "Feature set limited versus ERPNext; not for complex businesses"
+      ],
+      "redFlags": [],
+      "verdict": "Clean free accounting with open formats and a gentle learning curve; limited scope is the only recurring caveat."
+    },
+    {
+      "slug": "invoice-ninja",
+      "uxScore": 12,
+      "confirmed": [
+        "Free Freshbooks-like invoicing with no per-user fees; some self-hosters stay for years"
+      ],
+      "uxFailures": [
+        "Removing branding needs paid white-label license; price raised without notice (2026)",
+        "v5 uses Elastic License v2: self-hosting free but not open source",
+        "Email sending breaks; dated UI; v5 migration pushed a 7-year user away"
+      ],
+      "redFlags": [
+        "White-label fee raised unilaterally without notification (2026)"
+      ],
+      "verdict": "Workable free invoicing with no per-user fees, but ELv2 licensing, fee hikes and email quirks erode goodwill."
+    },
+    {
+      "slug": "invoiceshelf",
+      "uxScore": 11,
+      "confirmed": [],
+      "uxFailures": [
+        "Trails Invoice Ninja in client portals, payment gateways and auto-billing"
+      ],
+      "redFlags": [],
+      "verdict": "Community fork keeping the Crater lineage alive; functional invoicing, fewer payment features, scarce reviews."
+    }
+  ],
+  "gaps": []
+}

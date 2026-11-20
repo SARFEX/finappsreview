@@ -1,0 +1,77 @@
+{
+  "slug": "top-subscription-trackers-offline",
+  "candidates": [
+    {
+      "name": "Bobby",
+      "domain": "bobbyapp.co",
+      "note": "Классический оффлайн-трекер подписок: ручной ввод, без аккаунта и банковской привязки; бесплатно до 5 подписок, разовая покупка ~$1.99 снимает лимит. CNBC Select — «Best free service»; эталон в этой нише.",
+      "slugIfKnown": "bobby"
+    },
+    {
+      "name": "Subby",
+      "domain": "subby.online",
+      "note": "«No bank login. No account» — прямой аналог Bobby для Android (теперь и iOS); бесплатный тариф без ограничений, PRO за разовый платёж. Часто встречается в reddit-тредах (r/povertyfinance, r/micro_saas).",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "Tilla",
+      "domain": "play.google.com",
+      "note": "Android-трекер от Pavel Rekun: полностью оффлайн, без аккаунта, уведомления о списаниях, календарь и виджеты; разовая Premium-оплата (~$3–5), без подписки «на трекер подписок».",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "TrackMySubs",
+      "domain": "trackmysubs.com",
+      "note": "Мануальный веб-трекер без банковской привязки, заточен под бизнес/команды; стабильно попадает в сравнения вместе с Bobby, Subby, Rocket Money и Emma.",
+      "slugIfKnown": "trackmysubs"
+    },
+    {
+      "name": "Wallos",
+      "domain": "wallosapp.com",
+      "note": "Open-source self-hosted трекер регулярных расходов (GitHub ellite/wallos); полная собственность на данные, есть неофициальный Android-клиент. В списках «best self-hosted subscription trackers» рядом с SubTrackr.",
+      "slugIfKnown": "wallos"
+    },
+    {
+      "name": "Orbit",
+      "domain": "apps.apple.com",
+      "note": "iOS-трекер с 12+ размерами виджетов, импортом скриншотов и алертами о конверсии триала; Orbit Plus — разовая покупка (~$3 на лаунче), всё локально на устройстве, без привязки банка.",
+      "slugIfKnown": "orbit"
+    },
+    {
+      "name": "ReSubs",
+      "domain": "resubs.app",
+      "note": "Кроссплатформенный (iOS+Android) бесплатный трекер без лимита подписок: алерты о продлениях, аналитика трат и «скрытых расходов».",
+      "slugIfKnown": "resubs"
+    },
+    {
+      "name": "Duefolio",
+      "domain": "apps.apple.com",
+      "note": "Privacy-first трекер подписок без банковской привязки; Duefolio Pro — разовая покупка (кастомные подписки, разбор банковской выписки, P&L, виджет). Продвигался разработчиком на reddit.",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "SubZen",
+      "domain": "subzen.app",
+      "note": "Простой веб-трекер регулярных расходов; в ранних упоминаниях (r/macapps) подавался как «без аккаунта и разрешений», сейчас — forever-free аккаунт-модель. Небольшой indie-проект.",
+      "slugIfKnown": ""
+    },
+    {
+      "name": "Subtracker",
+      "domain": "subtracker.io",
+      "note": "Мануальный PWA-трекер без банковской связи, общие воркспейсы до 10 человек, бесплатный экспорт CSV/JSON на всех тарифах; продвинутые функции (напоминания, алерты о повышении цены) в Plus ~$5.90/мес.",
+      "slugIfKnown": "subtracker"
+    }
+  ],
+  "sponsorshipNotes": "Тема нишевая и почти без классических партнёрок: многие «топы» (subtracker.io/best/..., сравнения на Medium) пишут сами вендоры — Subtracker продвигает себя в собственных подборках, indie-разработчики (Duefolio, локальные трекеры с r/SideProject, r/iosdev) самопиарятся на reddit. Крупные обзорщики (CNBC Select, Tom's Guide) в первую очередь продвигают банковско-связанные сервисы с партнёрскими выплатами (Rocket Money, Quicken Simplifi, PocketGuard, Emma) — они не оффлайн-трекеры и в этот топ по теме не подходят; их порядок мест в подборках игнорировать.",
+  "sources": [
+    "https://www.cnbc.com/select/best-subscription-trackers",
+    "https://bobbyapp.co",
+    "https://subby.online",
+    "https://play.google.com/store/apps/details?id=com.pavelrekun.tilla",
+    "https://github.com/ellite/wallos",
+    "https://subtracker.io/best/best-subscription-manager-apps-2026",
+    "https://apps.apple.com/bb/app/subscription-tracker-orbit/id6692620188",
+    "https://resubs.app",
+    "https://www.reddit.com/r/micro_saas/comments/1npdacl"
+  ]
+}

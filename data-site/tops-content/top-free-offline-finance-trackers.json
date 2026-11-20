@@ -1,77 +1,201 @@
 {
  "slug": "top-free-offline-finance-trackers",
  "title": "Best Free Offline Finance Tracker Apps in 2026",
- "description": "Bluecoins, Monefy and Fingrom are the best free offline finance trackers: manual entries, multi-currency ledgers and no bank login, with no internet needed.",
- "intro": "Bluecoins, onbalance and Monefy are the best free offline finance trackers in 2026 — manual-entry ledgers stored on the device, no bank login and no internet needed. Bluecoins pairs multi-currency budgets with QIF/CSV import and a one-time $15.99 upgrade, onbalance is free and ad-free with on-device encryption, Monefy keeps a minimal premium subscription, and Fingrom has no paid tier at all.\n\nDesktop suites such as HomeBank, Money Manager Ex, KMyMoney and hledger have kept ledgers on local files for decades. If a free tier plus a one-time upgrade sounds more realistic than strictly free, the [offline budget trackers top](/top/top-offline-budget-trackers-freemium/) compares the freemium field in the same offline, manual-entry vein.",
+ "description": "hledger, Money Manager Ex and HomeBank lead the free offline finance trackers of 2026: manual entries, local ledgers, no bank login, audited user experience.",
+ "intro": "An offline finance tracker does its work on the device you are holding: you enter the transaction yourself — a cash payment, a card charge, a move between your own accounts — and the ledger is written to local storage rather than to somebody's cloud. Nothing here depends on a bank login, an account with the vendor, or even a network connection. To make this page a real shortlist, the catalog was filtered on four hard requirements alongside the free price tag: offline mode, manual transaction entry, multi-currency accounts and expense tracking.\n\nThe ranking itself follows the catalog's v3 methodology, which adds an audit of real user reports to the formal factors (purpose, platforms, pricing, liveness, privacy). A feature list alone cannot hold a position: tools whose updates broke core functions or whose free tiers gate the basics are scored down, and confirmed day-to-day experience decides who reaches the podium.",
+ "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Nine of the twelve ranked apps pass it as written; the remaining three — Money Manager Expense & Budget, AndroMoney and Monefy — carry a freemium tag in the catalog, and they keep their places only because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance sits out for a formal rather than an audited reason: the catalog files it under business accounting, and it is covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
  "order": [
-  "bluecoins",
-  "onbalance",
-  "monefy",
-  "fingrom",
+  "hledger",
   "money-manager-ex",
   "homebank-2",
   "flow",
   "kmymoney",
-  "flowgraph",
-  "tally",
   "skrooge",
-  "hledger"
+  "fingrom",
+  "tally",
+  "flowgraph",
+  "money-manager-expense-budget",
+  "andromoney",
+  "monefy"
  ],
  "top3": [
   {
-   "slug": "bluecoins",
-   "whyHere": "Bluecoins holds first place: budgets, detailed reports and charts, accounts in several currencies, and statement import through QIF and CSV — the usual migration route from Quicken or MS Money. Every entry is typed by hand and works with no network; the official FAQ promises the app never logs into your bank. Pricing of its single paid tier is in the strengths below.",
+   "slug": "hledger",
+   "whyHere": "hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
    "strengths": [
-    "Offline ledger with budgets, detailed reports and charts, and accounts in several currencies — all maintained by hand",
-    "QIF and CSV statement import — a direct migration path from Quicken or MS Money (catalog record and App Store listing)",
-    "Bluecoins+ removes ads for a one-time $15.99 (App Store IAP listing); the developer says it is never a subscription"
+    "Rule-based CSV import rated extremely efficient by users (r/plaintextaccounting)",
+    "Plain-text double-entry journal — diffs and versions like source code, full data ownership",
+    "Multi-currency plus crypto, investments, time tracking and cash-flow projection, all offline",
+    "Audit verdict 15/20 with zero failures and zero red flags"
    ],
-   "lacked": "Ads ship in the free Android version, the iOS release (December 2022) has a far smaller user base than the Android original, and there is no web or desktop build."
+   "lacked": "Entry is manual in an editor or terminal, and users point out that Fava, the Beancount interface, looks more polished."
   },
   {
-   "slug": "onbalance",
-   "whyHere": "onbalance takes the second spot as the fully free entry: transactions are typed by hand on iOS/iPadOS and Android, the app works offline, and supported currencies include crypto. Device-to-device sync is end-to-end encrypted, so the developer cannot read the data. It stays behind Bluecoins, which adds reports and charts, and it is built for solopreneurs and small-business owners.",
+   "slug": "money-manager-ex",
+   "whyHere": "Money Manager Ex lands in second place as the veteran here — version one shipped in 2006 — and users still put it forward as the free open-source answer to paid desktop trackers, calling it solid and simple for budgeting. Accounts, budgets, recurring transactions, stock tracking and net worth sit in one local, AES-encrypted file on Windows, macOS and Linux, with Android and iOS apps for logging spending away from the desk. It is completely free with no ads, and the ledger remains local unless you move it yourself.",
    "strengths": [
-    "Free with no ads or in-app purchases",
-    "End-to-end encrypted sync between devices",
-    "Multi-currency including crypto, fully offline"
+    "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
+    "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
+    "Users keep recommending it as the free alternative to paid tools (r/actualbudgeting, 2025)"
    ],
-   "lacked": "No web client and no dedicated desktop build (the iOS app does install on Apple-silicon Macs), and lighter reporting than the leaders."
+   "lacked": "Development moves slowly and the interface adds clicks to common actions; on Android the cash-flow report only runs across all accounts rather than a selected one."
+  },
+  {
+   "slug": "homebank-2",
+   "whyHere": "HomeBank takes third place with the cleanest audit in the ranking: users call it the easiest to use and the most updated of the free desktop suites — ahead of GnuCash, Skrooge and KMyMoney — with no failures and no red flags anywhere. The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
+   "strengths": [
+    "Judged the easiest to use and most updated free desktop tracker against GnuCash, Skrooge and KMyMoney",
+    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
+    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+   ],
+   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+  }
+ ],
+ "apps": [
+  {
+   "slug": "hledger",
+   "whyHere": "hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
+   "strengths": [
+    "Rule-based CSV import rated extremely efficient by users (r/plaintextaccounting)",
+    "Plain-text double-entry journal — diffs and versions like source code, full data ownership",
+    "Multi-currency plus crypto, investments, time tracking and cash-flow projection, all offline",
+    "Audit verdict 15/20 with zero failures and zero red flags"
+   ],
+   "lacked": "Entry is manual in an editor or terminal, and users point out that Fava, the Beancount interface, looks more polished."
+  },
+  {
+   "slug": "money-manager-ex",
+   "whyHere": "Money Manager Ex lands in second place as the veteran here — version one shipped in 2006 — and users still put it forward as the free open-source answer to paid desktop trackers, calling it solid and simple for budgeting. Accounts, budgets, recurring transactions, stock tracking and net worth sit in one local, AES-encrypted file on Windows, macOS and Linux, with Android and iOS apps for logging spending away from the desk. It is completely free with no ads, and the ledger remains local unless you move it yourself.",
+   "strengths": [
+    "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
+    "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
+    "Users keep recommending it as the free alternative to paid tools (r/actualbudgeting, 2025)"
+   ],
+   "lacked": "Development moves slowly and the interface adds clicks to common actions; on Android the cash-flow report only runs across all accounts rather than a selected one."
+  },
+  {
+   "slug": "homebank-2",
+   "whyHere": "HomeBank takes third place with the cleanest audit in the ranking: users call it the easiest to use and the most updated of the free desktop suites — ahead of GnuCash, Skrooge and KMyMoney — with no failures and no red flags anywhere. The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
+   "strengths": [
+    "Judged the easiest to use and most updated free desktop tracker against GnuCash, Skrooge and KMyMoney",
+    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
+    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+   ],
+   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+  },
+  {
+   "slug": "flow",
+   "whyHere": "Flow takes fourth as the mobile-first open-source pick: one Flutter codebase covers Android, iOS, Linux and macOS, the app works fully offline with no trackers or analytics, and it accepts unlimited accounts and currencies, cryptocurrencies included. Users call it underrated and feature-complete — one says it solved the problems they had with Paisa — and on r/iosapps it is recommended as free with no ads and no subscriptions. It stands below the desktop podium because recording is its entire job: budgets, goals and statement import are missing.",
+   "strengths": [
+    "No ads, no subscriptions, no account; fully offline with no trackers or analytics",
+    "Unlimited accounts and currencies, cryptocurrencies included, across Android, iOS, Linux and macOS",
+    "CSV and PDF export plus device backups keep the ledger portable"
+   ],
+   "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
+  },
+  {
+   "slug": "kmymoney",
+   "whyHere": "KMyMoney holds fifth as the double-entry KDE manager: the catalog pairs bank reconciliation with investment tracking, net worth, budgets, reports and charts, and multi-currency accounts on Windows, macOS and Linux. Users find it easier to approach than GnuCash for home finance. The audit keeps it off the podium, though: multi-currency reports convert to the base currency incorrectly — its multi-currency support cannot be taken at face value — and balance errors plus unsaved ledger entries have been reported on r/kde.",
+   "strengths": [
+    "Free open source under the GPL: double-entry accounting, bank reconciliation, investments and net worth",
+    "Users report it is more approachable than GnuCash for personal home finance",
+    "Budgets, reports and charts and multi-currency accounts on Windows, macOS and Linux"
+   ],
+   "lacked": "Multi-currency reports misbehave in practice — base-currency conversion comes out wrong — and balance errors and unsaved entries have been reported."
+  },
+  {
+   "slug": "skrooge",
+   "whyHere": "Skrooge takes sixth as the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
+   "strengths": [
+    "Free open source with budgets, reports and charts and multi-currency handling",
+    "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
+    "Interface translated into dozens of languages"
+   ],
+   "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
+  },
+  {
+   "slug": "fingrom",
+   "whyHere": "Fingrom takes seventh on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
+   "strengths": [
+    "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS",
+    "Free, open source, no ads and no paid tier; budgets, goals, bill reminders and cash-flow projection built in",
+    "Multi-currency with crypto, offline mode and manual entry; data stays local with encrypted P2P sync"
+   ],
+   "lacked": "No independent user reviews or store ratings exist yet to confirm the experience, and the catalog lists no bank statement import."
+  },
+  {
+   "slug": "tally",
+   "whyHere": "Tally takes eighth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
+   "strengths": [
+    "Completely free with no ads or purchases; permissive MIT license and an F-Droid listing",
+    "Offline-only Android tracking with no account; one tap per expense and per-ledger currencies",
+    "Bill reminders and simple reports included"
+   ],
+   "lacked": "Android only and deliberately minimal — no budgets or goals — and no independent user reviews have surfaced."
+  },
+  {
+   "slug": "flowgraph",
+   "whyHere": "FlowGraph takes ninth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+   "strengths": [
+    "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
+    "Data stored only on the device; no bank connections",
+    "Free with no in-app purchases declared; automatic conversion between the currencies an account holds"
+   ],
+   "lacked": "iPhone only — no iPad, Android, web or desktop version — and no independent reviews or public ratings yet."
+  },
+  {
+   "slug": "money-manager-expense-budget",
+   "whyHere": "Money Manager Expense & Budget enters at tenth as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
+   "strengths": [
+    "Strongest confirmed mobile record here: 4.8/5 on both major stores with roughly 459K ratings in the catalog",
+    "Offline-first manual tracking with dense double-entry reporting; collects no user data per a 2026 privacy analysis",
+    "The free version works offline as a daily expense ledger"
+   ],
+   "lacked": "The free version plays loud intrusive ads after every entry, and recurring payments cannot be edited or discontinued once set."
+  },
+  {
+   "slug": "andromoney",
+   "whyHere": "AndroMoney takes eleventh as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+   "strengths": [
+    "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
+    "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
+    "Offline use on Android, iOS and the web; Dropbox or Google Drive sync arrives with the paid Pro version"
+   ],
+   "lacked": "The budget feature miscalculates — budgeted amounts are pre-deducted incorrectly — and the free Android version is ad-supported."
   },
   {
    "slug": "monefy",
-   "whyHere": "Monefy is the fast entry of the podium: a purchase takes one or two taps, the database lives on the phone, and nothing needs a network. Sync goes only to your personal Google Drive or Dropbox account — a bank is never in the loop. The official site counts 150+ currencies and 25+ languages, so the free core already does the manual, offline, multi-currency tracking this top is about. The upgrade path is the caveat, detailed in the lacked line below.",
+   "whyHere": "Monefy closes the ranking with the fastest entry of any app here — a purchase takes one or two taps, no sign-up — and its loyalty is real: the audit cites users staying two to eight years, while optional sync goes only to your personal Google Drive or Dropbox. It finishes last because its free tier fails this top's core promise: basic actions are locked behind the auto-renewing Premium subscription, and buyers of the old one-time license report it does not carry over when switching devices or moving from Android to iOS.",
    "strengths": [
-    "One or two taps per transaction, no sign-up required, no bank login anywhere in the flow",
-    "Data stays on the device; optional sync goes to your personal Google Drive or Dropbox account",
-    "150+ currencies and 25+ languages per the official site, with simple budgeting on top"
+    "One or two taps per transaction, no sign-up, no bank login anywhere in the flow",
+    "Data stays on the device; optional sync runs only through your own Google Drive or Dropbox",
+    "Long-term loyalty confirmed: users report staying two to eight years; 150+ currencies per the official site"
    ],
-   "lacked": "The upgrade is an auto-renewing subscription rather than a one-time unlock — Monefy Premium shows $59.99 in the US App Store without stating the billing period — and reporting stays basic."
+   "lacked": "The free version is locked so heavily that basic actions need the Premium subscription, and old one-time licenses do not restore on device or platform switches."
   }
  ],
  "faq": [
   {
    "q": "What is the best free budget app that works completely offline?",
-   "a": "On this ranking it is Bluecoins: budgets, detailed reports and charts, accounts in several currencies and QIF/CSV statement import, all maintained by hand with no network — and its official FAQ promises the app never logs into your bank. The free Android version shows ads, and Bluecoins+ removes them for a one-time $15.99. Monefy is the faster option — one or two taps per purchase with 150+ currencies — while Fingrom is the completely free one: open source, no ads and no upgrade tier at all."
+   "a": "On this ranking hledger leads: its plain-text double-entry journal works fully offline and users rate its rule-based CSV import extremely efficient — but the workflow is a command line and a text editor. Right behind it, HomeBank and Money Manager Ex are the point-and-click desktop picks, confirmed as the easiest to use and the most-recommended free alternative to paid tools. On a phone, Tally is completely free with no ads, and Money Manager Expense & Budget carries the strongest confirmed mobile record — 4.8/5 on both major stores with hundreds of thousands of ratings."
   },
   {
    "q": "Do budget apps need internet?",
-   "a": "No — not the ones ranked here. Offline mode is a selection criterion on this page, so every listed app records transactions without a network. Bluecoins keeps its ledger in a local database, Monefy stores data on the phone, Fingrom runs from local storage, and the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge and hledger — work on local files. Where cloud features exist, they are optional and use your own accounts, like Monefy's opt-in sync to your personal Google Drive or Dropbox."
+   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the twelve records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example Monefy's opt-in sync with your personal Google Drive or Dropbox."
   },
   {
    "q": "Which budget apps don't require linking a bank?",
-   "a": "None of the podium picks asks for one: Bluecoins' official FAQ says the app never signs into a bank account, Monefy runs with no bank connections, and Fingrom is offline from local storage. Most ranked apps have no bank integration either — the desktop suites keep everything on local files — and statements arrive as QIF, OFX or CSV files instead of a live connection. KMyMoney is the lone exception that can download statements directly once you configure the connection; manual entry works with or without it."
+   "a": "None of the ranked apps asks for one — manual entry is a selection criterion and bank feeds play no part in the ranking. Statements reach the ledger as files instead: Money Manager Ex imports QIF and CSV, HomeBank takes OFX, QIF and CSV, and hledger converts CSV through its rule files. HomeBank and KMyMoney add reconciliation tools for matching your ledger against the bank's own records, and no ranked app connects to your accounts on its own."
   },
   {
    "q": "Can I record expenses offline and sync later?",
-   "a": "Yes. Every app here records by hand with no network, and syncing, where it exists, is optional and goes only to your own accounts: Monefy syncs only when you ask, to your personal Google Drive or Dropbox account, so a bank is never in the loop. The desktop suites keep ledgers in local files you back up yourself, and onbalance even encrypts its optional device-to-device sync end-to-end, so the developer cannot read the data."
+   "a": "Yes. Every app here records by hand with no network, and syncing, where it exists, is optional and stays within your own accounts: Monefy syncs on request to your personal Google Drive or Dropbox, AndroMoney reserves cloud sync for its paid Pro version, and Fingrom syncs peer-to-peer between your own devices over encryption. The desktop suites keep ledgers in local files that you back up yourself, and hledger's plain-text journal diffs and versions like source code."
   },
   {
    "q": "Which free expense trackers have no account or sign-up?",
-   "a": "The podium picks all run without one: Monefy needs no sign-up and stores data on the phone, Bluecoins works from its local database, and Fingrom ships free and open source with no ads and no upgrade tier. Outside the podium, Flow installs with no ads, no subscriptions and no account, and Tally is offline-only with no account required, installable from F-Droid. Account-free is the norm on this page — offline mode and manual entry are selection criteria here, and cloud backups, where they exist, are optional."
+   "a": "Account-free is the norm on this page: Tally works offline-only with no account, Flow installs with no ads, no subscriptions and no account, Fingrom ships free and open source with no upgrade tier, and the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge — have no sign-up by design. Monefy also skips sign-up, though its free tier keeps basic actions behind the Premium subscription."
   }
  ],
- "why": "Free and offline usually pull in opposite directions: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge. This page holds both demands at once. The catalog's formal filter for this top is strict — pricing model 'free', the personal-finance category, offline mode, manual transactions, multi-currency accounts and expense tracking — and nine of the twelve ranked apps pass it as written. The three exceptions are editorial calls, each stated on its card. Bluecoins and Monefy carry the catalog's freemium pricing model — a free core funded by ads plus paid extras — yet their free tiers already do the manual, offline, multi-currency tracking this top is about. onbalance is filed under business accounting rather than personal finance, yet its whole design is manual, offline, multi-currency tracking, which is why it takes second place. The Top 3 was picked by hand to show three different answers to the same brief — a completely free app, a freemium ledger funded by ads plus a one-time upgrade, and a freemium tracker with an optional subscription — because no single free model suits everyone. Wherever a paid tier exists next to a free core, the page names its price and what it unlocks.",
  "criteriaFeatures": [
   "offlineMode",
   "manualTransactions",
@@ -80,127 +204,15 @@
  ],
  "pricingModel": "free",
  "criteriaCategory": "personal-finance",
- "apps": [
-  {
-   "slug": "bluecoins",
-   "whyHere": "Bluecoins holds first place: budgets, detailed reports and charts, accounts in several currencies, and statement import through QIF and CSV — the usual migration route from Quicken or MS Money. Every entry is typed by hand and works with no network; the official FAQ promises the app never logs into your bank. Pricing of its single paid tier is in the strengths below.",
-   "strengths": [
-    "Offline ledger with budgets, detailed reports and charts, and accounts in several currencies — all maintained by hand",
-    "QIF and CSV statement import — a direct migration path from Quicken or MS Money (catalog record and App Store listing)",
-    "Bluecoins+ removes ads for a one-time $15.99 (App Store IAP listing); the developer says it is never a subscription"
-   ],
-   "lacked": "Ads ship in the free Android version, the iOS release (December 2022) has a far smaller user base than the Android original, and there is no web or desktop build."
-  },
-  {
-   "slug": "onbalance",
-   "whyHere": "onbalance holds second place here by editorial call: the catalog files it under business accounting, yet as a finance tracker it satisfies every requirement of this top — manual entry, offline mode, multi-currency records and expense tracking, completely free.",
-   "strengths": [
-    "Free outright on both stores: no price, no ad label, no in-app purchases (App Store and Google Play listings)",
-    "Offline-first with on-device encryption; even device-to-device sync is end-to-end encrypted, so the developer cannot read the data",
-    "Cash-flow projection flags future gaps; several ventures, shared access and currencies from fiat to crypto are in the free app"
-   ],
-   "lacked": "Aimed at solopreneurs and micro-businesses more than at pure personal finance, with no web version and no full desktop build (the iOS app does install on Apple-silicon Macs); public ratings have not accumulated yet."
-  },
-  {
-   "slug": "monefy",
-   "whyHere": "Monefy is the fast entry of the podium: a purchase takes one or two taps, the database lives on the phone, and nothing needs a network. Sync goes only to your personal Google Drive or Dropbox account — a bank is never in the loop. The official site counts 150+ currencies and 25+ languages, so the free core already does the manual, offline, multi-currency tracking this top is about. The upgrade path is the caveat, detailed in the lacked line below.",
-   "strengths": [
-    "One or two taps per transaction, no sign-up required, no bank login anywhere in the flow",
-    "Data stays on the device; optional sync goes to your personal Google Drive or Dropbox account",
-    "150+ currencies and 25+ languages per the official site, with simple budgeting on top"
-   ],
-   "lacked": "The upgrade is an auto-renewing subscription rather than a one-time unlock — Monefy Premium shows $59.99 in the US App Store without stating the billing period — and reporting stays basic."
-  },
-  {
-   "slug": "fingrom",
-   "whyHere": "Fingrom holds position four as the desktop-grade free option of the ranking: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS and Linux, on the web and on Android and iOS — the widest platform coverage in this top. It passes the same formal filter as the podium — free, manual transactions, offline mode, multi-currency including crypto, expense tracking — and adds budgets, goals, recurring payments, bill reminders and cash-flow projection, with data stored locally and P2P sync between devices over encryption. It ranks below the podium because the catalog records no store ratings or adoption figures for it, while the three above carry measurable verdicts or an editorial case.",
-   "strengths": [
-    "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS — free, open source, no ads",
-    "Passes the full filter: offline mode, manual transactions, multi-currency with crypto support, expense tracking — plus budgets, goals and bill reminders",
-    "Local data with encrypted P2P sync between devices, plus cash-flow projection"
-   ],
-   "lacked": "The catalog records no store ratings or adoption figures, there is no automatic bank import, and reporting depth stops short of tax or investment tracking."
-  },
-  {
-   "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex takes position five as the veteran open-source manager: its first version came out in 2006, and investment tracking and net worth live in the same ledger as budgets, reports and charts. Android and iOS apps carry it to phones, and QIF/CSV import covers the migration from older desktop software. The data file is AES-encrypted and stored locally by default. It sits below Fingrom because Fingrom covers more of the tracker checklist — a web build, savings goals and bill reminders on top of the same manual offline ledger — while Money Manager Ex answers with investment and net-worth tracking.",
-   "strengths": [
-    "Completely free open source with no ads; Windows, macOS and Linux builds plus Android and iOS apps",
-    "Investment tracking and net worth sit alongside budgets and recurring transactions",
-    "QIF and CSV statement import; the ledger file stays local unless you move it"
-   ],
-   "lacked": "No bank sync — statements come in via QIF/CSV only — and the catalog lists no public store ratings for it."
-  },
-  {
-   "slug": "homebank-2",
-   "whyHere": "HomeBank takes position six as the veteran desktop option: a free desktop accounting program for Linux, Windows and macOS that has been evolving since the mid-1990s, with bank reconciliation and multi-currency accounts built in and filters and charts for month-end review. It ranks below Money Manager Ex because the open-source ledger above it adds investment tracking, net worth and Android and iOS apps, while HomeBank stays desktop-only.",
-   "strengths": [
-    "Free open source under GPL-2.0-or-later, in continuous development since the mid-1990s",
-    "Bank reconciliation and multi-currency accounts sit alongside budgets, categories, filters and charts",
-    "OFX, QIF and CSV statement import, with everything kept on the local disk"
-   ],
-   "lacked": "Desktop only — no mobile companion app — and there are no public store ratings in the catalog."
-  },
-  {
-   "slug": "flow",
-   "whyHere": "Flow takes position seven as the open-source Flutter pick: one project that ships Android, iOS, Linux and macOS clients, with geotags, tags and attachments on entries and unlimited accounts and currencies, cryptocurrencies included. The feature set records rather than plans: budgets and goals are absent. It ranks below HomeBank because the desktop suite pairs the same offline manual ledger with budgets, bank reconciliation and chart reports, while Flow records without planning tools and has no statement import.",
-   "strengths": [
-    "No ads, no subscriptions and no account — install and start recording",
-    "Unlimited accounts and currencies including cryptocurrencies; works fully offline",
-    "CSV/PDF export and device backups keep the ledger portable"
-   ],
-   "lacked": "It is an expense and income tracker, not a planner — no budgets or goals module — and no statement import."
-  },
-  {
-   "slug": "kmymoney",
-   "whyHere": "KMyMoney takes position eight as the double-entry KDE manager: bank reconciliation, investment and net-worth tracking sit next to budgets, reports and charts. It mirrors commercial programs such as Microsoft Money and Quicken, and it is the only entry in this ranked list that can also download statements directly once you configure the connection. It ranks below Flow because Flow keeps the same free manual ledger in your pocket on Android and iOS, while KMyMoney is desktop-only and needs manual setup before direct download works.",
-   "strengths": [
-    "Free open source under the GPL, maintained by the KDE community",
-    "Investment and net-worth tracking next to budgets, reports and charts",
-    "QIF, OFX and CSV import; the only entry in this ranked list that can also fetch statements directly"
-   ],
-   "lacked": "Desktop only — no mobile app — and direct statement download needs manual setup before it works."
-  },
-  {
-   "slug": "flowgraph",
-   "whyHere": "FlowGraph takes position nine as the iPhone-only entry, and the only one on this list whose feature set includes subscription tracking — recurring costs get a dedicated view. Data is stored only on the device, and there are no bank connections. It ranks below KMyMoney because double-entry accounting with investment and net-worth tracking is a deeper ledger than a single-platform expense tracker.",
-   "strengths": [
-    "Free with no in-app purchases declared, per the catalog record",
-    "Visual Flow Map and heatmap reports instead of spreadsheets, with subscription tracking included",
-    "Automatic conversion between the currencies an account holds"
-   ],
-   "lacked": "iPhone only — no iPad, Android, web or desktop version — and the catalog lists no public ratings yet."
-  },
-  {
-   "slug": "tally",
-   "whyHere": "Tally takes position ten as the minimalist Android option, and the only entry in this ranked list licensed permissively (MIT) rather than copyleft. Recording is one tap per expense, bill reminders and simple reports ride on top, and every ledger keeps its own currency. It ranks below FlowGraph because the iPhone entry adds subscription tracking and Flow Map visuals, while Tally is deliberately minimal — no budgets or goals module.",
-   "strengths": [
-    "Completely free with no ads or purchases; installable from F-Droid",
-    "Offline-only with no account required; per-ledger currencies and bill reminders",
-    "MIT license permits reuse of the code even inside proprietary projects"
-   ],
-   "lacked": "Android only, and the feature set is deliberately narrow — no budgets or goals module."
-  },
-  {
-   "slug": "skrooge",
-   "whyHere": "Skrooge takes position eleven as the KDE option for Linux and macOS desktops: budgets and multi-currency accounts feed reports and charts for tracking and analyzing spending and income, and the interface is translated into dozens of languages. It ranks below Tally because Tally puts the same free manual tracking in your pocket, while Skrooge is desktop-only — the catalog lists no Windows build, no mobile companion and no import formats for it.",
-   "strengths": [
-    "Free open source (GPLv3) with budgets, reports and multi-currency handling",
-    "Reports and charts break spending and income down for analysis",
-    "Fully offline from local files, like the rest of the desktop group"
-   ],
-   "lacked": "The catalog lists no Windows build and no mobile companion, and declares no import formats for it."
-  },
-  {
-   "slug": "hledger",
-   "whyHere": "hledger closes the list in twelfth place with a plain-text, double-entry journal you can version, diff and edit in any editor; reports come from the command line, a terminal UI or a web interface. Cash-flow projection and time tracking sit in the same feature set. It ranks last because the plain-text workflow demands more from the user than Skrooge's point-and-click desktop interface, however powerful the accounting underneath.",
-   "strengths": [
-    "Free open source on Windows, macOS and Linux — the same journal file everywhere",
-    "Investment tracking, multi-currency with crypto support, cash-flow projection and time tracking",
-    "CSV import; the journal stays plain text, so it diffs and versions like source code"
-   ],
-   "lacked": "The plain-text workflow is a barrier for non-technical users, and there is no budgets or goals module or mobile app."
-  }
+ "sources": [
+  "https://hledger.org",
+  "https://moneymanagerex.org",
+  "https://www.gethomebank.org",
+  "https://github.com/flow-mn/flow",
+  "https://kmymoney.org",
+  "https://monefy.com",
+  "https://www.reddit.com/r/androidapps/comments/1sold2c/best_alternative_to_bluecoins_finance_tracker",
+  "https://www.reddit.com/r/androidapps/comments/1fb5ge6/whats_is_the_best_simplest_budget_tracker"
  ],
  "relatedTops": [
   {
@@ -216,19 +228,6 @@
    "note": "the paid counterpart: subscription trackers that also work offline"
   }
  ],
- "lastUpdated": "2026-11-13",
  "datePublished": "2026-11-08",
- "sources": [
-  "https://www.bluecoinsapp.com/",
-  "https://www.bluecoinsapp.com/guide/",
-  "https://www.bluecoinsapp.com/changelog/",
-  "https://play.google.com/store/apps/details?id=com.rammigsoftware.bluecoins",
-  "https://apps.apple.com/us/app/bluecoins-finance-budget/id1590297575",
-  "https://onbalance.app",
-  "https://apps.apple.com/us/app/onbalance/id6748141364",
-  "https://play.google.com/store/apps/details?id=digital.smarthead.onbalance.production",
-  "https://monefy.com",
-  "https://apps.apple.com/us/app/monefy-bills-money-tracker/id1212024409",
-  "https://play.google.com/store/apps/details?id=com.monefy.app.lite"
- ]
+ "lastUpdated": "2026-11-27"
 }

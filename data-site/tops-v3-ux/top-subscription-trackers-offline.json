@@ -1,0 +1,258 @@
+{
+  "slug": "top-subscription-trackers-offline",
+  "apps": [
+    {
+      "slug": "bobby",
+      "uxScore": 13,
+      "confirmed": [
+        "Simple tidy UI: 'wonderful app', seamless interface; easy single place for subscriptions",
+        "Free base with cheap ~$3 one-time upgrade, no subscription"
+      ],
+      "uxFailures": [
+        "Reminders flaky: notifications stop arriving, incl. premium buyers; Dec 2025 patch targeted consistency",
+        "Free tier caps at 5 subscriptions and paywalls basics: iCloud sync, dark mode",
+        "Missing currencies, no category sorting, no macOS app"
+      ],
+      "redFlags": [],
+      "verdict": "Beloved simple tracker with honest one-time upgrade; reminders repeatedly reported flaky (patched Dec 2025), basics paywalled."
+    },
+    {
+      "slug": "cashew",
+      "uxScore": 15,
+      "confirmed": [
+        "Fast manual entry, easier than spreadsheets; flexible full feature set",
+        "Honest freemium: premium stays free if you never pay",
+        "Google sync, browser access and CSV import/export work well"
+      ],
+      "uxFailures": [
+        "App freezes on data export (export succeeds, force-close needed)",
+        "Goal transfers miscount: goals go negative, confusing UX",
+        "Past-months budget breakdown paywalled (~$20 lifetime Pro)",
+        "Debt/lend tracking buggy: partial payments sometimes not deducted"
+      ],
+      "redFlags": [],
+      "verdict": "Users confirm a flexible offline tracker with honest freemium; niggles: export freeze, confusing goals, paywalled budget history."
+    },
+    {
+      "slug": "outlayr",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user reviews found across three prior tops; too new and small to score."
+    },
+    {
+      "slug": "outflow",
+      "uxScore": 12,
+      "confirmed": [
+        "Editorial praise: 'can't think of a better option', visually appealing and easy",
+        "Free tier confirmed: up to 5 subscriptions with reminders and Siri included"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Free limit of 5 subscriptions and no-account design check out; feedback is editorial praise, users too sparse to judge reliability."
+    },
+    {
+      "slug": "bills-io",
+      "uxScore": 12,
+      "confirmed": [
+        "App Store users: 'really easy to use', love tags and reminder setting",
+        "Works without bank sync; clean interface, easy setup"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Small but positive: easy shared bill tracking with liked reminders; user base tiny, so reliability is unproven."
+    },
+    {
+      "slug": "duezen",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Only self-promotional content found; independent user reviews absent, offline and pricing claims unverified."
+    },
+    {
+      "slug": "payclear",
+      "uxScore": 10,
+      "confirmed": [
+        "Early testers: installs easily, 'everything works flawlessly' in first runs"
+      ],
+      "uxFailures": [
+        "'Private, offline' pitch contradicted: AdMob ad SDKs found in the app",
+        "Play Store data-safety lists financial info collection despite offline claim"
+      ],
+      "redFlags": [
+        "Ad/tracking SDKs embedded in an app marketed as private and offline"
+      ],
+      "verdict": "Positive feedback is mostly reciprocal beta-testers; the offline-privacy pitch is undercut by ad SDKs and Play data disclosures."
+    },
+    {
+      "slug": "managesubs",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Only developer launch posts and beta calls; no independent user reviews of reminders or limits."
+    },
+    {
+      "slug": "cashjot",
+      "uxScore": 11,
+      "confirmed": [
+        "Recommended on r/singaporefi as fast, easy manual expense logging"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "One genuine user endorsement for fast manual logging; subscription-tracking claims and free-tier limits unverified."
+    },
+    {
+      "slug": "finny",
+      "uxScore": 13,
+      "confirmed": [
+        "Clean cute UI that blends into daily routine",
+        "Apple Pay auto-logging convenient when it works",
+        "Cheap premium; developer responsive, fixed a data-loss case generously"
+      ],
+      "uxFailures": [
+        "Automation fails regularly: Apple Pay auto-recording works only sometimes",
+        "'Please rate us' popup after every transaction annoys users",
+        "Aggressive AI-slop TikTok ads undermine trust"
+      ],
+      "redFlags": [],
+      "verdict": "Pleasant AI expense tracker users enjoy, but its automation core fails intermittently and nagging popups plus AI-slop ads erode goodwill."
+    },
+    {
+      "slug": "subsmind",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No user reviews found; a rival roundup flags confusing weekly pricing that does not match advertised plans."
+    },
+    {
+      "slug": "vento",
+      "uxScore": 13,
+      "confirmed": [
+        "Clean modern UI called best-looking among trackers; smooth performance",
+        "Responsive developer implements user suggestions quickly"
+      ],
+      "uxFailures": [
+        "Closed source: users doubt the 100% offline and encryption marketing claims",
+        "No fortnightly budgets or budget subcategories",
+        "No bank-statement reconciliation: no starting balance or entry locking"
+      ],
+      "redFlags": [],
+      "verdict": "Early users like the design and responsive dev; closed source undermines its offline-first privacy pitch, budgets lack flexibility."
+    },
+    {
+      "slug": "moon-invoice",
+      "uxScore": 13,
+      "confirmed": [
+        "Support praised as timely on G2/Trustpilot (~4.3-4.5)",
+        "Easy to use; iOS 4.7 from ~1,500 ratings"
+      ],
+      "uxFailures": [
+        "Occasional billing quirks: 'sometimes billing can be tricky' (Software Advice reviews)"
+      ],
+      "redFlags": [],
+      "verdict": "Praised support and easy UI; occasional billing quirks; subscription tracking not a real feature, only offline match."
+    },
+    {
+      "slug": "chronicle",
+      "uxScore": 14,
+      "confirmed": [
+        "Persistent, timely reminders repeatedly named top feature in reviews",
+        "Great simple bill organizer with clear visual overview"
+      ],
+      "uxFailures": [
+        "Payment-logging bugs: re-entered amounts, decimals counted wrong",
+        "Aggressive paywall: all 4 tabs can lead to a payment page",
+        "macOS notifications need manual 'Immediate Delivery' setup"
+      ],
+      "redFlags": [
+        "One-time purchase moved to subscription while old Pro version stopped updating"
+      ],
+      "verdict": "Reliable reminder core loved by long-time users, but the shift from one-time purchase to subscription annoys fans."
+    },
+    {
+      "slug": "fudget",
+      "uxScore": 14,
+      "confirmed": [
+        "'Best budgeting app I've tried': simple, fast, no registration",
+        "5-star support praised; speed improved in updates"
+      ],
+      "uxFailures": [
+        "Bare-bones by design: no reports, no subscription or reminder features; users outgrow it"
+      ],
+      "redFlags": [],
+      "verdict": "Loved ultra-simple offline planner, but for subscription tracking it offers nothing beyond lists - no renewals or reminders."
+    },
+    {
+      "slug": "money-flow",
+      "uxScore": 13,
+      "confirmed": [
+        "7-year user loyalty: 'one in a million, worth every cent'",
+        "Privacy valued: no account, no bank linking",
+        "Simple cheap manual tracker; fast entry and multicurrency"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Long-term users happy with simplicity and privacy across tops; no complaint patterns, but renewal-reminder features unverified."
+    },
+    {
+      "slug": "trackmysubs",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Editorial data only: free tier caps 10 subscriptions, $10/mo unlimited called pricey, web-only without mobile app."
+    },
+    {
+      "slug": "wallos",
+      "uxScore": 14,
+      "confirmed": [
+        "r/selfhosted favorite: 'easily the best subscription tracker for me'",
+        "Active development: v2.0 multi-user, quick bugfix releases"
+      ],
+      "uxFailures": [
+        "v2.0 multi-user rollout buggy; fixed in v2.1.0, GitHub-driven support"
+      ],
+      "redFlags": [],
+      "verdict": "Loved self-hosted tracker with active development; requires technical setup by design and had a bumpy v2 launch."
+    },
+    {
+      "slug": "orbit",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Roundup and Medium mentions only (likely vendor-pushed); no independent user reviews, one-time Plus unverified."
+    },
+    {
+      "slug": "resubs",
+      "uxScore": 11,
+      "confirmed": [
+        "Mentioned positively in r/androidapps and r/macapps tracker threads"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Free tier reportedly limited to a few subscriptions; buzz largely developer giveaways, one editor unimpressed."
+    },
+    {
+      "slug": "subtracker",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user reviews; roundups disagree on pricing ($29 once vs $5.90/mo Plus), claims unverified."
+    }
+  ],
+  "gaps": [
+    "outlayr",
+    "duezen",
+    "managesubs",
+    "subsmind",
+    "trackmysubs",
+    "orbit",
+    "subtracker"
+  ]
+}
