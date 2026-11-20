@@ -64,3 +64,10 @@ check_b005
 data-quality-report.json
 site-audit-report.json
 site/seo-audit-report.json
+
+# qc/tmp-каталоги и артефакты агентов (продолжение)
+.qc-*/
+.qa-*/
+_tmpob_*
+tools/*-scratch/
+scripts/
