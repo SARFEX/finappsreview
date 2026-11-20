@@ -9,7 +9,7 @@
   · text #18181b · muted #52525b
 - Тёмная: bg #0f0f12 · surface #17171b · surface-2 #1c1c22 · border #2a2a32
   · text #f4f4f5 · muted #a1a1aa
-- Акцент lime: light #4d7c0f · dark #a3e635 (контраст ≥4.5:1 на своих темах)
+- Акцент lime: light #4d7c0f · dark #b9ed76 (контраст ≥4.5:1 на своих темах)
 - Радиусы: карточки 12px · чипы/теги 8px · кнопки-переключатели 8px
 - Сетка: maxw 1080px · паддинг зоны 32px · gap карточек 14px
 - Тень карточки: 0 6px 16px -6px rgba(0,0,0,.12), 0 1px 3px rgba(0,0,0,.06);
