@@ -1,0 +1,548 @@
+[
+  {
+    "name": "GnuCash",
+    "website": "https://www.gnucash.org",
+    "category": "personal-finance",
+    "note": "Классическая свободная программа бухгалтерии двойной записи для личных финансов и малого бизнеса на настольных системах."
+  },
+  {
+    "name": "KMyMoney",
+    "website": "https://kmymoney.org",
+    "category": "personal-finance",
+    "note": "Свободный менеджер личных финансов из экосистемы KDE с двойной записью, учётом инвестиций и кредитов."
+  },
+  {
+    "name": "HomeBank",
+    "website": "https://www.gethomebank.org",
+    "category": "personal-finance",
+    "note": "Бесплатный кроссплатформенный менеджер личных финансов с импортом OFX/QIF и наглядными отчётами."
+  },
+  {
+    "name": "Skrooge",
+    "website": "https://skrooge.org",
+    "category": "personal-finance",
+    "note": "Персональный финансовый менеджер рабочего стола KDE с массовым редактированием операций и советами по бюджету."
+  },
+  {
+    "name": "Grisbi",
+    "website": "https://grisbi.org",
+    "category": "personal-finance",
+    "note": "Лёгкий свободный менеджер личных финансов родом из Франции с бюджетированием и многовалютностью."
+  },
+  {
+    "name": "Firefly III",
+    "website": "https://firefly-iii.org",
+    "category": "personal-finance",
+    "note": "Самостоятельно размещаемый финансовый менеджер с правилами, бюджетами и импортом выписок — для тех, кто хочет держать данные у себя."
+  },
+  {
+    "name": "Actual Budget",
+    "website": "https://actualbudget.org",
+    "category": "personal-finance",
+    "note": "Local-first приложение для нулевого (конвертного) бюджетирования с синхронизацией между устройствами."
+  },
+  {
+    "name": "Buckets",
+    "website": "https://www.budgetwithbuckets.com",
+    "category": "personal-finance",
+    "note": "Приватное десктопное приложение bucket-бюджетирования с открытым кодом и одноразовой лицензией."
+  },
+  {
+    "name": "Ledger",
+    "website": "https://www.ledger-cli.org",
+    "category": "personal-finance",
+    "note": "Консольный инструмент plain-text учёта: двойная запись и бюджет в обычных текстовых файлах."
+  },
+  {
+    "name": "hledger",
+    "website": "https://hledger.org",
+    "category": "personal-finance",
+    "note": "Дружелюбная к новичкам альтернатива Ledger для учёта в простом тексте с веб-интерфейсом и импортом."
+  },
+  {
+    "name": "Beancount",
+    "website": "https://beancount.github.io",
+    "category": "personal-finance",
+    "note": "Учёт личных финансов двойной записью в текстовых файлах с мощными инструментами импорта на Python."
+  },
+  {
+    "name": "Fava",
+    "website": "https://beancount.github.io/fava/",
+    "category": "personal-finance",
+    "note": "Веб-интерфейс к Beancount с интерактивными отчётами, фильтрами и бюджетами."
+  },
+  {
+    "name": "Paisa",
+    "website": "https://paisa.fyi",
+    "category": "personal-finance",
+    "note": "Менеджер личных финансов поверх файлов Ledger с дашбордами и быстрым поиском по операциям."
+  },
+  {
+    "name": "OpenBudgeteer",
+    "website": "https://github.com/TheAxelander/OpenBudgeteer",
+    "category": "personal-finance",
+    "note": "Селф-хостед приложение бюджетирования по принципу Bucket Budgeting, вдохновлённое YNAB."
+  },
+  {
+    "name": "monetr",
+    "website": "https://monetr.app",
+    "category": "personal-finance",
+    "note": "Селф-хостед планирование бюджета с акцентом на повторяющиеся расходы и цели."
+  },
+  {
+    "name": "Econumo",
+    "website": "https://econumo.com",
+    "category": "personal-finance",
+    "note": "Бюджетное приложение для личных и семейных финансов с мультивалютностью и совместными счетами."
+  },
+  {
+    "name": "MyFin Budget",
+    "website": "https://myfinbudget.com",
+    "category": "personal-finance",
+    "note": "Открытая платформа личных финансов (веб, API и Android) для бюджетирования и прогнозирования."
+  },
+  {
+    "name": "YAFFA",
+    "website": "https://www.yaffa.cc",
+    "category": "personal-finance",
+    "note": "Селф-хостед веб-приложение учёта денег, расходов и инвестиций с долгосрочным планированием."
+  },
+  {
+    "name": "Sure",
+    "website": "https://github.com/we-promise/sure",
+    "category": "personal-finance",
+    "note": "Активный форк проекта Maybe: селф-хостед личные финансы со счетами, бюджетами и чистым капиталом."
+  },
+  {
+    "name": "GreenStash",
+    "website": "https://github.com/Pool-Of-Tears/GreenStash",
+    "category": "personal-finance",
+    "note": "FOSS-приложение для постановки целей накоплений и выработки привычки сберегать на Android."
+  },
+  {
+    "name": "Ocular",
+    "website": "https://simonwep.github.io/ocular/",
+    "category": "personal-finance",
+    "note": "Простое минималистичное приложение бюджетирования на месяцы и годы вперёд."
+  },
+  {
+    "name": "Budget Board",
+    "website": "https://budgetboard.net",
+    "category": "personal-finance",
+    "note": "Простое приложение для отслеживания ежемесячных трат и движения к финансовым целям."
+  },
+  {
+    "name": "Money Manager Ex",
+    "website": "https://moneymanagerex.org",
+    "category": "expense-trackers",
+    "note": "Свободный кроссплатформенный менеджер учёта расходов и личных финансов с мобильными клиентами."
+  },
+  {
+    "name": "Monekin",
+    "website": "https://github.com/enrique-lozano/Monekin",
+    "category": "expense-trackers",
+    "note": "Офлайн-первый открытый трекер личных финансов на Flutter без рекламы и облака."
+  },
+  {
+    "name": "Cashew",
+    "website": "https://cashewapp.web.app",
+    "category": "expense-trackers",
+    "note": "Открытый Flutter-трекер бюджета и расходов с полностью локальными данными."
+  },
+  {
+    "name": "ezBookkeeping",
+    "website": "https://ezbookkeeping.mayswind.net",
+    "category": "expense-trackers",
+    "note": "Лёгкий селф-хостед учёт личных расходов с мобильными клиентами и картами."
+  },
+  {
+    "name": "MoneyWallet",
+    "website": "https://github.com/AndreAle94/moneywallet",
+    "category": "expense-trackers",
+    "note": "Открытый Android-менеджер расходов с настраиваемыми категориями, событиями и экспортом."
+  },
+  {
+    "name": "IHateMoney",
+    "website": "https://ihatemoney.org",
+    "category": "expense-trackers",
+    "note": "Селф-хостед приложение для разделения совместных расходов между друзьями и соседями."
+  },
+  {
+    "name": "Ivy Wallet",
+    "website": "https://play.google.com/store/apps/details?id=com.ivy.wallet",
+    "category": "expense-trackers",
+    "note": "Открытый трекер расходов для Android на Kotlin (разработка прекращена, приложение остаётся доступным)."
+  },
+  {
+    "name": "Ghostfolio",
+    "website": "https://ghostfol.io",
+    "category": "aggregators",
+    "note": "Селф-хостед управление капиталом: акции, ETF и крипта с расчётом чистого капитала без слежки."
+  },
+  {
+    "name": "Kresus",
+    "website": "https://kresus.org",
+    "category": "aggregators",
+    "note": "Французский селф-хостед менеджер личных финансов с автозагрузкой банковских операций через woob."
+  },
+  {
+    "name": "Portfolio Performance",
+    "website": "https://www.portfolio-performance.info",
+    "category": "investing",
+    "note": "Свободное десктопное приложение оценки инвестиционного портфеля с доходностью и графиками (особенно популярно в Европе)."
+  },
+  {
+    "name": "Wealthfolio",
+    "website": "https://wealthfolio.app",
+    "category": "investing",
+    "note": "Открытый десктопный трекер инвестиций с локальным хранением данных вместо облака."
+  },
+  {
+    "name": "JStock",
+    "website": "https://jstock.org",
+    "category": "investing",
+    "note": "Открытое приложение слежения за фондовым рынком 28 стран с портфелем и Android-версией."
+  },
+  {
+    "name": "OpenBB",
+    "website": "https://openbb.co",
+    "category": "investing",
+    "note": "Открытая платформа инвестиционных исследований: терминал и Workspace с десятками источников данных."
+  },
+  {
+    "name": "Freqtrade",
+    "website": "https://freqtrade.io",
+    "category": "investing",
+    "note": "Открытый криптотрейдинг-бот на Python с бэктестингом и оптимизацией стратегий."
+  },
+  {
+    "name": "Hummingbot",
+    "website": "https://hummingbot.org",
+    "category": "investing",
+    "note": "Открытый бот маркет-мейкинга и алгоритмической торговли на криптобиржах."
+  },
+  {
+    "name": "OctoBot",
+    "website": "https://www.octobot.cloud",
+    "category": "investing",
+    "note": "Открытый криптотрейдинг-бот со стратегиями Grid, DCA и TradingView-сигналами."
+  },
+  {
+    "name": "MetaMask",
+    "website": "https://metamask.io",
+    "category": "crypto",
+    "note": "Открытый некастодиальный кошелёк и браузерное расширение для Ethereum и Web3."
+  },
+  {
+    "name": "Electrum",
+    "website": "https://electrum.org",
+    "category": "crypto",
+    "note": "Легковесный открытый Bitcoin-кошелёк с холодным хранением и плагинами."
+  },
+  {
+    "name": "Sparrow Wallet",
+    "website": "https://sparrowwallet.com",
+    "category": "crypto",
+    "note": "Открытый десктопный Bitcoin-кошелёк с акцентом на безопасность и приватность."
+  },
+  {
+    "name": "BlueWallet",
+    "website": "https://bluewallet.io",
+    "category": "crypto",
+    "note": "Открытый Bitcoin-кошелёк для iOS и Android с поддержкой Lightning."
+  },
+  {
+    "name": "Wasabi Wallet",
+    "website": "https://wasabiwallet.io",
+    "category": "crypto",
+    "note": "Открытый некастодиальный Bitcoin-кошелёк с усилением приватности через CoinJoin."
+  },
+  {
+    "name": "Cake Wallet",
+    "website": "https://cakewallet.com",
+    "category": "crypto",
+    "note": "Открытый мультивалютный некастодиальный кошелёк (Monero, Bitcoin, Litecoin и другие)."
+  },
+  {
+    "name": "Feather Wallet",
+    "website": "https://featherwallet.org",
+    "category": "crypto",
+    "note": "Свободный десктопный Monero-кошелёк для приватных платежей."
+  },
+  {
+    "name": "Monero GUI Wallet",
+    "website": "https://www.getmonero.org",
+    "category": "crypto",
+    "note": "Официальный открытый кошелёк с интерфейсом для сети Monero."
+  },
+  {
+    "name": "MyEtherWallet",
+    "website": "https://www.myetherwallet.com",
+    "category": "crypto",
+    "note": "Открытый клиентский интерфейс для работы с Ethereum и токенами без хранения ключей на сервере."
+  },
+  {
+    "name": "Trezor Suite",
+    "website": "https://trezor.io/trezor-suite",
+    "category": "crypto",
+    "note": "Открытое десктопное приложение для управления кошельками и транзакциями Trezor."
+  },
+  {
+    "name": "Phoenix Wallet",
+    "website": "https://phoenix.acinq.co",
+    "category": "crypto",
+    "note": "Открытый self-custodial Bitcoin-кошелёк с Lightning от ACINQ."
+  },
+  {
+    "name": "Zeus",
+    "website": "https://zeusln.com",
+    "category": "crypto",
+    "note": "Открытый мобильный кошелёк для Lightning и управления собственными узлами LND и Core Lightning."
+  },
+  {
+    "name": "Blockstream Green",
+    "website": "https://blockstream.com/green",
+    "category": "crypto",
+    "note": "Открытый Bitcoin-кошелёк с двухфакторной защитой и мультиподписью от Blockstream."
+  },
+  {
+    "name": "Bisq",
+    "website": "https://bisq.network",
+    "category": "crypto",
+    "note": "Децентрализованная открытая биржа для обмена биткоина на фиат без посредников и KYC."
+  },
+  {
+    "name": "rotki",
+    "website": "https://rotki.com",
+    "category": "crypto",
+    "note": "Открытый уважающий приватность трекер криптопортфеля с учётом прибыли и налоговой отчётностью."
+  },
+  {
+    "name": "Akaunting",
+    "website": "https://akaunting.com",
+    "category": "small-business-accounting",
+    "note": "Бесплатная селф-хостед онлайн-бухгалтерия для малого бизнеса со счетами и расходами."
+  },
+  {
+    "name": "Bigcapital",
+    "website": "https://bigcapital.app",
+    "category": "small-business-accounting",
+    "note": "Открытая финансовая бухгалтерия и учёт запасов для малых и средних компаний."
+  },
+  {
+    "name": "Frappe Books",
+    "website": "https://frappe.io/books",
+    "category": "small-business-accounting",
+    "note": "Бесплатное десктопное бухгалтерское приложение малого бизнеса на Frappe (разработка остановлена)."
+  },
+  {
+    "name": "LedgerSMB",
+    "website": "https://ledgersmb.org",
+    "category": "small-business-accounting",
+    "note": "Веб-бухгалтерия двойной записи и ERP для малого и среднего бизнеса с бюджетированием и инвойсами."
+  },
+  {
+    "name": "FrontAccounting",
+    "website": "https://frontaccounting.com",
+    "category": "small-business-accounting",
+    "note": "Веб-система двойной записи для малого бизнеса с многовалютностью и складским учётом."
+  },
+  {
+    "name": "Invoice Ninja",
+    "website": "https://www.invoiceninja.com",
+    "category": "invoicing-freelance",
+    "note": "Открытая система выставления счетов и приёма платежей для фрилансеров и малого бизнеса."
+  },
+  {
+    "name": "InvoiceShelf",
+    "website": "https://invoiceshelf.com",
+    "category": "invoicing-freelance",
+    "note": "Селф-хостед инвойсинг, сметы и учёт платежей — активный форк проекта Crater."
+  },
+  {
+    "name": "InvoicePlane",
+    "website": "https://invoiceplane.com",
+    "category": "invoicing-freelance",
+    "note": "Селф-хостед управление счетами, котировками, клиентами и платежами малого бизнеса."
+  },
+  {
+    "name": "SolidInvoice",
+    "website": "https://solidinvoice.co",
+    "category": "invoicing-freelance",
+    "note": "Открытое PHP-приложение выставления счетов и котировок для малого бизнеса."
+  },
+  {
+    "name": "Kill Bill",
+    "website": "https://killbill.io",
+    "category": "invoicing-freelance",
+    "note": "Открытая платформа подписочных счетов и платежей с аналитикой для SaaS-компаний."
+  },
+  {
+    "name": "FOSSBilling",
+    "website": "https://fossbilling.org",
+    "category": "invoicing-freelance",
+    "note": "Открытая система биллинга и автоматизации для хостинг-провайдеров с интеграциями панелей."
+  },
+  {
+    "name": "Lago",
+    "website": "https://www.getlago.com",
+    "category": "invoicing-freelance",
+    "note": "Открытая система метрик потребления и usage-based биллинга для SaaS и продуктовых компаний."
+  },
+  {
+    "name": "Kimai",
+    "website": "https://www.kimai.org",
+    "category": "time-tracking",
+    "note": "Открытый трекинг рабочего времени с переводом отработанных часов в счета клиентам."
+  },
+  {
+    "name": "solidtime",
+    "website": "https://www.solidtime.io",
+    "category": "time-tracking",
+    "note": "Современный открытый тайм-трекер для фрилансеров и агентств с биллингом проектов."
+  },
+  {
+    "name": "TimeTagger",
+    "website": "https://timetagger.app",
+    "category": "time-tracking",
+    "note": "Открытый тайм-трекер на интерактивном таймлайне с мощной отчётностью."
+  },
+  {
+    "name": "Traggo",
+    "website": "https://traggo.net",
+    "category": "time-tracking",
+    "note": "Селф-хостед тайм-трекинг на основе тегов: отмечаешь интервалы времени, а не задачи."
+  },
+  {
+    "name": "ActivityWatch",
+    "website": "https://activitywatch.net",
+    "category": "time-tracking",
+    "note": "Открытый автоматический трекер времени за устройствами с локальным хранением данных."
+  },
+  {
+    "name": "Ever Gauzy",
+    "website": "https://gauzy.co",
+    "category": "time-tracking",
+    "note": "Открытая платформа управления бизнесом: тайм-трекинг, расходы, инвойсы и HR в одном месте."
+  },
+  {
+    "name": "OpenTaxSolver",
+    "website": "https://opentaxsolver.sourceforge.net",
+    "category": "taxes",
+    "note": "Свободный пакет расчёта и подготовки налоговых деклараций США с открытыми формулами."
+  },
+  {
+    "name": "OpenFisca",
+    "website": "https://openfisca.org/en",
+    "category": "taxes",
+    "note": "Открытый движок rules-as-code для расчёта налогов и пособий — для исследователей и госорганов."
+  },
+  {
+    "name": "Odoo",
+    "website": "https://www.odoo.com",
+    "category": "erp",
+    "note": "Открытая модульная ERP с бухгалтерией, продажами и запасами; Community-редакция свободна."
+  },
+  {
+    "name": "ERPNext",
+    "website": "https://erpnext.com",
+    "category": "erp",
+    "note": "Открытая ERP на фреймворке Frappe: финансовый учёт, закупки, запасы и производство."
+  },
+  {
+    "name": "Dolibarr",
+    "website": "https://www.dolibarr.org",
+    "category": "erp",
+    "note": "Открытая ERP/CRM для малого бизнеса: счета, заказы, запасы и бухгалтерия."
+  },
+  {
+    "name": "Tryton",
+    "website": "https://www.tryton.org",
+    "category": "erp",
+    "note": "Модульная открытая бизнес-платформа с полноценным бухгалтерским ядром."
+  },
+  {
+    "name": "Apache OFBiz",
+    "website": "https://ofbiz.apache.org",
+    "category": "erp",
+    "note": "Открытая ERP-платформа Apache с бухгалтерией, цепочками поставок и производством."
+  },
+  {
+    "name": "iDempiere",
+    "website": "https://www.idempiere.org",
+    "category": "erp",
+    "note": "Открытая ERP/CRM сообщества на базе ADempiere и Compiere для среднего бизнеса."
+  },
+  {
+    "name": "metasfresh",
+    "website": "https://metasfresh.com",
+    "category": "erp",
+    "note": "Открытая ERP с моделью данных уровня SAP для растущих производственных компаний."
+  },
+  {
+    "name": "BTCPay Server",
+    "website": "https://btcpayserver.org",
+    "category": "payments",
+    "note": "Селф-хостед открытый процессор криптоплатежей без комиссий и посредников для мерчантов."
+  },
+  {
+    "name": "GNU Taler",
+    "website": "https://taler.net",
+    "category": "payments",
+    "note": "Свободная платформа анонимных для покупателей электронных платежей от проекта GNU."
+  },
+  {
+    "name": "Hyperswitch",
+    "website": "https://hyperswitch.io",
+    "category": "payments",
+    "note": "Открытый платёжный коммутатор Juspay для маршрутизации платежей между десятками шлюзов."
+  },
+  {
+    "name": "Bitcart",
+    "website": "https://bitcart.ai",
+    "category": "payments",
+    "note": "Селф-хостед процессор криптоплатежей и платформа разработчика на подобии BTCPay."
+  },
+  {
+    "name": "DePay",
+    "website": "https://depay.com",
+    "category": "payments",
+    "note": "Открытые виджеты приёма Web3-платежей напрямую в кошелёк, без посредников."
+  },
+  {
+    "name": "Expensify",
+    "website": "https://www.expensify.com",
+    "category": "spend-management",
+    "note": "Корпоративные расходы, сканирование чеков и компенсации сотрудникам; код клиентского приложения открыт."
+  },
+  {
+    "name": "Wallos",
+    "website": "https://wallosapp.com",
+    "category": "subscriptions-receipts",
+    "note": "Селф-хостед трекер подписок со статистикой расходов и уведомлениями о списаниях."
+  },
+  {
+    "name": "Receipt Wrangler",
+    "website": "https://receiptwrangler.io",
+    "category": "subscriptions-receipts",
+    "note": "Селф-хостед менеджер чеков с AI-распознаванием и категоризацией."
+  },
+  {
+    "name": "Frappe HR",
+    "website": "https://frappe.io/hr",
+    "category": "payroll",
+    "note": "Открытая HR-система с расчётом заработной платы на стеке Frappe и ERPNext."
+  },
+  {
+    "name": "OrangeHRM",
+    "website": "https://www.orangehrm.com",
+    "category": "payroll",
+    "note": "Открытая HR-платформа с учётом времени, отпусками и payroll в Community-редакции."
+  },
+  {
+    "name": "TimeTrex",
+    "website": "https://www.timetrex.com",
+    "category": "payroll",
+    "note": "Открытая система учёта рабочего времени, посещаемости и расчёта зарплаты."
+  }
+]
