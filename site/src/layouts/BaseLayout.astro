@@ -90,7 +90,7 @@ const breadcrumbJsonLd =
     <header class="site-header">
       <div class="inner">
         <a class="logo" href="/">{SITE.name.slice(0, 3)}<span>{SITE.name.slice(3)}</span></a>
-        <nav aria-label="Main">
+        <nav aria-label="Main" id="site-nav">
           <a href="/">Home</a>
           <a href="/category/">Categories</a>
           <a href="/compare/">Comparisons</a>
@@ -102,6 +102,40 @@ const breadcrumbJsonLd =
           <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation" onclick="var h=document.querySelector('.site-header');var open=h.classList.toggle('nav-open');this.setAttribute('aria-expanded',String(open));">
+          <svg class="ico-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          <svg class="ico-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+        </button>
+        <script is:inline>
+          // Закрытие бургер-меню: Escape (фокус возвращается на кнопку) и клик вне шапки.
+          // Клик по самой шапке не закрывает — им управляет onclick кнопки.
+          (function () {
+            function closeMenu() {
+              var h = document.querySelector('.site-header');
+              if (!h || !h.classList.contains('nav-open')) return false;
+              h.classList.remove('nav-open');
+              var b = h.querySelector('.nav-toggle');
+              if (b) b.setAttribute('aria-expanded', 'false');
+              return true;
+            }
+            document.addEventListener('click', function (e) {
+              var h = document.querySelector('.site-header');
+              if (h && h.classList.contains('nav-open') && !h.contains(e.target)) closeMenu();
+            });
+            document.addEventListener('keydown', function (e) {
+              if (e.key !== 'Escape') return;
+              if (closeMenu()) {
+                var b = document.querySelector('.site-header .nav-toggle');
+                if (b) b.focus();
+              }
+            });
+            // ресайз за границу бургера: снять nav-open, иначе при обратном
+            // сужении окна меню откроется само
+            window.addEventListener('resize', function () {
+              if (window.innerWidth > 800) closeMenu();
+            });
+          })();
+        </script>
       </div>
     </header>
     <main id="main">

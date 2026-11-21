@@ -12,6 +12,7 @@
   --text: #18181b;
   --muted: #52525b;
   --accent: #4d7c0f;
+  --accent-2: #65a30d;
   --accent-soft: rgba(77, 124, 15, 0.08);
   --accent-line: rgba(77, 124, 15, 0.4);
   --radius: 12px;
@@ -31,6 +32,7 @@ html[data-theme="dark"] {
   --text: #f4f4f5;
   --muted: #a1a1aa;
   --accent: #a3e635;
+  --accent-2: #bef264;
   --accent-soft: rgba(163, 230, 53, 0.09);
   --accent-line: rgba(163, 230, 53, 0.45);
   --shadow-card: 0 6px 18px -8px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.4);
@@ -100,6 +102,48 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .site-header nav a { color: var(--muted); font-size: 14px; }
 .site-header nav a:hover { color: var(--text); text-decoration: none; }
 
+/* бургер: скрыт на десктопе, показывает меню на мобильных */
+.nav-toggle {
+  display: none;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color .15s, border-color .15s;
+}
+.nav-toggle:hover { color: var(--accent); border-color: var(--accent-line); }
+.nav-toggle:active { transform: translateY(1px); }
+.nav-toggle svg { width: 17px; height: 17px; }
+.nav-toggle .ico-x { display: none; }
+.site-header.nav-open .nav-toggle .ico-burger { display: none; }
+.site-header.nav-open .nav-toggle .ico-x { display: block; }
+@media (max-width: 800px) {
+  .nav-toggle { display: inline-flex; }
+  /* меню уезжает в выпадающую панель: шапка держит одну строку */
+  .site-header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-card);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 6px 20px 10px;
+  }
+  .site-header.nav-open nav { display: flex; }
+  .site-header nav a { padding: 11px 2px; font-size: 15px; }
+  .site-header nav a + a { border-top: 1px solid var(--border); }
+}
+
 .theme-toggle {
   margin-left: auto;
   width: 36px;
@@ -143,7 +187,6 @@ h2 { font-size: 21px; margin: 34px 0 12px; letter-spacing: -0.02em; font-weight:
 h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
 
 .muted { color: var(--muted); }
-.article-body, .section p, .lead { max-width: 70ch; }
 .lead { font-size: 17px; color: var(--muted); margin: 0 0 24px; line-height: 1.65; }
 
 .skip-link { position: absolute; left: -9999px; }
@@ -237,6 +280,8 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
 .card .thumb { width: 22px; height: 22px; border-radius: 5px; border: 1px solid var(--border); object-fit: contain; background: var(--surface); flex: 0 0 auto; }
 .app-card .name-row { display: flex; align-items: center; gap: 8px; }
 .compare-logo { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); object-fit: contain; padding: 2px; vertical-align: middle; margin-right: 8px; }
+/* логотип в списках топов и альтернатив (30×30, как compare-logo) */
+.top-logo { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); object-fit: contain; padding: 2px; flex: 0 0 auto; align-self: center; }
 
 dl.facts {
   display: grid;
@@ -248,8 +293,36 @@ dl.facts {
 dl.facts dt { color: var(--muted); }
 dl.facts dd { margin: 0; overflow-wrap: anywhere; }
 
+/* плитки «Facts» на карточке приложения (dl.facts заменён на .facts-grid) */
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.fact-tile {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+.fact-ico { display: inline-flex; color: var(--muted); flex: 0 0 auto; margin-top: 2px; }
+.fact-ico svg { width: 16px; height: 16px; }
+.fact-body { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.fact-label {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.fact-value { font-size: 14px; color: var(--text); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+
 .section { margin-top: 30px; }
-.section p { margin: 8px 0; white-space: pre-line; }
+.section p { margin: 8px 0; }
 
 .cat-card { display: flex; justify-content: space-between; align-items: center; }
 .cat-card .count {

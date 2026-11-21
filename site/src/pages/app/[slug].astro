@@ -276,7 +276,13 @@ const jsonld = {
 
     <div class="section">
       <h2>Detailed</h2>
-      <p>{app.descriptionLong}</p>
+      {/* descriptionLong разбит \n на смысловые блоки («Plans:», «Limitations:»);
+          раньше их склеивал white-space: pre-line — теперь каждый блок отдельный <p>. */}
+      {String(app.descriptionLong ?? '')
+        .split('\n')
+        .map((s) => s.trim())
+        .filter(Boolean)
+        .map((para) => <p>{para}</p>)}
     </div>
 
     {usersSay && (
