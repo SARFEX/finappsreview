@@ -1,0 +1,76 @@
+======================================================================
+name: "随手记 (SuiShouJi)"
+pricingModel: "freemium"
+priceDetails: "Бесплатно; покупки в приложении: базовое членство 15 ¥/мес, годовое без рекламы 12 ¥ (цены из карточки App Store, могут отличаться)"
+platforms: ["ios", "android", "web"]
+features: ["budgeting", "expenseTracking", "incomeTracking", "manualTransactions", "autoCategorization", "goals", "reportsAndCharts", "sharedAccess"]
+multiUser: "shared"
+appStoreRating: 4.9
+googlePlayRating: null
+ratingsCount: 670000
+yearLatestRelease: 2026
+status: "active"
+bankSync: "unknown"
+verificationNotes: "Проверено по схеме: поля и значения валидны. Исправлена склейка «шаблонов账本» в кратком описании. Веб-проверка не проводилась; сомнительно: priceDetails «годовое членство 12 ¥» выглядит нетипично (в записи помечено как цена из карточки App Store), рейтинг 4.9 и userScale >10M не перепроверены."
+importFormats: []
+openSource: false
+license: null
+descShort: "Китайская платформа ведения личных, семейных и бизнес-книг: сотни шаблонов «книг» (账本), бюджетирование, анализ трат и совместное ведение книг несколькими людьми. Работает на iOS, Android и в вебе с облачной синхронизацией; интерфейс в основном китайский, что ограничивает использование за пределами Китая."
+descLong: "随手记 (SuiShouJi) — один из старейших китайских сервисов личного учёта: пользователи создают «книги» (账本) по шаблонам для личных, семейных и деловых расходов, ведут несколько счетов, планируют бюджеты и получают многомерные разборы трат. Поддерживается совместное ведение книги несколькими участниками, AI-заполнение операций, облачная синхронизация между устройствами и веб-версией; есть функции доступности для незрячих пользователей (VoiceOver, TalkBack). Ранее платформа включала покупку инвестиционных продуктов. Модель — freemium: базовое использование бесплатно, расширенные возможности и отключение рекламы продаются как членство через покупки в приложении. Основной рынок — Китай (материковый), интерфейс на китайском (упрощённом и традиционном), есть английская локализация в сторе. Разработ
+======================================================================
+name: "TimelyBills"
+pricingModel: "freemium"
+priceDetails: "Free (с рекламой); подписка Premium через встроенные покупки: Basic $0.99/мес, Pro $1.99/мес, Pro Plus $5.99/мес или $39.99/год (App Store, США)"
+platforms: ["android", "ios"]
+features: ["budgeting", "expenseTracking", "incomeTracking", "manualTransactions", "billReminders", "subscriptionTracking", "goals", "reportsAndCharts", "aiAssistant", "multiCurrency", "sharedAccess", "autoCategorization"]
+multiUser: "shared"
+appStoreRating: 4.55
+googlePlayRating: 4.7
+ratingsCount: 38000
+yearLatestRelease: 2026
+status: "active"
+bankSync: "yes"
+verificationNotes: "Контролёр (веб-проверка 03.11.2026): Google Play (in.usefulapp.timelybills) — 4,7★, ~37K оценок, 1M+ загрузок, Contains ads, обновлено 31.08.2026; описание заявляет Bank Sync (US & Canada) как премиум — bankSync исправлен с no на yes. iTunes API: первый релиз 01.08.2019 (yearCreated=2019), версия 1.26.15 подтверждена, рейтинг App Store 4,55 (1080 оценок), minOS iOS 16.0. Сайт timelybills.app содержит заявление '1M+ users'. Исправлено: ratingsCount 1100→38000, googlePlayRating 4.5→4.7, appStoreRating 4.5→4.55. Сомнительно: 'поддержка 161 валюты' и тарифы IAP ($0.99/$1.99/$5.99/$39.99) не перепроверены; минимальная версия Android не зафиксирована."
+importFormats: []
+openSource: false
+license: null
+descShort: "TimelyBills — менеджер регулярных счетов и бюджетов для Android и iOS: напоминает об оплате счетов, подписок, аренды и кредитов, ведёт учёт расходов и доходов. Включает персональные и семейные бюджеты, цели и ИИ-помощника с предупреждениями о перерасходе. Заявляет более 1 млн пользователей и поддержку 161 валюты."
+descLong: "TimelyBills (разработчик — TimelyBills Software Private Limited, Индия) объединяет напоминания о платежах, трекер расходов и планировщик бюджета. Счета (коммунальные, подписки, аренда, кредиты, страховка) вносятся вручную с повторами, приложение заранее присылает напоминания об оплате; ИИ-функции включают автокатегоризацию операций, ИИ-чат с советами, предупреждения о перерасходе и скрытых подписках, финансовый рейтинг здоровья. Доступны семейные бюджеты и синхронизация между устройствами.\nПриложение бесплатное с премиум-подпиской по модели freemium; в бесплатной версии есть реклама. Автоматическая синхронизация с банками доступна как премиум-функция, но только для банков США и Канады; в остальных регионах операции вводятся вручную. Сайт заявляет более 1 млн пользователей; в Google Play 
+======================================================================
+name: "CoinKeeper"
+pricingModel: "freemium"
+priceDetails: "Free (up to 10 categories, 1 source of income, with advertising); Platinum 399 ₽/month, 1490 ₽/year or 2990 ₽ one-time; Platinum Plus 599 ₽/month, 2490 ₽/year or 14990 ₽ one-time (site prices, Russian Federation; options in stores: Platinum 299 ₽/month, 999 ₽/year)."
+platforms: ["web", "android", "ios"]
+features: ["budgeting", "expenseTracking", "incomeTracking", "manualTransactions", "reportsAndCharts", "sharedAccess", "autoCategorization", "aiAssistant", "goals", "investmentTracking", "multiCurrency"]
+multiUser: "shared"
+appStoreRating: 4.5
+googlePlayRating: null
+ratingsCount: 6700
+yearLatestRelease: 2026
+status: "active"
+bankSync: "yes"
+verificationNotes: null
+importFormats: ["PDF"]
+openSource: false
+license: null
+descShort: "CoinKeeper is a Russian personal expense and budget tracker with a visual coin-card interface, family access, a web version, and cross-device sync. It is positioned as one of the leading expense-tracking apps in Russia and runs on a freemium model with a Platinum subscription."
+descLong: "CoinKeeper (the current version is CoinKeeper3; the first version was released in 2011 per the developer's website) lets users track income and expenses, plan budgets, and organize transactions by category. The Platinum tier adds bank imports, debt tracking, goals, CSV export, the web version at web.coinkeeper.me, and device sync; Platinum Plus adds an AI advisor, family access for up to 5 people, and investment tracking. It is available on iOS (on the App Store — iPhone only, iOS 17+, rated 4.5 with about 6,700 ratings), Android (Google Play, AppGallery), and in the browser.\nThe base version is free (up to 10 categories and 1 income source) but shows ads; full functionality requires a subscription or one-time purchase: Platinum at 399 RUB/month, 1,490 RUB/year, or 2,990 RUB «forever», a
+======================================================================
+name: "Koody"
+pricingModel: "freemium"
+priceDetails: "Free $0; Standard $2.99/мес ($32.49/год); Plus $4.99/мес ($53.90/год); Standard первый месяц бесплатно; годовая оплата −10%"
+platforms: ["web", "ios", "android"]
+features: ["budgeting", "expenseTracking", "incomeTracking", "manualTransactions", "autoCategorization", "goals", "billReminders", "subscriptionTracking", "taxEstimates", "aiAssistant", "sharedAccess", "reportsAndCharts"]
+multiUser: "shared"
+appStoreRating: 4.83
+googlePlayRating: null
+ratingsCount: 24
+yearLatestRelease: 2026
+status: "active"
+bankSync: "no"
+verificationNotes: "Проверено 2026-11-04 по iTunes Search API (id1602912252) и koody.com: продавец Koody, Inc.; версия 2.2.7 от 2026-10-30 (yearLatestRelease 2026 подтверждён); min iOS 17.0 подтверждён; рейтинг 4.83 при 24 оценках — было 4.8/23, исправлено; первый релиз в App Store 2022-01-06 → yearCreated 2022 добавлен; тарифы Free/Standard $2.99/Plus $4.99 и скидка 10% годовых подтверждены на koody.com (pricingUrl уточнён на /#pricing). Сомнения: годовые суммы $32.49/$53.90 на сайте не показаны (расчёт 2.99×12×0.9 даёт $32.29 — не подтверждено); play.google.com из среды проверки недоступен, Android подтверждён только ссылкой на Google Play на сайте; в App Store полное название 'Koody: AI Budgeting & Expenses', в записи оставлено 'Koody' — как на официальном сайте."
+importFormats: ["PDF", "CSV"]
+openSource: false
+license: null
+descShort: "Koody — ИИ-приложение бюджетирования и учёта расходов для физлиц и самозанятых, которое не требует подключения банковского аккаунта: операции вводятся вручную или импортируются из PDF/CSV-выписок. Включает бюджеты под зарплатные циклы, счётчик налоговых отчислений и ИИ-чат по расходам."
+descLong: "Koody предлагает недельные, месячные и «под день зарплаты» бюджеты (включая 50/30/20), учёт счетов и подписок с напоминаниями, финансовые цели, чеки, ручной ввод с переводами и массовыми правками. Импорт банковских выписок (PDF/CSV) с автокатегоризацией и определением дубликатов избавляет от ручного ввода без передачи банковских логинов. ИИ-чат отвечает на вопросы о тратах, генерирует бюджеты и (на старшем тарифе) умеет сам создавать и менять бюджеты; для самозанятых есть налоговые отчисления (tax set-aside), отчёты P&L и подготовка Schedule C (США).\n\nДоступен как веб-приложение (мобильное и десктопное) и нативные приложения для iOS и Android. Тарифы: Free (история 1 год), Standard $2.99/мес (3 года истории, экспорт CSV/Excel/JSON), Plus $4.99/мес (безлимитная история, импорт выписок, б

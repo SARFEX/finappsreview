@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Paymo",
+  "slug": "paymo",
+  "website": "https://www.paymoapp.com",
+  "category": "invoicing",
+  "descriptionShort": "Paymo — облачная платформа «задачи → учёт времени → счёт клиенту» для фрилансеров и малых команд. Объединяет управление проектами, тайм-трекинг и выставление счетов в одном приложении. В каталоге финансовой тематики представлен именно блоком биллинга и счетов.",
+  "descriptionLong": "Paymo позволяет вести проекты (списки, Kanban, диаграммы Ганта), учитывать рабочее время через встроенный таймер и десктоп-клиент Paymo Track, а затем превращать отработанные часы в сметы, счета и повторяющиеся инвойсы. Есть учёт расходов и рентабельности проектов, планирование загрузки сотрудников и графики отпусков (старшие тарифы). Доступна через браузер, десктоп- и мобильные приложения; платный доступ открывает интеграции и API. Разработчик — компания из Румынии (основана в 2008 году), продукт ориентирован на малый бизнес и удалённые команды; для крупного бизнеса возможностей (SSO, глубокая аналитика) не заявлено.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0 (1 пользователь, 1 клиент, 2 проекта); Solo $5.90/мес (далее $9.90); Plus $10.90/пользователь/мес (далее $15.90); Pro $16.90/пользователь/мес (далее $23.90); при оплате за год скидка до 40%; пробный период 15 дней",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Paymo",
+  "developerCountry": "Румыния",
+  "yearCreated": 2008,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.14.3",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01. Схема: все поля, типы и allowedValues сходятся. Веб: paymoapp.com/pricing — планы и цены совпадают (Free $0; Solo $5.9→$9.9; Plus $10.9→$15.9; Pro $16.9→$23.9; скидка до 40% при годовой оплате; триал 15 дней), API на Plus/Pro. App Store: рейтинг 4.3 (60 оценок), v5.14.3 (релиз «Oct 2», год в выдаче не показан), продавец Paymo S.R.L. (в футере сайта — Paymo LLC). Заполнены latestVersion и minRequirements. Сомнения: годLatestRelease=2026 не подтверждён; Google Play и ratingsCount не проверены; конкретные интеграции на странице цен не названы (оставлено []).",
+  "appStoreRating": 4.3,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.paymoapp.com/pricing/",
+  "minRequirements": "iOS/iPadOS 15.1+ (мобильное приложение)"
+ },
+ {
+  "name": "Hubstaff",
+  "slug": "hubstaff",
+  "website": "https://hubstaff.com",
+  "category": "invoicing",
+  "descriptionShort": "Hubstaff — облачная платформа учёта рабочего времени и управления удалёнными командами с тайм-трекингом, скриншотами и мониторингом активности. Умеет превращать отслеженные часы в счета и выплачивать зарплату через интеграции с платёжными сервисами. Ориентирован на малый и средний бизнес с распределёнными командами.",
+  "descriptionLong": "Hubstaff автоматически ведёт таймшиты, фиксирует активность и скриншоты, поддерживает GPS/геозоны для выездных сотрудников, учёт посещаемости и простоев, бюджеты проектов и сверхурочные. Отработанные часы конвертируются в инвойсы, а выплаты командам идут через PayPal, Wise, Deel, Gusto и QuickBooks; есть 35+ интеграций (Jira, Slack, Asana, Trello, GitHub, ClickUp, Salesforce). Продукт закрывает цепочку «время → биллинг → зарплата», но это инструмент контроля персонала: тарифы поштучные (минимум 2 места), есть пробный период 14 дней и гарантия возврата 30 дней. Разработчик — Netsoft Holdings (Индианаполис, США), компания основана в 2012 году и заявляет о 100 000+ бизнес-клиентов.",
+  "pricingModel": "subscription",
+  "priceDetails": "Starter $7/место/мес ($4.99 годовых); Grow $9 ($7.50 годовых); Team $12 ($10 годовых); Enterprise от $25/место/мес, цены по запросу; минимум 2 места на платных тарифах; пробный период 14 дней",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Netsoft Holdings, LLC (Hubstaff)",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "payroll",
+   "reportsAndCharts",
+   "spendManagement"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Wise",
+   "Deel",
+   "Gusto",
+   "QuickBooks",
+   "Jira",
+   "Slack",
+   "Asana",
+   "Trello",
+   "GitHub",
+   "ClickUp",
+   "Salesforce"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01. Схема: поля/типы/словари сходятся, противоречий нет. Веб-проверка не проводилась: Netsoft Holdings, 2012, «100 000+ клиентов» и userScale=100k-1M — со слов исследователя. Сомнения: api=unknown не уточнён; e2eEncryption=no проставлено без источника.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://hubstaff.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Bill4Time",
+  "slug": "bill4time",
+  "website": "https://www.bill4time.com",
+  "category": "invoicing",
+  "descriptionShort": "Bill4Time — облачный биллинг по часам для юридических и консалтинговых практик: таймшиты, учёт расходов, доверительные счета и счета клиентам. Объединяет учёт времени, дела (matters) и инвойсинг в одной системе. Ориентирован на соло-практиков и малые/средние фирмы.",
+  "descriptionLong": "Bill4Time основан в 2006 году адвокатом Робертом Римбергом (штаб-квартира в Белвью, штат Вашингтон; в 2017 году инвестором стала Alpine Investors) и специализируется на time & billing для юридических фирм: трекинг времени с таймшитами, управление делами, учёт расходов, trust accounting, формирование и отправка инвойсов. Ценообразование поштучное со ступенями: базовый план около $27–29 за пользователя в месяц, расширенный около $47 (по независимым обзорам 2025–2026 годов). Продукт закрывает полный цикл «часы → счёт → оплата», но заточен под американскую юридическую практику; для иных отраслей и для крупных корпораций возможностей меньше, чем у универсальных ERP-систем.",
+  "pricingModel": "subscription",
+  "priceDetails": "Базовый план от ~$27–29/пользователь/мес (годовая оплата дешевле помесячной); расширенный тариф ~$47/пользователь/мес; по другим данным — $39.99/мес за первого пользователя + $9.99 за каждого следующего (структура менялась)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bill4Time",
+  "developerCountry": "США",
+  "yearCreated": 2006,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "фрилансеры",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "reportsAndCharts",
+   "clientPayments"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "LawPay",
+   "QuickBooks"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 2026-11-01. Схема: поля/типы/словари сходятся. Веб-проверка не проводилась. Сомнение: в priceDetails приведены две несовпадающие структуры цен (~$27–47 поштучно и $39.99+$9.99) — требуется уточнение по официальной странице.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.bill4time.com/pricing/",
+  "minRequirements": null
+ }
+]

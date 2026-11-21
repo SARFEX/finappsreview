@@ -1,0 +1,189 @@
+[
+ {
+  "name": "Me Poupe!",
+  "slug": "me-poupe",
+  "website": "https://mepoupe.com",
+  "category": "personal-finance",
+  "descriptionShort": "Бразильское приложение экосистемы финансового образования Me Poupe! Наталии Аркури: мобильный «финансовый копилот» Na_th для контроля расходов, финансовых целей и оплаты счетов. Методология бренда основана на «конвертах» расходов; рядом идут курсы и контент об экономии и инвестициях.",
+  "descriptionLong": "Приложение Na_th («sua copilota financeira») от бренда Me Poupe! помогает взять под контроль личные финансы: постановка финансовых целей, организация расходов по методологии конвертов, оплата счетов с баланса других банков через приложение или через ИИ-ассистента Na_th в WhatsApp, подсказки по инвестициям (например, CDB). Точные цены подписки Me Poupe+ («стриминг финансов» с курсами) в открытых источниках не публикуются; в описании магазинов приложение бесплатное. По данным Google Play у приложения 50 тыс.+ загрузок. Ограничения: продуктовая линейка и брендинг менялись (старые версии приложения и «Me Poupe+»), сервис ориентирован на бразильский рынок и португальский язык; часть жалоб на отмену подписки зафиксирована на Reclame Aqui (2025).",
+  "pricingModel": "freemium",
+  "priceDetails": "Приложение бесплатно; подписка Me Poupe+ (курсы и премиум-контент) — цена в надёжных открытых источниках не опубликована.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Me Poupe",
+  "developerCountry": "Бразилия",
+  "yearCreated": 2024,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "expenseTracking",
+   "goals",
+   "billReminders",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "WhatsApp"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "português"
+  ],
+  "regions": [
+   "Бразилия"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: только схемная проверка (поля/типы/allowedValues — ок, features из списка схемы); веб не проверялся. Сомнительно: status=active при yearLatestRelease=null и latestVersion=null (не подтверждён свежими релизами); yearCreated 2024, userScale 10k-100k и цены Me Poupe+ не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SAP S/4HANA",
+  "slug": "sap-s-4hana",
+  "website": "https://www.sap.com/products/erp/s4hana.html",
+  "category": "business-accounting",
+  "descriptionShort": "Флагманская ERP-система SAP для средних и крупных предприятий: финансовый контур (главная книга, расчёты с дебиторами и кредиторами, закрытие периода), закупки, продажи, производство и HR в реальном времени на базе in-memory-платформы HANA. Доступна в публичном и частном облаке, а также on-premise.",
+  "descriptionLong": "SAP S/4HANA впервые выпущена 3 февраля 2015 года (первый крупный релиз 1511); по данным SAP, около 80% её клиентов — малые и средние предприятия, но система традиционно сильна именно в крупных внедрениях. Продукт покрывает сквозные процессы order-to-cash, procure-to-pay, record-to-report, hire-to-retire, включает встроенные инструменты управления денежным потоком, снижения рисков и аудиторской готовности, автоматизацию финансов на базе ИИ и аналитику реального времени; HR-контур — core HR, учёт времени и глобальный расчёт зарплаты. Развёртывание — подписка: публичное облако (два релиза в год), частное облако (RISE with SAP) и on-premise с годовыми версиями (последняя — SAP S/4HANA 2025, октябрь 2025). Ограничения: сложное и дорогое внедрение (оценки стоимости внедрения — от десятков до сотен тысяч долларов), прайс не публикуется открыто; для частного облака и on-premise цены индивидуальные.",
+  "pricingModel": "subscription",
+  "priceDetails": "Публичного прайса нет; оценки сторонних источников: S/4HANA Cloud Public Edition ~$180–400 за пользователя/мес (минимум ~15 пользователей); RISE with SAP и on-premise — по индивидуальному расчёту.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SAP SE",
+  "developerCountry": "Германия",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2025,
+  "latestVersion": "2025",
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "invoicing",
+   "payroll",
+   "timeTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cashflowProjection",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: только схемная проверка — ок (features из списка схемы, цены с валютой $). Сомнительно (веб не проверялся): priceDetails — оценки сторонних источников, а не SAP; platforms windows/macos подразумевают SAP GUI, основной интерфейс — web; minRequirements null.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Oracle NetSuite",
+  "slug": "oracle-netsuite",
+  "website": "https://www.netsuite.com",
+  "category": "business-accounting",
+  "descriptionShort": "Облачная ERP Oracle NetSuite для растущих компаний: финансовый учёт, выставление счетов и биллинг, мультивалютные расчёты, заказы, инвентаризация и e-commerce в одном пакете. Считается первой «облачной» софтверной компанией (основана как NetLedger в 1998 году), с 2016 года принадлежит Oracle.",
+  "descriptionLong": "NetSuite основана Эваном Голдбергом в 1998 году как NetLedger (переименована в NetSuite в 2003, куплена Oracle за $9,3 млрд в 2016; штаб-квартира — Остин, Техас). Финансовый контур включает SuiteBilling (транзакционный, подписочный и usage-based биллинг с автоматическими счетами и dunning), автоматизацию дебиторки и кредиторки, приём и учёт платежей клиентов, автоматическую сверку и мультивалютные операции для международных компаний, отчётность по консолидации. Релизы выходят дважды в год (последний крупный — 2026.1, развёрнут в феврале–апреле 2026). Ограничения: цены не публикуются открыто — по оценкам интеграторов, полные пользователи ~$99–199 за пользователя/мес плюс базовая лицензия (от ~$1 000–2 500/мес) и внедрение от $25 000; продукт рассчитан на бизнес, не на физлиц.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены не публикуются (по запросу); оценки интеграторов: полные пользователи ~$99–199/пользователь/мес, базовая лицензия ~$1 000–2 500/мес, внедрение от ~$25 000.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Oracle Corporation (NetSuite)",
+  "developerCountry": "США",
+  "yearCreated": 1998,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2026.1",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "invoicing",
+   "clientPayments",
+   "bankReconciliation",
+   "multiCurrency",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: только схемная проверка — ок (features из списка схемы, цены с валютой $). Сомнительно (веб не проверялся): priceDetails — оценки интеграторов, не Oracle; cashflowForecast=unknown (модуль cash management требует проверки); latestVersion 2026.1 не перепроверен.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

@@ -1,0 +1,634 @@
+[
+ {
+  "name": "Hey Banco",
+  "slug": "hey-banco",
+  "website": "https://banco.hey.inc",
+  "category": "payments",
+  "descriptionShort": "Hey Banco — мексиканский цифровой банк, выросший из группы Banregio и с 31 января 2026 года работающий как независимый банк с собственной лицензией. Приложение позволяет открыть дебетовый счёт, копить и инвестировать. Позиционируется как банк без ежегодной комиссии за обслуживание.",
+  "descriptionLong": "Hey Banco — цифровой банк, созданный Banregio Grupo Financiero в Мексике; с 31 января 2026 года он завершил отделение от Banregio и работает как самостоятельный банк múltiple с собственной лицензией и технологической платформой, заявлено около 14 млрд песо привлечённых депозитов. В приложении доступны дебетовый счёт и карта без ежегодной комиссии, сберегательные продукты, инвестиции с заявленной доходностью 4,00%, а также счета для детей. Продукт ориентирован на физлиц, преимущественно говорящих на испанском. По сообщениям прессы, банк долго рос медленнее плана: в 2024 году около 500-600 тыс. активных клиентов при исходной цели в 1 млн. Приложение доступно для Android и iOS; интерфейс — на испанском, для других рынков банк не заявлен.",
+  "pricingModel": "free",
+  "priceDetails": "Счёт и обслуживание бесплатны, без ежегодной комиссии за карту; доходность на остаток 4,00% (по данным банка)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Hey Banco, S.A. Institución de Banca Múltiple, Banregio Grupo Financiero",
+  "developerCountry": "Мексика",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "20.11.4",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers",
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Мексика"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026), веб-проверка: сайт banco.hey.inc активен; независимость банка с 31.01.2026 подтверждена пресс-релизом банка (sala de prensa) и прессой; ставка 4.00% на остаток подтверждена сайтом; имя разработчика совпадает с App Store/Google Play; версия 20.11.4 совпадает с AppBrain, но на странице App Store США в истории версий видны 10.x — расхождение не разрешено. Ошибка исправлена: требование iOS 14.1+ (в записи было iOS 15+). Рейтинг: в записи 3.33/126, на живой странице App Store США 3.4/116 — оставлено без изменения (возможен кеш/дрейф оценок). Рейтинг Google Play снять не удалось (null); в Google Play заявлено >1 млн загрузок — userScale 100k-1M может быть занижен.",
+  "appStoreRating": 3.33,
+  "googlePlayRating": null,
+  "ratingsCount": 126,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 14.1+ (App Store США)"
+ },
+ {
+  "name": "FONDEA | Personal",
+  "slug": "fondeadora",
+  "website": "https://www.fondeadora.mx",
+  "category": "payments",
+  "descriptionShort": "Мобильное приложение мексиканской финансовой компании Fondeadora (сейчас бренд FONDEA): цифровой счёт и дебетовая карта, открываемые за несколько минут по официальному удостоверению личности. Развивается как SOFIPO под мексиканским регулированием, с защитой вкладов до 25 000 UDIs.",
+  "descriptionLong": "Fondeadora начиналась в 2011 году как краудфандинговая платформа (продана Kickstarter в 2016), а 5 сентября 2018 года перезапустилась как мобильный банк — первый в Мексике mobile-only банк с полной финансовой лицензией (SOFIPO). Приложение (теперь «FONDEA | Personal») позволяет открыть счёт менее чем за 3 минуты только по официальному ID (18+), управлять балансом и операциями, получать виртуальную и физическую дебетовую карту. Отдельное приложение FONDEA | Profesional ориентировано на фрилансеров и малый бизнес: счета-фактуры (facturación), приём платежей и платежи в SAT. Ограничения: только Мексика, только испанский, депозитная защита ограничена суммой 25 000 UDIs.",
+  "pricingModel": "free",
+  "priceDetails": "Открытие и обслуживание счёта бесплатны; детали отдельных комиссий в доступных источниках не опубликованы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Fondeadora 2.0 SAPI de CV",
+  "developerCountry": "Мексика",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "8.3.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Мексика"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме (типы, enum, features, обязательные поля) и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: ratingsCount 20809 при googlePlayRating=null (счётчик, судя по всему, из App Store, а не Google Play).",
+  "appStoreRating": 4.73,
+  "googlePlayRating": null,
+  "ratingsCount": 20809,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17.6+ (App Store)"
+ },
+ {
+  "name": "Ualá",
+  "slug": "ual",
+  "website": "https://www.uala.com.ar",
+  "category": "payments",
+  "descriptionShort": "Ualá — латиноамериканский необанк из Аргентины, работающий также в Мексике и Колумбии. В приложении можно открыть счёт, получить карту, отправлять деньги, покупать доллар и инвестировать в срочные вклады и фонды. Один из крупнейших финтех-брендов региона: свыше 8 млн пользователей на конец 2024 года.",
+  "descriptionLong": "Ualá запущена в Аргентине в октябре 2017 года; к концу 2024 года, по данным компании и прессы, у неё было более 8 млн пользователей (5,5 млн в Аргентине, около 1 млн в Мексике, 400 тыс. в Колумбии), а в ноябре 2024 года она привлекла 300 млн долларов в раунде E при оценке 2,75 млрд долларов. В аргентинском приложении доступны счёт и карта, переводы, покупка официального и MEP-доллара, инвестиции (plazos fijos, FCI), кредиты. Компания заявляет о наличии банковской лицензии на трёх рынках. Приложение рассчитано на физлиц, включая людей с низким доступом к банкам; интерфейс — испанский. Для других стран сервис не доступен.",
+  "pricingModel": "free",
+  "priceDetails": "Счёт и карта бесплатны; доход приносят инвестиционные и кредитные продукты, тарифы по операциям на просмотренных страницах не детализированы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ALAU TECNOLOGIA S.A.U.",
+  "developerCountry": "Аргентина",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.105.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers",
+   "investmentTracking",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Аргентина",
+   "Мексика",
+   "Колумбия"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: ratingsCount 87104 при googlePlayRating=null (источник счётчика не ясен); slug «ual» валиден по схеме, но отличается от написания бренда (uala).",
+  "appStoreRating": 4.67,
+  "googlePlayRating": null,
+  "ratingsCount": 87104,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 16+ (App Store)"
+ },
+ {
+  "name": "Brubank",
+  "slug": "brubank",
+  "website": "https://www.brubank.com",
+  "category": "payments",
+  "descriptionShort": "Brubank — аргентинский цифровой банк, регулируемый Центральным банком Аргентины (BCRA), с полностью бесплатным базовым обслуживанием. Приложение заменяет офис банка: счёт, виртуальная карта Visa, переводы, покупка доллара и счета в USD. В январе 2025 года банк отчитался о более чем 3,6 млн клиентов.",
+  "descriptionLong": "Brubank начинал как финтех-стартап и стал первым банком 100% digital, регулируемым BCRA; штаб-квартира в Буэнос-Айресе. В приложении: бесплатный счёт, виртуальная и физическая дебетовая карта Visa, мгновенные бесплатные переводы, покупка официального доллара, международные счета в USD, а также корпоративное направление Brubank Empresas (около 10 тыс. клиентов-МСБ). Позиционируется как крупнейший цифровой банк Аргентины: более 3,6 млн клиентов к началу 2025 года. Ограничения: работает только в Аргентине, интерфейс на испанском; в 2025 году банк, как и другие кошельки, подвергался регуляторным претензиям по высоким ставкам некоторых кредитных продуктов.",
+  "pricingModel": "free",
+  "priceDetails": "Банк заявляет бесплатное обслуживание счёта («Banco Digital gratuito»); детали отдельных комиссий в доступных источниках не опубликованы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bruinvest S.A.",
+  "developerCountry": "Аргентина",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.122.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Аргентина"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: ratingsCount 92598 при googlePlayRating=null (источник счётчика не ясен); разработчик «Bruinvest S.A.» не сверялся с реестрами.",
+  "appStoreRating": 4.84,
+  "googlePlayRating": null,
+  "ratingsCount": 92598,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15+ (App Store)"
+ },
+ {
+  "name": "Nequi",
+  "slug": "nequi",
+  "website": "https://www.nequi.com.co",
+  "category": "payments",
+  "descriptionShort": "Nequi — колумбийская 100% цифровая финансовая платформа, созданная Bancolombia и с сентября 2025 года работающая как независимая финансовая компания Nequi S.A. Приложение позволяет хранить и переводить деньги, платить по QR, сберегать и брать микрокредиты прямо с телефона. Заявлено свыше 29 млн пользователей в Колумбии.",
+  "descriptionLong": "Nequi стартовала в 2016 году с 32 тыс. пользователей и выросла до 18 млн к началу 2024 года и около 20 млн к концу 2024-го; к запуску самостоятельной операции в сентябре 2025 года (Nequi S.A. Compañía de Financiamiento, отделение от Bancolombia) заявлялось 29-30 млн пользователей, из которых более 13 млн совершают транзакции ежемесячно. В приложении: цифровой счёт, платежи и переводы (в том числе по QR), сберегательные инструменты и микрокредиты. Продукт ориентирован на физлиц, включая неохваченное банковскими услугами население Колумбии. Ограничения: работает только в Колумбии, интерфейс на испанском.",
+  "pricingModel": "free",
+  "priceDetails": "Базовое использование бесплатно; комиссии за отдельные операции (снятие, кредиты) в просмотренных источниках не опубликованы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Nequi S.A. Compañía de Financiamiento",
+  "developerCountry": "Колумбия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": "7.1.3",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Колумбия"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: ratingsCount 1476816 при googlePlayRating=null (источник счётчика не ясен).",
+  "appStoreRating": 4.81,
+  "googlePlayRating": null,
+  "ratingsCount": 1476816,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "DaviPlata",
+  "slug": "daviplata",
+  "website": "https://www.daviplata.com",
+  "category": "payments",
+  "descriptionShort": "DaviPlata — цифровой счёт-кошелёк банка Davivienda в Колумбии, доступный без карты и офисов. Регистрация в приложении возможна по колумбийскому удостоверению или документу иностранца. Закрыл 2024 год с 18,5 млн клиентов.",
+  "descriptionLong": "DaviPlata развивается банком Davivienda как цифровая платёжная платформа и, по сообщениям прессы, эволюционирует из цифрового кошелька в необанк. Приложение позволяет зарегистрироваться «без оплаты и без необходимости иметь счета» в других банках, отправлять и получать деньги, платить и сберегать; с недавних пор доступна регистрация иностранцев с cédula de extranjería или разрешением PPT. По итогам 2024 года DaviPlata имела 18,5 млн клиентов, из которых 7,4 млн — с дополнительными продуктами. Ограничения: рынок Колумбии (у Davivienda также присутствие в Центральной Америке), интерфейс на испанском.",
+  "pricingModel": "free",
+  "priceDetails": "Регистрация и базовые операции заявлены бесплатными («Sin pagar»); комиссии за отдельные услуги в просмотренных источниках не опубликованы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Banco Davivienda S.A.",
+  "developerCountry": "Колумбия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": "7.4 (2010)",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Колумбия"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: latestVersion «7.4 (2010)» похож на версию с номером сборки — написание не сверялось со стором; ratingsCount 414680 при googlePlayRating=null.",
+  "appStoreRating": 4.85,
+  "googlePlayRating": null,
+  "ratingsCount": 414680,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Cuenca: Alternativa a un banco",
+  "slug": "cuenca",
+  "website": "https://cuenca.com",
+  "category": "payments",
+  "descriptionShort": "Cuenca — мексиканская финтех-платформа, позиционирующая себя как «цифровая альтернатива банку»: счёт открывается за минуты и позволяет получать переводы SPEI (включая зарплату), отправлять деньги круглосуточно и оплачивать услуги. Работает как учреждение электронных платежей (IFPE) по мексиканскому Law Fintech.",
+  "descriptionLong": "Cuenca (компания Cuenca, Inc., офис в Мехико, основатель Мартин Тамиси) работает с 2018 года и сотрудничает с Mastercard; это не традиционный банк, а IFPE, регулируемая CNBV, средства размещаются через партнёров вроде STP. Приложение позволяет открыть счёт за минуты без документов, «повысить уровень» аккаунта, предоставив документы, получать переводы SPEI по CLABE (включая nómina), отправлять деньги в реальном времени 24/7 и платить за сервисы; доступны физическая и виртуальная карта. В заметках 2021 года упоминались комиссии до 35 MXN за отдельные операции. Ограничения: только Мексика, испанский интерфейс; число пользователей компания не публикует.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие и базовый счёт бесплатны; комиссии за отдельные операции — по данным 2021 года до 35 MXN; актуальная сетка тарифов на сайте не опубликована",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cuenca, Inc.",
+  "developerCountry": "Мексика",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.0.5",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "SPEI",
+   "STP",
+   "Mastercard"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Мексика"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: descriptionLong говорит «работает с 2018 года», а yearCreated=2019 — возможно, 2018 это год основания компании, а 2019 год выпуска приложения; расхождение требует уточнения первоисточником.",
+  "appStoreRating": 4.54,
+  "googlePlayRating": null,
+  "ratingsCount": 3621,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17+ (App Store)"
+ },
+ {
+  "name": "Tenpo: Cuenta y Tarjeta",
+  "slug": "tenpo",
+  "website": "https://tenpo.cl",
+  "category": "payments",
+  "descriptionShort": "Tenpo — чилийский необанк, называющий себя первым необанком Чили: 100% цифровой счёт, карта и кредитные продукты без физических отделений. Приложение объединяет платежи, сбережения с ежедневным начислением процентов и рассрочки. Около 1,6 млн ежемесячно активных пользователей.",
+  "descriptionLong": "Tenpo (компания Tenpo SpA, Чили) предлагает счёт и карту, платежи и переводы, сбережения с начислением процентов на остаток и рассрочки без процентов, а также кредитную карту (более 15 тыс. выпусков в первый месяц). В октябре 2024 года компания начала процесс создания банка и получила предварительное разрешение, а затем — разрешение на работу от Комиссии финансового рынка (CMF), став первым необанком Чили. По словам сооснователя и CEO Фернандо Арайи, у Tenpo 1,62 млн ежемесячно активных пользователей, а выход на безубыточность запланирован на 2027 год. Ограничения: только Чили, испанский интерфейс.",
+  "pricingModel": "free",
+  "priceDetails": "Счёт бесплатный, заявляются «без скрытых комиссий» и рассрочки без процентов; тарифы на отдельные операции на сайте не детализированы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tenpo SpA",
+  "developerCountry": "Чили",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.180.2",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Чили"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: ratingsCount 18690 при googlePlayRating=null (источник счётчика не ясен); цифра 1,62 млн MAU — заявление CEO без независимого подтверждения.",
+  "appStoreRating": 4.38,
+  "googlePlayRating": null,
+  "ratingsCount": 18690,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "MACHBANK: Banca Digital",
+  "slug": "machbank",
+  "website": "https://www.machbank.cl",
+  "category": "payments",
+  "descriptionShort": "MACHBANK (ранее MACH) — цифровой банк чилийской группы Bci: онлайн-текущий счёт и дебетовая карта Visa с нулевой стоимостью обслуживания и без требований к клиенту. Приложение позиционируется как финансовая суперапп; им пользуются почти 4 млн человек.",
+  "descriptionLong": "MACH начинался как предоплаченная карта банка Bci и вырос в финансовую суперапп с цифровым счётом; в 2025-2026 годах бренд преобразован в MACHBANK — 100% цифровой банк с поддержкой Bci, предлагающий онлайн-текущий счёт с нулевой стоимостью обслуживания и без требований. В описании App Store заявлено, что MACHBANK используют «почти 4 миллиона человек»; ещё в 2019 году у MACH было около 1 млн клиентов. Для построения платёжной экосистемы Bci объединил платформы группы, включая MACH и Lider Bci Servicios Financieros. Ограничения: только Чили, испанский интерфейс.",
+  "pricingModel": "free",
+  "priceDetails": "Счёт с нулевой стоимостью обслуживания («costo cero de mantención»), без требований к открытию",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Banco de Crédito e Inversiones (Bci)",
+  "developerCountry": "Чили",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "6.58.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Чили"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026): структурная проверка по схеме и на внутренние противоречия — ошибок не найдено; веб-перепроверка не проводилась. Сомнительно: домен machbank.cl и ребрендинг MACH→MACHBANK 2025-2026 гг. вебом не проверялись; ratingsCount 21123 при googlePlayRating=null.",
+  "appStoreRating": 4.45,
+  "googlePlayRating": null,
+  "ratingsCount": 21123,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Finimize: Investing Insights",
+  "slug": "finimize",
+  "website": "https://finimize.com",
+  "category": "investments",
+  "descriptionShort": "Finimize — приложение и медиаплатформа с короткими объяснениями рыночных новостей и инвестиционных идей «за несколько минут в день». Рассчитано на начинающих частных инвесторов. С декабря 2020 года принадлежит британской страховой группе Aviva.",
+  "descriptionLong": "Finimize основана в 2016 году Максом Рофагой как ежедневная email-рассылка с простым разбором финансовых новостей («get smarter in 3 minutes a day») и выросла в сообщество более миллиона пользователей, а в декабре 2020 года была куплена Aviva для работы с цифровой аудиторией. Мобильное приложение (iOS, релиз 2018) даёт курируемые без жаргона инсайты от финансовых аналитиков, тренды и стратегии. Модель freemium: ежедневный бесплатный контент, а Premium-подписка открывает полную библиотеку и дополнительные материалы (по листингу App Store США: $9,99 в месяц, годовой план порядка $79,99; в Великобритании около 59 фунтов в год — по данным на момент заполнения; цены различаются по регионам и со временем менялись). Ограничения: это образовательный и новостной продукт — внутри нет торговых счетов и управления портфелем; контент на английском.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (рассылка и часть контента); Premium $9,99/мес (App Store США), годовой план ~$79,99; Pro $29,99/мес или ~$200/год; ~59 GBP/год (Великобритания) — цены зависят от региона",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Finimize Ltd. (принадлежит Aviva)",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.2.57",
+  "status": "active",
+  "audience": [
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026), веб-проверка: сайт finimize.com активен (свежие материалы окт. 2026), юрлицо Finimize Ltd., Лондон — совпадает; листинги App Store США (4.8, ~8K оценок, версия 2.2.57, обновление 2 дня назад) и Google Play (com.finimize.oban) подтверждены. Исправлено: platforms дополнен android (был только ios); цены обновлены по App Store США ($9,99/мес; годовой ~$79,99; Pro ~$200/год); minRequirements заполнен iOS 16+. Рейтинг Google Play снять не удалось (null); цена ~59 GBP/год (UK) вебом не перепроверена.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": 8047,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 16+ (App Store)"
+ },
+ {
+  "name": "Invstr",
+  "slug": "invstr",
+  "website": "https://invstr.com",
+  "category": "investments",
+  "descriptionShort": "Invstr — платформа обучения инвестированию через практику: игра Fantasy Finance с 1 000 000 виртуальных долларов на реальных рыночных ценах, лиги и соревнования, курсы Invstr Academy и ИИ-помощник Junius. Основной доступ сейчас — через веб-платформу app.invstr.com.",
+  "descriptionLong": "Invstr (Invstr Holdings Ltd, основатель Керим Дерхалли, Лондон; приложение публично запущено в июне 2016 года) выросла из обучающего приложения: в декабре 2018 года запущена игра Fantasy Finance, давшая за пять месяцев более 90 тыс. пользователей, позже добавились Invstr Academy (159 коротких уроков в 9 модулях с викторинами, значками и сертификатами), лиги для классов, семей и команд с таблицами лидеров, оценка финансовой грамотности (300-850) и ИИ-компаньон Junius, отвечающий на вопросы о деньгах (без рекомендаций покупать). Продукт позиционируется как образовательный: реальные сделки на текущем сайте не описаны, «used by millions globally» — маркетинговая оценка без независимого подтверждения. Сейчас основной продукт — веб-платформа (app.invstr.com) с бесплатным аккаунтом и платным планом (цены на сайте не публикуются); на сайте по состоянию на ноябрь 2026 нет ссылок на App Store или Google Play, в поиске по Google Play приложение не находится, поэтому мобильные версии считаются неподтверждёнными. Поддержка — по email info@invstr.com.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free account + платный план («a paid plan to suit your needs»); конкретные цены на сайте не публикуются",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Invstr Holdings Ltd",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "gamification",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (нояб. 2026), веб-проверка: app.invstr.com активен (copyright 2026, регистрация работает), Invstr Holdings Ltd и email поддержки подтверждены сайтом; цены действительно не публикуются — сходится. Исправлено: yearCreated 2018→2016 (публичный запуск приложения — июнь 2016, компания основана ~2013; декабрь 2018 — только запуск игры Fantasy Finance); platforms [web, android]→[web] — на сайте нет ссылок на сторы, в поиске по Google Play приложение не найдено (мобильные версии не подтверждены). status=active подтверждён.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

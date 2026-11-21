@@ -1,0 +1,596 @@
+[
+ {
+  "name": "Contabilium",
+  "slug": "contabilium",
+  "website": "https://www.contabilium.com",
+  "category": "business-accounting",
+  "descriptionShort": "Contabilium — облачный ERP и сервис электронной факурации для малых и средних предприятий Аргентины. Ведёт продажи, закупки, склад, бухгалтерию и расчёт зарплат, интегрируется с онлайн-каналами вроде Mercado Libre. Работает по подписке и заточен под налоговые требования Аргентины (электронные счета ARCA/AFIP).",
+  "descriptionLong": "Contabilium (contabilium.com) — система управления бизнесом в облаке: электронная фактура, коммерческие предложения, счета на оплату, контроль закупок и склада, точка продаж, налоговые и финансовые отчёты в реальном времени, автоматическая фактурация заказов Mercado Libre (с плана Full). Целевая аудитория — предприниматели, специалисты, малые и средние предприятия и бухгалтеры Аргентины; заявлено более 7000 компаний-клиентов (сайт разработчика). Продукт закрытый, доступен как SaaS через браузер; развивается с 2015 года (основатель — Леандро Хальфон), есть вспомогательные Android-приложения в Google Play (ERP Punto de Venta и POS Offline). Ограничения: функциональность и цены ориентированы на аргентинское законодательство (электронные счета ARCA), за пределами региона применимость ограничена; данные об экспорте данных публично не подтверждены.",
+  "pricingModel": "subscription",
+  "priceDetails": "Планы по подписке: Standard $122.000 ARS + IVA/мес (фактурация, склад, до 2 пользователей), Pro $179.000, Full $245.000 ARS + IVA/мес (по сравнительному обзору La Pyme); на главной сайта есть баннер «от $1999/мес при годовой оплате», противоречащий этим тарифам (вероятно, устаревший); есть калькулятор стоимости внедрения на сайте.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Contabilium",
+  "developerCountry": "Аргентина",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "фрилансеры",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "Mercado Libre",
+   "MercadoPago",
+   "TiendaNube",
+   "WooCommerce",
+   "Magento",
+   "PrestaShop",
+   "PayU"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Аргентина",
+   "Чили",
+   "Уругвай",
+   "Парагвай"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: проверены официальный сайт (contabilium.com — название, позиционирование, интеграции в разделе «Se integra», поддержка «por chat y mail», раздел «API Desarrolladores», страница Planes), пресса о компании (iProfesional: основание в 2015, >7000 компаний, работа в AR/CL/UY/PY) и страница разработчика в Google Play (ERP Punto de Venta, POS Offline → добавлен android). Цены Standard $122.000 ARS+IVA совпадают в блоге сайта и обзоре La Pyme (добавлены Pro/Full); баннер «от $1999/мес» на главной противоречит тарифам — оставлен в примечании как вероятный устаревший элемент (копирайт сайта старый, © 2019, но продукт активен по свежим упоминаниям 2025/2026). Сомнения: заявка windows-версии (Microsoft Store) найдена только в поисковой выдаче без прямой ссылки — не записана; экспорт данных и iOS-клиент не подтверждены; openSource=false — упоминаний репозитория нет.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.contabilium.com/planes/",
+  "minRequirements": null
+ },
+ {
+  "name": "Colppy",
+  "slug": "colppy",
+  "website": "https://www.colppy.com",
+  "category": "business-accounting",
+  "descriptionShort": "Colppy — онлайн-система бухгалтерского и административного учёта для малых предприятий Аргентины. Ведёт счета к оплате и получению, казначейство, электронную фактурацию и отчётность. Отдельный набор инструментов предлагается бухгалтерским конторам для работы с клиентами.",
+  "descriptionLong": "Colppy (colppy.com) — SaaS-бухгалтерия, основанная в 2012 году в Буэнос-Айресе: выдача электронных счетов-фактур (в том числе в разных валютах, например в долларах), учёт доходов и расходов, казначейство и движение денег, корректировка на инфляцию, отчёты, централизованная история контактов (счета, платежи, долги). Для бухгалтерских студий — консолидированное ведение нескольких компаний и клиентов. Работает полностью в облаке, без установки; закрытый продукт. Цены зависят от числа документов в месяц: от примерно $33.500 ARS/мес (по данным сравнительных сайтов) до планов вроде Commerce и Full за $128.500 ARS + IVA/мес; есть бесплатный пробный период 7 дней. Ограничение: сервис ориентирован на аргентинское законодательство и налоговую отчётность ARCA/AFIP.",
+  "pricingModel": "subscription",
+  "priceDetails": "Пробный период 7 дней; далее планы по числу документов/мес — от ~$33.500 ARS до $128.500 ARS + IVA/мес (план Full, Commerce и др.); цены меняются с инфляцией.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Colppy",
+  "developerCountry": "Аргентина",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "incomeTracking",
+   "expenseTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "financialStatements",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Аргентина"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: запись проверена по схеме (поля, типы, допустимые значения) без глубокой веб-перепроверки в этом проходе. Исправлено: валюта ARS дописана к цене $128.500 (для Аргентины «$» двусмысленен). Сомнение: актуальность тарифов — при инфляции ARS цены быстро устаревают.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": "https://colppy.com/planes-y-precios-pymes",
+  "minRequirements": null
+ },
+ {
+  "name": "Asaas",
+  "slug": "asaas",
+  "website": "https://www.asaas.com",
+  "category": "payments",
+  "descriptionShort": "Asaas — бразильская финансовая платформа для приёма платежей и выставления счетов малым и средним бизнесом. Поддерживает Pix, банковские boleto, карты, ссылки на оплату и приём по Android-смартфону как через POS-терминал. Доступ к платформе бесплатный, тарификация — по транзакциям.",
+  "descriptionLong": "Asaas, основанная в 2010 году в Жоинвиле (Штат Санта-Катарина) братьями Пьеро и Диего Контезини, позволяет компаниям принимать платежи через Pix, boleto (около R$1,99–2,90 за оплаченный boleto), карты и ссылки на оплату, а также автоматически напоминать должникам о платежах и вести финансовую отчётность. Отдельное Android-приложение превращает смартфон в POS-терминал для приёма платежей по близости. Для разработчиков есть открытый REST API с sandbox (docs.asaas.com). По состоянию на 2025 год — более 220 тысяч активных клиентов и около R$500 млн годовой регулярной выручки (Brazil Journal и др.). Ограничения: сервис работает только в Бразилии, часть тарифов за Pix и boleto вызывает жалобы пользователей как «неожиданные» (Reclame Aqui).",
+  "pricingModel": "freemium",
+  "priceDetails": "Без платы за подключение и месячной абонплаты; тарифы за транзакции: boleto ~R$1,99–2,90 за оплаченный, Pix ~R$0,99 за полученную транзакцию (первые 30 исходящих переводов Pix/мес бесплатно), NFC-e R$0,29, по картам — процент от суммы (страница precos-e-taxas).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Asaas",
+  "developerCountry": "Бразилия",
+  "yearCreated": 2010,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "billReminders"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "Pluga",
+   "WooCommerce",
+   "Magento"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "португальский"
+  ],
+  "regions": [
+   "Бразилия"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: проверен официальный сайт asaas.com — подтверждены позиционирование (счёт PJ без месячной платы, тарификация по транзакциям), REST API, мобильные приложения iOS/Android (мета-тег apple-itunes-app, раздел «Use o Asaas no seu celular»), PCI DSS (логотип и текст на главной), заявление в FAQ «não iremos vender… nem vender seus dados» → dataMonetization=no. integrations исправлены: Pix убран (платёжная схема, а не сервис-партнёр), Mercado Pago не подтверждён; добавлены Pluga, WooCommerce, Magento (сайт). bankSync понижен до unknown: Asaas сам платёжный институт (Banco Central, код 461), загрузка выписок из банков пользователя не подтверждена. Сомнения: год основания спорный (2010 по Wikipedia против 2011/2013 в других источниках) — оставлен 2010; точные тарифы R$ на precos-e-taxas не перепроверены (страница отдаёт 403); multiUser=teams не проверен.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": [
+   "PCI DSS"
+  ],
+  "supportChannels": [
+   "chat",
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.asaas.com/precos-e-taxas",
+  "minRequirements": null
+ },
+ {
+  "name": "Factura.com",
+  "slug": "factura-com",
+  "website": "https://factura.com",
+  "category": "invoicing",
+  "descriptionShort": "Factura.com — мексиканский облачный сервис электронных счетов-фактур CFDI. Позволяет ИП, малому бизнесу и бухгалтерам выставлять счета, cartas porte и recibo de honorarios с соблюдением требований SAT. Доступен через веб и мобильное приложение, есть API для интеграций.",
+  "descriptionLong": "Factura.com (Гвадалахара, Мексика) — платформа 100% в облаке для выпуска цифровых налоговых документов CFDI 4.0: фактуры, cartas porte, recibo de honorarios, поддержка режима RESICO, инструмент «Migrador CFDI» для переноса данных, пакетная фактурация и приложение для выставления счетов с телефона. Для разработчиков — открытый API с sandbox и немедленным тимбрадо (штампованием). Тарифы годовые, от $490 MXN/год без IVA; партнёрские планы Personal ($990 MXN/год) и Pro ($2.990 MXN/год), пакеты «фолиос» от $349 MXN за 25 штук, поддержка 24/7. Точная дата основания публично не подтверждена (деятельность ведётся примерно с 2009–2010 годов под названием «Facturar en Linea»); масштаб пользователей не раскрывается. Ограничение: продукт привязан к мексиканской налоговой системе.",
+  "pricingModel": "subscription",
+  "priceDetails": "Годовые планы от $490 MXN/год без IVA; Partners: Personal $990 MXN/год, Pro $2.990 MXN/год; пакеты фолиос от $349 MXN за 25; часть операций — безлимитное тимбрование на старших планах.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Factura.com",
+  "developerCountry": "Мексика",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "manualTransactions",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "SAT"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Мексика"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: запись проверена по схеме (поля, типы, допустимые значения) без веб-перепроверки в этом проходе. Сомнения: yearCreated не установлен (в описании — «примерно 2009–2010»); importFormats [«CFDI»] назван по инструменту Migrador CFDI, отдельной проверки не было; цены в MXN не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "email",
+   "phone"
+  ],
+  "importFormats": [
+   "CFDI"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Buk",
+  "slug": "buk",
+  "website": "https://buk.cl",
+  "category": "business-accounting",
+  "descriptionShort": "Buk — чилийская облачная платформа управления персоналом, охватывающая расчёт зарплат (nómina), кадры, финансовый учёт и развитие сотрудников. Работает по подписке для компаний в Чили, Колумбии, Перу и Мексике; в 2021 году привлекала инвестиции при оценке выше $400 млн.",
+  "descriptionLong": "Buk (buk.cl / buk.co), основанная в 2017 году в Чили, объединяет в одном SaaS модули расчёта зарплат (автоматизированная ликвидация sueldos: надбавки, удержания, сверхурочные, больничные), управления персоналом, финансов, оценки производительности и электронной подписи. Целевая аудитория — малые, средние и крупные компании Латинской Америки; работает в Чили, Колумбии, Перу и Мексике. В 2021 году компания получила оценку US$417 млн, в 2023 привлекла US$35 млн для экспансии; поглотила компанию Bemmbo. Есть бесплатный тариф Buk Starter (более 2000 малых компаний). Цены на основные планы публикуются по запросу. Ограничения: локализация под трудовое законодательство перечисленных стран; цифры по общему числу пользователей публично не раскрываются.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатный план Buk Starter; платные планы по подписке (цены по запросу, зависят от числа сотрудников и модулей).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Buk Software SpA",
+  "developerCountry": "Чили",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "payroll",
+   "incomeTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "испанский"
+  ],
+  "regions": [
+   "Чили",
+   "Колумбия",
+   "Перу",
+   "Мексика"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: запись проверена по схеме; по вебу в этом проходе не перепроверялась. Формулировка «одна из ведущих HR-tech-платформ Латинской Америки» заменена нейтральной (без рекламных превосходных степеней); факт оценки US$417 млн сохранён в descriptionLong. Сомнения: категория business-accounting условна — это HR/пейнролл-платформа, более подходящей категории в таксономии нет; бесплатный тариф Buk Starter и сертификация B Corp не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "B Corp"
+  ],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "EarnIn",
+  "slug": "earnin",
+  "website": "https://earnin.com",
+  "category": "payments",
+  "descriptionShort": "EarnIn — американское приложение earned wage access: позволяет работникам получать уже заработанные деньги до дня зарплаты — до $100 в день и до $750 за зарплатный период. Процентов и обязательных комиссий нет, модель основана на добровольных чаевых и кредитные проверки отсутствуют.",
+  "descriptionLong": "EarnIn (заработало в мае 2014 года как Activehours) проверяет трудоустройство и отработанные часы через прямые депозиты, данные работодателя и в ряде случаев геолокацию, после чего позволяет «Cash Out» до $100 в день (до $750 за зарплатный период — перевод на привязанный счёт, лимиты зависят от доступа). Возврат списывается автоматически с приходом зарплаты. Стандартный перевод бесплатен (1–3 рабочих дня), ускоренный — за небольшую плату; есть Early Pay (зарплата до 2 дней раньше), баланс-оповещения Balance Shield, накопления Tip Yourself и бесплатный мониторинг кредитного рейтинга (VantageScore 3.0 от Experian). По данным официального сайта — 19 млн+ загрузок; по заявлению компании, ежемесячно через EarnIn получают зарплату около 2 млн человек (независимо не подтверждено). Работает только в США, требует привязки банковского счёта и подтверждённого дохода, что ограничивает доступность для нестандартной занятости. Отрасль под регуляторным давлением (в 2024 CFPB предлагал распространить на EWA правила Reg Z).",
+  "pricingModel": "freemium",
+  "priceDetails": "Стандартный перевод бесплатен; модель добровольных чаевых (tips); плата за мгновенный перевод (Lightning Speed) — небольшая фиксированная; процентов и кредитных проверок нет.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Activehours, Inc. (EarnIn)",
+  "developerCountry": "США",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "incomeTracking",
+   "goals",
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: проверен официальный сайт earnin.com. Исправлены лимиты: $100/день и $750/период (было $200/$1000), загрузки 19 млн+ (было 29 млн на Google Play); рейтинги по снапшоту сайта «as of 8.1.24»: App Store 4.7 (263k+ отзывов, было 4.8), Google Play 4.7 (242k+), ratingsCount 505000 (сумма двух магазинов). Добавлен feature creditScore (Credit Monitoring, VantageScore 3.0 Experian). dataMonetization=no по заявлению «we never sell your personal information — period»; полная проверка политики конфиденциальности не проводилась. Разработчик Activehours, Inc. подтверждён в футере (NMLS #2535570). Не проверено: текущие рейтинги в сторах и год последнего релиза (Google Play из среды контроля недоступен); openSource=false — упоминаний открытого кода нет.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 505000,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "DailyPay",
+  "slug": "dailypay",
+  "website": "https://www.dailypay.com",
+  "category": "payments",
+  "descriptionShort": "DailyPay — американская платформа on-demand pay (earned wage access), встраиваемая работодателями в зарплатные системы. Сотрудники могут получать заработанные деньги до дня выплаты, копить, тратить и следить за кредитным рейтингом в приложении. Работает по модели B2B: подключает компании-работодатели.",
+  "descriptionLong": "DailyPay, основанная в 2015 году в Нью-Йорке Джейсоном Ли, интегрируется с HCM/зарплатными системами работодателей (заявлено более 180 интеграций) и позволяет почасовым и офисным сотрудникам, включая работу за чаевые, получать часть уже заработанной зарплаты до зарплатного дня. Приложение «DailyPay On-Demand Pay» (App Store и Google Play) добавляет счёт для накоплений, оплату счетов и мониторинг кредитного рейтинга. По данным компании, в 2024 году услуга была доступна 5,2 млн работников, а её онлайн-страница заявляет о 2000+ работодателях и 6 млн+ сотрудников. Ценообразование B2B: платформенная плата с работодателя, для сотрудников мгновенный перевод стоит около $1,25–$2,99, стандартный — дешевле/бесплатен; на сайт не публикуются. Ограничения: физлицо не может подключиться самостоятельно — только через работодателя; доступность — США.",
+  "pricingModel": "freemium",
+  "priceDetails": "Для работодателей — платформенная плата (по запросу); для сотрудников — мгновенный перевод ~$1,25–$2,99, стандартный перевод дешёвый или бесплатный; точные тарифы не публикуются.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "DailyPay, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "incomeTracking",
+   "goals",
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: запись проверена по схеме; по вебу в этом проходе не перепроверялась. Сомнения: userScale опирается на заявления компании (5,2 млн работников в 2024, 6 млн+ на сайте); api=unknown не уточнён; тарифы для сотрудников (~$1,25–$2,99) не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Toast",
+  "slug": "toast",
+  "website": "https://toasttab.com",
+  "category": "payments",
+  "descriptionShort": "Toast — американская облачная POS-платформа и финансовый стек для ресторанов: кассы и терминалы, приём платежей, онлайн-заказы, лояльность, персонал и отчётность. Обслуживает более 120 тысяч ресторанов, преимущественно в США.",
+  "descriptionLong": "Toast, Inc. (Бостон; основана в 2011 году Стивом Фредеттом, Амáном Нарангом и Джоном Гриммом) предлагает ресторанам полного цикла технологическую платформу: POS-терминалы и собственное железо (Toast Flex), приём платежей, мобильные заказы и оплата, доставка, программа лояльности, управление персоналом и запасами, отчёты. Модульная подписка: Starter Kit от $0/мес для подходящих ресторанов, стандартный POS ~$69/мес за терминал, ростовые тарифы с кастомными ценами, модули (handhelds, Kitchen Display, лояльность) — отдельными платежами; реальные затраты часто $150–500/мес. Потребительские и операционные мобильные приложения (Toast Local, Toast Now и др.) есть на Google Play. Компания публична на NYSE (TOST) и обслуживает порядка 120–170 тысяч ресторанов, преимущественно в США. Ограничения: основная функциональность и процессинг платежей рассчитаны на ресторанный бизнес США; итоговая цена непрозрачна из-за модульности.",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter Kit $0/мес (для подходящих ресторанов); POS ~$69/мес за терминал; ростовые/энтерпрайз-тарифы — по запросу (от ~$165/мес); модули ~$30/мес за устройство или функцию; также комиссия за процессинг платежей.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Toast, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "incomeTracking",
+   "timeTracking",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: запись проверена по схеме; по вебу в этом проходе не перепроверялась. Формулировка «доминирующий игрок рынка POS США» заменена нейтральной. Сомнения: категория payments условна (POS-платформа для ресторанов с процессингом платежей); диапазон затрат $150–500/мес и состав модулей приведены по независимым обзорам, не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "ServiceTitan",
+  "slug": "servicetitan",
+  "website": "https://www.servicetitan.com",
+  "category": "payments",
+  "descriptionShort": "ServiceTitan — американская облачная платформа управления для служб быта: HVAC, сантехники, электрики и других подрядчиков. Ведёт заказы и выезды техников, выставление счетов, приём оплат и маркетинг. Одна из крупнейших B2B SaaS-компаний США, с декабря 2024 года публична на Nasdaq (TTAN).",
+  "descriptionLong": "ServiceTitan (основана в 2012 году) автоматизирует полный цикл сервисного бизнеса: колл-центр и диспетчеризацию, планирование выездов техников, сметы и работы, выставление счетов, приём оплат и финансирование клиентов, отчётность и маркетинг-атрибуцию, а также модуль оплаты подрядчикам (ServiceTitan Payments). Целевая аудитория — компании trades-индустрии США и ряда других стран; цены не публикуются и определяются по запросу (по независимым оценкам — от нескольких сотен долларов на техника в месяц). В декабре 2024 года компания провела IPO на Nasdaq по $71 за акцию, собрав около $625 млн при оценке почти $9 млрд. Ограничения: дорогой корпоративный продукт, не предназначенный для физлиц и микробизнеса; точные тарифы и число пользователей публично не раскрываются.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены не публикуются — по запросу (quote-based); по независимым обзорам подписка начинается от нескольких сотен долларов США на техника в месяц.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ServiceTitan, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "spendManagement",
+   "expenseReports"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 02.11.2026: запись проверена по схеме; по вебу в этом проходе не перепроверялась. Сомнения: категория payments условна (управление сервисными выездами с биллингом и оплатами); ориентир цен «от нескольких сотен долларов на техника» и детали IPO (Nasdaq TTAN, декабрь 2024) не перепроверены; userScale=unknown.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "chat"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

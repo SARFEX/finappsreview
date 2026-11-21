@@ -1,0 +1,140 @@
+{
+ "slug": "top-offline-business-accounting",
+ "title": "Offline business accounting apps: 6 best picks",
+ "description": "Best offline business accounting apps: manual entries and multi-currency ledgers on your own computer — from free GnuCash and Manager to TallyPrime.",
+ "intro": "Looking for the best offline business accounting software? Every app on this page keeps the books without an internet connection: transactions are entered manually, several currencies can be tracked side by side, and the data lives on your own computer or phone rather than in a vendor's cloud — the same principle as in our guide to the [best finance apps without bank sync](/articles/best-apps-without-bank-sync/). The Top 3 covers three different budgets: Manager is free on Windows, macOS and Linux with an optional cloud edition at a flat $59/month for unlimited users and businesses, GnuCash is completely free open source under the GNU GPL, and TallyPrime anchors the list for India with one-time perpetual licenses and built-in GST, e-invoicing and e-way-bill compliance. The numbered list below gathers the catalog apps that pass the formal criteria — offline mode, manual transactions and multi-currency — including [onbalance](/app/onbalance/) for phones, Frappe Books and the Czech desktop suite Pohoda; Microsoft Dynamics GP also matches the criteria but targets larger companies.",
+ "order": [
+  "manager",
+  "gnucash",
+  "tallyprime",
+  "onbalance",
+  "frappe-books",
+  "pohoda"
+ ],
+ "top3": [
+  {
+   "slug": "manager",
+   "whyHere": "Manager runs the whole small-business ledger locally on Windows, macOS or Linux: sales and purchase invoices, journal entries, payroll through its Employees and Payslips pages, multi-currency accounts with exchange-rate tables and the standard financial statements — free, with the official FAQ promising no time limits, no usage limits and no ads. Since late 2026 the self-hosted Server edition is free too: its source (FSL-1.1-Apache-2.0) and ready builds for Windows, macOS and Linux are published in the official GitHub repository (release 26.11.5), and the old paid one-time Server model is no longer offered on manager.io. The only paid path left is the optional cloud edition at a flat $59/month with unlimited users and businesses.",
+   "strengths": [
+    "Free desktop accounting for Windows, macOS and Linux with no ads and no limits on time or data volume; the self-hosted Server edition is free as well and ships ready-made builds",
+    "Complete small-business set: invoicing, journal entries, payroll, multi-currency accounts with exchange rates and standard financial reports",
+    "Interface localized into 70 languages, including Russian, per the official language list",
+    "Optional cloud edition with one flat $59/month plan, unlimited users and businesses and a 14-day trial without a credit card"
+   ],
+   "lacked": "The FSL-1.1-Apache-2.0 license makes the code source-available rather than open-source in the OSI sense, and a single-user operation that needs nothing beyond the free desktop app gains little from the $59/month cloud edition."
+  },
+  {
+   "slug": "gnucash",
+   "whyHere": "GnuCash is the free-software anchor of this top: a full double-entry engine released since 1998 under the GNU GPL that runs offline on GNU/Linux, Windows and macOS. It covers small-business bookkeeping end to end — invoicing, journal entries, statement reconciliation, budgets, stock and mutual fund portfolios and the standard reports — and multi-currency accounts are handled natively. The current release line is 5.17 (September 2026), so the project is actively maintained.",
+   "strengths": [
+    "Completely free under the GNU GPL — no accounts, trials or upsells — with active maintenance (5.17 shipped in September 2026)",
+    "Serious double-entry core: accounts, journal entries, statement reconciliation, budgets, investment portfolios and small-business invoicing",
+    "Multi-currency support plus reports and graphs; runs fully offline on GNU/Linux, Windows and macOS"
+   ],
+   "lacked": "There is no payroll module and the interface shows its age; mobile coverage is limited to the GnuCash Android companion app for quick expense capture, so the full books still live on the desktop."
+  },
+  {
+   "slug": "tallyprime",
+   "whyHere": "TallyPrime is one of the most widely used accounting systems for Indian small businesses — about 2.7 million businesses worldwide by the company's own wording — and it keeps the books local on Windows: double-entry accounting, GST returns, e-invoicing and e-way bills, inventory, payroll, banking and multi-currency ledgers (confirmed in TallyHelp). Licensing is one-time and perpetual: Silver for a single user at ₹22,500 + 18% GST and Gold for multi-user at ₹67,500 + 18% GST, each with the first year of the TSS service plan included.",
+   "strengths": [
+    "One-time perpetual licenses — 'one-time payment, lifetime usage': Silver ₹22,500 and Gold ₹67,500 + 18% GST with first-year TSS included",
+    "Deep Indian compliance: GST returns, e-invoicing and e-way bills on top of inventory, payroll and banking",
+    "Multi-currency accounting confirmed by TallyHelp; the current major release is TallyPrime 7.2"
+   ],
+   "lacked": "Windows only — there is no native macOS or Linux build (Mac access needs virtualization or the cloud-access route), and from the second year the TSS plan renews annually at ₹4,500 + GST for Silver and ₹13,500 + GST for Gold; rental plans (₹750–₹2,250/month) are the alternative if a subscription is preferred."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which offline accounting apps on this list are free?",
+   "a": "GnuCash is completely free under the GNU GPL, and Frappe Books is free and open source as well. Manager is free on the desktop with no time or usage limits and no ads, and its self-hosted Server edition is free too — only the optional cloud edition costs money, at a flat $59/month. onbalance is free on iOS, iPadOS and Android with no ads or in-app purchases. TallyPrime, Pohoda and Microsoft Dynamics GP are paid products."
+  },
+  {
+   "q": "Do these apps really work without an internet connection?",
+   "a": "Yes — that is the formal criterion of this top. GnuCash, Manager, Frappe Books and Pohoda are desktop programs that keep the books in local files or databases, and TallyPrime installs locally on Windows. onbalance is offline-first on phones: transactions are entered and stored on the device with on-device end-to-end encryption. Cloud services such as Manager Cloud are optional additions, not requirements."
+  },
+  {
+   "q": "What does TallyPrime cost exactly?",
+   "a": "Silver (single user) and Gold (multi-user) are one-time perpetual licenses: ₹22,500 + 18% GST and ₹67,500 + 18% GST respectively, each including the first year of the TSS service plan — the official FAQ states 'one-time payment, lifetime usage'. From the second year TSS renews at ₹4,500 + GST per year for Silver and ₹13,500 + GST per year for Gold. Rental plans are also sold: Silver ₹750/month or ₹9,000/year and Gold ₹2,250/month or ₹27,000/year (+GST)."
+  },
+  {
+   "q": "Can I keep accounts in several currencies offline?",
+   "a": "Yes. GnuCash supports multiple currencies with exchange rates, Manager keeps a base currency plus foreign-currency accounts with its own exchange-rate tables, Frappe Books handles multi-currency ledgers offline, and TallyPrime supports foreign currency per its help documentation. onbalance tracks multiple currencies on the phone — fiat and crypto with near real-time rates — while working offline."
+  },
+  {
+   "q": "Why is Microsoft Dynamics GP listed without a number?",
+   "a": "It matches the formal criteria of this top — offline mode, manual transactions and multi-currency — so it appears on the page as a match, but it is an on-premise ERP for midsize companies rather than small-business accounting software, and Microsoft has announced the end of its support on 31 December 2029 with a recommendation to move to Dynamics 365 Business Central. That is why the editorial Top 3 and the numbered list skip it."
+  }
+ ],
+ "criteriaFeatures": [
+  "offlineMode",
+  "manualTransactions",
+  "multiCurrency"
+ ],
+ "criteriaCategory": "business-accounting",
+ "why": "Small businesses and freelancers often need accounting that does not depend on bank integrations and a permanent internet connection: the ledger lives on the office computer, entries are typed in by hand, and foreign-currency accounts are converted at rates entered on the spot. This top collects the catalog apps that pass those formal criteria — offline mode, manual transactions and multi-currency — led by an editorial Top 3 that spans three budget models: Manager (free desktop, optional $59/month cloud), GnuCash (free open source) and TallyPrime (one-time perpetual licenses). onbalance is kept in the numbered list as the mobile offline option for solopreneurs; apps that match the criteria but aim at larger companies, such as Microsoft Dynamics GP, appear on the page without a rank.",
+ "apps": [
+  {
+   "slug": "onbalance",
+   "whyHere": "onbalance is the mobile entry of the numbered list: a free phone app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under on-device end-to-end encryption.",
+   "strengths": [
+    "Completely free with no ads and no in-app purchases, per the App Store and Google Play listings",
+    "Offline-first with on-device end-to-end encryption; multi-currency accounts cover fiat and crypto with near real-time rates",
+    "Cash-flow projection flags future gaps; multiple ventures and partner sharing via invite links are included"
+   ],
+   "lacked": "It is a personal-scale tracker rather than a full double-entry ledger: no invoicing, payroll or financial statements, and there is no desktop edition (the iOS app installs on Apple-silicon Macs)."
+  },
+  {
+   "slug": "frappe-books",
+   "whyHere": "Frappe Books is the free open-source desktop option for freelancers and micro-businesses: double-entry bookkeeping, invoices and quotations, payments, inventory and the standard reports run fully offline on a local database (AGPL-3.0, Windows/macOS/Linux).",
+   "strengths": [
+    "Completely free and open source (AGPL-3.0) with no subscriptions or paid plans",
+    "Double-entry core with invoicing, quotations, payments, inventory and P&L/balance-sheet reports on a local database",
+    "Multi-currency ledgers with manual transactions and CSV import"
+   ],
+   "lacked": "No payroll and no bank reconciliation, and it is a desktop-first tool by the ERPNext team — there is no mobile or hosted web client."
+  },
+  {
+   "slug": "pohoda",
+   "whyHere": "POHODA is the Czech desktop suite for small and mid-sized businesses that keeps the books locally on Windows: bookkeeping, tax records, inventory, invoicing and payroll in one program, with multi-currency ledgers and full offline mode.",
+   "strengths": [
+    "The broadest module set in the list: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection",
+    "One-time licenses per workstation (Mini from 2,980 Kč to Komplet 19,980 CZK excl. VAT as of 1 September 2026), with the SERVIS service plan paid annually",
+    "Multi-currency support and XML import; runs fully offline on Windows 10/11"
+   ],
+   "lacked": "Windows only, priced in CZK with an annually paid service plan, and it targets the Czech and Slovak markets — no macOS, Linux or mobile builds."
+  }
+ ],
+ "relatedTops": [
+  {
+   "slug": "top-open-core-business-accounting",
+   "note": "open-core accounting suites — a middle ground between free desktop programs and subscriptions"
+  },
+  {
+   "slug": "top-freelance-invoicing-time-tracking",
+   "note": "for solo contractors whose main need is invoicing and time tracking"
+  },
+  {
+   "slug": "top-subscription-trackers-offline",
+   "note": "personal finance trackers that work offline on a subscription"
+  }
+ ],
+ "lastUpdated": "2026-11-08",
+ "datePublished": "2026-11-08",
+ "sources": [
+  "https://github.com/managerhq/Manager",
+  "https://github.com/managerhq/Manager/releases/latest",
+  "https://www.manager.cloud",
+  "https://www.manager.io/download",
+  "https://tallysolutions.com/buy-tally/",
+  "https://tallysolutions.com/tally-prime/",
+  "https://tallysolutions.com/renew-tss/",
+  "https://help.tallysolutions.com/",
+  "https://www.gnucash.org/",
+  "https://www.gnucash.org/features.phtml",
+  "https://en.wikipedia.org/wiki/GnuCash",
+  "https://apps.apple.com/us/app/onbalance/id6748141364",
+  "https://play.google.com/store/apps/details?id=digital.smarthead.onbalance.production",
+  "https://onbalance.app"
+ ]
+}

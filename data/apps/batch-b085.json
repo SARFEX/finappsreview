@@ -1,0 +1,798 @@
+[
+  {
+    "name": "Tikkie",
+    "slug": "tikkie",
+    "website": "https://www.abnamro.nl/en/personal/internet-and-mobile/apps/Tikkie/index.html",
+    "category": "payments",
+    "descriptionShort": "Tikkie — приложение ABN AMRO для отправки ссылок-запросов «верни мне деньги» через WhatsApp, Telegram и другие мессенджеры. Оплата происходит мгновенно с голландского банковского счёта через iDEAL. Создано для быстрых бытовых возвратов между друзьями и знакомыми.",
+    "descriptionLong": "Tikkie позволяет создать ссылку-запрос на оплату с указанием суммы (или свободной суммой) и отправить её в мессенджере; получатель платит по ссылке со своего счёта, деньги поступают отправителю. Приложение привязано к голландскому банковскому счёту (пополнение через iDEAL), работает от имени ABN AMRO как regulated банка. В 2025 году голландцы отправили более 170 млн Tikkie на сумму 8,5 млрд евро; с момента запуска совершён 1 млрд запросов (ABN AMRO news: «Tikkie celebrates new record year and surpasses threshold of one billion payment requests»). В 2025 году появились прямые переводы между пользователями Tikkie и функция Tikkie Check для оплаты в барах и ресторанах. Ограничения: работает только с голландскими банковскими счетами и номерами телефонов; вне Нидерландов непригодна — что подтверждает и профиль новостей ABN AMRO, и отзывы в App Store (не поддерживает номера США).",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно для пользователей; для бизнеса есть отдельное приложение Tikkie Zakelijk.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ABN AMRO Bank N.V.",
+    "developerCountry": "Нидерланды",
+    "yearCreated": 2016,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "iDEAL",
+      "WhatsApp",
+      "Telegram"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "dutch",
+      "english"
+    ],
+    "regions": [
+      "Нидерланды"
+    ],
+    "verificationNotes": "Проверено вебом 2026-11-01: запуск 2016 года, разработчик ABN AMRO, бесплатно, iOS/Android, оплата через iDEAL, отправка ссылок в WhatsApp/Telegram/Messenger/SMS — подтверждено (новости ABN AMRO, независимые обзоры). Сайт: tikkie.me и страница abnamro.nl недоступны автоматической проверке (HTTP 503 боту), URL оставлен на официальном домене банка. Открытый код: публичного репозитория не найдено, openSource=false. Рейтинги в сторах и версия не проверялись (в записи null). Контроль 2026-11-02: схема-проверка записи без замечаний (поля/типы/allowedValues/валюты в ценах); tikkie.me теперь отвечает 200 (замечание о HTTP 503 устарело); на developer.abnamro.com подтверждён API-продукт «Tikkie» (Live: «Enables Tikkie business customers to create payment requests») — поэтому api изменено no → yes (бизнес-API по тарифу).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Lydia",
+    "slug": "lydia",
+    "website": "https://lydia.me",
+    "category": "payments",
+    "descriptionShort": "Lydia — французское приложение для переводов между друзьями, общих счетов и совместных накоплений. С мая 2024 года бренд разделён: Lydia остаётся приложением P2P-переводов, а бывший «Lydia Comptes» стал банковским приложением Sumeria (в Google Play основное приложение переименовано в Sumeria). Разработчик — Lydia Solutions.",
+    "descriptionLong": "Lydia позволяет переводить деньги контактам по номеру телефона, делить расходы в группах и вести общие «копилки» (jars). Разработчик Lydia Solutions в мае 2024 года выделил банковскую часть («Lydia Comptes») в отдельный банковский сервис Sumeria — счёт с картой и процентом на остаток (2% на весь баланс по описанию карточки Google Play, 2026). По официальному документу о комиссиях (FID Lydia Solutions, 01.10.2025) Sumeria+ стоит €4,90/мес (€49/год) отдельно, €6,90/мес (€69/год) со Standard-картой и €12,90/мес (€129/год) с Black-картой; базовый аккаунт бесплатен с лимитами (в приложении Lydia — бесплатно до 250 евро/мес оборота). Компания заявляет около 8 млн пользователей. В Google Play приложение пакета com.lydia (5+ млн загрузок) с 2024 года называется «Sumeria — Compte bancaire IA», P2P-перевод «faire un Lydia» встроен в него, а на iOS приложение Lydia распространяется отдельно (версия 2642.2.0). Ограничения: полноценный сервис (счёт, карта, проценты на баланс) сосредоточен в Sumeria и ориентирован на Францию и ЕС; тарифы периодически меняются.",
+    "pricingModel": "freemium",
+    "priceDetails": "Базовый аккаунт бесплатно; Sumeria+ отдельно €4,90/мес или €49/год; Sumeria+ со Standard-картой €6,90/мес или €69/год; с Black-картой €12,90/мес или €129/год (официальный FID Lydia Solutions, 01.10.2025).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Lydia Solutions (Sumeria)",
+    "developerCountry": "Франция",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2642.2.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "expenseTracking",
+      "goals",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [
+      "Sumeria"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "français",
+      "english"
+    ],
+    "regions": [
+      "Франция",
+      "ЕС"
+    ],
+    "verificationNotes": "Перепроверено контролёром 2026-11-02 (сайт, разработчик, цена, платформы, открытость кода). Приложение Lydia живо в App Store FR (id6475691727, продавец LYDIA Solutions, рейтинг 4,7 при 21 014 оценках, версия 2642.2.0); в Google Play пакет com.lydia переименован в «Sumeria — Compte bancaire IA» (Lydia Solutions, 5M+ загрузок, обновление 05.06.2026, юрлицо: 14 avenue de l'Opéra, Париж), P2P-перевод «faire un Lydia» встроен в Sumeria. Исправлено: устаревшие тарифы Sumeria+ (€79,90/€139,90 в год) заменены по официальному FID Lydia Solutions от 01.10.2025 (Sumeria+ €4,90/мес или €49/год; со Standard €6,90/мес или €69/год; с Black €12,90/мес или €129/год); appStoreRating 4,4 → 4,7; добавлены ratingsCount (App Store FR), версия и год последнего релиза. lydia.me отвечает 301 на www.lydia.me (контент ботам не отдаётся), сайт Sumeria — sumeria.eu (200). Код закрыт, публичного репозитория нет. Не перепроверено: bankSync=yes (агрегация внешних счетов), лимит «до 250 евро/мес», «около 8 млн пользователей»; googlePlayRating не удалось прочитать со страницы Play.",
+    "appStoreRating": 4.7,
+    "googlePlayRating": null,
+    "ratingsCount": 21014,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Leetchi",
+    "slug": "leetchi",
+    "website": "https://www.leetchi.com",
+    "category": "payments",
+    "descriptionShort": "Leetchi — французская платформа онлайн-«копилок» (cagnotte) для коллективных сборов: подарков, мероприятий, добрых дел. Организатор бесплатно создаёт котёл, участники вносят деньги картой или переводом. Работает с 2009 года, входит в группу Mangopay под крылом Crédit Mutuel Arkéa.",
+    "descriptionLong": "Leetchi позволяет создать денежный котёл на любое событие, пригласить участников по ссылке и собирать взносы; собранное можно вывести на банковский счёт организатора или потратить на подарочные карты партнёров. Создание котла бесплатно, платные операции (комиссии на снятие/вывод по отдельным типам котлов) составляют от 0% до 6%. Платформа существует с 2009 года (основана Селин Лазорт), в 2015 году вместе с платёжным бизнесом Mangopay куплена Crédit Mutuel Arkéa; заявлено более 22 млн пользователей за время работы. Ограничения: сервис ориентирован на французский рынок, интерфейс и поддержка в первую очередь на французском.",
+    "pricingModel": "freemium",
+    "priceDetails": "Создание денежного котла бесплатно; при расходовании собранного комиссия 0–6% в зависимости от суммы и способа (help-центр Leetchi: 6% для котлов €100–10 000, 1,5% свыше €10 000).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Leetchi.com SA (группа Mangopay / Crédit Mutuel Arkéa)",
+    "developerCountry": "Франция",
+    "yearCreated": 2009,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [
+      "Mangopay"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "français",
+      "english"
+    ],
+    "regions": [
+      "Франция",
+      "ЕС"
+    ],
+    "verificationNotes": "Контроль контролёра 2026-11-02: схема-проверка без замечаний. Перепроверено по вебу: официальная страница tarifs leetchi.com подтверждает комиссии 0–6% («Les frais d'une cagnotte Leetchi sont de 0 à 6 %»; help-центр: 6% для котлов €100–10 000, 1,5% свыше €10 000) — из-за платных операций pricingModel исправлен free → freemium и добавлен pricingUrl. Сайт leetchi.com жив. Не перепроверялось: «22 млн пользователей за время работы», детали покупки Mangopay/Crédit Mutuel Arkéa в 2015, рейтинги в сторах.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.leetchi.com/fr/tarifs",
+    "minRequirements": null
+  },
+  {
+    "name": "Satispay",
+    "slug": "satispay",
+    "website": "https://www.satispay.com",
+    "category": "payments",
+    "descriptionShort": "Satispay — итальянская платёжная сеть, работающая в обход карт: оплата в магазинах по телефону, переводы друзьям и накопления по IBAN. Пользователи платят через приложение с предоплаченного счёта, мерчанты платят фиксированную комиссию. Основана в 2013 году, статус единорога.",
+    "descriptionLong": "Satispay связывает счёт пользователя с его IBAN: покупки в физических и онлайн-магазинах, P2P-переводы и накопления проходят через приложение без банковской карты. Для потребителей сервис практически бесплатен — комиссию платят мерчанты по простой фиксированной схеме (с сентября 2026 года транзакции до 10 евро бесплатны для физических магазинов, свыше — 0,95%). По данным компании, сейчас у Satispay 6,5 млн пользователей и 450 000+ подключённых магазинов, депозитные счета превышают 670 млн евро; компания оценена в 1,2 млрд евро. Ограничения: основный рынок — Италия (экспансия в другие страны ЕС только начинается), для оплаты нужен счёт в поддерживаемом банке.",
+    "pricingModel": "free",
+    "priceDetails": "Для пользователей бесплатно; мерчанты: транзакции до €10 — бесплатно (с сентября 2026, физические магазины), свыше €10 — 0,95%; без платы за активацию.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Momentum S.p.A. (холдинг группы Satispay)",
+    "developerCountry": "Италия",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.45.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "italiano",
+      "english",
+      "français",
+      "deutsch"
+    ],
+    "regions": [
+      "Италия"
+    ],
+    "verificationNotes": "Перепроверено контролёром 2026-11-02 (сайт, разработчик, цена, платформы, открытость кода). Сайт жив (satispay.com → /it-it/privati/, HTTP 200). Комиссии с сентября 2026 подтверждены официальным newsroom Satispay (пресс-релиз 24.06.2026) и ANSA: транзакции до €10 — 0% для физических магазинов, от €10 — 0,95%; особые условия для табака/топлива/прессы. Масштаб подтверждён тем же релизом компании: «oltre 6,5 milioni di persone» и «oltre 450.000 attività commerciali convenzionate». Основание 2013 (Кунео; Дальмассо, Бриньоне, Пинта) и статус единорога (09.2022) подтверждены прессой. Android-приложение com.satispay.customer и iOS-приложение подтверждены; iOS-версия 4.45.0, обновление 02.11.2026, min iOS 15. Исправлено: developer — в сторах продавец MOMENTUM S.P.A. (холдинг группы Satispay, Милан; по it.wikipedia Satispay SpA — группа под холдингом Momentum); languages дополнены français/deutsch по метаданным App Store (EN/FR/DE/IT). Код закрыт, публичного репозитория нет. Сомнительно/не перепроверено: депозиты >€670 млн и оценка €1,2 млрд; реальный охват за пределами Италии (Германия/Франция/Люксембург упоминались в 2022); googlePlayRating не проверялся.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15+ (App Store)"
+  },
+  {
+    "name": "Bancontact Pay",
+    "slug": "bancontact-pay",
+    "website": "https://www.bancontact.com/en",
+    "category": "payments",
+    "descriptionShort": "Bancontact Pay — единое бельгийское платёжное приложение Bancontact Payconiq Company: оплаты в магазинах и онлайн по QR-коду, переводы друзьям и оплата счетов. Возникло на базе приложения Payconiq после слияния с Bancontact Company в 2018 году. К концу 2026 года бренд Payconiq исчезает — приложение продолжается под именем Pay.",
+    "descriptionLong": "Приложение позволяет платить в физических магазинах по QR-коду, в интернет-магазинах, переводить деньги другим пользователям и оплачивать счета напрямую с бельгийского банковского счёта; также интегрируется с банковскими приложениями Бельгии. Оператор — Bancontact Payconiq Company (Брюссель), образованная слиянием в марте 2018 года национальной дебетовой схемы Bancontact и платформы Payconiq. По данным компании, около 75% бельгийцев имеют приложение, а в 2024 году в магазинах Бельгии совершено 65 млн смартфонных платежей (+58% к 2023). С февраля 2025 объявлено, что бренд Payconiq исчезнет до конца 2026 года, приложение продолжит работу под маркой Pay. Ограничения: работает с бельгийскими банками и счетами; вне Бельгии непригодно.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно для пользователей.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bancontact Payconiq Company",
+    "developerCountry": "Бельгия",
+    "yearCreated": 2015,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Bancontact",
+      "myPOS",
+      "EMS"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "nederlands",
+      "français",
+      "english",
+      "deutsch"
+    ],
+    "regions": [
+      "Бельгия"
+    ],
+    "verificationNotes": "Выборочно проверено вебом 2026-11-01: имя «Bancontact Pay» актуально — 16.03.2026 «Payconiq by Bancontact» переименован в «Bancontact Pay» (La Libre, BusinessAM, карточка App Store разработчика Bancontact Payconiq Company). Остальные поля записи не перепроверялись. Контроль 2026-11-02: схема-проверка записи без замечаний (поля, типы, allowedValues, валюты в ценах); ключевые факты по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Beem",
+    "slug": "beem",
+    "website": "https://www.beem.com.au",
+    "category": "payments",
+    "descriptionShort": "Beem — австралийский кошелёк для мгновенных P2P-переводов по номеру телефона, изначально созданный банками NAB, CBA и Westpac как Beem It. Позволяет платить, запрашивать и делить деньги с другими пользователями, а также оплачивать покупки у зарегистрированных мерчантов. После ребрендинга расширен до цифрового кошелька с картами лояльности и подарочными картами.",
+    "descriptionLong": "Beem (ранее Beem It, запуск в мае 2018) позволяет мгновенно отправлять, запрашивать и делить деньги с зарегистрированными пользователями по номеру телефона, платить зарегистрированным мерчантам и использовать цифровой кошелёк с картами лояльности, подарочными картами и разделением счетов. Проект начинался как совместное предприятие NAB, CBA и Westpac; в 2020 году Beem It выкупил eftpos, с 2022 года приложение принадлежит Australian Payments Plus (объединение BPAY, eftpos и NPP Australia), а в апреле 2026 года AP+ объявила о сделке по продаже Beem группе Bolt Group. По заявлению AP+, у приложения более 3 млн пользователей. В App Store рейтинг 4,9 при ~91 тыс. оценок (версия 5.3.0, обновление 17 июля 2026). Ограничения: мгновенные переводы рассчитаны на пользователей Beem; по обсуждениям в сообществе (r/AusFinance) актуальность сервиса после развития системы Osko/NPP снижается; при запуске действовали лимиты (например, $200/день на отправку).",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно для базовых P2P-переводов.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Beem (Beem It Pty Ltd / Digital Wallet Pty Ltd; с 2022 принадлежит Australian Payments Plus; в апреле 2026 объявлена продажа группе Bolt Group)",
+    "developerCountry": "Австралия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "5.3.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Австралия"
+    ],
+    "verificationNotes": "Перепроверено вебом 2026-11-01 (сайт, разработчик, цена, платформы, открытость кода). Исправлено: сайт beemit.com.au отдаёт 301 на beem.com.au; владелец уточнён — eftpos купил Beem It в 2020, с 2022 — Australian Payments Plus (объединение BPAY, eftpos и NPP Australia), в апреле 2026 AP+ объявила о продаже Bolt Group; userScale поднят до 1M-10M по заявлению AP+ «более 3 млн пользователей»; год/версия последнего релиза добавлены из App Store. Подтверждено: рейтинг 4.9 и 91 тыс. оценок (App Store AU), платформы iOS+Android, бесплатно, код закрыт (публичного репозитория нет). Сомнительно: статус сделки с Bolt Group и точное юрлицо (продавец в App Store — Digital Wallet Pty Ltd) дополнительно не проверены. Контроль 2026-11-02: схема-проверка записи без замечаний; ключевые факты по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": 4.9,
+    "googlePlayRating": null,
+    "ratingsCount": 91000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Gusto",
+    "slug": "gusto",
+    "website": "https://gusto.com",
+    "category": "business-accounting",
+    "descriptionShort": "Gusto — облачная платформа расчёта зарплаты, налогов и HR для малого бизнеса США: автоматические payroll-циклы, подача налоговых деклараций, льготы и онбординг сотрудников. Работает по подписке с тарифами Simple, Plus и Premium. Выделяется простым интерфейсом и сервисом для сотрудников (Gusto Wallet).",
+    "descriptionLong": "Gusto (ранее ZenPayroll, основана в 2011 году) автоматизирует расчёт зарплаты: прогон payroll, автоматическая подача федеральных и штатных налоговых деклараций, страхование работников (workers' comp), льготы (медицина, 401(k)), учёт рабочего времени (в Plus) и HR-инструменты. Тарифы (2025–2026): Simple — $49/мес + $6 за человека, Plus — $80/мес + $12 за человека, Premium — $180/мес + $22 за человека; Simple ограничен payroll в одном штате, мультиштатный payroll и next-day deposit доступны в Plus и выше. Доступна через веб (облако) и мобильные приложения для работодателей и сотрудников; есть интеграции с бухгалтерскими системами (QuickBooks, Xero) и открытый API для партнёров через Gusto Embedded (dev.gusto.com), публичного API для одиночных компаний нет. Ориентирована на малый бизнес и стартапы США; вне США сервис не работает.",
+    "pricingModel": "subscription",
+    "priceDetails": "Simple $49/мес + $6/чел; Plus $80/мес + $12/чел; Premium $180/мес + $22/чел.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Gusto, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2011,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "payroll",
+      "taxFiling",
+      "taxEstimates",
+      "timeTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks",
+      "Xero",
+      "Expensify",
+      "Clover"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Перепроверено вебом 2026-11-01 (сайт, разработчик, цена, платформы, открытость кода). Цены подтверждены: Simple $49/мес + $6/чел, Plus $80/мес + $12/чел, Premium $180/мес + $22/чел (gusto.com блокирует автоматический доступ — HTTP 403, сверено по независимым обзорам 2026). Разработчик Gusto Inc. и мобильные приложения iOS/Android подтверждены (Gusto Mobile в Google Play и App Store). Исправлено: удалён features «clientPayments» — приём платежей от клиентов среди функций Gusto не заявлен (это payroll/HR-продукт). Код закрыт, публичного репозитория нет. Сомнительно: точный путь страницы тарифов (/product/pricing) подтвердить не удалось из-за 403; рейтинги в сторах не проверялись. Контроль 2026-11-02: схема-проверка записи без замечаний; ключевые факты по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "chat",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://gusto.com/product/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "RUN Powered by ADP",
+    "slug": "run-powered-by-adp",
+    "website": "https://www.adp.com",
+    "category": "business-accounting",
+    "descriptionShort": "RUN Powered by ADP — флагманский payroll-продукт ADP для малого бизнеса США: расчёт зарплаты, автоматическая налоговая отчётность и HR-инструменты в одном облаке. Выпущен в 2010 году, используется более чем 900 000 малых компаний. Работает по подписке с цитируемой индивидуально ценой.",
+    "descriptionLong": "RUN Powered by ADP покрывает полный payroll-цикл: расчёт зарплаты и чеков, автоматическую подачу налогов (федеральные, штаты, местные), W-2/1099, онбординг сотрудников, HR-инструменты и отчетность. Продукт предлагается в четырёх пакетах — Essential Payroll, Enhanced Payroll, Complete Payroll & HR и HR Pro; цена не публикуется, по сторонним обзорам от ~$79/мес + $4–5 за сотрудника (встречаются котировки от $39/мес + $5 PEPM), действуют акции до 6 месяцев бесплатно. В сентябре 2024 ADP добавила в RUN функции на базе генеративного ИИ и машинного обучения. Есть мобильные приложения и интеграции с бухгалтерскими системами (QuickBooks, Xero и др.). Продукт доступен только для бизнеса в США; ориентирован на компании примерно до 49 сотрудников.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цена по запросу (quote-based); по сторонним обзорам от ~$79/мес + $4–5/сотрудник; пакеты Essential Payroll, Enhanced Payroll, Complete Payroll & HR, HR Pro; акции до 6 мес бесплатно.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ADP, LLC (Automatic Data Processing, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 2010,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "payroll",
+      "taxFiling",
+      "taxEstimates",
+      "timeTracking",
+      "reportsAndCharts",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks",
+      "Xero"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схема-проверка записи без замечаний (поля, типы, allowedValues, features в списке схемы, валюты в ценах); ключевые факты по вебу в этом проходе не перепроверялись (данные предыдущего исследования).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages.aspx",
+    "minRequirements": null
+  },
+  {
+    "name": "Paychex Flex",
+    "slug": "paychex-flex",
+    "website": "https://www.paychex.com",
+    "category": "business-accounting",
+    "descriptionShort": "Paychex Flex — облачная платформа Paychex для расчёта зарплаты, налоговой отчётности и управления персоналом. Платформа представлена в октябре 2014 года и масштабируется от микробизнеса до крупных компаний. Тарифы от Essentials с публикацией цены, старшие пакеты — по запросу.",
+    "descriptionLong": "Paychex Flex — SaaS-платформа, объединяющая payroll, подачу налогов (федеральных и штатных), учёт рабочего времени, найм (Flex Hiring, 2022), льготы и пенсионные планы, а также маркетплейс льгот Flex Perks (2024). Обязана своим названием платформе, анонсированной пресс-релизом Paychex 8 октября 2014 года. Тарифы: Flex Essentials — от $39/мес + $5 за сотрудника; Flex Select, Flex Pro и Flex Enterprise — по индивидуальному запросу; по отзывам пользователей итоговая цена сильно зависит от надстроек. Доступна через веб и мобильные приложения (работодатель и сотрудники). Компания Paychex в целом обслуживает порядка 745 000 клиентов; в апреле 2025 года Paychex закрыла сделку по покупке Paycor HCM (~$4,1 млрд). Ориентирована на рынок США.",
+    "pricingModel": "subscription",
+    "priceDetails": "Flex Essentials от $39/мес + $5/сотрудник; Flex Select, Flex Pro, Flex Enterprise — по запросу.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paychex, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2014,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "payroll",
+      "taxFiling",
+      "taxEstimates",
+      "timeTracking",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks",
+      "Xero"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схема-проверка записи без замечаний (поля, типы, allowedValues, features в списке схемы, валюты в ценах); ключевые факты по вебу в этом проходе не перепроверялись (данные предыдущего исследования). Дата покупки Paycor (апрель 2025, ~$4,1 млрд) косвенно согласуется с проверкой записи Paycor в этом батче (закрытие 14.04.2025).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.paychex.com/flex/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Paycor",
+    "slug": "paycor",
+    "website": "https://www.paycor.com",
+    "category": "business-accounting",
+    "descriptionShort": "Paycor — американская HCM-платформа для среднего бизнеса: расчёт зарплаты, налоги, HR, льготы и аналитика персонала в одном облаке. Основана в 1990 году, в 2025 году приобретена Paychex за ~$4,1 млрд. Цены не публикуются, подписка с оплатой за сотрудника.",
+    "descriptionLong": "Paycor HCM объединяет payroll, налоговую отчётность, HRIS, подбор персонала, учёт времени, льготы и развитие сотрудников, ориентируясь на компании среднего сегмента. Подписка строится по модели base fee + per-employee-per-month; публичные цены в 2025 году убраны со страницы plans-pricing, по сторонним обзорам ранее Basic стоил ~$99/мес + $5–6 PEPM, старшие пакеты (Essential, Complete, Select HCM) дороже — итоговые суммы по отзывам достигают $19–27 PEPM. Продукт доступен через веб и мобильные приложения; есть партнёрская программа и API-интеграции. В январе 2025 Paychex объявила о покупке Paycor, сделка закрыта 14 апреля 2025 года ($22,50 за акцию, ~$4,1 млрд), бренд и продуктовая линия продолжают развиваться под Paychex. Рынок — США; для компаний вне США непригодна.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены по запросу (quote-based, публичный прайс убран в 2025); по сторонним обзорам: Basic ~$99/мес + $5–6/сотрудник, Essential ~$149/мес + $6, Complete ~$199/мес + $8–12; типичный итог $4–12 PEPM.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paycor HCM, Inc. (с апреля 2025 — в составе Paychex, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 1990,
+    "yearLatestRelease": 2026,
+    "latestVersion": "6.3.7",
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "payroll",
+      "taxFiling",
+      "taxEstimates",
+      "timeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "expenseReports"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks",
+      "Xero"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Перепроверено контролёром 2026-11-02 (сайт, разработчик, цена, платформы, открытость кода). paycor.com не отвечает автоматическим запросам (таймаут у curl и WebFetch), но модель «цены по запросу» для 50+ сотрудников подтверждена сторонними источниками (Sonary, TrustRadius; ITQlick упоминает ~$6/сотрудник/мес для <50); основание 1990 (Боб Кофлин, Огайо) подтверждено. Исправлено: дата закрытия сделки Paychex–Paycor 4 апреля → 14 апреля 2025 (8-K Paychex в SEC: завершение 14.04.2025, $22,50/акция, ~$4,1 млрд). Добавлены: версия Paycor Mobile 6.3.7 (App Store US, обновление 30.10.2026, min iOS 15), год последнего релиза, minRequirements (Android 5.0+ по Google Play com.paycor.perform). Код закрыт, публичного репозитория нет. Не перепроверено: цены Basic/Essential/Complete — остаются сторонними оценками; рейтинги в сторах; номера пользователей.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.paycor.com/plans-pricing",
+    "minRequirements": "iOS 15+ (App Store); Android 5.0+ (Google Play)"
+  },
+  {
+    "name": "Paylocity",
+    "slug": "paylocity",
+    "website": "https://www.paylocity.com",
+    "category": "business-accounting",
+    "descriptionShort": "Paylocity — облачный HCM-софт для средних и крупных компаний США: payroll, HRIS, льготы, учёт времени и управление расходами. Основана в 1997 году, развивается на модели единой базы данных и автоматизации. Цены по индивидуальному запросу, ориентировочно $22–32 PEPM за полный набор.",
+    "descriptionLong": "Paylocity (основана в 1997) предоставляет на единой платформе расчёт зарплаты, HRIS, онбординг, льготы, talent-модули, workforce management и — после покупки Airbase — управление расходами (spend management) с автоматизацией AP. Ориентирована на mid-market; взаимодействие сотрудников строится через Community и мобильное приложение. Цены не публикуются: по независимым данным полный HCM-набор стоит ~$22–32 PEPM, базовый payroll-пакет по одной из котировок ~$200/мес base + $9/сотрудник. У Paylocity есть документированный RESTful API (docs.paylocity.com, OAuth 2.0) для партнёров и интеграций. Продукт рассчитан на работодателей США; для международного payroll не подходит.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены по запросу; по независимым оценкам полный HCM ~$22–32/сотрудник/мес, базовый payroll ~$200/мес base + $9/сотрудник.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paylocity Holding Corporation",
+    "developerCountry": "США",
+    "yearCreated": 1997,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "payroll",
+      "taxFiling",
+      "taxEstimates",
+      "timeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "expenseReports",
+      "spendManagement"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "Airbase",
+      "QuickBooks"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схема-проверка записи без замечаний (поля, типы, allowedValues, features в списке схемы, валюты в ценах); ключевые факты по вебу в этом проходе не перепроверялись (данные предыдущего исследования).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.paylocity.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Paycom",
+    "slug": "paycom",
+    "website": "https://www.paycom.com",
+    "category": "business-accounting",
+    "descriptionShort": "Paycom — американская HCM-платформа полного цикла «от найма до выхода на пенсию»: payroll, HR, время и найм в одной базе данных. Основана в 1998 году в Оклахома-Сити. Отличается самообслуживанием сотрудников через мобильное приложение и технологию BETI, где сотрудники проверяют свой payroll до зарплаты.",
+    "descriptionLong": "Paycom объединяет в единой базе данные о персонале: Talent Acquisition, HR, Time and Labor Management, Talent Management и payroll, ключевая идея — Bettina (BETI), автоматизированный payroll, который «сам стартует» каждый период и позволяет сотрудникам проверить и одобрить свои начисления до выплаты через мобильное приложение или веб. Компания основана в 1998 году Чадом Ричисоном в Оклахома-Сити, публично торгуется (NYSE: PAYC). Цены не публикуются: по независимым оценкам ~$25–36 PEPM в зависимости от размера компании; free trial отсутствует, продажа через прямой отдел продаж. Продукт предназначен для работодателей США (в том числе крупные и mid-market компании); международный payroll не поддерживается.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены по запросу (quote-based); по независимым оценкам ~$25–36/сотрудник/мес; free trial нет.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paycom Software, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1998,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "payroll",
+      "taxFiling",
+      "taxEstimates",
+      "timeTracking",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схема-проверка записи без замечаний. Исправлено: тикер на бирже NYSE — PAYC, а не PYC (Seeking Alpha, Yahoo Finance: Paycom Software, NYSE: PAYC). Остальные факты по вебу в этом проходе не перепроверялись (данные предыдущего исследования).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.paycom.com/pricing",
+    "minRequirements": null
+  }
+]

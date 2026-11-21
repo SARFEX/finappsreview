@@ -1,0 +1,609 @@
+[
+  {
+    "name": "BharatPe",
+    "slug": "bharatpe",
+    "website": "https://bharatpe.com",
+    "category": "payments",
+    "descriptionShort": "Индийское финтех-приложение для малого бизнеса: мерчант получает один UPI-QR-код, принимающий платежи из Google Pay, PhonePe, Paytm и ещё 150+ банковских приложений. Деньги зачисляются напрямую на банковский счёт продавца. Дополнительно предлагает мерчантам кредиты и оплату счетов.",
+    "descriptionLong": "BharatPe (разработчик Resilient Innovations Pvt. Ltd., Нью-Дели) создан в 2018 году для небольших магазинов и уличных продавцов Индии. Мерчант регистрируется мгновенно, без POS-оборудования, печатает QR-код и принимает UPI-платежи от клиентов любых крупных UPI-приложений — без комиссий за установку и транзакции. На основе объёма QR-платежей приложение предлагает «Easy Loans» — кредиты до ₹10 lakh под проценты от 1,67% в месяц с погашением ежедневными взносами, а также оплату счетов и мобильных пополнений.\nПриложение закрытое, бесплатное, доступно на Android и iOS как «BharatPe for Business». Компания достигла статуса «единорога»; основной рынок — Индия. Ограничение: сервис ориентирован исключительно на индийских мерчантов и UPI-экосистему.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно для мерчантов: нет сборов за установку и за UPI-транзакции; кредиты — от 1,67%/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Resilient Innovations Pvt. Ltd. (BharatPe)",
+    "developerCountry": "Индия",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [
+      "UPI"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "hindi"
+    ],
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Контроль: полная схема-проверка пройдена (поля, типы, enum, features, платформы, slug). Исправлено: язык «хинди»→«hindi» (написание как в сторе). Не перепроверено по вебу: ставки кредитов 1,67%/мес, «150+ UPI-приложений», userScale >10M, рейтинги в сторах.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Cashfree",
+    "slug": "cashfree",
+    "website": "https://www.cashfree.com",
+    "category": "payments",
+    "descriptionShort": "Индийский платёжный шлюз и платформа выплат с API для онлайн-бизнесов. Поддерживает более 120 способов оплаты — UPI, карты, 75+ вариантов netbanking, кошельки, EMI и Pay Later. По данным компании и пресс-публикаций обслуживает более 800 000 бизнесов.",
+    "descriptionLong": "Cashfree Payments — B2B-платёжная платформа из Индии: бизнес подключает её через API или готовые модули, чтобы принимать платежи (payment gateway) и делать массовые выплаты (payouts). Интеграция документирована на docs.cashfree.com; поддерживаются UPI, карты Visa/Mastercard/RuPay/Amex, netbanking, кошельки и рассрочка. Для крупных мерчантов действует индивидуальное ценообразование.\nПодключение бесплатное, монетизация — комиссии за транзакции (примерно 1,6–1,9% за внутренние карты, 3,5% + ₹7 за международные карты, платные верификационные API вроде PAN Verification за ₹1,25 за проверку). Продукт закрытый, ориентирован на бизнес-клиентов, а не физлиц; отдельного потребительского приложения нет — это API-сервис и дашборд.",
+    "pricingModel": "freemium",
+    "priceDetails": "Подключение бесплатно; комиссии за транзакции: внутренние карты ~1,6–1,9%, международные карты 3,5% + ₹7; PAN Verification API ₹1,25/проверка; индивидуальные тарифы для крупных объёмов",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Cashfree Payments",
+    "developerCountry": "Индия",
+    "yearCreated": 2015,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [
+      "UPI"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Веб-проверка (02.11.2026): основана в сентябре 2015, Бангалор → yearCreated 2015 (было null); заявка «120+ способов оплаты» подтверждается материалами компании и прессой. Исправлено: «более миллиона бизнесов» → подтверждённые 800 000+, userScale → 100k-1M. Сомнительно: страница /pricing существует, но боту отдаёт HTTP 403 — комиссии (1,6–1,9% / 3,5%+₹7 / ₹1,25 PAN) не перепроверены; pricingModel «freemium» условен (по сути pay-per-transaction, подходящего значения в схеме нет).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": "https://www.cashfree.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "CoinDCX",
+    "slug": "coindcx",
+    "website": "https://coindcx.com",
+    "category": "crypto",
+    "descriptionShort": "Индийская криптовалютная биржа с приложением для покупки, продажи и торговли более 500 криптовалютами за рупии. Поддерживает спот-торговлю и фьючерсы с плечом до 100x от ₹100. Одна из крупнейших криптоплатформ Индии с заявленными 1,4+ crore пользователей.",
+    "descriptionLong": "CoinDCX основана в 2018 году Сумитом Гуптой и Нираджем Кханделвалем. Приложение позволяет покупать BTC, ETH, XRP, SOL и другие активы за INR с мгновенным расчётом, вести спот-торговлю по 270+ парам и фьючерсную торговлю с плечом до 100x на отдельных парах (на остальных 20–75x), с нулевой брокерской комиссией на опционы по заявлению сайта.\nПриложение закрытое и бесплатное, доступно на Android (требуется Android 9+) и iOS; есть веб-версия биржи. Сильные стороны — большой выбор активов и низкий порог входа во фьючерсы; ограничения — ориентация на индийский рынок INR и свойственные криптобиржам жалобы пользователей на верификацию и вывод средств (судя по отзывам на Trustpilot).",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; торговые комиссии зависят от продукта (по сайту — ₹0 брокерская комиссия на опционы); точная сетка комиссий не собрана",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CoinDCX",
+    "developerCountry": "Индия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2025,
+    "latestVersion": "7.58.0004",
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "hindi"
+    ],
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Веб-проверка (02.11.2026): Google Play 4.5★ и 435 000+ отзывов, 500+ криптовалют, фьючерсы до 100x — совпадает с записью. Исправлено: integrations «INR bank transfers» — не название сервиса, заменено null; язык «хинди»→«hindi». Сомнительно: minRequirements «Android 9+» не перепроверен (страница Play боту недоступна), актуальность версии 7.58.0004 неизвестна.",
+    "appStoreRating": null,
+    "googlePlayRating": 4.5,
+    "ratingsCount": 435000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "Android 9+"
+  },
+  {
+    "name": "ZebPay",
+    "slug": "zebpay",
+    "website": "https://zebpay.com",
+    "category": "crypto",
+    "descriptionShort": "Старейшая индийская криптобиржа, работающая с 2014 года. Позволяет покупать и продавать Bitcoin и более 100 других активов за рупии, с инструментами трейдинга и стейкинга (ZebPay Earn). Заявляет более 5 млн пользователей и ₹75 000 crore совокупного объёма торгов.",
+    "descriptionLong": "ZebPay начал работу в 2014 году и входит в число старейших криптобирж Индии. Приложение ориентировано прежде всего на покупку и долгосрочное владение Bitcoin и Ethereum за INR, плюс расширенные торговые инструменты и программу стейкинга/дохода ZebPay Earn. iOS-версия доступна только в отдельных странах.\nПриложение закрытое и бесплатное, зарабатывает на торговых комиссиях (точные ставки не собраны). Сильная сторона — долгая репутация и образовательный контент (регулярные рыночные отчёты, участие в India Blockchain Week 2025); ограничения — фокус на индийском рынке и ограниченная доступность iOS-приложения по регионам.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; доход — торговые комиссии и стейкинг (точные ставки не собраны)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ZebPay",
+    "developerCountry": "Индия",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. Исправлено: integrations «INR bank transfers» — не название сервиса, заменено null. Сомнительно: developerCountry «Индия» — у ZebPay холдинговая структура связана с Сингапуром (не перепроверено); 5 млн пользователей и ₹75 000 crore объёма — заявления разработчика без независимой проверки.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Grab",
+    "slug": "grab",
+    "website": "https://www.grab.com",
+    "category": "payments",
+    "descriptionShort": "Суперапп Юго-Восточной Азии: такси, доставка, еда и платежи в одном приложении. Кошелёк GrabPay обеспечивает QR-платежи, переводы и оплату сервисов Grab в восьми странах региона. Также развивает финансовые сервисы — кредиты и страхование через Grab Financial.",
+    "descriptionLong": "Grab основана в 2012 году в Куала-Лумпуре как MyTeksi, с 2014 года штаб-квартира в Сингапуре. Сегодня суперапп работает в Сингапуре, Малайзии, Индонезии, Таиланде, Вьетнаме, Филиппинах, Камбодже и Мьянме, обслуживая порядка 50 млн пользователей. Кошелёк GrabPay (первый запуск — GrabPay Credits в Индонезии и Сингапуре в 2016 году) позволяет платить по QR у мерчантов, переводить деньги и оплачивать поездки, еду и покупки внутри экосистемы; к концу 2025 года кредитный портфель финансового подразделения достиг около $1,18 млрд.\nПриложение закрытое и бесплатное; доход — комиссии с сервисов и финансовые продукты. Сильная сторона — вездесущность в регионе и интеграция платежей со всеми сервисами супераппа; ограничения — функциональность кошелька и переводов различается по странам и подчиняется местному регулированию.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссии сервисов Grab и финансовые продукты (кредиты, страхование) — по тарифам каждой страны",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Grab Holdings",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "clientPayments"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [
+      "GrabPay"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "ภาษาไทย",
+      "bahasa indonesia",
+      "tiếng việt"
+    ],
+    "regions": [
+      "Сингапур",
+      "Малайзия",
+      "Индонезия",
+      "Таиланд",
+      "Вьетнам",
+      "Филиппины",
+      "Камбоджа",
+      "Мьянма"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. Сомнительно: ~50 млн пользователей и $1,18 млрд кредитного портфеля — заявления компании, не перепроверены; integrations «GrabPay» — собственный продукт, а не внешний сервис (оставлено как есть).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "blu by BCA Digital",
+    "slug": "blu-by-bca-digital",
+    "website": "https://www.bcadigital.id",
+    "category": "personal-finance",
+    "descriptionShort": "Цифровой банк blu — дочерняя структура крупнейшего индонезийского банка BCA, запущенная в июле 2021 года. Бесплатный счёт с открытием в приложении, дебетовая карта bluDebit с бесконтактной оплатой, переводы и накопления. Ориентирован на молодёжь: около 90% пользователей — Gen Z и миллениалы.",
+    "descriptionLong": "blu by BCA Digital — самостоятельное приложение цифрового банка PT Bank Digital BCA (дочерняя компания Bank Central Asia), запущенное 2 июля 2021 года на Android. В отличие от основного приложения myBCA, blu — отдельный необанк для цифрового поколения: открытие счёта онлайн, bluDebit-карта с бесконтактными платежами, бесплатные переводы и накопления, а также стратегия Bank-as-a-Service, встраивающая банковские продукты в другие экосистемы.\nЗа 16 месяцев приложение достигло 1 млн клиентов, к марту 2024 года — 1,7 млн, к июлю 2025 года — почти 3 млн пользователей со средствами свыше IDR 13 трлн. Приложение закрытое и бесплатное, доступно на Android и iOS; работает только в Индонезии.",
+    "pricingModel": "free",
+    "priceDetails": "Счёт и приложение бесплатны; доход — банковские продукты и комиссии экосистемы",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BCA Digital (PT Bank Digital BCA)",
+    "developerCountry": "Индонезия",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "BCA"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "bahasa indonesia",
+      "english"
+    ],
+    "regions": [
+      "Индонезия"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. Сомнительно: appStoreRating 4.8 при ratingsCount 129 — источник не перепроверен; рост пользователей (1→3 млн) — заявления компании.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": 129,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "SeaBank",
+    "slug": "seabank",
+    "website": "https://www.seabank.co.id",
+    "category": "personal-finance",
+    "descriptionShort": "Цифровой банк группы Sea (владельца Shopee) в Индонезии. Сбережения с ежедневным начислением процентов без минимального баланса и без административных сборов, плюс бесплатные переводы. Один из самых прибыльных цифровых банков Индонезии с 17 млн клиентов на конец 2024 года.",
+    "descriptionLong": "SeaBank Indonesia принадлежит сингапурской Sea Limited и тесно связана с экосистемой Shopee/ShopeePay. Приложение предлагает открытие счёта онлайн, накопительные счета с ежедневной капитализацией процентов, без минимального остатка и административных комиссий, а также комплект бесплатных переводов каждый месяц; в 2025 году добавлены кредитные продукты.\nПо данным компании, к октябрю 2024 года у банка было 15,5 млн клиентов, к декабрю 2024-го — 17 млн, при ежедневных транзакциях около 4 млн; банк прибылен четвёртый год подряд (прибыль до налога $49 млн в 2025 году) и по опросам Populix — самый выбираемый цифровой банк среди Gen Z Индонезии. Приложение закрытое и бесплатное, доступно на Android и iOS; работает в Индонезии (у группы также банки на Филиппинах и в Сингапуре — отдельные приложения).",
+    "pricingModel": "free",
+    "priceDetails": "Счёт и приложение бесплатны: без минимального баланса и административных сборов; 100 бесплатных переводов в месяц; доход — кредитование",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PT Bank SeaBank Indonesia (группа Sea Limited)",
+    "developerCountry": "Индонезия",
+    "yearCreated": null,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Shopee",
+      "ShopeePay"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "bahasa indonesia"
+    ],
+    "regions": [
+      "Индонезия"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. yearCreated оставлен null (год запуска приложения не установлен). Сомнительно: цифры клиентов (17 млн к концу 2024) и прибыль — заявления/пресс-источники, не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Ryt Bank",
+    "slug": "ryt-bank",
+    "website": "https://www.rytbank.my",
+    "category": "personal-finance",
+    "descriptionShort": "Первый малайзийский цифровой банк с ИИ-ассистентом в ядре продукта, запущенный группой YTL в августе 2025 года. Счёт, накопления и платежи управляются разговорным ассистентом Ryt AI на базе малайзийской ИИ-модели ILMU. За первые семь месяцев набрал более 1,2 млн пользователей.",
+    "descriptionLong": "Ryt Bank — проект YTL Digital Capital (группа YTL) в партнёрстве с Sea Limited, один из пяти цифровых банков, одобренных Банком Негара Малайзия. Запущен с превью на ASEAN AI Malaysia Summit 2025; банк позиционируется как «первый в мире ИИ-банк»: ключевые операции выполняются через разговорного ассистента Ryt AI, построенного на ILMU — первой малайзийской многоязычной ИИ-модели, поддерживающей языки страны.\nПриложение закрытое и бесплатное, доступно на Android и iOS; продукты — счёт, сбережения и платежи. Ассистент показывает повышенную вовлечённость (вдвое больше возвращающихся пользователей, чем в среднем по банку, по заявлению разработчика). Ограничения: молодой продукт, работает только в Малайзии, продуктовая линейка пока скромнее классических банков.",
+    "pricingModel": "free",
+    "priceDetails": "Счёт и приложение бесплатны; доход — банковские продукты (детальные тарифы не собраны)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "YTL Digital Capital Sdn Bhd (группа YTL)",
+    "developerCountry": "Малайзия",
+    "yearCreated": 2025,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "aiAssistant",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "bahasa malaysia"
+    ],
+    "regions": [
+      "Малайзия"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. Продукт 2025 года, независимых данных мало: 1,2 млн пользователей, партнёрство с Sea Limited и модель «ИИ-банка» — по публикациям исследователя, не перепроверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "BigPay",
+    "slug": "bigpay",
+    "website": "https://www.bigpayme.com",
+    "category": "payments",
+    "descriptionShort": "Финтех-приложение малайзийской группы AirAsia: предоплаченная карта (физическая и виртуальная), платежи по QR и онлайн, международные переводы и трекинг расходов. Запущено в 2018 году, работает в Малайзии, Сингапуре, Таиланде, Камбодже и Китае.",
+    "descriptionLong": "BigPay запущено группой AirAsia в начале 2018 года как мобильное платёжное приложение с предоплаченной туристической картой. Возможности: бесконтактные и онлайн-платежи, конвертация валют и трансграничные QR-платежи, международные денежные переводы с низкими комиссиями, аналитика трат с автокатегоризацией транзакций и бонусные баллы; также предлагает цифровые займы. С 2023 года BigPay встроен в суперапп airAsia (AirAsia MOVE), в 2024-м появился облегчённый вариант BigPay Lite для платежей внутри приложения.\nПриложение закрытое и бесплатное (с комиссиями за отдельные операции), доступно на Android и iOS; зарегистрировано более 1 млн пользователей. Сильная сторона — интеграция с туристической экосистемой AirAsia и мультивалютные платежи; ограничения — по отзывам пользователей встречаются блокировки счетов и медленная поддержка.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; карта с низкими комиссиями, переводы с низкими/нулевыми комиссиями (точная сетка тарифов не собрана)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BigPay (группа AirAsia / Capital A)",
+    "developerCountry": "Малайзия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "expenseTracking",
+      "autoCategorization",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "AirAsia MOVE"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "bahasa malaysia",
+      "ไทย"
+    ],
+    "regions": [
+      "Малайзия",
+      "Сингапур",
+      "Таиланд",
+      "Камбоджа",
+      "Китай"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. Сомнительно: доступность в Китае и Камбодже, supportChannels [\"chat\"] — по записи исследователя, не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "K PLUS",
+    "slug": "k-plus",
+    "website": "https://www.kasikornbank.com/en/kplus/start",
+    "category": "personal-finance",
+    "descriptionShort": "Мобильный банк KASIKORNBANK (KBank) — одно из самых популярных банковских приложений Таиланда с 24,2 млн пользователей на конец 2025 года. Переводы, QR-платежи по тайскому и региональным стандартам, оплата счетов, вклады и инвестиции через Wealth PLUS.",
+    "descriptionLong": "K PLUS — флагманское мобильное банковское приложение KASIKORNBANK, исторически первого по популярности мобильного банка Таиланда. Возможности: бесплатные круглосуточные переводы в реальном времени, платежи по QR всем банкам (Thai QR и региональные QR), оплата счетов и мобильных пополнений, покупки в K+ Market, автоматизированное инвестиционное портфельное управление Wealth PLUS, международные переводы, вход по Face ID/Touch ID; есть версии для Вьетнама (K PLUS Vietnam) и Лаоса (K PLUS Laos) с трансграничными переводами.\nНа конец 2025 года у приложения 24,2 млн пользователей (+5% за год) при активности 78%. Приложение закрытое и бесплатное, доступно на Android и iOS. Ограничения: полноценное обслуживание — для клиентов и резидентов соответствующих стран; часть функций завязана на тайскую платёжную инфраструктуру.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение и базовые переводы бесплатны; доход — банковские продукты, инвестиции и комиссии за отдельные операции",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "KASIKORNBANK (KBank)",
+    "developerCountry": "Таиланд",
+    "yearCreated": null,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Google Play",
+      "LINE"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "ภาษาไทย"
+    ],
+    "regions": [
+      "Таиланд",
+      "Вьетнам",
+      "Лаос"
+    ],
+    "verificationNotes": "Контроль: только схема-проверка, веб-факт-чек не проводился. yearCreated оставлен null (год запуска K PLUS не подтверждён). Сомнительно: 24,2 млн пользователей «на конец 2025» и minRequirements «iOS 15+; Android 10+» — по записи исследователя, не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15+; Android 10+"
+  }
+]

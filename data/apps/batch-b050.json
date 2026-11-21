@@ -1,0 +1,676 @@
+[
+  {
+    "name": "TIS",
+    "slug": "tis",
+    "website": "https://tispayments.com",
+    "category": "corporate-finance",
+    "descriptionShort": "TIS (Treasury Intelligence Solutions) — облачная платформа для корпоративных казначейств: глобальные платежи, видимость денежных средств, прогноз кэша и банковская отчётность в одной системе. Заявляет подключение к 11 000+ банкам и крупнейшую библиотеку платёжных форматов. Ориентирована на финансовые команды крупных и средних корпораций.",
+    "descriptionLong": "Платформа TIS централизует корпоративные платежи (Payments Hub), видимость остатков и транзакций по банкам и юрлицам, AI-прогнозирование денежного потока с автоперекалибровкой, скрининг мошенничества и санкций, а также банковскую отчётность (BAM). Подключается к ERP-системам (SAP, Oracle, Microsoft Dynamics 365) и HR/payroll-системам; среди заявленных клиентов Unilever, Boehringer Ingelheim, Siemens Gamesa, GE Vernova, Dawn Foods. Позиционируется как SaaS для казначеев и CFO крупных групп компаний.\nПродукт закрытый, коммерческий, с поддержкой ERP-надстроек (например, SAP Add-on); цены не публикуются — внедрение через партнёров и собственную команду специалистов. У компании есть ИИ-ассистент для запросов к казначейским данным на естественном языке. Публичные подтверждения сертификаций (ISO 27001, SOC 2) в рамках этого исследования найдены не были.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — доступ к платформе только по запросу (Book a demo); корпоративная подписка SaaS",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Treasury Intelligence Solutions GmbH",
+    "developerCountry": "Германия",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "SAP",
+      "Oracle",
+      "Microsoft Dynamics 365",
+      "SWIFT",
+      "Deutsche Bank"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок; сайт жив (curl отдаёт 403 — бот-защита, содержимое доступно); Treasury Intelligence Solutions GmbH, 2010, Вальдорф/Германия, «11k+ banks» и отсутствие публичных цен подтверждены сайтом и открытыми источниками. Не перепроверено: год последнего релиза 2026, список клиентов, ERP-интеграции, feature-набор.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Trovata",
+    "slug": "trovata",
+    "website": "https://trovata.io",
+    "category": "corporate-finance",
+    "descriptionShort": "Trovata — облачная платформа управления кэшем и ликвидностью на нормализованных банковских данных: реальная видимость остатков, прогнозирование, платежи и ИИ-аналитика. Основана бывшими казначьями компаний уровня Apple и Amazon; среди инвесторов-партнёров JPMorgan, Wells Fargo и Capital One. Отличается прямыми API-подключениями к банкам и совсем недавно добавила работу со стейблкоинами.",
+    "descriptionLong": "Продуктовая линейка включает Trovata Cash (видимость кэша, отчётность, позиционирование и прогноз), Trovata TMS (казначейская операционная система: платежи, банковские отношения, FX и капитальные рынки, финансовая отчётность), Trovata Data (нормализация банковской инфраструктуры), Bank Pro и MultiBank Connector для банков и финтехов. Платформа заявляет обработку 295M+ банковских транзакций в день и $67T управляемого денежного потока; клиенты — Lemonade, Cloud Software Group, Park Place Technologies, Etsy, Sonos, Bosch и другие. Есть Developer Portal с API и MCP-подход к ИИ-агентам (Trovata AI 2.0).\nМодель — корпоративная подписка SaaS; на сайте опубликован базовый тариф $24k/год, большие объёмы и Trovata TMS — по запросу (Contact Sales). В футере сайта заявлен бейдж AICPA SOC. Запущен сервис стейблкоинов в партнёрстве с Paxos. Для компаний, которым не нужен облачный корпоративный сценарий, продукт избыточен; офлайн-версии и мобильных приложений нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "Base Package $24k/год (1 банковское подключение, 100 счетов, 1 млн транзакций, 10 пользователей); масштабирование и Trovata TMS — по запросу (Contact Sales)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Trovata, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "aiAssistant",
+      "investmentTracking",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "JPMorgan",
+      "Wells Fargo",
+      "Capital One",
+      "Paxos"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: сайт жив; Trovata, Inc., 2015, Сан-Диего (США); публичный тариф Base Package $24k/год на /pricing (priceDetails исправлен); Developer Portal docs.trovata.io и работа со стейблкоинами подтверждены сайтом (api=yes, cryptoSupport). Сомнительно: бейдж AICPA SOC и банки-инвесторы JPMorgan/Wells Fargo/Capital One при проверке сайта не найдены — оставлены со слов исследователя; yearLatestRelease 2026 не перепроверен.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "AICPA SOC"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": "https://trovata.io/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Treasury4",
+    "slug": "treasury4",
+    "website": "https://www.treasury4.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Treasury4 — облачная ИИ-платформа казначейства, созданная практикующими казначьями: кэш-позиции, банковские счета, юрлица, платежи и прогнозы в единой базе данных. Модули Entity4, Cash4, Payments4, Debt4, Forex4 и Fund4 закрывают структуру, кэш, платежи, долг, FX и фонды. Заявляет внедрение за ~5 недель вместо месяцев у legacy-систем.",
+    "descriptionLong": "Treasury4 объединяет прямые API-подключения к банкам (JPMorgan, Citi, HSBC, Wells Fargo, Bank of America и др.), данные ERP, инвестиционных порталов (ICD, BlackRock Cashematrix, Morgan Stanley) и межфирменные расчёты в выделенное окружение клиента; ИИ автокатегоризирует транзакции, а отчёты строятся на живых данных через Sigma BI. В 2025–2026 добавлены MCP-сервер для подключения своей LLM (Claude, ChatGPT, Copilot) и ИИ-ассистент Ask Eddie. Компания основана в июле 2020 года выходцами из Itron и Microsoft (Стив Хельмбрехт, Эд Барри, Натан Браун); в 2023 году привлечено $20 млн Series A.\nЗакрытый коммерческий SaaS, ориентированный на казначейские команды среднего и крупного бизнеса (включая «команды из одного человека» после M&A); цены не публикуются. Мобильных приложений нет, продукт чисто веб-облачный.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — только по запросу (Book a Demo)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Treasury 4, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "aiAssistant",
+      "autoCategorization",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "JPMorgan",
+      "Citi",
+      "HSBC",
+      "Wells Fargo",
+      "Bank of America",
+      "ICD",
+      "BlackRock",
+      "Morgan Stanley",
+      "Sigma BI"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок, сайт treasury4.com доступен (HTTP 200). Детальная веб-перепроверка фактов не проводилась: год 2020, США, закрытые цены, набор интеграций и MCP/Ask Eddie — со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "CashAnalytics",
+    "slug": "cashanalytics",
+    "website": "https://www.cashanalytics.com",
+    "category": "corporate-finance",
+    "descriptionShort": "CashAnalytics — ирландская платформа автоматизации прогноза денежного потока и консолидированной банковской отчётности для групп компаний. Помогает CFO, контролёрам и казначействам видеть кэш централизованно и планировать ликвидность. С сентября 2024 года входит в состав американской GTreasury, которая с декабря 2025 принадлежит Ripple; развивается как модуль прогнозирования этой платформы.",
+    "descriptionLong": "Продукт автоматизирует сбор банковских данных и подготовку прогнозов: централизованное подключение банков, регулярный цикл прогнозирования, сверка план/факт и отчётность для руководства. После покупки GTreasury (сделка анонсирована в сентябре 2024 года) технология CashAnalytics легла в основу cash flow forecasting в платформе GTreasury, а Дублин стал её основным международным хабом; в 2023 году компания оценивалась примерно в $410 млн. Домен cashanalytics.com теперь перенаправляет на страницу cash flow forecasting сайта Ripple Treasury (treasury.ripple.com) — покупка GTreasury компанией Ripple за $1 млрд закрыта в декабре 2025 года.\nЗакрытый корпоративный SaaS; цены не публикуются. Мобильных приложений и публичного API-стора нет; подробности текущего функционала следует проверять на сайте GTreasury.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — корпоративная подписка, продажа через демо",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CashAnalytics Ltd (с 2024 — GTreasury, с 2025 — Ripple)",
+    "developerCountry": "Ирландия",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "GTreasury"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: редирект cashanalytics.com → treasury.ripple.com/solutions/cash/cash-flow-forecasting подтверждён (curl); переход GTreasury к Ripple (анонс 16.10.2025, закрытие 05.12.2025) — по открытым источникам; descriptionShort/Long и developer обновлены. Статус active сохранён — страница продукта на Ripple Treasury живая. Год последнего релиза 2025 не перепроверен.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "FIS Integrity",
+    "slug": "fis-integrity",
+    "website": "https://www.fisglobal.com",
+    "category": "corporate-finance",
+    "descriptionShort": "FIS Integrity (полное название FIS Treasury and Risk Manager – Integrity Edition) — облачная корпоративная TMS от FIS: управление кэшем, ликвидностью и рисками, электронные платежи и защита от платёжного мошенничества. Рассчитана как на простые, так и на сложные казначейские операции крупных организаций. В 2017 году вышла версия Integrity 10 с полностью веб-интерфейсом.",
+    "descriptionLong": "Integrity Edition — SaaS-версия казначейской системы FIS с реальной видимостью кэша и рисков, автоматизацией платежей, контролем и аналитикой; доступна в том числе через Microsoft Azure Marketplace. FIS развивает казначейское направление в составе набора FIS Neural Treasury (2025), добавляющего ИИ, машинное обучение и роботизацию к казначейским процессам; решения FIS неоднократно получали награду Global Finance «World's Best Treasury Management Software» (в т.ч. в 2025–2026). FIS (Fidelity National Information Services) — крупная американская финансово-технологическая компания из Джексонвилла, Флорида.\nЗакрытый корпоративный продукт, внедряется проектно; цены не публикуются. Продукт адресован казначействам крупных компаний и финансовым институтам; мелкому бизнесу и частным лицам не подходит. Год выхода самой первой версии линейки Integrity публично в доступных источниках не подтверждён.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — корпоративное лицензирование, продажа через FIS",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "FIS (Fidelity National Information Services, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "yes",
+    "integrations": [
+      "SWIFT",
+      "Microsoft Azure"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок; сайт fisglobal.com отвечает (curl 403 — бот-защита). null в yearCreated оправдан — год первой версии линейки Integrity в открытых источниках не подтверждён. Детальная веб-перепроверка фактов не проводилась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "ION Treasury",
+    "slug": "ion-treasury",
+    "website": "https://www.iongroup.com/treasury",
+    "category": "corporate-finance",
+    "descriptionShort": "ION Treasury — семейство казначейских систем группы ION: от флагманского Wallstreet Suite для крупнейших организаций до решений для корпораций и банков. Покрывает ликвидность, прогноз кэша, FX и процентные риски, хеджирование, внутрибанковские процессы и платежи. Развёртывание — on-premises или облако ION Cloud.",
+    "descriptionLong": "Портфель ION Treasury сформирован через поглощения: Wall Street Systems (основана в 1981 году, куплена ION в 2013), Trema, City Financials и другие; ION Group основана в 1999 году. Wallstreet Suite — корпоративная TMS для самых сложных организаций; в 2020 году ION запустила первую TMS с машинным обучением, в сентябре 2023 — новую версию с интегрированным платёжным хабом. Клиенты включают Skanska (миграция Wallstreet Suite в ION Cloud) и Thermo Fisher Scientific; портфель отмечен наградой Global Finance «Best New Treasury Technology» (2023).\nЭто закрытое корпоративное ПО уровня enterprise с внедрением через ION и партнёров; цены не публикуются. «ION Treasury» — семейство продуктов, а не одно приложение, поэтому отдельные версии и даты релизов публикуются по каждому продукту отдельно.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — корпоративное лицензирование и подписка, по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ION Group (ION Investment Group)",
+    "developerCountry": "Великобритания",
+    "yearCreated": null,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "financialStatements"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "yes",
+    "integrations": [
+      "SWIFT"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок; iongroup.com отвечает (curl 403 — бот-защита). null в yearCreated/yearLatestRelease объяснимы (семейство продуктов с разными релизными циклами, а не одно приложение). Детальная веб-перепроверка не проводилась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Salmon Software",
+    "slug": "salmon-software",
+    "website": "https://salmontreasury.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Salmon Software — ирландский разработчик Salmon Treasurer, гибкой модульной TMS, развиваемой с 1985 года. Система закрывает фронт-, мид- и бэк-офис казначейства: кэш-менеджмент, прогнозирование, сделки, риски, межфирменные расчёты, платежи и отчётность. Поддержка включена в лицензионный сбор без скрытых платежей.",
+    "descriptionLong": "Salmon Treasurer управляет денежными потоками и прогнозами (включая rolling forecasts со сверкой план/факт), кэш-пулами (физическими и нотационными), инструментами Money Market, FX, торгового финансирования и межфирменными позициями, а также рисками (валютными, процентными, контрагентскими, ликвидности). Данные загружаются в реальном времени по SFTP, SWIFT, EBICS, через бюро-сервисы и API; на выходе — готовые проводки для ERP и отчётность с дашбордами. Среди клиентов Zurich, CRH, Airbus, ABP, Dechra; кейс Kingspan — сокращение месячного неттинга на 90% по 100+ юрлицам и 50 валютам.\nКомпания основана в 1985 году в Дублине Джоном Бирном и остаётся независимым нишевым вендором; модель — лицензионная подписка с включённой поддержкой, цены не публикуются. Продукт предназначен для корпоративных казначеев и финансовых институтов, не для частных лиц; мобильных приложений нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "Лицензионный сбор с включённой поддержкой; конкретные цены не публикуются (Get A Demo)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Salmon Software Ltd.",
+    "developerCountry": "Ирландия",
+    "yearCreated": 1985,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "bankReconciliation"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "SWIFT",
+      "EBICS"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "глобально",
+      "Европа"
+    ],
+    "verificationNotes": "Исправлено контролёром 2026-09-28: salmonsoftware.ie редиректит на salmontreasury.com (подтверждено curl), новый сайт официальный — в футере Salmon Software Ltd., Дублин (Ирландия); website обновлён. Год 1985, название продукта Salmon Treasurer и набор интеграций веб-перепроверкой не охвачены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "MORS Software",
+    "slug": "mors-software",
+    "website": "https://www.morssoftware.com",
+    "category": "corporate-finance",
+    "descriptionShort": "MORS Software — финский вендор из Хельсинки с решениями прогноза денежного потока, ликвидности и ALM для казначейств, банков и финансовых институтов. Инструменты MORS объединяют казначейский учёт с управлением риском ликвидности и активами-обязательствами. Компания работает с 1998 года и в декабре 2025 объявила партнёрство с Nomentia.",
+    "descriptionLong": "MORS предлагает единый набор для казначейства и ALM: точный прогноз денежных потоков, оптимизацию ликвидности и стоимости фондирования, расчёт ликвидностных коэффициентов и проекции баланса, а также интегрированные сценарии для банков (включая объединённые системы для сливающихся банков). В 2024 году компания расширилась на рынки Великобритании и Нидерландов; партнёрство с Nomentia (декабрь 2025) добавляет к банковской/ALM-экспертизе MORS решения по кэш-менеджменту.\nЗакрытое корпоративное ПО, внедряется проектно; цены не публикуются. Аудитория — казначейства корпораций, банки и финансовые институты Северной Европы и за её пределами; частным лицам и малому бизнесу продукт не подходит.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — корпоративное лицензирование по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "MORS Software",
+    "developerCountry": "Финляндия",
+    "yearCreated": 1998,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "financialStatements"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [
+      "Nomentia"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Европа",
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок; сайт morssoftware.com доступен (HTTP 200). Факты (1998, Финляндия, партнёрство с Nomentia от 12.2025) детально не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Serrala",
+    "slug": "serrala",
+    "website": "https://www.serrala.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Serrala — немецкая платформа автоматизации финансовых процессов: корпоративные платежи и кэш, дебиторская и кредиторская задолженность в одном ИИ-решении. Наследует Hanse Orga (основана в 1984), глубоко встроена в SAP. Заявляет обработку платежей в 150+ странах и автоматизацию сверки до 99%.",
+    "descriptionLong": "Продукты Serrala закрывают весь цикл working capital: приём и обработку платежей, внутрибанковские процессы и treasury-модули, автоматизацию AR (Alevate AR с ИИ-сверкой входящих платежей до 99%) и AP, а также сбор банковских данных. Решения работают полностью внутри SAP и имеют стандартные интерфейсы (например, к бирже 360T); группа объединяет наследие Hanse Orga (Гамбург, 1984), Aleva и других компаний и с 2018 носит имя Serrala, её мажоритарный владелец — инвестор Hg.\nЗакрытое корпоративное ПО для среднего и крупного бизнеса, включая SAP-экосистемы; цены не публикуются. Для малых компаний без SAP/ERP и для частных лиц продукт не предназначен. Детали сертификаций на сайте при этом исследовании не проверены.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — корпоративное лицензирование по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Serrala Group GmbH",
+    "developerCountry": "Германия",
+    "yearCreated": 1984,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts",
+      "multiCurrency",
+      "spendManagement",
+      "bankReconciliation"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "yes",
+    "integrations": [
+      "SAP",
+      "360T"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок; сайт serrala.com доступен (HTTP 200). yearCreated 1984 относится к предшественнику Hanse Orga (бренд Serrala с 2018) — допущение оставлено как заявлено в описании. Детальная веб-перепроверка не проводилась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "HighRadius",
+    "slug": "highradius",
+    "website": "https://www.highradius.com",
+    "category": "corporate-finance",
+    "descriptionShort": "HighRadius — американская ИИ-платформа автономных финансов для order-to-cash: дебиторка, кредитные решения, сверка платежей, платежи и прогноз кэша для крупных предприятий. Заявляет точность прогноза кэша около 95% за счёт ИИ. Основана в 2006 году в Хьюстоне, оценена примерно в $3,3 млрд.",
+    "descriptionLong": "Набор HighRadius автоматизирует цикл получения выручки: входящую обработку платежей и кэш-аппликейшн с ИИ-сопоставлением, управление кредитными рисками, выставление счетов и платежи, а также казначейский контур с прогнозом денежного потока на исторических данных. Компания больше десяти лет росла без внешних инвестиций, первую раунд-А привлекла в 2017 году; суммарно привлечено около $480 млн. Основатель и CEO — Саши Нарахари; компания продвигает концепцию «Autonomous Finance».\nЗакрытый корпоративный SaaS, ориентированный на крупные предприятия с большим объёмом B2B-платежей; цены не публикуются, внедрение проектное. Малому бизнесу и частным лицам продукт не подходит.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — корпоративная подписка, продажа через демо",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "HighRadius Corporation",
+    "developerCountry": "США",
+    "yearCreated": 2006,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "средний бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cashflowProjection",
+      "reportsAndCharts",
+      "multiCurrency",
+      "autoCategorization",
+      "bankReconciliation",
+      "invoicing",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "yes",
+    "integrations": [
+      "SAP",
+      "Oracle"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-09-28: структурная проверка по схеме без ошибок; сайт highradius.com доступен (HTTP 200). Факты (2006, Хьюстон, оценка $3,3 млрд, точность прогноза 95%) детально не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Monetary",
+    "slug": "monetary",
+    "website": "https://monetaryhq.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Monetary — казначейская и учётная платформа для государственного сектора и некоммерческих организаций США, до 2025 года известная как DebtBook. Закрывает управление долгом, арендой, подписками, кэшем и инвестициями. Платформой пользуются более 2000 организаций, управляющих порядка $600 млрд активов публичного сектора.",
+    "descriptionLong": "Monetary (бывший DebtBook, ребрендинг анонсирован основателем Тайлером Траудтом в 2025 году) — облачное ПО для властей штатов и муниципалитетов, высшего образования, здравоохранения и некоммерческих организаций: учёт и отчётность по долгам, лизингам и подпискам (включая требования GASB), управление денежной позицией и инвестициями. Среди заявленных клиентов — Департамент казначейства Колорадо и New Hampshire Municipal Bond Bank; компания базируется в Шарлотте, Северная Каролина; основана в 2019 году, продукт запущен в начале 2020 года.\nЗакрытый SaaS по подписке для организаций госфильма; частным лицам и коммерческому корпоративному казначейству не подходит. Тарифы не публикуются: на странице /pricing только сравнение продуктов и запрос индивидуального расчёта; мобильных приложений нет.",
+    "pricingModel": "subscription",
+    "priceDetails": null,
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Monetary (ранее DebtBook)",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "reportsAndCharts",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Исправлено контролёром 2026-09-28: год основания 2015 → 2019 (профиль основателя Тайлера Траудта; запуск продукта — начало 2020); ребрендинг DebtBook → Monetary и Шарлотта NC подтверждены поиском; сайт жив (curl 403 — бот-защита), тарифы не публикуются (/pricing без цен — pricingUrl оставлен null по правилу схемы). Сомнительно: «2000+ организаций», $600 млрд и userScale 10k-100k перепроверкой не подтверждены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

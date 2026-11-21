@@ -1,0 +1,720 @@
+[
+  {
+    "name": "Moneybox",
+    "slug": "moneybox",
+    "website": "https://www.moneyboxapp.com",
+    "category": "investments",
+    "descriptionShort": "Британское приложение для сбережений и инвестиций: округление покупок, Cash ISA, Stocks & Shares ISA, Lifetime ISA для первого жилья и личная пенсия — в одном приложении. Рассчитано на обычных пользователей без опыта инвестирования, старт с £1. Работает по модели бесплатной загрузки с ежемесячной платой за инвестпродукты.",
+    "descriptionLong": "Moneybox объединяет сберегательные (Cash ISA, Simple Saver, Business Saver) и инвестиционные продукты (Stocks & Shares ISA, Stocks & Shares Lifetime ISA, GIA, Personal Pension) в мобильном приложении. Деньги можно пополнять банковским переводом, функцией «Round ups» (округление покупок с карты) и «Payday boost» (автопополнение после зарплаты); инструменты вроде «Time machine» показывают проекцию роста вложений, а сервис Aurora даёт финансовые ориентиры (guidance, не советы). Компания регулируется FCA, денежные средства защищены FSCS (до £120 000 на банк для вкладов, £85 000 для инвестиций), под управлением более £16 млрд активов.\nПродукт доступен только резидентам Великобритании от 18 лет; инвестиции не защищены от рыночных потерь. Загрузка и открытие счёта бесплатны, инвестпродукты платны по подписке. По данным компании, более 2 млн клиентов, свыше 100 000 домов куплено через Lifetime ISA; сервис отмечен наградой Boring Money «Best App for 2026».",
+    "pricingModel": "freemium",
+    "priceDetails": "Загрузка и открытие счёта бесплатны; инвестпродукты (S&S ISA, S&S LISA, Personal Pension) — подписка £1/мес (первые 3 месяца бесплатно) плюс годовой сервисный сбор 0,45% и комиссии фондов; сберегательные продукты — без платформенного сбора",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Moneybox (Digital Moneybox Limited)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "goals",
+      "investmentTracking",
+      "retirementPlanning",
+      "cashflowProjection"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме (типы, allowedValues, features, валюта в ценах) — ошибок нет; веб-проверка не проводилась. Сомнительно: userScale 1M-10M, рейтинг Google Play 4.5 и награда Boring Money 2026 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": 4.5,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Dodl",
+    "slug": "dodl",
+    "website": "https://dodl.co.uk",
+    "category": "investments",
+    "descriptionShort": "Инвестиционное приложение от британского брокера AJ Bell: готовые фонды AJ Bell, тематические портфели и акции через ISA, LISA, пенсию и обычный счёт. Ставка на простоту и низкую цену — единый сбор 0,15% в год. Не подходит тем, кто хочет широкий выбор инструментов или инвестиции для детей и бизнеса.",
+    "descriptionLong": "Dodl by AJ Bell — «маленькое приложение» для пассивного инвестирования: выбор одного из четырёх счетов (Investment ISA, Lifetime ISA, Pension, General Investment Account) и набора инвестиций — готовых AJ Bell funds по уровню риска, тематических наборов индексных фондов и ETF либо отдельных акций Великобритании и США. Доходность на невложенные денежные остатки — 3,80% AER (переменная). Сервис принадлежит AJ Bell — платформе FTSE 250, регулируемой FCA; защита FSCS: до £120 000 на денежные средства и £85 000 на инвестиции.\nПодход намеренно ограниченный: сокращённый набор инструментов, никаких советов, только для налоговых резидентов Великобритании; счета на ребёнка, партнёра или бизнес не поддерживаются (для этого — AJ Bell). Приложение запущено в апреле 2022 года как ответ AJ Bell на низкоценовые приложения вроде Freetrade и Trading 212.",
+    "pricingModel": "subscription",
+    "priceDetails": "Сбор счёта 0,15% в год (минимум £1/мес), без платы за сделки; комиссии отдельных инструментов — как у их эмитентов",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "AJ Bell",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2022,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "goals",
+      "investmentTracking",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась. Сомнительно: ставка на невложенные остатки 3,80% AER переменная — быстро устаревает; отсутствие рейтингов в сторах не перепроверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "cTrader",
+    "slug": "ctrader",
+    "website": "https://ctrader.com",
+    "category": "trading",
+    "descriptionShort": "Мультиброкерская торговая платформа Spotware для форекса, CFD и крипто: графики, автоматические роботы cBots, копитрейдинг cTrader Copy и магазин алгоритмов. Сама платформа бесплатна, доступ предоставляется через подключённых брокеров. Заявляет о 11+ млн трейдеров; сервис недоступен гражданам и резидентам США.",
+    "descriptionLong": "cTrader — альтернатива MetaTrader, развиваемая Spotware Systems (Кипр) с 2011 года: приложения для Windows, Mac, веба и мобильных, облачное исполнение cBots (алготрейдинг, наследник cAlgo), cTrader Copy для копирования стратегий провайдеров и встроенный магазин индикаторов, плагинов и алгоритмов (продавцы проходят верификацию Sumsub). Для разработчиков есть открытый cTrader Open API — обмен сообщениями JSON/Protobuf с SDK для C# и Python.\nПлатформа бесплатна и монетизируется через брокеров и комиссию магазина; набор рынков зависит от брокера. Регион: глобально, кроме США. По заявлению компании платформой пользуются свыше 11 миллионов трейдеров.",
+    "pricingModel": "free",
+    "priceDetails": "Платформа бесплатна (доступ через брокеров); в cTrader Store — платные индикаторы и cBots (типично $5–$999+, есть бесплатные); открытие счетов у брокеров — по их тарифам",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Spotware Systems Ltd",
+    "developerCountry": "Кипр",
+    "yearCreated": 2011,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально (кроме США)"
+    ],
+    "verificationNotes": "Контроль: веб-проверка 2026-11 — ctrader.com: Spotware Systems Ltd (Кипр), платформы Windows/Mac/Web/iOS/Android, Open API, недоступность резидентам США — подтверждено; заявление о 11+ млн трейдеров подтверждено сообщениями Spotware в отраслевых СМИ. multiUser=shared оставлен: есть функция Shared Access (делегирование счёта другому лицу с настраиваемыми правами, с версии 5.0) — не «teams», но и не один пользователь. latestVersion=5.1 снята как устаревшая: подтверждены релизы 5.2 (май 2025), 5.4 (авг 2025), Mobile 5.6 (янв 2026), актуальный номер версии по независимым источникам однозначно не определяется — null; yearLatestRelease=2026.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "TC2000",
+    "slug": "tc2000",
+    "website": "https://www.tc2000.com",
+    "category": "trading",
+    "descriptionShort": "Платформа TC2000 Software Company (ранее Worden Brothers) для американского рынка: настраиваемые графики, сканеры EasyScan, алерты и опциональное брокерское исполнение. Работает только по подписке, бесплатного тарифа нет. Доступна как десктоп для Windows, так и веб-версия и iOS-приложения; выделенное Android-приложение удалено. Ориентирована на активных трейдеров США.",
+    "descriptionLong": "TC2000 — длительно развиваемая платформа (Worden Brothers, Северная Каролина; компания с 1988 года, продукт — развитие линейки TeleChart/TeleChart 2000): настраиваемые графики, сканирование рынка EasyScan, оповещения по сотням/тысячам бумаг в зависимости от плана и опциональная интеграция с собственным брокерским счётом. Неоднократно (25 лет подряд) признавалась читателями журнала Technical Analysis of Stocks & Commodities лучшим торговым ПО.\nОриентирована на рынок США, работает по подписке; в 2025 году тарифы заметно повышены (по сообщениям подписчиков, годовая плата за тариф Gold выросла примерно с $250 до $499), актуальная тарифная сетка по официальному сайту не проверялась — сайт с этого хоста напрямую недоступен. Продукт принадлежит TC2000 Software Company (бывш. Worden Brothers). Доступна с десктопа под Windows, в браузере и в iOS-приложениях; выделенное Android-приложение удалено из Google Play (апрель 2024), данные, watchlists и настройки синхронизируются между платформами через облако разработчика.",
+    "pricingModel": "subscription",
+    "priceDetails": "Подписка; в 2025 году тарифы повышены. По сторонним данным: Gold ~$29.99/мес, Platinum ~$49.99/мес, годовая оплата дешевле; точные актуальные цены официально не подтверждены (страница тарифов недоступна), названия Basic/Premium из первичной записи не подтвердились; биржевые данные — отдельно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "TC2000 Software Company (TCS; ранее Worden Brothers, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 1988,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows",
+      "web",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль: веб-проверка 2026-11 (поиск; страница тарифов tc2000.com отдала 404 с этого хоста). Исправлено: разработчик — TC2000 Software Company (бывш. Worden Brothers); платформы +web, +ios (Android-приложение удалено из Google Play 04.2024); deviceSync=yes и dataStorage=cloud — по данным разработчика данные/настройки общие между desktop/web/mobile. Цены: подтверждено повышение 2025 (Gold ~$250→~$499/год по сторонним данным), прежняя сетка и названия Basic/Premium не подтвердились — помечено как непроверенное. Сомнительно: yearCreated=1988 — год основания компании/линейки TeleChart, первая версия именно TC2000 не подтверждена; yearLatestRelease оставлен пустым (упоминание версии 25.x не подтверждено).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.tc2000.com/Pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Trade Ideas",
+    "slug": "trade-ideas",
+    "website": "https://www.trade-ideas.com",
+    "category": "trading",
+    "descriptionShort": "Американская платформа внутридневного скрининга с ИИ-движком Holly: потоковые сигналы в реальном времени, сканеры, бэктестинг OddsMaker и автоторговля Money Machine. Дорогая подписка, рассчитанная на активных дейтрейдеров. Работает как десктоп-приложение для Windows и веб-дашборд.",
+    "descriptionLong": "Trade Ideas, LLC (США, на рынке с 2002 года) специализируется на реалтайм-сканировании акций: 308+ типов алертов и 249+ фильтров скринера, обновляемые каждые 15 секунд топ-листы, PiP-графики, Stock Races, бэктестинг (OddsMaker) и автоматическая торговля (Money Machine). В тарифе Premium — сигналы ИИ-движка Holly с уровнями риска, Wave Signals, AI Assistant и AI Strategy Lab.\nПлатформа самофинансируемая, без венчурного капитала; поддерживает интеграции с брокерами (TradeStation, Cobra Trading, CenterPoint, NinjaTrader/Kinetick, StickyTrades). Десктоп-приложение — для Windows (на Mac — через Parallels), плюс веб-дашборд; есть бесплатный аккаунт с ограниченным по времени доступом. Цены высокие — продукт явно не для начинающих.",
+    "pricingModel": "subscription",
+    "priceDetails": "TI Standard $127/мес или $89/мес при годовой оплате ($1,068/год); TI Premium $254/мес или $178/мес при годовой ($2,136/год); бесплатный аккаунт с ограниченным доступом",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Trade Ideas, LLC",
+    "developerCountry": "США",
+    "yearCreated": 2002,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "aiAssistant",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "TradeStation",
+      "Cobra Trading",
+      "CenterPoint Securities",
+      "NinjaTrader",
+      "StickyTrades"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась. Цены ($1,068/$2,136 в год) не перепроверены на дату контроля.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://www.trade-ideas.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "TrendSpider",
+    "slug": "trendspider",
+    "website": "https://trendspider.com",
+    "category": "trading",
+    "descriptionShort": "Облачная платформа теханализа с автоматическим распознаванием трендовых линий, паттернов и уровней Фибоначчи, бэктестингом без кода и ИИ-ассистентом Sidekick. Все планы включают полный набор функций, отличия — в лимитах. Позиционируется как «суперплатформа» для активных инвесторов США.",
+    "descriptionLong": "TrendSpider LLC (Чикаго, основана в 2016 году, публичный запуск в марте 2018) автоматизирует рутину теханализа: автоопределение трендовых линий, паттернов и Фибоначчи, сканеры, облачные алерты и no-code торговые боты, Strategy Tester с историческими данными за 50+ лет, ML Strategy Lab для обучения предиктивных моделей, 200+ индикаторов и кастомные скрипты на JavaScript (с помощью ИИ). На платформу получен патент США №11,935,118.\nРаботает в браузере (Chrome/Firefox), есть нативные приложения iOS и Android и расширение Chrome; поддерживаются интеграции с брокерами и магазин сторонних дополнений. Различия тарифов — только в лимитах (воркспейсы, боты, алерты, частота сканов); данные США с платными дополнениями для фьючерсов и профессионалов. Для тех, кто ищет готовые сигналы без настройки, платформа потребует обучения.",
+    "pricingModel": "subscription",
+    "priceDetails": "Standard $89/мес ($54/мес при годовой); Premium $149/мес ($91/мес); Enhanced $199/мес ($122/мес); Advanced $349/мес ($214/мес); платные триалы от $19; дополнения: фьючерсные данные $7.50/мес, Sidekick AI до $349/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "TrendSpider LLC",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "aiAssistant",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась. Сомнительно: актуальность четырёх тарифов в priceDetails; features сокращён до 2 ключей при заявленно широком функционале.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://trendspider.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Optuma",
+    "slug": "optuma",
+    "website": "https://optuma.com",
+    "category": "trading",
+    "descriptionShort": "Австралийская профессиональная платформа теханализа и исследований: продвинутые графики, инструменты Ганна, скрипты EasyScript, модели и бэктестинг стратегий, а также портфельные инструменты для управляющих. Дорогие тарифы с минимальным контрактом 12 месяцев — продукт для профессионалов и RIA, не для розничных трейдеров.",
+    "descriptionLong": "Optuma Pty Ltd (Брисбен; компания основана в 1996 году как Market Analyst, позже переименована в Optuma, основатель Mathew Verdouw) развивает десктоп-платформу Optuma: многотаифреймовые и мультивалютные графики, скриптовый язык, скрининг и алерты, Model Builder/Quant Tools с walk-forward тестированием, Market Regime Scorecards (весовые модели состояния рынка из индикаторов, фундаментала и ширины рынка), анализ экспозиций портфеля и интерактивные клиентские отчёты.\nКомпания также готовит к CMT-экзаменам через learn.optuma.com. Тарифы (Charts/Research/Portfolio/Enterprise) стартуют от $165 в месяц с обязательным 12-месячным контрактом; доступен триал после демо с командой. Продукт ориентирован на аналитиков, RIA, family offices и фонды; Enterprise-план и интеграции с кастодианами анонсированы, но ещё не выпущены.",
+    "pricingModel": "subscription",
+    "priceDetails": "Charts $165/мес ($150/мес при годовой); Research $330/мес ($300/мес); Portfolio $693/мес и Enterprise $5,000/мес (за 3 пользователей) — анонсированы; минимум 12 месяцев; все цены USD",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Optuma Pty Ltd",
+    "developerCountry": "Австралия",
+    "yearCreated": 1996,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась. Сомнительно: Portfolio/Enterprise в priceDetails помечены как анонсированные — актуальность всей тарифной сетки не подтверждена.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "unknown",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://optuma.com/price/",
+    "minRequirements": null
+  },
+  {
+    "name": "eSignal",
+    "slug": "esignal",
+    "website": "https://www.esignal.com",
+    "category": "trading",
+    "descriptionShort": "Ветеран рынка котировочного ПО (бренд запущен в 1996 году), ныне в составе ICE: реальные котировки, графики, скрининг, бэктестинг и скриптовый язык EFS для активных трейдеров США. Работает по подписке с отдельными биржевыми сборами. Десктоп-платформа для Windows.",
+    "descriptionLong": "eSignal — платформа реалтайм-данных, графиков и торговли, выросшая из сервиса Signal компании Data Broadcasting Corporation: бренд eSignal запущен в 1996 году, позже продукт вошёл в Interactive Data, а затем в ICE (ICE Data Services). Функции: графики с большим набором индикаторов, скринеры, бэктестинг, скрипты EFS, программа для сторонних разработчиков; линейка планов Classic/Signature/Elite (и бюджетный eSignal OnDemand/Plus).\nПодписка оплачивается помесячно или за год, биржевые сборы взимаются отдельно; доступен 30-дневный пробный период. Ориентирована на активных трейдеров, работающих с рынками США; официальный сайт с этого хоста напрямую не открылся, поэтому точные актуальные цены проверены по вторичным данным и помечены как ориентировочные.",
+    "pricingModel": "subscription",
+    "priceDetails": "Classic ~$67/мес ($684/год); Signature ~$228/мес; Elite ~$466/мес; eSignal Plus $29.95/мес; биржевые сборы отдельно; 30-дневный пробный период (цены по данным поиска, официально не перепроверены)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ICE Data Services (Intercontinental Exchange)",
+    "developerCountry": "США",
+    "yearCreated": 1996,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась. Цены остаются с пометкой исследователя «официально не перепроверены» (сайт недоступен) — оставлены как ориентировочные.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://www.esignal.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "AmiBroker",
+    "slug": "amibroker",
+    "website": "https://www.amibroker.com",
+    "category": "trading",
+    "descriptionShort": "Легендарная Windows-платформа теханализа от польского разработчика Томаша Яначко: мощный векторный язык AFL, быстрый портфельный бэктестинг, оптимизация и скрининг. Разовая бессрочная лицензия вместо подписки. Локальное ПО без облака; интерфейс на английском, что отпугивает новичков.",
+    "descriptionLong": "AmiBroker — технический анализ и разработка торговых систем: графики, портфельный бэктестинг и оптимизация (включая walk-forward, Monte Carlo, ИИ-методы Particle Swarm и CMA-ES), сканирование через Exploration, алерты и интерфейс автоторговли. Ядро — язык AFL, работающий с массивами данных, с отладчиком и редактором кода. Первый публичный выпуск для Windows (v3.12) вышел в 1999 году; история компании ведётся с 1995 года.\nЭто локальное ПО для Windows (11/10/8.1/7 SP1; на Mac — через Bootcamp/Parallels), данные хранятся на машине пользователя. Лицензии бессрочные: Standard $299, Professional $379 (64-бит, все тиковые интервалы), Ultimate Pack Pro $499 — каждая с 24 месяцами бесплатных обновлений и поддержки. Продукт для технически подготовленных системных трейдеров; интерфейс только на английском.",
+    "pricingModel": "onetime",
+    "priceDetails": "Standard Edition $299; Professional Edition $379; Ultimate Pack Pro $499 — разовые бессрочные лицензии, 24 месяца бесплатных обновлений и поддержки",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "AmiBroker.com (Tomasz Janeczko)",
+    "developerCountry": "Польша",
+    "yearCreated": 1999,
+    "yearLatestRelease": 2024,
+    "latestVersion": "7.00",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль: веб-проверка 2026-11 — amibroker.com/order.html и /guide/whatsnew.html: цены Standard $299, Professional $379, Ultimate Pack Pro $499 (24 мес. обновлений) и версия 7.00 подтверждены. Стабильный 7.00.1 вышел 17.08.2024 (дата — по поисковой выдаче официальной страницы загрузки), позже выходили беты 7.10/7.20 (даты не проверены) — статус active сохранён по продолжающейся разработке. yearLatestRelease заполнен: 2024.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "Windows 7 SP1 / 8.1 / 10 / 11"
+  },
+  {
+    "name": "Medved Trader",
+    "slug": "medved-trader",
+    "website": "https://www.medvedtrader.com",
+    "category": "trading",
+    "descriptionShort": "Настраиваемая Windows-платформа для активных трейдеров от 2GK, Inc.: быстрые графики, DOM-лестница и Level II, гибкие алерты, сканирование и подключение множества брокеров и криптобирж. Есть ограниченная бесплатная версия и Premium-подписка. Основной рынок — США.",
+    "descriptionLong": "Medved Trader (разработчик 2GK, Inc., США; продукт с 2013 года) — десктопная платформа для Windows: графики с техиндикаторами и распознаванием свечных паттернов, Paintbars, сканирование в реальном времени, торговля через график, DOM-лестницу и Level II, полноценные алерты (по одному или нескольким символам, портфелю, новостям, трендовым линиям), встроенные новости, опционы-цепочки и анализатор опционных рисков.\nПодключается к множеству брокеров и источников данных, включая криптобиржи; релизы регулярно публикуются на официальном сайте с заметками о версиях. Модель монетизации: ограниченная бесплатная версия и Premium без ограничений ($24.99/мес или $239.99/год), с возвратом средств в течение 48 часов. Продукт рассчитан на трейдеров рынка США, интерфейс на английском.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (ограниченная версия, первый месяц Premium бесплатно); Premium $24.99/мес или $239.99/год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "2GK, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2013,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась, цены не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "unknown",
+    "certifications": null,
+    "supportChannels": [
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "AgenaTrader",
+    "slug": "agenatrader",
+    "website": "https://agenatrader.com",
+    "category": "trading",
+    "descriptionShort": "Мультирыночная Windows-платформа для системных трейдеров из Вены: графики, динамический сканер, матрица корреляций, автоматический торговый журнал и торговля более чем миллионом инструментов через Interactive Brokers. Есть бесплатная симуляционная лицензия; живая мультиброкерская лицензия платная или бессрочная.",
+    "descriptionLong": "AgenaTrader GmbH (Вена, Австрия; основатель Gilbert Kreuzthaler) развивает платформу для автоматизированной и полуавтоматической торговли акциями, фьючерсами, форексом и CFD: Correlation Matrix для поиска коррелированных бумаг, Chart Gallery для сотен графиков, Dynamic Scanner со всеми сигналами в одном окне, Trading Journal Pro (автоматический дневник сделок), Notifier для мобильных уведомлений и адд-оны (Volume, COT-Report, Seasonality, Dow Theory). Торговля идёт более чем 1 млн инструментов на 150 рынках в 27 валютах через партнёрство с Interactive Brokers (AgenaBroker); компания работает как связанный посредник под надзором BaFin.\nМодель лицензирования: бесплатная Andromeda SimulationBroker для симуляции, платная Multibroker для живой торговли (€99/мес или €1,790 бессрочно), а также бесплатная SingleBroker-лицензия через брокеров-партнёров (например, CapTrader); данные в реальном времени оплачиваются отдельно. Последняя подтверждённая версия — 3.2.1.3 (август 2024); активность разработки после этого подтверждить не удалось.",
+    "pricingModel": "freemium",
+    "priceDetails": "Andromeda SimulationBroker — бесплатно; Andromeda Multibroker (live) — €99/мес или €1,790 бессрочно; SingleBroker live — бесплатно через брокеров-партнёров (напр., CapTrader); рыночные данные — отдельно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "AgenaTrader GmbH",
+    "developerCountry": "Австрия",
+    "yearCreated": null,
+    "yearLatestRelease": 2024,
+    "latestVersion": "3.2.1.3",
+    "status": "unknown",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Interactive Brokers",
+      "CapTrader"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Европа"
+    ],
+    "verificationNotes": "Контроль: структурная проверка по схеме — ошибок нет; веб-проверка не проводилась. Честно проставленные unknown/null (status, yearCreated) оставлены без изменений.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "unknown",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "GoCharting",
+    "slug": "gocharting",
+    "website": "https://gocharting.com",
+    "category": "trading",
+    "descriptionShort": "Браузерная платформа ордерфлоу-анализа: футпринт-графики, Market Profile, Volume Delta, DOM и опционный деск с конструктором стратегий. Работает с фьючерсами CME, индийскими NSE/MCX, криптобиржами; заявляет 3+ млн трейдеров. Есть бесплатный тариф и мобильные приложения.",
+    "descriptionLong": "GoCharting (GoCharting INC; основана Сушантой Дебом в 2020 году, запуск в 2021-м) — «веб-нативная» платформа для внутридневного анализа потока ордеров: футпринты, дисбалансы, Market Profile (TPO), кумулятивный Volume Delta, Power Trades, DOM, Time & Sales, спред-графики, плюс опционный терминал (цепочка, конструктор стратегий, греки, IV, GEX) и скальперское исполнение ScalPro с bracket-ордерами. Кастомные индикаторы пишутся на скриптовом языке Lipi; есть сообщество, вебхуки, дельта-сканер и еженедельные конкурсы GoChamp.\nБесплатный план включает базовые графики, футпринты и реальные данные NSE/MCX; Premium добавляет рынки США (NASDAQ, NYSE, CME — платформа лицензированный дистрибьютор данных CME), расширенные лимиты и торговлю. Подключено 15+ брокеров (Rithmic, CQG, Tradovate, AMP Futures, Oanda, TastyTrade, Zerodha, Fyers, Dhan, Bybit, Deribit и др.), криптобиржи Binance/Coinbase/Bybit. Работает в браузере, есть приложения iOS и Android (1M+ загрузок); цены платных планов на страницах не раскрывались при сборе.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free Forever — базовые графики, футпринты, реалтайм NSE/MCX; Premium — рынки США/CME, расширенный ордерфлоу и торговля; конкретные цены и валюта платных тарифов не раскрыты (заявлено лишь, что годовая оплата дешевле примерно на 20%)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "GoCharting INC",
+    "developerCountry": "Индия",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "reportsAndCharts",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Rithmic",
+      "CQG",
+      "Tradovate",
+      "AMP Futures",
+      "Oanda",
+      "TastyTrade",
+      "Zerodha",
+      "Fyers",
+      "Dhan",
+      "Bybit",
+      "Deribit",
+      "Binance",
+      "Coinbase"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Индия",
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контроль: только структурная проверка по схеме; веб-проверка не проводилась. Исправлено: priceDetails переформулирован — конкретных цен и валюты в исходных данных не было, теперь это указано явно (в схеме цен без валюты быть не должно). Сомнительно: api=yes ничем в записи не подкреплён (упомянуты только вебхуки); userScale 1M-10M опирается на собственные заявления платформы (3+ млн трейдеров, 1M+ загрузок).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "community",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://gocharting.com/pricing",
+    "minRequirements": null
+  }
+]

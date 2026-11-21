@@ -1,0 +1,128 @@
+{
+ "bobby|cashew": [
+  {
+   "q": "Which costs less to unlock?",
+   "a": "Bobby Pro is a one-time purchase of about $2.99–$7.99 depending on platform and region. Cashew Pro runs $1.49/month or $11.99/year — but its $19.99 lifetime beats Bobby's price only if you stay multiple years."
+  },
+  {
+   "q": "Which app does more than subscriptions?",
+   "a": "Cashew: budgets, goals, debt payoff and full expense tracking live in the same open-source app. Bobby is a minimalist iPhone subscription tracker — recurring charges, reminders and little else."
+  },
+  {
+   "q": "Which platforms do they cover?",
+   "a": "Bobby is iOS-only. Cashew runs on Android, iOS and the web."
+  }
+ ],
+ "bobby|payclear": [
+  {
+   "q": "Which free tier tracks more subscriptions?",
+   "a": "PayClear: 5 services free, then a $7.99 one-time lifetime unlock. Bobby's free version limits the number of subscriptions, with Pro at roughly $2.99–$7.99 one-time depending on platform and region."
+  },
+  {
+   "q": "Which one is Android-compatible?",
+   "a": "PayClear — Android, iOS and iPadOS. Bobby is an iPhone-only tracker."
+  },
+  {
+   "q": "Do reminders work offline in both?",
+   "a": "PayClear's reminders work offline with data stored locally, no sign-up and no bank connections. Bobby stores data locally or in iCloud with no bank connections either — both are manual trackers."
+  }
+ ],
+ "bobby|vento": [
+  {
+   "q": "Bobby or Vento for subscription tracking only?",
+   "a": "Bobby — it is a dedicated minimalist subscription tracker with reminders. Vento is a full expense and budget tracker (envelope budgets, goals, SQLite storage) where subscription tracking is one feature among many."
+  },
+  {
+   "q": "Which premium is cheaper?",
+   "a": "Bobby Pro: one-time, about $2.99–$7.99 by platform and region. Vento: Premium $3.99/month or $29.99/year, with a $79.99 lifetime unlock."
+  },
+  {
+   "q": "Which runs on Android?",
+   "a": "Vento — iOS, iPadOS and Android. Bobby is iOS only."
+  }
+ ],
+ "bobby|cashjot": [
+  {
+   "q": "Which is iPhone-only?",
+   "a": "Both — Bobby and CashJot are iOS apps. Neither has an Android or web version."
+  },
+  {
+   "q": "What does each unlock cost?",
+   "a": "CashJot Plus: $2.99/month, $14.99/year or $29.99 lifetime. Bobby Pro: a one-time purchase of roughly $2.99–$7.99 depending on platform and region."
+  },
+  {
+   "q": "Which captures spending automatically?",
+   "a": "CashJot — via a Shortcuts automation it captures Apple Pay taps, and widgets show today's spending. Bobby tracks only what you enter as recurring subscriptions."
+  }
+ ],
+ "cashew|payclear": [
+  {
+   "q": "Which is open source?",
+   "a": "Cashew — an open-source Flutter app. PayClear is closed source, though its data stays on-device with no bank connections and no sign-up."
+  },
+  {
+   "q": "Which free tier is capped?",
+   "a": "PayClear: up to 5 services, with possible advertising, then $7.99 lifetime. Cashew's core works without a service cap; Pro ($1.49/month, $11.99/year, $19.99 lifetime) adds extras."
+  },
+  {
+   "q": "Which handles budgets and debts too?",
+   "a": "Cashew — budget cycles, goals, debt payoff and reports sit beside subscription tracking. PayClear concentrates on subscriptions, trials and recurring bills with spending limits."
+  }
+ ],
+ "cashew|cashjot": [
+  {
+   "q": "Which premium subscription is cheaper monthly?",
+   "a": "Cashew Pro at $1.49/month versus CashJot Plus at $2.99/month — Cashew also offers $11.99/year and a $19.99 lifetime, against CashJot's $14.99/year and $29.99 lifetime."
+  },
+  {
+   "q": "Which one works on Android or the web?",
+   "a": "Cashew — Android, iOS and web builds. CashJot is an iPhone-only expense tracker."
+  },
+  {
+   "q": "Which is open source?",
+   "a": "Cashew. CashJot is closed source, though everything works offline with privacy as a stated design goal."
+  }
+ ],
+ "payclear|vento": [
+  {
+   "q": "Which free tier lasts longer?",
+   "a": "Vento's Core is $0 without a service cap; PayClear's free tier stops at 5 services (with possible advertising). Vento Premium is $3.99/month or $29.99/year, lifetime $79.99; PayClear's lifetime unlock is $7.99 once."
+  },
+  {
+   "q": "Which is a dedicated subscription tracker?",
+   "a": "PayClear — subscriptions, trials and recurring bills with offline reminders are its whole job. Vento is an offline-first expense and budget tracker with envelope budgets and goals where subscriptions are one module."
+  },
+  {
+   "q": "Do both keep data on the device?",
+   "a": "Yes — PayClear stores data locally with no bank connections or sign-up; Vento keeps everything in on-device SQLite with no bank links, ads or trackers."
+  }
+ ],
+ "cashjot|payclear": [
+  {
+   "q": "Which platforms does each support?",
+   "a": "CashJot is iOS-only. PayClear runs on Android, iOS and iPadOS."
+  },
+  {
+   "q": "What do the lifetime unlocks cost?",
+   "a": "PayClear: $7.99 one-time. CashJot Plus: $29.99 one-time, or $2.99/month and $14.99/year subscriptions instead."
+  },
+  {
+   "q": "Which focuses purely on subscriptions?",
+   "a": "PayClear — trials, recurring bills and spending limits around subscriptions. CashJot is a fast private expense tracker (two-second entries, Apple Pay capture via Shortcuts) that also tracks recurring charges."
+  }
+ ],
+ "cashjot|vento": [
+  {
+   "q": "Which is iPhone-only?",
+   "a": "CashJot. Vento runs on iOS, iPadOS and Android."
+  },
+  {
+   "q": "Which premium is cheaper?",
+   "a": "CashJot Plus: $2.99/month, $14.99/year or $29.99 lifetime. Vento Premium: $3.99/month or $29.99/year, with lifetime at $79.99."
+  },
+  {
+   "q": "Which budgets with envelopes?",
+   "a": "Vento — envelope budgeting, savings goals and heatmap/trend analytics on local SQLite storage. CashJot covers budgets more lightly, focusing on two-second entry and widgets."
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+[
+  {
+    "name": "StockSharp",
+    "slug": "stocksharp",
+    "website": "https://stocksharp.com",
+    "category": "trading",
+    "descriptionShort": "StockSharp (S#) — открытая платформа алгоритмической и количественной торговли на .NET (C#, с поддержкой Python) для создания торговых роботов на акциях, фьючерсах, опционах, форексе и криптобиржах. Включает визуальный конструктор стратегий Designer, торговый терминал Terminal, менеджер данных Hydra и бесплатную API-библиотеку. Подходит разработчикам и квант-трейдерам, работающим с сотнями биржевых и брокерских коннекторов.",
+    "descriptionLong": "Платформа развивается с 2010 года и предоставляет набор приложений: Designer — визуальное проектирование стратегий без кода, Terminal — профессиональный терминал для ручной и алгоритмической торговли, Hydra — загрузка и хранение рыночных данных, а также свободную C#/Python API-библиотеку для разработки собственных роботов. Заявляется поддержка 380+ коннекторов к биржам и брокерам по всему миру и бэктестинг без ограничений. Ядро открыто на GitHub (более 11 тыс. звёзд, публичный репозиторий с 2014 года), при этом часть премиальных функций и коннекторов распространяется платно — модель open-core.\nПродукт ориентирован на программистов и продвинутых трейдеров: без навыков C#/Python и понимания рынков освоить его трудно. Основные десктопные приложения рассчитаны на Windows; исходники открыты, но лицензия репозитория — собственная (нестандартная), что сообщество периодически обсуждает. Цены: API бесплатна, при регистрации начисляется 20 $ на баланс AI/облака, один коннектор на выбор включён бесплатно в Designer, Terminal, Hydra и Runner; платные пакеты Premium ($995 первый год, продление $498, lifetime $2 985) и Ultimate ($1 995 первый год, продление $998) добавляют коннекторы, Trading Shell и HFT/DMA.",
+    "pricingModel": "open-core",
+    "priceDetails": "API — бесплатно; при регистрации 20 $ на баланс AI/облака; 1 коннектор на выбор (из 389) бесплатно в Designer/Terminal/Hydra/Runner; Premium $995 первый год / $498 продление / $2 985 lifetime (4 коннектора, Trading Shell); Ultimate $1 995 первый год / $998 продление (безлимит коннекторов, HFT/DMA)",
+    "openSource": true,
+    "license": "StockSharp Custom License (проприетарная, не OSI)",
+    "sourceUrl": "https://github.com/StockSharp/StockSharp",
+    "developer": "StockSharp Platform LLC",
+    "developerCountry": "Россия",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "трейдеры",
+      "разработчики"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "multiCurrency",
+      "reportsAndCharts",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: проверены сайт stocksharp.com (продукты Designer/Terminal/Hydra/Shell, «since 2010», страница тарифов /en/pricing/), GitHub API (репозиторий создан 2014-12-08, 11 042 звезды, последний push 2026-10-25, лицензия NOASSERTION) и текст LICENSE («StockSharp Custom License Notice», копирайт StockSharp Platform LLC). Исправлено: developer уточнён до StockSharp Platform LLC, заполнена license, priceDetails и pricingUrl обновлены по официальной странице тарифов. Сомнение: код публичный, но без OSI-лицензии (source-available); openSource=true оставлено по критерию схемы «код публично доступен».",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://stocksharp.com/en/pricing/",
+    "minRequirements": "Windows (десктоп-приложения Designer, Terminal, Hydra)"
+  },
+  {
+    "name": "StockTwits",
+    "slug": "stocktwits",
+    "website": "https://stocktwits.com",
+    "category": "trading",
+    "descriptionShort": "StockTwits — социальная сеть для инвесторов и трейдеров, где пользователи обсуждают тикеры через систему cashtag ($TICKER), публикуют идеи и настроение рынка. Показывает графики, тренды, поток сообщений и позволяет торговать акциями, опционами и криптовалютой. Отличается форматом коротких сообщений о рынке, похожим на Twitter для трейдеров.",
+    "descriptionLong": "Платформа основана в 2008 году Говардом Линдзоном и Сореном Макбетом и первой популяризировала cashtag-разметку тикеров. Бесплатный уровень включает страницы тикеров, tagging настроения (bullish/bearish), трендовые акции, графики с ценами, в том числе ночными и предторговыми, и сообщества; компания заявляет более 5 млн активных пользователей в месяц. С 2023 года StockTwits также предлагает опционную торговлю и премиальный видеоконтент.\nМонетизация — через подписку StockTwits Plus (без рекламы, расширенные фильтры, темы и т.п.) и платные «subscription rooms» — платные сообщества, которые ведут отдельные авторы. В бесплатной версии показывается реклама. Приложения для iOS и Android, полный функционал — веб-платформа; ориентирована на розничных трейдеров, а не на профессиональную аналитику.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатно; StockTwits Plus ~9 $/мес (точная цена — в приложении); платные комнаты авторов — цены задаёт автор",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "StockTwits, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2008,
+    "yearLatestRelease": 2026,
+    "latestVersion": "7.42.4",
+    "status": "active",
+    "audience": [
+      "трейдеры",
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "reportsAndCharts",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: схемная проверка пройдена, исправлена опечатка в descriptionShort («настраение» → «настроение»). Фактчек ключевых фактов (цена Plus ~$9/мес, рейтинг 4.8, 167 041 оценка, 5 млн MAU) по вебу не проводился — запись не вошла в выборку веб-верификации.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": 167041,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://stocktwits.com",
+    "minRequirements": null
+  },
+  {
+    "name": "Passiv",
+    "slug": "passiv",
+    "website": "https://passiv.com",
+    "category": "investments",
+    "descriptionShort": "Passiv — веб-инструмент управления пассивным (долгосрочным) портфелем, подключающийся напрямую к брокерским счетам. Показывает распределение активов, отклонения от целевых весов и позволяет ребалансировать портфель в один клик. Позиционируется как «DIY-альтернатива робо-эдвайзерам» для самостоятельных инвесторов.",
+    "descriptionLong": "Сервис соединяется с брокером (среди поддерживаемых — Questrade, Interactive Brokers), консолидирует несколько счетов, отслеживает целевые модели портфеля и отклонения, автоматически инвестирует свободные деньги и поддерживает перетаскивание позиций для ребалансировки. Бесплатный тариф даёт дашборд и расчёты для ручной ребалансировки; платный Elite добавляет ребалансировку в один клик, мультиаккаунтность, управление кэшем и умные оповещения.\nPassiv особенно популярен в канадском сообществе ETF-инвесторов и у пользователей Questrade; компания базируется в Виннипеге (Канада), в 2022 году привлекла сид-раунд 2,2 млн $. Ограничение: полный набор функций зависит от поддерживаемых брокеров и правил API конкретного брокера; для трейдинга и активных стратегий сервис не предназначен.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Elite $99/год; для клиентов Questrade — бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Passiv Technologies Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Questrade",
+      "Interactive Brokers"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Канада",
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: сайт passiv.com жив, страница /pricing/ существует (планы Free и Elite); цена Elite $99/год подтверждена поиском по passiv.com/pricing (для клиентов Questrade — бесплатно); юрлицо Passiv Technologies Inc. (Виннипег, Канада) — по независимым упоминаниям в соглашениях партнёров (продукт SnapTrade). Исправлено: developer и priceDetails. Не удалось подтвердить: точное распределение функций Free/Elite (страница тарифов рендерится JS), год выпуска 2017, полный список брокеров (на главной названия картинками).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://passiv.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "ZuluTrade",
+    "slug": "zulutrade",
+    "website": "https://www.zulutrade.com",
+    "category": "trading",
+    "descriptionShort": "ZuluTrade — одна из старейших платформ социального трейдинга (запущена в 2007 году), где пользователи копируют сделки трейдеров-лидеров на форексе, CFD и криптовалютах. Трейдеры публикуют статистику и рейтинги, инвесторы подключают счёт через совместимых брокеров или MetaTrader 4/5. Работает по модели «zero commission» при использовании интегрированных брокеров.",
+    "descriptionLong": "Платформа была основана в 2007 году в Афинах Леоном Йохаи как независимая сеть аудита «лидеров»; в декабре 2021 года её приобрела группа Finvasia. Пользователь выбирает трейдеров по статистике доходности и просадок и копирует их сделки в свой счёт у подключённого брокера; поддерживается ручная торговля и MT4/MT5-интеграции, среди партнёров упоминаются, например, Vantage.\nМодель оплаты: при торговле через интегрированные или co-branded брокеров подписка нулевая; у остальных брокеров действует платная подписка, размер которой зависит от брокера. Сервис доступен через веб и мобильные приложения; розничным трейдерам из США недоступен. Копирование — рискованная стратегия: доходность лидеров не гарантируется.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатно при подключении интегрированных/co-branded брокеров; платная подписка у прочих брокеров (зависит от брокера)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Zulutrade Technologies Limited (группа Finvasia)",
+    "developerCountry": "Греция",
+    "yearCreated": 2007,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "трейдеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "MetaTrader 4",
+      "MetaTrader 5",
+      "Vantage"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: Android-приложение подтверждено (Google Play, пакет zulu.trade.app; на zulutrade.com/copy-trading упомянуты приложения iOS и Android) — platforms дополнены android. Исправлены опечатки в описаниях. Остальные факты (рейтинг 4.0 и 12 оценок в App Store, модель подписки у сторонних брокеров) по вебу не перепроверялись.",
+    "appStoreRating": 4,
+    "googlePlayRating": null,
+    "ratingsCount": 12,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.zulutrade.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Collective2",
+    "slug": "collective2",
+    "website": "https://collective2.com",
+    "category": "trading",
+    "descriptionShort": "Collective2 — маркетплейс торговых стратегий, работающий с 2001 года: управляющие публикуют стратегии, а подписчики автоматически исполняют их сделки в собственных брокерских счетах (AutoTrade). Покрывает акции, опционы, фьючерсы и форекс через подключённых брокеров. Де-факто один из пионеров «социального трейдинга» и распределённых стратегий.",
+    "descriptionLong": "Трейдер публикует стратегию с прозрачной статистикой, где отражаются реальные результаты автотрейдеров; инвестор подписывается на стратегии за цену, установленную управляющим (обычно порядка десятков–сотен долларов в месяц), и сделки автоматически повторяются в его счёте у подключённого брокера. Компания зарегистрирована как член NFA и CFTC в США; по данным на ~2017 год — более 90 тыс. зарегистрированных пользователей и 15 тыс. опубликованных стратегий.\nДля управляющих действуют тарифы: Starter $19/стратегия/мес, Basic $39/стратегия/мес и старшие пакеты (скидка при годовой оплате); для инвесторов дополнительно взимается плата за AutoTrade ($49/мес по данным поддержки платформы). Основной интерфейс — веб; мобильное приложение iOS давно не обновлялось (последняя версия 2020 года). Подходит трейдерам, желающим монетизировать стратегию, и инвесторам, готовым платить за чужие сигналы; понимание рисков копирования обязательно.",
+    "pricingModel": "subscription",
+    "priceDetails": "Для управляющих: Starter $19/стратегия/мес; Basic $39/стратегия/мес; старшие пакеты ~$99/мес (3 стратегии); подписки на стратегии задаёт управляющий (~$25–300/мес); AutoTrade $49/мес; есть 14-дневный бесплатный триал",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Collective2 LLC",
+    "developerCountry": "США",
+    "yearCreated": 2001,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "трейдеры",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: сайт жив (collective2.com → trade.collective2.com, © 2026, статистика «as of Sep 2026») — status=active подтверждён; yearLatestRelease 2020 относился к давно не обновлявшемуся iOS-приложению, у веб-платформы версии не публикуются → обнулено. Страница trade.collective2.com/pricing.html существует, но конкретные цены ($19/$39, AutoTrade $49) в статическом HTML не показываются — из записи не подтверждены по вебу; подтверждён 14-дневный триал.",
+    "appStoreRating": 1.92,
+    "googlePlayRating": null,
+    "ratingsCount": 12,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "NFA member",
+      "CFTC-registered"
+    ],
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://trade.collective2.com/pricing.html",
+    "minRequirements": null
+  },
+  {
+    "name": "Darwinex",
+    "slug": "darwinex",
+    "website": "https://www.darwinex.com",
+    "category": "trading",
+    "descriptionShort": "Darwinex — регулируемый брокер и управляющий активами, превращающий торговые стратегии трейдеров в инвестиционные индексы DARWIN, которые другие инвесторы могут копировать. Трейдеры получают долю от прибыли инвесторов (15%), брокер взимает 20% комиссии за результат. Регуляторы — FCA (Великобритания) и CNMV (Испания).",
+    "descriptionLong": "Компания основана в 2012 году с офисами в Лондоне и Барселоне; флагманский продукт DARWIN запущен в 2014 году — это синтетический индекс, который в реальном времени повторяет торговлю трейдера с управлением риском на стороне Darwinex. Трейдеры привлекают капитал инвесторов и получают 15% от 20% performance fee; для индексного продукта INDX инвестор платит 20% комиссии за результат ежеквартально плюс 1,2% management fee, стандартные спреды — по тарифному расписанию брокера.\nТорговля ведётся через платформы MetaTrader (MT4/MT5) и веб-кабинет; минимальный депозит ~€500. Регуляция FCA и CNMV — сильная сторона; ограничения: фокус на форекс/CFD, недоступность для розничных клиентов ряда юрисдикций (включая США), и риски, свойственные копированию чужих стратегий. Также предлагаются Darwinex Zero и институциональные продукты.",
+    "pricingModel": "freemium",
+    "priceDetails": "Открытие счёта бесплатно; мин. депозит €500; performance fee 20% по DARWIN (15% трейдеру, 5% Darwinex); INDX: 20% performance fee ежеквартально + 1,2% management fee; спреды по тарифам брокера",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tradeslide Trading Tech Ltd (Darwinex)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2012,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "трейдеры",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "MetaTrader 4",
+      "MetaTrader 5"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "español"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: активность подтверждена косвенно через поиск — Darwinex Zero обновил подписку (ноябрь 2025), публикуется дорожная карта на 2026, активное сообщество; status=active оставлен. Сам сайт darwinex.com не открылся (циклический редирект http↔https в инструментах контролёра) — регуляцию FCA/CNMV, сущность Tradeslide и рейтинг 5.0 (2 оценки) по вебу перепроверить не удалось. yearLatestRelease 2020 не подтверждён (веб-платформа без публикуемых версий) → null.",
+    "appStoreRating": 5,
+    "googlePlayRating": null,
+    "ratingsCount": 2,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "FCA (UK)",
+      "CNMV (Spain)"
+    ],
+    "supportChannels": [
+      "help-center",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Myfxbook",
+    "slug": "myfxbook",
+    "website": "https://www.myfxbook.com",
+    "category": "trading",
+    "descriptionShort": "Myfxbook — сервис верификации и аналитики форекс-трейдинговых счетов: подключив счёт, трейдер получает независимую статистику доходности, просадок, Sharpe ratio и profit factor. На верифицированных трек-рекордах работает AutoTrade — копирование сделок проверенных трейдеров. Также включает экономический календарь, новости и сообщество форекс-трейдеров.",
+    "descriptionLong": "Сервис вышел онлайн в 2009 году, создан двумя братьями (среди сооснователей Pavel Rekun) без внешних инвестиций; юридически компания Myfxbook Ltd. зарегистрирована в Ашкелоне (Израиль). Пользователь подключает торговый счёт (через брокеров или считыватель MetaTrader EA), и платформа строит подробную аналитику: прибыльность, пипсы, средние победы/проигрыши, риск-метрики. Аккаунты, выставленные публично, проходят верификацию, поэтому трек-рекорды труднее подделать.\nAutoTrade бесплатен у подключённых брокеров, которые компенсируют сервис небольшой наценкой в спреде; подписки на отдельных системных провайдеров задаёт сам провайдер. Есть мобильные приложения iOS/Android (календарь, рынок, новости). Ограничения: фокус почти целиком на форекс/CFD, аналитика зависит от корректного подключения счёта. Мультиязычная аудитория, интерфейс — на английском.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатно; AutoTrade бесплатно у подключённых брокеров (компенсация наценкой в спреде); подписки на отдельных провайдеров — цены задаёт провайдер",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Myfxbook Ltd.",
+    "developerCountry": "Израиль",
+    "yearCreated": 2009,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.2.11",
+    "status": "active",
+    "audience": [
+      "трейдеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "MetaTrader 4",
+      "MetaTrader 5"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: схемная проверка пройдена (поля, типы, allowedValues в норме). Веб-фактчек не проводился — запись не вошла в выборку перепроверки; рейтинг 4.41, версия 3.2.11 и сведения об основателях не перепроверены.",
+    "appStoreRating": 4.41,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Unusual Whales",
+    "slug": "unusual-whales",
+    "website": "https://unusualwhales.com",
+    "category": "trading",
+    "descriptionShort": "Unusual Whales — платформа рыночных данных для трейдеров: поток опционов, сделки тёмных пулов, отслеживание торгов членов Конгресса по раскрытиям STOCK Act. Известна ежегодными отчётами о сделках конгрессменов; на её данных построены ETF NANC и KRUZ (2023). Инструмент для активных трейдеров и исследователей рынка.",
+    "descriptionLong": "Проект основан в июне 2020 года как «пет-проект» по отслеживанию сделок Конгресса и вырос в платформу данных по опционам, акциям и аномальной активности. Подписчики получают поток необычных сделок в реальном времени, тёмные пулы, алерты о торгах Конгресса, скринеры и API; также выпускаются датасеты (Data Shop) с ежемесячными кредитами. Компания — Unusual Whales Inc., США; приложение для iOS обновляется регулярно (версия от октября 2026).\nТарифная структура не раз менялась (раньше Silver/Gold, сейчас Retail Basic, Retail Pro, Professional): по данным обзоров 2026 года — примерно $42–48/мес (Basic), $63–75/мес (Pro) и ~$170/мес (Professional), годовая оплата дешевле; анонсируются скидки на Dashboard/API/Bundle. Ограничения: платформа данных, а не брокер — сделки исполняются у сторонних брокеров; часть фич доступна только на старших тарифах.",
+    "pricingModel": "subscription",
+    "priceDetails": "Retail Basic ~$42–48/мес; Retail Pro ~$63–75/мес; Professional ~$170/мес; годовая оплата дешевле (напр. $432/$648/$1728 в год по обзору 2026)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Unusual Whales Inc",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "трейдеры",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: схемная проверка пройдена. Веб-фактчек не проводился — запись не вошла в выборку перепроверки; цены ($42–48/$63–75/~$170) взяты из обзоров 2026 и не сверены с unusualwhales.com/pricing.",
+    "appStoreRating": 4.58,
+    "googlePlayRating": null,
+    "ratingsCount": 785,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "community",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://unusualwhales.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Option Alpha",
+    "slug": "option-alpha",
+    "website": "https://optionalpha.com",
+    "category": "trading",
+    "descriptionShort": "Option Alpha — no-code платформа для построения, бэктестинга и автоматизации опционных стратегий: пользователь визуально собирает «ботов» и пошаговые автоматизации, которые сами исполняют сделки у подключённых брокеров. Начиналась в 2007 году как образовательный сайт по опционам. Подходит опционным трейдерам, желающим систематизировать и автоматизировать торговлю.",
+    "descriptionLong": "Компания основана в 2007 году Кирком дю Плесси как сервис обучения опционной торговле и выросла в платформу автоматизации: конструктор ботов, планировщик автоматизаций, бэктестинг исторических данных, SmartPricing для поиска лучшей цены ордера. Сделки исполняются напрямую через интегрированных брокеров — TradeStation, Tradier, tastytrade; при подключении квалифицированного счёта TradeStation или Tradier доступ к платформе предоставляется бесплатно.\nТариф Pro стоит $99/мес при годовой оплате или $149/мес помесячно и включает до 50 ботов, бэктестинг и полную автоматизацию; есть 30-дневный пробный период. Основной интерфейс — веб. Ограничения: только опционы/акции США, нет самостоятельного брокерского счёта; в ToS отмечены широкие права платформы на созданные пользователями автоматизации.",
+    "pricingModel": "subscription",
+    "priceDetails": "30 дней бесплатно; Pro $99/мес (годовая оплата) или $149/мес помесячно; бесплатно при подключении квалифицированного счёта TradeStation или Tradier",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Option Alpha",
+    "developerCountry": "США",
+    "yearCreated": 2007,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "трейдеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "TradeStation",
+      "Tradier",
+      "tastytrade"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: схемная проверка пройдена. Веб-фактчек не проводился — запись не вошла в выборку перепроверки; тарифы $99/$149 и интеграции (TradeStation, Tradier, tastytrade) не сверены с сайтом.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://optionalpha.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Jesse",
+    "slug": "jesse",
+    "website": "https://jesse.trade",
+    "category": "crypto",
+    "descriptionShort": "Jesse — открытый Python-фреймворк для криптотрейдинга: исследование, описание, бэктестинг и запуск живых стратегий. Отличается точным бэктестингом без look-ahead bias и простым синтаксисом описания стратегий. Адресован Python-разработчикам и квантам, торгующим криптовалютами.",
+    "descriptionLong": "Фреймворк распространяется с открытым кодом по MIT и развивается на GitHub (репозиторий создан в ноябре 2018, около 8,7 тыс. звёзд). Поддерживает бэктестинг на таймфреймах от 1 минуты до 1D, оптимизацию параметров и live/paper-трейдинг с инструментами мониторинга; ядро бесплатно, а плагин live-trade для реальной торговли продаётся как платная вечная лицензия.\nРаботает локально на Python (Windows/macOS/Linux) и интегрируется с крупными криптобиржами. Ограничения: это не готовый бот с графическим интерфейсом, а программный фреймворк — нужны навыки Python; фокус на крипторынке (заявляется также поддержка стоков).",
+    "pricingModel": "open-core",
+    "priceDetails": "Ядро бесплатно (MIT); плагин live-trade — платная бессрочная лицензия (цена на сайте jesse.trade)",
+    "openSource": true,
+    "license": "MIT",
+    "sourceUrl": "https://github.com/jesse-ai/jesse",
+    "developer": null,
+    "developerCountry": null,
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.5.4",
+    "status": "active",
+    "audience": [
+      "разработчики",
+      "трейдеры"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: схемная проверка пройдена; MIT + sourceUrl консистентны с openSource=true. Веб-фактчек не проводился — запись не вошла в выборку перепроверки; developer/developerCountry остались null (юрлицо не устанавливалось), версия 3.5.4 и «~8,7 тыс. звёзд» не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "community",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "Python (локальная установка)"
+  },
+  {
+    "name": "Investopedia Simulator",
+    "slug": "investopedia-simulator",
+    "website": "https://www.investopedia.com/simulator",
+    "category": "investments",
+    "descriptionShort": "Investopedia Simulator — бесплатный биржевой тренажёр от Investopedia: игроки получают виртуальные $100 000 и торгуют акциями, ETF и криптовалютами по реальным рыночным данным без риска. Можно тренироваться соло или соревноваться с другими участниками и создавать игры для классов. Заявляется более 3 млн пользователей.",
+    "descriptionLong": "Симулятор работает как веб-игра на сайте Investopedia (крупнейший образовательный портал о финансах, принадлежащий Dotdash Meredith, США): виртуальный портфель $100 000, торговля по реальным ценам, отслеживание позиций и сравнение результатов с другими игроками. Часто используется для обучения: преподаватели создают игры для групп, а Investopedia связывает симулятор со своими учебными материалами.\nПолностью бесплатен, без депозита; основное ограничение — это учебный инструмент, а не брокер: реальные деньги и полный набор типов ордеров/инструментов недоступны, есть задержки исполнения относительно реального рынка. Точной даты запуска симулятора открытые источники не называют (оценочно 2008–2009).",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Investopedia (Dotdash Meredith)",
+    "developerCountry": "США",
+    "yearCreated": 2008,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "студенты",
+      "физлица",
+      "начинающие инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-03: multiUser «shared» исправлен на «no» — общего доступа к одним и тем же данным нет (портфель у каждого свой; игры-соревнования не открывают доступ к чужим данным). По вебу не перепроверялись: заявка «более 3 млн пользователей» и год выпуска 2008 (в самой записи указано оценочно 2008–2009).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

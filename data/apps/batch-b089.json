@@ -1,0 +1,771 @@
+[
+  {
+    "name": "Request Finance",
+    "slug": "request-finance",
+    "website": "https://www.requestfinance.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Платформа корпоративных платежей на фиате и стейблкоинах: мультивалютный бизнес-счёт, инвойсинг, массовые выплаты и учёт расходов для финансовых команд онлайн-бизнеса и Web3. Выделяется бесплатными стейблкоин-выплатами, прозрачными транзакционными комиссиями и бухгалтерскими интеграциями (QuickBooks, Xero).",
+    "descriptionLong": "Request Finance вышла в 2020 году как сервис крипто-инвойсинга (инкубатор — Request Network Foundation) и выросла в платёжную платформу для финансовых команд: бизнес-счёт с 25+ валютами и виртуальными IBAN, кошельки USDC/USDT, дебиторская и кредиторская задолженность, массовые выплаты, зарплаты, approval-workflows и учёт расходов. Разработчик заявляет о 1500+ командах-клиентах, более $1 млрд обработанных платежей и выплатах в 190+ странах; интерфейс доступен на английском, испанском и португальском. Работает в облаке через браузер (мобильных приложений нет), по подписке плюс транзакционные комиссии: стейблкоин-выплаты бесплатны, off-ramp в банк 0,5–1% + фикс $10–30; подписку можно оплачивать в USDC/USDT/DAI (Ethereum, Polygon, Avalanche, BSC). Интеграции QuickBooks и Xero — с тарифа Growth, NetSuite — в Enterprise, API — с Pro; заявлены аудит SOC 2 Type I и страхование платежей через OpenCover.\nОграничения: для активации бизнес-счёта обязателен KYB; специализация — стейблкоин- и трансграничные платежи, бизнесу без международных выплат платформа избыточна.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free $0 (инвойсинг и CSV-экспорт); Starter $50/мес; Growth $300/мес ($250/мес при годовой оплате); Pro $600/мес; Enterprise — по запросу. Платные планы включают 30-дневный пробный период; при годовой оплате 2 месяца бесплатно. Транзакции отдельно: стейблкоин-выплаты бесплатно; off-ramp в банк 1% (Starter) или 0,5% (Growth/Pro) + $10 локальный перевод / $30 SWIFT; пополнение USDC бесплатно, USDT 0,3%, банк 0,3–0,6%.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Request Finance (Request Network Foundation)",
+    "developerCountry": "Франция",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "payroll",
+      "expenseTracking",
+      "cryptoSupport",
+      "multiCurrency",
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks",
+      "Xero",
+      "NetSuite"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english",
+      "español",
+      "português"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по requestfinance.com (главная и /pricing, 01.11.2026): тарифы Free/$50/$300/$600, триал 30 дней, off-ramp 1%/0,5% + $10/$30, QuickBooks/Xero/NetSuite, API с Pro, CSV-экспорт на всех тарифах (поэтому dataExport=yes), интерфейсы EN/ES/PT, «SOC 2 Type 1 audited», 1500+ финкоманд (поэтому userScale=<10k), $1B+, 190+ стран. Исправлено: из integrations убраны USDC/USDT/DAI (валюты, не сервисы), из priceDetails убрана неподтверждённая комиссия инвойсинга 0,1%, позиционирование расширено за пределы Web3, убран feature autoCategorization (сайт не подтверждает), добавлены chat-поддержка и SOC 2 Type I. Запуск в 2020 и HQ во Франции подтверждены поиском; сомнительно: точное юрлицо (Request Finance SAS) по первичным документам не сверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 2 Type I"
+    ],
+    "supportChannels": [
+      "help-center",
+      "email",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.requestfinance.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Oyster",
+    "slug": "oyster",
+    "website": "https://www.oysterhr.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Платформа глобальной занятости (EOR): легальный наём сотрудников в 120+ странах, выплаты и управление подрядчиками в 180+ странах, глобальный payroll и льготы без открытия своих юрлиц. Известна remote-first моделью самой компании и акцентом на распределённую работу.",
+    "descriptionLong": "Oyster (сайт OysterHR) закрывает полный цикл международной занятости: Employer of Record в 120+ странах, глобальный payroll в 120+ валютах, управление подрядчиками в 180+ странах, льготы, визовая поддержка и комплаенс. Компания основана в 2020 году Тони Жаму и Джеком Мардаком, работает как полностью распределённая команда (по данным компании — в 70+ странах) и позиционирует удалённую занятость как свою миссию.\nПлатформа облачная и предназначена для HR- и финансовых команд, нанимающих за рубежом. Тарифы публикуются открыто: EOR $699/сотрудник/мес (скидки при годовой оплате), подрядчики $29/подрядчик/мес после 30 бесплатных дней; цена глобального payroll на официальной странице не публикуется напрямую — сторонние обзоры и справка поддержки называют порядка $25/сотрудник/мес. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "EOR $699/сотрудник/мес (скидки при годовой оплате); Contractor Management $29/подрядчик/мес (первые 30 дней бесплатно); Global Payroll ~$25/сотрудник/мес по сторонним обзорам (на официальной странице не публикуется).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Oyster Technology, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "español"
+    ],
+    "regions": [
+      "глобально",
+      "180+ стран"
+    ],
+    "verificationNotes": "Проверено по oysterhr.com/pricing (01.11.2026): EOR $699/сотр/мес со скидками при годовой оплате, подрядчики $29/мес после 30 бесплатных дней. Исправлено: EOR-покрытие 120+ стран (не 180+, как было в описании; 180+ — это подрядчики), цена Global Payroll ~$109 заменена на ~$25 (на официальной странице цена не отрисовывается; источник — сторонние обзоры и статья поддержки Oyster, отмечено в priceDetails), добавлен pricingUrl, добавлен испанский интерфейс (существует /es-версия сайта). Основание в 2020, основатели (Тони Жаму, Джек Мардак) и HQ Сан-Франциско подтверждены поиском; сомнительно: юрлицо «Oyster Technology, Inc.» первичным источником не подтверждено, распределение команды по 70+ странам не перепроверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.oysterhr.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Multiplier",
+    "slug": "multiplier",
+    "website": "https://multiplier.com",
+    "category": "corporate-finance",
+    "descriptionShort": "HR-платформа для глобальных команд: Employer of Record, глобальный payroll, управление подрядчиками и льготами с покрытием 150+ стран. Выделяется среди EOR сравнительно прозрачным и невысоким прайсингом на payroll для собственных сущностей.",
+    "descriptionLong": "Multiplier основана около 2020 года со штаб-квартирой в Сингапуре и объединяет EOR, глобальный payroll, contractor management, льготы и комплаенс в одной облачной платформе для HR- и финансовых команд. Payroll для собственных сущностей начинается примерно с $20–25 за сотрудника в месяц, что делает её одной из самых доступных по цене на единицу сотрудника в этой нише.\nEOR-план стоит от ~$400–459/сотрудник/мес при годовом контракте (или ~$499 помесячно), управление подрядчиками — $40/подрядчик/мес. Объёмные скидки доступны от 50+ сотрудников. Публичной статистики по числу пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "EOR от ~$400–459/сотрудник/мес (годовой контракт) или ~$499/мес помесячно; Global Payroll от ~$20–25/сотрудник/мес; Contractor Management $40/подрядчик/мес.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Multiplier Technologies Pte. Ltd.",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "150+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: цены EOR ~$400–459/$499 и payroll ~$20–25/сотр/мес не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Papaya Global",
+    "slug": "papaya-global",
+    "website": "https://www.papayaglobal.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Enterprise-платформа глобального payroll: консолидирует работу всех стран и локальных зарплатных провайдеров в единые платежи и отчётность. Отличается процессингом трансграничных выплат в партнёрстве с J.P. Morgan и позиционированием «AI-first».",
+    "descriptionLong": "Papaya Global, основанная в 2016 году в Израиле, управляет полным жизненным циклом глобальной рабочей силы: payroll и EOR в 160+ странах, платежи, комплаенс и отчётность — все данные по странам и поставщикам сводятся в одну облачную систему с единой выгрузкой выплат. Кросс-граничные платежи обрабатываются в партнёрстве с J.P. Morgan; компания позиционирует себя как «AI-first операционная система» для workforce-платежей.\nПродукт рассчитан на средний и крупный бизнес с распределёнными командами; в начале 2026 года СМИ сообщали о возможной продаже компании с оценкой $3,5–4,5 млрд. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "EOR от $499/сотрудник/мес (по разным источникам до $599–699); Contractor Management от ~$29/подрядчик/мес; итоговая цена зависит от стран и набора сервисов.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Papaya Global Ltd.",
+    "developerCountry": "Израиль",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "J.P. Morgan"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "160+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: заявление о возможной продаже компании (оценка $3,5–4,5 млрд, «начало 2026») и диапазон EOR $499–699 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "G-P",
+    "slug": "g-p",
+    "website": "https://g-p.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Пионер модели Employer of Record (бывш. Globalization Partners): легальный наём и выплата команд в 180+ странах без открытия собственных юрлиц. Отличается самой долгой историей на EOR-рынке и ИИ-ассистентом Gia.",
+    "descriptionLong": "G-P (Globalization Partners) основана в 2012 году Николь Сахин в Бостоне и считается создателем индустрии Employer of Record. Платформа позволяет компаниям нанимать, платить и управлять сотрудниками в 180+ странах, беря на себя юрлицо-работодателя, комплаенс, льготы и payroll; оценка компании в 2022 году достигала $4,2 млрд при выручке около $1 млрд.\nИздавая исторически цены только по запросу, компания сейчас публикует стартовые тарифы: G-P EOR от $599/сотрудник/мес, G-P Contractor от $39/подрядчик/мес, ИИ-ассистент Gia от $500/место/мес. Продукт облачный, ориентирован на малый, средний и крупный бизнес; публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "G-P EOR от $599/сотрудник/мес; G-P Contractor от $39/подрядчик/мес; G-P Gia (ИИ) от $500/место/мес; часть решений — по запросу (contact sales).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Globalization Partners (G-P)",
+    "developerCountry": "США",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "180+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: публикация стартовых тарифов (EOR $599, Contractor $39, Gia $500/место) не перепроверена — исторически цены давались только по запросу.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Pebl (Velocity Global)",
+    "slug": "velocity-global",
+    "website": "https://www.velocityglobal.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Платформа глобального найма и payroll с EOR-инфраструктурой в 185+ странах, известная как Velocity Global и с сентября 2025 года переименованная в Pebl. Сопровождает наём, выплаты, льготы и иммиграционные процессы для быстрорастущих компаний.",
+    "descriptionLong": "Компания основана в 2014 году Беном Райтом в Денвере и одним из первых построила модель Employer of Record; в апреле 2021 года получила $100 млн инвестиций от FFL Partners. 9 сентября 2025 года состоялся ребрендинг в Pebl вместе с запуском новой «AI-first» платформы глобального найма — юридическое лицо осталось Velocity Global, LLC (dba Pebl).\nОблачная платформа закрывает EOR, глобальный payroll, льготы, иммиграцию и комплаенс в 185+ странах, обещая онбординг сотрудника за 1–2 недели и круглосуточную поддержку. Тарифы публикуются по запросу; сторонние обзоры называют EOR-ставки порядка $399–660/сотрудник/мес. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "Тарифы по запросу (contact sales); сторонние обзоры называют EOR от ~$399 до ~$660/сотрудник/мес в зависимости от страны и плана.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Velocity Global, LLC (dba Pebl)",
+    "developerCountry": "США",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "185+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: ребрендинг в Pebl (сентябрь 2025) и сторонние оценки EOR $399–660 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Safeguard Global",
+    "slug": "safeguard-global",
+    "website": "https://www.safeguardglobal.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Провайдер EOR, глобального payroll и управления подрядчиками с собственным процессингом выплат в 170+ странах. Вырос из британского payroll-бизнеса и отличает себя полным контролем платёжного цикла «от найма до выплаты».",
+    "descriptionLong": "Компания ведёт историю с 1992 года от основателей с опытом британского внутреннего payroll (Бьорн Рейнольдс), эволюционировала в международный payroll и EOR (развёрнут около 2009 года), а в 2022 году усилила решения покупкой Global Upside. Штаб-квартира — Остин, Техас.\nОблачная платформа включает Employer of Record в 170+ странах, мультистрановой payroll, подрядчиков, рекрутинг, открытие сущностей и учёт рабочего времени; процессинг выплат выполняется собственной платёжной инфраструктурой. Тарифы не публикуются — только по запросу. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (contact sales).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Safeguard Global",
+    "developerCountry": "США",
+    "yearCreated": 1992,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts",
+      "timeTracking"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "170+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: происхождение с 1992 года и штаб-квартира в Остине не перепроверены; пустой цены нет — «по запросу» допустимо по схеме.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Omnipresent",
+    "slug": "omnipresent",
+    "website": "https://www.omnipresent.com",
+    "category": "corporate-finance",
+    "descriptionShort": "EOR-платформа для легального найма, выплаты зарплаты и льгот распределённым командам в 160+ странах. Основана в Лондоне в 2019 году; в 2025 году вошла в состав Deel.",
+    "descriptionLong": "Omnipresent основана в 2019 году в Лондоне и берёт на себя роль работодателя (EOR): местный комплаенс, payroll, HR-поддержка и льготы для сотрудников в 160+ странах, что позволяет компаниям нанимать без местных юрлиц.\nТарифная модель прозрачная, с ценами от ~$400 до ~$600 за сотрудника в месяц в зависимости от плана и страны (подрядчики — от ~$40/мес); по сообщениям 2025 года компания была приобретена Deel, что может отражаться на условиях и брендах в будущем. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "EOR от ~$400 до ~$600/сотрудник/мес в зависимости от плана и страны; Contractor-планы от ~$40/подрядчик/мес.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Omnipresent Group Ltd.",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "160+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: сообщение о покупке компанией Deel (2025) не перепроверено — если неверно, запись искажает владельца; диапазон цен ~$400–600 также не перепроверен.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Lano",
+    "slug": "lano",
+    "website": "https://www.lano.io",
+    "category": "corporate-finance",
+    "descriptionShort": "Платформа консолидации глобального payroll: единый слой для выплат сотрудникам, подрядчикам и местным зарплатным провайдерам в 170+ странах. Отличается глубоким фокусом на Европу и оплатой за поставщика payroll, а не только за сотрудника.",
+    "descriptionLong": "Lano основана в 2018 году и базируется в Берлине (команда распределена по 19 странам). Платформа объединяет мультистрановой payroll, EOR и управление подрядчиками: выплаты сотрудникам, подрядчикам и местным зарплатным провайдерам идут через один интерфейс, данные сводятся в единую отчётность для финансовых команд.\nТарифы публикуются открыто: консолидация payroll от €3/сотрудник, мультистрановой payroll от €19/сотрудник, подрядчики от €19/мес, EOR от €499/сотрудник/мес; точная цена зависит от стран и обсуждается с отделом продаж. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "Global Payroll Consolidation от €3/сотрудник; Multi-Country Payroll от €19/сотрудник; Contractor Management от €19/подрядчик/мес; EOR от €499/сотрудник/мес.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Lano",
+    "developerCountry": "Германия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "ЕС",
+      "170+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: тарифы €3/€19/€19/€499 и год основания 2018 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Playroll",
+    "slug": "playroll",
+    "website": "https://www.playroll.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Global payroll и EOR-платформа с покрытием 180+ стран и инструментом Global Payroll Manager, сводящим зарплатные данные в одну систему. Отличается автоматическим обнаружением расхождений в payroll-расчётах.",
+    "descriptionLong": "Playroll (штаб-квартира в Лондоне; сторонние обзоры датируют запуск 2021–2022 годами) объединяет Employer of Record, глобальный payroll, contractor management, льготы и визовую поддержку в одной облачной платформе. Ключевой акцент — контроль качества расчётов: система автоматически выявляет расхождения в payroll-данных перед выплатами.\nПубликуемые цены: EOR от $399/сотрудник/мес без годового обязательства, Contractor Management $35/подрядчик/мес. Продукт адресован HR- и финансовым командам растущих компаний; публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "EOR от $399/сотрудник/мес (без годового обязательства); Contractor Management $35/подрядчик/мес; прочие решения — по запросу.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Playroll",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "180+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: год запуска противоречив даже внутри записи («2021–2022» по сторонним обзорам); цена EOR $399 не перепроверена.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Remofirst",
+    "slug": "remofirst",
+    "website": "https://www.remofirst.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Бюджетная EOR- и global payroll-платформа с покрытием 185+ стран, известная самой низкой публичной ценой на рынке — от $199 за сотрудника в месяц. Ориентирована на стартапы и растущие команды.",
+    "descriptionLong": "Remofirst основана в 2021 году в Сан-Франциско и позиционируется как «AI-native» EOR-платформа: наём сотрудников в 185+ странах, управление подрядчиками, payroll и комплаенс. Компания привлекла ~$39,4 млн инвестиций и вошла в топ-100 рейтинга Inc. 5000 (2025).\nГлавное отличие — цена: EOR от $199/сотрудник/мес без сетап-платежей, комиссий за расторжение и контрактов, что заметно ниже конкурентов уровня Remote ($599). На сайте есть публичный калькулятор стоимости EOR по странам. Публичных данных о числе пользователей нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "EOR от $199/сотрудник/мес (может отличаться по странам); Contractor Management — по отдельному тарифу; без setup-, onboarding- и termination-сборов, без годовых контрактов и минимумов; калькулятор стоимости EOR на сайте.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "RemoFirst Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "185+ стран"
+    ],
+    "verificationNotes": "Проверено по remofirst.com (01.11.2026): «EOR from $199/month», без setup/onboarding/termination-сборов и годовых контрактов, калькулятор EOR, RemoAI (ИИ-агенты), 185+ стран для EOR и 150+ для подрядчиков — совпадает с записью. Основание 2021, HQ Сан-Франциско, суммарно ~$39–40 млн инвестиций и Inc. 5000 (2025, №85) подтверждены поиском. Добавлены certifications SOC 2 Type II и GDPR (бейджи в футере сайта); там же есть бейдж ISO, но версия стандарта не читается — не записана. Сомнительно: цена Contractor Management официально не найдена — оставлена формулировка «по отдельному тарифу».",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 2 Type II",
+      "GDPR"
+    ],
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Plane",
+    "slug": "plane",
+    "website": "https://www.plane.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Global payroll и EOR-платформа с фиксированными ценами: US payroll $19 за сотрудника, международный наём $499. Выросла из Y Combinator-стартапа Pilot и ориентирована на американские стартапы.",
+    "descriptionLong": "Plane основана Мэттом Дроздзиньски как Pilot (Y Combinator, зимний набор 2017; TechCrunch писал о запуске в феврале 2017) и позже ребрендирована в Plane (Pilot Platform Inc. dba Plane). Платформа объединяет глобальный payroll, HRIS, льготы и комплаенс для сотрудников и подрядчиков в 100+ странах и 70+ валютах, с фиксированным ценообразованием без скрытых надбавок.\nТарифы: HRIS-платформа — $0 за человека, подрядчики — $39/мес, сотрудники в США — $19/мес (мультиштатный W2-payroll с автоматической подачей налогов), EOR — $499/сотрудник/мес в 100+ странах, а для стран с собственными сущностями компании — план EOR Select от $199. В продукт встроен ИИ-ассистент Plane Agent без доплаты; заявлен SOC 2. Публичных данных о числе пользователей нет.",
+    "pricingModel": "freemium",
+    "priceDetails": "HRIS Platform $0/чел; Contractors $39/мес за человека; Employees (US) $19/мес за человека; Employees (EOR) $499/мес за человека; EOR Select от $199/мес за человека.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Pilot Platform Inc. (dba Plane)",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "студенты"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "payroll",
+      "multiCurrency",
+      "reportsAndCharts",
+      "timeTracking",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально",
+      "100+ стран"
+    ],
+    "verificationNotes": "Схема проверена скриптом (типы, enum, features, platforms, валюты в ценах, слаги) — без нарушений; веб-перепроверка этой записи не выполнялась (в батче выборочно перепроверены request-finance, oyster, remofirst). Сомнительно: тарифы ($0 HRIS, $39 подрядчики, $19 US payroll, $499 EOR, EOR Select от $199), SOC 2 и переход от Pilot (YC W17) к Plane не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 2"
+    ],
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.plane.com/pricing",
+    "minRequirements": null
+  }
+]

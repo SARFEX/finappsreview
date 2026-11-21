@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+  <html data-wf-page="668fd5d58def8b1e19a9e237" data-wf-site="668fd5d58def8b1e19a9e23c"  lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Rentila - Conditions générales d&#039;utilisation</title>
+  <meta content="Rentila - Conditions générales d&#039;utilisation" name="description">
+  <meta content="Rentila - Conditions générales d&#039;utilisation" property="og:title">
+  <meta content="Rentila - Conditions générales d&#039;utilisation" property="og:description">
+    <meta content="website" property="og:type">
+              <meta property="og:url" content="https://www.rentila.com/terms"/>
+  <meta property="og:image" content="https://www.rentila.com/webflow/images/og.png"/>
+  <meta property="twitter:image" content="https://www.rentila.com/webflow/images/og.png">
+    <meta name="apple-itunes-app" content="app-id=403695251">  <meta content="summary_large_image" name="twitter:card">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <script>
+if('serviceWorker' in navigator) {
+    navigator.serviceWorker
+        .register('/js/service-worker.js')
+        .then(function() { console.log("Service Worker Registered"); });
+}
+</script>
+<link rel="manifest" href="/js/manifest.json" crossorigin="use-credentials">
+  <!-- Google Consent Mode v2: Google tags always load, in "denied" (cookieless) mode until the visitor accepts -->
+  
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    analytics_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    wait_for_update: 500
+  });
+  // Returning visitor who already accepted: start granted so the very first hit is tracked in full
+  if (document.cookie.split('; ').indexOf('cookies-consent=1') !== -1) {
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      analytics_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted'
+    });
+  }
+  </script>
+  
+  <!-- Cookie consent registry: non-Google trackers (GTM, Meta, Bing, Ads remarketing) run only after the visitor accepts -->
+  
+  <script>
+  window.rentilaConsent = {
+    granted: false,
+    queue: [],
+    // Runs fn now if consent was given, otherwise once it is given.
+    run: function(fn) {
+      if (this.granted) {
+        fn();
+      } else {
+        this.queue.push(fn);
+      }
+    },
+    // Activates every <script type="text/plain" data-consent> in page order, then flushes the queue.
+    grant: function() {
+      if (this.granted) {
+        return;
+      }
+      this.granted = true;
+      gtag('consent', 'update', {
+        ad_storage: 'granted',
+        analytics_storage: 'granted',
+        ad_user_data: 'granted',
+        ad_personalization: 'granted'
+      });
+      document.querySelectorAll('script[data-consent]').forEach(function(blocked) {
+        var script = document.createElement('script');
+        for (var i = 0; i < blocked.attributes.length; i++) {
+          var attr = blocked.attributes[i];
+          if (attr.name !== 'type' && attr.name !== 'data-consent') {
+            script.setAttribute(attr.name, attr.value);
+          }
+        }
+        script.async = false;
+        script.text = blocked.text;
+        blocked.parentNode.replaceChild(script, blocked);
+      });
+      this.queue.splice(0).forEach(function(fn) {
+        fn();
+      });
+    }
+  };
+  </script>
+  
+  <!-- Google Tag Manager (after consent, deferred until first user interaction or 3s) -->
+  
+  <script>
+  window.rentilaConsent.run(function(){
+    var loaded = false;
+    function loadGTM(){
+      if (loaded) return;
+      loaded = true;
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MB3GKBT5');
+    }
+    var events = ['scroll','click','touchstart','keydown','mousemove'];
+    events.forEach(function(e){window.addEventListener(e, loadGTM, {once:true, passive:true});});
+    setTimeout(loadGTM, 3000);
+  });
+  </script>
+  
+  <!-- End Google Tag Manager -->
+        <link href="/webflow/css/normalize.css?v=1728818433" rel="stylesheet" type="text/css">
+  <link href="/webflow/css/components.css?v=1732028681" rel="stylesheet" type="text/css">
+  <link href="/webflow/css/rentila.css?v=1792525142" rel="stylesheet" type="text/css">
+  <style>@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="4bbb470c-ef0a-887c-e13d-bfff88e37ad6"] {-webkit-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform-style:preserve-3d;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="1d4cbaee-e833-0938-b8f4-cd039be06e01"] {-webkit-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform-style:preserve-3d;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="75c575af-8508-3535-0862-821683e6f8b1"] {-webkit-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform-style:preserve-3d;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="75c575af-8508-3535-0862-821683e6f8ba"] {-webkit-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform:translate3d(250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform-style:preserve-3d;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="23d65e23-b26b-0fe1-7a61-9b9ffee8beb3"] {-webkit-transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform-style:preserve-3d;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="e19a32c1-5cbd-ddc0-6a2f-49d9ddd068dd"] {-webkit-transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform:translate3d(-250px, 0, 0) scale3d(1, 1, 1) rotateX(null) rotateY(null) rotateZ(0deg) skew(0, 0);transform-style:preserve-3d;opacity:0;}}</style>
+  <script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
+  <link href="/webflow/images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <link href="/webflow/images/webclip.png" rel="apple-touch-icon"><!--  Prevent zoom in the screen when pressing a form field on mobile  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <style>
+  
+  /* Prevents horizontal scrolling */
+  body {
+    overflow-x: hidden;
+  }
+  /* Style the selected text color and background */
+  ::selection {
+    background: #000000;
+    color: #FFFFFF;
+    text-shadow: none;
+  }
+  /* Body no scroll on Menu and Modal open - (the class "o.hidden" will be toggled from the global script) */
+  .o-hidden {
+    overflow: hidden !important;
+  }
+  .mobile__menu-wrapper.is--open { /* This must be the class of the menu links wrapper. It must be 100vh */
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+  
+</style>
+<script defer="" src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-mirrorclick@1/mirrorclick.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</noscript>
+
+  <!-- Meta Pixel Code (after consent, deferred until first user interaction or 3s) -->
+	
+	<script>
+	window.rentilaConsent.run(function(){
+		var loaded = false;
+		function loadFbPixel(){
+			if (loaded) return;
+			loaded = true;
+			!function(f,b,e,v,n,t,s)
+			{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+			n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+			if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+			n.queue=[];t=b.createElement(e);t.async=!0;
+			t.src=v;s=b.getElementsByTagName(e)[0];
+			s.parentNode.insertBefore(t,s)}(window, document,'script',
+			'https://connect.facebook.net/en_US/fbevents.js');
+
+			fbq('init', '768555043226352');
+			fbq('track', 'PageView');
+		}
+		var events = ['scroll','click','touchstart','keydown','mousemove'];
+		events.forEach(function(e){window.addEventListener(e, loadFbPixel, {once:true, passive:true});});
+		setTimeout(loadFbPixel, 3000);
+	});
+	</script>
+
+	
+	<!-- End Meta Pixel Code -->
+</head>
+<body>
+  <div class="global">
+    <div class="html w-embed">
+      <style>
+      
+  /* Button types */
+  [btn-type="primary"] {
+    background: var(--button--background) !important;
+    color: var(--button--text) !important;
+    border-color: var(--button--border) !important;
+    box-shadow: inset 0px -2px 0px var(--button--border);
+  }
+  [btn-type="primary"]:hover {
+    background: var(--button--background-hover) !important;
+    color: var(--button--text-hover) !important;
+    border-color: var(--button--border-hover) !important;
+    box-shadow: inset 0px 0px 0px var(--button--border);
+  }
+  [btn-type="secondary"] {
+    background: var(--button--secondary-background) !important;
+    color: var(--button--secondary-text) !important;
+    border-color: var(--button--secondary-border) !important;
+  }
+  [btn-type="secondary"]:hover {
+    background: var(--button--secondary-background-hover) !important;
+    color: var(--button--secondary-text-hover) !important;
+    border-color: var(--button--secondary-border-hover) !important;
+  }
+  [btn-type="ghost"] {
+    background: var(--button--ghost-background) !important;
+    color: var(--button--ghost-text) !important;
+    border-color: var(--button--ghost-border) !important;
+  }
+  [btn-type="ghost"]:hover {
+    background: var(--button--ghost-background-hover) !important;
+    color: var(--button--ghost-text-hover) !important; 
+    border-color: var(--button--ghost-border-hover) !important;
+  }
+  [btn-type="link"] {
+    background: var(--colors--main--transparent) !important;
+    color: var(--colors--main--text-primary) !important;
+    border-color: var(--colors--main--transparent) !important;
+  }
+  [btn-type="link"]:hover {
+    background: var(--colors--emerald--200) !important;
+  }
+  /* Button sizes */
+  [btn-size="xSmall"] {
+    padding: var(--button--xs-pad-top-bottom) var(--button--xs-pad-left-right) !important;
+    font-size: var(--button--xs-size) !important;
+    font-weight: var(--button--xs-font-weight) !important;
+    border-radius: 6px !important;
+  }
+  [btn-size="small"] {
+    padding: var(--button--s-pad-top-bottom) var(--button--s-pad-left-right) !important;
+    font-size: var(--button--s-size) !important;
+    font-weight: var(--button--s-font-weight) !important;
+    border-radius: 8px !important;
+  }
+  [btn-size="normal"] {
+    padding: var(--button--m-pad-top-bottom) var(--button--m-pad-left-right) !important;
+    font-size: var(--button--m-size) !important;
+    font-weight: var(--button--m-font-weight) !important;
+    border-radius: 10px !important;
+  }
+  [btn-size="large"] {
+    padding: var(--button--l-pad-top-bottom) var(--button--l-pad-left-right) !important;
+    font-size: var(--button--l-size) !important;
+    font-weight: var(--button--l-font-weight) !important;
+    border-radius: 12px !important;
+  }
+  /* FA icons Sizes */
+  [fa-icon="xxsmall"] {
+    font-size: 8px !important;
+  }
+  [fa-icon="xsmall"] {
+    font-size: 14px !important;
+  }
+  [fa-icon="small"] {
+    font-size: 16px !important;
+  }
+  [fa-icon="normal"] {
+    font-size: 20px !important;
+  }
+  [fa-icon="large"] {
+    font-size: 24px !important;
+  }
+  [fa-icon="xlarge"] {
+    font-size: 32px !important;
+  }
+  [fa-icon="xxlarge"] {
+    font-size: 40px !important;
+  }
+  [mode="dark"] {  
+    /* background and text */
+    --colors--main--background: var(--dark--background);
+    --colors--main--text-primary: var(--dark--text-primary);
+    --colors--main--text-secondary: var(--dark--text-secondary);
+    /* button primary */
+    --button--background: var(--dark--button-background);
+    --button--text: var(--dark--button-text);
+    --button--border: var(--dark--button-border);
+    /* button secondary */
+    --button--secondary-background: var(--dark--button-secondary-background);
+    --button--secondary-text: var(--dark--button-secondary-text);
+    --button--secondary-border: var(--dark--button-secondary-border);
+    /* button ghost */
+    --button--ghost-background: var(--dark--button-ghost-background);
+    --button--ghost-text: var(--dark--button-ghost-text);
+    --button--ghost-border: var(--dark--button-ghost-border);
+    /* greys */
+    --colors--gray--900: var(--dark--grey-900);
+    --colors--gray--800: var(--dark--grey-800);
+    --colors--gray--700: var(--dark--grey-700);
+    --colors--gray--600: var(--dark--grey-600);
+    --colors--gray--500: var(--dark--grey-500);
+    --colors--gray--400: var(--dark--grey-400);
+    --colors--gray--300: var(--dark--grey-300);
+    --colors--gray--200: var(--dark--grey-200);
+    --colors--gray--100: var(--dark--grey-100);
+    --colors--gray--50: var(--dark--grey-50);
+  }
+  :root {
+    --font-weight--100: 100;
+    --font-weight--200: 200;
+    --font-weight--300: 300;
+    --font-weight--400: 400;
+    --font-weight--500: 500;
+    --font-weight--600: 600;
+    --font-weight--700: 700;
+    --font-weight--800: 800;
+    --font-weight--900: 900;
+  }
+  /* Responsive technique - https://finsweet.com/client-first/docs/fluid-responsive */
+  html { font-size: 1.125rem; }
+  @media screen and (max-width:1920px) { html { font-size: calc(0.625rem + 0.41666666666666674vw); } }
+  @media screen and (max-width:1440px) { html { font-size: 1rem; } }
+  @media screen and (max-width:479px) { html { font-size: calc(0.8747384937238494rem + 0.41841004184100417vw); } }
+  /* Container Max Width + Center alignment */
+  .container-medium, .container-small, .container-large, .container-none {
+    width: 100%;
+    height: 100%;
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+  /* mobile */
+  @media screen and (max-width: 767px) {
+    body {
+      ----container--global-desktop: var(--container--global-mobile);
+    }
+  }
+  /* No bounce scroll on top or bottom of page, no horizontal scrolling + Crisper font */
+  body {
+    overscroll-behavior: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  /* Prevents horizontal scroll, but still allows sticky elements */
+  .main-wrapper {
+    overflow: clip;
+  }
+  /* Border radius fix SAFARI (add more classes if necessary) */
+  .br-0, .br-2, .br-4, .br-6, .br-8, .br-10, .br-12, .br-16, .br-20, .br-24, .br-32, .br-40, .br-pill { 
+    -webkit-transform: translateZ(0);
+  }
+  /* Balance the lines in longer descriptions */
+  .text-balanced {
+    text-wrap: balance;
+  }
+  /* Break any link on new row (Default is no wrap) */
+  a {
+    word-wrap: break-word;
+  }
+  /* Limit long paragraphs to less lines */
+  .text-2lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .text-4lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+  }
+  /* Get rid of top margin on first element in any rich text element */
+  .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+    margin-top: 0 !important;
+  }
+  /* Get rid of bottom margin on last element in any rich text element */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0 !important;
+  }
+  /* Navigation Default */
+  @media only screen and (min-width: 991px) {
+    .navigation {
+      --ease: cubic-bezier(0.6, 0.6, 0, 1);
+      --duration: 1s;
+      /*background-color: #fff !important;*/
+      transition: background-color var(--duration) var(--ease);
+    }
+    .navigation .container-medium.nav {
+      background-color: rgb(255, 255, 255, 0);
+      border-radius: 0px;
+      border-width: 1px;
+      border-color: transparent;
+      /*width: 1519.2px;*/
+      /*padding: 16px 96px;*/
+      margin-top: 0px;
+      transition: width var(--duration) var(--ease),
+        margin-top var(--duration) var(--ease),
+        padding var(--duration) var(--ease),
+        border-color var(--duration) var(--ease);
+    }
+    .navigation .nav__logo {
+      position: relative;
+      width: 160px;
+      overflow: hidden;
+      transition: width var(--duration) var(--ease);
+    }
+    .navigation.scrolled .logo-mark {
+      padding-right: 0;
+      transition: padding-right var(--duration) var(--ease);
+    }
+    .navigation .nav__logo .nav__line {
+      position: absolute;
+      top: 50%;
+      left: 40px;
+      transform: translateY(-50%);
+      opacity: 0;
+      display: none;
+    }
+    .navigation .nav__links-wrapper {
+      transform: translate(0, 0);
+      transition: transform var(--duration) var(--ease);
+    }
+    /* Navigation Scrolled */
+    .navigation.scrolled {
+      background-color: transparent;
+    }
+    .navigation.scrolled .container-medium.nav {
+      border-radius: 8px;
+      width: 60rem;
+      margin-top: 0.5rem;
+      padding: 0.5rem;
+      border-color: var(--colors--grey-200);
+      background-color: rgb(255, 255, 255, 0.60);
+      backdrop-filter: blur(36px);
+    }
+    .navigation.scrolled .nav__logo {
+      width: 42px;
+    }
+    .navigation.scrolled .logo-mark {
+      padding-right: 10px;
+    }
+    .navigation.scrolled .nav__logo .nav__line {
+      opacity: 1;
+      display: block;
+    }
+    .navigation.scrolled .nav__links-wrapper {
+      transform: translate(-3.5rem, 0.2rem);
+    }
+  }
+  .footer-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--colors--main--text-primary);
+    transform-origin: left;
+    transform: scaleX(var(--scale-x, 0));
+  }
+  
+</style>
+    </div>
+    <div id="cookie-banner" class="cookie-message">
+      <div class="cookie-info-wrapper">
+        <div>
+          <p class="cookie-info__title h6">Cookies</p>
+          <p class="p-small">Rentila utilise des cookies pour vous garantir la meilleure expérience sur notre site web. Pour en savoir plus, consultez la page  <a href="/privacy" class="p-small">Confidentialité</a>.</p>
+          <div class="cookie-buttons">
+            <button id="consent-cookies" class="close-cookie__button">Accepter</button>
+            <button id="refuse-cookies" class="close-cookie__button close-cookie__button--refuse">Refuser</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div mode="" data-animation="default" data-collapse="none" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navigation w-nav">
+    <div class="nav__wrapper global-padding">
+      <div class="container-medium nav">
+        <div class="nav__parent">
+          <div class="nav__logo">
+            <a href="/" aria-current="page" class="nav__logo-link w-inline-block w--current">
+              <div class="icon-embed logo-mark w-embed"><svg width="33" height="40" viewbox="0 0 33 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M32.4013 31.396V15.272C32.4013 14.4857 32.0685 13.7386 31.4845 13.2133L17.2431 0.358484C16.7178 -0.114599 15.9184 -0.117862 15.3899 0.351959L0.929853 13.2166C0.339315 13.7418 0 14.4988 0 15.2883V38.613C0 39.3797 0.619902 39.9996 1.38662 39.9996H23.7618C24.5285 39.9996 25.1485 39.3797 25.1485 38.613V32.7859H31.0114C31.7781 32.7859 32.398 32.166 32.398 31.3993L32.4013 31.396ZM25.1452 23.1709C25.106 22.0485 24.8483 20.9392 24.3785 19.856C23.9282 18.8087 23.2431 17.8234 22.3458 16.9262C21.5139 16.0942 20.5285 15.4286 19.416 14.9458C18.3132 14.4694 17.0995 14.228 15.814 14.228C14.5285 14.228 13.3507 14.4694 12.2349 14.9458C11.1093 15.4286 10.1077 16.0942 9.26264 16.9262C8.41762 17.7582 7.74551 18.7435 7.26591 19.8528C6.78956 20.9555 6.54812 22.166 6.54812 23.4547C6.54812 24.7435 6.78956 25.918 7.26917 27.0371C7.74878 28.1627 8.42088 29.1611 9.26917 30.0061C10.1175 30.8544 11.1158 31.5265 12.2382 32.0061C13.354 32.4857 14.5612 32.7272 15.8206 32.7272H15.9445L21.9706 32.7728H22.2936V37.1448H2.85155V15.3927L2.95922 15.2949L16.0914 3.44168L16.31 3.24266L16.5285 3.44168L29.4258 15.1937L29.5334 15.2916V29.9409H25.1485V23.272L25.1419 23.1709H25.1452ZM22.2414 23.458V29.9409H21.9152L15.814 29.9246C14.9331 29.9246 14.0848 29.7549 13.2953 29.4254C12.5057 29.0926 11.8075 28.6293 11.2268 28.0453C10.6427 27.4613 10.1794 26.7663 9.84666 25.9768C9.51387 25.1872 9.34747 24.3389 9.34747 23.458C9.34747 22.5771 9.51713 21.7321 9.84992 20.9555C10.1827 20.1823 10.646 19.4939 11.23 18.9099C11.814 18.3259 12.509 17.8626 13.2985 17.5298C14.0881 17.197 14.9364 17.0306 15.8173 17.0306C16.6982 17.0306 17.5432 17.2002 18.3197 17.533C19.093 17.8658 19.7781 18.3291 20.3622 18.9131C20.9462 19.4971 21.4095 20.1856 21.7423 20.9588C22.075 21.7353 22.2447 22.5771 22.2447 23.458H22.2414Z" fill="#7FAB45"></path>
+                </svg></div>
+              <div class="nav__line"></div>
+              <div class="icon-embed logo-text w-embed"><svg width="96" height="25" viewbox="0 0 96 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5.91029 11.6639C6.44537 11.1354 7.07505 10.7145 7.78305 10.4144C8.4421 10.137 9.18925 10 10.0702 10H11.4144C11.6689 10 11.8777 9.79445 11.8777 9.5367V7.15171C11.8777 6.89722 11.6721 6.68842 11.4144 6.68842H10.0702C8.73574 6.68842 7.56445 6.91028 6.49104 7.36378C5.37196 7.83687 4.37359 8.49592 3.52856 9.32137C2.68354 10.1468 2.01143 11.1191 1.53509 12.2121C1.05874 13.3051 0.817307 14.5024 0.817307 15.7749V24.4405C0.817307 24.6949 1.02285 24.9037 1.2806 24.9037H3.64928C3.90376 24.9037 4.11258 24.6982 4.11258 24.4405V15.7814C4.11258 14.9821 4.26592 14.2186 4.56935 13.5171C4.83688 12.8972 5.27734 12.2904 5.91029 11.6639Z" fill="#131718"></path>
+                  <path d="M53.2773 23.1191C54.6346 24.2055 56.7194 24.7961 59.4796 24.8776C59.7374 24.8842 59.9527 24.6721 59.9527 24.4144V22.2838C59.9527 22.0359 59.7537 21.8303 59.5057 21.8238C58.9804 21.8075 58

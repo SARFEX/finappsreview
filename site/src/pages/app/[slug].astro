@@ -1,0 +1,454 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import logosManifest from '../../data/logos.json';
+import opinionsData from '../../data/opinions.json';
+import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
+import { APP_GUIDES } from '../../data/article-guides';
+import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT, SITE } from '../../data/site-config';
+import { getSimilarApps } from '../../data/related';
+import apps from '../../data/apps.json';
+import { openSourceLabel } from '../../data/licenses';
+import { getComparePairs, getTops, matchesCriteria } from '../../data/curated';
+
+export function getStaticPaths() {
+  // Дизамбигуация <title>: у 15 имён в каталоге по два разных продукта, и без
+  // различителя их заголовки полностью совпадают (keeper и keeper-2 и т.п.).
+  // Для неуникальных имён добавляем разработчика, а если разработчик в группе
+  // один и тот же (discovery-bank/-2, ibotta/-2, moy-nalog/-2) — slug.
+  const nameCounts = new Map<string, number>();
+  for (const a of apps) nameCounts.set(a.name, (nameCounts.get(a.name) ?? 0) + 1);
+  const devCounts = new Map<string, Map<string, number>>();
+  for (const a of apps) {
+    if ((nameCounts.get(a.name) ?? 0) <= 1) continue;
+    const group = devCounts.get(a.name) ?? new Map<string, number>();
+    const dev = a.developer ?? '';
+    group.set(dev, (group.get(dev) ?? 0) + 1);
+    devCounts.set(a.name, group);
+  }
+  const titleName = (a: { name: string; slug: string; developer?: string | null }) => {
+    if ((nameCounts.get(a.name) ?? 0) <= 1) return a.name;
+    const dev = a.developer ?? '';
+    const group = devCounts.get(a.name)!;
+    return dev && (group.get(dev) ?? 0) === 1 ? `${a.name} (${dev})` : `${a.name} (${a.slug})`;
+  };
+  return apps.map((app) => ({
+    params: { slug: app.slug },
+    props: { app, titleName: titleName(app) },
+  }));
+}
+
+const { app, titleName } = Astro.props;
+const logoManifest = logosManifest.has;
+const logoPath = "/logos/" + app.slug + ".png";
+const hasLogo = Boolean(logoManifest[app.slug]);
+const PLAT_ICON: Record<string, string> = {
+  reddit: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="13" r="8"/><circle cx="16.5" cy="6.5" r="1.6"/><path d="M15.7 6.8 14.9 3l-3.4.8a.9.9 0 1 0 .2 1.7l2.6-.6.7 3" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="9" cy="13" r="1.2" fill="#fff"/><circle cx="15" cy="13" r="1.2" fill="#fff"/><path d="M8.5 16c1.8 1.6 5.2 1.6 7 0" fill="none" stroke="#fff" stroke-width="1.3"/></svg>',
+  appstore: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.86-3.08.35-1.09-.5-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.99-.2 1.95-.86 3.11-.81 1.43.11 2.5.65 3.19 1.68-2.9 1.76-2.44 5.61.44 6.72-.6 1.61-1.37 3.2-2.82 4.58zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>',
+  googleplay: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00c3ff" d="M3.2 2.2 13.9 12 3.2 21.8z"/><path fill="#ffd400" d="M3.2 2.2 16.2 8.9 13.9 12z"/><path fill="#00e675" d="M3.2 21.8 13.9 12 16.2 15.1z"/><path fill="#ff3a44" d="M16.2 8.9 19.8 10.9c.9.5.9 1.7 0 2.2L16.2 15.1 13.9 12z"/></svg>',
+  trustpilot: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>',
+  g2: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5A3.5 3.5 0 1 0 15.5 14h-3"/></svg>',
+  capterra: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 18 10 5l4 8 2-3 4 8H4z"/></svg>',
+  forum: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>',
+  appsumo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12H8m0 0 4-4m-4 4 4 4"/><rect x="3" y="5" width="17" height="14" rx="2"/></svg>',
+};
+const platIcon = (p: string) => PLAT_ICON[p] ?? PLAT_ICON.forum;
+const SENT_ICON: Record<string, string> = {
+  positive: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v10M15 5.9 13.5 10H19a1.8 1.8 0 0 1 1.7 2.4l-2.3 6a1.8 1.8 0 0 1-1.7 1.1H7V10l4.4-6.6a1.6 1.6 0 0 1 2.9 1.4L15 5.9z"/></svg>',
+  negative: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 14V4M9 19.9l1.5-4.9H5a1.8 1.8 0 0 1-1.7-2.4l2.3-6A1.8 1.8 0 0 1 7.3 5.4H17V14l-4.4 6.6a1.6 1.6 0 0 1-2.9-1.4l.6-1.7z"/></svg>',
+  mixed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 14h6l2-8 2 12 2-4h4"/></svg>',
+  neutral: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>',
+};
+const sentIcon = (s: string) => SENT_ICON[s] ?? SENT_ICON.neutral;
+const PLAT_NAME: Record<string, string> = {
+  reddit: "Reddit", appstore: "App Store", googleplay: "Google Play", trustpilot: "Trustpilot",
+  g2: "G2", capterra: "Capterra", forum: "Forum", appsumo: "AppSumo",
+};
+const platName = (p: string) => PLAT_NAME[p] ?? p;
+const EXT_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M9 7h8v8\"/></svg>";
+const USER_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/></svg>";
+const CAL_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/></svg>";
+const MSG_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>";
+
+const appStoreUrl = typeof app.appStoreUrl === 'string' ? app.appStoreUrl : null;
+const urlPlatform = new Map<string, string>();
+for (const o of (opinionsData[app.slug]?.opinions ?? [])) urlPlatform.set(o.url, o.platform);
+const googlePlayUrl = typeof app.googlePlayUrl === 'string' ? app.googlePlayUrl : null;const appScreenshots = Array.isArray(app.appScreenshots) ? app.appScreenshots.slice(0, 3) : [];
+const usersSay = (opinionsData as Record<string, { verdict: string; pros: { text: string; urls: string[] }[]; cons: { text: string; urls: string[] }[]; opinions: { platform: string; url: string; author?: string; date?: string; quote: string; sentiment: string }[] } | undefined>)[app.slug] ?? null;
+const categoryKey = app.category || 'unknown';
+const categoryLabel = CATEGORY_LABELS[categoryKey] ?? categoryKey;
+// «Похожие приложения» — перелинковка внутри категории (категории задаёт SIMILAR_APPS_CATEGORIES).
+const similarApps = SIMILAR_APPS_CATEGORIES.includes(categoryKey)
+  ? getSimilarApps(app, apps, SIMILAR_APPS_COUNT)
+  : [];
+const platforms: string[] = Array.isArray(app.platforms) ? app.platforms : [];
+const features: string[] = Array.isArray(app.features) ? app.features : [];
+const integrations: string[] = Array.isArray(app.integrations) ? app.integrations : [];
+const languages: string[] = Array.isArray(app.languages) ? app.languages : [];
+const regions: string[] = Array.isArray(app.regions) ? app.regions : [];
+const audience: string[] = Array.isArray(app.audience) ? app.audience : [];
+
+const isDefined = (v: unknown) =>
+  v !== null && v !== undefined && v !== 'unknown' && !(Array.isArray(v) && v.length === 0);
+
+const show = (v: unknown) => (isDefined(v) ? (Array.isArray(v) ? v.join(', ') : String(v)) : null);
+
+const FACT_ICON: Record<string, string> = {
+  "Developer": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg>',
+  "Country": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0zM12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg>',
+  "Year created": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20"/></svg>',
+  "Latest version": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H4zM8 20h8"/></svg>',
+  "Year of latest release": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20"/></svg>',
+  "Status": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>',
+  "Pricing model": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+  "Pricing": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+  "Open source": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>',
+  "License": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h6"/></svg>',
+  "User scale": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  "Audience": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg>',
+  "Device sync": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 4v6h-6M1 20v-6h6M3.5 9a9 9 0 0 1 14.9-3L23 10M1 14l4.6 4A9 9 0 0 0 20.5 15"/></svg>',
+  "Bank sync": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 11h.01M15 11h.01"/></svg>',
+  "End-to-end encryption": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 5 8 10 8 10z"/></svg>',
+  "Collaboration": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 7l-7 5 7 5V7zM14 5l-9 7 9 7V5z"/></svg>',
+  "Cashflow forecast": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 6l-9.5 9.5-5-5L1 18M17 6h6v6"/></svg>',
+  "Data export": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>',
+  "Public API": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>',
+  "Interface languages": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l6 6M4 14l6-6 2-3M7.5 10 12 21M12 3 20 18h-5M18 14h-7"/></svg>',
+  "Regions": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0zM12 13m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg>',
+  "Integrations": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8M15 3v8M9 13v8M15 13v8M6 7h18M6 15h18"/></svg>',
+  "Import formats": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>',
+  "Data storage": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19l-9-3-9 3V5l9 3 9-3v14zM9 5v14"/></svg>',
+  "Data monetization": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+  "_default": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 3M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>',
+  _default: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/></svg>',
+};
+const facts: [string, string | null][] = [
+  ['Developer', show(app.developer)],
+  ['Country', show(app.developerCountry)],
+  ['Year created', isDefined(app.yearCreated) ? String(app.yearCreated) : null],
+  ['Latest version', show(app.latestVersion)],
+  ['Year of latest release', isDefined(app.yearLatestRelease) ? String(app.yearLatestRelease) : null],
+  ['Status', app.status && app.status !== 'unknown' ? (STATUS_LABELS[app.status] ?? app.status) : null],
+  ['Pricing model', show(app.pricingModel)],
+  ['Pricing', show(app.priceDetails)],
+  ['Open source', openSourceLabel(app)],
+  ['License', show(app.license)],
+  ['User scale', show(app.userScale)],
+  ['Audience', audience.length ? audience.join(', ') : null],
+  ['Device sync', show(app.deviceSync)],
+  ['Bank sync', show(app.bankSync)],
+  ['End-to-end encryption', show(app.e2eEncryption)],
+  ['Collaboration', show(app.multiUser)],
+  ['Cashflow forecast', show(app.cashflowForecast)],
+  ['Data export', show(app.dataExport)],
+  ['Public API', show(app.api)],
+  ['Interface languages', languages.length ? languages.join(', ') : null],
+  ['Regions', regions.length ? regions.join(', ') : null],
+  ['Integrations', integrations.length ? integrations.join(', ') : null],
+  ['Import formats', Array.isArray(app.importFormats) && app.importFormats.length ? app.importFormats.join(', ') : null],
+  ['Data storage', show(app.dataStorage)],
+  ['Data monetization', show(app.dataMonetization)],
+];
+
+const factsShown = facts.filter(([, v]) => v !== null);
+
+// Обратная перелинковка: сравнения и подборки, где участвует приложение.
+const bySlug = new Map(apps.map((a) => [a.slug, a]));
+const compareLinks = getComparePairs()
+  .filter((p) => p.aSlug === app.slug || p.bSlug === app.slug)
+  .map((p) => {
+    const otherSlug = p.aSlug === app.slug ? p.bSlug : p.aSlug;
+    const other = bySlug.get(otherSlug);
+    return other ? { href: `/compare/${p.aSlug}-vs-${p.bSlug}/`, otherName: other.name } : null;
+  })
+  .filter((l) => l !== null);
+const topLinks = getTops()
+  // В топах участвуют не только приложения, прошедшие формальный фильтр: редакционный
+  // order может включать «вне критериев». Такие топы тоже дают обратную ссылку —
+  // иначе карточка приложения молчит о месте в списке.
+  .filter((t) => matchesCriteria(app, t.criteria) || (Array.isArray(t.order) && t.order.includes(app.slug)))
+  .map((t) => {
+    // Позиция в топе — как её показывает страница топа: номер в едином
+    // ранжированном списке (логика повторяет getStaticPaths top/[slug].astro).
+    const order = Array.isArray(t.order) ? t.order : [];
+    const pos = order.indexOf(app.slug);
+    const shortTitle = t.title.split(":")[0].trim();
+    const label = pos >= 0 ? `#${pos + 1} in ${shortTitle}` : shortTitle;
+    return { href: `/top/${t.slug}/`, title: t.title, label };
+  });
+// Статьи-гайды, затрагивающие это приложение (обратная перелинковка из статей).
+const guides = APP_GUIDES[app.slug] ?? [];
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: app.name,
+  applicationCategory: categoryLabel,
+  operatingSystem: platforms.length ? platforms.map((p) => PLATFORM_LABELS[p] ?? p).join(', ') : undefined,
+  url: `/app/${app.slug}/`,
+  description: app.descriptionShort,
+  ...(app.developer ? { author: { '@type': 'Organization', name: app.developer } } : {}),
+  ...(app.openSource === true && app.license ? { license: app.license } : {}),
+  // AggregateRating валиден для Google только при наличии ratingCount/reviewCount:
+  // без счётчика оценок разметку не эмитим вовсе (ratingValue остаётся текстом на странице).
+  ...(typeof app.appStoreRating === 'number' &&
+  typeof app.ratingsCount === 'number' &&
+  app.ratingsCount > 0
+    ? {
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          ratingValue: app.appStoreRating,
+          bestRating: 5,
+          ratingCount: app.ratingsCount,
+        },
+      }
+    : {}),
+  // Review: реальные дословные цитаты пользователей из базы мнений (data-site/opinions).
+  // Только верифицированные цитаты с реальным источником; без автора — автором указывается платформа.
+  ...(usersSay && usersSay.opinions.length > 0
+    ? {
+        review: usersSay.opinions.slice(0, 6).map((o) => ({
+          '@type': 'Review',
+          reviewBody: o.quote,
+          ...(o.author ? { author: { '@type': 'Person', name: o.author } } : { author: { '@type': 'Organization', name: platName(o.platform) } }),
+          ...(o.date ? { datePublished: o.date } : {}),
+          url: o.url,
+        })),
+      }
+    : {}),
+};
+---
+<BaseLayout
+  title={`${titleName} — overview, pricing, platforms | ${SITE.name}`}
+  description={app.descriptionShort}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: categoryLabel, href: `/category/${categoryKey}/` },
+    { name: app.name, href: `/app/${app.slug}/` },
+  ]}
+>
+
+  <article>
+    <div class="app-header">
+      <div class="app-head-left">
+        {hasLogo && <img class="app-logo" src={logoPath} alt={app.name + " logo"} width="44" height="44" loading="lazy" />}
+        <h1>{app.name}</h1>
+      </div>
+      {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+      {app.openSource === true && <span class="chip accent">Open-source</span>}
+    </div>
+    <div class="tag-list">
+      <span class="chip">{categoryLabel}</span>
+      {platforms.map((p) => <span class="chip">{PLATFORM_LABELS[p] ?? p}</span>)}
+    </div>
+    {isDefined(app.website) && app.website !== 'unknown' && (
+      <p class="site-link">
+        Official website <a href={app.website} rel="nofollow noopener" target="_blank">{new URL(String(app.website)).hostname.replace(/^www./, "")} ↗</a>
+      </p>
+    )}
+
+    <div class="section">
+      {appScreenshots.length > 0 && (
+      <div class="screenshot-gallery">
+        {appScreenshots.map((src, i) => (
+          <img class="shot" src={src} alt={`${app.name} app screenshot ${i + 1}`} loading="lazy" width="220" height="440" />
+        ))}
+      </div>
+    )}
+        {(appStoreUrl || googlePlayUrl) && (
+      <div class="store-badges">
+        {appStoreUrl && (
+          <a class="badge-appstore" href={appStoreUrl} rel="nofollow noopener" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.86-3.08.35-1.09-.5-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.99-.2 1.95-.86 3.11-.81 1.43.11 2.5.65 3.19 1.68-2.9 1.76-2.44 5.61.44 6.72-.6 1.61-1.37 3.2-2.82 4.58zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            App Store
+          </a>
+        )}
+        {googlePlayUrl && (
+          <a href={googlePlayUrl} rel="nofollow noopener" target="_blank">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00c3ff" d="M3.2 2.2 13.9 12 3.2 21.8z"/><path fill="#ffd400" d="M3.2 2.2 16.2 8.9 13.9 12z"/><path fill="#00e675" d="M3.2 21.8 13.9 12 16.2 15.1z"/><path fill="#ff3a44" d="M16.2 8.9 19.8 10.9c.9.5.9 1.7 0 2.2L16.2 15.1 13.9 12z"/></svg>
+            Google Play
+          </a>
+        )}
+      </div>
+    )}
+    <h2>Quick overview</h2>
+      <p>{app.descriptionShort}</p>
+    </div>
+
+    <div class="section">
+      <h2>Detailed</h2>
+      <p>{app.descriptionLong}</p>
+    </div>
+
+    {usersSay && (
+      <div class="section users-say">
+        <h2>What users say</h2>
+        <div class="verdict-callout">
+          <span class="vc-ico" set:html={MSG_ICON} />
+          <p>{usersSay.verdict}</p>
+        </div>
+
+        <div class="pc-grid">
+          <div class="pc-card">
+            <h3 class="pc-title praise">
+              <span class="pc-ico" set:html={SENT_ICON.positive} />
+              What users praise
+            </h3>
+            <ul>
+              {usersSay.pros.map((p: { text: string; urls: string[] }) => (
+                <li>
+                  <span class="pc-text">{p.text}</span>
+                  <span class="pc-src">
+                    <span class="pc-src-label">Source:</span>
+                    {p.urls.map((u: string) => (
+                      <a href={u} rel="nofollow noopener" target="_blank">
+                        {platName(urlPlatform.get(u) ?? "")}
+                        <span class="ext" set:html={EXT_ICON} />
+                      </a>
+                    ))}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div class="pc-card">
+            <h3 class="pc-title gripes">
+              <span class="pc-ico" set:html={SENT_ICON.negative} />
+              Common complaints
+            </h3>
+            <ul>
+              {usersSay.cons.map((cItem: { text: string; urls: string[] }) => (
+                <li>
+                  <span class="pc-text">{cItem.text}</span>
+                  <span class="pc-src">
+                    <span class="pc-src-label">Source:</span>
+                    {cItem.urls.map((u: string) => (
+                      <a href={u} rel="nofollow noopener" target="_blank">
+                        {platName(urlPlatform.get(u) ?? "")}
+                        <span class="ext" set:html={EXT_ICON} />
+                      </a>
+                    ))}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="quotes-title">In their own words</h3>
+        <div class="quote-grid">
+          {usersSay.opinions.slice(0, 6).map((o) => (
+            <figure class="quote-card">
+              <div class="q-head">
+                <span class="q-plat" set:html={platIcon(o.platform)} />
+                <span class="q-platname">{platName(o.platform)}</span>
+                <span class={"pill s-" + o.sentiment} set:html={sentIcon(o.sentiment) + "<i>" + o.sentiment + "</i>"} />
+              </div>
+              <blockquote class="quote-text">{o.quote}</blockquote>
+              <div class="q-foot">
+                {o.author && <span class="q-meta" set:html={USER_ICON + "<i>" + o.author + "</i>"} />}
+                {o.date && <span class="q-meta" set:html={CAL_ICON + "<i>" + o.date + "</i>"} />}
+                <a class="q-open" href={o.url} rel="nofollow noopener" target="_blank">
+                  original
+                  <span class="ext" set:html={EXT_ICON} />
+                </a>
+              </div>
+            </figure>
+          ))}
+        </div>
+        <p class="muted users-note">
+          Quotes are verbatim from public reviews and forum posts (collected November 2026), sources linked —
+          wording is unedited, including non-English. The lists above summarize those quotes.
+        </p>
+      </div>
+    )}
+
+    {features.length > 0 && (
+      <div class="section">
+        <h2>Features</h2>
+        <div class="tag-list">
+          {features.map((f) => <span class="chip">{FEATURE_LABELS[f] ?? f}</span>)}
+        </div>
+      </div>
+    )}
+
+    {factsShown.length > 0 && (
+      <div class="section">
+        <h2>Facts</h2>
+        <div class="facts-grid">
+          {factsShown.map(([k, v]) => (
+            <div class="fact-tile">
+              <span class="fact-ico" set:html={FACT_ICON[k] ?? FACT_ICON._default} />
+              <span class="fact-body">
+                <span class="fact-label">{k}</span>
+                <span class="fact-value">{v}</span>
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {typeof app.verificationNotes === 'string' && app.verificationNotes.trim() !== '' && (
+      <div class="section">
+        <h2>Data quality notes</h2>
+        <p class="muted">{app.verificationNotes}</p>
+      </div>
+    )}
+
+    {compareLinks.length > 0 && (
+      <div class="section">
+        <h2>Comparisons involving {app.name}</h2>
+        <ul class="crosslinks">
+          {compareLinks.map((l) => (
+            <li><a href={l.href}>{app.name} vs {l.otherName}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {topLinks.length > 0 && (
+      <div class="section">
+        <h2>Tops featuring {app.name}</h2>
+        <ul class="crosslinks">
+          {topLinks.map((l) => (
+            <li><a href={l.href}>{l.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {similarApps.length > 0 && (
+      <div class="section">
+        <h2>Related apps</h2>
+        <p class="muted">Other “{categoryLabel}” apps with overlapping features:</p>
+        <ul class="crosslinks">
+          {similarApps.map((s) => (
+            <li><a href={`/app/${s.slug}/`}>{s.name}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {guides.length > 0 && (
+      <div class="section">
+        <h2>Related articles</h2>
+        <ul class="crosslinks">
+          {guides.map((g) => (
+            <li><a href={`/articles/${g.slug}/`}>Guide: {g.title}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+  </article>
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+
+  <style>
+    .crosslinks {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      line-height: 1.9;
+    }
+  </style>
+</BaseLayout>

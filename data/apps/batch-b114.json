@@ -1,0 +1,712 @@
+[
+  {
+    "name": "Banco Itaú: Conta, Cartão e +",
+    "slug": "banco-itau",
+    "website": "https://www.itau.com.br",
+    "category": "payments",
+    "descriptionShort": "Мобильное приложение крупнейшего частного банка Бразилии Itaú Unibanco: счета, карты, Pix-переводы, платежи, инвестиции и кредиты. В 2025 году банк объединил в нём функциональность своих отдельных приложений (включая iti), переведя клиентов на единый «суперapp».",
+    "descriptionLong": "Приложение позволяет открывать цифровой счёт, управлять картами и виртуальными картами, переводить через Pix, оплачивать счета (boletos), смотреть баланс и выписку, брать кредиты и инвестировать, включая Tesouro Direto; есть магазин Itaú Shop с кэшбэком через Pix. Работает по аккаунту банка в облаке, вход по логину и биометрии. В июле 2025 года Itaú завершил миграцию миллионов клиентов на основное приложение и убрал из сторов отдельные приложения (в том числе iti). Ограничения: сервис ориентирован на клиентов банка в Бразилии, интерфейс на португальском; часть функций доступна только клиентам Itaú.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; базовое банковское обслуживание и Pix без комиссий банка, отдельные продукты (кредиты, инвестиции) — на условиях банка",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Itaú Unibanco S.A.",
+    "developerCountry": "Бразилия",
+    "yearCreated": 2011,
+    "yearLatestRelease": 2026,
+    "latestVersion": "7.154.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "investmentTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Pix"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "português"
+    ],
+    "regions": [
+      "Бразилия"
+    ],
+    "verificationNotes": "Перепроверено 2026-11-02 по iTunes Lookup API (стор BR) и странице App Store: название, разработчик Itaú Unibanco S.A., сайт itau.com.br, бесплатно, версия 7.154.0 (релиз 27.10.2026), первый релиз 25.10.2011, iOS 15+, закрытый код — совпадает. Исправлено: slug «ita»→«banco-itau»; appStoreRating 4.66→4.7 и ratingsCount 48 865→3 270 802 (прежние значения, видимо, из другого региона стора; в бразильском — 3,27 млн). googlePlayRating остался null — прямой доступ к Google Play не удался (таймаут).",
+    "appStoreRating": 4.7,
+    "googlePlayRating": null,
+    "ratingsCount": 3270802,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "CAIXA Tem",
+    "slug": "caixa-tem",
+    "website": "https://www.caixa.gov.br",
+    "category": "payments",
+    "descriptionShort": "Цифровой счёт госбанка Caixa Econômica Federal для социальных выплат и повседневных финансовых операций. Запущено в 2020 году в первую очередь для выплаты «auxílio emergencial» (пандемийных пособий), сейчас обслуживает десятки миллионов бразильцев.",
+    "descriptionLong": "Через приложение можно получать и проверять социальные выплаты (Bolsa Família, Seguro-Desemprego, Abono Salarial, Pé-de-Meia), смотреть баланс и выписку FGTS, переводить через Pix, оплачивать счета, совершать покупки виртуальной дебетовой картой, а также открыть счёт для предпринимателей (PJ/MEI). Безопасность — с аутентификацией по лицу. Приложение бесплатно и работает на аккаунт госбанка в облаке. Ограничения: интерфейс на португальском, сервис привязан к продуктам CAIXA и социальным программам Бразилии. В CAIXA тестируется новое объединённое приложение «App CAIXA».",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (приложение и цифровой счёт)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Caixa Econômica Federal",
+    "developerCountry": "Бразилия",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.91.47",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Pix"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "português"
+    ],
+    "regions": [
+      "Бразилия"
+    ],
+    "verificationNotes": "Перепроверено 2026-11-02 по iTunes Lookup API (BR): название, разработчик Caixa Econômica Federal, appStoreRating 4.45, ~2,86 млн оценок, версия 1.91.47, первый релиз 09.04.2020, релиз 07.10.2026, iOS 15.1+, бесплатно — совпадает. Заполнен googlePlayRating 3.9 (по данным поиска: Google Play ~3,9★, ~5,97 млн оценок, 100+ млн загрузок; прямой доступ к Play не удался). По схеме замечаний нет.",
+    "appStoreRating": 4.45,
+    "googlePlayRating": 3.9,
+    "ratingsCount": 2863284,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  },
+  {
+    "name": "Stori - Crédito y Ahorro",
+    "slug": "stori",
+    "website": "https://storicard.com",
+    "category": "payments",
+    "descriptionShort": "Приложение мексиканского финтеха Stori: кредитные карты без годовой комиссии с высокой вероятностью одобрения даже без кредитной истории, дебетовый счёт Stori Cuenta+ с доходом на остаток и займы. Заявлено более 1,4 млн клиентов.",
+    "descriptionLong": "Stori нацелена на финансовую инклюзию: карту можно оформить полностью из приложения по паспорту (INE), без ежегодной комиссии, с лимитами до 20 000 MXN и ростом лимита при аккуратном пользовании; компания заявляет уровень одобрения около 99%. В приложении доступны кредитная и дебетовая карты, накопительный счёт с ежедневным доходом (до 15% по данным сайта), займы, оплата услуг без комиссий, кэшбэк, а также игровые механики и встроенный ассистент с подсказками. Работает по аккаунту в облаке. Ограничения: сервис только для Мексики, в отзывах встречаются жалобы на ошибки приложений и агрессивное взыскание задолженности.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; кредитная карта без годовой комиссии (проценты по кредиту — по тарифам Stori)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Powerup Technology Inc. (Stori)",
+    "developerCountry": "Мексика",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.47.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "investmentTracking",
+      "gamification",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Мексика"
+    ],
+    "verificationNotes": "Проверено соответствие схеме (все 42 поля, типы, enums, features, platforms, openSource-логика) — замечаний нет. Сомнение: developer «Powerup Technology Inc. (Stori)» и yearCreated 2019 веб-перепроверкой не подтверждены; googlePlayRating не заполнен, хотя приложение в Google Play есть.",
+    "appStoreRating": 4.84,
+    "googlePlayRating": null,
+    "ratingsCount": 192696,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.8+"
+  },
+  {
+    "name": "Spin by OXXO",
+    "slug": "spin-by-oxxo",
+    "website": "https://www.spinbyoxxo.com",
+    "category": "payments",
+    "descriptionShort": "Цифровой счёт с картой Visa от сети магазинов OXXO (группа FEMSA): переводы, пополнение и снятие наличных в тысячах магазинов OXXO, оплата услуг и QR-платежи. По отчётности FEMSA на конец 2025 года — 16,1 млн пользователей.",
+    "descriptionLong": "Счёт открывается за минуты из приложения, карта Visa принимается по всей Мексике; деньги можно внести и снять в более чем 24 000 магазинах OXXO. Приложение поддерживает переводы и получение переводов, оплату услуг, пополнение телефона, оплату по QR, баллы лояльности Spin Premia и приём переводов из-за рубежа. Работает по аккаунту в облаке. По отчётности FEMSA, в конце 2025 года у Spin было 16,1 млн пользователей (около 11,5 млн активных), а в 2026 году — свыше 17 млн; лицензию банка группа приостанавливала, позиционируя Spin как платформу финтех-услуг. Ограничения: работает только в Мексике, интерфейс на испанском.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (счёт и приложение); комиссии за отдельные операции — по тарифам Spin",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Cadena Serys de Recolección S.A. de C.V. (Spin by OXXO / OXXO)",
+    "developerCountry": "Мексика",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "17.7.12",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Visa"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Мексика"
+    ],
+    "verificationNotes": "Перепроверено 2026-11-02 по iTunes Lookup API (MX): название, продавец CADENA SERYS DE RECOLECCION SA DE CV, рейтинг 4.79, 176 904 оценки, версия 17.7.12 (релиз 20.10.2026), первый релиз 26.02.2021, iOS 15.6+, бесплатно — всё совпадает; сайт spinbyoxxo.com отвечает (HTTP 200); код закрыт. Замечаний нет.",
+    "appStoreRating": 4.79,
+    "googlePlayRating": null,
+    "ratingsCount": 176904,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.6+"
+  },
+  {
+    "name": "Banorte Móvil",
+    "slug": "banorte",
+    "website": "https://www.banorte.com",
+    "category": "payments",
+    "descriptionShort": "Мобильное приложение мексиканского банка Banorte (Grupo Financiero Banorte): счета, карты, переводы и платежи. Позволяет открыть счёт прямо из приложения и управлять финансами дистанционно.",
+    "descriptionLong": "Приложение даёт контроль над счетами и картами: просмотр балансов и движений, переводы (в том числе новым получателям и на карты/счета третьих лиц), платежи, открытие счёта из приложения. Доступ подтверждается токеном/паролем; в отзывах встречаются жалобы на сбои после обновлений и сложности входа из-за границы. Работает по аккаунту банка в облаке. Ограничения: сервис для клиентов Banorte в Мексике, интерфейс на испанском.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; банковские комиссии — по тарифам Banorte",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Grupo Financiero Banorte",
+    "developerCountry": "Мексика",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2026,
+    "latestVersion": "7.17.3.53792",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Мексика"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет. Ключевые факты (yearCreated 2010, версия 7.17.3.53792, рейтинги) веб-перепроверкой не подтверждены; googlePlayRating не заполнен, хотя приложение в Google Play есть.",
+    "appStoreRating": 4.43,
+    "googlePlayRating": 4.6,
+    "ratingsCount": 158709,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "BBVA México",
+    "slug": "bbva-mexico",
+    "website": "https://www.bbva.mx",
+    "category": "payments",
+    "descriptionShort": "Приложение BBVA México — крупнейшего банка Мексики: счета, карты, переводы, платежи услуг и кредиты. В 2025 году банк заявлял о 27 млн цифровых клиентов, приложение — одно из самых высоко оценённых в стране.",
+    "descriptionLong": "Приложение покрывает повседневные банковские операции: балансы и выписки, переводы, оплату услуг, управление картами, микрокредиты (по данным поиска — суммы от 200 до 6 200 MXN), а также операции с картами и счетами через профиль пользователя. Минимальные требования — Android 7+ или iOS 13+. Работает по аккаунту банка в облаке. Ограничения: обслуживание клиентов BBVA México, интерфейс на испанском; в отзывах пользователи критикуют навигацию, но банк фиксирует рекордный приток цифровых клиентов (2,9 млн только за январь–сентябрь 2025).",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; банковские комиссии — по тарифам BBVA México",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BBVA Bancomer, S.A.",
+    "developerCountry": "Мексика",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2026,
+    "latestVersion": "26.100.11",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Мексика"
+    ],
+    "verificationNotes": "Исправлено контролёром: slug «bbva-mxico»→«bbva-mexico» (опечатка) и грамматика в descriptionLong («операциям»→«операции»). По схеме остальное ок; факты о 27 млн цифровых клиентов и версиях веб-перепроверкой не подтверждены.",
+    "appStoreRating": 4.82,
+    "googlePlayRating": 4.8,
+    "ratingsCount": 5211462,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "Android 7+; iOS 13.0+"
+  },
+  {
+    "name": "Naranja X: Billetera Virtual",
+    "slug": "naranja-x",
+    "website": "https://www.naranjax.com",
+    "category": "payments",
+    "descriptionShort": "Цифровой кошелёк Naranja X (экс-Naranja) — одного из крупнейших цифровых банков Аргентины: бесплатный счёт с доходом на остаток, карты, переводы, платежи по QR и операции с долларами. Больше 5 млн пользователей уже в 2021 году.",
+    "descriptionLong": "Приложение объединяет счёт (billetera) с начислением процентов на остаток, кредитные и дебетовые карты Naranja X, переводы, оплату по QR, платежи услуг, кредиты, а также покупку и продажу долларов. Запущено в 2019 году как кошелёк Tarjeta Naranja, в мае 2021 бренд был переименован в Naranja X; конкурирует с Mercado Pago, Ualá и Personal Pay. Работает по аккаунту в облаке. Ограничения: сервис только для Аргентины, интерфейс на испанском.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (счёт и приложение); карты и кредиты — по тарифам Naranja X",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tarjeta Naranja S.A.",
+    "developerCountry": "Аргентина",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.128.1",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Tapi"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Аргентина"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет. Сомнения: интеграция «Tapi» и yearCreated 2019 не перепроверены; googlePlayRating не заполнен, хотя приложение в Google Play есть.",
+    "appStoreRating": 4.52,
+    "googlePlayRating": null,
+    "ratingsCount": 179230,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "Chek",
+    "slug": "chek",
+    "website": "https://chek.cl",
+    "category": "payments",
+    "descriptionShort": "Цифровой счёт (электронный кошелёк) чилийского Banco Ripley: виртуальная карта Chek Mastercard, платежи по QR, переводы и кэшбэк-скидки в экосистеме Ripley. Заявлялось более 1,4–1,5 млн пользователей.",
+    "descriptionLong": "Chek — счёт 100% цифрового формата от Banco Ripley: деньги вносятся на счёт (пополнение до заявленного лимита), тратятся картой Chek Mastercard (виртуальной и физической), платежами по QR в тысячах магазинов, переводами между людьми и в магазинах Ripley, включая скидки и возвраты на счёт. Приложение доступно на Android и iOS, поддерживается Google Pay. Ripley позиционировала Chek как базу для необанка и выпустила кредитную карту Chek. Ограничения: сервис привязан к Чили и экосистеме Ripley; по сообщениям 2026 года бесплатный формат счёта планировался к изменению или закрытию, сайт chek.cl на момент сбора данных (1 ноября 2026) не отвечал, поэтому текущий статус и свежие версии приложения подтвердить не удалось.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (счёт без комиссий по ранним описаниям); тарифы после изменений 2026 года не подтверждены",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Banco Ripley",
+    "developerCountry": "Чили",
+    "yearCreated": 2019,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "unknown",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Mastercard",
+      "Google Pay",
+      "PedidosYa"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Чили"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет; статус unknown оправдан. Сайт chek.cl не отвечал на дату сбора и при моей проверке 2026-11-02 (curl: HTTP 000); год запуска 2019, платформы и изменения тарифов 2026 года веб-перепроверкой не подтверждены; рейтинги null обоснованы.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Lulo - Maneja tus finanzas",
+    "slug": "lulo-bank",
+    "website": "https://lulobank.com",
+    "category": "payments",
+    "descriptionShort": "Приложение первого полностью цифрового банка Колумбии Lulo Bank (Grupo Gilinski): сберегательный счёт с высокой доходностью (заявлялось до 9,5% E.A.), кэшбэк с карты, цифровые доллары Lulo X. Около 650 тыс. клиентов на июль 2025 года.",
+    "descriptionLong": "Lulo Bank, открытый после бета-фазы в 2021 году и регулируемый Superintendencia Financiera de Colombia, предлагает бесплатный цифровой сберегательный счёт с ежедневным начислением процентов (ставка поднималась до 8% E.A., затем 9,5%), дебетовую карту с кэшбэком (0,5% за покупки, 3% в ресторанах по определённым дням), цифровые доллары Lulo X с доходом, а с 2025 года — зарплатный счёт Lulo Pro для компаний. Работает по аккаунту в облаке. Ограничения: сервис только для Колумбии, интерфейс на испанском, клиентская база (~650 тыс. в 2025) заметно меньше, чем у крупных банков.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (счёт и приложение); проценты и кэшбэк — по тарифам Lulo Bank",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Lulo Bank S.A.",
+    "developerCountry": "Колумбия",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.88.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Колумбия"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет. Сомнения: заявленные ставки (до 9,5% E.A.), год 2021 и ~650 тыс. клиентов не перепроверены; googlePlayRating не заполнен, хотя приложение в Google Play есть.",
+    "appStoreRating": 4.64,
+    "googlePlayRating": null,
+    "ratingsCount": 9622,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  },
+  {
+    "name": "Mi Bancolombia",
+    "slug": "bancolombia",
+    "website": "https://www.bancolombia.com",
+    "category": "payments",
+    "descriptionShort": "Новое мобильное приложение крупнейшего банка Колумбии Bancolombia, запущенное 8 января 2025 года вместо исторического приложения Bancolombia Personas (закрыто в марте 2025). Счета, карты, переводы, включая бесплатные переводы между Bancolombia и Nequi.",
+    "descriptionLong": "Mi Bancolombia — облачное приложение (за счёт чего оно легче прежнего) для более чем 30 млн клиентов банка: балансы, транзакции, переводы, переводы между Bancolombia и Nequi без комиссии, персонализация и перенесённая динамическая ключ-авторизация из старого приложения. Доступно на Google Play, App Store и App Gallery Huawei. Работает по аккаунту банка в облаке. Ограничения: обслуживание клиентов Bancolombia в Колумбии, интерфейс на испанском; рейтинг в стоках ниже, чем у предшественника, из-за проблем миграции (3,59 в App Store на дату сбора).",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; банковские комиссии — по тарифам Bancolombia",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bancolombia S.A.",
+    "developerCountry": "Колумбия",
+    "yearCreated": 2025,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.75.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Nequi"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Колумбия"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет. Сомнения: дата запуска 08.01.2025, закрытие старого приложения в марте 2025 и рейтинг 3.59 не перепроверены; googlePlayRating не заполнен, хотя приложение в Google Play есть.",
+    "appStoreRating": 3.59,
+    "googlePlayRating": null,
+    "ratingsCount": 12594,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 14.0+"
+  },
+  {
+    "name": "ueno bank",
+    "slug": "ueno-bank",
+    "website": "https://www.ueno.com.py",
+    "category": "payments",
+    "descriptionShort": "Приложение первого полностью цифрового банка Парагвая ueno bank: счета и карты открываются из приложения за секунды, без отделений. После интеграции с Banco Visión — около 2 млн пользователей (2024).",
+    "descriptionLong": "ueno bank запущен в 2019 году как первый банк Парагвая без отделений: цифровой сберегательный счёт, карты (к концу 2024 — миллион выпущенных карт), переводы, оплата услуг и платежи по QR, включая поддержку PIX QR; сервис работает круглосуточно, есть отдельное приложение для бизнеса (ueno bank empresas). В 2023–2024 годах банк интегрировался с Banco Visión при участии инвестора OTP Bank (инвестиции USD 30 млн, всего заявлено USD 120 млн в технологическую трансформацию), регулируется Центральным банком Парагвая. Работает по аккаунту в облаке. Ограничения: сервис только для Парагвая, интерфейс на испанском.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (счёт и приложение); карты и услуги — по тарифам ueno bank",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "UENO BANK S.A.",
+    "developerCountry": "Парагвай",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "25.7.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Pix"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Парагвай"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет. Сомнения: latestVersion 25.7.1 при yearLatestRelease 2026 — нумерация версии скорее указывает на 2025 год; интеграция «Pix» и данные по Banco Visión не перепроверены.",
+    "appStoreRating": 4.3,
+    "googlePlayRating": null,
+    "ratingsCount": 10874,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 14.0+"
+  },
+  {
+    "name": "Prex",
+    "slug": "prex",
+    "website": "https://www.prexcard.com",
+    "category": "payments",
+    "descriptionShort": "Цифровой счёт Prex с бимонетарными балансами (песо и доллары), бесплатной картой Mastercard (физической и виртуальной) и переводами, работающий в Уругвае, Аргентине и Чили. Около 5 млн пользователей в регионе (1,5 млн в Уругвае, более 3,2 млн в Аргентине).",
+    "descriptionLong": "Prex — счёт 100% бесплатного обслуживания: хранение денег в песо и долларах, переводы между пользователями и на карты, платежи по QR, оплата услуг, снятие наличных, виртуальная и физическая карта Mastercard. Первая версия приложения в уругвайском App Store датирована ноябрём 2014 года; сервис вырос из Уругвая в Аргентину и Чили и развивает международные функции (переводы за рубеж). Работает по аккаунту в облаке. Ограничения: отдельные приложения и условия для Уругвая и Аргентины, интерфейс на испанском, часть функций зависит от страны.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (счёт и карта); комиссии за отдельные операции (например, международные) — по тарифам Prex",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Prex",
+    "developerCountry": "Уругвай",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "10.80.00",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Mastercard"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Уругвай",
+      "Аргентина",
+      "Чили"
+    ],
+    "verificationNotes": "Проверено соответствие схеме — замечаний нет. Сомнения: yearCreated 2014, регионы (Уругвай, Аргентина, Чили) и ~5 млн пользователей не перепроверены; googlePlayRating не заполнен, хотя приложение в Google Play есть.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": 89930,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  }
+]

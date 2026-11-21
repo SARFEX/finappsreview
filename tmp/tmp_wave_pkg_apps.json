@@ -1,0 +1,592 @@
+{
+ "wave": {
+  "name": "Wave",
+  "slug": "wave",
+  "website": "https://www.waveapps.com",
+  "category": "invoicing",
+  "descriptionShort": "Wave is cloud accounting and invoicing for micro-businesses, freelancers and contractors: invoicing, estimates and accounting are free, while the paid Pro plan adds automatic bank transaction imports and priority support. It is owned by H&R Block, with the US and Canada as its main markets.",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter - free; Pro $19/month ($190/year); accounting/advisory services from $149/month; accepting payments 2.9% + $0.60 per transaction",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "receiptScanning",
+   "bankReconciliation",
+   "financialStatements",
+   "reportsAndCharts",
+   "payroll",
+   "billReminders",
+   "taxEstimates",
+   "sharedAccess",
+   "offlineMode"
+  ],
+  "developer": "Wave Financial Inc. (H&R Block)",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "shared",
+  "regions": [
+   "USA",
+   "Canada"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "Zapier",
+   "PayPal",
+   "Etsy"
+  ],
+  "dataExport": "yes",
+  "cashflowForecast": "no"
+ },
+ "xero": {
+  "name": "Xero",
+  "slug": "xero",
+  "website": "https://www.xero.com",
+  "category": "business-accounting",
+  "descriptionShort": "Xero is cloud accounting for small businesses, founded in 2006 in Wellington, New Zealand: invoices, bank feeds and reconciliation, expenses, reporting and multi-currency. It stands out with unlimited users on all plans and an ecosystem of hundreds of third-party apps.",
+  "pricingModel": "subscription",
+  "priceDetails": "USA (xero.com data, November 2026): Early $27/month (limits 20 invoices/5 accounts per month), Growing $59/month, Established $97/month (multi-currency, projects, expense claims); Xero Payroll - paid add-on $36/month + $6 per employee; unlimited users on all plans; Starter/Standard/Premium/Ultimate plans and prices vary in other markets; There is a trial period.",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "receiptScanning",
+   "bankReconciliation",
+   "clientPayments",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "expenseReports",
+   "taxEstimates",
+   "cashflowProjection",
+   "aiAssistant"
+  ],
+  "developer": "Xero Limited",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "teams",
+  "regions": [
+   "globally",
+   "New Zealand",
+   "Australia",
+   "United Kingdom",
+   "USA"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "Stripe",
+   "Hubdoc",
+   "GoCardless"
+  ],
+  "dataExport": "yes",
+  "cashflowForecast": "yes"
+ },
+ "zipbooks": {
+  "name": "ZipBooks",
+  "slug": "zipbooks",
+  "website": "https://zipbooks.com",
+  "category": "business-accounting",
+  "descriptionShort": "Cloud bookkeeping with strong invoicing for small business: double-entry accounting, invoices and estimates, bank connections, time tracking and business health reports. Notable for a free tier with unlimited invoices and smart categorization.",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter free (unlimited accounts); Smarter $15/month; Sophisticated $35/month; Accountant - upon request; card acceptance 2.9% + $0.30",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "autoCategorization",
+   "bankReconciliation",
+   "financialStatements",
+   "reportsAndCharts"
+  ],
+  "developer": "ZipBooks",
+  "status": "active",
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "teams",
+  "regions": [
+   "USA"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "Stripe",
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "cashflowForecast": "partly"
+ },
+ "quickbooks-solopreneur": {
+  "name": "QuickBooks Solopreneur",
+  "slug": "quickbooks-solopreneur",
+  "website": "https://quickbooks.intuit.com/solopreneur/",
+  "category": "business-accounting",
+  "descriptionShort": "A separate QuickBooks tier from Intuit for the self-employed and one-person business owners: income and expenses, splitting personal and business transactions, mileage and quarterly tax estimation. Launched in early 2024 as the successor to QuickBooks Self-Employed. It runs on the QuickBooks Online platform but is limited to a single user.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0/month (1 user; 2 invoices/month, 5 mileage trips/month, 1 contractor); Lite $20/month (promo $10/month for the first 3 months); annual payment with a ~10% discount (the exact annual amount is not disclosed on the page); The page also shows an upgrade to QuickBooks Simple Start $38/month (promo $19/month)",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "taxEstimates",
+   "invoicing",
+   "reportsAndCharts"
+  ],
+  "developer": "Intuit Inc.",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "no",
+  "regions": [
+   "USA"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "QuickBooks Online"
+  ],
+  "dataExport": "unknown",
+  "cashflowForecast": "unknown"
+ },
+ "freshbooks": {
+  "name": "FreshBooks",
+  "slug": "freshbooks",
+  "website": "https://www.freshbooks.com",
+  "category": "invoicing",
+  "descriptionShort": "FreshBooks is a cloud invoicing and accounting service for freelancers and service-based small businesses: invoices, time and expense tracking, online payment acceptance and reporting. It runs in the browser with iOS and Android apps and is sold by subscription.",
+  "pricingModel": "subscription",
+  "priceDetails": "Lite $23/month (up to 5 clients); Plus $43/month (up to 50 clients); Premium $70/month (unlimited clients); Select - upon request; Payroll $40/month + $6/month per user; Team Members $11/month per member; ~10% discount for annual payment; 30 days free",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "receiptScanning",
+   "billReminders",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "bankReconciliation",
+   "payroll",
+   "sharedAccess",
+   "offlineMode"
+  ],
+  "developer": "FreshBooks (2ndSite Inc.)",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "teams",
+  "regions": [
+   "globally"
+  ],
+  "languages": null,
+  "integrations": [
+   "Stripe",
+   "Gusto",
+   "Zapier"
+  ],
+  "dataExport": "yes",
+  "cashflowForecast": "no"
+ },
+ "freeagent": {
+  "name": "FreeAgent",
+  "slug": "freeagent",
+  "website": "https://www.freeagent.com",
+  "category": "business-accounting",
+  "descriptionShort": "FreeAgent is UK cloud accounting for freelancers, contractors, and micro-businesses: invoices, bank feeds, VAT, and self-filing of Self Assessment and Corporation Tax with HMRC. Owned by NatWest Group and free for that bank's customers.",
+  "pricingModel": "subscription",
+  "priceDetails": "about £33/month (~50% discount for the first 6 months); free for business clients of NatWest, RBS, Mettle, Ulster Bank; US version ~$27/month",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "bankReconciliation",
+   "reportsAndCharts",
+   "taxEstimates",
+   "taxFiling",
+   "sharedAccess"
+  ],
+  "developer": "FreeAgent (NatWest Group)",
+  "status": "active",
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "shared",
+  "regions": [
+   "United Kingdom",
+   "USA"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [],
+  "dataExport": "unknown",
+  "cashflowForecast": "partly"
+ },
+ "bonsai": {
+  "name": "Bonsai",
+  "slug": "bonsai",
+  "website": "https://www.hellobonsai.com",
+  "category": "invoicing",
+  "descriptionShort": "Bonsai is an all-in-one suite for freelancers and small studios: contracts with e-signature, proposals, invoices, payment acceptance, time and expense tracking, and CRM. Its distinguishing feature is covering the entire client workflow in one service.",
+  "pricingModel": "subscription",
+  "priceDetails": "Basic $15/user/month ($9 if billed annually); Essentials $25/user/month ($19); Premium $39/user/month ($29); Elite $59/user/month ($49, minimum 3 users); commission for online payments depends on the payment method",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "macos",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "reportsAndCharts"
+  ],
+  "developer": "Bonsai Technologies Inc. (owned by Zoom)",
+  "status": "active",
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "teams",
+  "regions": [
+   "globally",
+   "USA"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "Stripe",
+   "PayPal",
+   "QuickBooks",
+   "Xero",
+   "Zapier",
+   "Calendly",
+   "Slack"
+  ],
+  "dataExport": "yes",
+  "cashflowForecast": "unknown"
+ },
+ "gnucash": {
+  "name": "GnuCash",
+  "slug": "gnucash",
+  "website": "https://www.gnucash.org",
+  "category": "business-accounting",
+  "descriptionShort": "GnuCash is a free double-entry financial accounting program for personal finance and small business, released since 1998. It runs fully offline on the desktop: accounts, journal entries, statement reconciliation, budgets, investments and reporting. Distributed free under the GPL.",
+  "pricingModel": "free",
+  "priceDetails": "Free (free software)",
+  "openSource": true,
+  "license": "GPL",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android"
+  ],
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "investmentTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "invoicing",
+   "bankReconciliation",
+   "offlineMode"
+  ],
+  "developer": "GnuCash development team (open-source project)",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.17",
+  "bankSync": "yes",
+  "multiUser": "no",
+  "regions": [
+   "globally"
+  ],
+  "languages": null,
+  "integrations": null,
+  "dataExport": "yes",
+  "cashflowForecast": "no"
+ },
+ "manager": {
+  "name": "Manager",
+  "slug": "manager",
+  "website": "https://www.manager.io",
+  "category": "business-accounting",
+  "descriptionShort": "Manager is a free double-entry desktop accounting app for Windows, macOS and Linux with no limits on time, data volume or ads. A free self-hosted server edition and a cloud edition by subscription (flat $59/month) are optionally available. Dozens of interface languages are supported, including Russian.",
+  "pricingModel": "freemium",
+  "priceDetails": "Desktop — free with no time, usage or ad limits; Server — free self-hosted edition, source (FSL-1.1-Apache-2.0) and free ManagerServer builds for Windows/macOS/Linux are published in the official GitHub repository; the paid one-time Server model is no longer offered on manager.io; Cloud — one flat plan $59/month with unlimited users and businesses, 14-day free trial",
+  "openSource": true,
+  "license": "Other / NOASSERTION (custom license in the repository)",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "payroll",
+   "reportsAndCharts",
+   "financialStatements",
+   "multiCurrency",
+   "offlineMode"
+  ],
+  "developer": "NL Technologies Pty Ltd",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": "26.8.4.3664",
+  "bankSync": "no",
+  "multiUser": "teams",
+  "regions": [
+   "globally"
+  ],
+  "languages": [
+   "english",
+   "Russian",
+   "deutsch",
+   "français",
+   "español",
+   "Ukrainian"
+  ],
+  "integrations": [],
+  "dataExport": "yes",
+  "cashflowForecast": "partly"
+ },
+ "akaunting": {
+  "name": "Akaunting",
+  "slug": "akaunting",
+  "website": "https://akaunting.com",
+  "category": "business-accounting",
+  "descriptionShort": "Akaunting is free online accounting for small businesses and freelancers, available self-hosted or as a cloud service: invoices, expenses, budgets, banking, and clients. Source code under a Business Source License, with more than 10k stars on GitHub.",
+  "pricingModel": "open-core",
+  "priceDetails": "Self-hosted (on-premise): Standard free, Premium $72/year, Elite $168/year, Ultimate $684/year, lifetime licenses $756 (Premium), $1,764 (Elite), $7,224 (Ultimate); cloud: Standard $12/mo ($8 if paid annually), Premium $36 ($24), Elite $84 ($56), Ultimate $218/mo (according to akaunting.com/plans and akaunting.com/plans-on-premise, November 2026); paid modules in the App Store",
+  "openSource": true,
+  "license": "BSL (Business Source License)",
+  "platforms": [
+   "web"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "budgeting",
+   "payroll",
+   "reportsAndCharts"
+  ],
+  "developer": "Akaunting",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.3.0",
+  "bankSync": "unknown",
+  "multiUser": null,
+  "regions": [
+   "globally"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [],
+  "dataExport": "unknown",
+  "cashflowForecast": "unknown"
+ },
+ "accountedge": {
+  "name": "AccountEdge",
+  "slug": "accountedge",
+  "website": "https://www.accountedge.com",
+  "category": "business-accounting",
+  "descriptionShort": "AccountEdge Pro is desktop accounting for small businesses in the US and Canada, running locally on Mac and Windows. It includes sales, purchases, banking, payroll, inventory and time tracking. Access to data away from the office is provided through the AccountEdge Connect and AccountEdge Hosted cloud add-ons.",
+  "pricingModel": "subscription",
+  "priceDetails": "Pro $20/month; Network Edition $30/month (2 users); Hosted $50/month per user; Connect from $15/month; according to third-party data there is a one-time Pro license ~$399 and upgrades from ~$159",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "windows",
+   "macos",
+   "ios",
+   "web"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "payroll",
+   "timeTracking",
+   "reportsAndCharts",
+   "financialStatements",
+   "multiCurrency"
+  ],
+  "developer": "Acclivity LLC (owned by Priority Software)",
+  "status": "active",
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "bankSync": "yes",
+  "multiUser": "teams",
+  "regions": [
+   "USA",
+   "Canada"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "PowerBI"
+  ],
+  "dataExport": "yes",
+  "cashflowForecast": "partly"
+ },
+ "patriot-payroll": {
+  "name": "Patriot Payroll",
+  "slug": "patriot-payroll",
+  "website": "https://www.patriotsoftware.com/payroll/",
+  "category": "business-accounting",
+  "descriptionShort": "Patriot Payroll is an affordable cloud payroll from Patriot Software (Canton, Ohio) for American microbusinesses with 1 to 500 employees. The average payroll run takes under three minutes, with free direct deposit and unlimited payroll runs supported. Pricing is transparent: a base fee plus a small amount per employee paid.",
+  "pricingModel": "subscription",
+  "priceDetails": "Basic Payroll $17/month + $4 per paid employee; Full Service Payroll $37/month + $5 per employee; Time & Attendance and HR - $6/month + $2/employee each; $12/month for each additional state; 30-day trial, then 50% for 3 months",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "payroll",
+   "taxFiling",
+   "timeTracking",
+   "sharedAccess",
+   "reportsAndCharts"
+  ],
+  "developer": "Patriot Software, LLC",
+  "status": "active",
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "bankSync": "no",
+  "multiUser": "teams",
+  "regions": [
+   "USA"
+  ],
+  "languages": [
+   "english"
+  ],
+  "integrations": [
+   "QuickBooks",
+   "Vestwell",
+   "SimplyInsured",
+   "ERGO NEXT"
+  ],
+  "dataExport": "unknown",
+  "cashflowForecast": "no"
+ },
+ "wise": {
+  "name": "Wise",
+  "slug": "wise",
+  "website": "https://wise.com",
+  "category": "payments",
+  "descriptionShort": "An international money transfer service offering the mid-market exchange rate with a transparent fee on every transaction. The multi-currency account holds 40+ currencies, while the business version adds local bank details in 22 currencies. Founded in 2011 as TransferWise; 15.6 million customers.",
+  "pricingModel": "free",
+  "priceDetails": "No monthly fee; transfer/conversion commission depends on the currency - from 0.23% (average market rate + markup); Business - one-time activation fee 31 USD (tariffs for the USA; depends on the country of registration); cards ranging from free to one-time fees for additional cards.",
+  "openSource": false,
+  "license": null,
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "features": [
+   "multiCurrency",
+   "manualTransactions",
+   "p2pTransfers"
+  ],
+  "developer": "Wise (Wise Payments Limited)",
+  "status": "active",
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "bankSync": "no",
+  "multiUser": "teams",
+  "regions": [
+   "globally"
+  ],
+  "languages": [
+   "english",
+   "français",
+   "deutsch",
+   "español",
+   "magyar",
+   "polski",
+   "română",
+   "日本語"
+  ],
+  "integrations": [],
+  "dataExport": "unknown",
+  "cashflowForecast": "no"
+ }
+}

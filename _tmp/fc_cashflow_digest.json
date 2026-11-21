@@ -1,0 +1,195 @@
+==================== D:\Projects\finance-apps-directory\data\apps\batch-b048.json
+{
+ "name": "Float",
+ "slug": "float-2",
+ "website": "https://floatapp.com",
+ "category": "corporate-finance",
+ "descriptionShort": "Британский SaaS для прогнозирования денежного потока: ежедневная синхронизация с Xero и QuickBooks Online превращает фактические данные в скользящие прогнозы — 13-недельный, помесячный до 3 лет. Основан в 2012 году в Эдинбурге (Шотландия). Тарифы примерно от £99/мес, есть 14-дневный пробный период.",
+ "descriptionLong": "Float подключается к Xero и QuickBooks Online и на основе живых транзакций строит визуальные прогнозы движения денег: 13-недельный скользящий прогноз для краткосрочного управления ликвидностью и помесячный прогноз до 36 месяцев с недельной или дневной детализацией; поддерживаются сценарии «что если», бюджеты и план-факт. Позиционируется как «слой денежных решений» между бухгалтерией и отчётностью для финансовых команд растущих компаний.\nПродукт создан в 2012 году в Эдинбурге, Великобритания, и работает по подписке; официальные тарифы: Small Business от £99/мес (для компаний с выручкой до £2 млн), Growth £199/мес и Scale £295/мес при помесячной оплате (или £159 и £235/мес при годовой, −20%). Ограничения: только прогнозирование кэшфлоу поверх учётной системы — без собственных платежей, счетов и прямых банковских подключений.",
+ "pricingModel": "subscription",
+ "priceDetails": "Small Business от £99/мес (для компаний с выручкой до £2 млн); Growth £199/мес (£159/мес при годовой оплате); Scale £295/мес (£235/мес годовых, до 5 юрлиц); доп. юрлицо сверх лимита ≈£47–59/мес; тарифы также в USD/EUR/AUD; 14-дневный бесплатный пробный период.",
+ "openSource": false,
+ "license": null,
+ "sourceUrl": null,
+ "developer": "Float",
+ "developerCountry": "Великобритания",
+ "yearCreated": 2012,
+ "yearLatestRelease": null,
+ "latestVersion": null,
+ "status": "active",
+ "audience": [
+  "малый бизнес",
+  "средний бизнес"
+ ],
+ "platforms": [
+  "web"
+ ],
+ "userScale": "unknown",
+ "features": [
+  "budgeting",
+  "cashflowProjection",
+  "reportsAndCharts",
+  "sharedAccess"
+ ],
+ "cashflowForecast": "yes",
+ "e2eEncryption": "no",
+ "deviceSync": "yes",
+ "multiUser": "teams",
+ "bankSync": "no",
+ "integrations": [
+  "Xero",
+  "QuickBooks Online"
+ ],
+ "dataExport": "unknown",
+ "api": "unknown",
+ "languages": null,
+ "regions": [
+  "Великобритания",
+  "глобально"
+ ],
+ "verificationNotes": "Глубокая проверка 2026-09 по floatapp.com/pricing: priceDetails переписаны (названия Essentials/Enterprise устарели; Small Business от £99, Growth £159/£199, Scale £235/£295 — годовые/помесячные); pricingUrl заполнен; integrations уточнены (QuickBooks → QuickBooks Online; официальный FAQ: только Xero и QBO, Sage Intacct/iplicit в разработке; FreeAgent от сторонних источников официальным сайтом не подтверждён — не добавлен). multiUser teams подтверждён (роли Admin/Editor/Viewer). e2eEncryption → no: заявлено шифрование при передаче и хранении, сквозное не заявлено. Сайт заявляет «независимый аудит по поддерживаемому правительством Великобритании стандарту» без названия схемы — certifications оставлен null. При первом обращении TLS-сертификат сайта отдавал ошибку «not yet valid»; через альтернативный ридер страница доступна, продукт активен.",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "dataMonetization": "unknown",
+ "dataStorage": "cloud",
+ "certifications": null,
+ "supportChannels": [
+  "email",
+  "chat",
+  "help-center"
+ ],
+ "importFormats": null,
+ "pricingUrl": "https://www.floatapp.com/pricing/",
+ "minRequirements": null
+}
+==================== D:\Projects\finance-apps-directory\data\apps\batch-b049.json
+{
+ "name": "Cash Flow Frog",
+ "slug": "cash-flow-frog",
+ "website": "https://www.cashflowfrog.com",
+ "category": "corporate-finance",
+ "descriptionShort": "Cash Flow Frog — облачный сервис прогнозирования денежного потока, который подключается к бухгалтерским системам (QuickBooks, Xero и др.) и автоматически строит «живой» скользящий прогноз до 36 месяцев. Инструмент для растущих малых и средних компаний, бухгалтеров и консультантов. Выделяется автогенерацией прогноза без таблиц и ручного ввода, сценарным планированием «что если» и оценкой VAT/GST.",
+ "descriptionLong": "Сервис синхронизирует исторические данные из QuickBooks Online, QuickBooks Desktop, Xero, Sage Intacct, Zoho Books, FreshBooks и Odoo (а также банковские фиды через Plaid) и на их основе строит автоматические прогнозы с горизонтом от недели до трёх лет, прогнозируемые транзакции и сценарные симуляции. Доступны консолидация по нескольким юрлицам, разбивка по классам/подразделениям, отчёты о денежном потоке, план-факт анализ, оповещения о падении кэша ниже порога и оценка VAT/GST для квартального налогового планирования; в 2026 году заявлен AI-коннектор (MCP) для работы с прогнозом через Claude, ChatGPT, Copilot и Gemini. Есть бесплатный план без ограничения по времени, платный Pro тарифицируется по выручке компании; заявлены ISO 27001 и GDPR. Основные языки и поддержка ориентированы на англоязычный рынок; прямая работа без подключения бухгалтерии ограничена импортом из Excel.",
+ "pricingModel": "freemium",
+ "priceDetails": "Free (без ограничения по времени); Pro от $69/мес (выручка до $1 млн) до $249/мес (выручка свыше $20 млн), ~20% скидка при годовой оплате",
+ "openSource": false,
+ "license": null,
+ "sourceUrl": null,
+ "developer": "Cash Flow Frog",
+ "developerCountry": "Израиль",
+ "yearCreated": 2015,
+ "yearLatestRelease": 2026,
+ "latestVersion": null,
+ "status": "active",
+ "audience": [
+  "малый бизнес",
+  "средний бизнес",
+  "бухгалтеры"
+ ],
+ "platforms": [
+  "web"
+ ],
+ "userScale": "unknown",
+ "features": [
+  "cashflowProjection",
+  "reportsAndCharts",
+  "taxEstimates",
+  "goals",
+  "sharedAccess"
+ ],
+ "cashflowForecast": "yes",
+ "e2eEncryption": "unknown",
+ "deviceSync": "yes",
+ "multiUser": "shared",
+ "bankSync": "yes",
+ "integrations": [
+  "QuickBooks Online",
+  "QuickBooks Desktop",
+  "Xero",
+  "Sage Intacct",
+  "Zoho Books",
+  "FreshBooks",
+  "Odoo",
+  "Plaid"
+ ],
+ "dataExport": "partly",
+ "api": "unknown",
+ "languages": null,
+ "regions": [
+  "глобально"
+ ],
+ "verificationNotes": "Схемная проверка пройдена (поля, типы, allowedValues — без ошибок). По вебу в этой итерации не перепроверялся; certifications ISO 27001/GDPR и цены Pro ($69–249/мес) взяты исследователем со слов сайта и контролёром не проверены.",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "dataMonetization": "unknown",
+ "dataStorage": "cloud",
+ "certifications": [
+  "ISO 27001",
+  "GDPR"
+ ],
+ "supportChannels": null,
+ "importFormats": [
+  "Excel"
+ ],
+ "pricingUrl": "https://www.cashflowfrog.com/pricing",
+ "minRequirements": null
+}
+==================== D:\Projects\finance-apps-directory\data\apps\batch-b051.json
+{
+ "name": "Fathom",
+ "slug": "fathom",
+ "website": "https://fathomhq.com",
+ "category": "corporate-finance",
+ "descriptionShort": "Fathom — облачная платформа финансовой аналитики и управленческой отчётности: KPI-дашборды, отчёты для руководства, анализ и прогноз денежных потоков, консолидация нескольких компаний. Работает поверх Xero, QuickBooks, Sage и MYOB. Адресована владельцам бизнеса, финансовым директорам и бухгалтерским фирмам.",
+ "descriptionLong": "Fathom превращает данные учётных систем в управленческие отчёты и дашборды KPI: настраиваемые отчёты с собственным брендом, бенчмаркинг показателей, цели и стратегии, анализ рентабельности, а также трёхстороннее (three-way) прогнозирование — P&L, баланс и денежный поток с прогнозом до трёх лет. Поддерживает консолидацию нескольких организаций с внутригрупповыми исключениями. Интеграции: Xero, QuickBooks Online и Desktop, Sage, MYOB.\nПродукт облачный; основан в 2010 году в Австралии (Брисбен) братьями Watson, в августе 2022 года куплен британской группой The Access Group. На странице тарифов заявляется «110,000+ businesses worldwide» (число растёт от ~95 тыс. в 2024-м). Цены зависят от числа подключённых компаний; 1 августа 2022 года Fathom перестал входить в подписку QuickBooks Advanced. Интерфейс только английский — приложение не ведёт первичный учёт и работает только как надстройка.",
+ "pricingModel": "subscription",
+ "priceDetails": "Starter ~$48-50/мес; Silver ~$250/мес; Gold ~$360/мес; Platinum ~$650/мес — итоговая цена зависит от числа подключённых компаний (по обзорам $39-80 за компанию/мес); есть пробный период",
+ "openSource": false,
+ "license": null,
+ "sourceUrl": null,
+ "developer": "Fathom (The Access Group)",
+ "developerCountry": "Австралия",
+ "yearCreated": 2010,
+ "yearLatestRelease": 2025,
+ "latestVersion": null,
+ "status": "active",
+ "audience": [
+  "малый бизнес",
+  "средний бизнес",
+  "бухгалтеры"
+ ],
+ "platforms": [
+  "web"
+ ],
+ "userScale": "100k-1M",
+ "features": [
+  "reportsAndCharts",
+  "cashflowProjection",
+  "financialStatements",
+  "goals"
+ ],
+ "cashflowForecast": "yes",
+ "e2eEncryption": "no",
+ "deviceSync": "yes",
+ "multiUser": "teams",
+ "bankSync": "no",
+ "integrations": [
+  "Xero",
+  "QuickBooks Online",
+  "QuickBooks Desktop",
+  "Sage",
+  "MYOB"
+ ],
+ "dataExport": "partly",
+ "api": "no",
+ "languages": [
+  "english"
+ ],
+ "regions": [
+  "глобально"
+ ],
+ "verificationNotes": "Структурная проверка по схеме пройдена скриптом 2026-11-01; по вебу ключевые факты не перепроверялись. Сомнительно: тарифы «Starter ~$48-50 … Platinum ~$650» — из сторонних обзоров, на fathomhq.com/pricing контролёром не сверялись; покупка The Access Group (август 2022) и «110,000+ businesses worldwide» не проверены по первоисточнику.",
+ "minRequirements": null
+}

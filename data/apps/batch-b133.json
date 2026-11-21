@@ -1,0 +1,742 @@
+[
+  {
+    "name": "Paymob",
+    "slug": "paymob",
+    "website": "https://paymob.com",
+    "category": "payments",
+    "descriptionShort": "Paymob — египетский платёжный шлюз и провайдер кассовых решений для онлайн- и офлайн-продавцов. Предлагает более 50 способов оплаты: карты, мобильные кошельки, рассрочку, QR и POS-терминалы. Работает в Египте, Саудовской Аравии, Омане и ОАЭ.",
+    "descriptionLong": "Paymob (основана в 2015 году в Каире) — всеканальный (omnichannel) платёжный провайдер для бизнеса: приём онлайн-платежей через API и плагины, платёжные ссылки, а также офлайн-приём через POS-терминалы и кассовые решения. По заявлениям компании обслуживает около 350 000 продавцов и занимает значительную долю рынка платёжной фасилитации в Египте; в январе 2025 года получила лицензию центрального банка ОАЭ на розничные платёжные услуги.\nПродукт предназначен для продавцов (малый бизнес, маркетплейсы, крупные предприятия), а не для физических лиц: интерфейс — веб-панель продавца, комиссии взимаются за успешную транзакцию и зависят от рынка, объёма и типа бизнеса. Точные тарифы публикуются не везде — обычно по согласованию с продажами.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия за успешную транзакцию: Египет ~2.75% + 2 EGP; ОАЭ 2.9% + AED 1 за транзакцию; без обязательной месячной платы (в ОАЭ плата AED 110/мес при обороте ниже AED 10 000). Точные тарифы — по согласованию",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paymob",
+    "developerCountry": "Египет",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "Египет",
+      "Саудовская Аравия",
+      "Оман",
+      "ОАЭ"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме (поля/типы/allowedValues/slug/кросс-правила) и внутренняя согласованность; веб-проверка не проводилась. Сомнения: pricingModel «freemium» условен (pay-as-you-go); multiUser null — у панели продавца вероятны роли, не проверено; regions могут быть неполны (упоминания Пакистана/Бахрейна не проверены); 350k продавцов согласуется с userScale «100k-1M».",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Paystack",
+    "slug": "paystack",
+    "website": "https://paystack.com",
+    "category": "payments",
+    "descriptionShort": "Paystack — нигерийский платёжный шлюз для приёма онлайн- и офлайн-платежей бизнесом в Африке. Поддерживает карты, банковские переводы, USSD и мобильные деньги, предоставляет API и дашборд. С 2020 года принадлежит Stripe.",
+    "descriptionLong": "Paystack основана в 2015 году в Лагосе (Ezra Olubi, Shola Akinlade) и в 2020 году приобретена Stripe. Продукт — платёжная инфраструктура для бизнеса: API, плагины для интернет-магазинов, платёжные страницы и ссылки, счета (invoices), а также инструменты для офлайн-приёма. Управление платежами — через веб-дашборд; мобильное приложение продавца отсутствует (в магазинах приложений продуктов Paystack нет).\nМодель оплаты — pay-as-you-go: плата только за успешные транзакции, без ежемесячных и интеграционных сборов. Локальные тарифы действуют в нигерийских найрах, для международных платежей ставка выше. Ориентирована на онлайн-бизнес и разработчиков; физическим лицам для личных переводов не подходит.",
+    "pricingModel": "freemium",
+    "priceDetails": "Local: 1.5% + ₦100 за транзакцию (плата ₦100 не взимается при сумме ниже ₦2500, максимум ₦2000 за транзакцию); international: 3.9% + ₦100; без ежемесячных платежей (pay-as-you-go)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paystack (дочерняя компания Stripe)",
+    "developerCountry": "Нигерия",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "clientPayments",
+      "invoicing"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Shopify",
+      "WooCommerce",
+      "Wix",
+      "Zapier",
+      "Xero",
+      "Chargebee",
+      "BigCommerce"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Нигерия",
+      "Гана",
+      "ЮАР",
+      "Кения",
+      "Кот-д’Ивуар"
+    ],
+    "verificationNotes": "Контролёр 2026-11: веб-проверено paystack.com/pricing (тарифы совпадают дословно: local 1.5%+₦100, ₦100 не берётся при сумме <₦2500, cap ₦2000; international 3.9%+₦100; нулевые месячные/integration-сборы; в футере «Paystack is a Stripe company») и paystack.com/integrations. Исправлено: integrations (были Stripe — материнская компания, и карточные сети Visa/Mastercard/Verve; заменено на реальный список с официальной страницы), regions уточнены по прайсингу (NG/GH/KE/ZA/CI), userScale «100k-1M» по «Over 200,000 businesses» на сайте, multiUser «teams» по «granular user permissions… member of your team». Сомнение: pricingModel «freemium» условен — фактически pay-as-you-go; релизы/версии не проверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://paystack.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Flutterwave",
+    "slug": "flutterwave",
+    "website": "https://flutterwave.com",
+    "category": "payments",
+    "descriptionShort": "Flutterwave — платёжная инфраструктура для бизнеса и переводов по всей Африке. Предлагает приём платежей через API, платёжные ссылки, счета, POS и мобильное приложение для продавцов. Обрабатывает сотни тысяч платежей ежедневно.",
+    "descriptionLong": "Flutterwave основана в 2016 году (Лагос/Сан-Франциско) и является одним из крупнейших африканских финтехов с оценкой около $3 млрд. Продукты включают Flutterwave for Business (приём платежей и выплаты), мобильное приложение продавца на Android и iOS, сервис переводов Barter и Send для физлиц. Компания заявляет о десятках миллионов обработанных транзакций и способности обрабатывать до 20 млн API-вызовов в день.\nКомиссии за транзакцию различаются по стране и способу оплаты (например, локальные карты в Нигерии ~1.4% с потолком, международные ~3.8%). Продукт ориентирован на бизнес и разработчиков через API; потребительские сервисы переводов — дополнение к основному шлюзу.",
+    "pricingModel": "freemium",
+    "priceDetails": "Нигерия: локальные платежи 2% (1.4% transaction fee + 0.6% platform fee); международные 4.8%; переводы ₦10/₦25/₦50 по сумме; в США локальные 2.9%, международные 4.8%. Без месячных сборов; в Нигерии сверх тарифа НДС 7.5%",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Flutterwave",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments",
+      "invoicing",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [
+      "Visa",
+      "Mastercard",
+      "Verve"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Африка",
+      "США",
+      "Канада",
+      "Египет",
+      "Европа"
+    ],
+    "verificationNotes": "Контролёр 2026-11: веб-проверено flutterwave.com/us/pricing и /ng/pricing, Wikipedia. Исправлено: pricingUrl (была ссылка /cm/support/pricing/... на несуществующий путь; официальная страница — /ng/pricing), priceDetails по официальным тарифам (Нигерия local 2% = 1.4%+0.6% platform fee, international 4.8% — в записи было ~1.4% и ~3.8%), developerCountry «США» (штаб-квартира Сан-Франциско, Wikipedia; юрлица: Flutterwave Payments LLC — FinCEN, и Flutterwave Technology Solutions Ltd — ЦБ Нигерии), yearLatestRelease 2026 (апрель 2026 — лицензия микрокредитора ЦБ Нигерии; сайт активен), regions расширены (на сайте страны США/Великобритания/ЕС/Египет + операции в 29+ странах Африки), certifications по официальному разделу безопасности (ISO 27001 & 22301, PA DSS & PCI DSS). Сомнение: userScale оставлен unknown — числа пользователей нет («500k+ платежей в день» не равно числу пользователей); разработки 2026 г. (покупка Mono, стейблкоин-кошельки) в описание не вносились.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "ISO 27001",
+      "ISO 22301",
+      "PCI DSS",
+      "PA DSS"
+    ],
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://flutterwave.com/ng/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "LemFi",
+    "slug": "lemfi",
+    "website": "https://lemfi.com",
+    "category": "payments",
+    "descriptionShort": "LemFi (ранее Lemonade Finance) — приложение для международных переводов африканской и азиатской диаспоры. Отправка на банковские счета и мобильные кошельки в 30+ странах без комиссии в большинстве коридоров. Заработок строится на марже курса обмена.",
+    "descriptionLong": "LemFi основана в 2020 году как Lemonade Finance (Ridwan Olalere, Razaq Ahmed), штаб-квартира в Лондоне; ребрендинг в LemFi в августе 2023-го. Приложение позволяет отправлять деньги из США, Великобритании, Канады, Австралии и ряда стран Европы получателям в Африке и Азии (Нигерия, Гана, Кения, Индия, Египет и др.); к концу 2025 года заявлено более 2 млн клиентов и свыше $2 млрд ежемесячного объёма транзакций. В Великобритании также доступны сбережения и кредит (по критериям допуска), покупка eSIM.\nОсновное предложение — переводы без комиссии в большинстве коридоров: пользователь видит курс и сбор перед подтверждением, доход сервис получает в основном с маржи курса обмена. Приложение для физических лиц; бизнес-функций и публичного API нет.",
+    "pricingModel": "freemium",
+    "priceDetails": "Переводы без комиссии в большинстве коридоров; часть направлений — с комиссией (показывается до подтверждения); доход — за счёт маржи обменного курса",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "LemFi (Lemonade Finance)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Великобритания",
+      "Канада",
+      "Австралия",
+      "ЕС",
+      "Африка",
+      "Азия"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: appStoreRating 4.8 / googlePlayRating 4.58 / ratingsCount 62000 не перепроверены по сторам; «переводы без комиссии» — отсюда условный pricingModel «freemium»; userScale «1M-10M» опирается на заявления разработчика (2+ млн клиентов).",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 4.58,
+    "ratingsCount": 62000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Mukuru",
+    "slug": "mukuru",
+    "website": "https://www.mukuru.com",
+    "category": "payments",
+    "descriptionShort": "Mukuru — южноафриканский сервис денежных переводов и сопутствующих финансовых услуг, работающий с 2004 года. Отправка денег в 60+ стран через приложение и сеть из 320 000+ пунктов приёма и выдачи. Также предлагает транзакционный счёт и карту в ЮАР.",
+    "descriptionLong": "Mukuru основана в 2004 году в Кейптауне и позиционирует себя как «remittance-led neobank»: помимо переводов компания запустила в ЮАР Mukuru Account & Card — транзакционный счёт с картой и реальными платежами. Заявлено более 17 млн клиентов по Африке, Азии и Европе, свыше 100 млн обработанных транзакций и годовые потоки платежей порядка $3.5–4 млрд.\nПереводы отправляются из ЮАР, Великобритании и других стран в более чем 60 государств; получение — наличными в сети пунктов (включая 1000+ «Orange Booths»), на счёт или в кошелёк. Комиссия прозрачна и рассчитывается калькулятором на сайте: фиксированный сбор за перевод плюс маржа курса. Приложение — для физлиц; главный упор — наличная выдача в Африке, поэтому для внутриевропейских переводов сервис менее характерен.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия за перевод зависит от коридора и способа оплаты (пример: £500 из Великобритании в ЮАР ≈ £6.89 при пополнении с банковского счёта), плюс маржа обменного курса; точная цена — в калькуляторе на сайте",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Mukuru",
+    "developerCountry": "ЮАР",
+    "yearCreated": 2004,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "ЮАР",
+      "Великобритания",
+      "Африка",
+      "Азия",
+      "Европа",
+      "США"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: «17 млн клиентов» и userScale «>10M» — заявления разработчика; googlePlayRating 4.5 не перепроверен; годовые потоки $3.5–4 млрд не проверены; pricingModel «freemium» условен (переводы платные).",
+    "appStoreRating": null,
+    "googlePlayRating": 4.5,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Ozow",
+    "slug": "ozow",
+    "website": "https://ozow.com",
+    "category": "payments",
+    "descriptionShort": "Ozow — южноафриканский сервис мгновенных банковских платежей (pay-by-bank / instant EFT) для интернет-магазинов и счетов. Покупатель платит напрямую из своего банковского профиля, продавец получает подтверждение мгновенно. Работает также в Намибии.",
+    "descriptionLong": "Ozow основана в 2014 году (Thomas Pays, Mitchell Dauncey, Lyle Eckstein) и работает как автоматизированный EFT-шлюз: оплата производится напрямую с банковского счёта покупателя без карт, что дешевле традиционного эквайринга. Дополнительные направления — платежи по международным картам, BNPL-сервис Happypay и инициативы в области open banking.\nПродукт B2B: интеграция для магазинов через API и плагины, тарификация — процент за транзакцию без ежемесячных и setup-платежей. Для конечного покупателя оплата бесплатна. Сервис привязан к банкам ЮАР/Намибии и вне этих рынков не работает.",
+    "pricingModel": "freemium",
+    "priceDetails": "Instant EFT ~1.5% за транзакцию (минимум R1.00); международные карты ~3.5%; без ежемесячных, setup-платежей и минимального объёма",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Ozow (Pty) Ltd",
+    "developerCountry": "ЮАР",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "ЮАР",
+      "Намибия"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: тарифы (instant EFT ~1.5%, мин. R1.00; карты ~3.5%) не перепроверены по сайту; multiUser null; integrations пусты — вероятно, есть плагины для магазинов, не проверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://ozow.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Yoco",
+    "slug": "yoco",
+    "website": "https://www.yoco.com",
+    "category": "payments",
+    "descriptionShort": "Yoco — южноафриканская платформа приёма карт и цифровых платежей для малого бизнеса. Включает POS-терминалы, приложение для продаж и аналитики, платёжные ссылки, счета и онлайн-платежи. Плата — только за транзакции, без месячных сборов.",
+    "descriptionLong": "Yoco основана в 2015 году в Кейптауне с целью сделать приём карт доступным для малых предприятий ЮАР (на момент запуска карты принимало лишь ~300 000 из ~6 млн малых бизнесов). Сегодня это «все-в-одном» платформа: карточные терминалы, POS-приложение, приложение «Yoco: Run & Grow Your Business» с историей продаж, платёжными ссылками, счетами и отчётами по выручке, товарам и сотрудникам, а также онлайн-платежи для интернет-магазинов.\nТарификация — процент за транзакцию (~2.55–2.95% онлайн), без месячных и setup-платежей; терминалы приобретаются отдельно. Компания заявляет о сообществе 200 000+ южноафриканских бизнесов и сотнях тысяч обслуживаемых продавцов. Продукт работает только на рынке ЮАР и не предназначен для личных финансов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Онлайн-платежи ~2.55–2.95% за транзакцию; без ежемесячной платы, setup-сборов и обязательств; POS-терминалы продаются отдельно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Yoco",
+    "developerCountry": "ЮАР",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "clientPayments",
+      "invoicing",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "ЮАР"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: комиссии 2.55–2.95% и «200 000+ бизнесов» не перепроверены по сайту; multiUser null (сотрудники/роли у терминалов — не проверено).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "SnapScan",
+    "slug": "snapscan",
+    "website": "https://www.snapscan.co.za",
+    "category": "payments",
+    "descriptionShort": "SnapScan — южноафриканское приложение QR-платежей: покупатель платит продавцу, отсканировав QR-код со смартфона, без наличных и карт. Для покупателей приложение бесплатно, продавцы платят комиссию за транзакцию.",
+    "descriptionLong": "SnapScan запущено в 2013 году в ЮАР и стало одним из первых массовых QR-платёжных сервисов страны. Покупатель сканирует QR-код продавца, вводит сумму и подтверждает оплату; коды SnapScan также принимаются в некоторых банковских приложениях (например, Nedbank), что делает сервис частично совместимым с другими QR-платёжными системами. В 2023 году компания добавила физический POS-терминал, выйдя за пределы QR.\nМодель: приложение для покупателей бесплатное; продавцы платят комиссию с транзакции, ступенчато снижающуюся с ростом оборота (от 2.95% без НДС до ~2.55%). Сервис ограничен южноафриканским рынком.",
+    "pricingModel": "freemium",
+    "priceDetails": "Для покупателей бесплатно; для продавцов комиссия 2.95% (excl. VAT), снижается до ~2.55% при большем обороте предыдущего месяца",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "SnapScan",
+    "developerCountry": "ЮАР",
+    "yearCreated": 2013,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Nedbank"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "ЮАР"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: yearLatestRelease null при status=active — свежесть не проверена; комиссия 2.95%→2.55%, POS-терминал 2023 и integration Nedbank не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "payit",
+    "slug": "payit",
+    "website": "https://payit.ae",
+    "category": "payments",
+    "descriptionShort": "payit — цифровой кошелёк банка First Abu Dhabi Bank (FAB) из ОАЭ. Позволяет переводить деньги, оплачивать покупки и счета, отправлять деньги за рубеж и оформлять виртуальную карту. Кошелёк открыт для жителей ОАЭ любого банка, от 18 лет.",
+    "descriptionLong": "payit запущен FAB как первый полнофункциональный цифровой кошелёк ОАЭ (по данным поиска — в 2018 году; позднее продукт заметно расширялся). Пользователи могут отправлять и получать деньги, платить по QR, оплачивать госуслуги (интеграция с E-Dirham), пополнять мобильные счета через Ding (первый кошелёк MENA с международными пополнениями), совершать локальные и международные покупки картой Letsgo Payit (виртуальная карта, март 2023), а также пользоваться функцией Send Now Pay Later — отсрочкой погашения международных переводов на 30 дней.\nКошелёк в основном бесплатный, с минимальными комиссиями за отдельные операции (полное расписание сборов — на сайте); доступен жителям ОАЭ с 18 лет независимо от банка обслуживания. Приложения есть на Android, iOS и Huawei AppGallery; заявлено более 1 млн пользователей. География функциональности привязана к ОАЭ.",
+    "pricingModel": "free",
+    "priceDetails": "Кошелёк в основном бесплатный; минимальные комиссии за отдельные транзакции и переводы баланса (расписание Payit Plus — на официальном сайте)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "First Abu Dhabi Bank (FAB)",
+    "developerCountry": "ОАЭ",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Ding",
+      "E-Dirham"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "verificationNotes": "Контролёр 2026-11: веб-проверено payit.ae (кошелёк «powered by» FAB; «No registration fees / No minimum balance»; на сайте нет отдельной страницы тарифов) и поиск по новостям (запуск март 2018, Khaleej Times — «первый полнофункциональный цифровой кошелёк ОАЭ»; yearCreated 2018 подтверждён). Исправлено: pricingUrl → null (по схеме — null, если отдельной страницы тарифов нет). Сомнения: Huawei AppGallery упомянута в описании, на сайте бейдж не подтверждён; userScale «1M-10M» сайтом не подтверждён (счётчики «00+» не заполнены); есть комиссии за часть операций — pricingModel «free» условен.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "BenefitPay",
+    "slug": "benefitpay",
+    "website": "https://benefit.bh/Personal/benefitpay",
+    "category": "payments",
+    "descriptionShort": "BenefitPay — национальное платёжное приложение Бахрейна от компании BENEFIT, запущенное в 2019 году. Объединяет мгновенные переводы Fawri/Fawri+, QR-оплату в магазинах и оплату счетов через Fawateer. Заявлено 1.3 млн активных пользователей.",
+    "descriptionLong": "BenefitPay — мобильное приложение национальной платёжной сети Бахрейна BENEFIT (компания основана в 1997 году 17 коммерческими банками как национальный ATM/POS-переключатель); само приложение запущено в 2019 году и обновлено в мае 2023-го. Через приложение доступны мгновенные переводы Fawri и Fawri+ (24/7, включая P2P), QR-платежи продавцам и на АЗС, оплата счетов и Digital Direct Debit через Fawateer, а также запланированные переводы. Есть версия для бизнеса: продавцы привязывают корпоративные счета и подключают устройства сотрудников.\nМасштаб: по данным BENEFIT, 1.3 млн активных пользователей в Бахрейне; в 2025 году через BenefitPay прошло 466 млн транзакций на сумму 10.2 млрд бахрейнских динаров. Функциональность работает только в Бахрейне и привязана к местным банкам; в приложении действует рекламный формат для бизнеса (Story Highlights).",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; тарифы на переводы и платежи определяются банками Бахрейна",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BENEFIT Company (The Bahrain Banking Services Company)",
+    "developerCountry": "Бахрейн",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Fawri",
+      "Fawateer"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "Бахрейн"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: dataMonetization «ads» основано на рекламном формате Story Highlights — классификация спорна; метрики (1.3 млн пользователей, 466 млн транзакций за 2025) — заявления разработчика, не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Zain Cash",
+    "slug": "zain-cash",
+    "website": "https://www.zaincash.jo",
+    "category": "payments",
+    "descriptionShort": "Zain Cash — мобильный кошелёк телеком-оператора Zain: в Иордании работает с начала 2010-х как один из первых лицензированных кошельков страны (позже аналогичный сервис запущен в Ираке). Поддерживает переводы, оплату счетов, QR-платежи и снятие наличных через агентов.",
+    "descriptionLong": "Zain Cash в Иордании — лицензированный сервис мобильных платежей («мудариб») под эгидой Zain Jordan; по данным Центрального банка Иордании и профильных публикаций кошелёк запущен около 2013 года (в пресс-релизе Mastercard 2025 года фигурирует 2011-й — источник даёт разные даты). Через кошелёк можно пополнять счёт и снимать наличные в отделениях Zain и у агентской сети, переводить деньги, оплачивать коммунальные и прочие счета, пополнять мобильный телефон, платить по QR в магазинах и онлайн, получать зарплаты; есть браслет Zain Cash для безналичной оплаты школьниками.\nСчёт могут открыть как граждане и резиденты, так и туристы и беженцы — сервис ориентирован на финансовую инсплюзивность. Комиссии зависят от операции и показываются отправителю до подтверждения; точный год запуска в источниках расходится, надёжных данных о числе пользователей не найдено.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссии зависят от типа операции (переводы, снятие наличных и т.д.) и показываются перед подтверждением; в отдельных партнёрских (гуманитарных) программах снятие наличных бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Zain Jordan (Zain Group)",
+    "developerCountry": "Иордания",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Mastercard"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "Иордания",
+      "Ирак"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: год запуска расходится в источниках (2011 vs ~2013, отражено в описании); userScale unknown — надёжных данных нет; связь с иракским Zain Cash требует уточнения при актуализации.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Whish Money",
+    "slug": "whish-money",
+    "website": "https://whish.money",
+    "category": "payments",
+    "descriptionShort": "Whish Money — ливанский электронный кошелёк «всё в одном»: переводы по стране и за рубеж, оплата счетов и пополнений, ваучеры и карта Whish Visa. Заявлено более 2 млн пользователей; лицензирован Центробанком Ливана.",
+    "descriptionLong": "Whish Money — цифровой кошелёк и сервис денежных переводов из Ливана. По данным Embedded Finance Index, компания основана в 2019 году как WOO CASH SAL и ребрендирована в Whish Money в 2021-м при запуске кошелька (само iOS-приложение могло появиться раньше — точных данных нет). Пользователи отправляют и получают переводы локально и международно (сеть 500 000+ точек; через TerraPay — мгновенные переводы в кошельки и на счета в 150+ странах; интеграции Visa/Mastercard Move для трансграничных платежей в 50+ странах), оплачивают счета и пополнения, покупают ваучеры и расплачиваются картой Whish Visa «в любой валюте по официальному курсу»; есть молодёжные счета до 18 лет с лимитом баланса $3000.\nСервис регулируется Центробанком Ливана; в 2025 году получены финансовые лицензии в Канаде (первое разрешение за пределами Ливана). Комиссии зависят от направления; периодически проводятся акции с нулевой комиссией на переводы в десятки стран. Данные о годе первого запуска в источниках расходятся — указан 2019-й по базам юрлиц.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия за переводы зависит от направления (периодические акции zero-fee на переводы в 70+ стран); по условиям сервиса сборы невозвратны; точные тарифы — на сайте и в приложении",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Whish Money (WOO CASH SAL)",
+    "developerCountry": "Ливан",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "TerraPay",
+      "Visa Move",
+      "Mastercard Move"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "Ливан",
+      "Канада"
+    ],
+    "verificationNotes": "Контролёр 2026-11: только формальная проверка по схеме и внутренняя согласованность; веб-проверка не проводилась. Сомнения: yearCreated 2019 противоречив в источниках (отражено в описании); «2+ млн пользователей» — заявление разработчика; канадские лицензии 2025 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

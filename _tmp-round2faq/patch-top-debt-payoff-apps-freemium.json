@@ -1,0 +1,142 @@
+{
+ "cashew|pocketguard": [
+  {
+   "q": "Which is cheaper, Cashew or PocketGuard?",
+   "a": "Cashew Pro: $1.49/month, $11.99/year or $19.99 lifetime. PocketGuard Plus is $12.99/month or $74.99/year — and its free tier allows only 2 accounts, while Cashew's free core has no such cap."
+  },
+  {
+   "q": "Which one is open source?",
+   "a": "Cashew — an open-source Flutter app storing data locally. PocketGuard is closed source and cloud-connected, pulling transactions from your bank accounts automatically."
+  },
+  {
+   "q": "Which connects to banks?",
+   "a": "PocketGuard: automatic transaction downloads are central to its \"In Your Pocket\" figure. Cashew relies on manual entry with local storage — no bank links in its feature set."
+  }
+ ],
+ "everydollar|pocketguard": [
+  {
+   "q": "EveryDollar or PocketGuard — which free tier is usable long-term?",
+   "a": "Both, differently: EveryDollar's free tier works with manual input under its zero-based method, and PocketGuard's free tier limits you to 2 connected accounts. The subscriptions are Premium $17.99/month or $79.99/year (EveryDollar) and Plus $12.99/month or $74.99/year (PocketGuard)."
+  },
+  {
+   "q": "Which app follows Dave Ramsey's method?",
+   "a": "EveryDollar — it is built by Ramsey Solutions around zero-based budgeting and the \"Baby Steps\". PocketGuard is method-agnostic: its core is the \"In Your Pocket\" spendable figure after bills and goals."
+  },
+  {
+   "q": "Which connects to banks automatically?",
+   "a": "PocketGuard on its free tier (2 accounts) and fully under Plus. EveryDollar reserves automatic downloads for the Premium subscription — the free tier is manual entry only."
+  }
+ ],
+ "hunter-vault|pocketguard": [
+  {
+   "q": "Which premium is a subscription?",
+   "a": "PocketGuard Plus — $12.99/month or $74.99/year. Hunter Vault's Awakened Hunter premium is a one-time $15.99 purchase with no subscription, and its free core works offline without an account."
+  },
+  {
+   "q": "Which app connects to banks?",
+   "a": "PocketGuard — automatic downloads feed its spendable-money figure. Hunter Vault has no bank link by design; entries are typed and stored locally."
+  },
+  {
+   "q": "Do both handle debt payoff plans?",
+   "a": "Yes — debt-payoff planning appears in both feature sets, alongside goals. PocketGuard adds net worth and subscription tracking; Hunter Vault adds the RPG layer and bill reminders."
+  }
+ ],
+ "pocketguard|whizbudget": [
+  {
+   "q": "WhizBudget or PocketGuard — which avoids subscriptions?",
+   "a": "WhizBudget: instead of a monthly fee it sells a one-time lifetime upgrade at €19.99 (€39.99 after launch) that removes all limits. PocketGuard Plus renews at $12.99/month or $74.99/year."
+  },
+  {
+   "q": "Which free tier is more limited?",
+   "a": "WhizBudget's free tier caps at 2 accounts, 8 categories and 6 months of history; PocketGuard's free plan limits you to 2 accounts but keeps automatic bank downloads running."
+  },
+  {
+   "q": "Which one works in euros and other currencies?",
+   "a": "WhizBudget lists multi-currency support among its features. PocketGuard's card highlights bank-connected budgeting; multi-currency is not in its listed set."
+  }
+ ],
+ "cashew|everydollar": [
+  {
+   "q": "Which free plan needs no subscription?",
+   "a": "Cashew's: the open-source core works fully, and Pro is optional at $1.49/month, $11.99/year or $19.99 lifetime. EveryDollar's free tier relies on manual input, and bank syncing belongs to Premium at $17.99/month or $79.99/year."
+  },
+  {
+   "q": "Which follows a specific budgeting method?",
+   "a": "EveryDollar — zero-based budgeting from Ramsey Solutions, with every dollar assigned in advance and the \"Baby Steps\" methodology. Cashew lets you set budget cycles to match your cash flow without prescribing a philosophy."
+  },
+  {
+   "q": "Is either app open source?",
+   "a": "Cashew is, built with Flutter and storing data locally. EveryDollar is a closed-source product from Dave Ramsey's company."
+  }
+ ],
+ "cashew|hunter-vault": [
+  {
+   "q": "Cashew or Hunter Vault — which premium costs less?",
+   "a": "Cashew Pro: $19.99 for a lifetime unlock, or $1.49/month if you prefer. Hunter Vault's Awakened Hunter is $15.99 once — the cheaper one-time buy of the pair."
+  },
+  {
+   "q": "Which is open source?",
+   "a": "Cashew — an open-source Flutter project. Hunter Vault is closed source but sells its premium as a one-time purchase rather than a subscription."
+  },
+  {
+   "q": "Which one gamifies the process?",
+   "a": "Hunter Vault: spending becomes quests, XP and ranks up to S-Rank Sovereign, with an AI assistant on board. Cashew's approach is plain budget cycles, goals and debt payoff — no game layer."
+  }
+ ],
+ "cashew|whizbudget": [
+  {
+   "q": "Which upgrade is one-time?",
+   "a": "Both: Cashew Pro has a $19.99 lifetime option (alongside $1.49/month and $11.99/year), and WhizBudget's lifetime upgrade is €19.99 one-time (€39.99 after launch)."
+  },
+  {
+   "q": "Which free tier runs longer?",
+   "a": "Cashew's: no category or history caps in its open-source core. WhizBudget's free tier stops at 2 accounts, 8 categories and 6 months of history."
+  },
+  {
+   "q": "Where can I run each app?",
+   "a": "Cashew covers Android, iOS and the web; WhizBudget runs on Android, Windows and as a web app — an iPhone user gets only Cashew here."
+  }
+ ],
+ "everydollar|hunter-vault": [
+  {
+   "q": "Which app works without a subscription?",
+   "a": "Hunter Vault: $15.99 one-time for its premium, with the core free and offline. EveryDollar's Premium is a subscription at $17.99/month or $79.99/year, though a 14-day free trial exists."
+  },
+  {
+   "q": "Which one is tied to a methodology brand?",
+   "a": "EveryDollar — Ramsey Solutions' zero-based budgeting and the \"Baby Steps\". Hunter Vault is an independent RPG-styled tracker with quests and ranks instead of a philosophy."
+  },
+  {
+   "q": "Which tracks expenses offline?",
+   "a": "Hunter Vault — core budgeting works offline with no account. EveryDollar's free tier needs manual entry through its apps; the methodology syncs via the service."
+  }
+ ],
+ "everydollar|whizbudget": [
+  {
+   "q": "Which has the cheaper paid tier?",
+   "a": "WhizBudget: a €19.99 one-time lifetime upgrade (€39.99 after launch) versus EveryDollar Premium at $17.99/month or $79.99/year. EveryDollar offers a 14-day free trial of Premium."
+  },
+  {
+   "q": "Which free tier needs no payment at all?",
+   "a": "WhizBudget's free tier runs with caps — 2 accounts, 8 categories, 6 months of history. EveryDollar's free tier is manual-entry budgeting with bank downloads reserved for Premium."
+  },
+  {
+   "q": "Which supports multi-currency budgets?",
+   "a": "WhizBudget — multi-currency is in its feature list. EveryDollar is a US-dollar product built around Ramsey's American \"Baby Steps\"."
+  }
+ ],
+ "hunter-vault|whizbudget": [
+  {
+   "q": "Which one-time purchase is cheaper?",
+   "a": "Hunter Vault: $15.99 for the Awakened Hunter premium. WhizBudget's lifetime upgrade is €19.99 one-time — €39.99 once the launch window ends."
+  },
+  {
+   "q": "Which app gamifies budgeting?",
+   "a": "Hunter Vault — quests, XP and E-to-S ranks styled after Solo Leveling. WhizBudget is a straightforward expense and budget tracker with no game layer."
+  },
+  {
+   "q": "Which runs on Windows?",
+   "a": "WhizBudget ships native Windows and web builds alongside Android. Hunter Vault is Android and iOS only — a desktop user gets WhizBudget."
+  }
+ ]
+}

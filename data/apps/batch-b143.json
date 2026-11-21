@@ -1,0 +1,684 @@
+[
+ {
+  "name": "Split",
+  "slug": "split",
+  "website": "https://splitbnpl.yandex.ru",
+  "category": "payments",
+  "descriptionShort": "Split is a buy-now-pay-later (BNPL) service from Yandex that divides a purchase into four equal, interest-free payments with no extra cost. It is built into the Yandex Pay payment system and Yandex ecosystem apps (including Yandex Market) and also works with partner merchants. It is aimed at retail customers in Russia.",
+  "descriptionLong": "Split launched in April 2022 inside the Yandex Pay payment system, and since 2023 it has been open to external partner merchants (business integration is available through Yandex Pay and payment aggregators such as Robokassa). The purchase amount is split into four equal payments: the first is charged immediately, the rest follow a schedule. Under Russia's 2025 BNPL law, installment services may not charge customers fees, and the maximum repayment term can reach 6 months (the basic option is 4 payments over 2 months). The purchase limit is 50,000 RUB. There is no separate app: the service is available in the Yandex app, Yandex Market, and Yandex Browser at checkout. Limitations: an amount cap, availability only in Russia and only at connected merchants; according to media reports, the service experienced outages in October 2026.",
+  "pricingModel": "free",
+  "priceDetails": "Free for the buyer: basic Split - 4 payments without interest or commission; there are extended options for up to 6 months; purchase limit up to 50,000 ₽",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Yandex (service operator - Financial and Payment Technologies LLC)",
+  "developerCountry": "Russia",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "userScale": "unknown",
+  "features": [],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": "https://yandex.ru/support/split/ru/conditions",
+  "minRequirements": null
+ },
+ {
+  "name": "Halva (Sovcombank)",
+  "slug": "halva",
+  "website": "https://halvacard.ru",
+  "category": "payments",
+  "descriptionShort": "Halva is an installment card from Sovcombank with its own mobile app. The app lets users manage the card, track the payment schedule, earn cashback, and use partner discounts. It is positioned as an all-in-one product: installment plan, debit card, and cashback.",
+  "descriptionLong": "The Halva card is a revolving installment card from Sovcombank: a credit limit of up to 500,000 RUB, installments of up to 24 months, a grace period of up to 36 months, cashback of up to 10%, and a network of partner stores; when funded with the user's own money, it works as a debit card. The mobile app \"Halva — Sovcombank\" lets users review tariffs, block the card, work with promo codes, and track the payment schedule; in Q1 2025 the app ranked in the top of the Banki.ru aggregator's ratings. Basic card servicing costs 0 RUB, but there is a paid optional subscription with expanded terms (on halvacard.ru — 399 RUB/month or 3,799 RUB/year). Limitations: the product is tied to Sovcombank and operates in Russia; installments are available mostly within the partner network.",
+  "pricingModel": "freemium",
+  "priceDetails": "Application and card issue are free; card service 0 ₽; optional subscription 399 ₽/month or 3,799 ₽/year",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PJSC \"Sovcombank\"",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "userScale": "unknown",
+  "features": [],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": "https://halvacard.ru/cards/main/halva",
+  "minRequirements": null
+ },
+ {
+  "name": "Payme",
+  "slug": "payme",
+  "website": "https://payme.uz",
+  "category": "payments",
+  "descriptionShort": "Payme is one of the first payment services in Uzbekistan: bill payments, P2P transfers, QR payments, and loan repayments through a mobile app. As of 2023, the service had 11.6 million users. It is developed within the TBC Uzbekistan ecosystem.",
+  "descriptionLong": "Payme launched in 2013 (originally as Paycom) as a project tied to Uzpromstroybank (SQB) and became one of the first apps in Uzbekistan with P2P transfers; it later joined the TBC Uzbekistan ecosystem. Through the app users can pay for mobile service, utilities, and government services, repay loans, pay via QR codes, earn cashback, and send transfers. The user base grew to 11.6 million by 2023 (+3.4 million in a year), and Google Play downloads reached 5 million in April 2022. Transfer fees are 1%, with a transfer limit of 30 million UZS per month. Limitations: the service is oriented toward the Uzbek market and Uzbek bank cards.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commission for P2P transfers 1%, transfer limit 30 million sum/month",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Payme (TBC Uzbekistan; formerly SQB project)",
+  "developerCountry": "Uzbekistan",
+  "yearCreated": 2013,
+  "yearLatestRelease": null,
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "Uzbek"
+  ],
+  "regions": [
+   "Uzbekistan"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Click",
+  "slug": "click",
+  "website": "https://click.uz",
+  "category": "payments",
+  "descriptionShort": "Click is Uzbekistan's largest payment system and a superapp: transfers, bill payments, cashback, QR payments, and mini-apps for businesses. The website claims more than 20 million users, and every third online payment in the country goes through Click. It works as an app, a Telegram bot, USSD, and a web service.",
+  "descriptionLong": "Click has operated since the late 2000s (the company's founding date is given as both 2007 and 2011; the developer is SSD Software Solutions, and the system was later reorganized as a joint-stock company) and was among the first in the market to launch USSD payments and P2P transfers. The superapp combines bank card management, transfers, payment for a wide range of services, autopayments, cashback, and anti-fraud; in 2026 mini-apps for businesses (MiniApp) were launched. According to the click.uz website, there are more than 20 million users; for 2024 the figure was over 19.2 million (+17% year over year). In 2023 a merger with the Uzum group was announced; in 2025 Click became the first non-bank payment organization in Uzbekistan with an Apple Pay integration for e-commerce. Limitations: the service is concentrated on the Uzbek market.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commissions for certain types of payments and transfers - according to operator tariffs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Click (formerly SSD Software Solutions)",
+  "developerCountry": "Uzbekistan",
+  "yearCreated": 2007,
+  "yearLatestRelease": 2026,
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "Uzbek",
+   "english"
+  ],
+  "regions": [
+   "Uzbekistan"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Idram",
+  "slug": "idram",
+  "website": "https://idram.am",
+  "category": "payments",
+  "descriptionShort": "Idram is one of Armenia's oldest payment systems: an electronic wallet for paying over 1,000 services, money transfers, and QR payments. Since 2020 it has been merged with IDBank into a single Idram & IDBank app. More than 1.5 million registered users are claimed.",
+  "descriptionLong": "Idram was founded in 2004, and after a 2019 rebranding it launched a unified digital platform with IDBank in March 2020 — the Idram & IDBank app, combining an electronic wallet and banking services. The wallet covers more than 1,000 services, money transfers, and QR payments: Idram runs Armenia's largest QR network (over 26,000 locations), and in 2025 it added an Alipay+ integration for cross-border QR payments. As of January 2023, it had more than 1.5 million registered users and about 55 million payments per year. Limitations: the service is oriented toward the Armenian market and cooperation with local banks.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commissions for transfers and individual services - according to Idram tariffs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Idram (IDBank group)",
+  "developerCountry": "Armenia",
+  "yearCreated": 2004,
+  "yearLatestRelease": 2025,
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Armenian",
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Armenia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "EasyPay",
+  "slug": "easypay",
+  "website": "https://www.easypay.am",
+  "category": "payments",
+  "descriptionShort": "EasyPay is an Armenian fintech company with a network of more than 4,000 payment terminals and the easywallet mobile wallet. The app lets users pay for hundreds of services, transfer money — including from Russia — and open a free account. It operates under a license from the Central Bank of Armenia.",
+  "descriptionLong": "EasyPay LLC was founded in 2014 (its first kiosks appeared in Yerevan) under Central Bank of Armenia license No. 17 dated 04.11.2014; the company marked its 10th anniversary in 2024. The easywallet mobile wallet launched in 2017 and is available on the App Store and Google Play: users can pay for hundreds of services, transfer money (including from Russia via Unistream), complete online identification, and open a free account; under new Armenian legislation, user verification is required. The company runs a network of roughly 4,000–4,200 terminals across the country. Limitations: the service is focused on the Armenian market; no independent data on the wallet's user count could be found.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commissions depend on the specific service; network of 4000+ terminals",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "EasyPay LLC",
+  "developerCountry": "Armenia",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Armenian",
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Armenia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "BCS World of Investments",
+  "slug": "bks-mir-investitsiy",
+  "website": "https://bcs.ru",
+  "category": "investments",
+  "descriptionShort": "\"BCS Mir Investitsiy\" (BCS World of Investments) is the mobile app of BCS, a major Russian broker, for trading stocks, bonds, currencies, and futures on the Moscow Exchange. It includes charts, analytics, IPO participation, and educational materials. The app was installed more than 1.8 million times in a year.",
+  "descriptionLong": "The app traces its history to \"Moy Broker\" (My Broker): the BCS project was the first participant of the Moscow Exchange initiative to expand that app back in July 2016; it was later renamed \"BCS Mir Investitsiy\" while keeping the ru.broker.my package. Through it users can open a brokerage account or IIS online, trade stocks, ETFs, currencies, and futures, take part in primary offerings (IPOs), view charts and portfolio analytics (including portfolio performance widgets), and read market analytics and reviews; BCS's analyst team has published more than 1,000 investment ideas. The app was installed more than 1.8 million times in a year (per bcs.ru/about). The app itself is free; brokerage fees are set by contract with BCS. Limitations: it is intended for BCS clients and the Russian market; in the fall of 2026 there were reports that the app had been removed from the App Store.",
+  "pricingModel": "free",
+  "priceDetails": "The application is free; brokerage service tariffs - under agreement with BCS",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "BCS (BCS Broker)",
+  "developerCountry": "Russia",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts"
+  ],
+  "verificationNotes": null,
+  "latestVersion": "5.81.0",
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "FinamTrade",
+  "slug": "finam",
+  "website": "https://www.finam.ru",
+  "category": "investments",
+  "descriptionShort": "FinamTrade is the mobile app of the Finam investment holding for trading stocks, bonds, currencies, and derivatives. It offers charts, an order book, advanced portfolio analytics, and instant deposits and withdrawals. It is available on the App Store and Google Play, in RuStore, and as a web version.",
+  "descriptionLong": "FinamTrade is an updated version of the classic Finam Trade app with a new design and expanded functionality: exchange trading with real-time quotes, an order book, charts, order monitoring, multiple portfolios in a single interface, portfolio and instrument analytics, and instant deposits and withdrawals. A FinamTrade web version launched in late 2025. The app is distributed free of charge and works for clients of the Finam broker; the holding has hundreds of thousands of clients (317,000 at the end of 2015 per Wikipedia, with the client base growing since), and the holding's client assets have reached $102 billion. Limitations: it fully works only with Finam's brokerage services and is oriented toward the Russian market; the exact release year of the first app version is not confirmed by public sources.",
+  "pricingModel": "free",
+  "priceDetails": "The application is free; brokerage service tariffs - according to the agreement with Finam Investment Company",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "IC \"Finam\" (JSC)",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Moscow Exchange",
+  "slug": "mosbirzha",
+  "website": "https://www.moex.com",
+  "category": "investments",
+  "descriptionShort": "\"Mosbirzha\" (MOEX) is the official mobile app of the Moscow Exchange: real-time quotes, indices, and market data. It is aimed at retail investors and anyone tracking the Russian securities market. It was released around 2018 and is available in the major Russian and global app stores.",
+  "descriptionLong": "The official \"Moskovskaya Birzha\" (Moscow Exchange) app for iOS and Android appeared around July 2018 and shows quotes, indices, and MOEX trading data; it is distributed free of charge via the App Store, Google Play, RuStore, AppGallery (Huawei), and Nashtor. The Moscow Exchange app is primarily a market data and monitoring source rather than a full trading terminal; it does not allow executing trades directly without a broker. In parallel, the exchange develops the \"Finuslugi\" app for buying bonds, stocks, and funds without a brokerage account. According to the app's Google Play page, the install counter stood at around 100,000+ (dynamic store data; the exact current figure was not verified).",
+  "pricingModel": "free",
+  "priceDetails": "For free",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PJSC Moscow Exchange",
+  "developerCountry": "Russia",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "reportsAndCharts"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "QUIK",
+  "slug": "quik",
+  "website": "https://quik.ru",
+  "category": "trading",
+  "descriptionShort": "QUIK is a classic Russian internet-trading software suite from ARQA Technologies and the de facto standard for professional traders. The terminal is connected by brokers; per ARQA, 70–80% of Russian brokers use it. It offers a desktop version for Windows plus mobile apps (QUIK Android X and iOS).",
+  "descriptionLong": "QUIK (Quickly Updatable Information Kit) was created in the late 1990s at the Novosibirsk Currency and Stock Exchange; in 2000, development of the system was spun off into a separate company, \"SMVB-Informatsionnye tekhnologii\", renamed ARQA Technologies (Novosibirsk) in 2007. The terminal provides professional access to exchange trading: customizable quote tables, order books (market depth), charts, and trading operations on the equity, derivatives, and currency markets, with development guided by Russian regulators' requirements. Per ARQA, 70–80% of Russian brokers use QUIK; client access depends on the specific broker's tariffs (paid for some). Development is closed-source; the terminal runs only on Windows (plus the mobile apps). The exact year of the first version and of the latest release could not be confirmed from public sources during the research — the platform is actively developed.",
+  "pricingModel": "unknown",
+  "priceDetails": "For clients of brokers who have connected QUIK, it is usually free, but some brokers have paid access; QUIK server license for brokers is purchased under an agreement with ARQA",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ARQA Technologies (ARKA Technologies LLC)",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "investors"
+  ],
+  "platforms": [
+   "windows",
+   "android",
+   "ios"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Transaq",
+  "slug": "transaq",
+  "website": "https://www.transaq.ru",
+  "category": "trading",
+  "descriptionShort": "Transaq is a Russian trading terminal for exchange markets developed by Screen Market Systems. It is best known as the terminal of the Finam broker and supports trading on the equity, derivatives, and currency markets. The mobile TRANSAQ Handy platform (2009) targeted Windows Mobile smartphones; the app is not found in current app stores.",
+  "descriptionLong": "The TRANSAQ terminal was developed by ZAO \"Screen Market Systems\", founded in the fall of 1999; the terminal itself appeared, per public data, in the early 2000s, and the mobile TRANSAQ HANDY platform launched in 2009. In 2009 the FINAM holding owned 50% of the developer, so Transaq is often called Finam's own terminal and is distributed primarily through its clients (a «High-Speed Transaq» variant with a server in the M1 data center is also available). The terminal supports trading on four markets (equity, derivatives, currency, and others), offers technical analysis tools, and is known for its API (the Transaq-connector is used by third-party developers). Distribution is closed, through brokers: access costs are determined by the broker's tariffs. The exact year of the first version and the dates of the latest releases could not be confirmed from public sources.",
+  "pricingModel": "unknown",
+  "priceDetails": "Distributed through brokers (primarily Finam); the cost of access depends on the broker's tariffs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Screen Market Systems LLC",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts"
+  ],
+  "verificationNotes": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "investors"
+  ],
+  "platforms": [
+   "windows"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": null,
+  "regions": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "MetaTrader 5",
+  "slug": "metatrader-5",
+  "website": "https://www.metaquotes.net",
+  "category": "trading",
+  "descriptionShort": "MetaTrader 5 is a multi-asset trading platform from MetaQuotes for forex, exchange markets, and futures, released in 2010. It is free for traders and distributed through hundreds of brokers worldwide (over 10 million installs on Android). It includes charts, MQL5 algorithmic trading, and trading signals.",
+  "descriptionLong": "MetaTrader 5 was released by MetaQuotes Software in 2010 (the mobile Android version in October 2011, the web platform in 2016); the company was founded by natives of Kazan and is headquartered in Cyprus. The platform supports forex, stock, and futures trading; since 2016 it has supported hedging accounts, removing the barrier to switching from MT4; as of 2017, about 160 brokers offered MT5. Traders get a desktop version (Windows), mobile iOS/Android apps, and a web terminal: flexible charts, reports and portfolio analytics, trading robots and indicators in MQL5, the MetaTrader Market store, signals, a built-in economic calendar, and cryptocurrency trading through connected brokers. In 2025 the platform moved to Git and gained the MQL5 Algo Forge hub, and build 6230 (September 2026) added a built-in AI assistant. The platform is free for traders (a MetaQuotes-Demo demo account is available); monetization comes from broker licenses and Market services. Limitation: the ability to trade live depends on the specific broker connection.",
+  "pricingModel": "free",
+  "priceDetails": "Free for traders (including MetaQuotes-Demo demo account); monetization - licenses for brokers, MetaTrader Market, subscriptions to signals",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MetaQuotes Software Corp.",
+  "developerCountry": "Cyprus",
+  "yearCreated": 2010,
+  "yearLatestRelease": 2026,
+  "userScale": ">10M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency",
+   "cryptoSupport",
+   "aiAssistant"
+  ],
+  "verificationNotes": null,
+  "latestVersion": "6230 (build)",
+  "status": "active",
+  "audience": [
+   "investors",
+   "individual"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android",
+   "ios",
+   "web"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "appStoreRating": null,
+  "googlePlayRating": 4.8,
+  "ratingsCount": 1150000,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": "Android 5.0+"
+ }
+]

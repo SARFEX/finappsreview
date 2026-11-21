@@ -1,0 +1,308 @@
+{
+ "freshbooks": {
+  "slug": "freshbooks",
+  "name": "FreshBooks",
+  "category": "invoicing",
+  "pricingModel": "subscription",
+  "priceDetails": "Lite $23/month (up to 5 clients); Plus $43/month (up to 50 clients); Premium $70/month (unlimited clients); Select - upon request; Payroll $40/month + $6/month per user; Team Members $11/month per member; ~10% discount for annual payment; 30 days free",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "receiptScanning",
+   "billReminders",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "bankReconciliation",
+   "payroll",
+   "sharedAccess",
+   "offlineMode"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": 4.1,
+  "ratingsCount": 5970,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "FreshBooks is a cloud invoicing and accounting service for freelancers and service-based small businesses: invoices, time and expense tracking, online payment acceptance and reporting. It runs in the browser with iOS and Android apps and is sold by subscription."
+ },
+ "wave": {
+  "slug": "wave",
+  "name": "Wave",
+  "category": "invoicing",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter - free; Pro $19/month ($190/year); accounting/advisory services from $149/month; accepting payments 2.9% + $0.60 per transaction",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "receiptScanning",
+   "bankReconciliation",
+   "financialStatements",
+   "reportsAndCharts",
+   "payroll",
+   "billReminders",
+   "taxEstimates",
+   "sharedAccess",
+   "offlineMode"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "Wave is cloud accounting and invoicing for micro-businesses, freelancers and contractors: invoicing, estimates and accounting are free, while the paid Pro plan adds automatic bank transaction imports and priority support. It is owned by H&R Block, with the US and Canada as its main markets."
+ },
+ "quickbooks-solopreneur": {
+  "slug": "quickbooks-solopreneur",
+  "name": "QuickBooks Solopreneur",
+  "category": "business-accounting",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0/month (1 user; 2 invoices/month, 5 mileage trips/month, 1 contractor); Lite $20/month (promo $10/month for the first 3 months); annual payment with a ~10% discount (the exact annual amount is not disclosed on the page); The page also shows an upgrade to QuickBooks Simple Start $38/month (promo $19/month)",
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "taxEstimates",
+   "invoicing",
+   "reportsAndCharts"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "A separate QuickBooks tier from Intuit for the self-employed and one-person business owners: income and expenses, splitting personal and business transactions, mileage and quarterly tax estimation. Launched in early 2024 as the successor to QuickBooks Self-Employed. It runs on the QuickBooks Online platform but is limited to a single user."
+ },
+ "zipbooks": {
+  "slug": "zipbooks",
+  "name": "ZipBooks",
+  "category": "business-accounting",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter free (unlimited accounts); Smarter $15/month; Sophisticated $35/month; Accountant - upon request; card acceptance 2.9% + $0.30",
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "autoCategorization",
+   "bankReconciliation",
+   "financialStatements",
+   "reportsAndCharts"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": null,
+  "descriptionShort": "Cloud bookkeeping with strong invoicing for small business: double-entry accounting, invoices and estimates, bank connections, time tracking and business health reports. Notable for a free tier with unlimited invoices and smart categorization."
+ },
+ "frappe-books": {
+  "slug": "frappe-books",
+  "name": "Frappe Books",
+  "category": "business-accounting",
+  "pricingModel": "free",
+  "priceDetails": "Free (open source, no subscriptions or paid plans)",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "features": [
+   "invoicing",
+   "manualTransactions",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "offlineMode"
+  ],
+  "openSource": true,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "Frappe Books is a free, open-source desktop accounting app for freelancers and small businesses on Windows, macOS, and Linux. It offers double-entry bookkeeping, invoices and quotations, payments, inventory, and standard reports (P&L, balance sheet) — fully offline on a local database. It is developed by Frappe Technologies, the team behind ERPNext."
+ },
+ "xero": {
+  "slug": "xero",
+  "name": "Xero",
+  "category": "business-accounting",
+  "pricingModel": "subscription",
+  "priceDetails": "USA (xero.com data, November 2026): Early $27/month (limits 20 invoices/5 accounts per month), Growing $59/month, Established $97/month (multi-currency, projects, expense claims); Xero Payroll - paid add-on $36/month + $6 per employee; unlimited users on all plans; Starter/Standard/Premium/Ultimate plans and prices vary in other markets; There is a trial period.",
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "receiptScanning",
+   "bankReconciliation",
+   "clientPayments",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "expenseReports",
+   "taxEstimates",
+   "cashflowProjection",
+   "aiAssistant"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "Xero is cloud accounting for small businesses, founded in 2006 in Wellington, New Zealand: invoices, bank feeds and reconciliation, expenses, reporting and multi-currency. It stands out with unlimited users on all plans and an ecosystem of hundreds of third-party apps."
+ },
+ "kashoo": {
+  "slug": "kashoo",
+  "name": "Kashoo",
+  "category": "business-accounting",
+  "pricingModel": "subscription",
+  "priceDetails": "Flat rate: about $30/month (reviews vary: $20/month in 2024, $30/month or $324/year if paid annually in 2026; kashoo.com shows exact amounts when choosing a plan), 14-day free trial (according to kashoo.com/pricing)",
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "autoCategorization",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": 4.1,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": null,
+  "descriptionShort": "Kashoo is a cloud double-entry solution for micro and small businesses, marketed as \"the simplest accounting app\". It automatically imports bank transactions, categorizes them and lets users send invoices. A simplified product, TrulySmall Accounting, is developed alongside it for those who only need income and expense tracking."
+ },
+ "manager": {
+  "slug": "manager",
+  "name": "Manager",
+  "category": "business-accounting",
+  "pricingModel": "freemium",
+  "priceDetails": "Desktop — free with no time, usage or ad limits; Server — free self-hosted edition, source (FSL-1.1-Apache-2.0) and free ManagerServer builds for Windows/macOS/Linux are published in the official GitHub repository; the paid one-time Server model is no longer offered on manager.io; Cloud — one flat plan $59/month with unlimited users and businesses, 14-day free trial",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web"
+  ],
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "payroll",
+   "reportsAndCharts",
+   "financialStatements",
+   "multiCurrency",
+   "offlineMode"
+  ],
+  "openSource": true,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "Manager is a free double-entry desktop accounting app for Windows, macOS and Linux with no limits on time, data volume or ads. A free self-hosted server edition and a cloud edition by subscription (flat $59/month) are optionally available. Dozens of interface languages are supported, including Russian."
+ },
+ "onbalance": {
+  "slug": "onbalance",
+  "name": "onbalance",
+  "category": "business-accounting",
+  "pricingModel": "free",
+  "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+  "platforms": [
+   "ios",
+   "ipados",
+   "android"
+  ],
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "cryptoSupport",
+   "multiCurrency",
+   "cashflowProjection",
+   "offlineMode",
+   "sharedAccess"
+  ],
+  "openSource": false,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android."
+ },
+ "gnucash": {
+  "slug": "gnucash",
+  "name": "GnuCash",
+  "category": "business-accounting",
+  "pricingModel": "free",
+  "priceDetails": "Free (free software)",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android"
+  ],
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "investmentTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "invoicing",
+   "bankReconciliation",
+   "offlineMode"
+  ],
+  "openSource": true,
+  "status": "active",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "yearLatestRelease": 2026,
+  "descriptionShort": "GnuCash is a free double-entry financial accounting program for personal finance and small business, released since 1998. It runs fully offline on the desktop: accounts, journal entries, statement reconciliation, budgets, investments and reporting. Distributed free under the GPL."
+ }
+}

@@ -1,0 +1,825 @@
+[
+  {
+    "name": "Hemlane",
+    "slug": "hemlane",
+    "website": "https://www.hemlane.com",
+    "category": "business-accounting",
+    "descriptionShort": "Облачный сервис управления арендой для дистанционных владельцев недвижимости: реклама листингов, проверка арендаторов, договоры, онлайн-сбор арендной платы и координация ремонтов через местных подрядчиков. Отличается сочетанием программной платформы с сервисным сопровождением (24/7 координация заявок на ремонт).",
+    "descriptionLong": "Hemlane — SaaS-платформа для управления арендным жильём во всех 50 штатах США. Закрывает полный цикл: публикация листингов на сайтах объявлений, отслеживание заявителей и проверка (кредитная история, судимости, выселения), договоры аренды по законодательству штата с электронной подписью, онлайн-платежи через ACH и карты, автоматические пени за просрочку, учёт доходов и расходов с подключением банковских и кредитных счетов, а также портал заявок на ремонт с распределением работ между проверенными местными исполнителями. Ключевое отличие — сервисная модель: платформа берёт на себя коммуникацию с арендаторами и координацию ремонтов круглосуточно.\nРаботает по подписке с бесплатным стартовым планом и пробным периодом 14 дней. Ориентирована на частных владельцев и небольшие управляющие компании, которые управляют недвижимостью удалённо; не подходит для крупных портфелей с потребностью в глубокой trust-бухгалтерии или для рынков за пределами США.",
+    "pricingModel": "freemium",
+    "priceDetails": "Starter $0/мес (бесплатный план); Basic $30/мес; Essential $48/мес; Complete $86/мес (модель: платформа $28/мес + доплата за юниты); пробный период 14 дней; скидка до 20% при годовой оплате; аддоны: Tenant Placement от $695, Inspections от $300, Eviction Shield от $4.95/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Hemlane, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "clientPayments",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [
+      "Apartments.com",
+      "Zillow",
+      "подключение банковских и кредитных счетов (bank sync)"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Перепроверено по вебу: hemlane.com/pricing (планы Starter $0, Basic $30, Essential $48, Complete $86/мес; триал 14 дней; аддоны) — priceDetails обновлены; год основания 2015 (SFist, LeadIQ, Tracxn) вместо 2014 — исправлено; сбор арендных платежей подтверждён ('Rent collection, late fees, $0 ACH fees'), поэтому p2pTransfers заменён на clientPayments; синдикация листингов подтверждена (Apartments.com, Zillow). Сомнительно: multiUser=shared, dataExport, api, e2eEncryption не проверялись; userScale оставлен unknown ('14 000+ rentals' в 2022 — это юниты, не пользователи); yearLatestRelease=2026 выведен из живого сайта, не из релиз-ноутов.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.hemlane.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "SimplifyEm",
+    "slug": "simplifyem",
+    "website": "https://www.simplifyem.com",
+    "category": "business-accounting",
+    "descriptionShort": "Простое облачное ПО управления арендой для частных владельцев и небольших управляющих компаний: учёт доходов и расходов, арендаторы и договоры, онлайн-платежи, заявки на ремонт и отчёты. Позиционируется как недорогое решение с быстрой настройкой.",
+    "descriptionLong": "SimplifyEm — веб-платформа для управления съёмным жильём, построенная вокруг учёта денег: полный трекинг доходов и расходов, банковские счета с выверкой (reconciliation) и печатью чеков, профессиональные отчёты для собственников, управление арендаторами, договорами, подрядчиками и заявками на ремонт. Онлайн-платежи за аренду и выплаты владельцам тарифицируются по транзакциям (от $1), отдельно продаются проверка арендаторов (от $19.95), листинг вакансий ($3) и онлайн-заявки с электронной подписью.\nЕсть порталы для арендаторов, собственников и поставщиков, права доступа для нескольких пользователей, автоматизация комиссий УК и поздних сборов, экспорт в Excel и автоматическая выгрузка транзакций в QuickBooks. Годовой налоговый учёт (year end taxes) поддерживается на уровне отчётов. Решение рассчитано на малые портфели в США; интерфейс и документация — на английском, глубокая trust-бухгалтерия для агентств не заявлена.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный план; платные пакеты по числу юнитов (P10, P20, P30..., каждый +10 юнитов сверх 100 — +$7/мес); онлайн-платежи от $1/транзакция; скрининг арендаторов от $19.95; листинг $3; пробный доступ 15 дней",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "SimplifyEm Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2007,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "bankReconciliation",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [
+      "QuickBooks",
+      "Zillow",
+      "Craigslist"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена (поля, типы, enum, платформы, валюта в ценах). По вебу не перепроверялось. Сомнительно: yearCreated=2007, yearLatestRelease=2026 и ставки платежей ($1/транзакция, скрининг $19.95) — только со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.simplifyem.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "ManageCasa",
+    "slug": "managecasa",
+    "website": "https://www.managecasa.com",
+    "category": "business-accounting",
+    "descriptionShort": "Облачная платформа управления жилой недвижимостью и ТСЖ/HOA для малых и средних управляющих компаний: бухгалтерия, онлайн-платежи, порталы собственников и жильцов, заявки на ремонт и ИИ-ассистент Minii AI. Выделяется сочетанием rental- и HOA-функций в одном аккаунте.",
+    "descriptionLong": "ManageCasa — SaaS-платформа для управляющих компаний и ассоциаций homeowners (HOA), объединяющая финансовый и операционный контур: полноценная бухгалтерия с настраиваемым планом счетов, дебиторкой и кредиторкой, trust-учёт раздельных средств, сверка с банком (Bank Sync) и автоматические правила категоризации, бюджеты, 1099-отчётность, инвойсинг и платежи арендаторов/собственников через ACH, карты и Apple Pay. Операционная часть включает заявки на ремонт и work orders (Kanban-доска), нарушения и architectural review, eVoting, пакеты и порталы жильцов, собственников и членов совета, печатную рассылку через RealMail. С 2026 года развивается встроенный ИИ-ассистент Minii AI для заявок, поддержки и кодирования счетов.\nТарифы зависят от числа юнитов: Base $45, Growth $80, Premium $130 в месяц при годовой оплате (Premium открывает Open API, кастомный брендинг и неограниченных пользователей). Поддержка по почте, телефону и Zoom, онбординг с переносом данных. Рассчитана на рынок США; open API только на старшем тарифе.",
+    "pricingModel": "subscription",
+    "priceDetails": "Base $45/мес; Growth $80/мес; Premium $130/мес (при годовой оплате; цена зависит от числа юнитов); доп. услуги: RealMail от $0.95/страница, eVoting $100/голос сверх лимита, bookkeeping от $175/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ManageCasa, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "budgeting",
+      "expenseTracking",
+      "incomeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "invoicing",
+      "bankReconciliation",
+      "autoCategorization",
+      "aiAssistant",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "RentSmart",
+      "RealMail",
+      "Zillow",
+      "Apartments.com",
+      "Apple Pay"
+    ],
+    "dataExport": "partly",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: yearCreated=2016, тарифы $45/$80/$130 и интеграция 'RentSmart' — только со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.managecasa.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "DoorLoop",
+    "slug": "doorloop",
+    "website": "https://www.doorloop.com",
+    "category": "business-accounting",
+    "descriptionShort": "Современное облачное ПО управления арендой: маркетинг и листинги, договоры с электронной подписью, платежи, бухгалтерия и обслуживание недвижимости в одном интерфейсе. Известно простым интерфейсом и быстрым онбордингом, развивает AI-функции (DoorLoop 2.0).",
+    "descriptionLong": "DoorLoop — SaaS-платформа для управляющих арендным жильём, закрывающая весь операционный цикл: публикация и синдикация листингов, заявки и проверка арендаторов, договоры и электронные подписи, автоматический сбор аренды, бухгалтерия, work orders и обслуживание, порталы собственников и жильцов, мобильные приложения. Компания активно внедряет ИИ (DoorLoop 2.0, agentic-функции). Мобильное приложение для жильцов суммарно набрало свыше 1 млн установок в двух сторах, основное приложение управляющих — более 100 тыс. на Google Play.\nТарифы — Starter, Pro и Premium: примерно $69–99/мес за Starter, $149–189/мес за Pro, $209–239/мес за Premium (база до 20 юнитов, далее доплата за юниты; годовая оплата дешевле; Enterprise по запросу). Ориентирована на малые и средние управляющие компании и частных владельцев, преимущественно на рынке США.",
+    "pricingModel": "subscription",
+    "priceDetails": "Starter ~$69/мес (годовая) или ~$99/мес (месячная); Pro ~$149–189/мес; Premium ~$209–239/мес; база до 20 юнитов, далее доплата; Enterprise — по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "DoorLoop",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "reportsAndCharts",
+      "invoicing",
+      "financialStatements",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: цены даны с округлением ('~'), yearCreated=2019, userScale=10k-100k и yearLatestRelease=2026 не подтверждены независимо; bankSync/dataExport/api — unknown.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.doorloop.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "ResMan",
+    "slug": "resman",
+    "website": "https://www.myresman.com",
+    "category": "business-accounting",
+    "descriptionShort": "Облачная платформа управления многоквартирной и доступной (affordable) недвижимостью: бухгалтерия, бюджеты, платежи, лизинг, обслуживание и порталы жильцов. Сильная сторона — комплаенс для HUD, Tax Credit и Rural Development недвижимости.",
+    "descriptionLong": "ResMan (принадлежит Inhabit IQ, штаб-квартира в Плано, Техас) — SaaS-платформа для управляющих компаний жилой недвижимости, включая специализированный контур для доступного жилья: сертификация жильцов, комплаенс-центр и отчётность по программам HUD, Tax Credit и Rural Development. Конвенциональные уровни (Start, Scale, Thrive) включают бухгалтерию, бюджеты, лизинг-воркфлоу с электронными подписями (договоры Blue Moon), проверки арендаторов, платежи с неограниченными ACH и чеками, CRM, сайты, ИИ-функции (AI Invoice Entry, AI Leasing Assistant, AI Resident Assistant), отчётность с созданием кастомных отчётов и двусторонний API на старших уровнях.\nЦены не публикуются — по запросу через demo. Есть маркетинговые пакеты и аддоны (страховки, utility billing, AP automation). Ориентирована на малые, средние и крупные управляющие компании в США; мобильный портал жильца и веб-интерфейс — на английском.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются (Get Pricing / Request a Demo); уровни Conventional и Affordable: Start, Scale, Thrive; маркетинговые пакеты и аддоны отдельно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ResMan (Inhabit IQ)",
+    "developerCountry": "США",
+    "yearCreated": 2007,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "budgeting",
+      "expenseTracking",
+      "incomeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [
+      "Blue Moon",
+      "Nationwide Compliant",
+      "Relia-BILL",
+      "ILS (Internet Listing Services)"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: platforms=[web], хотя описание упоминает мобильный портал жильца — наличие приложений в сторах не проверено; владелец Inhabit IQ и yearCreated=2007 не подтверждены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.myresman.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Rent Manager",
+    "slug": "rent-manager",
+    "website": "https://rentmanager.com",
+    "category": "business-accounting",
+    "descriptionShort": "Глубоко настраиваемое ПО управления недвижимостью для компаний любого размера: полная бухгалтерия, отчётность с конструктором, лизинг, обслуживание и 200+ интеграций. Работает с 1980-х годов, развивается компанией London Computer Systems.",
+    "descriptionLong": "Rent Manager (London Computer Systems, Цинциннати, Огайо) — зрелая платформа управления жилой, коммерческой и специализированной недвижимостью (student housing, manufactured housing, self-storage, RV-парки и др.). Ядро — полный бухгалтерский контур: дебиторка и кредиторка, платежи, электронные сверки с банком, налоговые инструменты, бюджетирование, встроенные и кастомные отчёты (Report Writer, Financial Report Writer, автоматизация отчётов). Операционная часть: лизинг и скрининг, порталы и мобильные приложения (rmAppSuite Pro), work orders и инспекции, communication tools, AI-функции (суммаризация звонков, AR/AP-суит, анализ отчётов).\nПакеты Basic, Plus и Premium с наращиванием функций; цены не публикуются (Get Quote). Свыше 200 интегрированных провайдеров, открытый API, программа обучения Rent Manager University. Подходит компаниям любого размера, которым нужна глубокая настройка под свои процессы; порог входа и цена выше, чем у решений для частных владельцев.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются (Get Quote); пакеты Basic, Plus, Premium; аддоны: Call Center, кастомные сайты, rmVoIP, обучение",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "London Computer Systems, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1982,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "budgeting",
+      "expenseTracking",
+      "incomeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "bankReconciliation",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "более 200 интегрированных провайдеров (Solutions Partners)",
+      "ILS (Internet Listing Services)"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: yearCreated=1982 — возможно, это год основания London Computer Systems, а не первой версии Rent Manager; userScale=10k-100k не подтверждён.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://rentmanager.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "ManageGo",
+    "slug": "managego",
+    "website": "https://www.managego.com",
+    "category": "business-accounting",
+    "descriptionShort": "Облачная платформа управления многоквартирными домами: арендные платежи, AI-обработка заявок на ремонт, бухгалтерия и лизинг с порталами для жильцов. Может работать как целая платформа или отдельными модулями рядом с существующими системами (включая интеграцию с Rent Manager).",
+    "descriptionLong": "ManageGo (Бруклин, Нью-Йорк; на рынке более 15 лет, ~500 000 юнитов) — SaaS для управляющих многоквартирным жильём, включая rent-stabilized и affordable housing. Модули: онлайн-платежи за аренду (счёт или карта), AI Maintenance — распознавание и приоритизация заявок на ремонт с назначением подрядчиков, бухгалтерия «вокруг процессов property-менеджеров», лизинг, коммуникации и resident experience. Дополнительные финансовые сервисы для жильцов: Pebble (передача арендных платежей в кредитные бюро для построения кредитной истории), альтернатива залоговому депозиту и страховка TLL.\nМобильные приложения для жильцов и управляющих есть в App Store и Google Play. Цены не публикуются — по запросу через demo. Ориентирована на управляющие компании Нью-Йорка и США; для частных владельцев 1–2 объектов избыточна.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются (Request a Demo); модульная покупка или полная платформа",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ManageGo",
+    "developerCountry": "США",
+    "yearCreated": 2008,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [
+      "Rent Manager",
+      "Pebble",
+      "ManageGo Protect (TLL)",
+      "Security Deposit Alternative"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: yearCreated=2008, заявка '~500 000 юнитов' и 'более 15 лет на рынке' — только со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Landlordy",
+    "slug": "landlordy",
+    "website": "https://landlordy.com",
+    "category": "business-accounting",
+    "descriptionShort": "Мобильное приложение для частных арендодателей: жильцы, арендные платежи, счета-фактуры, расходы с фото чеков, напоминания и отчёты о движении денег. Работает прямо на смартфоне без логинов и паролей, данные хранятся на устройстве.",
+    "descriptionLong": "Landlordy (разработчик e-protect, Латвия) — приложение для iPhone/iPad и Android, рассчитанное на частных landlords и небольших инвесторов, управляющих несколькими объектами. Позволяет вести объекты, жильцов и договоры, отслеживать арендные платежи и балансы жильцов, выставлять счета и квитанции через email или мессенджеры, учитывать расходы с прикреплением фото чеков (камера или PDF), получать напоминания о платежах, продлениях, инспекциях и проверках безопасности (газ, CO-детекторы — в т.ч. для UK-версии), смотреть отчёты по денежному потоку и финансам и делиться данными с бухгалтером; печать и экспорт отчётов поддерживаются.\nМодель freemium: базовая версия бесплатна с ограничением по числу объектов/жильцов, разовая покупка Premium снимает лимиты и добавляет повторяющиеся операции и кастомизацию. Главное отличие — автономность: без обязательной регистрации и облака, данные на устройстве; следствие — нет автоматической синхронизации между устройствами и банковских фидов. 50 тыс.+ установок на Google Play (4.4) и рейтинг 4.7 в App Store.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатная версия: 1 объект, 1 договор аренды, лимит записей, экспорт только за текущий месяц; Premium — разовая покупка, цены публикуются только в приложении и зависят от страны; без подписки",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "E-protect",
+    "developerCountry": "Латвия",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.14.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "receiptScanning",
+      "billReminders",
+      "reportsAndCharts",
+      "offlineMode"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "no",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Перепроверено по вебу: landlordy.com (в футере и privacy-политике разработчик 'E-protect'; страница pricing цен не публикует — только в приложении; лимиты бесплатной версии: 1 объект, 1 договор), App Store US (продавец E-protect; рейтинг 4.7 при ~2.3 тыс. оценок; версия 2.14.3, обновление 27.08.2026; требуется iOS 17.4+), Google Play 4.4 и 445 оценок — по данным поиска, сама страница Play не открылась (таймаут соединения). ratingsCount=445 — это счётчик Google Play; в App Store US оценок больше (~2.3 тыс.). Сомнительно: юридическое имя 'Practical Concept SIA' не подтвердилось ни одним источником — заменено на бренд 'E-protect'; страна Латвия следует из домена e-protect.lv, на страницах явно не указана; фактическая цена Premium остаётся неизвестной (в приложении).",
+    "appStoreRating": 4.7,
+    "googlePlayRating": 4.4,
+    "ratingsCount": 445,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://landlordy.com/pricing.html",
+    "minRequirements": "iOS 17.4+ (версия 2.14.3, App Store)"
+  },
+  {
+    "name": "LandlordMax",
+    "slug": "landlordmax",
+    "website": "https://www.landlordmax.com",
+    "category": "business-accounting",
+    "descriptionShort": "ПО управления арендой для небольших владельцев с репутацией самого простого в освоении: арендаторы, договоры, финансовые операции, 150+ отчётов. Исторически настольное приложение, сейчас доступно в облаке без установки.",
+    "descriptionLong": "LandlordMax (независимый разработчик Stephane Grenier (LandlordMax Software Inc., Оттава, Канада); работает с 2003 года) — программное обеспечение для управления арендными объектами: учёт арендаторов, договоров, финансовых транзакций, оперативное выявление просроченной аренды, обслуживание и ремонты. В облачной версии не требует установки и доступна с любого компьютера, заявлено 150+ стандартных отчётов плюс конструктор кастомных, детальная финансовая отчётность, бесплатная техническая поддержка и 30-дневный пробный период.\nПродукт уже много лет развивается малой командой (новая функция сверки с банковскими выписками в июне 2025 года, блог и сайт активны в октябре 2026), что отличает его от венчурных конкурентов, но и означает скромный темп развития и отсутствие мобильных приложений, автоматических банковских фидов и экосистемы интеграций. Тариф опубликован на странице pricing: $1.25 за юнит в месяц с минимумом $20/мес (USD), 30-дневный пробный период. Подходит частным владельцам и небольшим управляющим компаниям в США, Канаде и других странах.",
+    "pricingModel": "subscription",
+    "priceDetails": "$1.25 за юнит/мес, минимум $20/мес (USD); без платы за установку; 30-дневный бесплатный пробный период; бесплатного плана нет",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "LandlordMax Software Inc. (Stephane Grenier)",
+    "developerCountry": "Канада",
+    "yearCreated": 2003,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "bankReconciliation",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Перепроверено по вебу: landlordmax.com (сайт жив, копирайт 2003–2026) и его страница pricing ($1.25 за юнит/мес, минимум $20/мес, USD, триал 30 дней) — pricingModel 'unknown' исправлен на 'subscription', priceDetails заполнены; блог разработчика followsteph.com: основатель Stephane Grenier, LandlordMax Software Inc., Оттава, Канада — имя 'Stephen Gibson' было ошибочным, исправлено; релиз функции сверки с банковскими выписками 09.06.2025 (yearLatestRelease 2024→2025, добавлен bankReconciliation, bankSync='no' — импорт выписок отклонён разработчиком, только ручная сверка) и запуск подкаста 16.10.2026 подтверждают статус active. Сомнительно: точный номер последней версии неизвестен (в блоге упоминается 11.05 в 2016 г., тестирующий — 'Ver6.05'); userScale=unknown — подтверждений численности пользователей нет.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.landlordmax.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Landlord Vision",
+    "slug": "landlord-vision",
+    "website": "https://www.landlordvision.co.uk",
+    "category": "business-accounting",
+    "descriptionShort": "Британское облачное ПО для арендодателей со встроенной бухгалтерией, фидами Open Banking, налоговой готовностью к Making Tax Digital и контролем комплаенса (газовые сертификаты, EPC). Подходит от одиночных объектов до крупных портфелей и HMO.",
+    "descriptionLong": "Landlord Vision (Landlord Vision Ltd, Уоррингтон, Великобритания; запущена в 2013 году) — облачная платформа для британских landlords и управляющих: трекинг арендных платежей и расходов, встроенная бухгалтерия, фиды Open Banking, центр юридических документов, календарь задач и напоминания о комплаенсе, порталы жильцов, e-подписи, work orders, отчёты, вплоть до интеграции с Xero и агентских statements на тарифе Enterprise. Продукт признан HMRC и зарегистрирован в FCA (№ 918962), поддерживает Making Tax Digital без доплаты — ключевое отличие для UK-рынка.\nТарифы по числу tenancy: Starter £7.99/мес (4 tenancy, вводная цена на 2 года), Standard £23.98/мес (10), Premium £31.98/мес (15), Enterprise £67.98/мес (25), плюс надбавка за дополнительные tenancy; есть 14-дневный пробный период. Недавно добавлены бесплатные мобильные приложения iOS/Android. Поддержка — неограниченные звонки и email по Великобритании. Для рынков за пределами Великобритании и Ирландии мало применима из-за налоговой специфики.",
+    "pricingModel": "subscription",
+    "priceDetails": "Starter £7.99/мес (4 tenancy); Standard £23.98/мес (10); Premium £31.98/мес (15); Enterprise £67.98/мес (25); +£0.88–1.20 за дополнительную tenancy; 14 дней бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Landlord Vision Ltd",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "billReminders",
+      "reportsAndCharts",
+      "financialStatements",
+      "taxEstimates",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [
+      "Xero",
+      "Open Banking (фиды банков)"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: тарифы в £, сертификации HMRC recognised и FCA №918962, год 2013 — только со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "HMRC recognised",
+      "FCA registered (no. 918962)"
+    ],
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.landlordvision.co.uk/pricing.html",
+    "minRequirements": null
+  },
+  {
+    "name": "PropertyMe",
+    "slug": "propertyme",
+    "website": "https://www.propertyme.com.au",
+    "category": "business-accounting",
+    "descriptionShort": "Крупнейшая австралийская облачная платформа управления недвижимостью для агентств: trust-бухгалтерия (или Trustless-режим), платежи MePay, унифицированный коммуникационный центр, бумажные инспекции и ИИ-сьюит AiMe. Более 1 млн объектов под управлением.",
+    "descriptionLong": "PropertyMe (Сидней, основана в 2013 году) — ведущая австралийская платформа property management для агентств: полный trust accounting с option «Trustless», прямые дебетовые платежи MePay и банковские фиды, унифицированный входящий inbox (email, SMS, chat), задачи, работы и бумажные инспекции с 360° фото, приложения для владельцев, жильцов и property-менеджеров, автоматизация процессов (чек-листы, продления договоров), отчётность и интеграция с Xero, API read-доступ, ИИ-сьюит AiMe (Connect, Reply, Comply) и Bills AI. Дополнительно — CRM Grow для продаж и комиссий, сайты агентств и ApplySafe.\nТарифы в AUD (вкл. GST) из расчёта на 100 объектов, минимум 200 объектов: Manage PM Basic $149, Standard $182, Advanced $215, Premier — по запросу; MePay Fast и Trustless по $110; Grow CRM от $198; стартовый пакет до 100 объектов $193/мес. Платёжные продукты выпускаются MePay Holdings Pty Ltd (AFSL 528836). Нет контрактов с фиксацией срока; ориентирована на агентства, а не частных владельцев.",
+    "pricingModel": "subscription",
+    "priceDetails": "Manage PM: Basic $149, Standard $182, Advanced $215 за 100 объектов/мес (AUD, вкл. GST; минимум 200 объектов); MePay Fast $110; Trustless $110; Grow CRM от $198; старт-пакет до 100 объектов $193/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PropertyMe",
+    "developerCountry": "Австралия",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "reportsAndCharts",
+      "financialStatements",
+      "bankReconciliation",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "Xero",
+      "MePay"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Австралия",
+      "Новая Зеландия"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: детальные тарифы в AUD, лицензия AFSL 528836 и 'более 1 млн объектов' — только со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "AFSL 528836 (MePay Holdings Pty Ltd)"
+    ],
+    "supportChannels": [
+      "email",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.propertyme.com.au/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "myRent",
+    "slug": "myrent",
+    "website": "https://www.myrent.co.nz",
+    "category": "business-accounting",
+    "descriptionShort": "Новозеландская платформа для арендодателей, управляющих жильём самостоятельно: листинги на местных сайтах объявлений, проверка жильцов, tenancy-менеджмент и учёт арендных платежей. Позиционируется как платформа №1 для самостоятельного управления в Новой Зеландии.",
+    "descriptionLong": "myRent (Окленд, Новая Зеландия, с 2017 года) — сервис для новозеландских landlords, которые управляют недвижимостью без агентства: публикация листингов на ключевых местных площадках (Trade Me, realestate.co.nz, OneRoof, Homes.co.nz), проверка жильцов (tenant checks), tenancy-менеджмент по местным требованиям и учёт арендных платежей. Обещает экономию на комиссиях агентства при сохранении соответствия Residential Tenancies Act.\nМодель оплаты комбинированная: листинг от $79 за объявление и подписка на инструменты управления от $20/мес; заявляет 28 000+ арендодателей и рейтинг 4.9 на Trustpilot. Функциональный набор скромнее enterprise-платформ: нет глубокой бухгалтерии, открытого API и межстрановой поддержки — продукт заточен под рынок Новой Зеландии.",
+    "pricingModel": "subscription",
+    "priceDetails": "Листинг от $79 за объявление; инструменты управления от $20/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "myRent",
+    "developerCountry": "Новая Зеландия",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "incomeTracking",
+      "manualTransactions"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [
+      "Trade Me",
+      "realestate.co.nz",
+      "OneRoof",
+      "Homes.co.nz"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Новая Зеландия"
+    ],
+    "verificationNotes": "Контролёр, 01.11.2026. Формальная проверка по схеме пройдена. По вебу не перепроверялось. Сомнительно: цены '$79'/'$20' без кода валюты (для Новой Зеландии предполагается NZ$, не проверено); '28 000+ арендодателей' и Trustpilot 4.9 не подтверждены; yearLatestRelease=null при status=active.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.myrent.co.nz/pricing",
+    "minRequirements": null
+  }
+]

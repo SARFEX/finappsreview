@@ -1,0 +1,686 @@
+[
+ {
+  "name": "Mindbody",
+  "slug": "mindbody",
+  "website": "https://www.mindbodyonline.com",
+  "category": "payments",
+  "descriptionShort": "Mindbody — платформа бронирования и приёма платежей для фитнес-клубов, салонов красоты и велнес-бизнеса, а также одноимённое потребительское приложение для поиска и записи на занятия. Объединяет расписание, клиентов и встроенные платежи Mindbody Payments в одной системе.",
+  "descriptionLong": "Mindbody (компания MINDBODY, Inc., основана в 2001 году в Сан-Луис-Обиспо, США; с 2019 года принадлежит Vista Equity Partners, в 2021 году поглотила ClassPass) — бизнес-платформа для студий и клубов: онлайн-запись клиентов, управление расписанием и мультилокациями, CRM, встроенная эквайринг-поддержка Mindbody Payments и отчётность. Потребительское приложение Mindbody: Fitness & Wellness позволяет искать занятия среди 40 000+ партнёрских заведений, бронировать их и оплачивать. Модель — подписка для бизнеса по числу локаций; для конечных пользователей бронирование бесплатно. Ограничения: это не приложение личных финансов, а отраслевая платформа; реальные затраты бизнеса растут из-за дополнений и комиссий за обработку платежей. Позиционируется как ведущая технологическая платформа велнес-индустрии; заявляется 40 000+ бизнес-клиентов.",
+  "pricingModel": "subscription",
+  "priceDetails": "Starter от $79/мес за локацию; старшие тарифы (Accelerate, Ultimate) примерно $129–$699/мес в зависимости от набора модулей; доплаты за аддоны и обработку платежей",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MINDBODY, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2001,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android",
+   "ipados"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "clientPayments",
+   "reportsAndCharts",
+   "invoicing"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "ClassPass"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена (состав полей, типы, allowedValues, features). Категория payments оставлена: соответствует конвенции каталога — Toast и ServiceTitan (batch-b118) тоже payments, отдельного значения для вертикального SaaS в enum нет. Веб-проверка не выполнялась: цены Starter от $79/мес, рейтинг Google Play 4.9 и год релиза 2026 не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.9,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.mindbodyonline.com/business/pricing",
+  "minRequirements": "iOS 15.0+ (потребительское приложение); веб — современный браузер"
+ },
+ {
+  "name": "Spring Financial",
+  "slug": "spring-financial",
+  "website": "https://springfinancial.ca",
+  "category": "personal-finance",
+  "descriptionShort": "Spring Financial — канадский финтех, выдающий необеспеченные займы и предлагающий программу Foundation для построения кредитной истории. Также выпустил мобильное приложение Bloom: Financial Assistant с ИИ-бюджетированием и отслеживанием кредита.",
+  "descriptionLong": "Spring Financial Inc. (основана в 2016 году в Ванкувере, Канада; входит в Canada Drives Group) специализируется на заёмщиках с испорченной или отсутствующей кредитной историей: необеспеченные личные займы от $500 до $35 000 (ставки от 9,99%, финансирование e-Transfer в тот же день) и 12-месячная программа Foundation — платежи сообщаются кредитным бюро, а средства накапливаются на сберегательном счёте и возвращаются в конце срока за вычетом комиссий. Программа критикуется (BBB, Reddit) как дорогой способ построения кредита, поскольку реальная ссуда не выдаётся; по соглашению с регулятором Consumer Protection BC около 65 000 заёмщиков получили право на возврат средств из-за вводящего в заблуждение маркетинга SSL-займов (период апрель 2016 — март 2021; публичный резонанс — февраль 2026). Мобильное приложение Bloom (запущено в январе 2025 года, позиционируется как первый канадский ИИ-финансовый помощник) консолидирует счета, ведёт бюджет и отслеживает кредитный рейтинг; базовые функции бесплатны, премиум — по подписке.",
+  "pricingModel": "freemium",
+  "priceDetails": "Bloom: бесплатно; Bloom Premium $11.99/мес; программа Foundation — ежемесячные платежи примерно от $17 до $85 в зависимости от плана, плюс разовые сборы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Spring Financial Inc.",
+  "developerCountry": "Канада",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.0.22",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "goals",
+   "creditScore"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Канада"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, проверено вебом: год выпуска исправлен 2014→2016 (соглашение с Consumer Protection BC покрывает SSL-займы, продававшиеся с 08.04.2016; блог компании — «since 2016»; 2014 — год материнской Canada Drives). Аффилиация с Cash Money не подтвердилась, заменена на Canada Drives Group (подтверждено Global News, аффидевитом сооснователя Canada Drives и приказами BCFSA). Добавлены возвраты ~65 000 заёмщиков (CPBC, CTV). Bloom запущен 08.01.2025 (Businesswire), Premium $11.99/мес подтверждена. Рейтинг App Store (Канада) 4.11 при 320 оценках — iTunes Lookup API (продавец Bloom App Inc., версия 2.0.22 от 26.10.2026 → yearLatestRelease 2026). Сомнительно: рейтинг Google Play Bloom (com.springfinancial.bloom) извлечь не удалось — оставлен null; ставки займов от 9,99% и лимиты $500–$35 000 не перепроверялись.",
+  "appStoreRating": 4.11,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.6+ (приложение Bloom, по данным App Store)"
+ },
+ {
+  "name": "Cumplo",
+  "slug": "cumplo",
+  "website": "https://cumplo.com",
+  "category": "investments",
+  "descriptionShort": "Cumplo — чилийская онлайн-платформа, соединяющая малый и средний бизнес, которому нужно финансирование, с частными инвесторами: бизнес получает деньги под счёта-фактуры (факторинг, pronto pago), инвесторы — доход от краткосрочного частного долга. Работает через веб-платформу.",
+  "descriptionLong": "Cumplo (Чили, работает с 2011 года; считается одним из пионеров краудфакторинга в Латинской Америке) — регулируемая площадка: компании выставляют на финансирование счета-фактуры и займы, инвесторы вкладывают от ~100 000 CLP и получают доход с учётом риска должника; платформа оценивает риск в реальном времени (модель ADA) и предлагает автоматическую диверсификацию, добавлены токенизированные продукты Cumplo Tokens. По данным сайта, профинансировано более $3,5 млрд для 7 400+ компаний (200 000+ операций, заявленный дефолт 0,63%). Комиссия взимается за каждую операцию и зависит от сделки. Ограничения: инвестиции несут риск дефолта компаний-заёмщиков (пользователи на форумах сообщали о потерях при банкротствах должников); мобильного приложения инвестора нет — доступ через сайт.",
+  "pricingModel": "unknown",
+  "priceDetails": "Комиссия за каждую операцию финансирования (зависит от сделки); для инвесторов минимальный вход от ~100 000 CLP",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cumplo",
+  "developerCountry": "Чили",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "инвесторы",
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "spanish"
+  ],
+  "regions": [
+   "Чили",
+   "Мексика",
+   "Перу"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, проверено вебом: сайт cumplo.com активен, статус active подтверждён (новостей о закрытии нет; в 2026 закрылась другая чилийская финтех-компания — Kredito). Обновлены показатели с официального сайта ($3,5 млрд и 7 400+ компаний вместо заявленных $3 млрд и 3 500+ pymes) и регионы: сайт ведёт версии Chile/Perú/México/US, операция в Мексике подтверждена LatamFintech (фонд $40M); версия для США существует, статус работы в США не подтверждён — в regions не включён. Минимальный вход ~100 000 CLP соответствует сайту («desde $100K»). Не проверялось: актуальные комиссии платформы, юридическое имя (Cumplo S.A.), год последнего релиза веб-платформы (2025 — оценка исследователя).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Qoins",
+  "slug": "qoins",
+  "website": "https://qoins.io",
+  "category": "personal-finance",
+  "descriptionShort": "Qoins — американское приложение, которое округляло покупки до целого доллара и направляло «мелочь» на досрочное погашение кредитных карт и студенческих займов. К 2021 году через сервис было выплачено более $20 млн долгов пользователей.",
+  "descriptionLong": "Qoins (стартап из Атланты, основатели Нейт Вашингтон и Кристиан Циммерман) автоматически округлял операции по подключённой карте и раз в месяц отправлял накопленную сумму в счёт выбранного долга — кредитной карты, студенческого кредита и других. Приложение получало редакционные оценки Google Play и к 2021 году сообщало о $20 млн+ выплаченных долгов. Сервис прекратил работу: в письме пользователям объявлено о закрытии 4 июня 2023 года; признаков перезапуска или поглощения не найдено, сайт и приложение более не действуют как сервис.",
+  "pricingModel": "unknown",
+  "priceDetails": null,
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Qoins",
+  "developerCountry": "США",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2023,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "debtPayoffPlan",
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена. Статус discontinued согласован с описанием закрытия (объявление о прекращении работы с 04.06.2023) — противоречия «active у закрытого продукта» нет. Веб-проверка факта закрытия и неработоспособности сайта qoins.io не выполнялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Oportun",
+  "slug": "oportun",
+  "website": "https://www.oportun.com",
+  "category": "personal-finance",
+  "descriptionShort": "Oportun — американский финтех, объединяющий автоматические сбережения на базе ИИ (бывшее приложение Digit), личные займы и кредитную карту. Приложение само анализирует доходы и расходы, откладывает посильные суммы и помогает планировать счета и цели.",
+  "descriptionLong": "Oportun, Inc. приобрела сберегательное приложение Digit в 2021 году и перевела его под свой бренд. Приложение (в магазинах по-прежнему с пакетом digit.android) подключается к банковскому счёту, ИИ ежедневно оценивает, сколько можно отложить без ущерба, автоматическими переводами формирует сбережения и резервный фонд, предсказывает предстоящие счета и ведёт бюджет. Доступны личные займы от $300 до $10 000 (с административным сбором до 10% principal) и кредитная карта. Модель: сберегательный сервис по подписке с 30-дневным пробным периодом; для действующих клиентов займа или карты Oportun приложение бесплатно. Работает как облачный сервис на iOS и Android; полный функционал рассчитан на банковскую систему США.",
+  "pricingModel": "freemium",
+  "priceDetails": "30-дневный пробный период; далее $5.99/мес или $3.99/мес при годовой оплате ($47.88/год); бесплатно для клиентов займа или кредитной карты Oportun",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Oportun, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.169.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "budgeting",
+   "goals",
+   "incomeTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, проверено вебом: цены подтверждены официальным сайтом oportun.com/savings/ («$3.99/month ($47.88 billed annually) or $5.99/month after trial», 30-дневный триал) и карточкой Google Play (digit.android). Рейтинги заполнены по официальным данным: App Store 4.74 (289 207 оценок, iTunes Lookup API, id 1011935076), Google Play 3.9 (48.4K отзывов, обновлено 03.09.2026, 1M+ загрузок → userScale 1M-10M). latestVersion 4.169.0 — текущая версия iOS от 27.10.2026; yearLatestRelease 2025→2026. Сомнительно: e2eEncryption=no — в сторе заявлено только шифрование при передаче, E2E не упоминается; dataMonetization оставлен unknown (Play заявляет обмен данными с третьими лицами, но маркетинговую передачу между аффилиатами — только с согласия пользователя).",
+  "appStoreRating": 4.74,
+  "googlePlayRating": 3.9,
+  "ratingsCount": 48400,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.oportun.com/savings/",
+  "minRequirements": "iOS 15.6+ (по данным App Store)"
+ },
+ {
+  "name": "Xepelin",
+  "slug": "xepelin",
+  "website": "https://xepelin.com",
+  "category": "corporate-finance",
+  "descriptionShort": "Xepelin — B2B-финтех-платформа «цифрового CFO» для малого и среднего бизнеса Чили и Мексики: финансирование под счета-фактуры, оплата поставщикам, автоматизация сборов и управление корпоративными расходами в одном сервисе.",
+  "descriptionLong": "Xepelin (основана в 2019 году чилийскими предпринимателями, работает в Чили и Мексике) предлагает pymes цифровую платформу управления финансами: факторинг/авансирование дебиторской задолженности, финансирование кредиторской задолженности, автоматизацию платежей и сборов B2B, а также аналитику денежных потоков в реальном времени. Компания привлекла более $445 млн финансирования, включая раунд Series B на $111 млн. Доступ — через веб-платформу (отдельное публичное мобильное приложение не найдено); модель доходов — плата за финансирование и операции. Ограничения: сервис ориентирован исключительно на бизнес-клиентов Латинской Америки, физлицам не подходит.",
+  "pricingModel": "unknown",
+  "priceDetails": "Плата за финансирование (факторинг, кредиты) зависит от сделки; аналитическая платформа бесплатна",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Xepelin",
+  "developerCountry": "Чили",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "spendManagement",
+   "clientPayments",
+   "invoicing",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "spanish"
+  ],
+  "regions": [
+   "Чили",
+   "Мексика"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена, противоречий не найдено. Веб-проверка не выполнялась: платформы [web], заявление «аналитическая платформа бесплатна» и статус active не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Jar",
+  "slug": "jar",
+  "website": "https://www.myjar.app",
+  "category": "investments",
+  "descriptionShort": "Jar — индийское приложение микросбережений: автоматически округляет онлайн-платежи и инвестирует сдачу в 24K цифровое золото от ₹10. Позиционируется как инструмент формирования привычки сбережений; заявляет 4+ crore пользователей.",
+  "descriptionLong": "Jar (запущен в 2021 году, оператор ChangeJar Technologies Pvt. Ltd., Индия; в 2022 году привлёк $22,6M Series B во главе с Tiger Global) превращает повседневные траты в сбережения: round-up с UPI-платежей и карт автоматически конвертируется в цифровое золото 24K, доступны ежедневные, еженедельные и ежемесячные взносы. Золото хранится у партнёров-хранилищ, его можно продать обратно или получить физически. Приложение бесплатное — платформа зарабатывает на спреде при покупке/продаже золота. Ограничения: инвестиции только в цифровое золото (актив не регулируется RBI/SEBI как ценная бумага и не застрахован); в отзывах отмечаются сборы при сделках. 50M+ загрузок в Google Play при рейтинге 4.1 и около 2 млн оценок.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; доход платформы — спред/сборы при покупке и продаже цифрового золота; взносы от ₹10",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ChangeJar Technologies Pvt. Ltd.",
+  "developerCountry": "Индия",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "goals",
+   "investmentTracking",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "UPI"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена (все features из списка схемы). Веб-проверка не выполнялась: рейтинг Google Play 4.1, ~2 млн оценок и модель дохода (спред при сделках с золотом) не перепроверены.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.1,
+  "ratingsCount": 2070000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Gullak",
+  "slug": "gullak",
+  "website": "https://gullak.money",
+  "category": "investments",
+  "descriptionShort": "Gullak — индийское приложение накоплений в 24K цифровом золоте: ежедневные/еженедельные/ежемесячные взносы от ₹100, покупка в один клик. Фирменная функция Gold+ сдаёт золото в аренду ювелирам и добавляет около 5% золота в год сверх рыночной доходности.",
+  "descriptionLong": "Gullak (Bengaluru, оператор Finterscale Technology Pvt Ltd; Y Combinator-выпускник, привлек около $11M, включая Series A $7,5M от Chiratae Ventures) позволяет копить в цифровое золото 999 пробы с взносами от ₹100; накопления можно вывести деньгами, монетами или украшениями, лок-ина нет. Gullak Gold+ передаёт золото ювелирам в аренду и обещает дополнительно ~5% в граммах ежегодно. Заявлено сбережений на ₹2 360+ crore. Приложение бесплатное — платформа зарабатывает на спреде и сборах при покупке/продаже золота (в обзорах упоминается наценка порядка 9% при сделках). Ограничения: цифровое золото — нерегулируемый актив без гарантий RBI; в отзывах встречаются жалобы на акции и исполнение заказов.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; доход платформы — спред/сборы при покупке и продаже золота; взносы от ₹100 (есть схема от ₹100/день)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Finterscale Technology Pvt Ltd",
+  "developerCountry": "Индия",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "goals",
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "UPI"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена. Веб-проверка не выполнялась: сайт gullak.money не открывался; заявления о Gold+ (~5% золота в год) и наценке порядка 9% при сделках взяты из обзоров и не перепроверены.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.2,
+  "ratingsCount": 52500,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.0+ (приложение в App Store)"
+ },
+ {
+  "name": "Deciml",
+  "slug": "deciml",
+  "website": "https://www.deciml.in",
+  "category": "investments",
+  "descriptionShort": "Deciml — индийское приложение round-up-инвестирования из Пуны: автоматически округляет онлайн-покупки до ближайших ₹10 и вкладывает сдачу во взаимные фонды. Рассчитано на молодую аудиторию, делающую первые инвестиционные шаги.",
+  "descriptionLong": "Deciml (основана в 2020 году Сатьяджитом Кунджиром, Пуна; привлекла около $4,9M, включая seed $3M от Jainam Broking в 2025 году) автоматизирует микроннвестирование: round-up с онлайн-транзакций ежедневно направляется во взаимные фонды на платформе Navi Mutual Fund, включая фонды с фиксированной доходностью; лок-ина нет, есть варианты по уровню риска. В октябре 2022 года заявлялось 140 000+ активных пользователей, средний взнос ₹1 359/мес. Приложение активно обновляется в Google Play. Ограничения: доступно только в Индии, инвестиции ограничены линейкой партнёрских фондов; точные актуальные рейтинги и число загрузок из открытых источников не получены.",
+  "pricingModel": "unknown",
+  "priceDetails": null,
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Deciml",
+  "developerCountry": "Индия",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "goals",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "UPI",
+   "Navi Mutual Fund"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена. pricingModel=unknown и priceDetails=null оставлены: цены не найдены исследователем; platforms=[android] согласуется с описанием (iOS не заявлена). Веб-проверка не выполнялась; заявленные 140 000+ пользователей (окт. 2022) могли устареть.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Wint Wealth",
+  "slug": "wint-wealth",
+  "website": "https://www.wintwealth.com",
+  "category": "investments",
+  "descriptionShort": "Wint Wealth — индийская платформа облигаций с SEBI-регистрацией (OBPP), открывающая частным инвесторам доступ к корпоративным облигациям с фиксированной доходностью от ₹1 000. Заявляет 300 000+ инвесторов и «ноль дефолтов» по листингованным бумагам.",
+  "descriptionLong": "Wint Wealth (основана в 2020 году, изначально под именем GrowFix; операции ведутся через SEBI-зарегистрированного брокера Wint Securities как Online Bond Platform Provider) подбирает и листингует корпоративные облигации с целевой доходностью 9–12% годовых и минимальным чеком от ₹1 000, ранее делая доступным класс активов, традиционно закрытый для розницы. В октябре 2025 года привлекла $20M во главе с Vertex Ventures; также raised INR 250 crore для корпоративного облигационного фонда. Приложения доступны на Android и iOS. Ограничения: доходность не гарантирована, кредитный риск эмитентов остаётся на инвесторе; пользователи отмечают штраф 1% за досрочный выход и скромный UX; независимая пресса предупреждает о рисках высокодоходных облигаций.",
+  "pricingModel": "free",
+  "priceDetails": "Без комиссии за пользование платформой; инвестиции от ₹1 000; целевая доходность облигаций 9–12% годовых (не гарантирована); штраф 1% при досрочном выходе по отдельным бумагам",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Wint Securities Pvt. Ltd.",
+  "developerCountry": "Индия",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "инвесторы",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена. Спорное: SEBI в certifications — это регуляторная лицензия (OBPP/брокер), а не сертификация безопасности в смысле поля; оставлена как официально подтверждаемая регистрация, упомянутая в описании. Веб-проверка не выполнялась: рейтинги, раунд $20M (окт. 2025) и штраф 1% при досрочном выходе не перепроверены.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.4,
+  "ratingsCount": 25800,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "SEBI"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "GoldenPi",
+  "slug": "goldenpi",
+  "website": "https://goldenpi.com",
+  "category": "investments",
+  "descriptionShort": "GoldenPi — одна из крупнейших индийских онлайн-платформ облигаций: корпоративные и государственные облигации, NCD и депозиты для частных инвесторов. Работает через GoldenPi Securities Pvt Ltd с лицензиями SEBI (OBPP и брокер долгового сегмента).",
+  "descriptionLong": "GoldenPi (основана в 2017 году; оператор GoldenPi Securities Pvt Ltd, GSPL) в январе 2023 года первой среди индийских онлайн-платформ облигаций получила долговую брокерскую лицензию в рамках SEBI OBPP. Платформа предлагает корпоративные и государственные облигации, NCD IPO и фиксированные депозиты с заявленной доходностью примерно 9–14% годовых; облигации хранятся в дематериализованной форме, листинги проходят проверку кредитного качества и обеспечения. Заявляется 16 lakh (1,6 млн) зарегистрированных пользователей и более ₹5 500 crore инвестиций без дефолтов. Приложения есть на Android и iOS, кроме того доступна веб-платформа. Ограничения: только рынок Индии; точная структура комиссий публично не раскрыта.",
+  "pricingModel": "unknown",
+  "priceDetails": null,
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "GoldenPi Securities Pvt Ltd",
+  "developerCountry": "Индия",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "инвесторы",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": "Контроль 02.11.2026, формальная проверка по criteria.json пройдена. Спорное: SEBI в certifications — регуляторная лицензия, а не сертификация безопасности (см. примечание к wint-wealth). googlePlayRating=null при существующем Android-приложении — рейтинг не извлечён; веб-проверка не выполнялась.",
+  "appStoreRating": 4.3,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "SEBI"
+  ],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

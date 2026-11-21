@@ -1,0 +1,700 @@
+[
+ {
+  "name": "WellyBox",
+  "slug": "wellybox",
+  "website": "https://www.wellybox.com",
+  "category": "expense-management",
+  "descriptionShort": "WellyBox — облачный сервис, который автоматически находит чеки, инвойсы и счета в почте (Gmail, Office 365), собирает бумажные чеки через WhatsApp-чатбот и извлекает из них данные с помощью AI и OCR. Рассчитан на фрилансеров, малый бизнес и бухгалтеров. Главные отличия — автосбор документов из почты и порталов (Amazon, eBay) без ручного сканирования.",
+  "descriptionLong": "WellyBox работает как веб-сервис по подписке: он подключается к почтовым ящикам и WhatsApp, автоматически вытягивает финансовые документы за несколько лет назад, распознаёт сумму, дату, поставщика и другие поля, и синхронизирует расходы в бухгалтерские системы. Есть общий доступ для команды и отдельный доступ для бухгалтера, выгрузка в Excel и на Google Drive. Тарифы: Basic (2 пользователя, 50 документов в месяц), Business (неограниченные документы и пользователи на годовом плане), Enterprise (дашборд клиентов для бухгалтерских фирм). Ограничения: нет полноценного мобильного приложения (сканирование через WhatsApp), нет синхронизации с банками — только чеки и инвойсы.",
+  "pricingModel": "subscription",
+  "priceDetails": "Пробный период; Basic $19/мес (при годовой оплате); Business $49/мес (годовая) или $59/мес (месячная); Enterprise $99/мес (годовая) или $124/мес (месячная)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "WellyBox",
+  "developerCountry": "Израиль",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "receiptScanning",
+   "autoCategorization",
+   "reportsAndCharts",
+   "expenseReports",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Gmail",
+   "Office 365",
+   "WhatsApp",
+   "QuickBooks Online",
+   "Xero",
+   "FreshBooks",
+   "Google Drive",
+   "Dropbox"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр сверил страницу тарифов (wellybox.com/pricing, обновлена 2026-06-01): Basic $19/мес только при годовой оплате (2 пользователя, 50 документов/мес), Business $49/мес (годовая) или $59/мес (месячная), Enterprise $99/мес (годовая) или $124/мес (месячная), пробный период, Excel/Google Drive, доступ бухгалтера — всё совпадает с записью, правки не требуются. Остальные поля не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.wellybox.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Receipt-AI",
+  "slug": "receipt-ai",
+  "website": "https://receipt-ai.com",
+  "category": "expense-management",
+  "descriptionShort": "Receipt-AI — сервис управления чеками через SMS и email: пользователь отправляет фото чека текстовым сообщением, а AI извлекает данные и синхронизирует расходы в Xero и QuickBooks Online. Ориентирован на малый бизнес и финансовые команды. Отличается отправкой чеков по SMS и детекцией дубликатов.",
+  "descriptionLong": "Receipt-AI работает как облачный веб-сервис: чеки загружаются через SMS, email или сайт, AI распознаёт реквизиты, есть сверка в Xero в один клик и обнаружение дубликатов (добавлено в сентябре 2025). Компания заявляла о росте объёма обработанных чеков с $1 млн до $12 млн за 2025 год. Есть стартовый бесплатный лимит (10 чеков), далее тарифы по числу чеков. Ограничения: интеграция только с Xero и QuickBooks Online, отдельного мобильного приложения нет — съёмка происходит штатной камерой с отправкой в чат.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (10 чеков для старта); Pro $29/польз./мес (100 чеков, синхронизация с Xero/QuickBooks); старшие тарифы до $299/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Receipt-AI",
+  "developerCountry": "США",
+  "yearCreated": 2023,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "фрилансеры",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning",
+   "expenseTracking",
+   "autoCategorization",
+   "expenseReports",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Xero",
+   "QuickBooks Online"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://receipt-ai.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "ReceiptsAI",
+  "slug": "receiptsai",
+  "website": "https://receiptsai.com",
+  "category": "expense-management",
+  "descriptionShort": "ReceiptsAI — облачный AI-сканер чеков и счетов для малого бизнеса: извлекает строки, цены и налоги из документов и экспортирует данные в QuickBooks Online. Работает через браузер, без установки. Отличается постатейным распознаванием чеков и тарификацией по объёму документов.",
+  "descriptionLong": "ReceiptsAI — SaaS-сервис для автоматизации бухгалтерии малого бизнеса: загрузка чеков и инвойсов, AI-извлечение данных (включая позиции, цены и налоги), организация документов и генерация отчётов, синхронизация с QuickBooks Online. Тарифы по объёму обработки: стартовые бесплатные кредиты, далее месячные лимиты страниц/документов. Данные о разработчике и точной дате запуска в открытых источниках ограничены; по данным поиска сервис делается компанией PMC.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (30 кредитов для старта); Starter $19/мес или $12/мес при годовой оплате (~100 страниц/мес); Premium $29/мес; тарифы до 500 страниц/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PMC",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning",
+   "expenseTracking",
+   "autoCategorization",
+   "reportsAndCharts",
+   "expenseReports"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks Online"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SparkReceipt",
+  "slug": "sparkreceipt",
+  "website": "https://www.sparkreceipt.com",
+  "category": "expense-management",
+  "descriptionShort": "SparkReceipt — AI-сканер чеков и трекер расходов для фрилансеров, малого бизнеса и самозанятых: сканирует бумажные и PDF-чеки, автоматически категоризирует траты и готовит налоговые отчёты. Поддерживает 190 валют, сверку с банковскими выписками и учёт пробега. Основатель построил проект под собственные бухгалтерские задачи, позже добавился сооснователь из финтеха.",
+  "descriptionLong": "SparkReceipt — финский SaaS-продукт, доступный через веб и мобильные приложения iOS и Android с общей учётной записью. AI извлекает данные из бумажных чеков, PDF и писем (Gmail, Outlook, IMAP), автоматически распределяет расходы по категориям; есть трекинг пробега, загрузка банковских выписок (PDF/Excel/CSV) с автоматическим сопоставлением с чеками, экспорт отчётов в CSV/Excel/PDF и доступ для бухгалтера (read-only). Интерфейс — на английском, французском, финском, немецком и японском; AI читает чеки практически на любых языках, поддерживается 190 валют. Модель — подписка: единый план с 7-дневным пробным периодом, $16.65/мес при годовой оплате ($199.98/год), включает 3 места, дополнительные пользователи $58/год; отдельного бесплатного плана на странице тарифов нет. По данным сайта, сервис используют более 38 тыс. компаний в 175 странах, обработано свыше 4,6 млн чеков. Ограничения: нет синхронизации с банками в реальном времени (только загрузка выписок) и командных функций уровня корпораций.",
+  "pricingModel": "subscription",
+  "priceDetails": "7-дневный пробный период; единый план (Elite) $16.65/мес при годовой оплате ($199.98/год), включает 3 места; дополнительный пользователь $58/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SparkReceipt",
+  "developerCountry": "Финляндия",
+  "yearCreated": 2022,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "receiptScanning",
+   "expenseTracking",
+   "autoCategorization",
+   "reportsAndCharts",
+   "expenseReports",
+   "multiCurrency",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Gmail",
+   "Outlook",
+   "QuickBooks Online"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "french",
+   "finnish",
+   "german",
+   "japanese"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по официальному сайту (sparkreceipt.com/pricing, обновлена 2026-05-07): платформы — веб, iOS и Android (в записи пропускался Android); тарифы устарели — теперь единый план $16.65/мес при годовой оплате ($199.98/год, 3 места, 7-дневный триал), прежние «Free 30 сканов/мес» и «Elite $14.92/мес» на сайте отсутствуют; языков интерфейса 5 (en, fr, fi, de, ja); экспорт CSV/Excel/PDF; шифрование заявлено только in-transit/at-rest → e2eEncryption=no; multiUser=teams (3 места, бухгалтер read-only); userScale снижен до 100k-1M (сайт: 38 283 компании, 2 700+ оценок; прежняя оценка опиралась на заявление основателя о 1 млн установок); добавлены рейтинги 4.8 (App Store) / 4.6 (Google Play) и ratingsCount 2700 по данным сайта; убран billReminders (не подтверждён), добавлены интеграции Gmail/Outlook/QuickBooks Online и импорт PDF/CSV/Excel (выписки). Сомнительно: developerCountry «Финляндия» и yearCreated 2022 повторно не проверялись; рейтинги взяты с сайта, не из карточек сторов.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.6,
+  "ratingsCount": 2700,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [
+   "PDF",
+   "CSV",
+   "Excel"
+  ],
+  "pricingUrl": "https://sparkreceipt.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Foreceipt",
+  "slug": "foreceipt",
+  "website": "https://www.foreceipt.com",
+  "category": "expense-management",
+  "descriptionShort": "Foreceipt — приложение-сканер чеков, которое превращает фото чеков, счетов и квитанций в структурированные расходы для отчётности и налогов. Данные синхронизируются между мобильными устройствами и веб-версией, отчёты выгружаются в Excel/PDF. Разрабатывается канадской компанией Relayin Corporation и работает с 2014 года.",
+  "descriptionLong": "Foreceipt сканирует чеки камерой телефона, распознаёт реквизиты, категоризирует расходы и формирует отчёты для налогов и бухгалтерии; есть командный (бизнес) тариф и синхронизация мобильных приложений с веб-версией. Модель — freemium: первый бесплатный лимит 100 чеков с хранением 12 месяцев, далее индивидуальная подписка и бизнес-план на несколько участников. В App Store подписка продаётся по $6.99/мес или $59.99/год.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (100 чеков, хранение 12 мес); Individual $5/мес при годовой оплате (или $6.99/мес, $59.99/год в App Store), 200 чеков/мес; Business $12/мес на 2 участников, неограниченные чеки",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Relayin Corporation",
+  "developerCountry": "Канада",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning",
+   "expenseTracking",
+   "autoCategorization",
+   "reportsAndCharts",
+   "expenseReports"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Smart Receipts",
+  "slug": "smart-receipts",
+  "website": "https://smartreceipts.co",
+  "category": "expense-management",
+  "descriptionShort": "Smart Receipts — мобильный сканер чеков и трекер расходов для Android и iOS, известный настраиваемыми отчётами в PDF и CSV. Чеки фотографируются камерой, AI распознаёт поля, расходы группируются по «папкам» и категориям. Подходит для командировок, налогов и передачи данных бухгалтеру.",
+  "descriptionLong": "Smart Receipts — давнее приложение для сканирования чеков (пакет wb.receipts в Google Play; исходный автор — Will Baumann, сейчас продукт развивает Reactive Apps Corp). Приложение фотографирует чеки и извлекает реквизиты, ведёт учёт пробега, поддерживает пересылку чеков по email и формирует отчёты в PDF и CSV; данные (на платных тарифах) синхронизируются между телефоном, iPad и веб-версией через облачный бэкап. Тарифы: Free — только ручной ввод и базовые отчёты (мобильное приложение); Pro ($99.99/год или $12.99/мес) — AI-распознавание, облако, экспорт PDF/CSV/ZIP, веб-доступ; Max ($139/год или $17.99/мес) — автоматические банковские подключения (США и Канада) и импорт выписок/CSV. По данным сайта, приложением пользуются более 500 тыс. человек, средняя оценка 4.8 в App Store при 13 тыс.+ оценок. Текущий код закрыт: репозиторий разработчика на GitHub удалён (404), сохранились только сторонние форки.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (ручной ввод, базовые отчёты, только мобильное приложение); Pro $99.99/год ($8.33/мес) или $12.99/мес; Max $139/год ($11.58/мес) или $17.99/мес; цены с сайта — покупки внутри сторов могут отличаться",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Reactive Apps Corp.",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "ipados",
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "receiptScanning",
+   "expenseTracking",
+   "reportsAndCharts",
+   "expenseReports"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по официальному сайту (smartreceipts.co) и GitHub: разработчик по футеру сайта — Reactive Apps Corp. (© 2026), исходный автор — Will Baumann; репозиторий wbaumann/Smart-Receipts удалён (GitHub API вернул 404, проверено curl) → openSource=false подтверждено. Тарифы переписаны по сайту: Free — только ручной ввод (не «неограниченные сканы»), Pro $99.99/год, Max $139/год с банковскими подключениями (US/CA) → bankSync=unknown; прежний «Collect от $5/польз./мес» на сайте отсутствует. Платформы: добавлены web (доступ с Pro) и ipados (FAQ: iPhone, iPad, Apple Watch, Android, web). deviceSync=yes (облачный бэкап Pro), multiUser=shared («pull the whole team into one account»), userScale=100k-1M («500,000+ people»), appStoreRating 4.8 и ratingsCount 13000 (13K+) по данным сайта, dataMonetization=no (явное заявление «we never sell your data»), dataStorage=both подтверждено (Free локально, Pro облако), importFormats=CSV. Сомнительно: убран feature autoCategorization (сайт подтверждает распознавание полей, но не автокатегоризацию); yearCreated остался null (год первого релиза не подтверждён), developerCountry не определён; bankReconciliation не проверялся.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": 13000,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SimplyWise",
+  "slug": "simplywise",
+  "website": "https://simplywise.com",
+  "category": "expense-management",
+  "descriptionShort": "SimplyWise — американское приложение для сканирования чеков, счетов и документов с OCR, отчётами о расходах и трекингом пробега для самозанятых и подрядчиков. Один набор приложений включает Receipt Scanner, Mileage Tracker, Cost Estimator и другие инструменты для фрилансеров. Отличается ориентацией на налоговый учёт самозанятых в США.",
+  "descriptionLong": "SimplyWise, Inc. (Мэриленд, США, основана в 2018; iOS-версия приложения вышла в декабре 2020) выпускает набор приложений для самозанятых: сканер чеков и документов с категоризацией расходов, автоматический трекер пробега для налоговых вычетов, генератор смет и отчётов. Бесплатная версия ограничивает число сохранённых чеков; платные подписки снимают лимиты и добавляют экспорт в таблицы. Данные в подписках в открытых источниках расходятся (в сторе — покупки от $0.99 до $89.99), актуальные тарифы стоит проверять в магазине приложений.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (~50 сохранённых чеков); подписка Receipt Scanner ~$40/год, вариант с экспортом в таблицы ~$90/год; набор Cost Estimator $29.99/мес или $239.99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SimplyWise, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning",
+   "expenseTracking",
+   "autoCategorization",
+   "reportsAndCharts",
+   "expenseReports"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Itemize",
+  "slug": "itemize",
+  "website": "https://www.itemize.com",
+  "category": "expense-management",
+  "descriptionShort": "Itemize — платформа intelligent document processing на базе AI для обработки чеков, инвойсов, банковских выписок и ремиттансов; применяется корпорациями, финтехами и финансовыми организациями для автоматизации расчётов и казначейства. Компания основана в 2012 году в Нью-Йорке. Помимо B2B-платформы у Itemize есть потребительское iOS-приложение Itemize AI: Receipt Scanner с извлечением товаров из чеков.",
+  "descriptionLong": "Itemize Corp. развивает B2B-платформу «Agentic AI» для финансовых операций: извлечение построчных данных из документов с заявленной точностью около 98%, автоматизация cash application, казначейства и платежей, интеграция с ERP через API. Потребительская часть — приложение Itemize AI: Receipt Scanner (App Store), превращающее бумажные чеки в детальные цифровые данные на уровне товаров. Цены корпоративных тарифов не публикуются (contact sales). Продукт подходит финансовым организациям и крупным компаниям; потребительское приложение ограничено iOS и базовым трекингом чеков.",
+  "pricingModel": "unknown",
+  "priceDetails": "Корпоративные тарифы не публикуются (contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Itemize Corp.",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "крупный бизнес",
+   "средний бизнес",
+   "бухгалтеры",
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning",
+   "expenseReports",
+   "spendManagement"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "GDPR"
+  ],
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Docsumo",
+  "slug": "docsumo",
+  "website": "https://www.docsumo.com",
+  "category": "expense-management",
+  "descriptionShort": "Docsumo — облачная платформа Document AI для автоматического извлечения данных из чеков, инвойсов, банковских выписок и других неструктурированных документов. Служит финансовым и операционным командам компаний (например, в кредитовании и обработке платежей). Основана в 2019 году, штаб-квартира в Нью-Йорке, офисы также в Индии и Непале.",
+  "descriptionLong": "Docsumo позволяет компаниям захватывать, классифицировать, валидировать и извлекать данные из документов с помощью предобученных AI-моделей и AI-агентов; данные поступают через веб-интерфейс и API. Есть 14-дневный пробный период с лимитом 1000 страниц; платные тарифы зависят от объёма документов, корпоративные условия — по запросу. Продукт предназначен для бизнеса, а не для личных финансов: нет потребительских функций вроде бюджетов или целей.",
+  "pricingModel": "free-trial",
+  "priceDetails": "Пробный период 14 дней (до 1000 страниц); платные планы примерно от $29 до $150/мес по объёму; Enterprise — по запросу",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Docsumo, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.docsumo.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Digio",
+  "slug": "digio",
+  "website": "https://www.digio.com.br",
+  "category": "payments",
+  "descriptionShort": "Digio — бразильский цифровой банк с бесплатной картой, цифровым счётом, переводами Pix и программами скидок/кэшбэка у ритейл-партнёров. Исторически связан с группой B2W (Americanas, Submarino): после продажи её доли в банке Banco CBSS — совместном предприятии Bradesco и Banco do Brasil — в 2017 году банк переименован в Banco Digio. С 2021 года полностью принадлежит группе Bradesco.",
+  "descriptionLong": "Digio предлагает бесплатную виртуальную и физическую карту, цифровой счёт, Pix и инвестиции с доходностью выше ставки CDI; исторически основной фишкой был кэшбэк в онлайн-ритейле (Americanas, Submarino и др.), программа усиливалась после покупки кэшбэк-стартапа Poup в 2017 году. Обслуживание бесплатное, банк зарабатывает на кредитных продуктах и экосистеме партнёров. Юридическое лицо — Banco Digio S.A. (ранее Banco CBSS), CNPJ 27.098.060/0001-45, офис в Алфавилле (штат Сан-Паулу); в октябре 2021 года Banco do Brasil продал Bradesco свою долю 49,99% (одобрено CADE в ноябре 2021), и банк перешёл под полный контроль группы Bradesco. Независимых данных о числе клиентов в открытых источниках не найдено.",
+  "pricingModel": "free",
+  "priceDetails": "Счёт и карта — бесплатно; кэшбэк до уровня, заявляемого в акциях партнёров; комиссии только по кредитным продуктам",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Banco Digio S.A. (ранее Banco CBSS)",
+  "developerCountry": "Бразилия",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers",
+   "investmentTracking",
+   "manualTransactions",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Pix"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "português"
+  ],
+  "regions": [
+   "Бразилия"
+  ],
+  "verificationNotes": "Проверено по официальному сайту (digio.com.br): банк называется «Banco Digio», теглайн «É Bradesco», CNPJ 27.098.060/0001-45, адрес Alphaville/SP; бейджи Google Play и App Store подтверждают platforms; бесплатность карты и счёта, бесплатные Pix — подтверждены. По данным поиска прессы: B2W продала долю в Banco CBSS в 2017 году (банк переименован в Digio), Banco do Brasil продал 49,99% Bradesco в октябре 2021 (CADE одобрил в ноябре 2021) — история владения и юрлицо в записи обновлены (developer: Banco Digio S.A. вместо Banco CBSS). Сомнительно: кэшбэк-программа и покупка Poup (2017) повторно не проверялись; yearCreated 2017 — это год переименования CBSS/запуска бренда, а не подтверждённая дата первого приложения.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Banco Original",
+  "slug": "banco-original",
+  "website": "https://www.bancooriginal.com.br",
+  "category": "payments",
+  "descriptionShort": "Banco Original — бразильский цифровой банк с бесплатным обслуживанием и упором на инвестиции, один из пионеров полностью цифрового банковского обслуживания в Бразилии (цифровая модель с 2011 года). Предлагает счёт без тарифов, Pix и инвестиционные продукты в приложении. С 2023 года входит в группу Bradesco.",
+  "descriptionLong": "Original делает ставку на отсутствие тарифов за обслуживание и доходные счета/инвестиции: цифровой счёт, Pix-переводы, карты и инвестиционные продукты в мобильном приложении и веб-банке. Юридически банк ведёт историю с 1968 года (Banco Alfa), цифровое направление запущено около 2011 года, и к 2018-му банк позиционировал себя как первый бразильский банк со 100% цифровым расчётным счётом. До интеграции с Bradesco банк заявлял порядка сотен тысяч клиентов (около 300 тыс.). Приложение рассчитано на физлиц и компании, основной рынок — Бразилия.",
+  "pricingModel": "free",
+  "priceDetails": "Обслуживание счёта — бесплатно (банк заявляет полное отсутствие тарифов за базовые услуги); комиссии по кредитным и отдельным услугам — по тарифам банка",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Banco Original S.A.",
+  "developerCountry": "Бразилия",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес",
+   "инвесторы"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "p2pTransfers",
+   "investmentTracking",
+   "manualTransactions",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Pix"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "português"
+  ],
+  "regions": [
+   "Бразилия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

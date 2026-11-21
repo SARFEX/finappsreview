@@ -1,0 +1,776 @@
+[
+  {
+    "name": "RentRedi",
+    "slug": "rentredi",
+    "website": "https://rentredi.com",
+    "category": "business-accounting",
+    "descriptionShort": "RentRedi — мобильное приложение и веб-платформа для частных арендодателей: приём арендных платежей, скрининг жильцов, заявки, договоры, обслуживание объектов и учёт доходов/расходов. Отличается плоской ценой без оплаты за объект и неограниченным числом объектов и арендаторов. Ориентирован на самостоятельных арендодателей в США.",
+    "descriptionLong": "RentRedi (RentRedi, Inc., Нью-Йорк) — «всё в одном» для независимых арендодателей: публикация листингов и приём заявок, скрининг арендаторов (кредитная/криминальная/эвикционная история), электронные договоры с подписью, сбор аренды онлайн с автоплатежами и автоматическими штрафами за просрочку, координация заявок на ремонт, а также учёт доходов и расходов по объектам. Работает как мобильные приложения для арендодателя и жильца (iOS, Android) плюс веб-панель. Модель — плоская подписка: неограниченные объекты, жильцы и соуправляющие без доплат за юниты; скрининг и часть платёжных сборов оплачивают жильцы. По данным компании, платформой воспользовались более 100 тыс. арендодателей, под управлением — свыше 35 млрд $ активов. Ограничения: нет бесплатного тарифа и пробного периода (только 30-дневный возврат средств), функциональность заточена под рынок США, полноценной корпоративной бухгалтерии нет.",
+    "pricingModel": "subscription",
+    "priceDetails": "Без бесплатного тарифа; Annual 12 $/мес (при оплате за год); 6-Month 20 $/мес; Monthly 29.95 $/мес. Скрининг 39.99–49.99 $ (оплачивает жилец)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "RentRedi, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "6.680",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка (поля/типы/allowedValues/features/противоречия) — без нарушений. Веб-проверка по rentredi.com/pricing и App Store (id1187683543): цены Annual 12 $/мес, 6-мес 20 $/мес, Monthly 29.95 $/мес; скрининг 39.99–49.99 $ за счёт жильца; бесплатного тарифа и триала нет (30-дневный money-back); 100K+ арендодателей и 35 млрд $ активов; версия 6.680, обновление в 2026; App Store 4.8 (~16 тыс. оценок) — всё совпало. Сомнение: Google Play 4.3 и ratingsCount 20360 напрямую не подтверждены (страница Play недоступна из сети сессии), поиск даёт диапазон ~4.3–4.4.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 4.3,
+    "ratingsCount": 20360,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "phone",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://rentredi.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Stessa",
+    "slug": "stessa",
+    "website": "https://stessa.com",
+    "category": "business-accounting",
+    "descriptionShort": "Stessa — облачный учёт доходов и расходов для инвесторов в арендную недвижимость с автоматической категоризацией транзакций из банковских счетов и налоговой отчётностью. Базовый тариф бесплатный, что отличает его от большинства конкурентов. Развивается в составе Roofstock и заточен под частных landlords США.",
+    "descriptionLong": "Stessa (принадлежит Roofstock; до 2021 — JLL) — платформа для учёта и управления арендными портфелями: автоматический импорт и категоризация транзакций по каждому объекту, дашборды портфеля, онлайн-сбор аренды, скрининг жильцов, привязанные к объектам документы и налоговые отчёты (включая подготовку к Schedule E). Доступна через веб и мобильные приложения iOS/Android. Тарифная линейка: бесплатный Essentials, Manage (12 $/мес при годовой оплате, 15 $/мес при помесячной) и Pro (28 $/мес при годовой оплате, 35 $/мес при помесячной) с балансами, капитальными расходами и расширенной отчётностью. Также предлагается связанный банковский сервис для арендного бизнеса. Ограничения: фокус на жилье и односемейных домах в США, без глубоких функций управления обслуживанием для УК; пользователи отмечают отсутствие пропорционального возврата за годовую подписку.",
+    "pricingModel": "freemium",
+    "priceDetails": "Essentials — бесплатно; Manage — 12 $/мес (годовая оплата) или 15 $/мес; Pro — 28 $/мес (годовая оплата) или 35 $/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Roofstock, Inc. (Stessa)",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "autoCategorization",
+      "reportsAndCharts",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка — без нарушений. Веб-проверка по stessa.com/pricing: Essentials бесплатно; Manage 12 $/мес (годовая) или 15 $/мес; Pro 28 $/мес (годовая) или 35 $/мес — совпадает; банковский сервис через Thread Bank. История подтверждена: Stessa куплена JLL Spark в 2018 и продана Roofstock в 2021 — формулировка «до 2021 — JLL» верна. Мобильные приложения iOS/Android (Stessa: Smart Rental Manager) существуют — platforms верен. Сомнение: dataExport=yes и отсутствие рейтингов в сторах не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://stessa.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "TurboTenant",
+    "slug": "turbotenant",
+    "website": "https://www.turbotenant.com",
+    "category": "business-accounting",
+    "descriptionShort": "TurboTenant — платформа для самостоятельных арендодателей: реклама объектов, приём заявок, скрининг жильцов, электронные договоры и онлайн-сбор аренды. Ключевая особенность — щедрый бесплатный тариф, где скрининг оплачивают сами заявители. Подходит DIY-арендодателям с небольшими портфелями в США.",
+    "descriptionLong": "TurboTenant (TurboTenant, Inc., Форт-Коллинс, Колорадо; основана в 2015 г. Сарненом Штайнбартом) закрывает полный цикл сдачи жилья в аренду: синдикация листингов, онлайн-заявки, проверка арендаторов (платят заявители), конструктор договоров с электронными подписями, сбор аренды через ACH/карты, напоминания и учёт расходов по объектам. Доступна через веб и мобильное приложение TurboTenant for Landlords (iOS, Android); есть отдельное приложение для жильцов. По заявлениям компании, платформой пользуются около 900 тыс. арендодателей (на конец 2025 г.), обработано более 1 млн заявок. Платные тарифы Pro ($199/год) и Essentials ($149/год) добавляют ускоренные платежи, электронные подписи и настраиваемые вопросы заявок. Ограничения: цены периодически повышаются, часть операций платна для жильцов, география — фактически только США.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free — 0 $; Essentials — 149 $/год; Pro — 199 $/год; скрининг и часть платёжных сборов оплачивают жильцы/заявители",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "TurboTenant, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка (поля/типы/allowedValues/features/противоречия) — без нарушений. Веб-перепроверка не проводилась: цены Essentials 149 $/год и Pro 199 $/год, рейтинги 4.8/4.7 и заявление «900 тыс. арендодателей» не перепроверены.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 4.7,
+    "ratingsCount": 4330,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Avail",
+    "slug": "avail",
+    "website": "https://www.avail.com",
+    "category": "business-accounting",
+    "descriptionShort": "Avail (by Realtor.com) — онлайн-инструменты для частных арендодателей: листинги, заявки, скрининг, договоры и бесплатный онлайн-сбор аренды. Отличается полнофункциональным бесплатным тарифом; платный Unlimited Plus стоит 9 $ за юнит в месяц. Продукт принадлежит Move, Inc. (Realtor.com, News Corp).",
+    "descriptionLong": "Avail — веб-платформа для независимых арендодателей с небольшими портфелями (обычно до 10 юнитов): публикация и синдикация листингов, онлайн-заявки и скрининг арендаторов, конструктор договоров по штатам США с электронными подписями, онлайн-приём аренды (на бесплатном тарифе ACH-переводы жильца стоят 2.5 $, на платном — бесплатно), а также инструменты обслуживания и коммуникаций. Компания основана в 2012 г. в Чикаго Райаном Куном и Лоуренсом Хосе, в декабре 2020 г. приобретена Move, Inc. (Realtor.com). Тарифы: бесплатный Unlimited и Unlimited Plus за 9 $/юнит/мес (кастомные договоры, списание ACH-сборов). Основной интерфейс — веб; полноценного учета бухгалтерии уровня УК нет, фокус — сделки и платежи, рынок США.",
+    "pricingModel": "freemium",
+    "priceDetails": "Unlimited — бесплатно; Unlimited Plus — 9 $/юнит/мес; на бесплатном тарифе ACH-платежи жильцов — 2.5 $ за перевод",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Move, Inc. (Realtor.com)",
+    "developerCountry": "США",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка — без нарушений. Веб-проверка по avail.com/pricing: Unlimited $0, Unlimited Plus 9 $/юнит/мес, ACH-переводы жильца 2.5 $ на бесплатном тарифе — совпадает; владелец — Realtor.com network (Move, Inc.). Платформы: нативных мобильных приложений нет (support.avail.com рекомендует работу через браузер/PWA) — platforms=[web] верно. Сомнение: год основания 2012 и основатели напрямую не перепроверены (футер сайта © 2011).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Rentec Direct",
+    "slug": "rentec-direct",
+    "website": "https://www.rentecdirect.com",
+    "category": "business-accounting",
+    "descriptionShort": "Rentec Direct — облачное ПО управления арендой для владельцев и профессиональных управляющих: учёт платежей, бухгалтерия по объектам и собственникам, скрининг жильцов и отчёты. Один из старейших игроков рынка (с 2007 г.), работает по подписке с лимитом или поштой за юнит. Ориентирован на рынок США.",
+    "descriptionLong": "Rentec Direct (основана в 2007 г. Натаном Миллером, юг штата Орегон, США) — зрелая облачная платформа property management: маркетинг объектов и онлайн-заявки, скрининг арендаторов, электронные платежи и автоплатежи аренды, учёт доходов/расходов по объектам, отчёты для собственников, координация обслуживания и обмен документами. Тарифы: Rentec Starter — 25 $/мес за ограничение до 10 объектов; Rentec Pro — от 50 $/мес с оплатой 2 $/юнит в месяц; Rentec PM — от 50 $/мес с оплатой 2.50 $/юнит для управляющих компаний (клиентские платежи, размещение на сайте и другие функции для профессионалов). Без взносов за настройку и без обязательств по сроку; ACH-выплаты собственникам на старшем тарифе дешевле, чем на Starter. Ограничения: интерфейс и функциональность ориентированы на США, нет мобильных приложений — работа через браузер.",
+    "pricingModel": "subscription",
+    "priceDetails": "Starter 25 $/мес (до 10 объектов); Pro от 50 $/мес + 2 $/юнит/мес; PM от 50 $/мес + 2.50 $/юнит/мес; скрининг ~18 $ за отчёт",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Rentec Direct",
+    "developerCountry": "США",
+    "yearCreated": 2007,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка (поля/типы/allowedValues/features/противоречия) — без нарушений. Веб-перепроверка не проводилась: тарифы Starter 25 $ / Pro от 50 $ / PM от 50 $ и отсутствие мобильных приложений не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.rentecdirect.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "TenantCloud",
+    "slug": "tenantcloud",
+    "website": "https://tenantcloud.com",
+    "category": "business-accounting",
+    "descriptionShort": "TenantCloud — облачный сервис для арендодателей и управляющих: листинги, заявки, скрининг, арендные платежи и учёт расходов с относительно дешёвым стартовым тарифом и 14-дневным пробным периодом. Есть приложения для арендодателей и для жильцов. Позиционируется как недорогая альтернатива для небольших портфелей.",
+    "descriptionLong": "TenantCloud (основана в 2015 г., Остин, Техас, США) — веб-платформа, связывающая арендодателей, жильцов и сервисных исполнителей: публикация листингов, воронка заявок и CRM, скрининг, конструктор договоров, онлайн-платежи (бесплатные ACH при автоплатеже и подключённом отчётировании аренды), учёт доходов/расходов по объектам, обслуживание и коммуникации. Доступна через браузер и мобильные приложения — TenantCloud Pro для арендодателей и отдельное приложение для жильцов на Android (приложения для жильцов есть и в App Store). Тарифы: Starter — 15 $/мес при годовой оплате (25 $/мес помесячно), Growth — от 29 $/мес, Pro — 50 $/мес с полным доступом; действует 14-дневный пробный период. Ранее существовал бесплатный тариф, сейчас публикуется пробный период. Ограничения: часть функций (конструктор договоров, формы) доступна только на старших тарифах, фокус на рынок США.",
+    "pricingModel": "freemium",
+    "priceDetails": "Starter 15 $/мес (годовая оплата; 25 $/мес помесячно); Growth от 29 $/мес; Pro 50 $/мес; 14 дней пробного периода",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "TenantCloud LLC",
+    "developerCountry": "США",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка — без нарушений. Веб-перепроверка не проводилась. Сомнение: descriptionLong упоминает приложения для жильцов в App Store, но platforms не содержит ios — требует веб-проверки; тарифы Starter 15 $ / Growth 29 $ / Pro 50 $ не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://tenantcloud.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Propertyware",
+    "slug": "propertyware",
+    "website": "https://www.propertyware.com",
+    "category": "business-accounting",
+    "descriptionShort": "Propertyware — облачная платформа управления арендой для компаний, обслуживающих односемейные и малоквартирные дома: арендные платежи, бухгалтерия собственников, рабочие заказы и отчётность. Принадлежит RealPage и тарифицируется за юнит с высокой минимальной месячной платой. Не подходит для владельцев 1–2 объектов.",
+    "descriptionLong": "Propertyware — SaaS-платформа property management, сфокусированная на управляющих компаниях односемейных домов (single-family) и малопортфельных операторах: полный цикл — маркетинг и заявки, скрининг, договоры, онлайн-платежи жильцов, кредиторская/дебиторская бухгалтерия, отчёты собственникам (owner statements), рабочие заказы и инспекции. Продукт приобретён RealPage в ноябре 2009 г. и развивается в её портфеле (штаб-квартира RealPage — Ричардсон, Техас). Тарифы — за юнит в месяц с минимумами: Basic 1 $/юнит (мин. 250 $/мес), Plus 1.50 $/юнит (мин. 350 $/мес), Premium 2 $/юнит (мин. 450 $/мес), плюс платное внедрение. За счёт минимумов продукт рассчитан на управляющие компании, а не на частных владельцев; работает в браузере, рынок — США.",
+    "pricingModel": "subscription",
+    "priceDetails": "Basic 1 $/юнит/мес (минимум 250 $/мес); Plus 1.50 $/юнит/мес (минимум 350 $/мес); Premium 2 $/юнит/мес (минимум 450 $/мес); внедрение платное",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "RealPage, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2003,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "financialStatements",
+      "spendManagement"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка (поля/типы/allowedValues/features/противоречия) — без нарушений. Веб-перепроверка не проводилась: тарифы с минимумами 250/350/450 $/мес и дата покупки RealPage (2009) не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.propertyware.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Yardi Breeze",
+    "slug": "yardi-breeze",
+    "website": "https://www.yardibreeze.com",
+    "category": "business-accounting",
+    "descriptionShort": "Yardi Breeze — упрощённая облачная версия платформ Yardi для управления жилой и коммерческой недвижимостью: маркетинг и лизинг, онлайн-платежи, бухгалтерия и обслуживание. Отличается низкой ценой за юнит (от 1 $/мес) при заметной месячной минималке и бесплатным внедрением. Продукт Yardi Systems, одного из крупнейших вендоров proptech.",
+    "descriptionLong": "Yardi Breeze (запущен в начале 2018 г.) — облачная система управления недвижимостью для небольших и средних управляющих компаний и арендодателей: листинги и маркетинг, лизинг и продления, приём арендных платежей, полная бухгалтерия (GL, AP/AR, отчёты собственникам), учёт обслуживания и рабочие заказы. Есть версии для жилой и коммерческой недвижимости, а также старший тариф Breeze Premier (с 2020 г.) с расширенной отчётностью и интеграциями. Мобильные приложения (Yardi Breeze App для менеджеров, Yardi Breeze Owner Portal для собственников на iOS/Android) закрывают работу заказами и просмотр показателей на ходу. Ценообразование: жилая недвижимость — 1 $/юнит/мес при минимуме 100 $/мес; коммерческая — 2 $/юнит/мес при минимуме 200 $/мес; Breeze Premier — минимум 400 $/мес; внедрение бесплатно при годовом соглашении. Ограничения: тарифы имеют годовые минимумы, что делает продукт невыгодным для владельцев до ~100 юнитов; продукты линейки — для клиентов Yardi.",
+    "pricingModel": "subscription",
+    "priceDetails": "Residential 1 $/юнит/мес (минимум 100 $/мес); Commercial 2 $/юнит/мес (минимум 200 $/мес); Breeze Premier — от 1 $/юнит/мес при минимуме 400 $/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Yardi Systems, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "financialStatements",
+      "spendManagement",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Канада"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка — без нарушений. Веб-перепроверка не проводилась: цены (1 $/2 $ за юнит, минимумы 100/200/400 $/мес) и год запуска 2018 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.yardibreeze.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "MRI Software",
+    "slug": "mri-software",
+    "website": "https://www.mrisoftware.com",
+    "category": "business-accounting",
+    "descriptionShort": "MRI Software — корпоративная платформа управления недвижимостью: финансовый менеджмент, бухгалтерия собственников и доверительная бухгалтерия, арендные платежи и аналитика портфеля. Работает с 1971 года и обслуживает более 6 млн пользователей по всему миру. Ориентирована на крупные управляющие компании и инвесторов, а не на частных арендодателей.",
+    "descriptionLong": "MRI Software (основана в 1971 г. в Кливленде; штаб-квартира в Солоне, Огайо; с 2015 г. принадлежит GI Partners) — один из старейших вендоров ПО для недвижимости. Платформа охватывает управление жилой, коммерческой и корпоративной недвижимостью: бухгалтерия и доверительный учёт (trust accounting), арендные платежи и коммунальные начисления, лизинг и вакансии, обслуживание, бюджетирование, прогнозы и аналитика портфеля; решение развёртывается в облаке и модульно подбирается под клиента. Компания заявляет более 6 млн пользователей и свыше 52 тыс. клиентов более чем в 100 странах (пресс-релиз марта 2026 г.). Цены не публикуются — только по запросу, включая внедрение. Ограничения: сложность и стоимость делают продукт нецелесообразным для частных арендодателей и малых портфелей; интерфейсы и документация — на английском.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (contact sales), модульная лицензия/подписка плюс внедрение",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "MRI Software LLC",
+    "developerCountry": "США",
+    "yearCreated": 1971,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "financialStatements",
+      "investmentTracking",
+      "spendManagement"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка (поля/типы/allowedValues/features/противоречия) — без нарушений. Веб-перепроверка не проводилась: цифры «6 млн пользователей / 52 тыс. клиентов» и принадлежность GI Partners (с 2015) не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Entrata",
+    "slug": "entrata",
+    "website": "https://entrata.com",
+    "category": "business-accounting",
+    "descriptionShort": "Entrata — операционная платформа для многоквартирных комплексов: маркетинг и лизинг, приём арендных платежей, бухгалтерия и обслуживание через единую систему и приложения для жильцов. Обслуживает свыше 3 млн жильцов в более чем 20 тыс. многоквартирных сообществ. Цены — только по запросу; продукт для профессиональных операторов.",
+    "descriptionLong": "Entrata, Inc. (основана в 2003 г. как Property Solutions; переименована в Entrata в 2015 г.; штаб-квартира в Лихи, Юта) — облачная платформа (позиционируется как PaaS с открытым API) для управления многоквартирным жильём: маркетинг и генерация лидов, лизинг и электронные договоры, ResidentPay для арендных платежей, бухгалтерия и финансовые операции, рабочие заказы и коммуникации с жильцами. Для жильцов и персонала выпущены мобильные приложения — Resident Portal (iOS/Android) и Entrata Facilities для рабочих заказов. По данным компании (март 2025 г.) — более 3 млн жильцов в 20+ тыс. сообществ; в мае 2025 г. получила 200 млн $ от Blackstone при оценке 4.3 млрд $ (мажоритарный владелец с 2021 г. — Silver Lake); в 2026 г. подала заявку на IPO (~2.5 млн юнитов). Цены не публикуются — только по запросу. Ограничения:enterprise-продукт, непригодный для частных арендодателей с малым числом объектов.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (contact sales)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Entrata, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2003,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "financialStatements",
+      "spendManagement",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: исправлено — раунд 200 млн $ при оценке 4.3 млрд $ состоялся в мае 2025 г. (инвестор Blackstone), а не в 2024 г.; в 2026 г. подана заявка на IPO (поисковая проверка; мажоритарий с 2021 г. — Silver Lake). Остальное (App Store 4.9 и 255 тыс. оценок, платформы, api=yes, «3 млн жильцов») веб-перепроверкой не охвачено.",
+    "appStoreRating": 4.9,
+    "googlePlayRating": null,
+    "ratingsCount": 255000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "RealPage",
+    "slug": "realpage",
+    "website": "https://www.realpage.com",
+    "category": "business-accounting",
+    "descriptionShort": "RealPage — крупный вендор ПО для жилой недвижимости: доходный менеджмент, лизинг, арендные платежи, бухгалтерия и обслуживание для управляющих компаний. Обслуживает свыше 24 млн юнитов по всему миру. Цены — по запросу; платформа ориентирована на профессиональных операторов, а не на частных владельцев.",
+    "descriptionLong": "RealPage, Inc. (основана в 1998 г.; штаб-квартира в Ричардсоне, Техас; с 2021 г. принадлежит Thoma Bravo после сделки ~10.2 млрд $) — комплексная платформа для управления жилой недвижимостью: лизинг и маркетинг, revenue management (динамическое ценообразование аренды), приём арендных платежей, бухгалтерия, обслуживание и аналитика на базе ИИ для многоквартирных, односемейных, студенческих и доступных housing-портфелей. Компания заявляет более 24 млн юнитов под управлением по всему миру и офисы в Северной Америке, Европе и Азии; в её портфеле также продукт Propertyware для односемейных домов. Цены не публикуются — только по запросу, включая внедрение. Ограничения: enterprise-решение с существенной стоимостью внедрения; частным арендодателям не подходит; деятельность компании периодически вызывает регуляторное внимание (в т.ч. к алгоритмам ценообразования).",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (contact sales)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "RealPage, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1998,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "financialStatements",
+      "spendManagement",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка (поля/типы/allowedValues/features/противоречия) — без нарушений. Веб-перепроверка не проводилась: «24 млн юнитов», сделка Thoma Bravo (2021, ~10.2 млрд $) и yearLatestRelease=2025 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Innago",
+    "slug": "innago",
+    "website": "https://innago.com",
+    "category": "business-accounting",
+    "descriptionShort": "Innago — бесплатное облачное ПО для небольших арендодателей: заявки, электронные договоры, приём аренды, обслуживание объектов и напоминания без абонентской платы. Зарабатывает на дополнительных платных услугах (скрининг, обработка платежей), которые оплачивают в основном жильцы. Подходит для портфелей примерно до 25 юнитов.",
+    "descriptionLong": "Innago (основана в 2016 г., Цинциннати, Огайо) — полностью бесплатная платформа property management: публикация объектов и приём заявок, скрининг арендаторов, конструктор договоров с электронными подписями, онлайн-сбор аренды с автоплатежами и автоматическими напоминаниями, координация ремонтов и базовые отчёты. Абонентской платы и платы за юниты нет — монетизация за счёт опциональных сервисов (скрининг, комиссии за обработку платежей), в основном оплачиваемых жильцами. По самоотчётным данным компании (2026 г.) — свыше 107 тыс. регистраций и 446 тыс. юнитов под управлением; компания фигурирует в списке Inc. 5000. Основной интерфейс — веб. Ограничения: без безлимитной автоматической загрузки транзакций из банков и глубокой бухгалтерии — для владельцев с 1–25 юнитами, а не для управляющих компаний; рынок — США.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (без абонплаты); опциональные платные услуги — скрининг и комиссии за обработку платежей (в основном оплачивают жильцы)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Innago",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схемная проверка — без нарушений. Веб-перепроверка не проводилась: цифры «107 тыс. регистраций / 446 тыс. юнитов» и модель free (монетизация через платные сервисы для жильцов) не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

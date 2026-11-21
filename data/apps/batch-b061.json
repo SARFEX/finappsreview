@@ -1,0 +1,792 @@
+[
+ {
+  "name": "Blossom",
+  "slug": "blossom",
+  "website": "https://www.blossomsocial.com",
+  "category": "investments",
+  "descriptionShort": "Blossom — канадское социальное приложение для инвесторов: трекер портфеля, акций, ETF и дивидендов с лентой сделок других пользователей. Позволяет подключить брокерские счета, делиться своими портфелями и следить за реальными инвесторами. Бесплатно, с платной подпиской Blossom Pro для углублённой аналитики.",
+  "descriptionLong": "Blossom (ранее известное Blossom Social) — мобильное социальное приложение для инвестиций, созданное в Торонто в 2021 году. Приложение автоматически подтягивает данные подключённых брокерских счётов, показывает состав портфеля, дивиденды и их календарь, а также даёт социальную ленту, где пользователи публикуют свои сделки и портфели и могут комментировать решения друг друга. Платная подписка Blossom Pro ($8.99/мес или $59.99/год) открывает расширенную аналитику портфеля и дивидендные функции.\n\nПриложение доступно на iOS и Android, работает в облаке, интерфейс — английский. По заявлениям компании сервисом пользуются более 500 тыс. инвесторов, а Apple включала Blossom в топ приложений 2025 года. Ограничения: нет торговли — это только трекер и соцсеть, фокус на канадском и американском рынке акций и ETF.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Blossom Pro $8.99/мес или $59.99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Blossom Social Inc.",
+  "developerCountry": "Канада",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.8.12",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "incomeTracking",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Wealthsimple",
+   "Questrade",
+   "Robinhood",
+   "Fidelity",
+   "Vanguard",
+   "Charles Schwab",
+   "Webull",
+   "E*TRADE"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Канада",
+   "США"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: App Store CA (iTunes Search API) — «Blossom: Social Investing», продавец Blossom Social Inc., v2.8.12, обновлено 2026-10-29, рейтинг 4.77 (7288 оценок в CA-сторе); подтверждены 500k+ пользователей и «Top 25 App of 2025 by Apple», Android-пакет ca.blossomsocial.android. Исправлено: developer, yearLatestRelease 2025→2026, latestVersion, appStoreRating 4.7→4.77, integrations — конкретные брокеры из карточки App Store, cashflowForecast no→partly (дивидендный календарь = показ будущих запланированных операций). Не проверено: цены Pro $8.99/$59.99 и валюта (USD или CAD) — сайт отдаёт только JS-оболочку; рейтинг 4.7 и 7700 оценок Google Play (карточка недоступна из среды). name «Blossom» — по заголовку сайта, в сторах — «Blossom: Social Investing»; features.sharedAccess трактован как публичный шеринг портфелей (соцсеть), оставлен.",
+  "appStoreRating": 4.77,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 7700,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Stoxy",
+  "slug": "stoxy",
+  "website": "https://stoxy.app",
+  "category": "investments",
+  "descriptionShort": "Stoxy — Android-приложение рыночных котировок и трекер портфеля с данными более чем по 50 мировым биржам. Показывает котировки в реальном времени, новости и графики, поддерживает криптовалюты и виджеты на главный экран. Базовая версия бесплатна, расширенная — отдельное платное приложение Stoxy PRO.",
+  "descriptionLong": "Stoxy — мобильное приложение для слежения за акциями, ETF и криптовалютами: котировки в реальном времени, пользовательские портфели с визуализацией, персональные оповещения, финансовые новости и фундаментальные данные по компаниям. Данные покрывают более 50 бирж по всему миру; на сайте заявлено 5 млн загрузок (Google Play и Amazon Appstore) и 2,5 млн активных установок в США, ЕС и Азии.\n\nРаспространяется в модели freemium: бесплатная версия «Stoxy: Stock Market Quotes» и одноразовое платное приложение «Stoxy PRO» (~$11.99) без ограничений бесплатной версии. Разработчик — NikStudio (ранее Nikita Dev); доступно только на Android. Версия PRO обновляется регулярно (7.5.0 на конец 2026 года).",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Stoxy PRO $11.99 (разовая покупка, отдельное приложение)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "NikStudio (Nikita Dev)",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "7.5.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: stoxy.app — только Android (Google Play + Amazon), заявлено «5M Downloads» и «2.5M Active Installs» (совпадает с описанием); страницы тарифов на сайте нет — pricingUrl сброшен в null. В iOS App Store Stoxy нет (iTunes Search API находит только одноимённые чужие приложения) — platforms [android] подтверждено. Не проверено: цена Stoxy PRO $11.99, версия 7.5.0 и рейтинг 4.7 в Google Play (карточка стора из среды недоступна); разработчик NikStudio/Nikita Dev — косвенно (пакет com.nikitadev.stocks).",
+  "appStoreRating": null,
+  "googlePlayRating": 4.7,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Snowball Income",
+  "slug": "snowball-income",
+  "website": "https://snowball-income.com",
+  "category": "investments",
+  "descriptionShort": "Snowball Income — русскоязычный веб-сервис и приложение для учёта и анализа инвестиционного портфеля. Объединяет счета разных брокеров, считает реальную доходность с учётом комиссий, ведёт дивидендный календарь и даёт налоговую и рисковую аналитику. Работает по подписке с бесплатным ограниченным тарифом.",
+  "descriptionLong": "Сервис создан в 2016 году Романом Иваницким (ИП Иваницкий Роман Валерьевич, Россия) и ориентирован на частных русскоязычных инвесторов. Учитывает акции, облигации, фонды и криптовалюты: реальная годовая доходность в рублях и долларах с учётом комиссий, дивидендный календарь и рейтинги выплат, ребалансировка по категориям, сравнение с бенчмарками (S&P 500, MOEX, NASDAQ), коэффициент Шарпа, диверсификация по секторам и странам. Поддерживаются неп-tradeable активы — депозиты, недвижимость, займы.\n\nДанные вносятся вручную, импортом отчётов брокера или автоматически по API (Т-Инвестиции, БКС, Финам, Binance). Доступен через веб и мобильные приложения (App Store, Google Play, RuStore с рейтингами около 4.9). Тарифы: бесплатный с ограничениями, «Стартовый» 249 ₽/мес (2 990 ₽/год), «Инвестор» 492 ₽/мес (5 900 ₽/год) и «Эксперт» 8 900 ₽/год; есть двухнедельный пробный период с полным функционалом. Сервис не даёт индивидуальных инвестиционных рекомендаций.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатный тариф; Стартовый 249 ₽/мес (2 990 ₽/год); Инвестор 492 ₽/мес (5 900 ₽/год); Эксперт 8 900 ₽/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ИП Иваницкий Роман Валерьевич",
+  "developerCountry": "Россия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "incomeTracking",
+   "manualTransactions",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Т-Инвестиции",
+   "БКС",
+   "Финам",
+   "Binance"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "русский"
+  ],
+  "regions": [
+   "СНГ",
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: snowball-income.com/pricing отвечает 200; планы Бесплатный, Стартовый 2 990 ₽/год, Инвестор 5 900 ₽/год, Эксперт 8 900 ₽/год, триал 14 дней — в priceDetails и descriptionLong добавлен «Эксперт»; исправлено битое слово «инвест_recommendаций» → «инвестиционных рекомендаций». Месячные цены 249/492 ₽ на странице отрисовываются скриптом и напрямую не подтверждены — оставлены из исходной записи; рейтинги 4.9/4.9 и 3800 оценок не перепроверялись.",
+  "appStoreRating": 4.9,
+  "googlePlayRating": 4.9,
+  "ratingsCount": 3800,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "community"
+  ],
+  "importFormats": [
+   "отчёты брокера"
+  ],
+  "pricingUrl": "https://snowball-income.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Comon",
+  "slug": "comon",
+  "website": "https://comon.ru",
+  "category": "investments",
+  "descriptionShort": "Comon — российская социальная платформа для инвесторов и сервис автоследования стратегиями, работающая с группой «Финам». Авторы ведут публичные портфели и стратегии, подписчики могут автоматически повторять сделки автора на своём счёте. Доступ к платформе бесплатный, комиссия берётся по подключённым стратегиям.",
+  "descriptionLong": "Comon.ru — платформа автоконсультирования и автоследования, работающая более 14 лет (автоследование «Финама» — первое в России) и аккредитованная НАУФОР в 2019 году. Оператор сервиса — АО «Банк ФИНАМ» (брокерская лицензия № 045-02883-100000). Инвестор подключает стратегию на свой торговый счёт и автоматически повторяет сделки автора; на платформе более 510 публичных стратегий с подписчиками, индекс средней доходности рассчитывается с 2016 года.\n\nПо данным «Финама» (апрель 2025) число подписчиков сервиса превысило 370 тыс. Комиссии за следование (процент годовых от портфеля) и «за успех» устанавливаются авторами стратегий. Платформа работает преимущественно через сайт в связке со счётом у Финама; основной рынок — Россия.",
+  "pricingModel": "free",
+  "priceDetails": "Доступ к платформе бесплатный; по подключённым стратегиям — комиссия за следование (% годовых от портфеля) и комиссия за успех (зависит от автора)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "АО «Банк ФИНАМ»",
+  "developerCountry": "Россия",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Финам"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "русский"
+  ],
+  "regions": [
+   "Россия",
+   "СНГ"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: страницы comon.ru подтверждают оператора АО «Банк ФИНАМ» и брокерскую лицензию № 045-02883-100000. multiUser «shared» исправлен на «no»: автоследование — не общий доступ к одним и тем же данным, у каждого пользователя собственный счёт. Мобильные приложения Comon поиском не найдены — platforms [web] оставлено. Не перепроверено: год создания 2011, число подписчиков 370 тыс. (апрель 2025), каналы поддержки.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Addepar",
+  "slug": "addepar",
+  "website": "https://addepar.com",
+  "category": "investments",
+  "descriptionShort": "Addepar — профессиональная облачная платформа для консолидации и анализа инвестиционных портфелей, включая альтернативные активы. Предназначена для управляющих активами, семейных офисов, банков и финансовых консультантов. Цены не публикуются — доступ по запросу.",
+  "descriptionLong": "Addepar, Inc. основана в 2009 году в США (Mountain View, Калифорния) и позиционирует себя как «глобальная платформа данных и ИИ для финансовых профессионалов». Платформа объединяет данные о традиционных и альтернативных активах, строит отчётность и сценарное моделирование (продукты Addison — ИИ-инсайты, ADX, Alts Data Management, Navigator, Private Fund Benchmarks, Sandbox); на платформе заявлено около $10 трлн активов, пользователи в 60+ странах.\n\nДоступ через веб; есть открытый API (developers.addepar.com) и экосистема интеграций (integrations.addepar.com). Цены не раскрываются — демо по запросу. Из публичных подтверждений безопасности — доступность отчёта SOC 3. Инструмент для крупных компаний, а не для частных инвесторов.",
+  "pricingModel": "unknown",
+  "priceDetails": "Цены не публикуются (демо по запросу, contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Addepar, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2009,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "крупный бизнес",
+   "средний бизнес",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "financialStatements",
+   "cashflowProjection",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "yes",
+  "integrations": [
+   "Partner Ecosystem (integrations.addepar.com)",
+   "подключаемые фиды данных"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "SOC 3"
+  ],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Navexa",
+  "slug": "navexa",
+  "website": "https://www.navexa.com",
+  "category": "investments",
+  "descriptionShort": "Navexa — австралийский трекер портфеля для акций, ETF, криптовалют и недвижимости в едином аккаунте. Считает реальную доходность с учётом дивидендов и комиссий, автоматически подтягивает сделки из подключённых брокеров, даёт отчёты, бенчмарки и дивидендный календарь. 14-дневный бесплатный пробный период, далее платные тарифы (USD).",
+  "descriptionLong": "Navexa — веб-трекер инвестиционного портфеля от Navexa Services Pty Ltd (Австралия), развиваемый с 2018 года. Объединяет акции, ETF, криптовалюты, недвижимость и деньги в едином аккаунте, считает реальную доходность с учётом дивидендов и комиссий, поддерживает бенчмарки и сравнение с индексами, ведёт дивидендный календарь и учёт дохода по распределениям. Сделки автоматически подтягиваются из подключённых брокеров: на сайте заявлена поддержка 176+ брокеров и бирж (в т.ч. Schwab, Fidelity, Interactive Brokers, Robinhood, DEGIRO, Alpaca, Trading 212, Coinbase). В тарифы включены ИИ-агент Roi, публичный REST API и MCP-сервер.\n\nРаботает через веб и мобильные приложения (iOS, Android), данные в облаке. Тарифы (USD, при годовой оплате): Basic $7.5/мес ($90/год), Standard $10.5/мес ($126/год), Premium $16/мес ($192/год); есть 14-дневный бесплатный пробный период без банковской карты, отдельного постоянного бесплатного тарифа нет. Navexa — независимый инструмент: не брокер, не биржа и не хранитель активов. Налоговые отчёты для австралийских инвесторов (CGT/ATO), упоминавшиеся в прежней версии сайта, сейчас не заявлены.",
+  "pricingModel": "free-trial",
+  "priceDetails": "14-дневный бесплатный триал; Basic $7.5/мес ($90/год); Standard $10.5/мес ($126/год); Premium $16/мес ($192/год); все цены USD",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Navexa Services Pty Ltd",
+  "developerCountry": "Австралия",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.0.4",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "incomeTracking",
+   "cryptoSupport",
+   "reportsAndCharts",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Interactive Brokers",
+   "Schwab",
+   "Fidelity",
+   "Robinhood",
+   "DEGIRO",
+   "Alpaca",
+   "Trading 212",
+   "Coinbase"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Австралия",
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01 (выборочная перепроверка): navexa.io теперь 301-редирект на www.navexa.com — website обновлён; navexa.com/pricing (HTTP 200): только три платных плана в USD — Basic $7.5/мес ($90/год), Standard $10.5/мес ($126/год), Premium $16/мес ($192/год), 14-дневный триал без карты; постоянного бесплатного тарифа и AUD-планов с налоговой отчётностью на текущем сайте нет → pricingModel freemium→free-trial, из features и описаний убраны taxEstimates и AUD-претензии, multiCurrency на текущем сайте не подтверждена — убрана. App Store AU (iTunes API): Navexa Services Pty Ltd, v3.0.4, обновлено 2026-08-02, рейтинг 4.13 (24 оценки) → developer, yearLatestRelease 2023→2026, latestVersion, appStoreRating. Интеграции: заявлено 176+ брокеров и бирж → bankSync no→yes, список обновлён по странице интеграций; navexa.com/developers — публичный REST API и MCP на всех планах → api yes. Сомнительно: userScale, dataExport, dataMonetization — остались unknown; Pearler в новом списке интеграций не найден; importFormats [CSV] и аудитория «бухгалтеры» не перепроверены.",
+  "appStoreRating": 4.13,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://www.navexa.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Zenvesto",
+  "slug": "zenvesto",
+  "website": "https://zenvesto.com",
+  "category": "investments",
+  "descriptionShort": "Zenvesto is a web-based portfolio tracker that brings stocks, ETFs, cryptocurrencies, cash, and custom assets into one dashboard. It supports 15,000+ US securities, watchlists, alerts, benchmarks, and dividend tracking. It is positioned as a free analytical tracker with a focus on portfolio \"health.\"",
+  "descriptionLong": "Zenvesto is a web application for tracking and analyzing investments, created in Vancouver, British Columbia, Canada. A single dashboard gathers stocks and ETFs (15,000+ US securities), over 500 cryptocurrencies from 50+ exchanges, cash, and custom assets; it offers watchlists, top gainers and losers, alerts, benchmark comparisons, dividend tracking, and daily returns across multiple portfolios. It stands out for its focus on analytics and portfolio \"health\" metrics rather than basic record-keeping alone.\n\nThe site positions the product as free; no standalone native apps could be found in the app stores — it is web-only. The service is young (third-party sources date its launch to 2025), and no public data on its user count is available.",
+  "pricingModel": "free",
+  "priceDetails": "Free (paid tariffs are not published on the website)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": null,
+  "developerCountry": "Canada",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "incomeTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "globally"
+  ],
+  "verificationNotes": "Verified 2026: portfolio tracker operational (promoted 2026-05).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Capitally",
+  "slug": "capitally",
+  "website": "https://mycapitally.com",
+  "category": "investments",
+  "descriptionShort": "Capitally — веб-трекер инвестиционных портфелей и общего благосостояния для самостоятельных долгосрочных инвесторов. Отличается аналитикой TWR/MWR/IRR и сравнением реальных решений с контрфактическим «замороженным» вариантом buy-and-hold того же портфеля. Распространяется только по подписке с 14-дневным пробным периодом.",
+  "descriptionLong": "Capitally (mycapitally.com) — веб-приложение, разработанное в Польше для серьёзных DIY-инвесторов (включая сторонников FIRE); продукт рекомендован, в частности, автором блога Finansowy Ninja. Учитывает акции, ETF, опционы (греки, модели ценообразования BSM и Barone-Adesi-Whaley, многоногие стратегии, маржа), поддерживает автоматический импорт и мультивалютность (включая PLN-отчётность).\n\nКлючевая особенность — портфельная аналитика с TWR, MWR, IRR и FX-атрибуцией и сравнение фактического track record с контрфактическим buy-and-hold («замороженным») вариантом портфеля, чтобы оценить, добавили ли активные решения ценность. Постоянного бесплатного тарифа нет: только подписка с полностью функциональным 14-дневным триалом без карты; сторонние обзоры упоминают план Founders $5/мес. Есть сообщество (community.mycapitally.com).",
+  "pricingModel": "subscription",
+  "priceDetails": "Только по подписке; 14-дневный бесплатный триал; сторонние обзоры упоминают план Founders $5/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": null,
+  "developerCountry": "Польша",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "netWorth",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "ЕС",
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: mycapitally.com — SPA; маршрут /pricing существует (HTTP 200, тогда как произвольный путь даёт 404) → pricingUrl уточнён на /pricing. Сами цены в статике не отдаются (JS-рендер), план Founders $5/мес (сторонние данные из исходной записи) не перепроверен; в шапке сайта «Start for Free» — согласуется с 14-дневным триалом. Разработчик и год создания не подтверждены (null корректно), статус active не перепроверен.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.mycapitally.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "MyWallSt",
+  "slug": "mywallst",
+  "website": "https://mywallst.com",
+  "category": "investments",
+  "descriptionShort": "MyWallSt is an Irish stock-picking and investing-education service for beginners, which grew out of Rubicoin (founded in 2014). It releases one investment idea per month with detailed analysis, runs an Academy and a portfolio tracker, and publishes a free newsletter and the Stock Club podcast. The main subscription costs about $99 per year.",
+  "descriptionLong": "MyWallSt (Dublin, Ireland) is a mobile service for beginner investors: a monthly stock recommendation with an expert write-up, a library of analysis, an educational Academy, and a portfolio tracker. The company was founded in 2014 and legally positions itself as a publisher/technology platform rather than a broker or investment advisor — no personalized recommendations are given.\n\nThe subscription costs about $99 per year (12 investment ideas per year) — cheaper than Motley Fool Stock Advisor but with fewer ideas (1 versus 2 per month); the newsletter and the Stock Club podcast are free. Apps are available on iOS and Android; according to third-party sources, the company has served hundreds of thousands of users through its apps. The interface is in English, with a focus on the US stock market as well as global markets.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (Stock Club, podcast); subscription ~$99/year - 1 recommendation per month, analytics, Academy",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MyWallSt (formerly Rubicoin)",
+  "developerCountry": "Ireland",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "students"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "Verified 2026: mywallst.com active, fresh content 2026-10/11.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Stock Unlock",
+  "slug": "stock-unlock",
+  "website": "https://www.stockunlock.com",
+  "category": "investments",
+  "descriptionShort": "Stock Unlock — платформа анализа акций и трекер портфеля с интерактивным обучением инвестированию. Покрывает 170 000+ мировых акций, даёт оценочные скоры, скринеры и DCF-оценку стоимости компаний. Есть бесплатный тариф, платные Pro и Unlimited.",
+  "descriptionLong": "Stock Unlock основана в 2021 году в США Дэниелом Пронком и Джейком Рутом (авторы подкаста Stock Unlock) и объединяет обучение с практическим инструментом: «институциональное качество» анализа акций, скринеры, скоры оценки (в т.ч. Valuation Score) и интерактивный DCF-инструмент, показывающий, что заложено в рыночную цену; плюс трекер портфеля с веб- и мобильными версиями.\n\nТарифы: Free (без карты), Pro ~$9/мес ($7.50/мес при годовой оплате), Unlimited ~$24/мес; для платных планов заявлены 7-дневный триал и 30-дневная гарантия возврата денег. Доступно на iOS, Android и через веб. Продукт молодой, публичных данных о числе пользователей нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Pro $9/мес ($7.50/мес при годовой оплате); Unlimited $24/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Stock Unlock Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.2.22",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: App Store US (iTunes API) — продавец Stock Unlock Inc., v1.2.22, обновлено 2026-10-28, рейтинг 5.0 (12 оценок; выборка мала) → developer уточнён, yearLatestRelease 2026, latestVersion, appStoreRating 5.0 (US-стор; в других регионах может отличаться). Отдельная страница тарифов не подтверждена: сайт отвечает 200 на любой путь (SPA), поэтому pricingUrl сброшен в null; тарифы Free/Pro/Unlimited ($9/$24 в месяц) из исходной записи без перепроверки. googlePlayRating/ratingsCount не проверялись.",
+  "appStoreRating": 5,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Portfolio Performance",
+  "slug": "portfolio-performance",
+  "website": "https://www.portfolio-performance.info",
+  "category": "investments",
+  "descriptionShort": "Portfolio Performance — бесплатная открытая десктопная программа для учёта портфелей акций, ETF и других активов. Считает общую доходность по всем счетам методами TWR и IRR, поддерживает мультивалютность, дивиденды, комиссии и налоги. Есть мобильные приложения-компаньоны для iOS и Android.",
+  "descriptionLong": "Открытый проект (Eclipse Public License 1.0), развиваемый с 2012 года Андреасом Бухеном и сообществом; самый популярный трекер портфелей в немецкоязычном сообществе. Программа ведёт полную историю операций (покупки, продажи, комиссии, налоги), рассчитывает доходность True-Time Weighted Return и внутреннюю ставку доходности (IRR), поддерживает ребалансировку по произвольной структуре активов, мультивалютность по курсам ЕЦБ и импорт котировок из Yahoo Finance, AlphaVantage, CoinGecko и других источников.\n\nДанные хранятся локально в XML, экспортируются в CSV и JSON. Доступна на Windows, macOS и Linux; есть мобильные приложения для iOS и Android. Полностью бесплатна, без рекламы и подписки. Интерфейс — английский и немецкий. Ограничения: это не бухгалтерская и не налоговая программа, автоматической синхронизации с банками в описании нет — операции вводятся вручную или импортируются.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (открытый исходный код)",
+  "openSource": true,
+  "license": "EPL-1.0",
+  "sourceUrl": "https://github.com/portfolio-performance/portfolio",
+  "developer": "Andreas Buchen и сообщество",
+  "developerCountry": "Германия",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": "0.89.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "manualTransactions",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cryptoSupport",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Yahoo Finance",
+   "AlphaVantage",
+   "CoinGecko",
+   "Quandl",
+   "ECB"
+  ],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english",
+   "deutsch"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01 (выборочная перепроверка): GitHub API — portfolio-performance/portfolio: лицензия EPL-1.0 (spdx), последний релиз 0.89.0 (2026-10-11), push 2026-11-01, не архивирован → license/sourceUrl/latestVersion/yearLatestRelease/status подтверждены. Сайт: open source под Eclipse Public License v1.0, сборки Windows/macOS/Linux 0.89.0, официальные мобильные приложения (App Store; Google Play, software.msm.portfolio_performance) → platforms подтверждены; данные в XML, экспорт CSV/JSON. importFormats исправлены [HTML, JSON]→[CSV, PDF]: PDF- и CSV-импортёры подтверждены релиз-нотами 0.88.0/0.89.0 (Charles Schwab, E*TRADE, Robinhood, DKB и др.). deviceSync «no» оставлено: серверной синхронизации нет, мобильные приложения работают с файлом (в т.ч. через облако пользователя). userScale — надёжных данных нет.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV",
+   "PDF"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "JStock",
+  "slug": "jstock",
+  "website": "https://jstock.org",
+  "category": "investments",
+  "descriptionShort": "JStock — бесплатная открытая программа для наблюдения за акциями на 28 рынках: списки наблюдения, редактор и сканер индикаторов, управление портфелем и дивидендной историей. Десктопная версия открыта и бесплатна, Android-версия распространяется freemium. Данные между версиями синхронизируются через облако.",
+  "descriptionLong": "JStock — бесплатный софт для рынка акций, поддерживающий 28 стран и рынков. Возможности: списки наблюдения с внутридневными котировками, собственный редактор технических индикаторов и сканер рынка по индикаторам, управление портфелем, история дивидендов. Трекер работает без брокерского счёта — данные о рынке приходят из встроенных источников.\n\nДесктопная версия (Windows/Linux/macOS) свободна и открыта (GPL, репозиторий yccheok/jstock), автор — Yan Cheng Cheok (Yocto Enterprise). Android-приложение «JStock: Stock Market, Portfolio» закрыто по коду и распространяется freemium: часть функций бесплатна, премиум — через встроенные покупки; между десктопом и Android синхронизация через облачное хранилище. Последний релиз десктопной версии (1.0.7.60) вышел в мае 2023 года, поэтому темп развития проекта в последнее время низкий.",
+  "pricingModel": "freemium",
+  "priceDetails": "Десктоп — бесплатно; JStock Android — бесплатно с премиум-функциями через встроенные покупки",
+  "openSource": true,
+  "license": "GPL-2.0",
+  "sourceUrl": "https://github.com/yccheok/jstock",
+  "developer": "Yan Cheng Cheok / Yocto Enterprise",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2023,
+  "latestVersion": "1.0.7.60",
+  "status": "unknown",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "incomeTracking",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-01: GitHub API yccheok/jstock — не архивирован, последний push 2023-07-28 (согласуется с релизом 2023 и «низким темпом развития»); файла LICENSE в корне нет (GitHub показывает license: null), в docs/ лежит gpl-2.0.txt → license уточнена «GPL»→«GPL-2.0». Описание (десктоп открыт / Android закрыт freemium, синхронизация через облако, 28 рынков) по сайтам не перепроверялось. Сомнительно: десктоп без обновлений с 2023 года — при следующей актуализации может квалифицироваться как discontinued, статус «unknown» оставлен; страна разработчика не подтверждена.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

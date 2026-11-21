@@ -1,0 +1,251 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
+import { APP_GUIDES } from '../../data/article-guides';
+import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT, SITE } from '../../data/site-config';
+import { getSimilarApps } from '../../data/related';
+import apps from '../../data/apps.json';
+import { getComparePairs, getTops, matchesCriteria } from '../../data/curated';
+
+export function getStaticPaths() {
+  // Дизамбигуация <title>: у 15 имён в каталоге по два разных продукта, и без
+  // различителя их заголовки полностью совпадают (keeper и keeper-2 и т.п.).
+  // Для неуникальных имён добавляем разработчика, а если разработчик в группе
+  // один и тот же (discovery-bank/-2, ibotta/-2, moy-nalog/-2) — slug.
+  const nameCounts = new Map<string, number>();
+  for (const a of apps) nameCounts.set(a.name, (nameCounts.get(a.name) ?? 0) + 1);
+  const devCounts = new Map<string, Map<string, number>>();
+  for (const a of apps) {
+    if ((nameCounts.get(a.name) ?? 0) <= 1) continue;
+    const group = devCounts.get(a.name) ?? new Map<string, number>();
+    const dev = a.developer ?? '';
+    group.set(dev, (group.get(dev) ?? 0) + 1);
+    devCounts.set(a.name, group);
+  }
+  const titleName = (a: { name: string; slug: string; developer?: string | null }) => {
+    if ((nameCounts.get(a.name) ?? 0) <= 1) return a.name;
+    const dev = a.developer ?? '';
+    const group = devCounts.get(a.name)!;
+    return dev && (group.get(dev) ?? 0) === 1 ? `${a.name} (${dev})` : `${a.name} (${a.slug})`;
+  };
+  return apps.map((app) => ({
+    params: { slug: app.slug },
+    props: { app, titleName: titleName(app) },
+  }));
+}
+
+const { app, titleName } = Astro.props;
+const categoryKey = app.category || 'unknown';
+const categoryLabel = CATEGORY_LABELS[categoryKey] ?? categoryKey;
+// «Похожие приложения» — перелинковка внутри категории (категории задаёт SIMILAR_APPS_CATEGORIES).
+const similarApps = SIMILAR_APPS_CATEGORIES.includes(categoryKey)
+  ? getSimilarApps(app, apps, SIMILAR_APPS_COUNT)
+  : [];
+const platforms: string[] = Array.isArray(app.platforms) ? app.platforms : [];
+const features: string[] = Array.isArray(app.features) ? app.features : [];
+const integrations: string[] = Array.isArray(app.integrations) ? app.integrations : [];
+const languages: string[] = Array.isArray(app.languages) ? app.languages : [];
+const regions: string[] = Array.isArray(app.regions) ? app.regions : [];
+const audience: string[] = Array.isArray(app.audience) ? app.audience : [];
+
+const isDefined = (v: unknown) =>
+  v !== null && v !== undefined && v !== 'unknown' && !(Array.isArray(v) && v.length === 0);
+
+const show = (v: unknown) => (isDefined(v) ? (Array.isArray(v) ? v.join(', ') : String(v)) : null);
+
+const facts: [string, string | null][] = [
+  ['Developer', show(app.developer)],
+  ['Country', show(app.developerCountry)],
+  ['Year created', isDefined(app.yearCreated) ? String(app.yearCreated) : null],
+  ['Latest version', show(app.latestVersion)],
+  ['Year of latest release', isDefined(app.yearLatestRelease) ? String(app.yearLatestRelease) : null],
+  ['Status', app.status && app.status !== 'unknown' ? (STATUS_LABELS[app.status] ?? app.status) : null],
+  ['Pricing model', show(app.pricingModel)],
+  ['Pricing', show(app.priceDetails)],
+  ['Open source', app.openSource === true ? 'Yes' : app.openSource === false ? 'No' : null],
+  ['License', show(app.license)],
+  ['User scale', show(app.userScale)],
+  ['Audience', audience.length ? audience.join(', ') : null],
+  ['Device sync', show(app.deviceSync)],
+  ['Bank sync', show(app.bankSync)],
+  ['End-to-end encryption', show(app.e2eEncryption)],
+  ['Collaboration', show(app.multiUser)],
+  ['Cashflow forecast', show(app.cashflowForecast)],
+  ['Data export', show(app.dataExport)],
+  ['Public API', show(app.api)],
+  ['Interface languages', languages.length ? languages.join(', ') : null],
+  ['Regions', regions.length ? regions.join(', ') : null],
+  ['Integrations', integrations.length ? integrations.join(', ') : null],
+  ['Import formats', Array.isArray(app.importFormats) && app.importFormats.length ? app.importFormats.join(', ') : null],
+  ['Data storage', show(app.dataStorage)],
+  ['Data monetization', show(app.dataMonetization)],
+];
+
+const factsShown = facts.filter(([, v]) => v !== null);
+
+// Обратная перелинковка: сравнения и подборки, где участвует приложение.
+const bySlug = new Map(apps.map((a) => [a.slug, a]));
+const compareLinks = getComparePairs()
+  .filter((p) => p.aSlug === app.slug || p.bSlug === app.slug)
+  .map((p) => {
+    const otherSlug = p.aSlug === app.slug ? p.bSlug : p.aSlug;
+    const other = bySlug.get(otherSlug);
+    return other ? { href: `/compare/${p.aSlug}-vs-${p.bSlug}/`, otherName: other.name } : null;
+  })
+  .filter((l) => l !== null);
+const topLinks = getTops()
+  // В топах участвуют не только приложения, прошедшие формальный фильтр: редакционный
+  // order может включать «вне критериев» (например, бесплатные ориентиры в подписочном
+  // топе). Такие топы тоже дают обратную ссылку — иначе карточка приложения молчит о
+  // подиуме, где она стоит.
+  .filter((t) => matchesCriteria(app, t.criteria) || (Array.isArray(t.order) && t.order.includes(app.slug)))
+  .map((t) => ({ href: `/top/${t.slug}/`, title: t.title }));
+// Статьи-гайды, затрагивающие это приложение (обратная перелинковка из статей).
+const guides = APP_GUIDES[app.slug] ?? [];
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: app.name,
+  applicationCategory: categoryLabel,
+  operatingSystem: platforms.length ? platforms.map((p) => PLATFORM_LABELS[p] ?? p).join(', ') : undefined,
+  url: `/app/${app.slug}/`,
+  description: app.descriptionShort,
+  ...(app.developer ? { author: { '@type': 'Organization', name: app.developer } } : {}),
+  ...(app.openSource === true && app.license ? { license: app.license } : {}),
+  // AggregateRating валиден для Google только при наличии ratingCount/reviewCount:
+  // без счётчика оценок разметку не эмитим вовсе (ratingValue остаётся текстом на странице).
+  ...(typeof app.appStoreRating === 'number' &&
+  typeof app.ratingsCount === 'number' &&
+  app.ratingsCount > 0
+    ? {
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          ratingValue: app.appStoreRating,
+          bestRating: 5,
+          ratingCount: app.ratingsCount,
+        },
+      }
+    : {}),
+};
+---
+<BaseLayout
+  title={`${titleName} — overview, pricing, platforms | ${SITE.name}`}
+  description={app.descriptionShort}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: categoryLabel, href: `/category/${categoryKey}/` },
+    { name: app.name, href: `/app/${app.slug}/` },
+  ]}
+>
+
+  <article>
+    <div class="app-header">
+      <h1>{app.name}</h1>
+      {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+      {app.openSource === true && <span class="chip accent">Open-source</span>}
+    </div>
+    <div class="tag-list">
+      <span class="chip">{categoryLabel}</span>
+      {platforms.map((p) => <span class="chip">{PLATFORM_LABELS[p] ?? p}</span>)}
+    </div>
+    {isDefined(app.website) && app.website !== 'unknown' && (
+      <p class="site-link">
+        Official website: <a href={app.website} rel="nofollow noopener" target="_blank">{app.website}</a>
+      </p>
+    )}
+
+    <div class="section">
+      <h2>Quick overview</h2>
+      <p>{app.descriptionShort}</p>
+    </div>
+
+    <div class="section">
+      <h2>Detailed</h2>
+      <p>{app.descriptionLong}</p>
+    </div>
+
+    {features.length > 0 && (
+      <div class="section">
+        <h2>Features</h2>
+        <div class="tag-list">
+          {features.map((f) => <span class="chip">{FEATURE_LABELS[f] ?? f}</span>)}
+        </div>
+      </div>
+    )}
+
+    {factsShown.length > 0 && (
+      <div class="section">
+        <h2>Facts</h2>
+        <dl class="facts">
+          {factsShown.map(([k, v]) => (
+            <><dt>{k}</dt><dd>{v}</dd></>
+          ))}
+        </dl>
+      </div>
+    )}
+
+    {typeof app.verificationNotes === 'string' && app.verificationNotes.trim() !== '' && (
+      <div class="section">
+        <h2>Data quality notes</h2>
+        <p class="muted">{app.verificationNotes}</p>
+      </div>
+    )}
+
+    {compareLinks.length > 0 && (
+      <div class="section">
+        <h2>Comparisons involving {app.name}</h2>
+        <ul class="crosslinks">
+          {compareLinks.map((l) => (
+            <li><a href={l.href}>{app.name} vs {l.otherName}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {topLinks.length > 0 && (
+      <div class="section">
+        <h2>Tops featuring {app.name}</h2>
+        <ul class="crosslinks">
+          {topLinks.map((l) => (
+            <li><a href={l.href}>{l.title}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {similarApps.length > 0 && (
+      <div class="section">
+        <h2>Related apps</h2>
+        <p class="muted">Other “{categoryLabel}” apps with overlapping features:</p>
+        <ul class="crosslinks">
+          {similarApps.map((s) => (
+            <li><a href={`/app/${s.slug}/`}>{s.name}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {guides.length > 0 && (
+      <div class="section">
+        <h2>Related articles</h2>
+        <ul class="crosslinks">
+          {guides.map((g) => (
+            <li><a href={`/articles/${g.slug}/`}>Guide: {g.title}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+  </article>
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+
+  <style>
+    .crosslinks {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      line-height: 1.9;
+    }
+  </style>
+</BaseLayout>

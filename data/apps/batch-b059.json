@@ -1,0 +1,699 @@
+[
+  {
+    "name": "Zacks",
+    "slug": "zacks",
+    "website": "https://www.zacks.com",
+    "category": "investments",
+    "descriptionShort": "Zacks — американская исследовательская платформа для инвесторов, известная фирменной рейтинговой системой Zacks Rank по акциям (от #1 Strong Buy до #5 Strong Sell), основанной на изменениях консенсус-прогнозов аналитиков. Предлагает скринеры, аналитические отчёты, отраслевые рейтинги и новостную ленту. Работает как веб-сайт с мобильными приложениями iOS и Android.",
+    "descriptionLong": "Zacks Investment Research основана в 1978 году Леном Заком в Чикаго; модель Zacks Rank существует примерно с 1981 года, и её результаты публично отслеживаются с 1988 года. Бесплатный уровень сайта даёт котировки, новости, рейтинги Zacks Rank и ограниченные скринеры; платная подписка Zacks Premium открывает исследовательские отчёты по акциям, списки Focus List и #1 Rank List, отраслевые рейтинги и расширенный скринер, а старшие тарифы (Zacks Investor Collection, Zacks Ultimate) добавляют доступ к закрытым модельным портфелям компании.\nПродукт ориентирован на частных инвесторов и активных исследователей акций США; большинство аналитических материалов касаются американского рынка. Приложения для iOS и Android дают доступ к рейтингам и новостям. Ограничения: фокус на акциях (минимальное покрытие ETF и других классов активов) и преимущественно рынок США.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Zacks Premium $249/год; Zacks Investor Collection $59/мес или $495/год; Zacks Ultimate — высший тариф (цена по запросу на сайте). Есть 30-дневный пробный период.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Zacks Investment Research",
+    "developerCountry": "США",
+    "yearCreated": 1978,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена (node-скрипт по schema/criteria.json: обязательные поля, enums, features, платформы, согласованность openSource). По вебу не перепроверялось: тарифы Premium ($249/год, Investor Collection $495/год), рейтинг 4.2 и ratingsCount 4000 остаются со слов исследователя; googlePlayRating null при существующем Android-приложении — не собран, требует заполнения.",
+    "appStoreRating": 4.2,
+    "googlePlayRating": null,
+    "ratingsCount": 4000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Value Line",
+    "slug": "value-line",
+    "website": "https://www.valueline.com",
+    "category": "investments",
+    "descriptionShort": "Value Line — американский сервис независимого инвестиционного исследования, издающий The Value Line Investment Survey с 1930-х годов. Его фирменные одностраничные отчёты Ratings & Reports охватывают около 1700 акций более чем 90 отраслей с оценками Timeliness, Safety и прогнозами на 3–5 лет. Ориентирован на долгосрочных частных инвесторов и аналитиков.",
+    "descriptionLong": "Компания основана Арнольдом Бернхардом в 1931 году после кризиса 1929 года и с тех пор непрерывно выпускает исследование, которое называют одним из самых используемых независимых инвестиционных сервисов в мире. Еженедельная публикация состоит из разделов Ratings & Reports и Summary & Index; данные доступны в печатной и цифровой версии на сайте valueline.com, где отчёты и рейтинги обновляются онлайн.\nСервис подходит ценностным (value) инвесторам, которым нужны глубокие стандартизированные отчёты по компаниям и длинные исторические ряды. Ограничения: покрытие сосредоточено на акциях США, интерфейс утилитарный, подписка сравнительно дорогая (по независимым данным, около $598 в год), при этом доступ часто предоставляется бесплатно через публичные библиотеки. Данные о мобильных приложениях отсутствуют — платформа прежде всего веб-публикация.",
+    "pricingModel": "subscription",
+    "priceDetails": "Подписка на The Value Line Investment Survey — около $598/год (печатная или цифровая версия, по данным Investopedia); точные тарифы на сайте не агрегированы.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Value Line, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1931,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Убрано рекламно-оценочное «легендарный» из краткого описания. Цена $598/год — по данным Investopedia со слов исследователя, по вебу не перепроверялась; остальные ключевые факты не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "AAII",
+    "slug": "aaii",
+    "website": "https://www.aaii.com",
+    "category": "investments",
+    "descriptionShort": "AAII (American Association of Individual Investors) — некоммерческая американская ассоциация частных инвесторов, основанная в 1978 году в Чикаго. Предлагает журнал, модельные портфели (включая известный Shadow Stock portfolio), скринеры акций и фондов, оценщики и широко цитируемый опрос настроений инвесторов AAII Investor Sentiment Survey. Членство объединяет обучение и исследовательские инструменты.",
+    "descriptionLong": "Ассоциация основана Джеймсом Клунаном в 1978 году и насчитывает порядка 150 000 членов; её цель — обучение частных инвесторов, поэтому помимо инструментов публикуются журнал AAII Journal, курсы и материалы локальных групп. Базовое членство даёт доступ к журналу и модельным портфелям, премиум-подписка A+ Investor добавляет скринер с ежедневным обновлением, оценщики акций и фондов, рейтинги-«оценки» и графики.\nПродукт подходит долгосрочным частным инвесторам, которые хотят учиться и следовать готовым модельным портфелям; фокус — акции США. Ограничения: акцент на образовательной и подписочной модели с агрессивными промо-акциями, отсутствие синхронизации с брокерами и банками; цены часто зависят от текущих акций (встречаются пожизненное членство за $290 по промо при номинале $590 и премиум-наборы вроде Platinum Life).",
+    "pricingModel": "freemium",
+    "priceDetails": "Часть ресурсов бесплатна; базовое членство — исторически около $99/год; премиум A+ Investor — $498 (по промо 2025 года); пожизненное членство — промо $290 (номинал $590).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "American Association of Individual Investors (AAII)",
+    "developerCountry": "США",
+    "yearCreated": 1978,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. «Знаменитый» заменено на «широко цитируемый». userScale 100k-1M согласуется с ~150 тыс. членов из описания; цены членства и статус по вебу не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Barchart",
+    "slug": "barchart",
+    "website": "https://www.barchart.com",
+    "category": "investments",
+    "descriptionShort": "Barchart — американская платформа рыночных данных и графиков, один из первых онлайн-источников котировок фьючерсов и сырьевых товаров. Сайт покрывает акции, фьючерсы, опционы, ETF, валюты и криптовалюты, предлагает watchlist-ы, интерактивные графики, опционную статистику и мониторинг портфеля. Одновременно компания лицензирует данные и API для бизнеса.",
+    "descriptionLong": "Barchart.com, Inc. со штаб-квартирой в Чикаго ведёт историю с 1995 года, когда компания Logical Systems Inc. запустила онлайн-сервис рыночных данных Barchart.com; сегодня это частная компания во главе с CEO Марком Харабурдой, поставляющая данные бирж и API через подразделение Barchart Solutions. Пользователям сайт даёт бесплатный уровень (watchlist-ы, портфели, потоковые графики, оповещения, отчёты по итогам дня), а подписки Barchart Plus и Barchart Premier ($29.95/мес или $239.95/год) добавляют расширенные графики, персонализацию и отключение рекламы.\nСервис подходит активным инвесторам и трейдерам, особенно интересующимся фьючерсами и товарами, — ниша, где конкуренты из числа розничных платформ слабее. Ограничения: часть данных с задержкой, глубокая аналитика по акциям скромнее, чем у специализированных исследовательских сервисов; интерфейс перегружен рекламой на бесплатном тарифе.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Barchart Plus — менее $10/мес; Barchart Premier $29.95/мес или $239.95/год ($419.95 за два года); Premier Lite (без рекламы) — дешевле; первые 30 дней Premier бесплатны.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Barchart.com, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1995,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "трейдеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена; по вебу не перепроверялось. api=yes соответствует известному API-подразделению Barchart Solutions, но источником остаётся исследователь; точные цены Barchart Plus («менее $10/мес») не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://www.barchart.com/membership-comparison",
+    "minRequirements": null
+  },
+  {
+    "name": "MarketBeat",
+    "slug": "marketbeat",
+    "website": "https://www.marketbeat.com",
+    "category": "investments",
+    "descriptionShort": "MarketBeat — американский медиа-сервис о фондовом рынке, который сводит рейтинги брокеров и аналитиков по акциям, данные о дивидендах, инсайдерских сделках и отчётностях. Даёт трекер портфеля и дивидендов, скринеры и списки акций. Заявленная миссия — «сделать информацию о фондовом рынке проще для понимания».",
+    "descriptionLong": "Компания основана Мэттом Полсоном в 2011 году в Су-Фолс (Южная Дакота) и выросла из небольшого информационного бюллетеня в крупнейшую цифровую медиа-компанию штата; десять лет подряд попадает в список Inc. 5000. Бесплатный уровень сайта включает новости, рейтинги аналитиков и базовые списки, а платный тариф MarketBeat All Access ($29/мес или $249/год, 30 дней бесплатно) открывает продвинутые скринеры, данные об инсайдерских сделках, премиальные отчёты и оповещения по портфелю.\nСервис рассчитан на частных инвесторов США, которым нужна агрегированная картина мнений аналитиков и дивидендного календаря. Ограничения: аналитика ориентирована на длинные позиции и американский рынок, инструментов для опционных трейдеров мало, часть данных платная.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; MarketBeat All Access $29/мес или $249/год; есть 30-дневный бесплатный пробный период.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "MarketBeat",
+    "developerCountry": "США",
+    "yearCreated": 2011,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Перепроверено по вебу: цена All Access $29/мес или $249/год с 30-дневным триалом совпадает со страницей подписки MarketBeat; Android-приложение подтверждено (пресс-релиз MarketBeat о запуске для iPhone и Android; попадание в подборки Google Play в 2024) — platforms дополнены android. Рейтинги сторов, userScale 1M-10M и dataMonetization=ads не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.marketbeat.com/subscribe/all-access",
+    "minRequirements": null
+  },
+  {
+    "name": "Finviz",
+    "slug": "finviz",
+    "website": "https://finviz.com",
+    "category": "investments",
+    "descriptionShort": "Finviz — быстрый американский скринер акций с тепловой картой рынка, лентой новостей и сводными данными по компаниям. Бесплатная версия покрывает весь рынок США с задержкой данных, подписка Finviz Elite добавляет данные в реальном времени, продвинутые графики с распознаванием паттернов и экспорт. Пользуется популярностью у активных инвесторов и трейдеров.",
+    "descriptionLong": "Сервис существует с 2007 года и славится скоростью работы: скринер с десятками фильтров, карта рынка S&P 500, страницы котировок с ключевыми метриками и агрегированные новости. Finviz Elite ($39.50/мес или $299.50/год) даёт данные в реальном времени с премаркета и постмаркета, до 12 интерактивных графиков, распознавание графических паттернов, неограниченные оповещения, до 100 портфелей по 500 позиций, историю отчётности за 8 лет и экспорт данных в Excel/CSV без рекламы.\nИнструмент рассчитан на скрининг и быстрый обзор американского рынка (NASDAQ, NYSE, AMEX), но покрытие ограничено акциями США — фьючерсы идут с задержкой, международные рынки и валюты почти не представлены. Публичного API нет; пробный период Elite требует карты и автоматически превращается в подписку.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Finviz Elite Monthly $39.50/мес; Finviz Elite Annual $299.50/год ($24.96/мес при оплате за год); есть пробный период Elite; возврат средств в первые 30 дней по письменному запросу.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Finviz",
+    "developerCountry": null,
+    "yearCreated": 2007,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "трейдеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. api выставлен «no» по формулировке самого описания («публичного API нет»); убрано оценочное «идеален». developerCountry оставлен null: поиск не дал авторитетного официального адреса (Finviz LLC, основатель Juraj Duris, 2007 — из неофициальных источников). Цены Elite ($39.50/$299.50) не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://finviz.com/elite.ashx",
+    "minRequirements": null
+  },
+  {
+    "name": "StockCharts",
+    "slug": "stockcharts",
+    "website": "https://stockcharts.com",
+    "category": "investments",
+    "descriptionShort": "StockCharts — американский сервис технического анализа с фирменным движком графиков SharpCharts, списками наблюдения (ChartLists) и рыночными сканерами. Издаёт рассылку ChartWatchers с участием известных технических аналитиков, включая Джона Мёрфи. Рассчитан на активных инвесторов, торгующих по технической картине.",
+    "descriptionLong": "Компания StockCharts.com, Inc. основана в 1999 году Чипом Андерсоном, ранее разработчиком Microsoft, и почти четверть века развивает инструменты теханализа: настраиваемые графики SharpCharts с десятками индикаторов, тематические списки графиков, сканеры рынка и обучающие материалы. Модель подписочная: ограниченный бесплатный план, далее Basic, Extra и PRO с растущим числом графиков, индикаторов и обновлением данных; годовая оплата даёт скидку.\nСервис подходит техническим аналитикам и активным частным инвесторам, которым нужны качественные графики и «мониторинги» вместо полноценной фундаментальной аналитики. Ограничения: фокус на теханализе и в основном на рынке США, нет синхронизации с брокерами и сделки не исполняются; по данным независимых обзоров, тарифы составляют $19.95 (Basic), $29.95 (Extra) и $49.95 (PRO) в месяц.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (ограниченный); Basic $19.95/мес; Extra $29.95/мес; PRO $49.95/мес; при годовой оплате скидка; данные в реальном времени могут требовать доплаты.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "StockCharts.com, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1999,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "трейдеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена; по вебу не перепроверялось. Тарифы $19.95/$29.95/$49.95, год основания 1999 и рейтинг-факты — со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "StockAnalysis.com",
+    "slug": "stockanalysis-com",
+    "website": "https://stockanalysis.com",
+    "category": "investments",
+    "descriptionShort": "StockAnalysis.com — независимый сайт с бесплатными данными по более чем 150 000 акций и фондов по всему миру: скринер, графики, финансовая отчётность и трекер портфеля. Компания подчёркивает нейтральность — не продвигает отдельные акции. Есть мобильные приложения для iOS и Android.",
+    "descriptionLong": "Сайт основан в 2019 году Крисом Гунарсом и принадлежит исландской компании Vefir ehf.; команда из девяти человек делает акцент на скорости, точности и простоте данных для обычных инвесторов. Бесплатный уровень включает котировки с задержкой, скринеры, финансовые показатели и ограниченную историю; платный StockAnalysis Pro ($9.99/мес или $79/год) добавляет расширенную историю (10–40 лет), данные в реальном времени, без рекламы и выгрузку данных (с лимитом 1 загрузка в день), а высший тариф Unlimited (~$199/год) снимает ограничения экспорта. Заявлена поддержка синхронизации с брокерскими счетами в Pro.\nПодходит частным инвесторам, которым нужны чистые данные и скрининг без лишнего шума; разработчик заявляет средние оценки приложений 4.9 в обоих магазинах. Ограничения: экспорт на Pro ограничен, глубина аналитических обзоров уступает исследовательским платформам.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Pro $9.99/мес или $79/год; Unlimited $16.58/мес при годовой оплате (~$199/год).",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Vefir ehf.",
+    "developerCountry": "Исландия",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Перепроверено по вебу: about-страница подтверждает владельца Vefir ehf. (Копавогур, Исландия) и основателя Kris Gunnars; страница /pro подтверждает Free, Pro $9.99/мес или $79/год, Unlimited $16.58/мес при годовой оплате (~$199/год), лимит экспорта Pro 1 загрузка/день и синхронизацию с брокерским счётом (не с банком) — bankSync исправлен с yes на no. Рейтинги 4.9 в обоих сторах подтверждены about-страницей (~7.5 тыс. App Store, ~8.3 тыс. Google Play); ratingsCount=8300 (Google Play, округлено). Из priceDetails убраны не подтверждённые страницей тарифов $29.99/мес в мобильном приложении и гарантия возврата 60 дней.",
+    "appStoreRating": 4.9,
+    "googlePlayRating": 4.9,
+    "ratingsCount": 8300,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://stockanalysis.com/pro",
+    "minRequirements": null
+  },
+  {
+    "name": "Slickcharts",
+    "slug": "slickcharts",
+    "website": "https://www.slickcharts.com",
+    "category": "investments",
+    "descriptionShort": "Slickcharts — бесплатный сайт с составом и исторической доходностью основных индексов (S&P 500, Nasdaq-100, Dow Jones) в виде списков компаний с весами и доходностями. Дополняется тепловыми картами, калькуляторами (ипотека, «Buy, Borrow, Die», инфляция) и данными по ставкам. Полезен инвесторам как быстрый справочник по индексам и ETF.",
+    "descriptionLong": "По описанию самого сайта, Slickcharts «предоставляет текущую и историческую финансовую информацию по акциям, индексам, биржевым фондам и другим инструментам». Основные разделы: состав индексов по весу, годовые совокупные доходности (в том числе S&P 500 с 1926 года), тепловые карты, списки holdings крупных фондов (Berkshire Hathaway, BlackRock), инструменты ETF Overlap и трекинг ETF Arc, данные по облигациям, инфляции и ставке Fed funds.\nСайт бесплатный и без упоминаний платных тарифов; бизнес-модель на сайте не раскрывается. Юридическое лицо-владелец на страницах Terms/About не названо (в сообществах сервис часто связывают с Джереми Шнайдером из Personal Finance Club, но официального подтверждения в проверенных источниках нет). Ограничения: только просмотр данных, без портфелей, оповещений и выгрузок; покрытия вне США почти нет.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно; платных тарифов на сайте не найдено.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": null,
+    "developerCountry": null,
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено по вебу (главная и /about): сайт — только справочные данные, списки индексов и калькуляторы, аккаунтов/портфелей не видно, контакт через Twitter — supportChannels=social-media подтверждён. deviceSync исправлен с yes на no, dataStorage на unknown (пользовательских данных нет). Юрлицо-владелец на сайте не назван (developer=null корректно).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "unknown",
+    "certifications": null,
+    "supportChannels": [
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "ETF.com",
+    "slug": "etf-com",
+    "website": "https://www.etf.com",
+    "category": "investments",
+    "descriptionShort": "ETF.com — профильное издание и база данных по биржевым фондам: бесплатный скринер более 4300 ETF, профили фондов, аналитика потоков средств и редакционные материалы. Помогает частным инвесторам и консультантам подбирать ETF для портфеля по расходам, классам активов и результативности.",
+    "descriptionLong": "Сайт ведёт историю примерно с 2001 года; в 2016-м его купила биржевая группа Bats (позднее Cboe Global Markets), а в феврале 2021 года — ETFS Capital, после чего компания объявила о глобальном расширении. Ключевые инструменты: ETF Screener с фильтрами по классу активов, коэффициенту расходов и результативности, профили фондов, инструменты анализа притоков/оттоков (ETF Fund Flows) и аналитические статьи.\nАудитория — частные инвесторы и финансовые консультанты, конструирующие ETF-портфели; покрытие глобальное с упором на фонды, торгуемые в США. Ограничения: нет трекера личного портфеля с синхронизацией и глубокой персонализацией; платные тарифы публично не публикуются, поэтому ценообразование записано по имеющимся данным как бесплатное.",
+    "pricingModel": "free",
+    "priceDetails": "Скринер, база ETF и статьи доступны бесплатно; отдельная публичная страница платных тарифов не найдена.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ETF.com (владелец — ETFS Capital)",
+    "developerCountry": "США",
+    "yearCreated": 2001,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена; по вебу не перепроверялось. pricingModel=free условен: платных тарифов исследователем не найдено; история владения (Cboe 2016, ETFS Capital 2021) и год 2001 — со слов исследователя.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "finanzen.net",
+    "slug": "finanzen-net",
+    "website": "https://www.finanzen.net",
+    "category": "investments",
+    "descriptionShort": "finanzen.net — один из крупнейших немецких порталов о бирже: котировки акций, ETF, фондов и криптовалют, биржевые новости и трекер портфеля. Мобильное приложение даёт курсы в реальном времени, списки наблюдения и учёт портфеля. Ориентирован на частных инвесторов из немецкоязычных стран.",
+    "descriptionLong": "Портал ведёт историю с 1996 года (основан как BörseGo) и сегодня принадлежит finanzen.net GmbH, связанной с группой Aareal Bank; компания также продвигает собственный безкомиссионный брокер finanzen.net zero. Бесплатный сайт и приложение (оценка 4.4 в Google Play при ~40 600 отзывов) дают котировки, новости, криптовалютные данные, ETF-сберегательные планы и портфельный трекер с watchlist-ами.\nСервис подходит немецкоязычным частным инвесторам — от новичков, читающих новости, до активных, следящих за портфелем. Ограничения: интерфейс и контент практически только на немецком, фокус на рынках Германии и Европы, монетизация включает рекламу и кросс-продвижение брокера; платных тарифов на самом портфеле-трекере не заявлено.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатный доступ к порталу и приложению; тарифов для трекера портфеля не публикуется; отдельные продукты (брокер finanzen.net zero) монетизируются отдельно.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "finanzen.net GmbH",
+    "developerCountry": "Германия",
+    "yearCreated": 1996,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios",
+      "ipados"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "deutsch"
+    ],
+    "regions": [
+      "Германия",
+      "ЕС"
+    ],
+    "verificationNotes": "Перепроверено по вебу: iOS-приложение существует (App Store id291973577, seller Finanzen.net GmbH, «Entwickelt für iPad») — в platforms добавлены ios и ipados; App Store (DE) 4.6 при 87 423 оценках; Google Play 4.4 при 40 600 отзывах, 1 млн+ загрузок, обновление 01.09.2025 — прежние 4.5/42 000 были неверными, исправлены (descriptionLong тоже). Импрессум в Google Play подтверждает finanzen.net GmbH, Карлсруе. minRequirements добавлены по App Store DE (iOS 18+); в сниппете US-стора значилось iOS 16+ — расхождение, нужна повторная сверка. Год 1996 (BörseGo) и связь с Aareal Bank не перепроверены.",
+    "appStoreRating": 4.6,
+    "googlePlayRating": 4.4,
+    "ratingsCount": 40600,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 18.0+; iPadOS 18.0+"
+  },
+  {
+    "name": "Sharesight",
+    "slug": "sharesight",
+    "website": "https://www.sharesight.com",
+    "category": "investments",
+    "descriptionShort": "Sharesight — облачный трекер инвестиционных портфелей, который считает истинную доходность с учётом дивидендов, валютных курсов и брокерских комиссий. Поддерживает более 8500 бумаг на биржах по всему миру, включая акции, ETF, фонды и криптовалюты, и строит налоговые отчёты. Особенно популярен в Австралии и Новой Зеландии.",
+    "descriptionLong": "Сервис основан в 2007 году в Веллингтоне (Новая Зеландия) Тони и Скоттом Райбернами; данные вводятся вручную или загружаются из брокерских файлов, после чего платформа сама считает доходность по методу, учитывающему дивиденды и изменения валютных курсов, и показывает годовую доходность, вклад дивидендов и прироста капитала. Тарифы построены по числу портфелей и позиций: бесплатный план на 10 holdings в одном портфеле, далее Starter (~$7 в месяц при годовой оплате), Standard, Investor (~$29/мес) и Expert (~$49/мес, цены в AUD при годовой оплате).\nПодходит частным инвесторам с портфелями на разных рынках и в разных валютах, а также самостоятельным инвесторам в Австралии и Новой Зеландии благодаря локальным налоговым отчётам. Ограничения: это аналитика, а не брокер — сделки не исполняются, автоматической синхронизации с банками нет, и часть функций доступна только в старших тарифах.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (10 holdings, 1 портфель); Starter ~$7/мес ($9.33 при помесячной оплате); Standard (2–4 портфеля); Investor ~$29/мес; Expert ~$49/мес; цены в AUD/USD, при годовой оплате скидка ~25%.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Sharesight Ltd",
+    "developerCountry": "Новая Зеландия",
+    "yearCreated": 2007,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "cryptoSupport",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально",
+      "Австралия",
+      "Новая Зеландия"
+    ],
+    "verificationNotes": "Схемная проверка пройдена; по вебу не перепроверялось. Тарифы Starter/Investor/Expert, интеграции и multiUser=no — со слов исследователя; возможность совместного доступа к портфелям требует отдельной проверки.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://www.sharesight.com/us/pricing",
+    "minRequirements": null
+  }
+]

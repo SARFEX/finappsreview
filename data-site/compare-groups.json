@@ -1,0 +1,2982 @@
+[
+ {
+  "top": "top-offline-business-accounting",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "manager",
+    "name": "Manager",
+    "category": "business-accounting",
+    "pricingModel": "freemium",
+    "priceDetails": "Desktop — free with no time, usage or ad limits; Server — free self-hosted edition, source (FSL-1.1-Apache-2.0) and free ManagerServer builds for Windows/macOS/Linux are published in the official GitHub repository; the paid one-time Server model is no longer offered on manager.io; Cloud — one flat plan $59/month with unlimited users and businesses, 14-day free trial",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "web"
+    ],
+    "features": [
+     "invoicing",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "payroll",
+     "reportsAndCharts",
+     "financialStatements",
+     "multiCurrency",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "sourceAvailable": true,
+    "sourceAvailableLicense": "FSL-1.1-Apache-2.0",
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Manager is a free double-entry desktop accounting app for Windows, macOS and Linux with no limits on time, data volume or ads. A free self-hosted server edition and a cloud edition by subscription (flat $59/month) are optionally available. Dozens of interface languages are supported, including Russian."
+   },
+   {
+    "slug": "gnucash",
+    "name": "GnuCash",
+    "category": "business-accounting",
+    "pricingModel": "free",
+    "priceDetails": "Free (free software)",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "investmentTracking",
+     "multiCurrency",
+     "reportsAndCharts",
+     "financialStatements",
+     "invoicing",
+     "bankReconciliation",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "GnuCash is a free double-entry financial accounting program for personal finance and small business, released since 1998. It runs fully offline on the desktop: accounts, journal entries, statement reconciliation, budgets, investments and reporting. Distributed free under the GPL."
+   },
+   {
+    "slug": "tallyprime",
+    "name": "TallyPrime",
+    "category": "business-accounting",
+    "pricingModel": "subscription",
+    "priceDetails": "Silver (single user) ₹22,500 + 18% GST and Gold (multi-user) ₹67,500 + 18% GST — one-time perpetual license prices ('one-time payment, lifetime usage'), first year of TSS included; annual TSS renewal from the second year: ₹4,500 + GST (Silver) and ₹13,500 + GST (Gold); rental plans also sold: Silver ₹750/month or ₹9,000/year, Gold ₹2,250/month or ₹27,000/year (+GST)",
+    "platforms": [
+     "windows"
+    ],
+    "features": [
+     "invoicing",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "payroll",
+     "reportsAndCharts",
+     "financialStatements",
+     "taxEstimates",
+     "multiCurrency",
+     "bankReconciliation",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "TallyPrime is the leading Indian accounting and business management system from Tally Solutions: double entry, GST, e-invoicing, inventory, payroll and reporting down to the balance sheet. It installs locally on Windows, with Silver (single user) and Gold (multi-user) editions. It is one of the most widely used accounting systems among Indian small businesses."
+   },
+   {
+    "slug": "onbalance",
+    "name": "onbalance",
+    "category": "business-accounting",
+    "pricingModel": "free",
+    "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+    "platforms": [
+     "ios",
+     "ipados",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "cryptoSupport",
+     "multiCurrency",
+     "cashflowProjection",
+     "offlineMode",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android."
+   },
+   {
+    "slug": "frappe-books",
+    "name": "Frappe Books",
+    "category": "business-accounting",
+    "pricingModel": "free",
+    "priceDetails": "Free (open source, no subscriptions or paid plans)",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux"
+    ],
+    "features": [
+     "invoicing",
+     "manualTransactions",
+     "multiCurrency",
+     "reportsAndCharts",
+     "financialStatements",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Frappe Books is a free, open-source desktop accounting app for freelancers and small businesses on Windows, macOS, and Linux. It offers double-entry bookkeeping, invoices and quotations, payments, inventory, and standard reports (P&L, balance sheet) — fully offline on a local database. It is developed by Frappe Technologies, the team behind ERPNext."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "manager",
+    "b": "tallyprime"
+   },
+   {
+    "a": "frappe-books",
+    "b": "manager"
+   },
+   {
+    "a": "gnucash",
+    "b": "tallyprime"
+   },
+   {
+    "a": "frappe-books",
+    "b": "gnucash"
+   },
+   {
+    "a": "frappe-books",
+    "b": "tallyprime"
+   }
+  ]
+ },
+ {
+  "top": "top-free-offline-finance-trackers",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "bluecoins",
+    "name": "Bluecoins",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free with ads; Premium - one-time in-app purchase (no subscription), price is indicated in the application",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "budgeting",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": 3.77,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Bluecoins is a powerful personal finance tracker for Android (with an iOS version as well): expenses and income, budgets, reports and analytics, multi-currency support, cloud backup, and sync. It imports statements in QIF and CSV formats for switching from Quicken/MS Money. It works offline; there are no bank connections."
+   },
+   {
+    "slug": "onbalance",
+    "name": "onbalance",
+    "category": "business-accounting",
+    "pricingModel": "free",
+    "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+    "platforms": [
+     "ios",
+     "ipados",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "cryptoSupport",
+     "multiCurrency",
+     "cashflowProjection",
+     "offlineMode",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android."
+   },
+   {
+    "slug": "monefy",
+    "name": "Monefy",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (the Google Play listing shows no \"Contains ads\" label, only \"In-app purchases\"); Monefy Premium — an auto-renewing subscription listed at $59.99 on the US App Store (the listing does not state the period)",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "budgeting",
+     "multiCurrency",
+     "manualTransactions",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A minimalist expense and budget tracker that logs a purchase in seconds — no mandatory sign-up and no bank connections. It works offline, data stays on the device, and syncing runs through the user's own Google Drive or Dropbox account. The base version is free, with the extended one being Premium."
+   },
+   {
+    "slug": "fingrom",
+    "name": "Fingrom",
+    "category": "personal-finance",
+    "pricingModel": "free",
+    "priceDetails": "Free, no ads",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "goals",
+     "multiCurrency",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "cashflowProjection",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Fingrom is a cross-platform, open-source financial accounting app with no ads and no limits: desktop (Windows, macOS, Linux) and mobile platforms. It manages accounts, budgets, recurring payments, and goals, and supports multiple currencies and cryptocurrencies. Data is stored locally with P2P sync between devices and encryption."
+   },
+   {
+    "slug": "money-manager-ex",
+    "name": "Money Manager Ex",
+    "category": "personal-finance",
+    "pricingModel": "free",
+    "priceDetails": "Completely free (open source, no ads)",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "multiCurrency",
+     "reportsAndCharts",
+     "investmentTracking",
+     "netWorth",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Money Manager Ex (MMEX) is a free, open-source, cross-platform personal finance manager: accounts, budgets, recurring transactions, stocks, and fixed assets. The first version was released in 2006; the project is distributed under the GNU GPL. Data is AES-encrypted and stored locally by default."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "bluecoins",
+    "b": "onbalance"
+   },
+   {
+    "a": "bluecoins",
+    "b": "fingrom"
+   },
+   {
+    "a": "bluecoins",
+    "b": "money-manager-ex"
+   },
+   {
+    "a": "monefy",
+    "b": "onbalance"
+   },
+   {
+    "a": "fingrom",
+    "b": "onbalance"
+   },
+   {
+    "a": "money-manager-ex",
+    "b": "onbalance"
+   },
+   {
+    "a": "fingrom",
+    "b": "monefy"
+   },
+   {
+    "a": "monefy",
+    "b": "money-manager-ex"
+   },
+   {
+    "a": "fingrom",
+    "b": "money-manager-ex"
+   }
+  ]
+ },
+ {
+  "top": "top-offline-budget-trackers-freemium",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "cashew",
+    "name": "Cashew",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "For free; Cashew Pro: $1.49/month, $11.99/year, $19.99 one-time (lifetime)",
+    "platforms": [
+     "android",
+     "ios",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "goals",
+     "subscriptionTracking",
+     "debtPayoffPlan",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": 4.9,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Cashew is an open-source expense and budget tracker built with Flutter. It lets you set budget cycles to match your cash flow and manage categories, savings goals, subscriptions, debts, and loans. Data is stored locally, with optional cloud sync."
+   },
+   {
+    "slug": "vento",
+    "name": "Vento",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Core - $0; Premium $3.99/month or $29.99/year; Lifetime $79.99 one-time",
+    "platforms": [
+     "ios",
+     "ipados",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "budgeting",
+     "goals",
+     "subscriptionTracking",
+     "manualTransactions",
+     "multiCurrency",
+     "offlineMode",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Vento is a local (offline-first) expense and budget tracker for iOS and Android: all data is stored in SQLite on the device, with no bank links, ads or trackers. Two-tap quick entry, envelope budgeting, savings goals, subscription tracking and analytics (heatmaps, trends, burn rate). Optional Google Drive sync is offered with claimed AES-256 end-to-end encryption."
+   },
+   {
+    "slug": "bluecoins",
+    "name": "Bluecoins",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free with ads; Premium - one-time in-app purchase (no subscription), price is indicated in the application",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "budgeting",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": 3.77,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Bluecoins is a powerful personal finance tracker for Android (with an iOS version as well): expenses and income, budgets, reports and analytics, multi-currency support, cloud backup, and sync. It imports statements in QIF and CSV formats for switching from Quicken/MS Money. It works offline; there are no bank connections."
+   },
+   {
+    "slug": "outlayr",
+    "name": "Outlayr",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free plan (no advertising); Pro Monthly $7.99/month; Pro Annual $49.99/year; Pro Lifetime $129.99 one-time",
+    "platforms": [
+     "ios",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "manualTransactions",
+     "receiptScanning",
+     "budgeting",
+     "goals",
+     "subscriptionTracking",
+     "billReminders",
+     "incomeTracking",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": 5,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Outlayr is an open-source tracker for expenses, budgets, and subscriptions: a purchase is logged with one sentence, by voice, or by scanning a receipt, while subscriptions and paychecks are entered automatically on their scheduled day. It works offline, with sync and an account optional."
+   },
+   {
+    "slug": "8udget",
+    "name": "8udget",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free $0 (up to 100 transactions, without synchronization and AI); subscription $5.99/month or $59.99/year (unlimited, AI features, cloud synchronization, 50 AI requests/month)",
+    "platforms": [
+     "ios",
+     "android",
+     "macos",
+     "web"
+    ],
+    "features": [
+     "expenseTracking",
+     "budgeting",
+     "manualTransactions",
+     "receiptScanning",
+     "autoCategorization",
+     "billReminders",
+     "goals",
+     "netWorth",
+     "investmentTracking",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "An offline-first budget and expense tracker with no bank sign-in and no required account: iOS, Android, macOS and web. Free for up to 100 transactions; a subscription unlocks AI receipt scanning, bank statement imports and cloud sync. Includes investment tracking via Yahoo Finance and net worth."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "bluecoins",
+    "b": "cashew"
+   },
+   {
+    "a": "cashew",
+    "b": "outlayr"
+   },
+   {
+    "a": "8udget",
+    "b": "cashew"
+   },
+   {
+    "a": "bluecoins",
+    "b": "vento"
+   },
+   {
+    "a": "outlayr",
+    "b": "vento"
+   },
+   {
+    "a": "8udget",
+    "b": "vento"
+   },
+   {
+    "a": "bluecoins",
+    "b": "outlayr"
+   },
+   {
+    "a": "8udget",
+    "b": "bluecoins"
+   },
+   {
+    "a": "8udget",
+    "b": "outlayr"
+   }
+  ]
+ },
+ {
+  "top": "top-net-worth-investment-trackers",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "kubera",
+    "name": "Kubera",
+    "category": "personal-finance",
+    "pricingModel": "subscription",
+    "priceDetails": "Kubera Essentials $250/year (household); Kubera Black $2,500/year (family structures: multiple persons, trusts, entities); no commission on assets; 14-day trial period",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "netWorth",
+     "investmentTracking",
+     "cryptoSupport",
+     "multiCurrency",
+     "manualTransactions"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "A paid web net worth dashboard: it gathers bank and brokerage accounts, crypto, real estate, cars, company stakes and debts into one personal balance sheet. It supports international accounts and any currencies, with fiat and crypto side by side. Positioned as a private, ad-free alternative to Mint."
+   },
+   {
+    "slug": "monarch-money",
+    "name": "Monarch Money",
+    "category": "budgeting",
+    "pricingModel": "subscription",
+    "priceDetails": "No free plan; Core $14.99/month or $99.99/year; Plus $199.99/year (annual only); 7-day trial period",
+    "platforms": [
+     "web",
+     "ios",
+     "android",
+     "ipados"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "netWorth",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "cashflowProjection",
+     "sharedAccess",
+     "autoCategorization"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.89,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Monarch Money is a subscription-based personal finance service that automatically pulls in accounts from banks, cards, and investment platforms, and handles budgeting, goals, and a net worth timeline. It is positioned as the go-to replacement for the discontinued Mint. It runs on the web and on mobile devices, syncing data through your account."
+   },
+   {
+    "slug": "empower-personal-dashboard",
+    "name": "Empower Personal Dashboard",
+    "category": "personal-finance",
+    "pricingModel": "free",
+    "priceDetails": "For free; monetization through paid consulting services wealth management (commission depends on the portfolio)",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "netWorth",
+     "budgeting",
+     "expenseTracking",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "retirementPlanning",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A free personal finance web dashboard from Empower (formerly Personal Capital): net worth, budgets, cash flow and investment analytics across linked accounts. Its standout strength is investment analytics and retirement planning. Built entirely on connecting US banks and brokers."
+   },
+   {
+    "slug": "onbalance",
+    "name": "onbalance",
+    "category": "business-accounting",
+    "pricingModel": "free",
+    "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+    "platforms": [
+     "ios",
+     "ipados",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "cryptoSupport",
+     "multiCurrency",
+     "cashflowProjection",
+     "offlineMode",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android."
+   },
+   {
+    "slug": "copilot-money",
+    "name": "Copilot Money",
+    "category": "personal-finance",
+    "pricingModel": "subscription",
+    "priceDetails": "Single subscription: $9/month or $109/year instead of $119 (copilot.money/pricing, limited offer); the App Store card shows subscription products of $18/month and $109/year; trial period 1 month (according to the App Store)",
+    "platforms": [
+     "ios",
+     "ipados",
+     "macos",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "manualTransactions",
+     "subscriptionTracking",
+     "netWorth",
+     "investmentTracking",
+     "autoCategorization",
+     "reportsAndCharts",
+     "aiAssistant",
+     "cashflowProjection"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.8,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A personal finance assistant for Apple platforms and the web: budgets, transactions, investments and net worth with automatic syncing from more than 16,000 banks and financial institutions. It stands out for its built-in AI assistant that cleans up transactions, watches trends and suggests budget changes, but only acts with the user's approval. Sold as a single subscription with no plan tiers."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "kubera",
+    "b": "monarch-money"
+   },
+   {
+    "a": "empower-personal-dashboard",
+    "b": "kubera"
+   },
+   {
+    "a": "kubera",
+    "b": "onbalance"
+   },
+   {
+    "a": "copilot-money",
+    "b": "kubera"
+   },
+   {
+    "a": "empower-personal-dashboard",
+    "b": "monarch-money"
+   },
+   {
+    "a": "monarch-money",
+    "b": "onbalance"
+   },
+   {
+    "a": "copilot-money",
+    "b": "monarch-money"
+   },
+   {
+    "a": "empower-personal-dashboard",
+    "b": "onbalance"
+   },
+   {
+    "a": "copilot-money",
+    "b": "empower-personal-dashboard"
+   },
+   {
+    "a": "copilot-money",
+    "b": "onbalance"
+   }
+  ]
+ },
+ {
+  "top": "top-crypto-tax-services",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "koinly",
+    "name": "Koinly",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free — indefinitely ($0, up to 10,000 transactions; no report downloads); paid plans are per tax year: Newbie $49 (100 transactions), Hodler $99 (1,000), Trader from $199 (3,000+); above Trader — Pro plan with additional transactions purchased in-app (up to 100,000 on regular accounts)",
+    "platforms": [
+     "web",
+     "android"
+    ],
+    "features": [
+     "taxEstimates",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "cryptoSupport",
+     "incomeTracking",
+     "multiCurrency",
+     "reportsAndCharts",
+     "autoCategorization",
+     "stakingDeFi"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Koinly is a crypto tax calculation and portfolio tracking service: it automatically imports transactions from 800+ exchanges and wallets, computes cost basis and gains/losses, and produces tax reports for 100+ countries. A permanent free tier covers importing and tax previews; paid plans are needed to download reports."
+   },
+   {
+    "slug": "cointracker",
+    "name": "CoinTracker",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free - portfolio tracking and tax preview; paid plans for downloading tax forms (exact prices - on the pricing page of the site)",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "taxEstimates",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "stakingDeFi"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "CoinTracker is a crypto tax and portfolio tracking service: it syncs exchanges and wallets, matches transfers, computes cost basis and tax liability, and prepares filing-ready forms (Form 8949, 1099-DA). An official Coinbase partner; it imports into TurboTax and H&R Block. More than 3 million users."
+   },
+   {
+    "slug": "coinledger",
+    "name": "CoinLedger",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free - import, tracking and preview of reports; DIY plans - from $49 for downloading a report for the tax year; Done For You – from $3,500",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "taxEstimates",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "multiCurrency",
+     "stakingDeFi"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "CoinLedger (formerly CryptoTrader.Tax) is a crypto tax platform: it imports transactions from 1000+ exchanges, wallets, and blockchains, computes gains/losses and income, and produces filing-ready tax reports. Portfolio tracking, importing, and report previews are free; there is also a \"Done For You\" tier handled by specialists."
+   },
+   {
+    "slug": "tokentax",
+    "name": "TokenTax",
+    "category": "taxes",
+    "pricingModel": "subscription",
+    "priceDetails": "Basic $49/year; Premium $199/year; Pro $1,999/year; VIP ~$3,499/year (full support with a tax specialist); prices for the tax year",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "taxEstimates",
+     "taxFiling",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "stakingDeFi"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "TokenTax is a crypto tax service that imports data from 100+ exchanges, wallets, and blockchains, calculates tax liability, and prepares CPA-ready reports (Form 8949, Schedule D). It stands out for full end-to-end service: the top tiers include return preparation and filing by professional accountants. DeFi transactions are supported."
+   },
+   {
+    "slug": "zenledger",
+    "name": "ZenLedger",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free plan; DIY plans for the tax year - according to third-party reviews from ~$49–69 to ~$399 (exact current prices are not explicitly published on the site); plans with preparation by a specialist - on request",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "taxEstimates",
+     "taxFiling",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "stakingDeFi",
+     "investmentTracking"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "ZenLedger is a crypto tax service for investors and accountants: it aggregates data from 400+ exchanges, thousands of tokens, and DeFi protocols, computes cost basis, and prepares tax reports. It supports DeFi and NFT accounting, tax-loss harvesting, and return filing through the partner platform april. Accountants get a separate Tax Pro Suite."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "cointracker",
+    "b": "koinly"
+   },
+   {
+    "a": "coinledger",
+    "b": "koinly"
+   },
+   {
+    "a": "koinly",
+    "b": "tokentax"
+   },
+   {
+    "a": "koinly",
+    "b": "zenledger"
+   },
+   {
+    "a": "coinledger",
+    "b": "cointracker"
+   },
+   {
+    "a": "cointracker",
+    "b": "tokentax"
+   },
+   {
+    "a": "cointracker",
+    "b": "zenledger"
+   },
+   {
+    "a": "coinledger",
+    "b": "tokentax"
+   },
+   {
+    "a": "coinledger",
+    "b": "zenledger"
+   },
+   {
+    "a": "tokentax",
+    "b": "zenledger"
+   }
+  ]
+ },
+ {
+  "top": "top-gamified-finance-apps",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "fortune-city",
+    "name": "Fortune City",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "For free; SPARKFUL subscription unlocks full functionality — App Store in-app purchases: SPARKFUL / CFO Annual Plan $69.99 per year, Monthly Plan $7.99 per month",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "budgeting",
+     "manualTransactions",
+     "reportsAndCharts",
+     "gamification"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Fortune City is a gamified expense tracker from Taiwanese studio Fourdesire (the SPARKFUL brand): every logged expense \"builds\" a virtual metropolis. Budgeting, charts, recurring expenses, and friend leaderboards are combined with a city-building sim. Free, with a SPARKFUL subscription for full functionality."
+   },
+   {
+    "slug": "hunter-vault",
+    "name": "Hunter Vault: Gamified Budget",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Awakened Hunter (Premium) - One-time purchase $15.99 (no subscription)",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "gamification",
+     "expenseTracking",
+     "incomeTracking",
+     "budgeting",
+     "manualTransactions",
+     "billReminders",
+     "debtPayoffPlan",
+     "goals",
+     "reportsAndCharts",
+     "offlineMode",
+     "aiAssistant"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Hunter Vault is a gamified expense and budget tracker styled after RPGs and anime like Solo Leveling: spending becomes quests, XP and ranks from E up to S-Rank Sovereign. The core budgeting works offline with no account and no bank connections, and data stays on the device by default. Available on Android and iOS."
+   },
+   {
+    "slug": "roostermoney",
+    "name": "NatWest Rooster Money",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "The basic application is free; Rooster Card and real money features - £1.99/month or £19.99/year (free for NatWest current account customers).",
+    "platforms": [
+     "ios",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "goals",
+     "manualTransactions",
+     "gamification",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "A British allowance app for children from age 3: a virtual piggy bank, a star chart for chores, savings goals, and spending tracking, and with a Rooster Card attached — real prepaid spending under parental control. Owned by NatWest. Core features are free; the card is subscription-based."
+   },
+   {
+    "slug": "gimi",
+    "name": "Gimi",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Basic functions are free; Gimi Pro ~€2.99/month or ~€28.99/year (free with some partner banks).",
+    "platforms": [
+     "ios",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "goals",
+     "manualTransactions",
+     "gamification"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A Swedish educational pocket money app (formerly Veckopengen): automatic allowance, chores for rewards, savings goals and a child's first money lessons. Core features are free; Gimi Pro is a paid subscription. Popular in Sweden and Northern Europe."
+   },
+   {
+    "slug": "modak",
+    "name": "Modak",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "MoBasic is free; MoSilver $2.99/month ($29.99/year); MoGold $5.99/month (≈$4.99/month if billed annually)",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "goals",
+     "sharedAccess",
+     "gamification",
+     "p2pTransfers"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Modak is a neobank for kids and teens with a free base tier: a Visa debit card, chores, allowances, and gamified Modak Bucks (MBX) rewards for activity. Transfers between Modak users are free. Paid MoSilver and MoGold tiers add cash back, child location sharing, and other perks."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "fortune-city",
+    "b": "hunter-vault"
+   },
+   {
+    "a": "fortune-city",
+    "b": "roostermoney"
+   },
+   {
+    "a": "fortune-city",
+    "b": "gimi"
+   },
+   {
+    "a": "fortune-city",
+    "b": "modak"
+   },
+   {
+    "a": "hunter-vault",
+    "b": "roostermoney"
+   },
+   {
+    "a": "gimi",
+    "b": "hunter-vault"
+   },
+   {
+    "a": "hunter-vault",
+    "b": "modak"
+   },
+   {
+    "a": "gimi",
+    "b": "roostermoney"
+   },
+   {
+    "a": "modak",
+    "b": "roostermoney"
+   },
+   {
+    "a": "gimi",
+    "b": "modak"
+   }
+  ]
+ },
+ {
+  "top": "top-debt-payoff-apps-freemium",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "pocketguard",
+    "name": "PocketGuard",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (limit 2 accounts); PocketGuard Plus $12.99/month or $74.99/year",
+    "platforms": [
+     "ios",
+     "android",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "netWorth",
+     "debtPayoffPlan",
+     "autoCategorization",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.6,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "PocketGuard is a budgeting app built around the \"In Your Pocket\" figure: how much is left for everyday spending after bills, goals and committed expenses. It connects bank accounts for automatic transaction downloads and helps you find subscriptions and cut bills. It is free to use, with advanced features behind the Plus subscription."
+   },
+   {
+    "slug": "cashew",
+    "name": "Cashew",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "For free; Cashew Pro: $1.49/month, $11.99/year, $19.99 one-time (lifetime)",
+    "platforms": [
+     "android",
+     "ios",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "goals",
+     "subscriptionTracking",
+     "debtPayoffPlan",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": 4.9,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Cashew is an open-source expense and budget tracker built with Flutter. It lets you set budget cycles to match your cash flow and manage categories, savings goals, subscriptions, debts, and loans. Data is stored locally, with optional cloud sync."
+   },
+   {
+    "slug": "everydollar",
+    "name": "EveryDollar",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (manual input); Premium $17.99/month or $79.99/year; 14-day free trial",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "goals",
+     "debtPayoffPlan"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.7,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "EveryDollar is a zero-based budgeting app from Ramsey Solutions, Dave Ramsey's company. Every dollar of income is assigned to a category in advance, and the methodology is built around Ramsey's \"Baby Steps.\" The free tier relies on manual entry, while the paid Premium tier adds bank linking and automatic transaction imports."
+   },
+   {
+    "slug": "hunter-vault",
+    "name": "Hunter Vault: Gamified Budget",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Awakened Hunter (Premium) - One-time purchase $15.99 (no subscription)",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "gamification",
+     "expenseTracking",
+     "incomeTracking",
+     "budgeting",
+     "manualTransactions",
+     "billReminders",
+     "debtPayoffPlan",
+     "goals",
+     "reportsAndCharts",
+     "offlineMode",
+     "aiAssistant"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Hunter Vault is a gamified expense and budget tracker styled after RPGs and anime like Solo Leveling: spending becomes quests, XP and ranks from E up to S-Rank Sovereign. The core budgeting works offline with no account and no bank connections, and data stays on the device by default. Available on Android and iOS."
+   },
+   {
+    "slug": "whizbudget",
+    "name": "WhizBudget",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free €0 (up to 2 accounts, 8 categories, 6 months history); Lifetime upgrade €19.99 one-time (after launch €39.99) - unlimited, debts/accumulations, export",
+    "platforms": [
+     "web",
+     "android",
+     "windows"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "manualTransactions",
+     "multiCurrency",
+     "goals",
+     "debtPayoffPlan",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "WhizBudget is a free expense tracking and budgeting app with a no-subscription model: instead of a monthly fee, there is a one-time lifetime upgrade (€19.99) that removes all limits. It is available on Android, Windows, and as a web app."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "cashew",
+    "b": "pocketguard"
+   },
+   {
+    "a": "everydollar",
+    "b": "pocketguard"
+   },
+   {
+    "a": "hunter-vault",
+    "b": "pocketguard"
+   },
+   {
+    "a": "pocketguard",
+    "b": "whizbudget"
+   },
+   {
+    "a": "cashew",
+    "b": "everydollar"
+   },
+   {
+    "a": "cashew",
+    "b": "hunter-vault"
+   },
+   {
+    "a": "cashew",
+    "b": "whizbudget"
+   },
+   {
+    "a": "everydollar",
+    "b": "hunter-vault"
+   },
+   {
+    "a": "everydollar",
+    "b": "whizbudget"
+   },
+   {
+    "a": "hunter-vault",
+    "b": "whizbudget"
+   }
+  ]
+ },
+ {
+  "top": "top-free-budgeting-with-goals",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "everydollar",
+    "name": "EveryDollar",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (manual input); Premium $17.99/month or $79.99/year; 14-day free trial",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "goals",
+     "debtPayoffPlan"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.7,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "EveryDollar is a zero-based budgeting app from Ramsey Solutions, Dave Ramsey's company. Every dollar of income is assigned to a category in advance, and the methodology is built around Ramsey's \"Baby Steps.\" The free tier relies on manual entry, while the paid Premium tier adds bank linking and automatic transaction imports."
+   },
+   {
+    "slug": "pocketguard",
+    "name": "PocketGuard",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (limit 2 accounts); PocketGuard Plus $12.99/month or $74.99/year",
+    "platforms": [
+     "ios",
+     "android",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "netWorth",
+     "debtPayoffPlan",
+     "autoCategorization",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.6,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "PocketGuard is a budgeting app built around the \"In Your Pocket\" figure: how much is left for everyday spending after bills, goals and committed expenses. It connects bank accounts for automatic transaction downloads and helps you find subscriptions and cut bills. It is free to use, with advanced features behind the Plus subscription."
+   },
+   {
+    "slug": "goodbudget",
+    "name": "Goodbudget",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "Free - 10 regular + 10 annual envelopes, 1 account, 2 devices, 1 year of history; Premium $10/month or $80/year (auto-sync of US banks, unlimited envelopes and accounts, 5 devices, 7 years of history); the old Plus is saved for old subscribers",
+    "platforms": [
+     "android",
+     "ios",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.7,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "An envelope budgeting app for web, Android and iOS: income is allocated into category \"envelopes,\" and spending is deducted from them. Data syncs between devices via an account, and shared budgeting is designed for couples and families. It was historically built around manual entry; automatic bank syncing arrived later and is part of the paid plan."
+   },
+   {
+    "slug": "banzai",
+    "name": "Banzai",
+    "category": "personal-finance",
+    "pricingModel": "free",
+    "priceDetails": "Free for teachers and students; costs are covered by sponsoring local banks and credit unions",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "goals",
+     "gamification"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Banzai is a free financial literacy game platform for grades 3–12: students work through real-life scenarios — budgeting, saving, debt, credit — in interactive games. Teachers get auto-grading, printable workbooks, and state-standards-aligned materials. It is funded by sponsors — banks and credit unions."
+   },
+   {
+    "slug": "futuresmart",
+    "name": "FutureSmart",
+    "category": "personal-finance",
+    "pricingModel": "free",
+    "priceDetails": "Completely free for schools and students (sponsored by MassMutual Foundation)",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "goals",
+     "gamification"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2025,
+    "descriptionShort": "A free financial education program for middle and high school students from the MassMutual Foundation in partnership with EVERFI. It is built around an interactive game simulating real-life financial decisions. Since 2015 it has reached more than 6 million students across all 50 US states and Puerto Rico."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "everydollar",
+    "b": "pocketguard"
+   },
+   {
+    "a": "everydollar",
+    "b": "goodbudget"
+   },
+   {
+    "a": "banzai",
+    "b": "everydollar"
+   },
+   {
+    "a": "everydollar",
+    "b": "futuresmart"
+   },
+   {
+    "a": "banzai",
+    "b": "pocketguard"
+   },
+   {
+    "a": "futuresmart",
+    "b": "pocketguard"
+   },
+   {
+    "a": "banzai",
+    "b": "goodbudget"
+   },
+   {
+    "a": "futuresmart",
+    "b": "goodbudget"
+   },
+   {
+    "a": "banzai",
+    "b": "futuresmart"
+   }
+  ]
+ },
+ {
+  "top": "top-expense-report-scanners",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "expensify",
+    "name": "Expensify",
+    "category": "expense-management",
+    "pricingModel": "freemium",
+    "priceDetails": "Submit - free plan for individuals (including unlimited SmartScan); Collect $5/member/month; Control — published pricing: $18/member/month on annual subscription ($36 pay-per-use), as low as $9/member/month with annual subscription + Expensify Card usage (up to 50% discount)",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "receiptScanning",
+     "invoicing",
+     "spendManagement",
+     "expenseReports"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "An expense automation platform: receipt scanning (SmartScan), report approval, ACH reimbursements, the corporate Expensify Card, invoicing, and bill pay. It serves everyone from freelancers to large companies in 200+ countries. As of 2025 the plans were simplified into flat-rate Collect and the more advanced Control."
+   },
+   {
+    "slug": "ramp",
+    "name": "Ramp",
+    "category": "expense-management",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (cards and platform without subscription); Ramp Plus $15/user/month + platform fee",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "spendManagement",
+     "expenseTracking",
+     "receiptScanning",
+     "aiAssistant",
+     "expenseReports"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "A corporate spend management platform: unlimited virtual and physical cards, travel, expense tracking, and bill pay with AI-driven savings detection (an average saving of 5% is claimed). The base package is free — the company earns on card interchange fees. For US businesses and teams in Canada, the UK and the EEA (cards issued in all four regions; Enterprise supports local currency in 30+ countries)."
+   },
+   {
+    "slug": "sap-concur",
+    "name": "SAP Concur",
+    "category": "expense-management",
+    "pricingModel": "subscription",
+    "priceDetails": "Base ~$7 per expense report; Plus ~$11 per expense report; Premium - custom pricing (contact sales); prices depend on configuration and integrations",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "spendManagement",
+     "expenseTracking",
+     "receiptScanning",
+     "expenseReports",
+     "invoicing",
+     "aiAssistant"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "The classic enterprise system for travel expense, request, and invoice management: receipt capture, report approval, corporate travel, and invoice processing. It integrates deeply with SAP ERP/S/4HANA and other financial systems. The largest player in the T&E segment since SAP's 2014 acquisition of it for $8.3 billion."
+   },
+   {
+    "slug": "dext",
+    "name": "Dext",
+    "category": "expense-management",
+    "pricingModel": "subscription",
+    "priceDetails": "Business plans from ~$31.50/month (5 users, 250 documents/month); plans for accounting practices ~$17.70–$25.64 per client/month (minimum 10 clients); If you pay annually, get a discount of up to 20%.",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "receiptScanning",
+     "expenseTracking",
+     "expenseReports",
+     "autoCategorization",
+     "multiCurrency"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Dext (formerly Receipt Bank) is a receipt and invoice capture and digitization service: documents are photographed or emailed in, the data is extracted, and it flows automatically into accounting systems. Its main users are accounting and bookkeeping firms and their small business clients."
+   },
+   {
+    "slug": "shoeboxed",
+    "name": "Shoeboxed",
+    "category": "expense-management",
+    "pricingModel": "subscription",
+    "priceDetails": "Starter $9/month ($97/year); Pro $29/month ($297/year); Plus $79/month ($797/year); Paper Plus $179/month ($1997/year)",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "receiptScanning",
+     "expenseTracking",
+     "expenseReports",
+     "autoCategorization",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Shoeboxed is a receipt-digitization and expense-tracking service for freelancers and small businesses: paper receipts can go out in the company's prepaid Magic Envelope, where humans scan and categorize them, or you can scan them yourself with the app. The result is IRS-ready reports."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "dext",
+    "b": "expensify"
+   },
+   {
+    "a": "expensify",
+    "b": "shoeboxed"
+   },
+   {
+    "a": "ramp",
+    "b": "sap-concur"
+   },
+   {
+    "a": "dext",
+    "b": "ramp"
+   },
+   {
+    "a": "ramp",
+    "b": "shoeboxed"
+   },
+   {
+    "a": "dext",
+    "b": "sap-concur"
+   },
+   {
+    "a": "sap-concur",
+    "b": "shoeboxed"
+   },
+   {
+    "a": "dext",
+    "b": "shoeboxed"
+   }
+  ]
+ },
+ {
+  "top": "top-corporate-spend-management",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "ramp",
+    "name": "Ramp",
+    "category": "expense-management",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (cards and platform without subscription); Ramp Plus $15/user/month + platform fee",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "spendManagement",
+     "expenseTracking",
+     "receiptScanning",
+     "aiAssistant",
+     "expenseReports"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "A corporate spend management platform: unlimited virtual and physical cards, travel, expense tracking, and bill pay with AI-driven savings detection (an average saving of 5% is claimed). The base package is free — the company earns on card interchange fees. For US businesses and teams in Canada, the UK and the EEA (cards issued in all four regions; Enterprise supports local currency in 30+ countries)."
+   },
+   {
+    "slug": "brex",
+    "name": "Brex",
+    "category": "expense-management",
+    "pricingModel": "freemium",
+    "priceDetails": "Essentials - free; Premium $12/user/month (according to reviews - with a minimum balance of ~$50,000); Enterprise - upon request (contact sales)",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "spendManagement",
+     "expenseTracking"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Corporate cards with higher limits and no personal guarantee, business banking, and expense automation (cards, budgets, procurement, bill pay) in one platform for startups and growing companies. Spending policies are enforced in real time. Plans start from the free Essentials tier."
+   },
+   {
+    "slug": "sap-concur",
+    "name": "SAP Concur",
+    "category": "expense-management",
+    "pricingModel": "subscription",
+    "priceDetails": "Base ~$7 per expense report; Plus ~$11 per expense report; Premium - custom pricing (contact sales); prices depend on configuration and integrations",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "spendManagement",
+     "expenseTracking",
+     "receiptScanning",
+     "expenseReports",
+     "invoicing",
+     "aiAssistant"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "The classic enterprise system for travel expense, request, and invoice management: receipt capture, report approval, corporate travel, and invoice processing. It integrates deeply with SAP ERP/S/4HANA and other financial systems. The largest player in the T&E segment since SAP's 2014 acquisition of it for $8.3 billion."
+   },
+   {
+    "slug": "bakuraku",
+    "name": "Bakuraku",
+    "category": "expense-management",
+    "pricingModel": "subscription",
+    "priceDetails": "Subscription upon request (assessment after consultation); basic plan 請求書受取 - up to 100 accounts/month, without user restrictions; Some functions are charged according to the number of documents",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "receiptScanning",
+     "expenseReports",
+     "spendManagement",
+     "invoicing",
+     "timeTracking",
+     "autoCategorization",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.3,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Bakuraku is a Japanese corporate expense management platform from LayerX: invoice intake with AI-OCR, employee expense reimbursements, approvals, corporate cards and invoice issuance. According to the company, more than 20,000 organizations use the service."
+   },
+   {
+    "slug": "onbalance",
+    "name": "onbalance",
+    "category": "business-accounting",
+    "pricingModel": "free",
+    "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+    "platforms": [
+     "ios",
+     "ipados",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "cryptoSupport",
+     "multiCurrency",
+     "cashflowProjection",
+     "offlineMode",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "ramp",
+    "b": "sap-concur"
+   },
+   {
+    "a": "bakuraku",
+    "b": "ramp"
+   },
+   {
+    "a": "onbalance",
+    "b": "ramp"
+   },
+   {
+    "a": "brex",
+    "b": "sap-concur"
+   },
+   {
+    "a": "bakuraku",
+    "b": "brex"
+   },
+   {
+    "a": "brex",
+    "b": "onbalance"
+   },
+   {
+    "a": "bakuraku",
+    "b": "sap-concur"
+   },
+   {
+    "a": "onbalance",
+    "b": "sap-concur"
+   },
+   {
+    "a": "bakuraku",
+    "b": "onbalance"
+   }
+  ]
+ },
+ {
+  "top": "top-hardware-wallets-staking",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "ledger-live-2",
+    "name": "Ledger Wallet",
+    "category": "crypto",
+    "pricingModel": "free",
+    "priceDetails": "The application is free; commissions of third-party providers when buying/exchanging/staking",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "cryptoSupport",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "multiCurrency",
+     "stakingDeFi",
+     "offlineMode",
+     "reportsAndCharts"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Ledger Wallet (formerly Ledger Live) is the official companion app for Ledger hardware wallets for managing crypto assets: portfolio, sending and receiving, buying, swapping, and staking through integrated providers. The source code is open (MIT). By November 2025 the app had been rebranded from Ledger Live to Ledger Wallet; Wallet 4.0 shipped in March 2026."
+   },
+   {
+    "slug": "tangem-wallet",
+    "name": "Tangem Wallet",
+    "category": "crypto",
+    "pricingModel": "onetime",
+    "priceDetails": "Set of 2 cards - $54.90; 3 cards - $69.90; Family Pack - $144.80 (two sets of cold wallets); Tangem Ring (ring + 2 cards) – $160; Tangem Pro Kit - $180; the application is free",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "cryptoSupport",
+     "stakingDeFi",
+     "multiCurrency",
+     "offlineMode",
+     "portfolioAnalytics"
+    ],
+    "openSource": true,
+    "appStoreRating": 4.89,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A hardware wallet in the form of a set of NFC cards (2–3 cards or a ring) from Switzerland's Tangem AG, with a mobile app for Android and iOS. The private key is generated and stored inside a certified Samsung chip and never leaves the card. It stands out for a seedless approach with multi-card backup and setup in minutes."
+   },
+   {
+    "slug": "coolwallet",
+    "name": "CoolWallet",
+    "category": "crypto",
+    "pricingModel": "onetime",
+    "priceDetails": "CoolWallet Go - $69 (2 cards); CoolWallet Pro - $149; Pro + Go set - $199; the application is free",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "cryptoSupport",
+     "stakingDeFi",
+     "multiCurrency",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Credit-card-sized Bluetooth wallets from Taiwan's CoolBitX: CoolWallet Pro (the flagship), CoolWallet S, and the battery-free NFC option CoolWallet Go. Management happens through the CoolWallet App on Android and iOS. It stands out for its slim form factor and Bluetooth data transfer with claimed end-to-end encryption."
+   },
+   {
+    "slug": "onekey",
+    "name": "OneKey",
+    "category": "crypto",
+    "pricingModel": "onetime",
+    "priceDetails": "Classic 1S - approx. $59–79; Classic 1S Pure - approx. $79; Pro - ok. €279; Pro 2 - price in the official store; apps are free",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "android",
+     "ios",
+     "web"
+    ],
+    "features": [
+     "cryptoSupport",
+     "stakingDeFi",
+     "multiCurrency",
+     "portfolioAnalytics",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Open-source hardware wallets OneKey (Pro 2, Pro, Classic 1S, Classic 1S Pure) with a multi-chain app, browser extension, and web version. It supports thousands of cryptocurrencies across Bitcoin, Ethereum, Solana, and other networks. It stands out for fully open-source code, ISO/IEC 27001 certification, and backing from major funds (YZi Labs, Coinbase Ventures)."
+   },
+   {
+    "slug": "d-cent-wallet",
+    "name": "DCENT Wallet",
+    "category": "crypto",
+    "pricingModel": "onetime",
+    "priceDetails": "DCENT X - $230; Biometric Wallet - $109 (regular price $159); DCENT S - $29; the application is free",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "cryptoSupport",
+     "stakingDeFi",
+     "multiCurrency",
+     "offlineMode",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A family of non-custodial wallets from Korea's IoTrust: hardware devices with a fingerprint sensor (Biometric Wallet), the card-style DCENT S, the flagship DCENT X, and a mobile software wallet. It supports more than 100 blockchain networks and over 10,000 tokens. It stands out for biometric transaction approval and deep integration with the XRP ecosystem."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "ledger-live-2",
+    "b": "tangem-wallet"
+   },
+   {
+    "a": "coolwallet",
+    "b": "ledger-live-2"
+   },
+   {
+    "a": "ledger-live-2",
+    "b": "onekey"
+   },
+   {
+    "a": "d-cent-wallet",
+    "b": "ledger-live-2"
+   },
+   {
+    "a": "coolwallet",
+    "b": "tangem-wallet"
+   },
+   {
+    "a": "onekey",
+    "b": "tangem-wallet"
+   },
+   {
+    "a": "d-cent-wallet",
+    "b": "tangem-wallet"
+   },
+   {
+    "a": "coolwallet",
+    "b": "onekey"
+   },
+   {
+    "a": "coolwallet",
+    "b": "d-cent-wallet"
+   },
+   {
+    "a": "d-cent-wallet",
+    "b": "onekey"
+   }
+  ]
+ },
+ {
+  "top": "top-free-trading-portfolio-analytics",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "webull",
+    "name": "Webull",
+    "category": "trading",
+    "pricingModel": "free",
+    "priceDetails": "$0 commissions on stocks and ETFs; options - no commission for the transaction (fees of exchanges/regulators separately); the application is free",
+    "platforms": [
+     "android",
+     "ios",
+     "web",
+     "windows",
+     "macos"
+    ],
+    "features": [
+     "investmentTracking",
+     "portfolioAnalytics",
+     "reportsAndCharts",
+     "cryptoSupport"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.7,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Webull is a broker for active traders with advanced charting, paper trading, and commission-free trading. The app is available on mobile, desktop, and the web, and supports stocks, ETFs, options, and crypto. The claimed user base is more than 10 million."
+   },
+   {
+    "slug": "metatrader-5",
+    "name": "MetaTrader 5",
+    "category": "trading",
+    "pricingModel": "free",
+    "priceDetails": "Free for traders (including MetaQuotes-Demo demo account); monetization - licenses for brokers, MetaTrader Market, subscriptions to signals",
+    "platforms": [
+     "windows",
+     "macos",
+     "linux",
+     "android",
+     "ios",
+     "web"
+    ],
+    "features": [
+     "investmentTracking",
+     "portfolioAnalytics",
+     "reportsAndCharts",
+     "multiCurrency",
+     "cryptoSupport",
+     "aiAssistant"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "MetaTrader 5 is a multi-asset trading platform from MetaQuotes for forex, exchange markets, and futures, released in 2010. It is free for traders and distributed through hundreds of brokers worldwide (over 10 million installs on Android). It includes charts, MQL5 algorithmic trading, and trading signals."
+   },
+   {
+    "slug": "moomoo",
+    "name": "Moomoo",
+    "category": "trading",
+    "pricingModel": "free",
+    "priceDetails": "$0 commissions and $0 per contract on US stocks and options for US residents (stocks/promotions for other markets vary); the application is free",
+    "platforms": [
+     "android",
+     "ios",
+     "web",
+     "windows",
+     "macos"
+    ],
+    "features": [
+     "investmentTracking",
+     "portfolioAnalytics",
+     "reportsAndCharts",
+     "cryptoSupport",
+     "aiAssistant",
+     "multiCurrency"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Moomoo is a brokerage platform from Hong Kong-based Futu with a social component, deep analytics, and AI tools. It provides access to US, Hong Kong, Singapore, Japan, and other markets with $0 commissions for US residents. The company claims more than 29 million users worldwide."
+   },
+   {
+    "slug": "saxo",
+    "name": "Saxo",
+    "category": "trading",
+    "pricingModel": "free",
+    "priceDetails": "The apps are free; Classic - no minimum replenishment; Platinum from 200,000 EUR/USD; VIP from ~1,000,000 EUR/USD; storage fee 0.15%/0.12%/0.09% per year; commissions depend on the tariff",
+    "platforms": [
+     "web",
+     "android",
+     "ios",
+     "windows",
+     "macos"
+    ],
+    "features": [
+     "multiCurrency",
+     "reportsAndCharts",
+     "portfolioAnalytics",
+     "investmentTracking"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.47,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "The trading app of Danish investment bank Saxo Bank (founded 1992 in Copenhagen) — SaxoTrader — with access to more than 70,000 instruments. It stands out for professional-grade analytics and a premium positioning. Aimed at affluent and active investors and traders."
+   },
+   {
+    "slug": "tradestation",
+    "name": "TradeStation",
+    "category": "trading",
+    "pricingModel": "free",
+    "priceDetails": "$0 base commissions on stocks, ETFs and options; options from $0.50 per contract; futures $1.50 per contract (per side); micro futures $0.50; $0.01/share (min. $1); the application is free",
+    "platforms": [
+     "android",
+     "ios",
+     "web",
+     "windows",
+     "macos"
+    ],
+    "features": [
+     "investmentTracking",
+     "portfolioAnalytics",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "TradeStation is a broker for active traders with a high-grade platform and the built-in EasyLanguage strategy automation language. The mobile app \"TradeStation: Trade & Invest\" combines stocks, ETFs, options, and futures. The company traces its history to 1982."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "moomoo",
+    "b": "webull"
+   },
+   {
+    "a": "saxo",
+    "b": "webull"
+   },
+   {
+    "a": "tradestation",
+    "b": "webull"
+   },
+   {
+    "a": "metatrader-5",
+    "b": "moomoo"
+   },
+   {
+    "a": "metatrader-5",
+    "b": "saxo"
+   },
+   {
+    "a": "metatrader-5",
+    "b": "tradestation"
+   },
+   {
+    "a": "moomoo",
+    "b": "saxo"
+   },
+   {
+    "a": "moomoo",
+    "b": "tradestation"
+   },
+   {
+    "a": "saxo",
+    "b": "tradestation"
+   }
+  ]
+ },
+ {
+  "top": "top-open-core-business-accounting",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "erpnext",
+    "name": "ERPNext",
+    "category": "business-accounting",
+    "pricingModel": "open-core",
+    "priceDetails": "Software free (GPL-3.0); Frappe Cloud hosting - by compute resources, explicitly NOT per user (\"pay only for what you use, and not per user\"): shared site plans from $5/month, server plans from $20/month (November 2026); self-hosting costs depend on your own infrastructure",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "invoicing",
+     "payroll",
+     "multiCurrency",
+     "reportsAndCharts",
+     "financialStatements",
+     "bankReconciliation",
+     "expenseReports",
+     "timeTracking",
+     "clientPayments"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "ERPNext is a free and open-source ERP from Frappe Technologies: general ledger, invoicing, purchasing, inventory, manufacturing, HR and CRM built on the Frappe Framework. Its audience is small and mid-size businesses. It stands out for having no license fees (GPL-3.0) — you pay only for hosting."
+   },
+   {
+    "slug": "akaunting",
+    "name": "Akaunting",
+    "category": "business-accounting",
+    "pricingModel": "open-core",
+    "priceDetails": "Self-hosted (on-premise): Standard free, Premium $72/year, Elite $168/year, Ultimate $684/year, lifetime licenses $756 (Premium), $1,764 (Elite), $7,224 (Ultimate); cloud: Standard $12/mo ($8 if paid annually), Premium $36 ($24), Elite $84 ($56), Ultimate $218/mo (according to akaunting.com/plans and akaunting.com/plans-on-premise, November 2026); paid modules in the App Store",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "invoicing",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "budgeting",
+     "payroll",
+     "reportsAndCharts"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Akaunting is free online accounting for small businesses and freelancers, available self-hosted or as a cloud service: invoices, expenses, budgets, banking, and clients. Source code under a Business Source License, with more than 10k stars on GitHub."
+   },
+   {
+    "slug": "bigcapital",
+    "name": "Bigcapital",
+    "category": "business-accounting",
+    "pricingModel": "open-core",
+    "priceDetails": "Self-hosted free (AGPL-3.0); Bigcapital Cloud is 'coming soon' per the official site (November 2026): no live cloud service and no published prices (the /pricing page returns 404); the Early Adopter Plan ($29 one-time for a year) is discontinued per the official blog; no free trial is mentioned in any official source",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "invoicing",
+     "financialStatements",
+     "reportsAndCharts"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Bigcapital is an open-source accounting and inventory system for small and medium businesses, positioned as an alternative to QuickBooks, Xero, and Wave. It handles double-entry bookkeeping, invoices, bills, payments, and expenses, and produces financial reports. Self-hosted installation via Docker is available; the managed Bigcapital Cloud is announced on the official site as 'coming soon' and is not yet offered (November 2026)."
+   },
+   {
+    "slug": "turbocash",
+    "name": "TurboCASH",
+    "category": "business-accounting",
+    "pricingModel": "open-core",
+    "priceDetails": "Free (GPL); supported/premium version ~$200/year",
+    "platforms": [
+     "windows"
+    ],
+    "features": [
+     "incomeTracking",
+     "expenseTracking",
+     "manualTransactions",
+     "invoicing",
+     "multiCurrency",
+     "reportsAndCharts",
+     "financialStatements"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "TurboCASH is a free desktop double-entry accounting package for small business, developed since the mid-1980s in South Africa. It includes a general ledger, cash book, inventory, debtors, creditors, and invoicing. It is distributed under the GNU GPL and the interface is translated into 17 languages."
+   },
+   {
+    "slug": "metasfresh",
+    "name": "metasfresh",
+    "category": "business-accounting",
+    "pricingModel": "open-core",
+    "priceDetails": "Community free (GPLv2); users from €79/month (annual payment) or from €99/month; cloud hosting from €249–299/month; implementation - on request",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "financialStatements",
+     "reportsAndCharts",
+     "manualTransactions",
+     "multiCurrency",
+     "invoicing",
+     "taxEstimates",
+     "bankReconciliation"
+    ],
+    "openSource": true,
+    "appStoreRating": null,
+    "yearLatestRelease": 2023,
+    "descriptionShort": "metasfresh is an open-source ERP from the German company metas GmbH, grown from ADempiere code in 2015. It specializes in food manufacturing, distribution and wholesale: batch tracking, FEFO, recipe management. The code is under GPLv2, with monetization through implementation, cloud hosting and support."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "akaunting",
+    "b": "erpnext"
+   },
+   {
+    "a": "bigcapital",
+    "b": "erpnext"
+   },
+   {
+    "a": "erpnext",
+    "b": "turbocash"
+   },
+   {
+    "a": "erpnext",
+    "b": "metasfresh"
+   },
+   {
+    "a": "akaunting",
+    "b": "bigcapital"
+   },
+   {
+    "a": "akaunting",
+    "b": "turbocash"
+   },
+   {
+    "a": "akaunting",
+    "b": "metasfresh"
+   },
+   {
+    "a": "bigcapital",
+    "b": "turbocash"
+   },
+   {
+    "a": "bigcapital",
+    "b": "metasfresh"
+   },
+   {
+    "a": "metasfresh",
+    "b": "turbocash"
+   }
+  ]
+ },
+ {
+  "top": "top-subscription-trackers-offline",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "bobby",
+    "name": "Bobby",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (limited number of subscriptions); Pro - one-time purchase (~$2.99–$7.99 depending on platform and region)",
+    "platforms": [
+     "ios"
+    ],
+    "features": [
+     "subscriptionTracking",
+     "billReminders",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.75,
+    "yearLatestRelease": 2025,
+    "descriptionShort": "Bobby is a minimalist subscription tracker for iPhone that helps you keep tabs on recurring charges and reminds you about upcoming ones. All data is entered manually and stored locally or in iCloud, with no bank connections. It is free, with full functionality unlocked by a one-time Pro purchase — no subscription."
+   },
+   {
+    "slug": "cashew",
+    "name": "Cashew",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "For free; Cashew Pro: $1.49/month, $11.99/year, $19.99 one-time (lifetime)",
+    "platforms": [
+     "android",
+     "ios",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "goals",
+     "subscriptionTracking",
+     "debtPayoffPlan",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": true,
+    "appStoreRating": 4.9,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Cashew is an open-source expense and budget tracker built with Flutter. It lets you set budget cycles to match your cash flow and manage categories, savings goals, subscriptions, debts, and loans. Data is stored locally, with optional cloud sync."
+   },
+   {
+    "slug": "payclear",
+    "name": "PayClear: Subscription Tracker",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (up to 5 services, advertising possible); Lifetime Unlock $7.99 (one-time)",
+    "platforms": [
+     "android",
+     "ios",
+     "ipados"
+    ],
+    "features": [
+     "subscriptionTracking",
+     "billReminders",
+     "expenseTracking",
+     "manualTransactions",
+     "reportsAndCharts",
+     "multiCurrency",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "PayClear is a manual tracker for subscriptions, trials, and recurring bills with no bank connections and no sign-up. Data is stored locally on the device and reminders work offline; it also offers spending limits, multi-currency support, and CSV export."
+   },
+   {
+    "slug": "vento",
+    "name": "Vento",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "Core - $0; Premium $3.99/month or $29.99/year; Lifetime $79.99 one-time",
+    "platforms": [
+     "ios",
+     "ipados",
+     "android"
+    ],
+    "features": [
+     "expenseTracking",
+     "budgeting",
+     "goals",
+     "subscriptionTracking",
+     "manualTransactions",
+     "multiCurrency",
+     "offlineMode",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Vento is a local (offline-first) expense and budget tracker for iOS and Android: all data is stored in SQLite on the device, with no bank links, ads or trackers. Two-tap quick entry, envelope budgeting, savings goals, subscription tracking and analytics (heatmaps, trends, burn rate). Optional Google Drive sync is offered with claimed AES-256 end-to-end encryption."
+   },
+   {
+    "slug": "cashjot",
+    "name": "CashJot",
+    "category": "personal-finance",
+    "pricingModel": "freemium",
+    "priceDetails": "For free; CashJot Plus: 2.99 USD/month, 14.99 USD/year or 29.99 USD (lifetime)",
+    "platforms": [
+     "ios"
+    ],
+    "features": [
+     "expenseTracking",
+     "manualTransactions",
+     "budgeting",
+     "billReminders",
+     "subscriptionTracking",
+     "multiCurrency",
+     "reportsAndCharts",
+     "offlineMode"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A fast, private expense tracker for iPhone: log a purchase in two seconds with autocomplete, plus home-screen widgets showing today's spending. Via a Shortcuts automation it captures Apple Pay taps, and everything works offline with no accounts or bank logins. Basic entry is free forever; Plus unlocks the full set."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "bobby",
+    "b": "cashew"
+   },
+   {
+    "a": "bobby",
+    "b": "payclear"
+   },
+   {
+    "a": "bobby",
+    "b": "vento"
+   },
+   {
+    "a": "bobby",
+    "b": "cashjot"
+   },
+   {
+    "a": "cashew",
+    "b": "payclear"
+   },
+   {
+    "a": "cashew",
+    "b": "cashjot"
+   },
+   {
+    "a": "payclear",
+    "b": "vento"
+   },
+   {
+    "a": "cashjot",
+    "b": "payclear"
+   },
+   {
+    "a": "cashjot",
+    "b": "vento"
+   }
+  ]
+ },
+ {
+  "top": "top-freelance-invoicing-time-tracking",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "invoicely",
+    "name": "Invoicely",
+    "category": "invoicing",
+    "pricingModel": "freemium",
+    "priceDetails": "Free - up to 5 accounts/month, up to 3 clients, PayPal only, 100 letters/month; Basic $9.99/month - estimates, recurring bills, cards, up to 2 participants; Professional $19.99/month - up to 10 participants; Enterprise $29.99/month - up to 25 participants; cheaper if paid annually",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "invoicing",
+     "manualTransactions",
+     "timeTracking",
+     "expenseTracking",
+     "clientPayments",
+     "multiCurrency"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Free online invoicing for freelancers and small businesses: invoices, estimates, and time and expense tracking. It grew out of the free service Invoiceable (launched in 2012) and was renamed Invoicely. It stands out with a permanent free tier and time tracking."
+   },
+   {
+    "slug": "avaza",
+    "name": "Avaza",
+    "category": "invoicing",
+    "pricingModel": "freemium",
+    "priceDetails": "Free $0; Startup $11.95/month; Basic $23.95/month; Business $47.95/month (USD; additional users $2–7/month)",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "timeTracking",
+     "expenseTracking",
+     "manualTransactions",
+     "invoicing",
+     "clientPayments",
+     "reportsAndCharts",
+     "sharedAccess",
+     "spendManagement",
+     "expenseReports"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Avaza is a cloud toolkit for freelancers and service teams from Sydney: time tracking, expenses, quotes, projects, and invoicing with a client portal. It runs in the browser and mobile apps, with a free plan and payment for active users."
+   },
+   {
+    "slug": "hiveage",
+    "name": "Hiveage",
+    "category": "invoicing",
+    "pricingModel": "freemium",
+    "priceDetails": "Free $0 (up to 5 clients, unlimited accounts and estimates); Basic $19/month ($16/month if paid annually); Pro $29/mo ($25/mo); Plus $49/month ($42/month); 14 days Pro plan free",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "invoicing",
+     "clientPayments",
+     "expenseTracking",
+     "timeTracking",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Simple online invoicing for freelancers and small teams: invoices, estimates, recurring billing, and time and expense tracking. An evolution of the CurdBee service, rebranded in 2014; developed by Vesess (Sri Lanka)."
+   },
+   {
+    "slug": "due",
+    "name": "Due",
+    "category": "invoicing",
+    "pricingModel": "freemium",
+    "priceDetails": "Free invoicing; when accepting online payments - 2.7% commission per transaction",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "invoicing",
+     "clientPayments",
+     "timeTracking",
+     "multiCurrency"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Due is a US online invoicing and payments platform: template-based invoices, multi-currency invoicing, time tracking and a digital wallet. Aimed at freelancers and small business. Notable for a flat fee on online payments instead of tiered plans."
+   },
+   {
+    "slug": "elorus",
+    "name": "Elorus",
+    "category": "invoicing",
+    "pricingModel": "freemium",
+    "priceDetails": "Free - up to 5 active clients per year, 1 user; paid plans from ~$8–9 per user/month (if paid annually)",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "invoicing",
+     "timeTracking",
+     "expenseTracking",
+     "incomeTracking",
+     "clientPayments",
+     "taxEstimates",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": null,
+    "descriptionShort": "Elorus is a cloud online invoicing, time tracking and expense tracking service for freelancers and small project teams. It was created in Greece (Athens, 2013) and is active in the Southeast European market, including Bulgaria. It stands out with its \"invoicing + time + projects\" combination and online payment collection via Stripe."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "avaza",
+    "b": "invoicely"
+   },
+   {
+    "a": "hiveage",
+    "b": "invoicely"
+   },
+   {
+    "a": "due",
+    "b": "invoicely"
+   },
+   {
+    "a": "elorus",
+    "b": "invoicely"
+   },
+   {
+    "a": "avaza",
+    "b": "hiveage"
+   },
+   {
+    "a": "avaza",
+    "b": "due"
+   },
+   {
+    "a": "avaza",
+    "b": "elorus"
+   },
+   {
+    "a": "due",
+    "b": "hiveage"
+   },
+   {
+    "a": "elorus",
+    "b": "hiveage"
+   },
+   {
+    "a": "due",
+    "b": "elorus"
+   }
+  ]
+ },
+ {
+  "top": "top-best-payment-apps",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "paypal",
+    "name": "PayPal",
+    "category": "payments",
+    "pricingModel": "freemium",
+    "priceDetails": "Personal payments within the country are free; international personal transfers - ~5% + 3-4% for currency conversion; for business - ~1.20-2.90% + $0.35/€0.35 per transaction (tariffs depend on the country)",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "p2pTransfers",
+     "multiCurrency",
+     "invoicing",
+     "clientPayments",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "PayPal is one of the oldest online payment services: it handles transfers to friends and family, purchases from millions of merchants, international payments, and payment acceptance for businesses. It operates in more than 200 countries and regions and supports dozens of currencies. The company has hundreds of millions of active accounts."
+   },
+   {
+    "slug": "cash-app",
+    "name": "Cash App",
+    "category": "payments",
+    "pricingModel": "free",
+    "priceDetails": "For free; paid options - instant withdrawal of funds (percentage), Bitcoin transaction fees and functions for business profiles",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "p2pTransfers",
+     "cryptoSupport",
+     "investmentTracking",
+     "incomeTracking"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.8,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Cash App is the payments app of Block (formerly Square), launched in October 2013 as a P2P transfer service. Today it is a \"super app\": instant transfers, direct deposit, the Cash Card debit card, savings, and buying bitcoin and stocks. Per Block, the app has 57 million monthly active users (Q1 2025)."
+   },
+   {
+    "slug": "venmo",
+    "name": "Venmo",
+    "category": "payments",
+    "pricingModel": "freemium",
+    "priceDetails": "Standard translations are free; instant transfer - 1.75% (min $0.25, max $25); payments for a business profile and for goods/services - 1.9% + $0.10; transfers from a credit card - 3%; checks - 1% (salaries/government) or 5% (others), minimum $5; over-the-counter withdrawal - $2.50",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "p2pTransfers",
+     "clientPayments"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Venmo is a US peer-to-peer payment app (owned by PayPal) for paying friends, splitting bills, and buying from merchants. It stands out for its social feed, where payments appear with comments and emoji. It works only in the US and only in US dollars."
+   },
+   {
+    "slug": "skrill",
+    "name": "Skrill",
+    "category": "payments",
+    "pricingModel": "freemium",
+    "priceDetails": "The wallet is free; commissions: crypto transactions 1.50% (1.30% for VIP Gold/Diamond), withdrawal to an external crypto wallet 2%; transfers to a bank/wallet to 40+ countries without commission",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "p2pTransfers",
+     "multiCurrency",
+     "cryptoSupport"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.52,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Skrill is an international digital wallet from Paysafe for online payments and transfers, known for supporting betting, gaming, and trading. It was founded in London in 2001 as Moneybookers, with the rebrand to Skrill coming in 2013. It supports dozens of currencies and in-wallet cryptocurrency purchases."
+   },
+   {
+    "slug": "chipper-cash",
+    "name": "Chipper Cash",
+    "category": "payments",
+    "pricingModel": "freemium",
+    "priceDetails": "Local P2P transfers are free; commissions on cross-border corridors and for additional services depend on the country",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "p2pTransfers",
+     "multiCurrency"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.33,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "An African fintech platform with free local P2P transfers and cross-border payments between African countries, the US and the UK. It operates in Ghana, Nigeria, Rwanda, Tanzania, Uganda and other countries. Claims more than 7 million users."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "venmo",
+    "b": "cash-app"
+   }
+  ]
+ },
+ {
+  "top": "top-best-budgeting-apps",
+  "groupSize": 7,
+  "cards": [
+   {
+    "slug": "ynab",
+    "name": "YNAB",
+    "category": "budgeting",
+    "pricingModel": "subscription",
+    "priceDetails": "$14.99/month or $109/year; trial period 34 days",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "goals",
+     "debtPayoffPlan",
+     "autoCategorization",
+     "reportsAndCharts",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.8,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "YNAB (You Need A Budget) is a zero-based budgeting service where every dollar gets a job: its four-rule method has been elevated into a whole philosophy. It offers real-time sync between the web version and mobile apps, bank connections and reports. It is popular with people on irregular incomes, including freelancers."
+   },
+   {
+    "slug": "monarch-money",
+    "name": "Monarch Money",
+    "category": "budgeting",
+    "pricingModel": "subscription",
+    "priceDetails": "No free plan; Core $14.99/month or $99.99/year; Plus $199.99/year (annual only); 7-day trial period",
+    "platforms": [
+     "web",
+     "ios",
+     "android",
+     "ipados"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "netWorth",
+     "investmentTracking",
+     "portfolioAnalytics",
+     "cryptoSupport",
+     "reportsAndCharts",
+     "cashflowProjection",
+     "sharedAccess",
+     "autoCategorization"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.89,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Monarch Money is a subscription-based personal finance service that automatically pulls in accounts from banks, cards, and investment platforms, and handles budgeting, goals, and a net worth timeline. It is positioned as the go-to replacement for the discontinued Mint. It runs on the web and on mobile devices, syncing data through your account."
+   },
+   {
+    "slug": "pocketguard",
+    "name": "PocketGuard",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (limit 2 accounts); PocketGuard Plus $12.99/month or $74.99/year",
+    "platforms": [
+     "ios",
+     "android",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "netWorth",
+     "debtPayoffPlan",
+     "autoCategorization",
+     "reportsAndCharts"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.6,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "PocketGuard is a budgeting app built around the \"In Your Pocket\" figure: how much is left for everyday spending after bills, goals and committed expenses. It connects bank accounts for automatic transaction downloads and helps you find subscriptions and cut bills. It is free to use, with advanced features behind the Plus subscription."
+   },
+   {
+    "slug": "quicken-simplifi",
+    "name": "Quicken Simplifi",
+    "category": "budgeting",
+    "pricingModel": "subscription",
+    "priceDetails": "No free plan; officially $3.99/month for the first year when ordered directly from Quicken (offer valid through November 29, 2026, 11:59 PT), renewing at $6.99/month; billed annually",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "netWorth",
+     "investmentTracking",
+     "reportsAndCharts",
+     "autoCategorization"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.54,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "Quicken Simplifi is a budgeting app from Quicken launched in 2020: all accounts, bills, and subscriptions on one dashboard, plus a Spending Plan and savings goals. It syncs with more than 14,000 banks and investment platforms. Available on the web and on iOS/Android."
+   },
+   {
+    "slug": "suishouji",
+    "name": "随手记 (SuiShouJi)",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "For free; in-app purchases: basic membership ¥15/month, annual ad-free ¥12 (prices from App Store card, may vary)",
+    "platforms": [
+     "ios",
+     "android",
+     "web"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "autoCategorization",
+     "goals",
+     "reportsAndCharts",
+     "sharedAccess"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.9,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A Chinese platform for personal, family, and business bookkeeping: hundreds of book (账本) templates, budgeting, spending analysis, and collaborative bookkeeping by multiple people. It runs on iOS, Android, and the web with cloud sync; the interface is mostly Chinese, which limits use outside China."
+   },
+   {
+    "slug": "timelybills",
+    "name": "TimelyBills",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (with advertising); Premium subscription via in-app purchases: Basic $0.99/month, Pro $1.99/month, Pro Plus $5.99/month or $39.99/year (App Store, USA)",
+    "platforms": [
+     "android",
+     "ios"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "billReminders",
+     "subscriptionTracking",
+     "goals",
+     "reportsAndCharts",
+     "aiAssistant",
+     "multiCurrency",
+     "sharedAccess",
+     "autoCategorization"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.55,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "TimelyBills is a bill and budget manager for Android and iOS: it reminds you to pay bills, subscriptions, rent, and loans and tracks expenses and income. It includes personal and family budgets, goals, and an AI assistant that warns about overspending. It claims over 1 million users and support for 161 currencies."
+   },
+   {
+    "slug": "coinkeeper-2",
+    "name": "CoinKeeper",
+    "category": "budgeting",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (up to 10 categories, 1 source of income, with advertising); Platinum 399 ₽/month, 1490 ₽/year or 2990 ₽ one-time; Platinum Plus 599 ₽/month, 2490 ₽/year or 14990 ₽ one-time (site prices, Russian Federation; options in stores: Platinum 299 ₽/month, 999 ₽/year).",
+    "platforms": [
+     "web",
+     "android",
+     "ios"
+    ],
+    "features": [
+     "budgeting",
+     "expenseTracking",
+     "incomeTracking",
+     "manualTransactions",
+     "reportsAndCharts",
+     "sharedAccess",
+     "autoCategorization",
+     "aiAssistant",
+     "goals",
+     "investmentTracking",
+     "multiCurrency"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.5,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "CoinKeeper is a Russian personal expense and budget tracker with a visual coin-card interface, family access, a web version, and cross-device sync. It is positioned as one of the leading expense-tracking apps in Russia and runs on a freemium model with a Platinum subscription."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "ynab",
+    "b": "monarch-money"
+   },
+   {
+    "a": "monarch-money",
+    "b": "quicken-simplifi"
+   },
+   {
+    "a": "ynab",
+    "b": "coinkeeper-2"
+   }
+  ]
+ },
+ {
+  "top": "top-best-tax-filing-apps",
+  "groupSize": 5,
+  "cards": [
+   {
+    "slug": "freetaxusa",
+    "name": "FreeTaxUSA",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Federal return $0; full-time $15.99; Deluxe Support $7.99; Pro Support $64.99; Audit Defense $19.99 (optional)",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "taxFiling",
+     "taxEstimates"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "A US return preparation service with free federal filing for any situation and low-cost state returns for a small fee. A brand of Utah-based TaxHawk, supporting over 900 federal and state forms."
+   },
+   {
+    "slug": "turbotax",
+    "name": "TurboTax",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free Edition $0; Deluxe ~$79–99 + staff ~$54–64; Premier ~$105–115; Premium/Self-Employed ~$129 + staff ~$49; desktop: Deluxe ~$84, Premier ~$119, Home & Business ~$134, Business ~$194; Full Service from ~$200 (prices vary by season)",
+    "platforms": [
+     "web",
+     "ios",
+     "android",
+     "windows",
+     "macos"
+    ],
+    "features": [
+     "taxFiling",
+     "taxEstimates",
+     "cryptoSupport"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "The most popular US software and app for DIY preparation and e-filing of federal and state tax returns. A step-by-step interview approach, document import, and tiers from free to plans with help from a live expert. Owned by Intuit."
+   },
+   {
+    "slug": "h-r-block",
+    "name": "H&R Block",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free Online $0 (standard ~$15.99); Deluxe ~$35; Premium and Self-Employed - paid plans up to ~$130 federal + up to $49/state; Online Assist (check by specialist) for extra charge",
+    "platforms": [
+     "web",
+     "ios",
+     "android",
+     "windows",
+     "macos"
+    ],
+    "features": [
+     "taxFiling",
+     "taxEstimates",
+     "aiAssistant"
+    ],
+    "openSource": false,
+    "appStoreRating": 4.8,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "The tax platform of America's largest network of tax preparers: online software and a mobile app for filing federal and state returns with the option of help from a live professional. The company reports 22 million clients a year."
+   },
+   {
+    "slug": "e-file-com",
+    "name": "E-file.com",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Basic$0; Deluxe $29.99; Premium ~$27.99–49.99; regular declaration $32.99",
+    "platforms": [
+     "web",
+     "ios",
+     "android"
+    ],
+    "features": [
+     "taxFiling",
+     "taxEstimates"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "An IRS-authorized electronic service for preparing and filing US federal and state returns, with a free basic tier and paid levels for complex situations. Positioned as a cheap TurboTax alternative."
+   },
+   {
+    "slug": "olt-com",
+    "name": "OLT.com",
+    "category": "taxes",
+    "pricingModel": "freemium",
+    "priceDetails": "Free Edition: federal $0 + state $9.95; Premium $7.95 + staff; via IRS Free File - free for eligible",
+    "platforms": [
+     "web"
+    ],
+    "features": [
+     "taxFiling",
+     "taxEstimates"
+    ],
+    "openSource": false,
+    "appStoreRating": null,
+    "yearLatestRelease": 2026,
+    "descriptionShort": "OnLine Taxes — one of the cheapest IRS-authorized filing services: free federal filing and low-cost state returns. An IRS Free File participant operating out of St. Joseph, Missouri since the late 1990s."
+   }
+  ],
+  "pairs": [
+   {
+    "a": "turbotax",
+    "b": "h-r-block"
+   }
+  ]
+ }
+]

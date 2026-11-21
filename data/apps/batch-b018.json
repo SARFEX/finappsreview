@@ -1,0 +1,768 @@
+[
+  {
+    "name": "Novo",
+    "slug": "novo",
+    "website": "https://www.novo.co",
+    "category": "payments",
+    "descriptionShort": "Novo — американский цифровой бизнес-банкинг для малого бизнеса, стартапов и фрилансеров. Предлагает бесплатный бизнес-счёт с дебетовой картой Novo Mastercard, выставление счетов и учёт расходов. Работает как мобильное приложение и веб-портал без отделений.",
+    "descriptionLong": "Novo (Novo Platform Inc., Майами) — необанк для малого бизнеса: бизнес-чекинговый счёт без ежемесячной платы и минимального остатка, бесплатный стандартный ACH, бесплатные входящие переводы и мобильный чек-депозит. В приложении есть выставление инвойсов, учёт расходов и бюджетные инструменты, а банковские услуги оказывает банк-партнёр Middlesex Federal Savings (FDIC).\n\nСильные стороны — простота, отсутствие комиссий и более 15 интеграций с бухгалтерскими и платёжными сервисами (QuickBooks, Xero, Stripe, Shopify и др.); по данным компании на 2022 год, у Novo было около 150 000 бизнес-клиентов. Ограничения: нет внесения наличных через банкоматы, процентные ставки по остатку ниже, чем у ряда конкурентов, и нет кредитных продуктов — сервис рассчитан на расчётные операции, а не на кредитование.",
+    "pricingModel": "free",
+    "priceDetails": "Бизнес-счёт — без ежемесячной платы и минимального остатка; моментальные переводы и снятия в банкоматах — 1.5% (мин. 0.50 USD, макс. 20 USD); возмещение комиссий сторонних банкоматов — до 7 USD/мес; подписочных тарифов нет",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Novo Platform Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.63.0",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web",
+      "ipados"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "budgeting",
+      "expenseTracking",
+      "invoicing"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [
+      "QuickBooks",
+      "Xero",
+      "Stripe",
+      "Shopify",
+      "Zapier"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french",
+      "spanish"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено 01.11.2026: сайт novo.co отвечает (HTTP 200); карточка App Store — Novo Platform Inc., языки English/French/Spanish, iOS 15.3+, совместимость с iPad (добавлен ipados), рейтинг 4.8 (~20 тыс. оценок), последняя версия 4.63.0 (конец окт. 2026). Поиск и help-центр: платных тарифов не найдено, счёт бесплатный — pricingModel исправлен с freemium на free; прежний priceDetails невратно называл платной функцию Reserves и принимал возмещение ATM-комиссий (7 USD/мес) за подписку. Сомнения: версия в Google Play, год выпуска 2018 (компания основана в 2016) и число ~150 тыс. клиентов не проверены напрямую.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": 20000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.3+"
+  },
+  {
+    "name": "Bluevine",
+    "slug": "bluevine",
+    "website": "https://www.bluevine.com",
+    "category": "payments",
+    "descriptionShort": "Bluevine — американский необанк для малого бизнеса, выросший из сервиса финансирования счетов-фактур. Предлагает бизнес-чекинговый счёт с процентом на остаток, автоматизацию оплаты счетов и кредитные линии. Позиционируется как альтернатива традиционному банку для предпринимателей.",
+    "descriptionLong": "Bluevine (Bluevine Capital Inc., основана в 2013 году; офисы в Редвуд-Сити и Дрейпере) начинала с факторинга счетов-фактур, затем добавила кредитные линии и с 2020 года — бесплатный бизнес-чекинговый счёт с доходностью до 1.3% APY (Standard), до 1.75% (Plus, 30 USD/мес) и до 3.0% (Premier). Приложение управляет денежным потоком, оплачивает счета (AP-автоматизация) и принимает чеки через мобильный депозит; банковские услуги оказывает банк-партнёр (FDIC).\n\nПо заявлению компании, с 2013 года Bluevine обслуживала более 500 000 малых и средних бизнесов и выдала кредитов более чем на 14 млрд USD. Ограничения: нет внесения наличных и полного набора кассовых услуг, ставки APY зависят от выполнения условий плана; отзывы пользователей отмечают слабую поддержку Android-версии.",
+    "pricingModel": "freemium",
+    "priceDetails": "Standard — бесплатно (до 1.3% APY на остаток до 250 000 USD); Plus — 30 USD/мес (до 1.75% APY); Premier — до 3.0% APY",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bluevine Capital Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2026,
+    "latestVersion": "10.87.0",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "spendManagement",
+      "billReminders"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Структурная проверка по схеме (поля, типы, enum, features) пройдена контролёром. Сайт bluevine.com из среды проверки не открылся (HTTP 403 — анти-бот), тарифы Standard/Plus/Premier и APY по сайту не перепроверены. Поиск (2026) подтверждает, что продукт активен; упоминаний о закрытии не найдено.",
+    "appStoreRating": 4.65,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.bluevine.com/business-checking/plans-and-pricing",
+    "minRequirements": "iOS 17.4+"
+  },
+  {
+    "name": "Found",
+    "slug": "found",
+    "website": "https://found.com",
+    "category": "payments",
+    "descriptionShort": "Found — американский бизнес-банкинг для самозанятых, фрилансеров и соло-предпринимателей. Сочетает бизнес-счёт, автоматический учёт расходов, инвойсы и инструменты оценки налогов. Базовый тариф бесплатный, платные подписки добавляют процент на остаток и расширенные функции.",
+    "descriptionLong": "Found (Indie Technologies Inc., Сан-Франциско) создан для людей, работающих на себя: бесплатный бизнес-счёт (банковские услуги — Lead Bank, FDIC) с дебетовой картой, автоматическая категоризация расходов, выставление инвойсов, приём платежей и налоговые инструменты, включая автоматическое откладывание доли дохода на налоги и оценку налогов. Приложение работает на iOS и Android.\n\nПлатные подписки Found Plus (35 USD/мес или 315 USD/год; 1.50% APY на остаток до 20 000 USD) и Found Pro (80 USD/мес или 720 USD/год; 2.50% APY) добавляют доходность и расширенные возможности. Мгновенные переводы в приложении платные (комиссия 3.1%), есть лимиты на бесплатное снятие в банкоматах (возмещение комиссий до 550 USD). Сервис не подаёт налоговые декларации и рассчитан на одного предпринимателя, а не на команды и крупный бизнес.",
+    "pricingModel": "freemium",
+    "priceDetails": "Found — бесплатно; Found Plus — 35 USD/мес или 315 USD/год; Found Pro — 80 USD/мес или 720 USD/год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Indie Technologies Inc",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.0.31",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "invoicing",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Структурная проверка по схеме пройдена; глубокой веб-проверки не было (запись не входит в выборку из 3 проверяемых). Существование 'Found: Business Banking' в App Store косвенно подтверждено (блок 'You Might Also Like' карточки Novo). Рейтинги, версия 2.0.31 и цены Plus/Pro не перепроверены.",
+    "appStoreRating": 4.79,
+    "googlePlayRating": 4.7,
+    "ratingsCount": 18600,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "NorthOne",
+    "slug": "northone",
+    "website": "https://www.northone.com",
+    "category": "payments",
+    "descriptionShort": "NorthOne — американский финтех бизнес-банкинга для малых фирм и фрилансеров, запущенный в 2016 году. Предлагает бизнес-счёт с процентом на остаток, платежи ACH/wire, мобильный чек-депозит, автоплатежи по счетам и интеграции с платёжными платформами. Работает через банк-партнёр The Bancorp Bank (FDIC), без отделений.",
+    "descriptionLong": "NorthOne (Нью-Йорк, основан в 2016 году) — финтех для малого бизнеса, работающий через банк-партнёр The Bancorp Bank, N.A., Member FDIC. Продукт: бизнес-чекинговый счёт (сайт заявляет доходность до 3.00% APY), дебетовая карта North One Mastercard, бесплатные входящие внутренние wire-переводы, мобильный чек-депозит, снятия без комиссий в сети Allpoint, ранний доступ к поступлениям и автоматическая оплата счетов. Заявлены мгновенные зачисления из Stripe, Amazon, PayPal, Square, Venmo, Cash App и синхронизация с бухгалтерским ПО; кредиты и кредитные линии (до 250 000 USD) выдаёт партнёр Kanmon.\n\nПо состоянию на ноябрь 2026 года northone.com — действующий сайт с активной регистрацией клиентов; поиск не выявил новостей о закрытии или поглощении компании в 2025–2026 годах (проверено контролёром). Ранние обзоры упоминали тариф Standard (0 USD/мес) и платный Plus, однако актуальную сетку тарифов на сайте найти не удалось — детальные цены не подтверждены.",
+    "pricingModel": "freemium",
+    "priceDetails": "Счёт — без ежемесячной платы и минимального остатка (сайт: 'Get started for free'); план Plus 20–30 USD/мес — только по данным старых обзоров, на текущем сайте не подтверждено",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "NorthOne",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking",
+      "invoicing"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [
+      "Stripe",
+      "Amazon",
+      "PayPal",
+      "Square",
+      "Venmo",
+      "Cash App"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено 01.11.2026 (webReader): northone.com — действующий сайт North One (финтех, банк-партнёр The Bancorp Bank N.A., APY до 3.00%, кредиты через Kanmon, интеграции Stripe/Amazon/PayPal/Square/Venmo/Cash App). Утверждение прежней версии 'northone.com перенаправляет на Relay' не подтвердилось; новостей о закрытии поиск не нашёл — status исправлен с discontinued на active, описания, цены и интеграции переписаны по сайту. Сомнения: тариф Plus (20–30 USD/мес) — только из старых обзоров; год последнего релиза и версия неизвестны (null); curl к сайту из среды проверки даёт 403.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Grasshopper Bank",
+    "slug": "grasshopper-bank",
+    "website": "https://www.grasshopper.bank",
+    "category": "payments",
+    "descriptionShort": "Grasshopper Bank — американский цифровой банк с собственной национальной банковской лицензией, ориентированный на стартапы и инновационную экономику. Предлагает бизнес-чекинговые счета с процентом и кэшбэком, сберегательные счета и SBA-кредиты. Работает без отделений — через приложение и онлайн-банкинг.",
+    "descriptionLong": "Grasshopper Bank начал работу в 2019 году как прямой цифровой банк для венчурно финансируемых стартапов и малого бизнеса (позже штаб-квартира в Нью-Йорке). В отличие от большинства необанков-финтехов, банк имеет собственный национальный чартер и прямую страховку FDIC. С октября 2023 года развивает продуктовую линейку Accelerator: чекинговый счёт с доходностью до 3.25% APY и безлимитным 1% кэшбэком по дебетовой карте, без ежемесячной платы и лимитов на транзакции, а также высокодоходные сберегательные счета для стартапов и программы SBA-кредитования.\n\nКлиентская база небольшая и нишевая — банк фокусируется на стартапах, их основателях и инвесторах, а также развивает направление Banking-as-a-Service. Публичных данных о числе пользователей нет; розничных продуктов для широкой аудитории физлиц у банка нет. В декабре 2025 года Enova International договорилась о приобретении Grasshopper Bancorp примерно за 369 млн USD, но в сентябре 2026 года отказалась от сделки; банк продолжает работать самостоятельно.",
+    "pricingModel": "free",
+    "priceDetails": "Accelerator Checking — без ежемесячной платы, до 3.25% APY и 1% кэшбэк по дебетовой карте; сберегательные счета и SBA-кредиты — по отдельным ставкам",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Grasshopper Bancorp Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "6408.2609.347",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "spendManagement"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Статус active перепроверен по новостям (01.11.2026): дек. 2025 — договорённость о покупке Grasshopper Bancorp компанией Enova (~369 млн USD), сент. 2026 — Enova отказалась от сделки, банк работает самостоятельно; факт добавлен в описание. Сайт grasshopper.bank из среды проверки не открылся (curl HTTP 000, WebFetch — таймаут): доступность сайта, версия 6408.2609.347 и APY 3.25% не проверены. В priceDetails только проценты (APY/кэшбэк), цен без валюты нет.",
+    "appStoreRating": 4.52,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.6+"
+  },
+  {
+    "name": "KOHO",
+    "slug": "koho",
+    "website": "https://www.koho.ca",
+    "category": "personal-finance",
+    "descriptionShort": "KOHO — канадский необанк с предоплаченной картой Mastercard, счётом с процентом на остаток и кэшбэком. Помогает бюджетировать ежедневные траты и развивать кредитную историю без проверки. Работает по подписке с бесплатным базовым тарифом.",
+    "descriptionLong": "KOHO (KOHO Financial Inc., Монреаль; основана в 2014 году, приложение выпущено в 2017-м) — один из крупнейших необанков Канады: к середине 2025 года компания заявляла о 2 миллионах пользователей, позднее — о более чем 2.5 млн клиентов. Продукт объединяет предоплаченную карту Mastercard с кэшбэком (в том числе повышенным на продукты, кафе и транспорт), счёт с процентом на весь баланс (2% на Core, 2.5% на Extra, 3.5% на Everything), копилки/цели, кредитный билдинг (Credit Building), бесплатные переводы e-Transfer, раздел криптовалют и международные переводы в 190+ стран (запущены в мае 2025 года). Депозиты держатся в банках-партнёрах под защитой CDIC.\n\nТарифы при помесячной оплате: Core — 0 CAD/мес, Extra — 12 CAD/мес, Everything — 14.75 CAD/мес (при годовой оплате дешевле; есть 30-дневный пробный период). На Everything — без комиссий за конвертацию валюты, металлическая карта и совместный (joint) счёт. Ограничения: это предоплаченная карта, а не полноценный текущий счёт; сервис доступен только резидентам Канады; ставки и условия тарифов периодически меняются.",
+    "pricingModel": "freemium",
+    "priceDetails": "Core — 0 CAD/мес; Extra — 12 CAD/мес; Everything — 14.75 CAD/мес (при годовой оплате дешевле); есть 30-дневный бесплатный пробный период",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "KOHO Financial Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.32.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "expenseTracking",
+      "goals",
+      "creditScore",
+      "p2pTransfers",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Проверено 01.11.2026 по koho.ca/accounts (webReader): тарифы Core 0 / Extra 12 / Everything 14.75 CAD/мес (месячная оплата; годовая дешевле), ставки 2–3.5%, Credit Building, Spending Insights, savings goals, e-Transfers, крипто-раздел, 30-дневный триал, сервис только для резидентов Канады, сайт EN/FR. Исправлено: устаревшие тарифы Essential и условия депозита, developer → KOHO Financial Inc., features (убраны неподтверждённые multiCurrency и budgeting, добавлены expenseTracking/p2pTransfers/cryptoSupport), добавлен pricingUrl. 2+ млн пользователей подтверждено поиском. Сомнения: точные суммы годовой оплаты, рейтинги сторов и год выпуска 2017 не перепроверены.",
+    "appStoreRating": 4.79,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.koho.ca/accounts/",
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "Neo Financial",
+    "slug": "neo-financial",
+    "website": "https://www.neofinancial.com",
+    "category": "personal-finance",
+    "descriptionShort": "Neo Financial — канадский финтех из Калгари (основан в 2019 году), предлагающий альтернативу традиционным банкам: высокопроцентный сберегательный счёт, кэшбэк-карты, текущий счёт, инвестиции и ипотеку. Базовый тариф бесплатный, есть платные уровни членства.",
+    "descriptionLong": "Neo Financial основан в 2019 году сооснователями SkipTheDishes (Эндрю Чоу, Джефф Адамсон, Крис Рид) и к 2022 году превысил 1 миллион клиентов, став единорогом (оценка 1 млрд USD после раунда Series C на 185 млн USD). Продукты: сберегательный счёт с процентом (ставки зависят от уровня членства — от ~2–2.25% на бесплатном Essentials до ~3% на Grow), кэшбэк-кредитные и предоплаченные карты, текущий счёт без комиссий и минимальных остатков, инвестиционные счета и ипотека. Депозиты размещаются в банках-партнёрах со страховкой CDIC.\n\nУровни членства: Essentials (0 CAD/мес), Start, Build и Grow (14.99 CAD/мес) — с растущими ставками и кэшбэком (до 5% у партнёров). Ограничения: Neo — финтех, а не банк, банковские функции выполняют партнёры; ставки по сбережениям периодически меняются, продукты доступны только в Канаде.",
+    "pricingModel": "freemium",
+    "priceDetails": "Essentials — 0 CAD/мес; Start и Build — платные уровни; Grow — 14.99 CAD/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Neo Financial Technologies Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2026.35.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "goals"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Структурная проверка по схеме пройдена; глубокой веб-проверки не было (не входит в выборку из 3 проверяемых записей). Тарифы Start/Build/Grow, ставки, версия 2026.35.1 и рейтинги не перепроверены.",
+    "appStoreRating": 4.78,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.4+"
+  },
+  {
+    "name": "EQ Bank",
+    "slug": "eq-bank",
+    "website": "https://www.eqbank.ca",
+    "category": "personal-finance",
+    "descriptionShort": "EQ Bank — цифровой банковский сервис канадского Equitable Bank, запущенный в январе 2016 года. Предлагает сберегательный счёт Savings Plus с высокой ставкой и без ежемесячных комиссий, карту EQ Bank с кэшбэком, долларовые счета и бизнес-счёт для малого бизнеса.",
+    "descriptionLong": "EQ Bank — онлайн-подразделение Equitable Bank (Торонто, федеральный банк Канады), запущенное 18 января 2016 года с флагманским счётом Savings Plus. К декабрю 2022 года у сервиса было более 290 000 клиентов и свыше 7 млрд CAD депозитов. Продукты: личные счета без ежемесячной платы (ставка по Savings Plus порядка 2.4% годовых и меняется), карта EQ Bank (2.5% на остаток средств на карте и 0.5% кэшбэк), счета в долларах США, GIC и бизнес-счёт для малого бизнеса (~2.25%). Депозиты застрахованы CDIC; сервис доступен в веб-банкинге и мобильных приложениях iOS/Android.\n\nСильные стороны — высокие ставки и отсутствие комиссий за повседневные операции; ограничения — нет отделений, полного набора текущих счетов (чеки, кредитные линии) и собственных кредитных карт, обслуживание только в Канаде (с 2022 года включая Квебек).",
+    "pricingModel": "free",
+    "priceDetails": "Личные счета — без ежемесячной платы; Savings Plus — ~2.4% годовых (ставка меняется); карта EQ Bank — 2.5% на остаток и 0.5% кэшбэк; GIC — по отдельным ставкам",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Equitable Bank",
+    "developerCountry": "Канада",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "40.0.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "multiCurrency"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french",
+      "spanish"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Структурная проверка по схеме пройдена; глубокой веб-проверки не было (не входит в выборку из 3 проверяемых записей). В priceDetails только проценты APY/кэшбэк (цен без валюты нет); multiCurrency опирается на заявленные в описании долларовые счета — по сайту не перепроверено.",
+    "appStoreRating": 4.75,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 17.0+"
+  },
+  {
+    "name": "Simplii Financial",
+    "slug": "simplii-financial",
+    "website": "https://www.simplii.com",
+    "category": "personal-finance",
+    "descriptionShort": "Simplii Financial — канадский прямой банк, подразделение CIBC, запущенное 16 августа 2017 года. Предлагает бесплатные текущие и сберегательные счета, кредитные карты, ипотеку и переводы Interac e-Transfer. Обслуживание полностью цифровое и по телефону, без отделений.",
+    "descriptionLong": "Simplii Financial — диджитал-бренд CIBC (Canadian Imperial Bank of Commerce), запущенный в августе 2017 года на базе цифровых клиентов President's Choice Financial: при запуске CIBC перевела в него почти 2 миллиона клиентов, а к 2021 году банк преодолел отметку в 2 миллиона клиентов. Продукты: текущий счёт без ежемесячной платы, сберегательные счета, кредитные карты, ипотека, кредитные линии, переводы Interac e-Transfer и мобильный чек-депозит (e-Deposit) в приложении.\n\nПриложения доступны на iOS и Android; в последние годы Simplii развивает новые DIY-инструменты — папки счетов, резервные способы оплаты, интеграцию с CIBC Investor's Edge. Ограничения: обслуживание только для жителей Канады; все операции — через приложение, сайт или телефон, отделений нет.",
+    "pricingModel": "free",
+    "priceDetails": "Текущий счёт и базовые операции — без ежемесячной платы; кредитные продукты — по отдельным ставкам",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Canadian Imperial Bank of Commerce (CIBC)",
+    "developerCountry": "Канада",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "8.0.4",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Структурная проверка по схеме пройдена; глубокой веб-проверки не было (не входит в выборку из 3 проверяемых записей). feature p2pTransfers соответствует переводам Interac e-Transfer из описания; языки (только english), версия 8.0.4 и рейтинги не перепроверены.",
+    "appStoreRating": 4.14,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 17.0+"
+  },
+  {
+    "name": "Tangerine",
+    "slug": "tangerine",
+    "website": "https://www.tangerine.ca",
+    "category": "personal-finance",
+    "descriptionShort": "Tangerine — онлайн-банк в Канаде, работающий с 1997 года (основан как ING DIRECT Canada, с 2012 года принадлежит Scotiabank, с 2014-го носит имя Tangerine). Предлагает счета без ежемесячных комиссий, сбережения с процентом, кредитные карты и инвестиционные фонды. Обслуживает более 2 миллионов канадцев без отделений.",
+    "descriptionLong": "Tangerine Bank — пионер прямого банковского обслуживания в Канаде: запущен в апреле 1997 года как ING DIRECT Canada, в 2012 году куплен Scotiabank за 3.1 млрд CAD и в 2014 году ребрендирован в Tangerine. Банк полностью цифровой: текущие счета без ежемесячной платы, сберегательные счета с процентом, кредитные карты, ипотека, кредитные линии, инвестиционные фонды и счёт для бизнеса. Клиенты управляют финансами через мобильные приложения iOS/Android (включая мобильный чек-депозит и Digital Onboarding для открытия счёта) и веб-банкинг; банк обслуживает свыше 2 миллионов канадцев с депозитами порядка 40 млрд CAD.\n\nСильные стороны — надёжность материнского банка, широкий набор продуктов и высокие рейтинги удовлетворённости (в 2025 году банк занимал первые места среди канадских банков). Ограничения: обслуживание только в Канаде, интерфейс — английский и французский, отделений для очных операций нет.",
+    "pricingModel": "free",
+    "priceDetails": "Текущий счёт — без ежемесячной платы; сберегательные счета с процентом (ставки меняются); кредитные карты и фонды — по отдельным ставкам/комиссиям",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tangerine Bank",
+    "developerCountry": "Канада",
+    "yearCreated": 1997,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.66.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "пары и семьи",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Структурная проверка по схеме пройдена; глубокой веб-проверки не было (не входит в выборку из 3 проверяемых записей). История (ING DIRECT 1997 → Scotiabank 2012 → ребрендинг 2014), версия 4.66.1 и рейтинги по сайту не перепроверены; языки en/fr соответствуют описанию.",
+    "appStoreRating": 4.74,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  },
+  {
+    "name": "Step",
+    "slug": "step",
+    "website": "https://step.com",
+    "category": "personal-finance",
+    "descriptionShort": "Step — американский необанк для подростков и молодых людей: бесплатный счёт FDIC (через банки-партнёры Evolve Bank & Trust / Lead Bank), карта Step Visa, P2P-переводы, заём EarlyPay и построение кредитной истории до 18 лет с семейным доступом. Премиум-статус Step Black выдаётся бесплатно за активность; с 2026 года Step принадлежит Beast Industries (MrBeast).",
+    "descriptionLong": "Step (Сан-Франциско; компания основана в 2018 году, публичный запуск приложения — октябрь 2020-го; в феврале 2026 года Step купила Beast Industries Джимми Дональсона, известного как MrBeast) — необанк для подростков и молодых людей: бесплатный счёт без комиссий и минимальных остатков, карта Step Visa, строящая кредитную историю ещё до совершеннолетия, P2P-переводы, заём EarlyPay до 500 USD и покупка акций (рекомендации Step Advisers LLC, хранение у DriveWealth). Семейный доступ: родители видят операции и могут пополнять счёт; банковские услуги оказывают Evolve Bank & Trust или Lead Bank (FDIC). По данным сайта, у Step более 7 млн пользователей; рост во многом шёл через TikTok — 1 млн пользователей за первые четыре месяца после публичного запуска.\n\nПремиум-статус Step Black даёт 1% кэшбэк на все покупки и 3.00% на остаток сбережений (в форме вознаграждения от Step, а не банковского процента) и выдаётся бесплатно при выполнении ежемесячных условий активности — прежней подписки 4.99 USD/мес сайт больше не упоминает. Ограничения: сервис доступен только в США; моментальные переводы и мгновенное получение EarlyPay платные; инвестпродукты не защищены FDIC.",
+    "pricingModel": "free",
+    "priceDetails": "Счёт и приложение — бесплатно, без скрытых комиссий; Step Black — бесплатный статус за ежемесячную активность (ранее был платной подпиской 4.99 USD/мес); моментальные переводы — платная опция; EarlyPay — заём до 500 USD (мгновенное получение — за комиссию)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Step Financial LLC",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "26.18.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "creditScore",
+      "sharedAccess",
+      "goals"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено 01.11.2026: сайт step.com (webReader) — 7M+ пользователей, баннер о покупке Beast Industries (фев. 2026; подтверждено поиском по сообщению Bloomberg), банки-партнёры Evolve Bank & Trust или Lead Bank, Step Black — бесплатный статус за активность (прежние 4.99 USD/мес устарели), EarlyPay до 500 USD, акции через DriveWealth, платные только моментальные переводы. Исправлено: pricingModel → free, priceDetails, описания (прежнее 'без кредитов и инвестиций' уже неверно), developer → Step Financial LLC (по копирайту сайта), yearCreated 2019 → 2020 (публичный запуск окт. 2020; компания основана в 2018). Сомнения: рейтинг 4.74 и версия 26.18.0 не перепроверены.",
+    "appStoreRating": 4.74,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.4+"
+  },
+  {
+    "name": "FamApp",
+    "slug": "famapp",
+    "website": "https://www.fampay.in",
+    "category": "personal-finance",
+    "descriptionShort": "FamApp (бывший FamPay) — индийский необанк для подростков от Tri O Tech Solutions (Бангалор, основан в 2019 году): UPI-платежи, карты и переводы без собственного банковского счёта, с управлением со стороны родителей. Базовое приложение бесплатное, карты продаются разово.",
+    "descriptionLong": "FamPay (сейчас FamApp by Trio) — финтех для подростков Индии с поддержкой Y Combinator: позволяет несовершеннолетним платить онлайн и офлайн (UPI, P2P-переводы, карты) без собственного банковского счёта. В 2020 году компания выпустила FamCard — первую в Индии «безномерную» предоплаченную карту (реквизиты хранятся только в приложении). К 2021 году сервис обрабатывал порядка 250 000 USD транзакций в день и насчитывал несколько миллионов пользователей-подростков; в 2025 году компания привлекла дополнительные 15 млн USD и запустила FamX by Trio — «первый в Индии универсальный расходный счёт для подростков».\n\nМонетизация: обычная карта — разово 299 INR, премиальная — 599 INR (больше наград и брендовых привилегий); на подростков действуют лимиты транзакций (порядка 1 500–2 000 INR). Родители могут управлять счётом и картой. Ограничения: сервис только для Индии и для подростковой аудитории, без кредитных и инвестиционных продуктов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Приложение — бесплатно; FamCard — разово 299 INR; премиум-карта — 599 INR",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tri O Tech Solutions Private Limited",
+    "developerCountry": "Индия",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "26.6.5",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "unknown",
+    "integrations": [
+      "UPI"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Структурная проверка по схеме пройдена; глубокой веб-проверки не было (не входит в выборку из 3 проверяемых записей). Название FamApp/FamPay, разработчик Tri O Tech Solutions, цены карт 299/599 INR и версия 26.6.5 не перепроверены.",
+    "appStoreRating": 4.47,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  }
+]

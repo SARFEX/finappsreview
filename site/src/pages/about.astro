@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site-config';
+
+import apps from '../data/apps.json';
+import { getComparePairs, getTops } from '../data/curated';
+
+const pairs = getComparePairs();
+const tops = getTops();
+const total = apps.length;
+---
+<BaseLayout
+  title={`About the Project and Methodology | ${SITE.name}`}
+  description={`Who runs ${SITE.name}, how app data is collected, and how comparisons and curated lists are built.`}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'About', href: '/about/' },
+  ]}
+>
+  <article>
+    <h1>About the Project and Methodology</h1>
+    <p class="lead">
+      {SITE.name} is a structured catalog of finance apps ({total} app cards, {pairs.length} comparisons, {tops.length} curated lists).
+      This page explains how the data, comparisons, and curated lists are built.
+    </p>
+
+    <div class="section">
+      <h2>Data</h2>
+      <p>
+        App cards are compiled manually from public sources: developer websites, app stores,
+        documentation, and public pricing pages. Every card follows a single standard
+        (pricing, platforms, features, bank sync, security). Data goes stale: prices and terms
+        can change, so verify them on official websites before purchasing. We link official websites
+        explicitly and mark those links as nofollow.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>How comparisons are built</h2>
+      <p>
+        "X vs Y" pairs are put together by the editorial team based on thematic proximity: a pair contains apps that
+        users realistically choose between (similar category, price, or use case). The table is generated
+        automatically from the app cards; each pair has an editorial comment on "why this pair"
+        and, where written, a "who it suits" verdict. The order of participants in a pair (left and right column)
+        is technical: it does not express editorial preference and is not a ranking position.
+        Pair placement is neither bought nor sold.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2 id="how-curated-lists-are-built">How curated lists are built</h2>
+      <p>
+        Curated lists are a catalog filter by formal criteria (required features, pricing model,
+        category) listed on each list's page. The list of apps that pass the filter is shown
+        in catalog order; no "ranking position" numbering is used. If the editorial team arranges the order manually,
+        this is stated directly on the list page.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Conflicts of interest and advertising</h2>
+      <p>
+        Placements in comparisons and curated lists are not for sale. Links to app official websites are nofollow,
+        with no affiliate tags or tracking parameters. If and when the project adds advertising or
+        affiliate programs, it will be marked on the pages and disclosed here.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Errors and updates</h2>
+      <p>
+        Data is human work, and mistakes happen. If you are the developer of a listed app or
+        spot an inaccuracy in a card, comparison, or curated list, let us know — the data will be verified and
+        updated; the date of last verification against official sources is treated as the update date.
+      </p>
+    </div>
+  </article>
+
+  <style>
+    .section h2 {
+      font-size: 19px;
+    }
+  </style>
+</BaseLayout>

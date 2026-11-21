@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site-config';
+import apps from '../../data/apps.json';
+import { getTops, matchesCriteria } from '../../data/curated';
+
+const tops = getTops().map((top) => ({
+  ...top,
+  count: apps.filter((app) => matchesCriteria(app, top.criteria)).length,
+}));
+---
+<BaseLayout
+  title={`Finance App Tops | ${SITE.name}`}
+  description={`Editorially curated finance app lists: ${tops.length} tops, selected by features, pricing model, and category.`}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Tops', href: '/top/' },
+  ]}
+>
+  <h1>Finance App Tops</h1>
+  <p class="lead">
+    {tops.length} curated lists: apps are filtered from the entire catalog
+    by required features, pricing model, and category.
+  </p>
+  <div class="grid">
+    {tops.map((t) => (
+      <a class="card app-card" href={`/top/${t.slug}/`}>
+        <span class="name">{t.title}</span>
+        <span class="desc">{t.description}</span>
+        <span class="why">{t.why}</span>
+        <span class="count">Apps: {t.count}</span>
+      </a>
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .app-card .why {
+    color: var(--muted);
+    font-size: 13px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .app-card .count {
+    color: var(--accent-2);
+    font-size: 13px;
+  }
+</style>

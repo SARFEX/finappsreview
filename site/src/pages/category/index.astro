@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CATEGORY_LABELS } from '../../data/categories';
+import apps from '../../data/apps.json';
+
+const byCategory = new Map<string, number>();
+for (const app of apps) {
+  const c = app.category || 'unknown';
+  byCategory.set(c, (byCategory.get(c) || 0) + 1);
+}
+const cats = [...byCategory.entries()]
+  .map(([id, count]) => ({ id, count, label: CATEGORY_LABELS[id] ?? id }))
+  .sort((a, b) => b.count - a.count);
+---
+<BaseLayout
+  title="Categories — finance apps by niche"
+  description="Browse the catalog by niche: payments, business accounting, personal finance, investments, crypto, taxes and more."
+  breadcrumbs={[{ name: 'Catalog', href: '/' }, { name: 'Categories', href: '/category/' }]}
+>
+  <h1>Categories</h1>
+  <p class="lead">
+    Every niche of the catalog as its own browsable shelf — sorted by how many apps it holds.
+  </p>
+  <div class="grid">
+    {cats.map((c) => (
+      <a class="card cat-card" href={`/category/${c.id}/`}>
+        <span class="name">{c.label}</span>
+        <span class="count">{c.count}</span>
+      </a>
+    ))}
+  </div>
+</BaseLayout>

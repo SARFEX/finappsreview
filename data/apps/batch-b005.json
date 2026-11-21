@@ -1,0 +1,834 @@
+[
+ {
+  "name": "Mycelium Bitcoin Wallet",
+  "slug": "mycelium-bitcoin-wallet-2",
+  "website": "https://mycelium.com",
+  "category": "crypto",
+  "descriptionShort": "One of the oldest mobile Bitcoin wallets (since 2012): send and receive BTC, ETH, and ERC-20 tokens with an emphasis on security and cold storage. A non-custodial app — keys never leave the device. Aimed at experienced bitcoin users.",
+  "descriptionLong": "Mycelium Bitcoin Wallet is a mobile non-custodial wallet built on HD-determination principles (BIP32/39/44): one master seed for multiple accounts, watch-only addresses, private key import, spending from paper wallets, and direct work with Trezor, Ledger, and KeepKey hardware wallets. It supports Bitcoin (SegWit, BIP38, dynamic fees with a fee/byte display), Ethereum, and ERC-20 tokens; for privacy, connections to the developers' nodes via Tor (.onion) are available. A historical feature was Local Trader, a P2P marketplace for buying and selling BTC between users. Data and keys are stored locally on the device — there is no cloud sync.\n\nThe source code is published on GitHub, but the main app (the mbw module) is distributed under the restrictive source-available MS-RSL license, while the libraries are under Apache 2.0 — so it is not a free-software license in the classic sense. The app is still updated (a Google Play update in February 2026), but the community notes a slower development pace; the interface is noticeably more conservative than modern wallets, and development is focused on Bitcoin, ETH/ERC-20, and USDT (TRON).",
+  "pricingModel": "free",
+  "priceDetails": "For free; Bitcoin/Ethereum network commission for transactions",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MRD X-Change GmbH (Mycelium Developers)",
+  "developerCountry": "Austria",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "manualTransactions",
+   "cryptoSupport",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Trezor",
+   "Ledger",
+   "KeepKey",
+   "Mycelium Entropy"
+  ],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 3.7,
+  "ratingsCount": 10800,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Keeper Wallet",
+  "slug": "keeper",
+  "website": "https://keeperwallet.com",
+  "category": "crypto",
+  "descriptionShort": "A self-custody multichain wallet of the TON ecosystem, renamed from Tonkeeper in September 2026. It supports TON, TRON, Ethereum, Bitcoin, Arbitrum, Base, and other networks: buying, swapping, transfers, and staking. One of the most widely used TON wallets — over 10 million installs on Google Play.",
+  "descriptionLong": "Keeper (until September 2026, Tonkeeper) is developed by the Ton Apps team and was originally the leading third-party wallet for the TON blockchain; after the rebrand, the app claims support for several major networks (TON, TRON, Ethereum, Bitcoin, Arbitrum, Base, BSC, and more) with buy, swap, send, and staking features. Signature mechanisms include \"Battery\" (a gas payment model that lets you send transactions without holding the gas token), crypto purchases via a built-in Mercuryo widget, NFC card support, and a browser extension. Keys are stored on the user's device (non-custodial); the developer warns that some features and third-party services may be unavailable in certain jurisdictions.\n\nThe app is available on iOS and Android — the site positions Keeper as \"multichain on mobile first\"; the web version (Tonkeeper Web) and the TON browser extension remain from the former brand, while a desktop multichain Keeper is announced as \"coming soon\". Scale: 10M+ installs on Google Play; the team claims more than 77 million registered users (the App Store download counter is not published). There are no tariffs for the wallet: the app is free, and the developer earns on swap fees, crypto purchases, and the Battery model. The first Tonkeeper release was in 2021.",
+  "pricingModel": "free",
+  "priceDetails": "For free; swap commissions and on-ramp (Mercuryo), gas Battery model",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TON APPS UK LTD",
+  "developerCountry": "United Kingdom",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "cryptoSupport",
+   "stakingDeFi",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Mercuryo",
+   "TON Connect"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.5,
+  "googlePlayRating": 4.4,
+  "ratingsCount": 144000,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "My Wallet",
+  "slug": "my-wallet",
+  "website": "https://mywallet.io",
+  "category": "crypto",
+  "descriptionShort": "A non-custodial multichain wallet that grew out of the TON wallet MyTonWallet and was renamed My Wallet in June 2026. It supports 11 blockchains including TON, TRON, Solana, Ethereum, and Bitcoin. It stands out for high store ratings and public code for verifying builds.",
+  "descriptionLong": "My Wallet (formerly MyTonWallet) is a self-custody wallet supporting 11 networks: TON, TRON, Solana, Ethereum, Base, BNB Chain, Polygon, Bitcoin, and others. Claimed features: multichain portfolio tracking, \"wireless\" (gasless) transfers, AI tools, a web explorer for TON and TRON, iOS lock screen widgets, multiple accounts, tokens, and NFTs. Keys are held by the user; an account lets you sync wallets across devices. Apps are available for iOS and Android, plus a browser extension and a web version.\n\nThe source code is published on GitHub but under a special source-available license: the code is intended for verifying that published builds match and for pull requests, while self-deployment and distribution of derivative builds are prohibited — this is not a free license. The developer claims 9M+ users and a 4.8 rating on Google Play (~37K ratings). The developer company and its jurisdiction are not explicitly stated on the official pages reviewed in this session.",
+  "pricingModel": "free",
+  "priceDetails": "For free; network commissions and built-in exchange services",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": null,
+  "developerCountry": null,
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "portfolioAnalytics",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "TON Connect"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.8,
+  "ratingsCount": 37000,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Cake Wallet",
+  "slug": "cake-wallet",
+  "website": "https://cakewallet.com",
+  "category": "crypto",
+  "descriptionShort": "An open-source, non-custodial multi-currency wallet launched in 2018 as the first open-source Monero wallet for iOS. Today it supports XMR, BTC, ETH, LTC, USDT, and other assets with a built-in exchange. Privacy-first: Tor, Silent Payments, Payjoin, Litecoin MWEB.",
+  "descriptionLong": "Cake Wallet by Cake Labs is a non-custodial wallet with fully open code (MIT license, repository cake-tech/cake_wallet) and reproducible builds. Features: storing, sending, receiving, and exchanging crypto (XMR, BTC, ETH, LTC, USDT, and more) via built-in aggregators, buying crypto with fiat, Cake Pay for paying for purchases, sending to names (ENS, Unstoppable Domains, FIO), multiple wallets under one seed phrase, and hardware wallet support (including Trezor for Bitcoin). Privacy tools: native Tor integration, Silent Payments and Payjoin for Bitcoin, Litecoin MWEB (the first mobile wallet with support), and connections to your own nodes; the project claims no accounts, no logs, and no analytics.\n\nThe app is available on Android, iOS, macOS, Windows, and Linux. On Google Play it has 4.6★ (~8.8K ratings) and 100K+ installs; the developer is Cake Labs Inc (Sheridan, Wyoming, USA). The app is free, monetized through fees on the built-in exchange services. Limitations: the interface is oriented toward crypto assets (no bank syncing), and Lightning Network support arrived recently and, per user reviews, lacks full invoice handling.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commissions of built-in cryptocurrency exchange and purchase services",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/cake-tech/cake_wallet",
+  "developer": "Cake Labs Inc",
+  "developerCountry": "USA",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "6.5.2",
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "macos",
+   "windows",
+   "linux"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Trezor",
+   "Uniswap",
+   "THORChain",
+   "ChangeNOW",
+   "Trocador",
+   "Monero.com"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "Russian",
+   "español",
+   "中文",
+   "deutsch",
+   "français"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": 8800,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Feather Wallet",
+  "slug": "feather-wallet",
+  "website": "https://featherwallet.org",
+  "category": "crypto",
+  "descriptionShort": "A free, open-source lightweight Monero desktop wallet for Windows, macOS, Linux, and Tails. Privacy-focused: built-in Tor, offline transaction signing, and connections to your own nodes. Development is funded through the Monero community (CCS).",
+  "descriptionLong": "Feather Wallet is a compact Monero wallet in C++/Qt from long-standing members of the Monero ecosystem (lead developer tobtoht), distributed free with open source code (BSD-3-Clause). Key features: built-in Tor integration for network privacy, offline transaction signing, connections to your own node, a thin client that avoids downloading the whole blockchain, and reproducible builds (Guix + GitHub Actions) with PGP-signed hashes. It is available for Windows, macOS (from version 2.8.1, macOS 12+), Linux (AppImage, Flatpak; glibc 2.31 minimum), and the Tails distribution.\n\nThe project is developed on Monero community funds through the CCS (Community Crowdfunding System); the latest release is v2.8.1 dated April 14, 2025. It is a niche tool for Monero users: XMR only, desktop only, with no mobile versions and no built-in fiat exchange — but with a minimal dependency footprint and highly transparent builds.",
+  "pricingModel": "free",
+  "priceDetails": "For free; Monero network transaction fees",
+  "openSource": true,
+  "license": "BSD-3-Clause",
+  "sourceUrl": "https://github.com/feather-wallet/feather",
+  "developer": "tobtoht and members of the Feather project",
+  "developerCountry": null,
+  "yearCreated": 2021,
+  "yearLatestRelease": 2025,
+  "latestVersion": "2.8.1",
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Tor"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "macOS 12+, Linux with glibc 2.31+, Windows (x86_64)"
+ },
+ {
+  "name": "MyMonero",
+  "slug": "mymonero",
+  "website": "https://mymonero.com",
+  "category": "crypto",
+  "descriptionShort": "A lightweight Monero wallet from Riccardo Spagni (\"fluffypony\"), Monero's former lead maintainer — one of the earliest \"thin\" XMR wallets requiring no blockchain download. The service announced it was shutting down on January 6, 2026: balances can no longer be viewed and transactions can no longer be sent through it.",
+  "descriptionLong": "MyMonero is an open (core libraries under BSD-3-Clause) self-custodial lightweight Monero wallet that was previously available for Windows, macOS, Linux, Android, iOS, and as a web wallet. It required neither a full blockchain download nor registration — only a seed phrase; private keys were not held by third parties, though the lightweight model meant data was processed on MyMonero's server. Transaction fees matched the Monero network (historically around 0.002 XMR per KB). It was one of the early official lightweight Monero wallets and published open libraries for the light wallet interface.\n\nOn January 6, 2026, MyMonero shut down its wallet: the site states that balances can no longer be viewed and transactions can no longer be sent, server data has been deleted, and users are advised to move to Cake Wallet as the successor. The code is published on GitHub (the mymonero organization), but the code of the apps themselves was distributed under a restrictive license with an \"all rights reserved\" copyright; what is open is primarily the cryptographic core libraries (mymonero-core-js, mymonero-core-cpp).",
+  "pricingModel": "free",
+  "priceDetails": "For free; Monero network commission for transactions (service closed on 01/06/2026)",
+  "openSource": true,
+  "license": "BSD-3-Clause",
+  "sourceUrl": "https://github.com/mymonero",
+  "developer": "MyMonero (Riccardo Spagni / MyMonero)",
+  "developerCountry": null,
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Monero GUI Wallet",
+  "slug": "monero-gui-wallet",
+  "website": "https://www.getmonero.org",
+  "category": "crypto",
+  "descriptionShort": "The official Monero desktop wallet from the project team, released alongside the Monero core. It works with a full node (full independence and privacy) or a remote node. Open source under BSD-3-Clause, available for Windows, macOS, and Linux.",
+  "descriptionLong": "Monero GUI is the reference wallet of the Monero project, distributed via getmonero.org and the monero-project/monero-gui repository. It provides the full set of network capabilities: running your own full node (maximum privacy and blockchain verification) or connecting to a remote node, creating seed-phrase wallets, watch-only wallets, mining to the P2Pool pool (supported in the 0.18 series), a fee priority selector, and a wide range of fiat currencies. The latest release in the series is 0.18.5.4 \"Fluorine Fermi\" (October, bug fixes; 0.18.5.0 was the major May release). Binaries are GPG-signed, and the developers strongly recommend verifying signatures.\n\nThe wallet is free with open source code (BSD-3-Clause, The Monero Project) and community-developed. The interface is more conservative than third-party wallets, and full node sync demands significant disk space and time — self-sovereignty is the price of convenience here. There are no mobile versions: the official recommendation for smartphones is third-party apps (e.g., Monero.com from Cake Wallet), while the desktop GUI is Windows, macOS, and Linux only.",
+  "pricingModel": "free",
+  "priceDetails": "For free; Monero network transaction fees",
+  "openSource": true,
+  "license": "BSD-3-Clause",
+  "sourceUrl": "https://github.com/monero-project/monero-gui",
+  "developer": "The Monero Project",
+  "developerCountry": null,
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": "0.18.5.4",
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "P2Pool",
+   "Tor",
+   "I2P"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "Russian",
+   "español",
+   "deutsch",
+   "français",
+   "中文"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Nunchuk",
+  "slug": "nunchuk",
+  "website": "https://nunchuk.io",
+  "category": "crypto",
+  "descriptionShort": "A Bitcoin wallet with advanced multisignature protection: collaborative custody, bitcoin inheritance, and work with hardware signers. A zero-KYC policy is claimed — only an email address is needed. Developed by Nunchuk Inc from California.",
+  "descriptionLong": "Nunchuk positions itself as \"the most advanced multisignature platform\" for Bitcoin: flexible vaults such as 2-of-3 and 3-of-5 for personal savings, family trusts, and business accounts, collective wallets for jointly managing funds with family or partners, and inheritance plans — both through offline recovery and through autonomous on-chain timelock mechanisms guaranteed by the Bitcoin network itself (Nunchuk 2.0, late 2025). The toolkit includes coin control, decoy wallets, spending limits, key health checks, key replacement, and connecting your own full node; supported hardware signers include Coldcard, Ledger, Jade, Tapsigner, Trezor, BitBox, and Krux. The architecture is built on Native SegWit and Miniscript.\n\nApps are available on iOS and Android, with a desktop version and a CLI; the wallet code is open (GPL-3.0). Pricing: a free base plan and Iron Hand at $120/year (sold as a two-year term, $240), with assisted 2-of-3 multisig where Nunchuk holds one platform key for recovery. On Google Play it has 4.7★ (765 ratings) and 10K+ installs; it is a niche product for holders of significant BTC amounts rather than a wallet for everyday small spending.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Iron Hand $120/year (2-year subscription, $240), assisted 2-of-3 multisig",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "sourceUrl": "https://github.com/nunchuk-io",
+  "developer": "Nunchuk Inc",
+  "developerCountry": "USA",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors",
+   "big business"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "yes",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Coldcard",
+   "Trezor",
+   "Ledger",
+   "Jade",
+   "Tapsigner",
+   "BitBox",
+   "Krux"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 765,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "imToken",
+  "slug": "imtoken",
+  "website": "https://token.im",
+  "category": "crypto",
+  "descriptionShort": "A mobile non-custodial Web3 wallet from Singapore-based IMTOKEN PTE. LTD., one of the most popular in Asia. It supports more than 50 networks including Bitcoin, Ethereum, TRON, and TON, plus Layer 2s (Optimism, Arbitrum, zkSync, Linea). The company claims over 15 million users in 150+ countries.",
+  "descriptionLong": "imToken is a multichain wallet for managing tokens, NFTs (ERC-721/ERC-1155), and DApp activity: a built-in DApp browser (Uniswap, OpenSea, Compound), TON connectivity via TON Connect, cross-chain operations, contract approval management, and up to 100 accounts on a single seed phrase. Security: offline cold storage, hardware wallet support, PIN, and biometrics; per the Google Play declaration, data is not collected or shared with third parties and is only transmitted over the network in encrypted form. In January 2025 a multi-currency Mastercard debit card launched jointly with the licensed Swiss institution Fiat24.\n\nThe cryptographic core token-core is open under Apache-2.0 (development continues in a monorepo), but the app itself is closed, and the community has repeatedly debated the completeness of the published code. Its main market is Asia, though the wallet is available globally (App Store/Google Play). There are mobile apps for Android and iOS; updates are active (April 2026 — TRON TIP-712 support and USDT transfers without TRX). The non-custodial model means the user is responsible for backing up their seed phrase.",
+  "pricingModel": "free",
+  "priceDetails": "For free; network commissions and built-in exchange services",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "sourceUrl": "https://github.com/consenlabs/token-core",
+  "developer": "IMTOKEN PTE. LTD.",
+  "developerCountry": "Singapore",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.11.2",
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "TON Connect",
+   "Fiat24",
+   "MoonPay",
+   "Uniswap",
+   "OpenSea"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "中文",
+   "日本語",
+   "한국어"
+  ],
+  "regions": [
+   "globally",
+   "Asia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 3.5,
+  "ratingsCount": 6700,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "TokenPocket",
+  "slug": "tokenpocket",
+  "website": "https://www.tokenpocket.pro",
+  "category": "crypto",
+  "descriptionShort": "A multichain wallet operating since 2018 with a strong presence in Asia: BTC, ETH, BNB Chain, Solana, TRON, Polygon, and Layer 2s (Arbitrum, Optimism, Base). It includes a DApp browser, a DEX liquidity aggregator, multisignature, and watch wallets. The developer claims more than 25 million users.",
+  "descriptionLong": "TokenPocket is a non-custodial wallet and \"gateway to Web3\": private keys are stored encrypted on the user's device. It supports dozens of networks and thousands of configurable EVM-compatible chains, the Bitcoin ecosystem (Ordinals, BRC20, RUNES, RGB, Nostr), a built-in DApp browser, and a trading block aggregating liquidity from Uniswap, Jupiter, Pancake, and Raydium plus cross-chain bridges. Security and management tools: watch wallets, hardware wallet support (Keypal, Trezor, Ledger), WalletConnect, multisignature, AA wallets (account abstraction), passphrase, private \"Subspace\" identities, an approval detector and token checker, batch transfers, transaction acceleration, and network fee subsidies (TRON energy rental, savings of up to 75%).\n\nThe app is available on Android and iOS, and there is a browser extension (Extension Wallet); no standalone desktop apps are offered on the download page; it supports dozens of languages including English, Chinese, Korean, Japanese, Hindi, and Spanish. Per the Google Play listing — 25M+ users since 2018; in its own materials the developer cites 35 million users and 3M+ MAU. The app is free, monetized through swap, on-ramp, and service fees. The source code of the main app is closed (only individual components were published), which is typical for this segment but sets TokenPocket apart from fully open wallets like Cake Wallet.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commissions for swaps, on-ramp and services (TRON energy rental)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TP Global Ltd",
+  "developerCountry": null,
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.30.1",
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "stakingDeFi",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "WalletConnect",
+   "Trezor",
+   "Ledger",
+   "Keypal",
+   "Uniswap",
+   "Jupiter",
+   "PancakeSwap",
+   "Raydium"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "中文",
+   "日本語",
+   "한국어",
+   "हिन्दी",
+   "español"
+  ],
+  "regions": [
+   "globally",
+   "Asia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "ELLIPAL",
+  "slug": "ellipal",
+  "website": "https://www.ellipal.com",
+  "category": "crypto",
+  "descriptionShort": "The mobile companion app for the fully air-gapped ELLIPAL Titan and Titan Mini hardware wallets: transactions are signed only via QR codes, with no USB, Wi-Fi, or Bluetooth. The app is free; the hardware device is bought separately (Titan 2.0 ~$199, Titan Mini $79).",
+  "descriptionLong": "ELLIPAL is a hardware wallet and mobile app combination from Hong Kong-based ELLIPAL Ltd (founded in 2018 per the company's own blog; specialized directories also list 2017). The Titan and Titan Mini hardware wallets are fully isolated from the network: no Wi-Fi, Bluetooth, or USB data channel — transactions are signed offline and transferred via QR codes (the device's camera and screen), and private keys are generated and stored only on the device. The mobile app is used to create and track accounts, prepare unsigned transactions, exchange crypto, and manage the portfolio; many blockchains and tokens are supported.\n\nThe product targets users who prioritize network isolation: cold storage with no network interfaces is ELLIPAL's core argument. Limitations: without buying the hardware device, the app on its own provides no cold storage; a public code audit is impossible (the code is closed), and the app's Google Play rating is low (3.7★, ~2,250 ratings, 100K+ installs), while the iOS rating is notably higher.",
+  "pricingModel": "free",
+  "priceDetails": "The application is free; hardware wallet sold separately: Titan 2.0 ~$199, Titan Mini $79",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ELLIPAL Ltd",
+  "developerCountry": "Hong Kong",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "ELLIPAL Titan",
+   "ELLIPAL Titan Mini"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "中文",
+   "日本語",
+   "한국어"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 3.7,
+  "ratingsCount": 2250,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "NGRAVE",
+  "slug": "ngrave",
+  "website": "https://www.ngrave.io",
+  "category": "crypto",
+  "descriptionShort": "Belgian company NGRAVE makes the ZERO hardware wallet (fully air-gapped, QR-code signing, biometrics) and the NGRAVE Liquid companion mobile app. ZERO is marketed as carrying the highest security certification, EAL7 — which applies to the device's operating system.",
+  "descriptionLong": "NGRAVE (founded 2018 in Belgium) offers cold storage via the ZERO hardware wallet: no USB, Bluetooth, or network connections — transactions are signed offline and transferred only via QR codes; there is a fingerprint scanner, a touchscreen, tamper-proofing mechanisms, and the NGRAVE Graphene steel backup of the seed phrase. The NGRAVE Liquid mobile app serves for portfolio tracking, preparing unsigned transactions, and connecting to the device via QR. The key marketing argument is the EAL7 (Common Criteria) certification of the device's custom secure OS; critics point out that it is the operating system that is certified, not the wallet as a whole, and the price is notably above competitors (~$498 / €398).\n\nThe app is free, but without the ZERO hardware device it cannot fulfill its main function; the ecosystem is closed (no source code published). The audience is users holding large crypto amounts for whom maximum network isolation is the priority. NGRAVE Liquid has few installs on Google Play (around 7.5K) despite a high rating, reflecting the product's niche status.",
+  "pricingModel": "free",
+  "priceDetails": "The application is free; NGRAVE ZERO hardware wallet ~$498 / €398, Graphene backup separately",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "NGRAVE",
+  "developerCountry": "Belgium",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "cryptoSupport",
+   "manualTransactions",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "NGRAVE ZERO",
+   "NGRAVE Graphene"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally",
+   "EU"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

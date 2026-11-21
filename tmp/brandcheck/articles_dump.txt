@@ -1,0 +1,32 @@
+##############################
+FILE: site/src/content/articles/best-apps-without-bank-sync.md | length: 6169
+----- block 1 -----
+- Entry in the transaction's currency: spent €45 in Berlin — record €45, converted at the rate on that date or by hand.
+- Totals in a base currency with the rate fixed: you see the original amount and its equivalent.
+- Full multi-currency: hledger keeps accounts in any currencies and computes balances for each, Firefly III stores transactions in different currencies, and onbalance supports several currencies, including crypto.
+----- block 2 -----
+onbalance is built around this scenario: an [offline-first app](/app/onbalance/) with no external integrations or bank connections, where a transaction is a single amount or attached to a project, and a forecast shows future balances per direction.
+##############################
+FILE: site/src/content/articles/crypto-portfolio-tracking.md | length: 6244
+----- block 1 -----
+A separate niche is off-chain operations that appear in no API: a cash purchase, a payment to a freelancer, a transfer between your own accounts. They fit best where you keep the rest of your budget — an offline-first app with no external integrations such as [onbalance](/app/onbalance/): several currencies including cryptocurrencies, works offline. Not a tracker replacement — just where manual trades don't get lost.
+##############################
+FILE: site/src/content/articles/e2e-encryption-in-finance-apps.md | length: 5952
+----- block 1 -----
+A real scheme is described in detail: where the key is generated, what encrypts the data, what the server sees during sync, what happens when a device is added. Such whitepapers are rare — [onbalance](/app/onbalance/), an offline personal finance app, has its whitepaper on the website. A verifiable promise, not a padlock on a logo.
+----- block 2 -----
+Without bank connections the logic is the same: an offline-first app like onbalance keeps transactions on the device, passes nothing to third parties, and syncs between your devices end-to-end. First "nothing to encrypt," then "we encrypt what we send."
+##############################
+FILE: site/src/content/articles/expense-tracker-how-to-choose.md | length: 5818
+----- block 1 -----
+Ads in a finance app are a red flag: a product earning on impressions wants your attention, not your savings, and ad networks collect behavioral data—jarring alongside your spending history. Exceptions exist: [onbalance](/app/onbalance/) in our catalog is entirely free, no ads, no in-app purchases, funded by its offline, manual-entry model. Subscriptions remain the dominant model, though—fine: a paid product tends to live longer than a free one.
+----- block 2 -----
+**Offline mode** suits a narrower crowd, but is indispensable where it matters: no-signal metro, a flight, expensive roaming. It usually comes with local storage. onbalance is a good example of the type: offline-first, manual entry, no bank connections, end-to-end encrypted sync. If you want private tracking without a bank in the loop, look for this class.
+##############################
+FILE: site/src/content/articles/local-vs-cloud-finance-storage.md | length: 6085
+----- block 1 -----
+Among verifiable examples: Actual Budget encrypts budget sync end-to-end, and onbalance stores data on the device and syncs it with end-to-end encryption — per the developer, no one can read it, including their team. A service promising both "complete privacy" and "recovery via SMS" is making at most one true statement.
+----- block 2 -----
+- **[Buckets](/app/buckets-2/)** stores budgets locally and syncs through a self-hostable relay server; one-time $64 license, no subscription.
+- **Actual Budget**: your data, your server, bank import optional.
+- **[onbalance](/app/onbalance/)**: offline-first expense tracking with no bank connections, and e2ee sync.

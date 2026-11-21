@@ -1,0 +1,842 @@
+[
+  {
+    "name": "Coinpanda",
+    "slug": "coinpanda",
+    "website": "https://coinpanda.io",
+    "category": "taxes",
+    "descriptionShort": "Coinpanda — веб-платформа для расчёта криптоналогов и отслеживания криптопортфеля. Импортирует транзакции с бирж, кошельков и блокчейнов и формирует налоговые отчёты. Отличается широким покрытием DeFi-протоколов и NFT.",
+    "descriptionLong": "Coinpanda — криптоналоговый калькулятор и трекер портфеля: пользователь подключает биржи, кошельки и адреса блокчейнов, платформа автоматически импортирует и классифицирует транзакции (включая смарт-контракты, стейкинг, NFT и 2000+ DeFi-протоколов на 150+ блокчейнах), рассчитывает налоги по методам FIFO/LIFO/ACB и экспортирует готовые налоговые формы и отчёты. Заявлена поддержка 65+ стран со специальными отчётами для США, Канады, Австралии, Великобритании, Франции, Италии, Ирландии и Японии. Работает как облачный веб-сервис, есть мобильные приложения для Android и iOS (портфель и рынок). Доступен бесплатный план для импорта и отслеживания портфеля — платить нужно только при скачивании налоговых отчётов. Для бухгалтеров предусмотрен отдельный кабинет (Accountant Suite). Ограничение — расчёты только для стран с FIFO/LIFO/ACB; цены платных планов не публикуются на статической странице и зависят от числа транзакций за налоговый год.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (импорт и трекинг портфеля бесплатно, без выгрузки отчётов); планы по числу транзакций за налоговый год: Hodler (100), Trader (1 000), Pro (3 000), Satoshi (20 000); +$0.69 за каждые 100 транзакций сверх лимита; цены планов на странице не показаны",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Coinpanda",
+    "developerCountry": null,
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "taxEstimates",
+      "investmentTracking",
+      "portfolioAnalytics",
+      "cryptoSupport",
+      "multiCurrency",
+      "reportsAndCharts",
+      "manualTransactions",
+      "autoCategorization"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Coinbase",
+      "Binance",
+      "MetaMask"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "deutsch",
+      "español",
+      "français",
+      "italiano",
+      "nederlands",
+      "português (Brasil)",
+      "svenska",
+      "norsk",
+      "suomi",
+      "dansk",
+      "polski",
+      "日本語"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено вебом 2026-11-01: страница coinpanda.io/pricing подтверждает free-план, планы Hodler 100 / Trader 1 000 / Pro 3 000 / Satoshi 20 000 транз., надбавку +$0.69 за каждые 100 транз. сверх лимита, отсутствие публичных цен и Accountant Suite (обосновывает multiUser=teams). Состав languages совпадает с 13 языковыми версиями сайта. Мобильные приложения Android/iOS подтверждены (coinpanda.io/mobile, карточка Google Play). Активность в 2026 году — по обновлениям сайта (CSS-версии от июня 2026). userScale 100k-1M согласуется с заявлением разработчика «trusted by 150k+ users» (официальный аккаунт X). Не перепроверено: «2000+ DeFi-протоколов на 150+ блокчейнах», «65+ стран», состав integrations.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://coinpanda.io/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Blockpit",
+    "slug": "blockpit",
+    "website": "https://blockpit.io",
+    "category": "taxes",
+    "descriptionShort": "Blockpit — европейская платформа для расчёта криптоналогов и отслеживания портфеля. Импортирует данные со всех крупных бирж и блокчейнов и формирует готовые налоговые отчёты. Отличается страновыми налоговыми фреймворками, разработанными в сотрудничестве с KPMG.",
+    "descriptionLong": "Blockpit (Blockpit AG, ранее поглотила Accointing) позволяет бесплатно подключить все биржи и кошельки и вести трекинг портфеля, а при покупке лицензии — получить налоговый отчёт в PDF с предварительно заполненными формами для местных налоговых органов. Поддерживаются DeFi, деривативы, стейкинг, кредитование, майнинг и NFT; лицензия разовая на один налоговый год (не подписка). Страновые фреймворки подготовлены с KPMG для Германии, Австрии, Швейцарии, Франции, Испании и США, остальные страны с методом FIFO поддерживаются напрямую. Есть B2B-продукты: White-label Tax, Financial API и соответствие DAC8, а также мобильные приложения для iOS и Android. Ограничения: отчёты только по FIFO-странам; лимит транзакций в планах относится к одному налоговому году.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free 0 €; Lite 49 € (до 50 транз.); Basic 99 € (до 1 000 транз.); Pro от 249 € (25 000+ транз.); разовая оплата за налоговый год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Blockpit AG",
+    "developerCountry": "Австрия",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxEstimates",
+      "investmentTracking",
+      "portfolioAnalytics",
+      "cryptoSupport",
+      "reportsAndCharts",
+      "manualTransactions",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english",
+      "deutsch",
+      "français",
+      "español",
+      "nederlands"
+    ],
+    "regions": [
+      "ЕС",
+      "США"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (только структурный контроль по схеме: поля, типы, enums, features, платформы, валюты в ценах — пройден). Не перепроверены: цены Lite 49 € / Basic 99 € / Pro от 249 €, год 2017, список языков, сделка с KPMG; integrations=null при заявленных интеграциях с биржами — каталог неполон, не ошибка схемы.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://blockpit.io/en/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Cryptio",
+    "slug": "cryptio",
+    "website": "https://cryptio.co",
+    "category": "taxes",
+    "descriptionShort": "Cryptio — институциональная платформа учёта цифровых активов: превращает ончейн-данные и данные бирж в бухгалтерские записи и отчётность по GAAP/IFRS. Ориентирована на банки, биржи, эмитентов стейблкоинов и бухгалтерские фирмы, а не на розничных пользователей.",
+    "descriptionLong": "Cryptio собирает и нормализует данные со 150+ блокчейнов, бирж, кастодианов и DeFi-протоколов и переводит их в бухгалтерский контур: учёт и налоги, сверка, внутренние контроли, fund administration, построитель финансовой отчётности, регуляторный центр и соответствие CARF/DAC8 и новым правилам FASB по справедливой стоимости. Данные экспортируются в ERP, банковские и риск-системы (включая отдельное решение для Oracle NetSuite); есть API-доступ. Компания сертифицирована по SOC 1 и SOC 2 Type II. Продукт корпоративный: тарифы не публикуются, продажа через демо; по сторонним обзорам базовый план начинается около $449/мес. Ограничение — не подходит физлицам для простого расчёта личных криптоналогов.",
+    "pricingModel": "subscription",
+    "priceDetails": "Тарифы не публикуются (по запросу); по сторонним данным Basic от ~$449/мес, Enterprise — индивидуально",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Cryptio",
+    "developerCountry": "Франция",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "cryptoSupport",
+      "financialStatements",
+      "reportsAndCharts",
+      "multiCurrency",
+      "autoCategorization",
+      "bankReconciliation",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "Oracle NetSuite"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Не перепроверены: цена Basic ~$449/мес — сторонние данные; SOC 1 / SOC 2 Type II, интеграция с Oracle NetSuite, год 2018.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 1",
+      "SOC 2 Type II"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Divly",
+    "slug": "divly",
+    "website": "https://divly.com",
+    "category": "taxes",
+    "descriptionShort": "Divly — криптоналоговый сервис из Швеции с сильной позицией в Скандинавии и Японии. Автоматически импортирует сделки и формирует налоговый отчёт по правилам конкретной страны. Оплата разовая за налоговый год, импорт и проверка транзакций бесплатны.",
+    "descriptionLong": "Divly (бренд компании Ragnaros AB, ранее сайт divly.net, основана в 2021 году в Стокгольме) рассчитывает налоги с криптоактивов: пользователь подключает биржи, кошельки и блокчейны, платформа автоматически обрабатывает транзакции (торговля, стейкинг и др.) и генерирует страновой налоговый отчёт с пошаговыми инструкциями по заполнению декларации. Бесплатно доступны трекинг портфеля (до 25 000 транзакций) и импорт; платно — скачивание отчёта, с опциями ручной проверки экспертом (Peace of Mind) или полного сопровождения декларирования (Full Service, также для компаний). Отчёты тарифицируются по числу транзакций за налоговый год, оплата разовая, без подписки. Сайт локализован на 13 языков (включая английский, шведский, немецкий, французский, испанский); сервис известен глубокими гидами по японскому криптоналоговому режиму. Ограничения: узкий набор страновых отчётов по сравнению с глобальными конкурентами, нет публичного API.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (трекинг до 25 000 транз.); Essential от 39 €; Peace of Mind от 99 €; Full Service от 599 € (компаниям — только Full Service); цены растут с числом транзакций (tiers до 100 / 1 000 / 10 000 / 100 000); разовая оплата за налоговый год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Ragnaros AB (бренд Divly)",
+    "developerCountry": "Швеция",
+    "yearCreated": 2021,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxEstimates",
+      "cryptoSupport",
+      "investmentTracking",
+      "portfolioAnalytics",
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english",
+      "svenska",
+      "deutsch",
+      "français",
+      "español",
+      "italiano",
+      "nederlands",
+      "dansk",
+      "norsk",
+      "suomi",
+      "polski",
+      "română",
+      "čeština"
+    ],
+    "regions": [
+      "Европа",
+      "Япония"
+    ],
+    "verificationNotes": "Проверено вебом 2026-11-01: страница divly.com/en/pricing подтверждает Free (трекинг до 25 000 транз.), Essential 39 €, Peace of Mind 99 €, Full Service 599 €, разовую оплату без подписки, tiers 100/1 000/10 000/100 000 и то, что компаниям доступен только Full Service. Страница /en/about подтверждает разработчика Ragnaros AB (орг. номер 559322-7530, Стокгольм, регистрация 15.06.2021 → yearCreated 2021). Исправлено: developer уточнён до «Ragnaros AB»; languages расширен с 2 до 13 языков по переключателю языка сайта (немецкая версия /de/pricing проверена напрямую, остальные — по переключателю). Сомнительно: японские гиды и «узкий набор страновых отчётов» не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://divly.com/en/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Summ",
+    "slug": "summ",
+    "website": "https://summ.com",
+    "category": "taxes",
+    "descriptionShort": "Summ — криптоналоговая платформа из Сиднея, до октября 2025 года известная как CryptoTaxCalculator. Автоматически категоризирует крипто- и биржевые транзакции и готовит отчёты, соответствующие местным налоговым правилам. Особенно популярна в Австралии.",
+    "descriptionLong": "Summ (ранее CryptoTaxCalculator, ребрендинг в октябре 2025 года) консолидирует крипто- и фондовые портфели, автоматически классифицирует сложные транзакции (DeFi, NFT, стейкинг) через 1000+ интеграций с биржами, кошельками и блокчейнами и формирует налоговые отчёты — в Австралии готовые для ATO, также поддерживаются США, Великобритания и другие юрисдикции. Модель оплаты — за налоговый год, с бесплатным тарифом для импорта и предпросмотра; платные планы различаются числом транзакций (по стороннему обзору: Rookie ~49 AUD за 100 транз., Hobbyist ~99 AUD за 1 000, верхние тарифы до 100 000 транз.). Платформа веб-ориентирована; заявляется партнёрство с MetaMask Tax Hub. Ограничение: актуальный прайс-лист на сайте показывается динамически, в статических источниках зафиксированы лишь часть тарифов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Rookie ~49 AUD/год (100 транз.); Hobbyist ~99 AUD/год (1 000 транз.); Investor ~249 AUD/год (по стороннему обзору); верхний тариф до 100 000 транз.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Summ (ранее CryptoTaxCalculator)",
+    "developerCountry": "Австралия",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxEstimates",
+      "cryptoSupport",
+      "investmentTracking",
+      "portfolioAnalytics",
+      "manualTransactions",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Австралия",
+      "США",
+      "Великобритания"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Не перепроверены: ребрендинг CryptoTaxCalculator → Summ (окт. 2025), домен summ.com, цены в AUD (помечены «~» как сторонние оценки), год 2018.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Bitcoin.Tax",
+    "slug": "bitcoin-tax",
+    "website": "https://bitcoin.tax",
+    "category": "taxes",
+    "descriptionShort": "Bitcoin.Tax — один из старейших криптоналоговых сервисов (запущен в 2013–2014 гг.). Рассчитывает капитальные прибыли и убытки и налоги с майнинга, трейдинга и трат криптовалюты. Имеет бесплатный тариф до 20 сделок.",
+    "descriptionLong": "Bitcoin.Tax (ранее BitcoinTaxes) импортирует историю транзакций с бирж и кошельков и рассчитывает капитальную прибыль/убыток, доход от майнинга, трат и дарений, формируя данные для налоговых форм (включая выгрузки, совместимые с TurboTax и TaxAct). Сервис ориентирован на физлиц, налоговых специалистов и фирмы — есть тарифы, позволяющие вносить транзакции клиентов. Оплата разовая за налоговый год; бесплатный план ограничен 20 торговыми транзакциями. Позиционируется как недорогое решение для больших объёмов транзакций («most cost-effective»); по стандартным возможностям заявлены методы расчёта для США, Канады (ACB, superficial losses) и Великобритании (pooling). Разработчик — CoinsTax LLC (США, Сиэтл); по данным профиля основателя сервис запущен в феврале 2014 года, копирайт на сайте ведёт отсчёт с 2013 года; компании также принадлежит трекер портфеля AllMy.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free до 20 транз.; Premium $39.95/налоговый год (до 1 000 транз.); Premium Extra $49.95/год (до 5 000); Deluxe $59.95/год (до 10 000); Trader $129–$499/год (от 50 тыс. до 1 млн транз.); Tax Professional $249/12 мес.; Tax Firm от $199/пользователь/12 мес.",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CoinsTax LLC",
+    "developerCountry": "США",
+    "yearCreated": 2013,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxEstimates",
+      "cryptoSupport",
+      "investmentTracking",
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Канада",
+      "Великобритания"
+    ],
+    "verificationNotes": "Проверено вебом 2026-11-01: страница bitcoin.tax/pricing подтверждает free-план до 20 транз. и опровергла прежние цены — исправлено на фактические: Premium $39.95 (до 1 000 транз.), Premium Extra $49.95 (до 5 000), Deluxe $59.95 (до 10 000), Trader $129–$499, профессиональные планы $249 и от $199/пользователь. Разработчик установлен по Terms & Conditions и футеру сайта: CoinsTax LLC (США, Сиэтл) — заполнено вместо null; multiUser=teams подтверждён планом Tax Firm (2–10 пользователей). Активность подтверждена (сайт работает, pricing актуален). regions дополнены Канадой и Великобританией — их методы заявлены в стандартных возможностях. Сомнительно: год запуска — копирайт сайта с 2013, профиль основателя на LinkedIn называет февраль 2014; оставлен 2013.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": "https://www.bitcoin.tax/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Awaken",
+    "slug": "awaken",
+    "website": "https://awaken.tax",
+    "category": "taxes",
+    "descriptionShort": "Awaken (Awaken Tax) — криптоналоговый сервис с сильным акцентом на DeFi: поддерживает 10 000+ dapps, пулы ликвидности, стейкинг и NFT. Позиционируется как инструмент «для крипто-нативов», работающий на уровне конкретных протоколов.",
+    "descriptionLong": "Awaken Tax (оператор Accrue Finance Inc., США, основан в 2022 году) импортирует данные с бирж (Coinbase, Binance, Kraken, Gemini, Hyperliquid), кошельков (MetaMask, Phantom, Ledger) и адресов на Ethereum, Solana, Bitcoin, Base и других сетях — через API, CSV или адрес кошелька. Сервис автоматически классифицирует операции (свопы, стейкинг, пулы ликвидности, yield farming, продажи NFT), определяет внутренние переводы, поддерживает методы FIFO/LIFO/HIFO/средней стоимости, налоговое harvest-планирование и экспорт форм IRS 8949, 1099-B, TurboTax, форматов HMRC и CRA для 55+ юрисдикций. Бесплатный план включает трекинг портфеля и предпросмотр налогов; отчёты — по годовым тарифам. Есть открытый Tax API для встраивания отчётов в другие продукты. Заявлено соответствие SOC 2.",
+    "pricingModel": "freemium",
+    "priceDetails": "Minnow $0 (100 транз., без выгрузки отчётов); Fish $99/год (300); Dolphin $199–399/год (1 000–5 000); Whale $599–999/год (10 000–50 000); Full Service от $3 000/год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Accrue Finance Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2022,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "taxEstimates",
+      "cryptoSupport",
+      "stakingDeFi",
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "manualTransactions",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Coinbase",
+      "Binance",
+      "Kraken",
+      "Gemini",
+      "Hyperliquid",
+      "MetaMask",
+      "Phantom",
+      "Ledger",
+      "TurboTax"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Не перепроверены: планы Minnow/Fish/Dolphin/Whale и цены, юрлицо Accrue Finance Inc., SOC 2, «10 000+ dapps», «55+ юрисдикций».",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 2"
+    ],
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://awaken.tax/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Ledgible",
+    "slug": "ledgible",
+    "website": "https://ledgible.io",
+    "category": "taxes",
+    "descriptionShort": "Ledgible — криптоналоговая и учётная платформа компании Verady, ориентированная на профессионалов: CPA, налоговых специалистов и институты. Покрывает сбор данных, cost basis, суб-леджеры и информационную отчётность (Form 8949, 1099, включая 1099-DA).",
+    "descriptionLong": "Ledgible (Verady, Inc., Атланта, США) — платформа корпоративного уровня для налогообложения и учёта цифровых активов: агрегирует и нормализует криптоданные, ведёт расчёт cost basis и суб-леджеры, готовит налоговые формы (8949, 1099, Schedule D, включая поддержку 1099-DA) и соответствие CARF и DAC8. Интегрируется с системами бухгалтерии и отчётности: Oracle NetSuite, QuickBooks Online, Xero, Advent Geneva, SEI, Eagle и др. Доступен бесплатный инструмент оценки налога, потребительские тарифы и тарифы для профессионалов/институтов (по сторонним данным ~$49–199 за налоговый год, для профессионалов — по объёму). Безопасность подтверждена аудитом SOC 1 и SOC 2 Type 2. Ограничение — продукт сложнее и дороже потребительских криптоналоговых калькуляторов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатная оценка налога; потребительские планы ~$49–199/налоговый год; тарифы для профессионалов и институтов — по запросу (по сторонним данным)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Verady, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "бухгалтеры",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxEstimates",
+      "cryptoSupport",
+      "investmentTracking",
+      "financialStatements",
+      "reportsAndCharts",
+      "multiCurrency",
+      "autoCategorization",
+      "bankReconciliation"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "Oracle NetSuite",
+      "QuickBooks Online",
+      "Xero",
+      "Advent Geneva"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Не перепроверены: потребительские цены ~$49–199/налоговый год — сторонние данные; SOC 1 / SOC 2 Type 2, интеграции (Oracle NetSuite, QuickBooks Online, Xero, Advent Geneva), год 2017.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 1",
+      "SOC 2 Type 2"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "TaxBit",
+    "slug": "taxbit",
+    "website": "https://www.taxbit.com",
+    "category": "taxes",
+    "descriptionShort": "TaxBit — американская платформа налоговой и регуляторной комплаенс-инфраструктуры для цифровой экономики. Автоматизирует сбор документов, cost basis и информационную отчётность для бирж, финтехов, банков и правительств. Продукт корпоративный, цены не публикуются.",
+    "descriptionLong": "TaxBit (основана в 2018 году, штаб-квартиры в Дрейпере, Юта и Сиэтле) — API-first платформа, которая принимает данные клиентов и транзакций и выдаёт готовые к подаче отчёты: онбординг с W-9/W-8 и CARF-сертификацией, TIN-матчинг в реальном времени, определение налоговой пригодности, расчёт cost basis, информационная отчётность по США, CARF и MRDP, исправление B-notice, а также продукты Taxbit AI и Reg Checker. Заявлено 70+ отчётных юрисдикций, 3 млрд обработанных транзакций за налоговый 2025 год, 50+ млн аккаунтов и 500+ компаний-клиентов (включая PayPal). Продукт не предназначен для розничных пользователей: тарифы не публикуются, продажа через демо; соответствие безопасности подтверждается SOC 2.",
+    "pricingModel": "unknown",
+    "priceDetails": "Корпоративный продукт, цены не публикуются (contact sales / демо)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "TaxBit",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "taxEstimates",
+      "cryptoSupport",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). userScale '>10M' опирается на заявление разработчика о 50+ млн аккаунтов из описания — источником в этом проходе не подтверждено. SOC 2, штаб-квартиры, статистика (3 млрд транзакций, 500+ компаний) не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 2"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Bitwave",
+    "slug": "bitwave",
+    "website": "https://www.bitwave.io",
+    "category": "taxes",
+    "descriptionShort": "Bitwave — корпоративная платформа крипто-бухгалтерии, платежей и комплаенса. Ведёт крипто-суб-леджер, синхронизируется с ERP (NetSuite, QuickBooks, Sage Intacct, Xero) и закрывает учёт DeFi, стейкинга и NFT для Web3-компаний и финансовых институтов.",
+    "descriptionLong": "Bitwave (юрлицо BitAlpha, Inc., основана в 2018 году) предназначена для предприятий и регулируемых институтов: автоматизированный крипто-суб-леджер синхронизирует транзакции с блокчейнов, бирж (Coinbase, Binance, Kraken, Gemini и др.), кастодиальных (Fireblocks, BitGo, Anchorage) и multisig-кошельков, определяет внутренние переводы, категоризирует операции и проводит их в учёт. Поддерживаются DeFi-мониторинг (Aave, Uniswap, Compound, Maker и др.), некастодиальное выставление счетов и B2B-платежи в стейблкоинах, сверка, GAAP/IFRS-отчётность, готовая к аудиту, и налоговый трекинг цифровых активов. Есть интеграции с ERP, инструменты для ИИ-агентов (CLI, MCP) и GitHub-организация. Цены не публикуются — корпоративная продажа через демо; заявлена AICPA SOC-комплаентность.",
+    "pricingModel": "unknown",
+    "priceDetails": "Корпоративные тарифы, цены не публикуются (по запросу через демо)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BitAlpha, Inc. (Bitwave)",
+    "developerCountry": null,
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "invoicing",
+      "financialStatements",
+      "bankReconciliation",
+      "autoCategorization",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "Oracle NetSuite",
+      "QuickBooks",
+      "Sage Intacct",
+      "Xero",
+      "Coinbase",
+      "Binance",
+      "Kraken",
+      "Gemini",
+      "Fireblocks",
+      "BitGo",
+      "Anchorage",
+      "Aave",
+      "Uniswap",
+      "Compound",
+      "Maker"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Не перепроверены: юрлицо BitAlpha, Inc., формулировка «AICPA SOC» (конкретный стандарт не указан), список integrations, год 2018.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "AICPA SOC"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Cryptoworth",
+    "slug": "cryptoworth",
+    "website": "https://cryptoworth.com",
+    "category": "taxes",
+    "descriptionShort": "Cryptoworth — автоматизированная крипто-бухгалтерия для бухгалтеров, CPA и CFO. Подключает 800+ бирж, кошельков и блокчейнов и превращает криптотранзакции в учётные записи, отчёты и налоговые данные.",
+    "descriptionLong": "Cryptoworth (Торонто, Канада, основана в 2017 году) автоматизирует учёт криптоактивов: подключение бирж, кошельков и блокчейнов (заявлено 800+ интеграций), расчёт cost basis, управление транзакциями, финансовая и налоговая отчётность для закрытия периода. Целевая аудитория — бухгалтерские фирмы, CPA/CA и финансовые директора, а не розничные пользователи. Тарифы подписочные и зависят от объёма; по сторонним каталогам Basic от ~$99–149/мес, бизнес-тарифы ~$300–1 000/мес, Enterprise — по запросу (актуальный прайс-лист на сайте показывается по запросу). Ограничения: интерфейс и документация англоязычны, для частных лиц избыточен.",
+    "pricingModel": "subscription",
+    "priceDetails": "Подписка: по сторонним данным Basic от ~$99–149/мес; Business-тарифы ~$300–1 000/мес; Enterprise — по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Cryptoworth",
+    "developerCountry": "Канада",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "бухгалтеры",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "financialStatements",
+      "bankReconciliation",
+      "autoCategorization",
+      "reportsAndCharts",
+      "multiCurrency",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Не перепроверены: цены ~$99–149/мес и ~$300–1 000/мес — сторонние каталоги; «800+ интеграций», год 2017.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "KoinX",
+    "slug": "koinx",
+    "website": "https://www.koinx.com",
+    "category": "taxes",
+    "descriptionShort": "KoinX — индийская криптоналоговая платформа, формирующая отчёты по правилам Индии с опцией подачи ITR с помощью эксперта. Поддерживает 800+ бирж, DeFi и NFT, работает с пользователями из 100+ стран. Есть бесплатный базовый функционал.",
+    "descriptionLong": "KoinX (основана в 2022 году в Индии Пунитом Агарвалом) рассчитывает криптоналоги: подключает 800+ бирж, кошельков и блокчейнов, обрабатывает DeFi- и NFT-транзакции, поддерживает 25 000+ активов и формирует налоговый отчёт по индийским правилам; опционально доступна assisted-подача ITR с сертифицированным бухгалтером (CA). По данным компании, платформа обработала 600+ млн транзакций и выдала 250+ тыс. налоговых отчётов для пользователей из 100+ стран. Цены зависят от числа транзакций: отчёты от ~₹115, комплекты с assisted ITR-подачей до ~₹4 250, тарифы для активных трейдеров (~₹6 097 за 5 000 транзакций); отдельно действуют глобальные тарифы. Интеграция с биржами реализуется в том числе через партнёрские приложения (например, CoinDCX). Ограничение: собственное мобильное приложение не найдено, продукт веб-ориентированный.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (базовый функционал); налоговые отчёты от ~₹115; с assisted ITR-подачей до ~₹4 250; ~₹6 097 за 5 000 транз.; глобальные тарифы отдельно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "KoinX",
+    "developerCountry": "Индия",
+    "yearCreated": 2022,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "taxEstimates",
+      "taxFiling",
+      "cryptoSupport",
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Индия",
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка в этом проходе не выполнялась (структурный контроль по схеме пройден). Сомнительно: «собственное мобильное приложение не найдено» (platforms: web) — перед публикацией проверить Google Play/App Store. Не перепроверены: цены в рупиях, «800+ бирж», «100+ стран», assisted ITR.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

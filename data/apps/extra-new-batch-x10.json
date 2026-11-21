@@ -1,0 +1,596 @@
+[
+ {
+  "name": "axio",
+  "slug": "axio",
+  "website": "https://www.axio.co.in",
+  "category": "personal-finance",
+  "descriptionShort": "Индийское приложение для автоматического учёта расходов по SMS-транзакциям: читает сообщения банков, UPI, кредитных карт и кошельков и само разносит траты по категориям. Развивается вместе с кредитными продуктами axio (Pay Later, EMI, кредитная линия). Подходит физлицам в Индии, которым важен учёт трат без ручного ввода.",
+  "descriptionLong": "axio (ранее Walnut, приложение от Daamitt, позже вошло в Capital Float и с 2022 года объединено под брендом axio / CapFloat Financial Services) автоматически отслеживает расходы, считывая SMS о транзакциях из входящих сообщений пользователя. Приложение показывает ежедневные и ежемесячные сводки трат по банковским счетам, UPI, кредитным картам и кошелькам, ведёт бюджеты и предоставляет финансовый менеджмент вместе с кредитными продуктами платформы (кредитная линия, Pay Later, EMI, персональные кредиты). Прямого подключения к банкам через Open Banking нет — вся автоматика построена на чтении SMS, поэтому за пределами Индии приложение бесполезно, а при изменении форматов SMS пользователями отмечались перебои в учёте. Доступно на Android; платформа монетизируется преимущественно через кредитные продукты, а не сам трекер.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; платформа зарабатывает на кредитных продуктах (Pay Later, EMI, кредитная линия, персональные кредиты)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "axio (CapFloat Financial Services Pvt. Ltd.)",
+  "developerCountry": "Индия",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "budgeting",
+   "autoCategorization",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Centsible",
+  "slug": "centsible",
+  "website": "https://centsible.app",
+  "category": "budgeting",
+  "descriptionShort": "Мобильное приложение конвертного (нулевого) бюджетирования: распределяет каждый доллар по «конвертам», поддерживает нерегулярные расходы с переносом остатков. Работает офлайн с опциональной синхронизацией устройств. Ориентировано на частных пользователей, которым не нужны банковские подключения.",
+  "descriptionLong": "Centsible — мобильное приложение для конвертного бюджетирования (zero-based budgeting): доход распределяется по цифровым «конвертам» (категориям), неизрасходованные средства переносятся между конвертами и месяцами. Поддерживаются отслеживание счетов к оплате с датами, повторяющиеся и раздельные (split) транзакции, сверка остатков, визуализация расходов и сравнение периодов. Прямых банковских подключений нет — операции вводятся вручную или импортируются из CSV; миграция из других бюджетных приложений не предусмотрена. Модель оплаты — разовая Lifetime-лицензия за $99.99 с офлайн-доступом и двумя годами синхронизации, после чего синхронизация нескольких устройств — по подписке $12/год; есть 34-дневный бесплатный пробный период. Доступно на iOS и Android; разработчик — Centsible Labs LLC.",
+  "pricingModel": "onetime",
+  "priceDetails": "Lifetime-лицензия $99.99 (разово, включает 2 года синхронизации); синхронизация после — $12/год; 34-дневный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Centsible Labs LLC",
+  "developerCountry": null,
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "manualTransactions",
+   "billReminders",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": null,
+  "verificationNotes": null,
+  "appStoreRating": 4.1,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://centsible.app",
+  "minRequirements": null
+ },
+ {
+  "name": "Cushion",
+  "slug": "cushion",
+  "website": "https://cushionapp.com",
+  "category": "personal-finance",
+  "descriptionShort": "Веб-приложение для фрилансеров: прогнозирует потенциальный доход по проектам и ретейнерам, отслеживает счета и привычки клиентов в оплате. Совмещает финансовые цели, бюджет и график занятости в одном таймлайне. Не подключается к банкам — все данные вводятся вручную.",
+  "descriptionLong": "Cushion — независимое веб-приложение («Peace of mind for freelancers») для фрилансеров с нерегулярным доходом. Оно показывает потенциальный доход на год вперёд по проектам с фиксированной оплатой и ретейнерам, помогает ставить минимальные, целевые и «растяжимые» финансовые цели, отслеживает выставленные счета и платёжную дисциплину клиентов, а также визуализирует график занятости, чтобы избежать перегруза; в тариф входит и учёт рабочего времени. Работает только в браузере (my.cushionapp.com), банковские подключения отсутствуют — весь ввод ручной, поэтому подойдёт тем, кто готов вести данные самостоятельно. Разрабатывается инди-разработчиком Jonnie Hallman (Нью-Йорк), публикующим открытую страницу расходов на проект. Модель — подписка с 14-дневным пробным периодом.",
+  "pricingModel": "subscription",
+  "priceDetails": "Pro $18/мес при месячной оплате ($15/мес при годовой); Supporter $24/мес ($20/мес при годовой); Subsidized $12/мес ($10/мес при годовой); 14-дневный бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cushion (Jonnie Hallman)",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "incomeTracking",
+   "goals",
+   "timeTracking",
+   "cashflowProjection",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-05. Сайт cushionapp.com доступен, продукт активно развивается (changelog, публикации разработчика); статус active подтверждён — слухи о закрытии касались другого Cushion (cushion.ai, финтех, закрыт в конце 2024). Разработчик Jonnie Hallman подтверждён (инди, независимый бутстрап). Цены взяты с официальной cushionapp.com/pricing: Pro $18/мес ($15 годовая), Supporter $24 ($20 годовая), Subsidized $12 ($10 годовая), триал 14 дней. Платформа — только web. Сомнение: реальная численность пользователей не проверена (userScale остался unknown).",
+  "minRequirements": null
+ },
+ {
+  "name": "Helm",
+  "slug": "helm",
+  "website": "https://takethehelm.app",
+  "category": "corporate-finance",
+  "descriptionShort": "Веб-инструмент краткосрочного прогноза денежного потока для малого бизнеса и бухгалтеров-консультантов. Автоматически строит прогнозы на 1, 3, 6 месяцев и год из данных QuickBooks Online, Xero и Sage Accounting, с сценарным планированием. Ключевой акцент — наглядность прогноза и работа с дебиторкой/кредиторкой.",
+  "descriptionLong": "Helm (Helm Cash Flow, Калгари, Канада) создан бухгалтерами и консультантами для малых предприятий и их советников: сервис синхронизируется с QuickBooks Online, Xero и Sage Accounting и за минуты строит визуальные прогнозы денежного потока на 1 месяц, 3 месяца, 6 месяцев и год. Каждую строку прогноза можно корректировать вручную, поддерживается неограниченное количество сценариев для сравнения путей развития, а также управление счетами к оплате и к получению (AR/AP) с одобрением планов клиентом в один клик. Модель оплаты — подписка за каждую подключённую компанию (per business connected), что делает Helm удобным для фракционных CFO и бухгалтерских фирм с несколькими клиентами; есть 14-дневный бесплатный пробный период. Работает как веб-сервис, без мобильных приложений; банковская агрегация не предусмотрена — данные приходят из учётных систем.",
+  "pricingModel": "subscription",
+  "priceDetails": "$50/мес за первую подключённую компанию (pricing per business connected); 14-дневный бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Helm (Helm Cash Flow)",
+  "developerCountry": "Канада",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "фрилансеры",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cashflowProjection",
+   "spendManagement"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks Online",
+   "Xero",
+   "Sage Accounting"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": null,
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://takethehelm.app/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Money Manager (Expense Tracker)",
+  "slug": "money-manager-expense-tracker",
+  "website": "https://money-manager.org",
+  "category": "personal-finance",
+  "descriptionShort": "Трекер личных финансов от Realbyte с двойной записью: ручной ввод операций, бюджеты по категориям, отчёты и графики. Данные хранятся локально, банковские подключения не нужны. Один из самых функциональных офлайн-трекеров для Android и iOS.",
+  "descriptionLong": "Money Manager Expense & Budget (Realbyte Inc., Южная Корея) — приложение для записи личных и деловых финансовых операций по принципу двойной записи: переводы между счетами и записи о доходах/расходах автоматически поддерживают корректность остатков. Умеет вести бюджеты по категориям и периодам, строит ежедневные, недельные и месячные отчёты и графики, позволяет прикреплять фотографии чеков к операциям, искать и фильтровать транзакции; есть настольный PC Manager для резервного копирования и правки данных. Банковские синхронизации нет — только ручной ввод, данные живут офлайн на устройстве, что ценят пользователи, не желающие отдавать доступ к счетам. Доступно на Android и iOS (на iOS также версия Money Manager Next); бесплатная версия с рекламой, платная — разовой покупкой. Год первого выпуска в источниках расходится (2010 или 2011).",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатная версия с рекламой; платная версия разовой покупкой (порядка $5–6 в зависимости от платформы)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Realbyte Inc.",
+  "developerCountry": "Южная Корея",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "budgeting",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "ads",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Money Lover",
+  "slug": "money-lover",
+  "website": "https://moneylover.me",
+  "category": "personal-finance",
+  "descriptionShort": "Популярный трекер кошельков и бюджетов от вьетнамской Finsify: ручной ввод операций, бюджеты, цели сбережений и напоминания о платежах. Премиум открывает неограниченные кошельки и синхронизацию между устройствами. Имеет банковскую синхронизацию в ряде стран Юго-Восточной Азии.",
+  "descriptionLong": "Money Lover — многофункциональный менеджер личных финансов (разработчик Finsify, Вьетнам): пользователи ведут несколько кошельков (наличные, накопления, кредитные карты), планируют бюджеты, ставят цели сбережений, добавляют повторяющиеся операции и получают напоминания о счетах; доступны детальные отчёты и веб-версия для работы из браузера. Бесплатная версия покрывает базовый учёт; разовая покупка Premium (~$19.99 Lifetime) снимает лимиты на кошельки, бюджеты, цели и включает синхронизацию между устройствами, а сервис Linked Wallet (общие кошельки) распространяется по подписке ~$2/мес. Поддерживается автоматическая загрузка транзакций из банков Вьетнама, Таиланда, Сингапура, Малайзии, Филиппин, Гонконга, Индонезии и других стран региона. Разработчик заявляет более 10 млн пользователей; приложение отмечалось как «Best Android App in 2017».",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно (базовый учёт); Premium Lifetime ~$19.99 разово; Premium Upgrade (со скидкой) $9.99; Linked Wallet ~$2/мес (подписка); иконки-паки от $1.99",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Finsify",
+  "developerCountry": "Вьетнам",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "budgeting",
+   "goals",
+   "billReminders",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально",
+   "Юго-Восточная Азия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.1,
+  "ratingsCount": 208000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Kubera",
+  "slug": "kubera",
+  "website": "https://kubera.com",
+  "category": "personal-finance",
+  "descriptionShort": "Платный веб-дашборд чистого капитала: собирает банковские и брокерские счета, криптовалюту, недвижимость, авто, доли в компаниях и долги в один личный баланс. Поддерживает международные счета и любые валюты — фиат и крипто рядом. Позиционируется как конфиденциальная альтернатива Mint без рекламы.",
+  "descriptionLong": "Kubera (основан в 2019 году основателями Webyog и Newton) — «персональный балансовый лист»: сервис агрегирует активы и обязательства пользователя — банковские и брокерские счета, акции, облигации, криптовалюту, альтернативные и частные инвестиции, недвижимость, автомобили, трасты и LLC, долги — и ежедневно обновляет единую картину чистого капитала. Отличается поддержкой международных банков и брокеров и работой с любыми валютами: фиатные и криптоактивы отображаются рядом, что делает Kubera популярным у людей, чей капитал распределён между странами и типами активов, в том числе как альтернатива закрытому Mint. Модель — плоская годовая подписка: Essentials $250/год для домохозяйства, Kubera Black $2 500/год для семейных структур с трастами и несколькими лицами; без комиссии с активов, без рекламы и без продажи данных. Работает только как веб-сервис в браузере — нативных мобильных приложений нет; банковская синхронизация есть для части институтов, редкие активы вносятся вручную.",
+  "pricingModel": "subscription",
+  "priceDetails": "Kubera Essentials $250/год (домохозяйство); Kubera Black $2 500/год (семейные структуры: несколько лиц, трасты, сущности); без комиссии с активов; 14-дневный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kubera",
+  "developerCountry": null,
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "инвесторы",
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "netWorth",
+   "investmentTracking",
+   "cryptoSupport",
+   "multiCurrency",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": null,
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-05 по вебу. Цены подтверждены по данным с kubera.com и help.kubera.com: Essentials $250/год и Kubera Black $2 500/год — запись «единый тариф $250/год» устарела, исправлено. Платформы: нативных iOS/Android-приложений нет, только веб-дашборд — platforms=[\"web\"] верно, формулировка «есть мобильные клиенты» в описании исправлена. Основание 2019 год и основатели из Webyog/Newton подтверждены (запуск в мае 2020). Сомнение: прямой доступ к kubera.com из окружения проверки не открывался (таймаут) — цены взяты из кэша поисковых источников по kubera.com; страна регистрации компании не подтверждена (developerCountry оставлен null).",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.kubera.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Empower Personal Dashboard",
+  "slug": "empower-personal-dashboard",
+  "website": "https://empower.com",
+  "category": "personal-finance",
+  "descriptionShort": "Бесплатный веб-дашборд личных финансов от Empower (бывш. Personal Capital): чистый капитал, бюджеты, денежный поток и аналитика инвестиций по привязанным счетам. Ключевая особенность — сильная инвестиционная аналитика и пенсионное планирование. Полностью построен на подключении американских банков и брокеров.",
+  "descriptionLong": "Empower Personal Dashboard (запущен в 2009 году как Personal Capital, переименован в 2023 году после приобретения компанией Empower Retirement) — бесплатный дашборд, агрегирующий банковские, кредитные, брокерские и ипотечные счета: чистый капитал с историей, бюджеты и анализ денежного потока, отслеживание комиссий фонда, доходности портфеля и прогресса к пенсионным целям. Зарабатывает сервис не на подписке, а на платных консультационных услугах по управлению капиталом (wealth management), поэтому дашборд остаётся бесплатным, но пользователям с крупными портфелями предлагаются звонки консультантов. Банковская агрегация работает для институтов США — за пределами США полноценное использование невозможно. К концу 2025 года отдельное приложение Empower Personal Dashboard было объединено с основным приложением Empower; по данным на 2020 год у Personal Capital было более 2,5 млн пользователей.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; монетизация через платные консультационные услуги wealth management (комиссия зависит от портфеля)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Empower (Empower Annuity Insurance Company of America)",
+  "developerCountry": "США",
+  "yearCreated": 2009,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "инвесторы",
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "netWorth",
+   "budgeting",
+   "expenseTracking",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "retirementPlanning",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Plaid"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Wealthica",
+  "slug": "wealthica",
+  "website": "https://wealthica.com",
+  "category": "investments",
+  "descriptionShort": "Канадский веб-дашборд инвестиций и чистого капитала: собирает счета из 20 000+ институтов, включая крипту, в единую картину с историей транзакций. Предлагает анализ комиссий, прироста капитала (ACB) и экспорт в Excel/Google Sheets. Имеет открытый API для разработчиков и надстройки «Power Ups».",
+  "descriptionLong": "Wealthica (Wealthica Financial Technology Inc., Монреаль, основана в 2015 году) — консолидирующий дашборд для канадских инвесторов: агрегирует инвестиционные, банковские и криптосчета (акции, ETF, фонды, крипта, частные инвестиции) из более чем 20 000 институтов, ведёт неограниченную историю транзакций, историю чистого капитала, анализ комиссий, дохода и прироста капитала (ACB), инструменты бюджетирования и прогресс к пенсионным целям. Данные синхронизируются через агрегаторы Yodlee, Plaid и Vezgo (500+ криптобирж, блокчейнов и кошельков); доступен экспорт в Excel, Google Sheets и Yahoo Finance, шеринг портфеля с советниками и дополнения Power Ups (например, ребалансировка Passiv). Тарифы: Connect $50/год, Unlimited Connect $75/год, Premium $150/год, Prestige $250/год, все с 14-дневным пробным периодом; базовый просмотр доступен бесплатно. Помимо продукта компания открыто продаёт тот же агрегационный стек как Investment API для разработчиков. Работает через веб и мобильные приложения; сервис заявляет 100 000+ пользователей и $49 млрд отслеживаемых активов.",
+  "pricingModel": "freemium",
+  "priceDetails": "Базовый просмотр бесплатно; Connect $50/год ($6.25/мес); Unlimited Connect $75/год ($9.99/мес); Premium $150/год ($19.99/мес); Prestige $250/год ($29.99/мес); 14-дневный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Wealthica Financial Technology Inc.",
+  "developerCountry": "Канада",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "netWorth",
+   "investmentTracking",
+   "cryptoSupport",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "budgeting",
+   "expenseTracking",
+   "retirementPlanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "Yodlee",
+   "Plaid",
+   "Vezgo",
+   "Passiv"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "Канада",
+   "США"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://wealthica.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Exirio",
+  "slug": "exirio",
+  "website": "https://www.exirio.com",
+  "category": "personal-finance",
+  "descriptionShort": "Веб-сервис учёта всех активов и долгов в одном месте с поддержкой более 40 валют — от акций и крипты до недвижимости и займов. Подключает более 12 000 банков и брокеров, но работает и на ручном вводе без обязательных привязок. Подходит экспатам и людям с активами в разных странах.",
+  "descriptionLong": "Exirio (Exirio LLC, основана в 2020 году Пьеро Политео и Давидом Мартинесом де Лечеа) — сервис управления благосостоянием: сводит инвестиции, наличные, криптовалюту, недвижимость, займы и прочие долги в единый портфель с историей доходности и сравнением активов, всё в любой из 40+ валют, что особенно удобно экспатам. Автоматический импорт транзакций и портфелей доступен для более чем 12 000 банков и брокеров (плюс криптобиржи и кошельки), но сервис полноценно работает и на ручном вводе с массовой загрузкой/выгрузкой данных; предусмотрены защищённое хранение документов, двухфакторная аутентификация и доступ для доверенных лиц (просмотр или редактирование для партнёров и советников). Тарифы: бесплатный план с одним подключением (банк/брокер или крипто-платформа) и Premium с неограниченными подключениями — $28/мес или $275/год, с 30-дневной гарантией возврата денег. Доступен через веб и нативные приложения iOS и Android.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (1 подключение к банку/брокеру или крипто-платформе); Premium $28/мес или $275/год; 30-дневная гарантия возврата денег",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Exirio LLC",
+  "developerCountry": "Румыния",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "netWorth",
+   "investmentTracking",
+   "cryptoSupport",
+   "multiCurrency",
+   "manualTransactions",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.exirio.com/pricing",
+  "minRequirements": null
+ }
+]

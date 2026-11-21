@@ -1,0 +1,824 @@
+[
+  {
+    "name": "Billy",
+    "slug": "billy",
+    "website": "https://www.billy.dk",
+    "category": "business-accounting",
+    "descriptionShort": "Billy — датское облачное бухгалтерское приложение (regnskabsprogram) для самозанятых и малого бизнеса: счета, учёт квитанций и НДС-отчётность в один клик. Работает в браузере и в мобильном приложении, развивается более 10 лет.",
+    "descriptionLong": "Billy предназначен для датских предпринимателей без бухгалтерского опыта: электронные и подписочные счета, предложения и напоминания, сканирование квитанций с телефона, автоматическая НДС-отчётность (momsindberetning) и приём карточных платежей и MobilePay по счетам. Есть банковская интеграция и импорт CSV/банковских файлов, а на старших тарифах — модуль годовой отчётности, зарплатная система и ИИ-помощник Copilot. Продукт создан в 2010 году (создатель — Toke Kruse; имя Werner Valeur фигурирует рядом с проектом как совладелец/псевдоним — источники разделяют эти имена неоднозначно) и в конце августа 2020 года приобретён группой Ageras, которая в октябре 2025 года ребрендировалась в Shine: сайт сообщает «Billy er nu en del af Shine», идёт переход к названию Shine regnskab. Работает только для датского рынка (валюта и отчётность — под датские требования); есть бесплатный тариф с жёсткими лимитами (3 счёта и 10 квитанций в месяц) и 30-дневный пробный период платных планов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free 0 kr./мес (3 счёта и 10 квитанций в месяц); Basic 160 kr./мес; Plus 295 kr./мес; Complete 595 kr./мес (12 мес. привязки, DIY-годовой отчёт включён); модули: годовой отчёт от 2 495 kr., ревизорский пакет от 4 495 kr.; 30 дней пробного периода — все цены без VAT (ekskl. moms)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Billy (Shine, ранее Ageras Group)",
+    "developerCountry": "Дания",
+    "yearCreated": 2010,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "aiAssistant",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [
+      "MobilePay"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "dansk"
+    ],
+    "regions": [
+      "Дания"
+    ],
+    "verificationNotes": "Проверено по вебу (ноябрь 2026): billy.dk и /priser/ — Free-план 3 счёта/10 квитанций в мес., цены 160/295/595 kr. без VAT, Copilot у Plus/Complete, MobilePay и банковская связь, приложения iOS/Android; сайт: «Billy er nu en del af Shine». Исправлено: категория (сайт называет продукт regnskabsprogram), владелец (покупка Ageras — авг. 2020, с окт. 2025 ребрендинг в Shine; в записи ошибочно стоял 2019 и Ageras Group), противоречие «без бесплатного тарифа» при наличии Free, из features удалён ключ bankSync вне справочника схемы. Сомнительно: атрибуция создателя (Toke Kruse / Werner Valeur как псевдоним) источниками разделяется неоднозначно; multiUser=shared и sharedAccess напрямую сайтом не подтверждены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://www.billy.dk/priser/",
+    "minRequirements": null
+  },
+  {
+    "name": "Debitoor",
+    "slug": "debitoor",
+    "website": "https://debitoor.com",
+    "category": "invoicing",
+    "descriptionShort": "Debitoor — простой европейский онлайн-инвойсинг и учёт для фрилансеров и микробизнеса, запущенный в Копенгагене в 2012 году. Продукт был по очереди куплен Visma и SumUp и в 2022 году ребрендирован в SumUp Invoices; оригинальное приложение Debitoor закрыто.",
+    "descriptionLong": "Debitoor позволял выставлять счета и предложения с настраиваемыми шаблонами, отправлять автоматические напоминания об оплате, вести расходы и работал в нескольких валютах. Программа была доступна как веб-сервис и мобильные приложения на пяти основных европейских рынках: Германии, Франции, Великобритании, Италии и Испании; исторически была бесплатная версия с лимитами и три платных плана (Premium, Premium Plus, Premium Pro). В 2015–2016 годах компания вошла в состав Visma, позже была приобретена SumUp, а в 2022 году бренд Debitoor был свёрнут. По прямой проверке (ноябрь 2026) главная страница debitoor.com отдаёт замороженную промо-страницу 2022 года (HTTP 200, Last-Modified июнь 2022, в оформлении SumUp) без редиректа, а страница sign-up сообщает «Debitoor is now SumUp Invoices». Актуальных подписок и обновлений Debitoor больше не существует.",
+    "pricingModel": "freemium",
+    "priceDetails": "Продукт закрыт (ребрендинг в SumUp Invoices в 2022); исторически: бесплатный план с лимитами и платные Premium, Premium Plus, Premium Pro",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Debitoor ApS (позже Visma, затем SumUp)",
+    "developerCountry": "Дания",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2022,
+    "latestVersion": null,
+    "status": "discontinued",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "manualTransactions",
+      "billReminders",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "deutsch",
+      "français",
+      "italiano",
+      "español"
+    ],
+    "regions": [
+      "Германия",
+      "Франция",
+      "Великобритания",
+      "Италия",
+      "Испания"
+    ],
+    "verificationNotes": "Проверено по вебу (ноябрь 2026): закрытие и ребрендинг в SumUp Invoices (2022) подтверждаются (sign-up: «Debitoor is now SumUp Invoices»); debitoor.com отдаёт замороженную страницу (HTTP 200, Last-Modified июнь 2022) — исправлено утверждение о редиректе главной. status=discontinued и yearLatestRelease=2022 согласованы. Сомнительно: точная дата последнего релиза напрямую по сторе не проверялась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Bokio",
+    "slug": "bokio",
+    "website": "https://www.bokio.se",
+    "category": "business-accounting",
+    "descriptionShort": "Bokio — шведская онлайн-платформа «банк и бухгалтерия в одном»: автоматизированный учёт, счета и e-счета, зарплата и бизнес-счёт с картой. Ориентирована на односотрудниковые компании и малый бизнес Швеции и Великобритании.",
+    "descriptionLong": "Bokio автоматически предлагает проводки по банковским транзакциям с готовыми шаблонами, закрывает год, формирует НДС-отчёты и NE-bilaga для частных предпринимателей, считает налоги, отпускные и социальные взносы по зарплате с прямой уплатой в Skatteverket. Встроены выставление счетов, e-счета и предложений, корпоративный счёт (Bokio Företagskonto), bankgiro, Swish, международные платежи и корпоративная карта с кэшбэком на старшем тарифе; для ООО доступна годовая отчётность по K2 через интеграцию с Årsredovisning Online. Компания Bokio Group AB основана в Гётеборге в 2015 году, сервис заявляет более 40 000 предпринимателей-пользователей. Работает как веб-сервис; отдельные приложения не заявлены. Из ограничений — привязка к шведским (и британским) правилам учёта и отсутствие бесплатного тарифа: все планы платные, есть 14-дневный пробный период.",
+    "pricingModel": "subscription",
+    "priceDetails": "Basic 319 SEK/мес (269 при годовой оплате); Premium 409 (359); Business 509 (459); Plus 599 SEK/мес; 14 дней бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bokio Group AB",
+    "developerCountry": "Швеция",
+    "yearCreated": 2015,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "payroll",
+      "autoCategorization",
+      "reportsAndCharts",
+      "taxFiling",
+      "clientPayments"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [
+      "Klarna",
+      "Stripe",
+      "PayPal",
+      "Shopify",
+      "Zapier",
+      "Wise",
+      "Zettle",
+      "Mynt"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "svenska",
+      "english"
+    ],
+    "regions": [
+      "Швеция",
+      "Великобритания"
+    ],
+    "verificationNotes": "Машинная проверка схемы пройдена. pricingUrl уточнён с главной страницы на /priser/ (HTTP 200). Ключевые факты (цены SEK, регионы, интеграции) по вебу в этом проходе не перепроверялись; отдельное сомнение: актуальность Великобритании в regions — возможное закрытие UK-версии в источниках не проверялось.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.bokio.se/priser/",
+    "minRequirements": null
+  },
+  {
+    "name": "FreeAgent",
+    "slug": "freeagent",
+    "website": "https://www.freeagent.com",
+    "category": "business-accounting",
+    "descriptionShort": "FreeAgent — британская облачная бухгалтерия для фрилансеров, подрядчиков и микробизнеса: счета, банковские выписки, НДС и самостоятельная подача Self Assessment и Corporation Tax в HMRC. Принадлежит NatWest Group и бесплатна для клиентов её банков.",
+    "descriptionLong": "FreeAgent автоматически импортирует банковские транзакции (bank feeds), ведёт счета и сметы, расходы, показывает в реальном времени, сколько налога причитается, и позволяет подавать декларации Self Assessment, НДС (включая Making Tax Digital) и Corporation Tax напрямую в HMRC; партнёры могут подавать отдельные Self Assessment из одного аккаунта. Доступен с веба и через официальные приложения для iOS и Android с биометрическим входом; для сторонних разработчиков есть публичный API (dev.freeagent.com). Компания основана в Эдинбурге в 2007 году и в 2018-м куплена NatWest Group (~£53 млн); заявлялось более 200 000 пользователей. Подписка стоит около £33/мес (со скидками на первые месяцы), но полностью бесплатна для бизнес-клиентов NatWest, RBS, Mettle и Ulster Bank. Ограничение — фокус на британском (и частично американском) налоговом праве.",
+    "pricingModel": "subscription",
+    "priceDetails": "около £33/мес (скидки ~50% на первые 6 месяцев); бесплатно для бизнес-клиентов NatWest, RBS, Mettle, Ulster Bank; US-версия ~$27/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "FreeAgent (NatWest Group)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2007,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "bankReconciliation",
+      "reportsAndCharts",
+      "taxEstimates",
+      "taxFiling",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания",
+      "США"
+    ],
+    "verificationNotes": "Машинная проверка схемы пройдена. Исправлено: из audience удалены «инвесторы» — противоречили собственному описанию записи («для фрилансеров, подрядчиков и микробизнеса»). Цена £33/мес, владение NatWest, наличие бухгалтеров в аудитории и рейтинги по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.freeagent.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "IRIS KashFlow",
+    "slug": "kashflow",
+    "website": "https://www.kashflow.com",
+    "category": "business-accounting",
+    "descriptionShort": "KashFlow (IRIS KashFlow) — британская облачная бухгалтерия для малого бизнеса и подрядчиков: счета с напоминаниями, банковские выписки, MTD-подача НДС в HMRC и отдельный зарплатный модуль. Одна из первых SaaS-бухгалтерий Великобритании (2005), с 2013 года принадлежит IRIS.",
+    "descriptionLong": "KashFlow закрывает полный цикл малого бизнеса: настраиваемые счета и предложения с авто-напоминаниями о просрочке, банковские выписки со сверкой, более 50 отчётов, настраиваемый дашборд, учёт пробега и фотографирование чеков, мультивалютность в плане Business, соответствие CIS Domestic Reverse Charge и подача НДС напрямую в HMRC по правилам Making Tax Digital. Приём платежей — кнопки KashFlow Payments / IRIS Pay и интеграции GoCardless, Square, Global Payments; зарплата ведётся в отдельном продукте KashFlow Payroll плюс услуга Managed Payroll. Для разработчиков есть SOAP API и интеграция Zapier; есть бесплатное мобильное приложение. Основана Дуэйном Джексоном в 2005 году, продана IRIS в 2013-м; заявляется 58 000 британских компаний-клиентов. Работает только с британской отчётностью; бесплатные пробный период и демо — без карты.",
+    "pricingModel": "subscription",
+    "priceDetails": "Starter £13.50/мес; Business £27.50/мес (промо-цены первых месяцев); годовых: Starter £162, Business £291.50 + VAT; бесплатный пробный период",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "KashFlow Software Ltd (IRIS)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2005,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "billReminders",
+      "receiptScanning",
+      "bankReconciliation",
+      "multiCurrency",
+      "payroll",
+      "reportsAndCharts",
+      "clientPayments",
+      "taxFiling",
+      "timeTracking"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [
+      "Zapier",
+      "GoCardless",
+      "Square",
+      "Global Payments"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Машинная проверка схемы. Исправлено: из features удалён ключ bankSync, отсутствующий в справочнике features схемы (синхронизация банков отражена отдельным полем bankSync=yes); pricingUrl уточнён до /pricing/ (HTTP 200). Промо-цены £13.50/£27.50 и число клиентов 58 000 по вебу не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.kashflow.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "bexio",
+    "slug": "bexio",
+    "website": "https://www.bexio.com",
+    "category": "business-accounting",
+    "descriptionShort": "bexio — швейцарская бизнес-платформа для МСП, объединяющая счета, двойную бухгалтерию, CRM и зарплату в одном веб-сервисе. Основана в 2013 году (как easySYS, ребрендинг в 2015), используется около 100 000 швейцарских малых компаний.",
+    "descriptionLong": "bexio стартует с выставления счетов, предложений и управления контактами (план Start), а старшие тарифы добавляют полную двойную бухгалтерию, автоматическую банковскую сверку (банковский модуль с подключением счетов) и расчёт зарплаты с отчислениями по швейцарским правилам; дополнительно доступны модули bexio Pay для управления расходами и большой Marketplace интеграций. Цены зависят от числа пользователей: входной тариф заявлен от CHF 35/мес, тариф для ~15 пользователей Ultimate — около CHF 119/мес, зарплата и другие модули — платные надстройки; есть 30-дневный пробный период, бесплатной версии нет. Компания bexio AG базируется в Рапперсвиле (Швейцария), инвесторы включают Swiss Life. Для сторонних разработчиков есть публичный REST API (developers.bexio.com, docs.bexio.com) с песочницей. Ограничение — продукт ориентирован почти исключительно на швейцарский рынок.",
+    "pricingModel": "subscription",
+    "priceDetails": "Start от CHF 35/мес (по промо от CHF 24.50); Ultimate ~CHF 119/мес (~15 пользователей); зарплата +CHF 7–25/мес; bexio Pay +CHF 14/мес; 30 дней бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "bexio AG",
+    "developerCountry": "Швейцария",
+    "yearCreated": 2013,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "payroll",
+      "bankReconciliation",
+      "reportsAndCharts",
+      "sharedAccess",
+      "spendManagement"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "yes",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "deutsch",
+      "français",
+      "english"
+    ],
+    "regions": [
+      "Швейцария"
+    ],
+    "verificationNotes": "Машинная проверка схемы. Исправлено: из features удалён ключ bankSync вне справочника схемы. Страницу тарифов проверить не удалось (bexio.com отдаёт 403 для curl-запроса) — pricingUrl оставлен null. Мобильные приложения bexio (iOS/Android) не проверялись — в platforms оставлен только web.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Fiken",
+    "slug": "fiken",
+    "website": "https://fiken.no",
+    "category": "business-accounting",
+    "descriptionShort": "Fiken — норвежское облачное бухгалтерское приложение «для самых простых»: счета (в т.ч. EHF), полный учёт, автоматическая налоговая и годовая отчётность, зарплата и банковская связь. По данным компании, более 130 000 норвежских компаний — от ENK до AS и объединений.",
+    "descriptionLong": "Fiken ведёт полный бухгалтерский учёт: неограниченные счета (email и EHF e-faktura), предложения, фотосканирование квитанций с предложением проводки, выгрузка налоговой декларации (skattemelding), годового отчёта и aksjonærregisteroppgaven прямо из сервиса, зарплата и пенсия для компаний с сотрудниками, подключение банковского счёта и проектный учёт. Модель простая: одна базовая цена 219 NOK/мес без привязки и без скрытых платежей, дополнительные функции (банковская связь, проектный учёт, KID, API, время, зарплата, командировки) — по 69–99 kr/мес на пользователя, годовая отчётность — фиксированный годовой сбор; 30 дней бесплатно без автопродления. Компания Fiken AS основана в Осло в 2014 году Бендиком Гиллом Баккеном. Поддержка — живые люди без чат-ботов; интерфейс и отчётность только на норвежском, под норвежские требования.",
+    "pricingModel": "subscription",
+    "priceDetails": "219 NOK/мес (без VAT, без привязки); доп. модули 69–99 kr/мес; skattemelding ENK 1 290 kr/год, для AS 1 590 kr/год; 30 дней бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Fiken AS",
+    "developerCountry": "Норвегия",
+    "yearCreated": 2014,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "autoCategorization",
+      "receiptScanning",
+      "payroll",
+      "reportsAndCharts",
+      "taxFiling",
+      "timeTracking",
+      "expenseReports"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "norsk"
+    ],
+    "regions": [
+      "Норвегия"
+    ],
+    "verificationNotes": "Машинная проверка схемы. Исправлено: из features удалён ключ bankSync вне справочника схемы (поле bankSync=yes осталось). Цены 219 NOK, число компаний 130 000 и детали модулей по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://fiken.no/priser/",
+    "minRequirements": null
+  },
+  {
+    "name": "InvoiceShelf",
+    "slug": "invoiceshelf",
+    "website": "https://invoiceshelf.com",
+    "category": "invoicing",
+    "descriptionShort": "InvoiceShelf — self-hosted open-source веб-приложение для выставления счетов: счета и сметы, платежи, расходы, портал клиентов и мультикомпанийность. Это поддерживаемое сообществом продолжение заброшенного проекта Crater, созданное в январе 2024 года.",
+    "descriptionLong": "InvoiceShelf ставится на собственный сервер (PHP/Laravel, 3.x требует PHP 8.4+, MySQL/MariaDB, PostgreSQL или SQLite; официальные Docker-образы) и покрывает счета и сметы с экспортом в PDF, повторяющиеся счета, регистрацию платежей и задолженность по клиентам, учёт расходов, налогов и бизнес-отчётность, а также клиентский портал. Поддерживается несколько компаний с разграничением ролей команды; в 3.x добавляются модуль закупок, напоминания об оплате и e-invoicing по EN 16931 (ZUGFeRD/Factur-X, UBL/Peppol в планах). Лицензия — AGPL-3.0; проект активно развивается (стабильная ветка 2.x, альфа 3.x, ~1.9k звёзд на GitHub), переводы — через Crowdin. Продукт бесплатен и не имеет официальной облачной подписки; пользователей нужно технически обслуживать самостоятельно.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно, self-hosted; официальной облачной версии не заявлено",
+    "openSource": true,
+    "license": "AGPL-3.0",
+    "sourceUrl": "https://github.com/InvoiceShelf/InvoiceShelf",
+    "developer": "InvoiceShelf (сообщество; форк Crater)",
+    "developerCountry": null,
+    "yearCreated": 2024,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.4.7 (стабильная) / 3.0.0-alpha.15 (пре-релиз)",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "manualTransactions",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по вебу (ноябрь 2026): GitHub API — license AGPL-3.0, репозиторий создан 2024-01-26, ~1877 звёзд (в записи ~1.9k), релизы 2.4.7 (2026-10-21) и 3.0.0-alpha.15 (2026-10-26) — latestVersion и yearLatestRelease=2026 верны; composer.json ветки master: PHP ^8.4; сайт invoiceshelf.com — «Open-source invoicing you can self-host». Расхождений не найдено, значения не менялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "PHP 8.4+ (для 3.x); MySQL/MariaDB, PostgreSQL или SQLite; Docker поддерживается"
+  },
+  {
+    "name": "InvoicePlane",
+    "slug": "invoiceplane",
+    "website": "https://invoiceplane.com",
+    "category": "invoicing",
+    "descriptionShort": "InvoicePlane — self-hosted open-source приложение на PHP (CodeIgniter) для управления счетами, клиентами и платежами без подписочных тарифов. Развивается командой добровольцев, лицензия MIT.",
+    "descriptionLong": "InvoicePlane устанавливается на собственный веб-сервер и закрывает базовые потребности фрилансера: счета и предложения, управление клиентами и контактами с историей транзакций, товары, проекты и задачи, регистрация платежей с напоминаниями и интеграциями платёжных шлюзов, настраиваемые шаблоны и темы, финансовая отчётность. Это классический PHP-проект (загрузка файлов, настройка ipconfig.php, установщик; Docker для разработки), без облачной версии и автоматических банковских загрузок — всё вводится вручную. Проект ведётся с 2014 года (репозиторий; изначально связан с Kovah.de), поддерживается волонтёрами и активно обновляется: последний релиз v1.7.2 закрыл около 40 проблем, включая критическую RCE-уязвимость. Лицензия MIT; название и логотип — под копирайтом проекта.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно, self-hosted; платных тарифов нет",
+    "openSource": true,
+    "license": "MIT",
+    "sourceUrl": "https://github.com/InvoicePlane/InvoicePlane",
+    "developer": "InvoicePlane (команда добровольцев; изначально Kovah.de)",
+    "developerCountry": null,
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.7.2",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "manualTransactions",
+      "reportsAndCharts",
+      "timeTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Машинная проверка схемы пройдена. Ключевые факты (v1.7.2, MIT, релиз 2026, история с RCE) по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "community",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "PHP-хостинг с веб-сервером и MySQL; установка через инсталлятор или Docker"
+  },
+  {
+    "name": "SolidInvoice",
+    "slug": "solidinvoice",
+    "website": "https://solidinvoice.co",
+    "category": "invoicing",
+    "descriptionShort": "SolidInvoice — open-source платформа инвойсинга для фрилансеров и малого бизнеса на Symfony: счета и сметы, повторяющиеся счета, онлайн-платежи через Stripe и PayPal, REST API и 2FA. Доступна бесплатно для self-hosted и как хостингованная версия за $8/мес.",
+    "descriptionLong": "SolidInvoice (проект SolidWorx, ведётся с 2012 года) конвертирует сметы в счета одним кликом, поддерживает повторяющиеся счета, несколько валют и налогов, восемь PDF-шаблонов, автоматическое определение просрочек и напоминания об оплате. Есть управление клиентами с пользовательскими полями и мультиарендностью, ролевой доступ, 2FA (TOTP) и вход через Google; приём онлайн-платежей — Stripe, PayPal и другие шлюзы через Payum. Для автоматизаций — REST API на API Platform с токен-аутентификацией и встроенный MCP-сервер для ИИ-агентов, плюс интеграция поиска Meilisearch и уведомления email/SMS/chat. Требования: PHP 8.4+ (Symfony), MySQL/MariaDB или PostgreSQL; установки — Docker, Homebrew, бинарник или из исходников. Модель open-core: self-hosted бесплатно, хостингованная версия $8/мес. Проект небольшой (около 1k звёзд на GitHub) и требует собственных технических ресурсов при self-hosted.",
+    "pricingModel": "open-core",
+    "priceDetails": "Self-hosted бесплатно (MIT); хостингованная версия $8/мес",
+    "openSource": true,
+    "license": "MIT",
+    "sourceUrl": "https://github.com/SolidInvoice/SolidInvoice",
+    "developer": "SolidWorx",
+    "developerCountry": null,
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.1.2",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "manualTransactions",
+      "multiCurrency",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Stripe",
+      "PayPal",
+      "Meilisearch"
+    ],
+    "dataExport": "partly",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Машинная проверка схемы пройдена. Ключевые факты (v3.1.2, MIT, хостингованная версия $8/мес, MCP-сервер) по вебу в этом проходе не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "PHP 8.4+ (Symfony), MySQL/MariaDB или PostgreSQL; Docker, Homebrew или бинарник"
+  },
+  {
+    "name": "OpenSourceBilling",
+    "slug": "opensourcebilling",
+    "website": "https://opensourcebilling.org",
+    "category": "invoicing",
+    "descriptionShort": "OpenSourceBilling (OSB) — open-source биллинг-система на Ruby on Rails от компании vteams: счета и сметы, повторяющиеся счета, приём платежей через PayPal и карты, отчёты и учёт времени. Есть self-hosted версия (GPL-3.0) и платные услуги установки и доработки.",
+    "descriptionLong": "OSB создаёт и рассылает счета и сметы (с конвертацией смет в счета и PDF-экспортом), поддерживает повторяющиеся счета, частичные платежи через PayPal и банковские карты, мультикомпанийность, несколько языков и валют. Встроены дашборд с графиками, полнотекстовый поиск на Elasticsearch, учёт рабочего времени с выставлением счетов по часам, клиентский портал, отчёты по платежам, дебиторке и продажам, а также импорт из FreshBooks и QuickBooks. Стек: Ruby on Rails 6.0.2, Ruby 2.7.1, MySQL, Elasticsearch, delayed_job, wkhtmltopdf, Docker. Репозиторий ведётся с 2013 года (~774 звезды); последний помеченный релиз — v2.2-release 2020 года, при этом коммиты продолжаются в 2026-м. Облачной подписки нет: vteams продаёт установку (~$149), поддержку и кастомизацию (от $69). Проект подходит тем, кто готов обслуживать Rails-приложение самостоятельно.",
+    "pricingModel": "open-core",
+    "priceDetails": "Self-hosted бесплатно (GPL-3.0); платные услуги vteams: установка ~$149, доработки от $69",
+    "openSource": true,
+    "license": "GPL-3.0",
+    "sourceUrl": "https://github.com/vteams/open-source-billing",
+    "developer": "vteams",
+    "developerCountry": null,
+    "yearCreated": 2013,
+    "yearLatestRelease": 2020,
+    "latestVersion": "2.0 (в README); релиз v2.2-release",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "manualTransactions",
+      "timeTracking",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [
+      "PayPal",
+      "Elasticsearch",
+      "FreshBooks",
+      "QuickBooks"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Машинная проверка схемы пройдена. Сомнительно: status=active при последнем тегированном релизе 2020 года (коммиты в 2026 заявлены в описании, но по GitHub API в этом проходе не проверялись); цены услуг vteams не проверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "community"
+    ],
+    "importFormats": [
+      "FreshBooks",
+      "QuickBooks"
+    ],
+    "pricingUrl": null,
+    "minRequirements": "Ruby 2.7.1, Rails 6.0.2, MySQL, Elasticsearch, wkhtmltopdf; Ubuntu/Windows, Docker"
+  },
+  {
+    "name": "Akaunting",
+    "slug": "akaunting",
+    "website": "https://akaunting.com",
+    "category": "business-accounting",
+    "descriptionShort": "Akaunting — бесплатная онлайн-бухгалтерия для малого бизнеса и фрилансеров с self-hosted установкой или облачным сервисом: счета, расходы, бюджеты, банк и клиенты. Открытый код под Business Source License, более 10 тыс. звёзд на GitHub.",
+    "descriptionLong": "Akaunting закрывает базовый учёт малого бизнеса: счета и платежи, расходы и доходы, бюджеты, банковские транзакции, отчёты (включая profit & loss), клиентский портал и магазин модулей (App Store) для расширения — от зарплаты до CRM-функций. Технически это Laravel/Vue-приложение с RESTful API, ставящееся на собственный сервер (PHP 8.2+, MariaDB/MySQL/PostgreSQL/SQLite) либо доступное как облачный сервис; разработчики из компании Akaunting (основана в 2017 году, Стамбул). Версия 3.x активно развивается — последний релиз 3.3.0 вышел в октябре 2026 года. Важный нюанс: код публичен, но лицензирован под Business Source License (BSL 1.1), а не классической OSI-лицензией; self-hosted ядро бесплатно, однако production-использование по BSL ограничено (не более 2 пользователей, 1 компании и 1000 счетов; через 4 года после публикации версия переходит под GPLv3), а заработок — на облачных тарифах, on-premise-планах и платных модулях. По сторонним обзорам, у проекта более 500 000 пользователей за время существования.",
+    "pricingModel": "open-core",
+    "priceDetails": "Self-hosted (on-premise): Standard бесплатно, Premium $72/год, Elite $168/год, Ultimate $504/год, lifetime-лицензии $756–5 292; облако: Standard $12/мес ($8 при годовой оплате), Premium $36 ($24), Elite $84 ($56), Ultimate $218/мес (по akaunting.com/plans, ноябрь 2026); платные модули в App Store",
+    "openSource": true,
+    "license": "BSL (Business Source License)",
+    "sourceUrl": "https://github.com/akaunting/akaunting",
+    "developer": "Akaunting",
+    "developerCountry": "Турция",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.3.0",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "budgeting",
+      "payroll",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "unknown",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по вебу (ноябрь 2026): LICENSE.txt в репо — BSL 1.1, лицензиар Akaunting Inc (raw-файл); релиз 3.3.0 от 2026-10-27 — latestVersion/yearLatestRelease верны; репо создан 2017-06-21 (yearCreated=2017 ок), 10 261 звезда. Исправлено: priceDetails (найдены тарифы akaunting.com/plans: облако $12–218/мес, on-premise Standard бесплатен) и добавлены ограничения BSL (≤2 пользователей/1 компания/1000 счетов, → GPLv3 через 4 года). Сомнительно: openSource=true оставлен по определению схемы (код публичен), но BSL — не OSI-лицензия; developerCountry «Турция» — в ToS юрлицо «Akaunting Inc» (возможно, США), офис по Tracxn — Стамбул; akaunting.com напрямую не открылся (Cloudflare), цены взяты из поисковой выдачи официальных страниц; userScale 100k-1M опирается на «>500k пользователей по сторонним обзорам» — не проверено; multiUser оставлен null.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "community",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "PHP 8.2+, Node.js 18/20, MariaDB/MySQL/PostgreSQL/SQLite, Apache/Nginx/IIS"
+  }
+]

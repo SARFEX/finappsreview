@@ -1,0 +1,759 @@
+[
+ {
+  "name": "Belarusbank",
+  "slug": "belarusbank",
+  "website": "https://belarusbank.by",
+  "category": "payments",
+  "descriptionShort": "The mobile app of Belarusbank ASB (OJSC), Belarus's largest state bank. It lets you pay for services through ERIP, make card-to-card transfers, and manage cards and deposits. Since 2024 the bank has been rolling out a unified 'Online Bank' platform and gradually migrating customers from the classic 'M-Banking'; at the time of review, the old service was still listed on the bank's website.",
+  "descriptionLong": "The app combines the services of 'M-Banking' and 'M-Business': payments in the ERIP system, card-to-card transfers from any bank, balance and history viewing, managing cards, deposits, and loans, and a 'Templates' section for quick payments. It works with a bank account, and there is a PWA version of the online bank that requires no store installation. Platforms: Android, iOS, AppGallery, and web.\nLimitations: the service is intended exclusively for Belarusbank customers. New features (fingerprint login, quick balance view) appeared later than at commercial banks, which is reflected in comparatively low Google Play ratings (about 2.6–2.8 out of 5 with 100 thousand+ installs). The app was developed by the Minsk company SoftClub (package by.softclub.belarusbank), though the bank itself is listed as the developer on Google Play.",
+  "pricingModel": "free",
+  "priceDetails": "For free; individual operations - according to bank tariffs (for example, push notifications in M-banking became paid from October 1)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "OJSC \"ASB Belarusbank\"",
+  "developerCountry": "Belarus",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Belarus"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 2.6,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Mbank",
+  "slug": "mbank",
+  "website": "https://mbank.kg",
+  "category": "payments",
+  "descriptionShort": "The mobile banking app of MBank OJSC (Kyrgyzstan), positioned as a 'bank in your phone' and the country's most popular mobile banking service. It lets you open cards online, transfer money, pay for services, and take out online loans and installments. According to the bank, it has been installed more than 3 million times and ranks in Google Play's top 5 free apps in Kyrgyzstan.",
+  "descriptionLong": "The MBANK app is the digital bank's main channel: online loans, transfers, cards, deposits, investments, installments, cashback, and 24/7 support. The bank was the first in Kyrgyzstan to use facial recognition to protect funds; in 2023 the app was noted in an Economist study as one of the best mobile banking apps. More than 5.5 million installs are claimed across Google Play and the App Store combined.\nLimitations: the service is tied to a Kyrgyzstan-registered bank and works mainly in the local market. In reviews, users complain about periodic glitches and app crashes. The bank itself traces its history to 1990 (as the successor of the USSR's Zhilsotsbank's Kirgiz office), with the MBANK digital model developing since the late 2010s.",
+  "pricingModel": "free",
+  "priceDetails": "For free; loans, installments and individual transactions - according to bank tariffs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "OJSC \"Mbank\"",
+  "developerCountry": "Kyrgyzstan",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "goals",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian",
+   "Kyrgyz",
+   "english"
+  ],
+  "regions": [
+   "Kyrgyzstan"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "chat",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Alif",
+  "slug": "alif",
+  "website": "https://alif.tj",
+  "category": "payments",
+  "descriptionShort": "The mobile app of the Tajik fintech ecosystem Alif (Alif Bank OJSC) under the slogan 'instead of ten apps'. It combines transfers to 190+ countries, payment for more than 3,500 services, QR payments in stores, multi-currency Visa/Mastercard cards, and repayment of the 'nasiya' installment plan. It is aimed primarily at individuals in Tajikistan.",
+  "descriptionLong": "The Alif app lets you send transfers without opening an account (including between Russia and Tajikistan with 3D Secure), pay for mobile, internet, and utilities, pay by QR code, set up autopayments, manage deposits, and buy airline tickets and goods in Alif Shop (20,000+ items). Identification is done online, with no office visit. There is a web version, Alif Online, and a separate product for businesses, Alif Business. NBT license No. 0000114 dated January 3, 2020; a member of Tajikistan's Deposit and Savings Insurance Fund.\nLimitations: full functionality is tied to Tajikistan; rates are published as separate PDF documents rather than on a pricing page. The app itself is described as free.",
+  "pricingModel": "free",
+  "priceDetails": "For free; commissions and tariffs for transfers, card payments and installment plans - in PDF “Documents and tariffs” on alif.tj",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "OJSC \"Alif Bank\" (Alif)",
+  "developerCountry": "Tajikistan",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian",
+   "Tajik"
+  ],
+  "regions": [
+   "Tajikistan"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Uzum Bank",
+  "slug": "uzum-bank",
+  "website": "https://uzumbank.uz",
+  "category": "payments",
+  "descriptionShort": "The mobile banking app of Uzbekistan's Uzum ecosystem. After online identification, it issues a free virtual card and lets you transfer money, save, and pay for services within the Uzum ecosystem (marketplace, Tezkor). Available on Android and iOS.",
+  "descriptionLong": "Uzum Bank is the digital bank of the Uzum ecosystem (VesofTech, Tashkent). The bank started as Apelsin in 2020 and received Central Bank of Uzbekistan license No. 88 under the name Uzum Bank on November 28, 2022. The app offers virtual cards, savings, transfers, and integration with the Uzum Market marketplace; on the App Store it holds a rating of about 4.8 (on the regional page).\nLimitations: the service targets the Uzbekistan market and the ecosystem's customer base; there is no independent data on user numbers. Reviews mention complaints about advertising within the ecosystem and login problems after updates.",
+  "pricingModel": "free",
+  "priceDetails": "For free; tariffs for cards and transactions - according to the bank’s conditions",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC \"Uzum Bank\" (VesofTech)",
+  "developerCountry": "Uzbekistan",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers",
+   "goals"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian",
+   "oʻzbekcha"
+  ],
+  "regions": [
+   "Uzbekistan"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "phone",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CONTACT",
+  "slug": "contact",
+  "website": "https://contact-sys.com",
+  "category": "payments",
+  "descriptionShort": "One of Russia's first money transfer systems, operating from 1999, with a network of hundreds of thousands of payout points in 180+ countries. After the license of QIWI Bank JSC was revoked in February 2024, the system suspended operations. The app and transfers are currently unavailable.",
+  "descriptionLong": "CONTACT started in 1999 with the participation of Novy Vek ACB and was the first in Russia to enter the money transfer market without requiring an account; from 2015 it belonged to the QIWI group and operated under the QIWI Bank brand. The system allowed sending transfers in cash, to accounts and cards, and online via the website and the 'CONTACT Money Transfers' mobile app, with over 500,000 service points claimed in more than 180 countries.\nLimitations and current status: on February 21, 2024, the Bank of Russia revoked the license of QIWI Bank JSC, after which transfers and payments through CONTACT ceased. The app had been removed from Google Play back in 2022 (sanctions) and remained available on RuStore (package ru.qiwi.contact), but no longer works with the service.",
+  "pricingModel": "unknown",
+  "priceDetails": null,
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC QIWI Bank (QIWI Bank)",
+  "developerCountry": "Russia",
+  "yearCreated": 1999,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "CIS",
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Unistream",
+  "slug": "yunistrim",
+  "website": "https://www.unistream.ru",
+  "category": "payments",
+  "descriptionShort": "A Russian money transfer and payment system operating since 2001; since 2006, a separate bank, UNISTREAM CB JSC. It lets you send transfers online from a card of any bank and through a branch network, with more than 100 thousand service points claimed. In 2023 it was added to the US SDN sanctions list, after which the app was removed from Google Play.",
+  "descriptionLong": "The Unistream system appeared in 2001 as the money transfer division of Yuniastrum Bank and became a separate bank in 2006 (Central Bank of Russia license No. 3467 dated 11.09.2015; nationally significant payment system status since 2015). Transfers are available to more than 20 countries; online transfers are made through the website, and cash transfers through a network of branches and points. The 'Unistream Money Transfers' mobile app supported Russian, English, Armenian, Georgian, and Kyrgyz.\nLimitations: after the bank was added to the US SDN list (July 20, 2023), Google removed the app from Google Play (August 2023), and banks in Armenia, Kazakhstan, Uzbekistan, Georgia, and Moldova suspended cooperation with the system; some foreign corridors are restricted. The bank itself and online transfers within Russia continue to operate (the website was active in 2025–2026).",
+  "pricingModel": "unknown",
+  "priceDetails": "The transfer fee depends on the direction; commission is declared from 0% for certain online tariffs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC CB \"UNISTREAM\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2001,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "english",
+   "Armenian",
+   "Georgian",
+   "Kyrgyz"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SBPay",
+  "slug": "sbpey",
+  "website": "https://sbp.nspk.ru/sbpay",
+  "category": "payments",
+  "descriptionShort": "The official mobile app of NSPK JSC — the operator of the Faster Payments System — for paying for purchases by QR code and NFC without entering card details. Funds are debited directly from a linked bank account at any SBP participating bank. Available free of charge on RuStore, AppGallery, Google Play, and the App Store.",
+  "descriptionLong": "SBPey launched in 2021 and lets you pay for goods and services by QR code and contactlessly via NFC, transfer money by phone number and by QR, and pay for government services; for businesses, it offers payment acceptance via a website button and payment links. An account is linked through your bank's app or manually (phone number + account number); card details are not used. There are configurable limits (1,000 ₽ by default without additional confirmation) and mandatory biometric/PIN authentication on the device; without it, the app does not work.\nLimitations: it works only with SBP participating banks and in the Russian market. Cryptographic data protection is claimed, but no end-to-end encryption is stated. Minimum requirements: Android from 7.0 (in early sources, from 6.0) and iOS 13+.",
+  "pricingModel": "free",
+  "priceDetails": "For free; transaction commissions are determined by SBP participating banks",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC \"NSPK\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "small business"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Android 7.0+; mandatory device authentication (PIN/biometrics)"
+ },
+ {
+  "name": "YooKassa",
+  "slug": "yukassa",
+  "website": "https://yookassa.ru",
+  "category": "payments",
+  "descriptionShort": "A major Russian online payment acceptance platform for internet businesses, grown out of Yandex.Kassa (launched in 2013, rebranded to YooKassa in 2020). It accepts cards, SBP, YooMoney, and other methods, and supports receipts under Federal Law 54-FZ and subscriptions. Part of the Sber ecosystem.",
+  "descriptionLong": "YooKassa provides internet acquiring for websites, apps, and sales through social networks and messengers: payment forms and links, recurring payments and subscriptions, receipts under 54-FZ, in-store (POS) acquiring, and acceptance via SBP. Integration is via API with documentation and ready-made modules; the fee applies only to successful payments. It operates as a cloud service accessible via web and API.\nLimitations: the product is for businesses (individual buyers use payment forms rather than a separate app); rates are individualized by business category (MCC) and turnover, with the exact rate calculated during onboarding. It operates in the Russian market with Russian payment methods.",
+  "pricingModel": "freemium",
+  "priceDetails": "Connection and maintenance - 0 ₽; commission for successful payment: 2.8% + 1 ₽ per check for cards, YuMoney, SberPay/Mir Pay/T-Pay/Alfa Pay (according to the promo when connecting “Checks from YuKassa” until 12/01/2026, without it the commission is higher); SBP - individually",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LLC NPO \"YuMoney\" (UKassa)",
+  "developerCountry": "Russia",
+  "yearCreated": 2013,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "invoicing",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [
+   "YuMoney",
+   "SberPay",
+   "Mir Pay",
+   "SBP"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://yookassa.ru/fees",
+  "minRequirements": null
+ },
+ {
+  "name": "Robokassa",
+  "slug": "robokassa",
+  "website": "https://robokassa.com",
+  "category": "payments",
+  "descriptionShort": "One of Russia's oldest electronic payment acceptance services, operating since 2002. It connects online stores and services to more than 15 payment methods: cards, SBP, BNPL/installments, and credit. There are solutions for self-employed people and sales without a website — via messengers and social networks.",
+  "descriptionLong": "Robokassa provides online acquiring for websites and for sales without a website (payment links and forms), acceptance of cards, SBP, and pay methods, installments and loans, and solutions for the self-employed and small businesses. Integration is via API and ready-made modules; funds are credited within 1 to 3 days. It operates as a cloud service via the web.\nLimitations: the fee depends on the payment method and product (reviews cite ~3.9% for Russian cards and ~2.7% for SBP, and from 0% to 0.7% for certain solutions); it operates in the Russian market and targets businesses — individual payers have no separate app.",
+  "pricingModel": "freemium",
+  "priceDetails": "No monthly fee; the transaction fee depends on the payment method and solution (RF cards ~3.9%, SBP ~2.7%, individual solutions from 0% to 0.7%)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LLC \"Robokassa\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2002,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "invoicing"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "SBP"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CloudPayments",
+  "slug": "cloudpayments",
+  "website": "https://cloudpayments.ru",
+  "category": "payments",
+  "descriptionShort": "A Russian internet-acquiring payment provider founded in 2014 and fully owned by the Tinkoff group (T-Bank) since 2023. It accepts cards, T-Pay, SberPay, Mir Pay, and SBP, and supports receipts under 54-FZ, subscriptions, tips, and donations. It operates in Russia and Kazakhstan.",
+  "descriptionLong": "CloudPayments (the 'Cloud' brand — services for business) offers online payment acceptance via API and SDK for web and mobile apps, recurring payments and subscriptions, fiscalization through CloudKassir, and acceptance of payments from abroad and in Kazakhstan. The company was founded by Dmitry Spiridonov and Konstantin Yan on April 13, 2014; in 2017 TCS Group bought 55% of the shares, and in January 2023, 100%.\nLimitations: the service is for businesses; the fee depends on the industry and turnover (sources cite a range of roughly 2.6–2.7% to 3.5–3.9% for cards, and SBP from 1.5%), plus a one-time/annual onboarding fee of about 1,500–1,900 ₽. There are no published 'rate plans' with fixed prices — terms are individual.",
+  "pricingModel": "freemium",
+  "priceDetails": "Commission for accepting payments ~ from 2.6% to 3.5% (cards, T-Pay, SberPay, Mir Pay), SBP from 1.5%; connection ~1,500–1,900 RUR; exact rates - by business area and turnover",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CloudPayments (T-Bank group)",
+  "developerCountry": "Russia",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "invoicing"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "SBP",
+   "SberPay",
+   "Mir Pay",
+   "T-Pay"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "Kazakhstan"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Xsolla",
+  "slug": "xsolla",
+  "website": "https://xsolla.com",
+  "category": "payments",
+  "descriptionShort": "Xsolla is an international payments and commerce platform for the gaming industry, founded by Aleksandr Agapitov in 2005 in Perm, Russia (originally as 2Pay). It helps game developers and publishers accept payments worldwide and monetize their games. Today it is a US-based fintech company valued at roughly $3 billion.",
+  "descriptionLong": "Xsolla provides a payment gateway with hundreds of payment methods, storefronts and launchers, marketing and monetization tools, payouts, and tax management for game studios. Integration is available via API, SDKs, and a web interface; the platform fee is estimated at around 5% plus the cost of the payment channel in public sources (2025 reviews cite 5% to 10% depending on transaction type).\n\nLimitations: the product targets businesses (game developers and publishers), not end users; payments from Russia through Xsolla were limited in 2025. In January 2023, the company's Russian legal entities (including OOO \"IKSOLLA IGRY\" in Perm) came under local control as the company exited the Russian market.",
+  "pricingModel": "unknown",
+  "priceDetails": "There is no public tariff page, sales are on request; According to the site, studios receive up to 95% of revenue in the direct D2C channel (commission ~5%); according to third-party reviews in 2025 - from 5% to 10% depending on the type of transaction",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Xsolla (USA), Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 2005,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "medium business",
+   "big business",
+   "small business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [
+   "Steam",
+   "Epic Games Store"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "help-center",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Prodamus",
+  "slug": "prodamus",
+  "website": "https://prodamus.ru",
+  "category": "payments",
+  "descriptionShort": "Prodamus is a Russian payment service for online schools, experts, sole proprietors, and self-employed professionals: it accepts payments from within Russia and abroad, offers Prodamus.Pay payment links, invoicing, installments, receipts, and subscription management. The company celebrated its 15th anniversary in 2025, meaning it was founded around 2010.",
+  "descriptionLong": "Prodamus automates online sales: the Prodamus.Pay payment module and payment links (Prodamus.Linkrr), integrations with CMS and CRM platforms (including Tilda), recurring payments and subscriptions, legal payment acceptance with receipt issuance, installments, and the Prodamus.XL platform for building online schools. It runs as a cloud service via the web; per third-party reviews, fees are about 3.5% for Russian cards and about 10% for foreign cards, with onboarding costs depending on the plan.\n\nLimitations: the service is aimed at small online businesses and independent experts; onboarding prices change and are quoted on request (reviews mention a range of roughly 2,490 to 34,990 RUB); there is no published price list with fixed plans on the website.",
+  "pricingModel": "onetime",
+  "priceDetails": "One-time connection ~from 2,490 to 34,990 ₽ depending on the product/tariff; commission ~3.5% for Russian cards, ~10% for foreign cards",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Prodamus (Prodamus LLC)",
+  "developerCountry": "Russia",
+  "yearCreated": 2010,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "invoicing"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "Tilda",
+   "SBP"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

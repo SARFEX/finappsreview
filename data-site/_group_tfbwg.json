@@ -1,0 +1,555 @@
+{
+ "top": "top-free-budgeting-with-goals",
+ "groupSize": 12,
+ "cards": [
+  {
+   "slug": "everydollar",
+   "name": "EveryDollar",
+   "category": "personal-finance",
+   "pricingModel": "freemium",
+   "priceDetails": "Free (manual input); Premium $17.99/month or $79.99/year; 14-day free trial",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "goals",
+    "debtPayoffPlan"
+   ],
+   "openSource": false,
+   "appStoreRating": 4.7,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "EveryDollar is a zero-based budgeting app from Ramsey Solutions, Dave Ramsey's company. Every dollar of income is assigned to a category in advance, and the methodology is built around Ramsey's \"Baby Steps.\" The free tier relies on manual entry, while the paid Premium tier adds bank linking and automatic transaction imports."
+  },
+  {
+   "slug": "pocketguard",
+   "name": "PocketGuard",
+   "category": "budgeting",
+   "pricingModel": "freemium",
+   "priceDetails": "Free (limit 2 accounts); PocketGuard Plus $12.99/month or $74.99/year",
+   "platforms": [
+    "ios",
+    "android",
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "billReminders",
+    "subscriptionTracking",
+    "goals",
+    "netWorth",
+    "debtPayoffPlan",
+    "autoCategorization",
+    "reportsAndCharts"
+   ],
+   "openSource": false,
+   "appStoreRating": 4.6,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "PocketGuard is a budgeting app built around the \"In Your Pocket\" figure: how much is left for everyday spending after bills, goals and committed expenses. It connects bank accounts for automatic transaction downloads and helps you find subscriptions and cut bills. It is free to use, with advanced features behind the Plus subscription."
+  },
+  {
+   "slug": "goodbudget",
+   "name": "Goodbudget",
+   "category": "budgeting",
+   "pricingModel": "freemium",
+   "priceDetails": "Free - 10 regular + 10 annual envelopes, 1 account, 2 devices, 1 year of history; Premium $10/month or $80/year (auto-sync of US banks, unlimited envelopes and accounts, 5 devices, 7 years of history); the old Plus is saved for old subscribers",
+   "platforms": [
+    "android",
+    "ios",
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "sharedAccess"
+   ],
+   "openSource": false,
+   "appStoreRating": 4.7,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "An envelope budgeting app for web, Android and iOS: income is allocated into category \"envelopes,\" and spending is deducted from them. Data syncs between devices via an account, and shared budgeting is designed for couples and families. It was historically built around manual entry; automatic bank syncing arrived later and is part of the paid plan."
+  },
+  {
+   "slug": "banzai",
+   "name": "Banzai",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Free for teachers and students; costs are covered by sponsoring local banks and credit unions",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "goals",
+    "gamification"
+   ],
+   "openSource": false,
+   "appStoreRating": null,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "Banzai is a free financial literacy game platform for grades 3–12: students work through real-life scenarios — budgeting, saving, debt, credit — in interactive games. Teachers get auto-grading, printable workbooks, and state-standards-aligned materials. It is funded by sponsors — banks and credit unions."
+  },
+  {
+   "slug": "futuresmart",
+   "name": "FutureSmart",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Completely free for schools and students (sponsored by MassMutual Foundation)",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "goals",
+    "gamification"
+   ],
+   "openSource": false,
+   "appStoreRating": null,
+   "yearLatestRelease": 2025,
+   "descriptionShort": "A free financial education program for middle and high school students from the MassMutual Foundation in partnership with EVERFI. It is built around an interactive game simulating real-life financial decisions. Since 2015 it has reached more than 6 million students across all 50 US states and Puerto Rico."
+  },
+  {
+   "slug": "mydoh",
+   "name": "Mydoh",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Free: “no monthly fees or hidden fees” (stated on the website and Google Play; previously there was a paid subscription, canceled in 2024).",
+   "platforms": [
+    "ios",
+    "android"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "goals",
+    "sharedAccess"
+   ],
+   "openSource": false,
+   "appStoreRating": null,
+   "yearLatestRelease": null,
+   "descriptionShort": "A Canadian app and smart card for kids and teens aged 6–17: children earn allowances for tasks and learn to spend, save, and budget under parental supervision. The product of Royal Bank of Canada (RBC Ventures), available to customers of any bank. Since 2024 the app has been free."
+  },
+  {
+   "slug": "budget-board",
+   "name": "Budget Board",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Free (open source, self-hosted); the user bears only the costs of his server",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "goals",
+    "reportsAndCharts",
+    "autoCategorization"
+   ],
+   "openSource": true,
+   "appStoreRating": null,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "Budget Board is a self-hosted web app for tracking monthly spending and progress toward financial goals. It lets you manage per-category budgets, accounts, assets, recurring transactions, and savings goals. It is free, open source, and deploys on your own server via Docker."
+  },
+  {
+   "slug": "firefly-iii",
+   "name": "Firefly III",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "For free; hosted on the user's own server (Docker)",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "billReminders",
+    "goals",
+    "multiCurrency",
+    "reportsAndCharts",
+    "autoCategorization",
+    "bankReconciliation"
+   ],
+   "openSource": true,
+   "appStoreRating": null,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "Firefly III is a free, open-source personal finance manager that you install on your own server (e.g., via Docker). It tracks income and expenses on double-entry principles and supports budgets, piggy-bank savings goals, recurring transactions and auto-categorization rules. It is positioned as a fully private alternative to cloud services: no ads, no tracking."
+  },
+  {
+   "slug": "paisa",
+   "name": "Paisa",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Free, open source (self-hosted)",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "goals",
+    "retirementPlanning",
+    "investmentTracking",
+    "portfolioAnalytics",
+    "taxEstimates",
+    "multiCurrency",
+    "reportsAndCharts"
+   ],
+   "openSource": true,
+   "appStoreRating": null,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "Paisa is a self-hosted personal finance manager with a web interface, built on top of double-entry ledger files. The data stays with the user as plain text files, while the app provides dashboards, budgets, asset price tracking, and tax reports."
+  },
+  {
+   "slug": "fingrom",
+   "name": "Fingrom",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Free, no ads",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web",
+    "android",
+    "ios"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "billReminders",
+    "goals",
+    "multiCurrency",
+    "cryptoSupport",
+    "reportsAndCharts",
+    "cashflowProjection",
+    "offlineMode"
+   ],
+   "openSource": true,
+   "appStoreRating": null,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "Fingrom is a cross-platform, open-source financial accounting app with no ads and no limits: desktop (Windows, macOS, Linux) and mobile platforms. It manages accounts, budgets, recurring payments, and goals, and supports multiple currencies and cryptocurrencies. Data is stored locally with P2P sync between devices and encryption."
+  },
+  {
+   "slug": "zerro",
+   "name": "Zerro",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "For free; ZenMoney service account required",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "goals",
+    "netWorth",
+    "reportsAndCharts",
+    "multiCurrency",
+    "offlineMode"
+   ],
+   "openSource": true,
+   "appStoreRating": null,
+   "yearLatestRelease": 2026,
+   "descriptionShort": "An open-source web app — a YNAB-style envelope budgeting planner built on top of ZenMoney. Transactions are loaded from a ZenMoney account, and Zerro adds envelope budgets, savings goals and analytics. It is an unofficial client and does not work without a ZenMoney account."
+  },
+  {
+   "slug": "budgetpulse",
+   "name": "BudgetPulse",
+   "category": "personal-finance",
+   "pricingModel": "free",
+   "priceDetails": "Completely free service",
+   "platforms": [
+    "web"
+   ],
+   "features": [
+    "budgeting",
+    "expenseTracking",
+    "incomeTracking",
+    "manualTransactions",
+    "billReminders",
+    "goals",
+    "netWorth",
+    "reportsAndCharts",
+    "multiCurrency"
+   ],
+   "openSource": false,
+   "appStoreRating": null,
+   "yearLatestRelease": null,
+   "descriptionShort": "BudgetPulse is a free web service for budgeting and personal finance forecasting with no downloads and no bank linking. It tracks expenses and cash flow by category, builds charts, and accounts for net worth and scheduled payments. A good fit for those who plan their money manually and don't want to share bank data."
+  }
+ ],
+ "pairs": [
+  {
+   "a": "everydollar",
+   "b": "pocketguard"
+  },
+  {
+   "a": "everydollar",
+   "b": "goodbudget"
+  },
+  {
+   "a": "banzai",
+   "b": "everydollar"
+  },
+  {
+   "a": "everydollar",
+   "b": "futuresmart"
+  },
+  {
+   "a": "everydollar",
+   "b": "mydoh"
+  },
+  {
+   "a": "budget-board",
+   "b": "everydollar"
+  },
+  {
+   "a": "everydollar",
+   "b": "firefly-iii"
+  },
+  {
+   "a": "everydollar",
+   "b": "paisa"
+  },
+  {
+   "a": "everydollar",
+   "b": "fingrom"
+  },
+  {
+   "a": "everydollar",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "everydollar"
+  },
+  {
+   "a": "banzai",
+   "b": "pocketguard"
+  },
+  {
+   "a": "futuresmart",
+   "b": "pocketguard"
+  },
+  {
+   "a": "mydoh",
+   "b": "pocketguard"
+  },
+  {
+   "a": "budget-board",
+   "b": "pocketguard"
+  },
+  {
+   "a": "firefly-iii",
+   "b": "pocketguard"
+  },
+  {
+   "a": "paisa",
+   "b": "pocketguard"
+  },
+  {
+   "a": "fingrom",
+   "b": "pocketguard"
+  },
+  {
+   "a": "pocketguard",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "pocketguard"
+  },
+  {
+   "a": "banzai",
+   "b": "goodbudget"
+  },
+  {
+   "a": "futuresmart",
+   "b": "goodbudget"
+  },
+  {
+   "a": "goodbudget",
+   "b": "mydoh"
+  },
+  {
+   "a": "budget-board",
+   "b": "goodbudget"
+  },
+  {
+   "a": "firefly-iii",
+   "b": "goodbudget"
+  },
+  {
+   "a": "goodbudget",
+   "b": "paisa"
+  },
+  {
+   "a": "fingrom",
+   "b": "goodbudget"
+  },
+  {
+   "a": "goodbudget",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "goodbudget"
+  },
+  {
+   "a": "banzai",
+   "b": "futuresmart"
+  },
+  {
+   "a": "banzai",
+   "b": "mydoh"
+  },
+  {
+   "a": "banzai",
+   "b": "budget-board"
+  },
+  {
+   "a": "banzai",
+   "b": "firefly-iii"
+  },
+  {
+   "a": "banzai",
+   "b": "paisa"
+  },
+  {
+   "a": "banzai",
+   "b": "fingrom"
+  },
+  {
+   "a": "banzai",
+   "b": "zerro"
+  },
+  {
+   "a": "banzai",
+   "b": "budgetpulse"
+  },
+  {
+   "a": "futuresmart",
+   "b": "mydoh"
+  },
+  {
+   "a": "budget-board",
+   "b": "futuresmart"
+  },
+  {
+   "a": "firefly-iii",
+   "b": "futuresmart"
+  },
+  {
+   "a": "futuresmart",
+   "b": "paisa"
+  },
+  {
+   "a": "fingrom",
+   "b": "futuresmart"
+  },
+  {
+   "a": "futuresmart",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "futuresmart"
+  },
+  {
+   "a": "budget-board",
+   "b": "mydoh"
+  },
+  {
+   "a": "firefly-iii",
+   "b": "mydoh"
+  },
+  {
+   "a": "mydoh",
+   "b": "paisa"
+  },
+  {
+   "a": "fingrom",
+   "b": "mydoh"
+  },
+  {
+   "a": "mydoh",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "mydoh"
+  },
+  {
+   "a": "budget-board",
+   "b": "firefly-iii"
+  },
+  {
+   "a": "budget-board",
+   "b": "paisa"
+  },
+  {
+   "a": "budget-board",
+   "b": "fingrom"
+  },
+  {
+   "a": "budget-board",
+   "b": "zerro"
+  },
+  {
+   "a": "budget-board",
+   "b": "budgetpulse"
+  },
+  {
+   "a": "firefly-iii",
+   "b": "paisa"
+  },
+  {
+   "a": "fingrom",
+   "b": "firefly-iii"
+  },
+  {
+   "a": "firefly-iii",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "firefly-iii"
+  },
+  {
+   "a": "fingrom",
+   "b": "paisa"
+  },
+  {
+   "a": "paisa",
+   "b": "zerro"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "paisa"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "fingrom"
+  },
+  {
+   "a": "budgetpulse",
+   "b": "zerro"
+  }
+ ]
+}

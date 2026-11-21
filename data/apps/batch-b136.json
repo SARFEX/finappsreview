@@ -1,0 +1,671 @@
+[
+ {
+  "name": "Tamara",
+  "slug": "tamara",
+  "website": "https://tamara.co",
+  "category": "payments",
+  "descriptionShort": "Tamara — саудовский BNPL-сервис и «финансовое суперапп»: покупки частями — разбиение на несколько платежей или помесячное финансирование на срок до 24 месяцев — без штрафов за просрочку в сети из более чем 130 тыс. магазинов-партнёров (Apple, SHEIN, noon, IKEA, Amazon и др.). Работает в Саудовской Аравии, ОАЭ, Кувейте и Бахрейне. Позиционируется как соответствующий принципам шариата.",
+  "descriptionLong": "Tamara основана в 2020 году в Саудовской Аравии и стала первым финтех-единорогом королевства; среди инвесторов — Sanabil Investments (дочерняя структура PIF). В марте 2025 года Саудовский ЦБ (SAMA) выдал лицензию на потребительское финансирование и BNPL компании Tamara Finance Company (саудовское акционерное общество, лицензия № 95/A Sh/202502). Через приложение пользователь получает заранее одобренный лимит, выбирает Tamara при оплате онлайн, в магазине или внутри самого приложения и расплачивается частями (несколько платежей или помесячные планы до 24 месяцев); все предстоящие платежи видны в одном месте, есть карта партнёров рядом и эксклюзивные скидки. Компания заявляет о более чем 25 млн клиентов и свыше 130 тыс. магазинов-партнёров в регионе.\n\nОграничения: сервис доступен только в Саудовской Аравии, ОАЭ, Кувейте и Бахрейне (в Бахрейне — через партнёра EazyPay), лимит обычно относительно невелик и растёт с историей платежей, а доступные сроки зависят от продукта и суммы покупки. Приложение бесплатное, есть платная подписка Tamara Smart; сервис монетизируется за счёт комиссий мерчантов и платных планов финансирования.",
+  "pricingModel": "freemium",
+  "priceDetails": "Приложение бесплатно; разбиение на несколько платежей и короткая рассрочка — без процентов и поздних штрафов для покупателя; финансирование до 24 месяцев — условия зависят от продукта (на сайте есть калькулятор APR); подписка Tamara Smart ~19 SAR/мес после первого бесплатного месяца",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tamara Finance Company (в сторах — TAMARA FZE)",
+  "developerCountry": "Саудовская Аравия",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Apple Pay"
+  ],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "арабский",
+   "english"
+  ],
+  "regions": [
+   "Саудовская Аравия",
+   "ОАЭ",
+   "Кувейт",
+   "Бахрейн"
+  ],
+  "verificationNotes": "Контроль 2026-11: сайт tamara.co — лицензия SAMA у Tamara Finance Company (№ 95/A Sh/202502, март 2025), планы до 24 мес., подписка Tamara Smart; Кувейт и Бахрейн — по футеру сайта и публикациям (партнёрство EazyPay, 07.2025). «25 млн клиентов, 130 тыс. мерчантов» — по официальным карточкам 2025–2026. Google Play 4,7 (678 тыс. оценок) и App Store 4,7 подтверждены. Merchant-API (docs.tamara.co) существует → api=yes. Сомнительно: валюта подписки Tamara Smart (символ на сайте нечитаем, принято ~19 SAR/мес); точные ставки длинных планов не проверены; наличие отдельных приложений для Кувейта/Бахрейна не проверялось.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 678000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "valU",
+  "slug": "valu",
+  "website": "https://valu.com.eg",
+  "category": "payments",
+  "descriptionShort": "valU — ведущая египетская BNPL-платформа группы EFG Holding, запущенная в декабре 2017 года. Даёт кредитный лимит и гибкие рассрочки от 3 до 60 месяцев (часто без первоначального взноса) у более чем 9000 ритейл-партнёров в Египте. Через приложение можно управлять планами платежей и получать мгновенное финансирование.",
+  "descriptionLong": "valU была создана внутри EFG Hermes (ныне EFG Holding) под руководством Валида Хассуны и выросла в крупнейшего игрока египетского сегмента потребительского финансирования (около четверти рынка): летом 2025 года компания провела IPO на Египетской бирже (юридическое лицо — U Consumer Finance S.A.E.), а в 2025–2026 годах вышла в Иорданию (отдельное приложение Valu Jo). Активированная клиентская база — около 0,9 млн человек (FY2025; ~924 тыс. к I кварталу 2026). Приложение позволяет узнать лимит, оплатить покупку в рассрочку у партнёров (Amazon.eg, Noon, TMG и др.), отслеживать графики платежей и оформлять мгновенные кредиты; есть доступ к наличным.\n\nОграничения: сервис работает прежде всего в Египте, требует одобренного лимита и обслуживания графика платежей, а условия (ставки, комиссии, сроки) зависят от партнёра и плана. Приложение бесплатное — модель монетизации включает проценты и комиссии по финансированию.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; рассрочки от 3 до 60 месяцев, условия и ставки зависят от плана и партнёра",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "valU — U Consumer Finance S.A.E. (группа EFG Holding)",
+  "developerCountry": "Египет",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "арабский",
+   "english"
+  ],
+  "regions": [
+   "Египет",
+   "Иордания"
+  ],
+  "verificationNotes": "Контроль 2026-11: IPO на EGX подтверждено (лето 2025; юрлицо U Consumer Finance S.A.E.); Иордания — одобрение регулятора 07.2025 и запуск (отдельное приложение Valu Jo в Google Play). Активированные клиенты ~902 тыс. (FY2025) → ~924 тыс. (Q1 2026) — userScale 100k-1M подтверждён на верхней границе. Платформы Android+iOS подтверждены (App Store id1199345579). Рейтинг Google Play ~3,1 при ~29 тыс. оценок — по данным AppBrain: напрямую карточку Play открыть из среды проверки не удалось. Сомнительно: сайт valu.com.eg (и упомянутый в поиске новый корпоративный сайт valugroup.com) не открылись — таймаут, сайт не проверен; рейтинг перепроверить по карточке Play.",
+  "appStoreRating": null,
+  "googlePlayRating": 3.1,
+  "ratingsCount": 29000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Sympl",
+  "slug": "sympl",
+  "website": "https://sympl.ai",
+  "category": "payments",
+  "descriptionShort": "Sympl — египетский финтех с концепцией «Save Now, Pay Later»: покупки в беспроцентную рассрочку на 3–5 платежей с недельными, двухнедельными или месячными интервалами. Приложение помогает отслеживать планы платежей у разных продавцов и вовремя платить взносы, а также копить деньги на запланированные траты.",
+  "descriptionLong": "Sympl основана в 2021 году в Каире и через пять месяцев после запуска привлекла seed-раунд $6 млн (инвесторы A15, Global Ventures); компания участвовала в Shark Tank Egypt и партнёрствует, в частности, с ADCB Egypt и Money Fellows. Пользователь фиксирует в приложении свои рассрочки у партнёрских магазинов, получает напоминания и оплачивает взносы без процентов.\n\nОграничения: сервис работает только в Египте и ограничен сетью партнёров и короткими сроками рассрочки (3–5 платежей). Приложение бесплатное; для пользователя рассрочка заявлена как 0%.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; рассрочка 0% на 3–5 платежей",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Sympl",
+  "developerCountry": "Египет",
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "ADCB Egypt",
+   "Money Fellows"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "арабский",
+   "english"
+  ],
+  "regions": [
+   "Египет"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Halan",
+  "slug": "halan",
+  "website": "https://halan.com",
+  "category": "personal-finance",
+  "descriptionShort": "Halan (MNT-Halan) — египетский финансовый суперапп: микрозаймы, BNPL-рассрочки, платежи и покупки в одном приложении для малообеспеченной и небанковской аудитории. Компания стала первым финтех-единорогом Египта и работает в Египте, Турции, Пакистане и ОАЭ. Приложение доступно на арабском и английском.",
+  "descriptionLong": "MNT-Halan основана Муниром Нахлой в 2018 году (выросла из сервиса заказа поездок) и к 2023 году достигла оценки около $1 млрд; в октябре 2026 года компания провела IPO на Египетской бирже (тикер HALN.CA; объём предложения EGP 7,84 млрд — 320 млн акций по EGP 24,50). Через приложение пользователи оформляют микрозаймы и рассрочки, оплачивают счета и покупки, а мерчанты получают финансирование; компания заявляет о более чем 8 млн клиентов и суммарно выданных займах свыше $16 млрд.\n\nОграничения: продукты и условия различаются по странам, кредитные ставки по микрозаймам высоки, а низкий рейтинг приложения в Google Play (~2,2) отражает недовольство части заёмщиков. Приложение бесплатное; доход формируется процентами и комиссиями по займам.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; ставки и комиссии по займам и рассрочкам зависят от продукта и страны",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MNT-Halan / Halan Inc.",
+  "developerCountry": "Египет",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "арабский",
+   "english"
+  ],
+  "regions": [
+   "Египет",
+   "Турция",
+   "Пакистан",
+   "ОАЭ"
+  ],
+  "verificationNotes": "Контроль 2026-11: IPO на EGX подтверждено (торги с 20.10.2026, тикер HALN.CA, предложение 320 млн акций × EGP 24,50 = EGP 7,84 млрд — цифра EGP 7,84 млрд в записи соответствовала объёму предложения, год уточнён на 2026). Суммарные займы «$16 млрд+» и «8 млн клиентов» не перепроверены: один источник 2026 г. называет $12 млрд кумулятивно. Рейтинг Google Play 2,2 и число оценок не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": 2.2,
+  "ratingsCount": 34700,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Tala",
+  "slug": "tala",
+  "website": "https://tala.co",
+  "category": "personal-finance",
+  "descriptionShort": "Tala — приложение микрозаймов «money app for the majority»: мгновенные необеспеченные кредиты, выдаваемые на основе анализа данных смартфона, без кредитной истории и залога. Работает в Кении, на Филиппинах, в Мексике и Индии; займы зачисляются на мобильный кошелёк или банковский счёт. Компания заявляет о более чем 14 млн клиентов и $8 млрд выданного финансирования.",
+  "descriptionLong": "Tala основана Шивани Сироя в 2011 году (штаб-квартира в Санта-Монике, США), а приложение заработало в Кении в 2014 году. Скоринг строится на данных телефона (SMS, устройство, поведение), решение о займе принимается за минуты; лимиты растут по мере погашения. В Кении займы зачисляются через M-Pesa, приложение лицензировано Центральным банком Кении; в каждой стране действует отдельная версия приложения (Кения — «Tala: Fast & Safe Pesa Loan», ~10 млн установок, 4,6 звезды и ~456 тыс. оценок).\n\nОграничения: приложение в основном для Android, кредиты короткие и дорогие (проценты и сборы зависят от страны), сервис недоступен вне четырёх перечисленных рынков; в 2024–2025 годах компания проводила сокращения. Приложение бесплатное; доход — проценты и сборы по займам.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; займы до KSh 50 000 (Кения) и ₱25 000 (Филиппины), проценты/сборы зависят от рынка и суммы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tala (Tala Mobile, InVenture Capital)",
+  "developerCountry": "США",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": ">10M",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "M-Pesa"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "swahili"
+  ],
+  "regions": [
+   "Кения",
+   "Филиппины",
+   "Мексика",
+   "Индия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": 456000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Branch",
+  "slug": "branch",
+  "website": "https://branch.co",
+  "category": "personal-finance",
+  "descriptionShort": "Branch — приложение мгновенных микрозаймов без залога, документов и визита в офис, работающее в Кении, Нигерии, Мексике и Индии. Скоринг строится на данных смартфона, деньги зачисляются на мобильный кошелёк (например, M-Pesa) или банковский счёт за считаные минуты. Лимиты и условия улучшаются по мере своевременных погашений.",
+  "descriptionLong": "Branch International основана в 2015 году в Сан-Франциско и обслуживает рынки Африки, Латинской Америки и Азии; по официальному сайту, у приложения более 100 млн загрузок в Африке и Индии (баннер сайта: «4,6★ | 50M+ Downloads»). В Нигерии компания работает как микрофинансовый банк Branch MFB; займы от небольших сумм до KSh 70 000 (Кения), ₦150 000–200 000 (Нигерия), 20 000 песо (Мексика) и 50 000 рупий (Индия) на срок от 60 до 336 дней, с APR примерно от 22% до 487% в зависимости от рынка. Компания заявляет об отсутствии просроченных штрафов и комиссий за продление, круглосуточной поддержке в чате приложения и шифровании передаваемых данных, обещая не передавать информацию третьим лицам.\n\nОграничения: высокие эффективные ставки, приложение только для Android, доступность и лимиты зависят от страны. Приложение бесплатное; доход — проценты и сборы по займам.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; кредиты с APR 22–240% (Кения), 33–261% (Нигерия), 29–487% (Мексика), 31–36% (Индия); без штрафов за просрочку",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Branch International (Branch Microfinance Bank)",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": ">10M",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "M-Pesa"
+  ],
+  "dataExport": "no",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Кения",
+   "Нигерия",
+   "Мексика",
+   "Индия"
+  ],
+  "verificationNotes": "Контроль 2026-11: branch.co — «over 100 million downloads across Africa and India», баннер «4,6★ | 50M+ Downloads» (в записи было 60 млн — заменено на данные официального сайта). Страницы рынков на сайте — Кения, Нигерия, Индия; Мексика на официальном сайте сейчас не упомянута, но оставлена в regions по сторонним данным 2025 г. (покупка Century MFB, Forbes Africa 09.2025) — требует перепроверки. Основание 2015, Сан-Франциско — подтверждено (Craft.co и др.). Код закрыт: на GitHub только сторонние обёртки. Рейтинг и число оценок Google Play не заполнены: у Branch несколько листингов по странам, баннер сайта нельзя однозначно отнести к конкретной карточке.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Aella",
+  "slug": "aella",
+  "website": "https://aellaapp.com",
+  "category": "personal-finance",
+  "descriptionShort": "Aella — приложение нигерийского микрофинансового банка Aella MFB (лицензия ЦБ Нигерии): мгновенные займы от ₦2 000 до ₦1,5 млн, высокодоходные сбережения, платежи и переводы, микрострахование и бизнес-аккаунты. Основано в 2015 году Акином Джонсом как Aella Credit; компания заявляет о более чем 2 млн пользователей.",
+  "descriptionLong": "Aella начиналась в 2015 году как Aella Credit и выросла в микрофинансовый банк с «одним приложением для банковских нужд» — кредитами со сроками 61–365 дней и ставками примерно 2–20% в месяц, сбережениями с доходностью до ~22–26% годовых без комиссий за обслуживание, оплатой счетов, P2P-переводами и страховыми продуктами. Заёмщикам со своевременным погашением доступны скидки на проценты и рост лимита.\n\nОграничения: ставки по займам высоки (заявленный APR достигает сотен процентов годовых), сервис ориентирован на Нигерию. Приложение бесплатное; доход — проценты, комиссии и страховые продукты.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; займы ₦2 000 – ₦1 500 000 на 61–365 дней, ставка ~2–20%/мес (APR 22–264%); сбережения до ~22–26% годовых",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Aella Microfinance Bank (Aella Credit)",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "investmentTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Нигерия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Renmoney",
+  "slug": "renmoney",
+  "website": "https://renmoney.com",
+  "category": "personal-finance",
+  "descriptionShort": "Renmoney — нигерийский микрофинансовый банк (лицензия ЦБ Нигерии), основанный в 2012 году в Лагосе, с приложением для онлайн-займов без залога и поручителей, сбережений и вкладов. Заявляет себя как одну из крупнейших независимых цифровых микрофинансовых банков Африки. Займы зачисляются быстро, без бумажной волокиты.",
+  "descriptionLong": "Renmoney (основана Стивеном Дженнингсом, связана с брендом Renaissance — отсюда «Ren») выдаёт необеспеченные займы физлицам и предлагает сберегательные продукты и фиксированные депозиты; по сообщениям 2020 года займы получили более 200 тыс. заёмщиков. Приложение (разработчик — Financial Happy Houses of Nigeria, Microfinance Bank Limited) совмещает заявку на кредит и цифровой кошелёк: можно оформить займ, отслеживать график погашения, копить и размещать депозиты. Процентные ставки по займам доходили до ~35,76% для 12-месячного срока.\n\nОграничения: работает только в Нигерии, ставки по займам высоки, публичных данных о числе пользователей немного. Приложение бесплатное; доход — проценты и комиссии.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; ставки по займам — до ~35,76% годовых (пример для 12 месяцев), по вкладам — отдельно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Renmoney Microfinance Bank (Financial Happy Houses of Nigeria MFB)",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Нигерия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Fido",
+  "slug": "fido",
+  "website": "https://gh.fido.money",
+  "category": "personal-finance",
+  "descriptionShort": "Fido — ганское приложение мгновенных займов без залога и бумажной волокиты, лицензированное Банком Ганы (также лицензии в Уганде и ЮАР). Заявка и кредитное решение — за минуты, полностью онлайн; в приложении есть сбережения Fido Savings и оплата счетов. Компания заявляет о более чем 2,7 млн пользователей в Гане и Уганде.",
+  "descriptionLong": "Fido основана в 2015 году в Аккре (Томер Шломо и Эли Хагаг) и выдаёт мгновенные личные и бизнес-кредиты физлицам и малому бизнесу; для масштабирования привлекала в том числе долговое финансирование ($5,5 млн). Погашение поддерживается через мобильный кошелёк MTN MoMo; повторные займы и лимиты растут при аккуратном обслуживании, компания предупреждает о мошенниках, требующих предоплату.\n\nОграничения: сервис охватывает лишь несколько африканских рынков, ставки по коротким займам высоки, а в отзывах пользователям встречаются жалобы на работу с просрочками (TrustScore ~3,5 на Trustpilot). Приложение бесплатное; доход — проценты по займам.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; условия и ставки займов зависят от суммы и истории клиента",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Fido (Fido Micro Credit)",
+  "developerCountry": "Гана",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "MTN MoMo"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Гана",
+   "Уганда",
+   "ЮАР"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "M-KOPA",
+  "slug": "m-kopa",
+  "website": "https://www.mkopa.com",
+  "category": "payments",
+  "descriptionShort": "M-KOPA — финтех-платформа pay-as-you-go: смартфоны и другие товары в рассрочку с небольшим первоначальным взносом и ежедневными/еженедельными платежами для малообеспеченных клиентов Африки. Приложение позволяет отслеживать платежи, вносить взносы PAYGO, разблокировать устройство и получать напоминания. Компания заявляет о 10 млн клиентов в Кении, Уганде, Нигерии, Гане и ЮАР.",
+  "descriptionLong": "M-KOPA основана в 2011 году в Найроби и начинала с солнечных электросистем по модели pay-as-you-go, а с 2020 года core-бизнесом стало финансирование смартфонов (Samsung, Nokia, собственные модели M10/X20). Устройства интегрированы с «Smart Money Platform»: с кредита за телефон начинается кредитная история, открывающая доступ к микрозаймам и другим продуктам; компания заявляет о более чем $1,5 млрд выданного финансирования.\n\nОграничения: приложение рассчитано прежде всего на существующих клиентов M-KOPA и доступно на Android; сервис работает только в пяти африканских странах, а заблокировка телефона при просрочке — спорная практика модели. Приложение бесплатное; доход — платежи по рассрочке и финансовые продукты.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; рассрочка PAYGO с первоначальным взносом ~15% и платежами 4–6 месяцев",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "M-KOPA Kenya Ltd",
+  "developerCountry": "Кения",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "billReminders"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "M-Pesa"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "swahili"
+  ],
+  "regions": [
+   "Кения",
+   "Уганда",
+   "Нигерия",
+   "Гана",
+   "ЮАР"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CredPal",
+  "slug": "credpal",
+  "website": "https://credpal.com",
+  "category": "payments",
+  "descriptionShort": "CredPal — нигерийская BNPL-платформа потребительского и бизнес-кредита: оплата покупок в рассрочку (30 дней под 0% или на несколько месяцев), возобновляемая кредитная линия CredPal Card до ₦5 млн, виртуальная карта и сбережения. Основана в 2017 году, участник Y Combinator (W19).",
+  "descriptionLong": "CredPal построена как инфраструктура потребительского кредита: пользователь получает лимит, платит картой или у продавцов-партнёров и погашает частями; по данным 2020 года у компании было более 85 тыс. активных клиентов и 4 тыс. мерчантов, в 2022-м привлечено $15 млн долга и акционерного капитала. В приложении есть также сбережения (заявлено до ~26% годовых), оплата счетов и виртуальная USD-карта; компания развивает BNPL у продавцов и POS-финансирование.\n\nОграничения: сервис работает в основном в Нигерии, требует одобренного лимита, а публичных данных о текущем числе пользователей мало. Приложение бесплатное; доход — проценты и комиссии по кредитам.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; BNPL 30 дней под 0%, рассрочка на несколько месяцев под проценты; кредитная линия до ₦5 млн",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CredPal (Palgroup Inc.)",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "investmentTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Jumia"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Нигерия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

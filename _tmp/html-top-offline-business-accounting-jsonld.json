@@ -1,0 +1,131 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Catalog",
+    "item": "http://localhost:4321/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Tops",
+    "item": "http://localhost:4321/top/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Offline business accounting apps: 6 best picks",
+    "item": "http://localhost:4321/top/top-offline-business-accounting/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Offline business accounting apps: 6 best picks",
+  "description": "Best offline business accounting apps: manual entries and multi-currency ledgers on your own computer — from free GnuCash and Manager to TallyPrime.",
+  "numberOfItems": 7,
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Manager",
+    "url": "http://localhost:4321/app/manager/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "GnuCash",
+    "url": "http://localhost:4321/app/gnucash/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "TallyPrime",
+    "url": "http://localhost:4321/app/tallyprime/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 4,
+    "name": "onbalance",
+    "url": "http://localhost:4321/app/onbalance/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 5,
+    "name": "Frappe Books",
+    "url": "http://localhost:4321/app/frappe-books/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 6,
+    "name": "POHODA",
+    "url": "http://localhost:4321/app/pohoda/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 7,
+    "name": "Microsoft Dynamics GP",
+    "url": "http://localhost:4321/app/microsoft-dynamics-gp/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Offline business accounting apps: 6 best picks",
+  "description": "Best offline business accounting apps: manual entries and multi-currency ledgers on your own computer — from free GnuCash and Manager to TallyPrime.",
+  "datePublished": "2026-11-08",
+  "dateModified": "2026-11-08"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Which offline accounting apps on this list are free?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "GnuCash is completely free under the GNU GPL, and Frappe Books is free and open source as well. Manager is free on the desktop with no time or usage limits and no ads, and its self-hosted Server edition is free too — only the optional cloud edition costs money, at a flat $59/month. onbalance is free on iOS, iPadOS and Android with no ads or in-app purchases. TallyPrime, Pohoda and Microsoft Dynamics GP are paid products."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Do these apps really work without an internet connection?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes — that is the formal criterion of this top. GnuCash, Manager, Frappe Books and Pohoda are desktop programs that keep the books in local files or databases, and TallyPrime installs locally on Windows. onbalance is offline-first on phones: transactions are entered and stored on the device with on-device end-to-end encryption. Cloud services such as Manager Cloud are optional additions, not requirements."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What does TallyPrime cost exactly?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Silver (single user) and Gold (multi-user) are one-time perpetual licenses: ₹22,500 + 18% GST and ₹67,500 + 18% GST respectively, each including the first year of the TSS service plan — the official FAQ states 'one-time payment, lifetime usage'. From the second year TSS renews at ₹4,500 + GST per year for Silver and ₹13,500 + GST per year for Gold. Rental plans are also sold: Silver ₹750/month or ₹9,000/year and Gold ₹2,250/month or ₹27,000/year (+GST)."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can I keep accounts in several currencies offline?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. GnuCash supports multiple currencies with exchange rates, Manager keeps a base currency plus foreign-currency accounts with its own exchange-rate tables, Frappe Books handles multi-currency ledgers offline, and TallyPrime supports foreign currency per its help documentation. onbalance tracks multiple currencies on the phone — fiat and crypto with near real-time rates — while working offline."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Why is Microsoft Dynamics GP listed without a number?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "It matches the formal criteria of this top — offline mode, manual transactions and multi-currency — so it appears on the page as a match, but it is an on-premise ERP for midsize companies rather than small-business accounting software, and Microsoft has announced the end of its support on 31 December 2029 with a recommendation to move to Dynamics 365 Business Central. That is why the editorial Top 3 and the numbered list skip it."
+    }
+   }
+  ]
+ }
+]

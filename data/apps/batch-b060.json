@@ -1,0 +1,789 @@
+[
+ {
+  "name": "Snowball Analytics",
+  "slug": "snowball-analytics",
+  "website": "https://snowball-analytics.com",
+  "category": "investments",
+  "descriptionShort": "Веб-платформа и мобильные приложения для трекинга инвестиционных портфелей и дивидендов с подключением брокерских счетов. Рассчитывает реальную доходность (TWR/MWR), прогнозирует дивидендный доход и предлагает инструменты ребалансировки. Ориентирована на долгосрочных частных инвесторов, включая сторонников стратегии FIRE.",
+  "descriptionLong": "Snowball Analytics собирает акции, ETF и другие активы из разных брокерских счетов в один портфель: подключение брокеров через SnapTrade, импорт брокерских отчётов, ручной ввод. Сервис считает взвешенную по времени и деньгам доходность, ведёт дивидендный календарь с прогнозом выплат, присваивает активам «Dividend Rating» и позволяет сравнивать портфель с бенчмарками, проводить бэктесты на горизонте 30+ лет (план Investor). Доступен через веб и приложения iOS/Android; данные хранятся в облаке, учётные данные брокеров не сохраняются — доступ «деперсонализирован» и шифруется при хранении. Бесплатный план ограничен 1 портфелем и 10 позициями; платные планы снимают лимиты и открывают расширенную аналитику. Доступ через MCP включён в план Expert. Разработчик (Snowball Analytics SAS, Лион, Франция) подчёркивает, что не является инвестиционным консультантом или брокером.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0; Starter $79.99/год или $7.99/мес; Investor $149.99/год или $14.99/мес; Expert $249.99/год или $24.99/мес (USD; годовые цены — по странице pricing сайта, помесячные — из подписок App Store; 14-дневный триал без карты)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Snowball Analytics SAS",
+  "developerCountry": "Франция",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "44.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "goals",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "SnapTrade",
+   "Yodlee",
+   "EODHD",
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по официальному сайту и App Store (11.2026): разработчик Snowball Analytics SAS (Лион, Франция); платформы web/iOS/Android; код закрыт, публичного репозитория нет; тарифы совпадают со страницей pricing (MCP — только в Expert). В App Store 4.8 (2.2K оценок), версия 44.1, обновление окт. 2026 → заполнены yearLatestRelease=2026 и latestVersion. Сомнительно: googlePlayRating 4.8 и ratingsCount 7100 напрямую не проверены (Google Play недоступен из сети проверки; сайт заявляет «4.8, 6 500+ оценок» суммарно); состав языков интерфейса (только english) не подтверждён — французская версия сайта не открылась.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.8,
+  "ratingsCount": 7100,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://snowball-analytics.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "getquin",
+  "slug": "getquin",
+  "website": "https://www.getquin.com",
+  "category": "investments",
+  "descriptionShort": "Немецкая платформа учёта благосостояния: агрегирует брокерские счета и банковские аккаунты, считает доходность, прогнозирует дивиденды и предлагает ИИ-агентов для анализа портфеля. Подходит частным инвесторам в Европе, интерфейс на английском и немецком. Отличается сочетанием трекера, пенсионного планирования и сообщества.",
+  "descriptionLong": "getquin подключается к тысячам брокеров и банков через API-агрегацию и сводит акции, ETF и другие активы в единую картину чистого капитала. Сервис показывает ключевые показатели портфеля, сравнение с бенчмарками, дивидендный календарь с прогнозом выплат на 5 лет, разбивку доходов и расходов, а также сценарное пенсионное и целевое планирование; в новых версиях добавлены ИИ-финансовые агенты, отвечающие на вопросы о портфеле. Доступен через веб и приложения iOS/Android, интерфейс на английском и немецком; данные хранятся в облаке, компания заявляет о шифровании и минимизации собираемых данных. Базовый функционал бесплатен, аналитика времени-взвешенной доходности, прогнозы и планирование — в платных планах Premium и Wealth. Компания основана в 2020 году в Берлине и заявляет о более чем 500 000 пользователей и 20 млрд евро отслеживаемых активов.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free €0; Premium ~€89.99/год (в магазинах также ~€6.99/мес); Wealth €149.99/год — цены по обзорам 2026 г. и покупкам внутри приложения в App Store, точные актуальные цифры зависят от региона",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "getquin",
+  "developerCountry": "Германия",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "netWorth",
+   "goals",
+   "retirementPlanning",
+   "aiAssistant",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "deutsch"
+  ],
+  "regions": [
+   "глобально",
+   "ЕС"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (батч b060, 11.2026); веб-перепроверка не проводилась. Сомнительно: цены взяты из обзоров, а не с официальной страницы тарифов (региональные различия); integrations не заполнены; рейтинги сторов не заполнены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "community"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.getquin.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Parqet",
+  "slug": "parqet",
+  "website": "https://parqet.com",
+  "category": "investments",
+  "descriptionShort": "Немецкий трекер портфеля с акцентом на наглядные дашборды по акциям, ETF и криптовалютам. Поддерживает автосинк с множеством брокеров и импорт документов из 50+ брокеров. Адресован частным инвесторам в основном из Германии, интерфейс на немецком и английском.",
+  "descriptionLong": "Parqet (ранее tresor.one, переименован в Parqet в 2021 году) визуализирует доходность портфеля в реальном времени: разбивки по странам и секторам, дивидендный прогноз, «X-Ray»-анализ, налоговый дашборд. Данные можно загружать автоматически (autosync с брокерами) или импортом PDF/CSV-выписок более чем из 50 брокеров; данные хранятся на серверах в Германии. Доступен как веб-приложение (app.parqet.com) и нативные приложения iOS/Android; есть интеграция с ИИ-инструментами вроде Claude и ChatGPT. Бесплатный план ограничен одним портфелем; платные планы Plus и Investor добавляют несколько портфелей, дивидендный прогноз и приоритетную поддержку. Разработчик — Parqet Fintech GmbH из Гамбурга; заявлено более 100 000 инвесторов в Германии.",
+  "pricingModel": "freemium",
+  "priceDetails": "Basic €0; Plus €11.99/мес; Investor €29.99/мес (при годовой оплате скидка; 14-дневный триал платных планов)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Parqet Fintech GmbH",
+  "developerCountry": "Германия",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "taxEstimates",
+   "cryptoSupport",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "deutsch",
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "ЕС"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: api=yes — публичный API не подтверждён первоисточником (в пользу говорят интеграции Claude/ChatGPT); цены и год переименования tresor.one→Parqet не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "community"
+  ],
+  "importFormats": [
+   "PDF",
+   "CSV"
+  ],
+  "pricingUrl": "https://parqet.com/en/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Stock Events",
+  "slug": "stock-events",
+  "website": "https://stockevents.app",
+  "category": "investments",
+  "descriptionShort": "Мобильный трекер портфеля и календарь рыночных событий: дивиденды, отчётности, цены акций, ETF, криптовалют и сырьевых товаров. Заявляет более 1 млн пользователей по всему миру. Отличается акцентом на события (выплаты, earnings calls) и уведомления о них.",
+  "descriptionLong": "Stock Events (полное название Stock Events Market Tracker) следит за дивидендными выплатами и отчётностями компаний, показывает изменения цены портфеля за день и суммарно, ведёт дивидендный календарь с уведомлениями и мониторинг пассивного дохода. Доступен на iOS, Android, Apple Watch и через веб; есть Excel Add-In для подтягивания котировок и дивидендных метрик в Excel. Приложение бесплатное с лимитом отслеживаемых бумаг; подписка Pro снимает лимиты, добавляет сравнение портфеля с отдельными акциями, синхронизацию календаря (Apple/Google/Microsoft), ценовые оповещения, управление сделками и API-ключи для автоматизации. Разработчик — Stock Events GmbH из Германии. Автоматическая синхронизация с банками не заявлена — портфели ведутся вручную/по котировкам.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Pro 8,99 €/мес или 49,99 €/год (7 дней триала); Stock Events Connect — 0,99 € разово",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Stock Events GmbH",
+  "developerCountry": "Германия",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [
+   "Excel"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "deutsch"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: userScale 1M-10M опирается на самозаявление «более 1 млн пользователей»; appStoreRating 4.8 не перепроверен; bankSync=unknown.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Holistic",
+  "slug": "holistic",
+  "website": "https://holistic.capital",
+  "category": "investments",
+  "descriptionShort": "Немецкий трекер портфеля, сводящий акции, ETF, криптовалюты, недвижимость, счета и другие активы в один дашборд. Позиционируется как бесплатная замена Excel («Nie wieder Excel») с автоподключением брокерских счетов. Адресован европейским частным инвесторам, интерфейс на немецком и английском.",
+  "descriptionLong": "Holistic от Holistic Capital GmbH (Бремен, Германия) агрегирует все типы активов — включая криптовалюты, драгметаллы и предметы коллекционирования — и обновляет их стоимость в реальном времени через функцию Auto-Connect, автоматически подтягивая счета и позиции. Доступен как веб-приложение (app.holistic.capital) и приложения iOS/Android. Начальный доступ бесплатный, более глубокие аналитические инструменты платные (точные тарифы на сайте не опубликованы). Особый статус: компания заявляет об отсутствии инвесторов и стремления к прибыли, государственное финансирование завершилось в декабре 2025 года, и основатели продолжают работу на добровольных началах — долгосрочные перспективы проекта неясны.",
+  "pricingModel": "freemium",
+  "priceDetails": "Базовый доступ бесплатный; премиум-инструменты платные (цены не опубликованы)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Holistic Capital GmbH",
+  "developerCountry": "Германия",
+  "yearCreated": 2024,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "netWorth",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "deutsch",
+   "english"
+  ],
+  "regions": [
+   "ЕС"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: status=active — по собственному описанию госфинансирование закончилось в 12.2025 и основатели работают на добровольных началах, возможен переход в discontinued; цены не публикуются; работа сервисов не проверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Beanvest",
+  "slug": "beanvest",
+  "website": "https://beanvest.com",
+  "category": "investments",
+  "descriptionShort": "Веб-трекер акций и ETF с расчётом реальной доходности, бенчмарками и авторским «Quality Score» (Moat, Pricing Power, справедливая стоимость). Покрывает более 250 000 бумаг и криптовалют. Подходит частным инвесторам, практикующим качественное инвестирование.",
+  "descriptionLong": "Beanvest синхронизирует портфели с брокерскими счетами, автоматически считает среднюю цену покупки (PRU), доходность с учётом мультивалютности и сравнивает результат с индексами вроде S&P 500. Премиум-функции включают оценку справедливой стоимости, анализ «рва» (moat), ИИ-анализ акций и аллокационные графики. Продукт полностью веб-based (cloud), без нативных приложений. Бесплатный план ограничен 1 портфелем и 20 позициями; премиум продаётся по «Early Bird»-цене, точные актуальные суммы на сайте явно не публикуются. Разработан французским инженером, оператором по данным каталогов выступает эстонская компания niamoR OÜ.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (1 портфель, 20 позиций); Premium — «Early Bird» цена (точные суммы не опубликованы)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "niamoR OÜ (Beanvest)",
+  "developerCountry": "Эстония",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "multiCurrency",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: оператор niamoR OÜ (Эстония) и связь с французским разработчиком не подтверждены; суммы Premium не опубликованы; yearCreated неизвестен; bankSync=yes (синк с брокерами) не перепроверен.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://beanvest.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Portseido",
+  "slug": "portseido",
+  "website": "https://portseido.com",
+  "category": "investments",
+  "descriptionShort": "Портфельный и дивидендный трекер для акций, ETF и криптовалют с расчётом TWR/MWR-доходности и прогнозом будущих дивидендов. Работает с 100+ брокерами по всему миру через подключения и импорт CSV-выписок. Подходит международным частным инвесторам, интерфейс на 9 языках.",
+  "descriptionLong": "Portseido консолидирует позиции из разных брокеров и валют в базовую валюту пользователя, показывает взвешенную по времени и деньгам доходность с бенчмарками, аллокацию по секторам и классам активов, а также детализацию по каждой сделке (цена входа, доходность, дни удержания). Дивидендный календарь проецирует будущие выплаты по месяцам, бумагам и валютам; учитываются дивидендные налоги и сплиты. Данные загружаются подключением брокера (Interactive Brokers, DEGIRO, Trading 212, Schwab, Fidelity, Robinhood, Trade Republic и др.) или импортом CSV-выписок; доступны веб и приложения iOS/Android с синхронизацией. Разработчик — Portseido Co., Ltd. из Бангкока (Таиланд). Бесплатный план ограничен 100 транзакциями и одним портфелем.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0 (до 100 транзакций, 1 портфель); Plus $8/мес; Pro $12/мес (цены при годовой оплате, USD; 14-дневный триал без карты)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Portseido Co., Ltd.",
+  "developerCountry": "Таиланд",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Interactive Brokers",
+   "DEGIRO",
+   "Trading 212",
+   "Charles Schwab",
+   "Fidelity",
+   "Robinhood",
+   "Trade Republic",
+   "eToro",
+   "Webull",
+   "Yahoo Finance"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "deutsch",
+   "français",
+   "español",
+   "italiano",
+   "nederlands",
+   "português",
+   "čeština",
+   "ไทย"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по официальному сайту (11.2026): Portseido Co., Ltd., Бангкок (Таиланд); платформы web/iOS/Android; код закрыт, официального репозитория нет; тарифы Free (100 транзакций, 1 портфель), Plus $8/мес, Pro $12/мес при годовой оплате, триал 14 дней без карты — совпадают со страницей pricing; на сайте указаны email и телефон (+6690-989-1833) → supportChannels email+phone подтверждены. Не перепроверены: список из 9 языков и состав интеграций.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://portseido.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "DivvyDiary",
+  "slug": "divvydiary",
+  "website": "https://divvydiary.com",
+  "category": "investments",
+  "descriptionShort": "Личный дивидендный календарь для 68 000+ дивидендных акций и ETF по всему миру с 12-месячным прогнозом выплат. Включает трекер портфеля и скринер бумаг для дивидендных стратегий. Адресован европейским частным инвесторам, делает упор на приватность.",
+  "descriptionLong": "DivvyDiary создан двумя немецкими разработчиками (идея — октябрь 2019 года) как инструмент планирования дивидендного денежного потока: персональный календарь выплат, уведомления о дивидендных датах, годовой прогноз пассивного дохода, импорт портфеля за несколько минут и скринер ценных бумаг. Доступен через веб и приложение для Android (Google Play); данные хранятся в облаке в привязке к аккаунту. Базовые функции бесплатны (1 портфель); добровольная подписка «Aristocrat» открывает дополнительные возможности и до 5 портфелей (дополнительные портфели — €16.50/год каждый). Компания заявляет: без рекламы, без трекинга, без передачи данных третьим лицам — проект живёт за счёт подписок сторонников.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free €0 (1 портфель); Aristocrat ~79,99 €/год (~6,67 €/мес, годовая модель; ранние подписчики сохраняют прежнюю цену 55 €/год); доп. портфель 16,50 €/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "DivvyDiary",
+  "developerCountry": "Германия",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально",
+   "ЕС"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: platforms web+android — отсутствие iOS-версии не проверено; цены подписки Aristocrat не перепроверены; languages не заполнены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://divvydiary.com/en/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "StocksCafe",
+  "slug": "stockscafe",
+  "website": "https://stocks.cafe",
+  "category": "investments",
+  "descriptionShort": "Сингапурский веб-трекер портфелей, популярный у инвесторов из Юго-Восточной Азии: транзакции, доходность, дивиденды, включая инструменты для сингапурских T-Bills и криптовалют. Отличается сильным покрытием азиатских рынков и очень низкой ценой платного плана. Ведётся одним разработчиком — Еваном Кохом (Evan Koh).",
+  "descriptionLong": "StocksCafe (стартовал как проект Евана Коха в 2015 году, бренд StocksCafe — с 2017-го) позволяет вносить сделки вручную, после чего сервис сам считает среднюю цену, текущую стоимость, дивидендный доход и доходность портфеля по всем счетам и рынкам. Есть несколько портфелей (бесплатно — 5), отслеживание криптовалют, инструменты для сингапурских казначейских векселей и сообщество инвесторов. Платформа полностью веб-based, хранение в облаке; интерфейс на английском. Платный план «Friend» (Friends of StocksCafe) стоит менее S$5 в месяц при годовой оплате (~S$45/год), часть премиум-функций открывается бесплатно у партнёрских брокеров. Из-за модели ручного ввода подходит дисциплинированным инвесторам, готовым вести учёт самостоятельно.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (5 портфелей); Friend ~S$45/год (менее S$5/мес при годовой оплате, SGD); премиум-доступ также открывается через акции брокеров-партнёров",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Evan Koh (StocksCafe)",
+  "developerCountry": "Сингапур",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "Юго-Восточная Азия"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: цена Friend ~S$45/год и годы запуска (2015 проект / 2017 бренд) не перепроверены; доступность сайта не проверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "community"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SigFig",
+  "slug": "sigfig",
+  "website": "https://www.sigfig.com",
+  "category": "investments",
+  "descriptionShort": "A US platform known for its free investment tracker with fee, risk and asset allocation analysis, plus a robo-advisor. The mobile apps were removed from the App Store in 2024; the tracker is partially accessible via the website. The company continues to operate in discretionary asset management.",
+  "descriptionLong": "SigFig started in 2007 as Wikinvest and was rebranded to SigFig in 2011: the free broker account aggregator showed all investments in one place, assessed fees, risk and diversification, and offered recommendations. The company later focused on paid automated portfolio management (SigFig Wealth Management LLC, an SEC-registered advisor, with roughly $4 billion under management by 2026) and a corporate digital platform for banks. The iOS app was removed from the App Store on September 26, 2024 (per AppBrain); the tracker's status for new users is unclear, so the tracker itself is assessed as discontinued. It suits only those already using SigFig's services; it is no longer recommended as a standalone tracker.",
+  "pricingModel": "freemium",
+  "priceDetails": "Portfolio tracker - free; paid trust management (robo-advisor) - prices are not published in the sources found",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SigFig Wealth Management LLC",
+  "developerCountry": "USA",
+  "yearCreated": 2007,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Rebranded as Tandems (2025-09); the SigFig consumer product no longer exists under the old name.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Ziggma",
+  "slug": "ziggma",
+  "website": "https://ziggma.com",
+  "category": "investments",
+  "descriptionShort": "Американская веб-платформа аналитики портфеля: скоринг качества бумаг (Ziggma Scores), оценка диверсификации, дивиденды и ESG/impact-анализ. Ориентирована на самостоятельных долгосрочных инвесторов, прежде всего из США. Отличается комбинацией бесплатного трекера и платной аналитики со скринером.",
+  "descriptionLong": "Ziggma бесплатно позволяет вести неограниченное число бумаг (вручную или импортом CSV), считать доходность, проходить «Portfolio Checkup» с оценкой диверсификации, видеть Ziggma Scores по холдингам, отслеживать дивиденды и анализировать ESG-влияние. Платные планы добавляют подключение брокерских счетов, мониторинг нескольких аккаунтов и продвинутые инструменты оптимизации. Продукт веб-based, данные в облаке; заявлена ориентация прежде всего на инвестиционные счета США. Компания основана Ули Эбенспергером (Uli Ebensperger); источники расходятся в дате запуска (2020 по большинству профилей, 2017 в части каталогов), штаб-квартира — Льюис, Делавэр, США. Мобильных приложений не заявлено.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0; Starter $6.99/мес; Investor $10.49/мес; Expert $13.99/мес (цены при годовой оплате, скидка ~30%)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ziggma",
+  "developerCountry": "США",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Intrinio"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Формальная проверка по схеме пройдена (11.2026); веб-перепроверка не проводилась. Сомнительно: год запуска расходится по источникам (2020/2017); developer указан брендом без юрлица; цены и интеграция Intrinio не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://ziggma.com/plans",
+  "minRequirements": null
+ },
+ {
+  "name": "Stockle",
+  "slug": "stockle",
+  "website": "https://stockle.app",
+  "category": "investments",
+  "descriptionShort": "Трекер инвестиций для частных инвесторов: портфели, транзакции, дивиденды и цели в одном интерфейсе. Данные вводятся пользователем вручную, без автосинка с банками. Доступен как веб-приложение (включая мобильный веб); нативных приложений в сторах не найдено (проверка 11.2026).",
+  "descriptionLong": "Stockle позиционируется как «next-gen investment management tool»: пользователи организуют позиции по нескольким брокерам и стилям инвестирования, ведут историю сделок, получают автоматический учёт дивидендов и следят за прогрессом к целям. Данные пользователь вносит сам (что подтверждает политика конфиденциальности: трекаются только добровольно введённые данные), автоматической загрузки из банков нет. Доступен через веб (включая оптимизированный мобильный веб); листинга в App Store найти не удалось (iTunes Search API и поиск по App Store, ноябрь 2026), поэтому приложение для iOS не заявлено; данные синхронизируются через аккаунт в облаке. Тарифы: бесплатный план, Pro €4.99/мес и Unlimited €8.99/мес. Проект небольшой, развивается небольшой командой (Joonatan Vanhala и rpvilo), сообщество — на Reddit (r/StockleApp); страна регистрации компании из открытых источников подтвердить не удалось.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free €0; Pro €4.99/мес; Unlimited €8.99/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Stockle (Joonatan Vanhala & rpvilo)",
+  "developerCountry": "unknown",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "goals"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по вебу (11.2026): сайт stockle.app жив; тарифы Free/Pro €4.99/мес/Unlimited €8.99/мес подтверждаются (официальный сайт и сторонние профили); разработчики Joonatan Vanhala и rpvilo подтверждены (X @stockleapp); открытого кода нет. Исправлено: platforms web+ios → web — нативного iOS-приложения нет (iTunes Search API: «stockle» — только посторонние приложения, «stockle investment» — 0 результатов). Сомнительно: страна разработчика не подтверждена (страницы сайта — SPA, юридические данные не читаются); pricingUrl ведёт на главную, отдельной страницы тарифов не найдено.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "community"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://stockle.app",
+  "minRequirements": null
+ }
+]

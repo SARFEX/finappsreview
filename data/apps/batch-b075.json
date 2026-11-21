@@ -1,0 +1,477 @@
+[
+ {
+  "name": "Ever Gauzy",
+  "slug": "ever-gauzy",
+  "website": "https://gauzy.co",
+  "category": "business-accounting",
+  "descriptionShort": "Открытая платформа управления бизнесом: ERP, CRM, HRM, ATS и управление проектами в одном продукте. Включает тайм-трекинг и мониторинг активности сотрудников, инвойсы, учёт доходов и расходов, онлайн-зарплату. Ориентирована на фрилансеров, агентства и команды.",
+  "descriptionLong": "Ever Gauzy (разработка Ever Co. LTD) — open-source платформа класса ERP/CRM/HRM/ATS/PM. Ключевые блоки: трекинг рабочего времени и активности сотрудников (приложения, сайты, автоматические скриншоты, статистика), управление продажами (предложения, оценки, инвойсы, в том числе регулярные, платежи), учётная информация (доходы, расходы, статистика), управление организациями, проектами, клиентами, оборудованием и инвентарём, командное планирование, бюджетирование проектов и онлайн-расчёт зарплаты. Интерфейс сайта переведён на многие языки (включая русский, немецкий, французский, испанский). Доступны облачная версия и self-hosted развёртывание; отдельно распространяются десктоп-приложения для Windows/macOS/Linux (Desktop App, Desktop Timer со скриншотами и Gauzy Server), скачиваются со страницы Downloads, документация — docs.gauzy.co.\nПроект развивается открыто («building in public»), и разработчик сам предупреждает, что часть функций может быть незавершённой. Платформа подходит агентствам, студиям и командам, которым нужен комбинированный учёт времени и финансов; как специализированный личный финансовый трекер или полноценная бухгалтерия она не позиционируется.",
+  "pricingModel": "freemium",
+  "priceDetails": "Self-hosted — бесплатно (open source); облако: Starter $0 (бесплатно навсегда, 1 компания); Small Business $34/мес при помесячной оплате ($408/год) или $204 при годовой оплате (~$17/мес); Enterprise — по запросу",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/ever-co/ever-gauzy",
+  "developer": "Ever Co. LTD",
+  "developerCountry": "Болгария",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "111.145.0",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "invoicing",
+   "payroll",
+   "expenseTracking",
+   "expenseReports",
+   "budgeting",
+   "reportsAndCharts",
+   "spendManagement",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "русский",
+   "deutsch",
+   "français",
+   "español",
+   "português",
+   "italiano",
+   "中文",
+   "עברית",
+   "polski",
+   "български"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр, 2026-11-01. GitHub API ever-co/ever-gauzy: лицензия AGPL-3.0 подтверждена, репозиторий создан 2019-06-02, свежий релиз v111.145.0 от 2026-11-01 — latestVersion обновлён с 111.142.11, status=active подтверждён. Платформы дополнены windows/macos/linux: официальный README — «Desktop Apps (Windows/Mac/Linux)» на странице Downloads. developerCountry=Болгария — по данным Ever Technologies LTD / Ever Co. LTD (София; LinkedIn, поиск). Цены: gauzy.co/pricing из этой среды не открылся (таймаут curl, SPA-страница; через прокси тоже недоступен) — суммы взяты из поисковых сниппетов этой страницы: Starter $0, Small Business $34/мес ($408 помесячно) или $204/год (~$17/мес); прежние «Enterprise $349/мес» и «~$5/$10 за участника» подтверждения не нашли и удалены. Цены требуют перепроверки при актуализации.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://gauzy.co/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "OpenTaxSolver",
+  "slug": "opentaxsolver",
+  "website": "https://opentaxsolver.sourceforge.net",
+  "category": "taxes",
+  "descriptionShort": "Свободная программа для расчёта налоговых форм федеральных и штатных подоходных налогов США. Автоматически заполняет официальные правительственные PDF-бланки для печати и отправки почтой. Предназначена для тех, кто и так понимает принцип заполнения деклараций.",
+  "descriptionLong": "OpenTaxSolver (OTS) — бесплатный open-source пакет (лицензия GPLv2 по данным SourceForge) для расчёта налоговых форм американского подоходного налога. Изначально создан для федеральной формы 1040, поддерживает также ряд форм отдельных штатов. Программа показывает промежуточные и итоговые вычисления и автозаполняет официальные PDF-формы (функция Auto-Fillout); заполненные PDF можно править в LibreOffice Draw. Электронной подачи (e-filing) нет — результаты печатаются и отправляются почтой. Основной режим — графический интерфейс OTS_GUI, альтернативно можно редактировать текстовые файлы данных и запускать консольные решатели; предусмотрена базовая проверка ошибок.\nРаботает на Linux/Unix, macOS и Windows; установка — простая распаковка архива (без записей в реестре), в пакет входят PDF-формы и примеры данных. Автор — Aston Roberts, проект размещён на SourceForge с 2003 года и развивается сообществом; актуальная версия рассчитана на налоговый год 2025. Результаты исторически сверялись с коммерческими пакетами и совпадали с точностью до округлений. Подходит самостоятельным налогоплательщикам США; для других стран не предназначен.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source); есть добровольный сбор средств на поддержку разработки",
+  "openSource": true,
+  "license": "GPL-2.0",
+  "sourceUrl": "https://sourceforge.net/projects/opentaxsolver/",
+  "developer": "Aston Roberts",
+  "developerCountry": null,
+  "yearCreated": 2003,
+  "yearLatestRelease": 2026,
+  "latestVersion": "OTS2025 v23.07",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "OpenFisca",
+  "slug": "openfisca",
+  "website": "https://openfisca.org/en/",
+  "category": "taxes",
+  "descriptionShort": "Открытый движок rules-as-code: описывает законы и нормативные правила в виде кода для расчёта налогов и социальных пособий. Используется госорганами, экономистами и разработчиками — от симуляторов реформ до сервисов проверки права на пособия. Моделирует правила разных стран через country packages.",
+  "descriptionLong": "OpenFisca — свободный open-source движок (AGPL-3.0) для представления законодательства в виде кода (#RulesAsCode). Сценарии применения: госорганы и эксперты — алгоритмическая прозрачность и совместная работа над регулированием; разработчики и data-scientists — приложения для расчёта налогов и пособий через JSON web API и массовые вычисления через векторный Python API; экономисты и исследователи — симуляция влияния прошлых и будущих реформ на распределение доходов. Примеры внедрений: LexImpact для депутатов Национального собрания Франции, Les meves ajudes в Барселоне, сервисы проверки права на пособия в Японии. Проект признан Digital Public Good (UNDP, UNICEF, Norad) и отмечен наградами (Edge of Government Innovation Award 2023).\nТехнически это Python-пакет и REST-API-сервис, разворачиваемый самостоятельно; работа начинается с выбора country package — пакета правил конкретной страны, который пополняется сообществом. Это инструмент для специалистов, а не потребительское приложение для подготовки деклараций; готового графического интерфейса для частных лиц нет.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source, включая country packages)",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/openfisca/openfisca-core",
+  "developer": "OpenFisca Association",
+  "developerCountry": null,
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": "46.0.1",
+  "status": "active",
+  "audience": [
+   "госорганы",
+   "исследователи",
+   "разработчики"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "Франция",
+   "ЕС",
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "BTCPay Server",
+  "slug": "btcpay-server",
+  "website": "https://btcpayserver.org",
+  "category": "payments",
+  "descriptionShort": "Селф-хостед открытый процессор криптоплатежей для мерчантов: принимайте Bitcoin и Lightning Network без комиссий и посредников, средства идут прямо в ваш кошелёк. Встроенные POS, платёжные ссылки, кнопки доната, краудфандинг и выставление инвойсов.",
+  "descriptionLong": "BTCPay Server — self-hosted, open-source (MIT) процессор криптоплатежей: безопасный, приватный, устойчивый к цензуре и бесплатный. Мерчант разворачивает сервер в облаке, на своём оборудовании или использует общий сервер; подключает интернет-магазин или встроенные приложения (Point-of-Sale, кнопка доната, платёжная ссылка, краудфандинг) и принимает оплату напрямую в свой кошелёк — без комиссий и третьих лиц. Встроены управление кошельком (с поддержкой аппаратных кошельков), генерация и учёт инвойсов с уведомлениями и экспортом в разных форматах для бухгалтерии, а также REST API для автоматизации управления магазинами, инвойсами и пользователями.\nПроект развивается сообществом и некоммерческим фондом; есть обширная документация и интеграции с платформами электронной коммерции. Кейсы: Namecheap ($73 млн выручки в BTC, 1,1 млн транзакций через BTCPay), сети магазинов в Коста-Рике и другие. Это инфраструктура для бизнеса и энтузиастов, готовых администрировать сервер; готового SaaS «под ключ» для нетехнических пользователей нет (вариант — shared-серверы сообщества).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source, self-hosted); комиссии сети Bitcoin при переводах — отдельно, посреднических комиссий нет",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/btcpayserver/btcpayserver",
+  "developer": "BTCPay Server Foundation / сообщество BTCPay Server",
+  "developerCountry": null,
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.4.7",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес",
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "clientPayments",
+   "invoicing",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community",
+   "social-media"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "GNU Taler",
+  "slug": "gnu-taler",
+  "website": "https://taler.net",
+  "category": "payments",
+  "descriptionShort": "Свободная платёжная система проекта GNU для privacy-friendly онлайн-платежей: покупатели остаются анонимными, а доходы мерчантов прозрачны для налоговых органов. Не криптовалюта и не блокчейн — основана на слепых подписях. С мая 2025 года коммерчески работает в Швейцарии в швейцарских франках.",
+  "descriptionLong": "GNU Taler («Taxable Anonymous Libre Economic Reserves») — свободная система электронных платежей, развиваемая GNUnet e.V. и Taler Systems SA в рамках проекта GNU. Платежи проходят без регистрации, защита данных задана архитектурно (слепые подписи дают анонимность покупателю), мошенничество исключено дизайном системы; при этом мерчанты не могут скрыть доход. Серверные компоненты лицензированы под AGPL, кошельки — под GPL. Пользовательский кошелёк (Taler Wallet) доступен в Google Play и F-Droid.\nПервая версия 1.0 вышла в мае 2025 года вместе с запуском оператора Taler Operations AG, который с 10 мая 2025 легально управляет системой в швейцарских франках (e-Franken) для частных лиц и бизнеса по всей Швейцарии; ранее система работала в буфете Бернского университета прикладных наук и в региональной валюте Netzbon (Базель). Планируются запуски в евро (Германия) и пилоты с банками. Это платёжная инфраструктура, а не приложение для учёта финансов; доступность ограничена странами с работающим оператором.",
+  "pricingModel": "free",
+  "priceDetails": "Программное обеспечение бесплатно (свободное); комиссии оператора платежей зависят от страны и провайдера (в Швейцарии — Taler Operations AG)",
+  "openSource": true,
+  "license": "AGPL-3.0 (серверы), GPL-3.0 (кошельки)",
+  "sourceUrl": "https://git.taler.net/",
+  "developer": "GNUnet e.V. и Taler Systems SA (проект GNU)",
+  "developerCountry": "Германия / Люксембург",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2025,
+  "latestVersion": "1.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "deutsch",
+   "français",
+   "español",
+   "italiano",
+   "русский"
+  ],
+  "regions": [
+   "Швейцария"
+  ],
+  "verificationNotes": "Контролёр, 2026-11-01. Схемная чистка: из languages убран элемент «и ещё около 15 других переводов сайта» (не язык; сам факт множества переводов отражён в описании). Глубокая веб-проверка не проводилась; обращает на себя внимание yearLatestRelease=2025 и latestVersion=1.0 — у Taler релизы выходят часто, к 11.2026 данные могут быть устаревшими, перепроверить по git.taler.net.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community",
+   "social-media"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Hyperswitch",
+  "slug": "hyperswitch",
+  "website": "https://hyperswitch.io",
+  "category": "payments",
+  "descriptionShort": "Открытый платёжный оркестратор от Juspay: единый API к сотням платёжных шлюзов и методов оплаты. Умная маршрутизация для роста конверсии, реконсиляция, восстановление выручки, токенное хранилище и контроль стоимости платежей. Разворачивается self-hosted или используется как облачный сервис.",
+  "descriptionLong": "Hyperswitch (Juspay) — open-source (Apache-2.0) платёжный оркестратор, соединяющий множество платёжных процессоров через один API. Модули: Intelligent Routing (правиловая и ML-маршрутизация для роста авторизации и снижения стоимости), Reconciliation Engine (автоматическая сверка данных процессоров и банков), Revenue Recovery (умные ретраи по 30+ параметрам), Vault (токенизация и хранение платёжных данных), Cost Observability (разбор комиссий), виджеты альтернативных способов оплаты и 3DS-аутентификация. Заявляется 300+ интеграций PSP/эквайеров в облачной версии и 90+ в open-source редакции, до 2000 TPS и надёжность 99.999%.\nРазвёртывание — self-hosted (Community Edition бесплатно; Enterprise Edition с SLA по запросу) или полностью управляемый Hyperswitch Cloud (цена по запросу). Заявленные комплаенсы: PCI DSS 4.0 (US и EU), ISO 27001:2022, SOC 2 Type 2, GDPR. Продукт для бизнеса с собственными разработчиками; частным лицам для личных финансов не подходит.",
+  "pricingModel": "open-core",
+  "priceDetails": "Self-Host Community Edition — бесплатно (open source); Self-Host Enterprise Edition — цена по запросу; Hyperswitch Cloud — цена по запросу",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "sourceUrl": "https://github.com/juspay/hyperswitch",
+  "developer": "Juspay Technologies",
+  "developerCountry": "Индия",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.128.0",
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "bankReconciliation",
+   "spendManagement"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": [
+   "PCI DSS 4.0 (US)",
+   "PCI DSS 4.0 (EU)",
+   "ISO 27001:2022",
+   "SOC 2 Type 2",
+   "GDPR"
+  ],
+  "supportChannels": [
+   "help-center",
+   "community",
+   "email",
+   "social-media"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://hyperswitch.io/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Bitcart",
+  "slug": "bitcart",
+  "website": "https://bitcart.ai",
+  "category": "payments",
+  "descriptionShort": "Селф-хостед открытый процессор криптоплатежей: принимайте оплату в 50+ криптовалютах и стейблкоинах без комиссий и третьих лиц. Некастодиальная модель — средства идут напрямую в ваш кошелёк. Включает админ-панель, готовый магазин, Lightning Network и Python SDK для разработки.",
+  "descriptionLong": "Bitcart — self-hosted, open-source (MIT) платформа криптоплатежей «всё в одном». Поддерживает классические блокчейны (Bitcoin, Bitcoin Cash, Litecoin и другие), смарт-контрактные платформы (Ethereum, Binance Smart Chain, Tron; в 2026 году вышел ETH Payments Plugin) и токен-стандарты ERC20/BEP20/TRC20, включая стейблкоины USDT и USDC; Lightning Network включается одной командой. Модель некастодиальная: приватные ключи никогда не требуются системе, средства поступают прямо в кошелёк продавца; под капотом используется технология Electrum. В комплекте — опциональная админ-панель для управления товарами и готовый магазин (store/checkout), Merchant API, мощный Python SDK и модульная архитектура из независимых компонентов.\nЭто проект сообщества, а не компания: поддержка через Telegram, GitHub, Discord, Matrix и Reddit. Разворачивается на любом сервере или домашнем ПК через Docker, GUI-конфигуратор или даже с телефона. Интерфейс переведён на десяток языков, включая русский. Как и BTCPay Server, продукт требует самостоятельного администрирования и подходит бизнесу и разработчикам, а не частным пользователям для личных финансов.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source, self-hosted); посреднических комиссий нет, комиссии блокчейн-сетей оплачиваются отдельно",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/bitcart/bitcart",
+  "developer": "Bitcart (open-source проект; автор MrNaif2018)",
+  "developerCountry": null,
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "0.11.0.1",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "физлица",
+   "разработчики"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "clientPayments",
+   "invoicing"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Electrum"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "русский",
+   "deutsch",
+   "español",
+   "français",
+   "polski",
+   "українська",
+   "беларуская",
+   "türkçe",
+   "한국어",
+   "हिन्दी"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

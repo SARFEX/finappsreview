@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site-config';
+import { getCollection } from 'astro:content';
+import { CATEGORY_LABELS } from '../data/categories';
+import apps from '../data/apps.json';
+import { getComparePairs, getTops } from '../data/curated';
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const total = apps.length;
+
+const byCategory = new Map<string, number>();
+for (const app of apps) {
+  const c = app.category || 'unknown';
+  byCategory.set(c, (byCategory.get(c) || 0) + 1);
+}
+const categories = [...byCategory.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .map(([key, count]) => ({
+    key,
+    label: CATEGORY_LABELS[key] ?? key,
+    count,
+  }));
+
+const openSource = apps.filter((a) => a.openSource === true).length;
+
+// Свежие статьи для главной: 3 последних по дате (date — строка YYYY-MM-DD,
+// лексикографическое сравнение корректно).
+const latestArticles = (await getCollection('articles'))
+  .sort((a, b) => b.data.date.localeCompare(a.data.date))
+  .slice(0, 3);
+
+// Народные сравнения: пары с участием самых узнаваемых брендов базы.
+const pairs = getComparePairs();
+const famous = ['ynab', 'monarch-money', 'quickbooks-solopreneur', 'quicken-simplifi', 'turbotax', 'xero', 'freshbooks', 'wave'];
+const popularPairs = pairs
+  .filter((p) => famous.includes(p.aSlug) || famous.includes(p.bSlug))
+  .slice(0, 3);
+
+// Избранные топы: фиксированная редакционная тройка (категорийный, фичевый, тематический).
+const topBySlug = new Map(getTops().map((t) => [t.slug, t]));
+const featuredTops = ['top-best-budgeting-apps', 'top-best-cashflow-apps', 'top-free-offline-finance-trackers']
+  .map((s) => topBySlug.get(s))
+  .filter(Boolean);
+
+// Популярные альтернативы: 4 самых запрашиваемых цели из data-site.
+const altDir = path.resolve(fileURLToPath(new URL('../../data-site/alternatives.json', import.meta.url)));
+const popularAlternatives = existsSync(altDir)
+  ? JSON.parse(readFileSync(altDir, 'utf8'))
+      .filter((a: { urlKey: string }) => ['ynab', 'mint', 'quickbooks', 'monarch-money'].includes(a.urlKey))
+      .slice(0, 4)
+  : [];
+
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: new URL('/', Astro.site).href,
+};
+---
+<BaseLayout
+  title={`${SITE.name} — catalog of finance apps: comparisons, reviews, pricing`}
+  description={`A catalog of ${total} finance apps: personal finance, budgeting, investments, crypto, accounting. Compared across 42 criteria: pricing, platforms, features.`}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
+  </Fragment>
+  <section class="hero">
+    <h1>Catalog of <em>Finance Apps</em></h1>
+    <p class="lead">
+      A structured database of apps for personal finance, business, investments and taxes.
+      Each card follows a single 42-criterion standard: pricing, platforms, features, sync and security.
+    </p>
+    <div class="stats">
+      <div class="stat"><div class="num">{total}</div><div class="lbl">apps</div></div>
+      <div class="stat"><div class="num">{categories.length}</div><div class="lbl">categories</div></div>
+      <div class="stat"><div class="num">{openSource}</div><div class="lbl">open-source</div></div>
+    </div>
+  </section>
+
+  <h2>Categories</h2>
+  <div class="grid">
+    {categories.map((c) => (
+      <a class="card cat-card" href={`/category/${c.key}/`}>
+        <span>{c.label}</span>
+        <span class="count">{c.count}</span>
+      </a>
+    ))}
+  </div>
+
+  {featuredTops.length > 0 && (
+    <>
+      <h2>Featured tops</h2>
+      <div class="grid">
+        {featuredTops.map((top) => (
+          <a class="card app-card" href={`/top/${top!.slug}/`}>
+            <span class="name">{top!.title}</span>
+            <span class="desc">{top!.description}</span>
+          </a>
+        ))}
+      </div>
+      <p class="more"><a href="/top/">All tops →</a></p>
+    </>
+  )}
+
+  {popularPairs.length > 0 && (
+    <>
+      <h2>Popular comparisons</h2>
+      <div class="grid">
+        {popularPairs.map((p) => (
+          <a class="card app-card" href={`/compare/${p.aSlug}-vs-${p.bSlug}/`}>
+            <span class="name">{p.aSlug.replace(/-/g, ' ')} vs {p.bSlug.replace(/-/g, ' ')}</span>
+            <span class="desc">{p.why}</span>
+          </a>
+        ))}
+      </div>
+      <p class="more"><a href="/compare/">All comparisons →</a></p>
+    </>
+  )}
+
+  {popularAlternatives.length > 0 && (
+    <>
+      <h2>Popular alternatives</h2>
+      <div class="grid">
+        {popularAlternatives.map((a: { urlKey: string; targetName: string; title: string }) => (
+          <a class="card app-card" href={`/alternatives/${a.urlKey}/`}>
+            <span class="name">{a.targetName} alternatives</span>
+            <span class="desc">{a.title}</span>
+          </a>
+        ))}
+      </div>
+      <p class="more"><a href="/alternatives/">All alternatives →</a></p>
+    </>
+  )}
+
+  {latestArticles.length > 0 && (
+    <>
+      <h2>Articles</h2>
+      <div class="grid">
+        {latestArticles.map((entry) => (
+          <a class="card app-card" href={`/articles/${entry.id}/`}>
+            <span class="name">{entry.data.title}</span>
+            <span class="desc">{entry.data.description}</span>
+          </a>
+        ))}
+      </div>
+      <p><a href="/articles/">All articles →</a></p>
+    </>
+  )}
+</BaseLayout>

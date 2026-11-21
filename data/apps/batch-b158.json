@@ -1,0 +1,789 @@
+[
+ {
+  "name": "SubFind: Subscription Tracker",
+  "slug": "subfind",
+  "website": "https://subfind.ai/",
+  "category": "personal-finance",
+  "descriptionShort": "SubFind — трекер подписок для iPhone и Android, который с помощью ИИ находит регулярные списания в банковских выписках (PDF или CSV) без подключения банковского логина. Показывает месячные и годовые траты на подписки и напоминает о продлениях.",
+  "descriptionLong": "Приложение анализирует загруженные пользователем банковские выписки и документы, автоматически выявляя повторяющиеся платежи и скрытые подписки, затем показывает суммарные расходы по месяцам и годам и присылает уведомления перед продлениями. Работает на iPhone и iPad (есть сборки под Mac на Apple Silicon и visionOS), требует iOS 16+; есть Android-версия в Google Play. Ключевое отличие — отсутствие подключения к банку: данные для анализа предоставляются файлами выписок (текст разбирает облачный ИИ Google Gemini, загруженные файлы удаляются после обработки), что снижает риски, но исключает автоматическую синхронизацию транзакций. Продукт молодой (первая версия в 2026 году), монетизируется подпиской через встроенные покупки; интерфейс только на английском. Подходит пользователям, которые хотят разово просканировать выписки и навести порядок в подписках, но не готов передавать доступ к банковскому аккаунту.",
+  "pricingModel": "freemium",
+  "priceDetails": "Базовые функции бесплатно; Weekly Pro $9.99/нед; Monthly Pro $9.99–14.99/мес; Yearly Pro $49.99/год; Lifetime Access $9.99–29.99 (разово)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Elmond (ELMOND TECHNOLOGIES L.L.C)",
+  "developerCountry": "ОАЭ",
+  "yearCreated": 2026,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.2",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "macos",
+   "android"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "subscriptionTracking",
+   "expenseTracking",
+   "billReminders",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Google Gemini"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: проверены сайт subfind.ai, App Store (id6761034583) и Google Play (co.elmond.subfind.android). Исправлено: добавлен android в platforms (на сайте «Available on iOS & Android»), googlePlayRating 4.4 (96 оценок, по данным поиска; в тексте страницы Play рейтинг не отдался), ratingsCount 26→123 (27 AS + 96 GP), developerCountry ОАЭ (адрес разработчика в Дубае на GP), e2eEncryption no (заявлено только шифрование при передаче, выписки обрабатывает Google Gemini), dataStorage local и dataMonetization no (заявления сайта и декларация GP «No data shared with third parties»), добавлены Google Gemini в integrations и multiCurrency в features, priceDetails дополнен Monthly Pro, в supportChannels добавлен phone (телефон поддержки на GP). Сомнительно: год первого релиза (в сторе «Apr 2» без года, опираюсь на © 2026 сайта), deviceSync и dataExport не подтверждены, минимальная версия Android не заявлена.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.4,
+  "ratingsCount": 123,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [
+   "PDF",
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "iOS 16+ (iPhone/iPad); macOS 13+ на Apple M1; visionOS 1.0+ (минимальная версия Android не заявлена)"
+ },
+ {
+  "name": "Cancel Subscriptions: Gravity",
+  "slug": "gravity",
+  "website": "https://cancelsubscriptionsapp.com/",
+  "category": "personal-finance",
+  "descriptionShort": "Gravity — iOS-приложение для управления подписками и их отмены. Помогает увидеть все регулярные списания в одном месте, остановить ненужные платежи и взять под контроль расходы на подписки.",
+  "descriptionLong": "Приложение позиционируется как «простейший способ отменять подписки и управлять ими»: пользователь видит свои регулярные платежи, получает напоминания и пошаговые сценарии отмены ненужных сервисов. Доступно только на iPhone (iOS 17+), есть также версии для Apple Watch и Vision. Монетизация — агрессивная подписочная модель с недельным, месячным и годовым тарифами через встроенные покупки. Продукт вышел в 2026 году и активно обновляется; интерфейс только на английском. По отзывам, отмена подписки занимает пару минут, однако независимых данных о надёжности и политике данных мало, а у издателя есть жалобы пользователей на списания за пробные периоды.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; встроенные покупки: $7.99/нед, $19.99/мес, $39.00/год, $59.99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Viral App Labs LLC",
+  "developerCountry": "США",
+  "yearCreated": 2026,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.3",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "subscriptionTracking",
+   "billReminders"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, slug корректен); исправлена грамматика описания («только на английский» → «только на английском»). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: две годовые цены в priceDetails ($39.00/год и $59.99/год) взяты из стора без перепроверки, ratingsCount 55 и версия 3.3 не сверялись со сторами на дату контроля.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": null,
+  "ratingsCount": 55,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17.0+"
+ },
+ {
+  "name": "Feenko: Cancel Subscriptions",
+  "slug": "feenko",
+  "website": "https://feenko.com/",
+  "category": "personal-finance",
+  "descriptionShort": "Feenko — iPhone-приложение, которое подключается к банковскому счёту (в режиме только чтение), находит активные подписки и регулярные платежи и помогает их отменить. Показывает, на что уходит ежемесячный бюджет, и предлагает инструкции по отмене каждого сервиса.",
+  "descriptionLong": "После безопасного подключения банковского аккаунта приложение определяет повторяющиеся списания — стриминги, приложения, членства — показывает структуру расходов и предлагает инструкции по отмене либо помощь с отменой; есть также платный «AI Advisor». Доступно только на iPhone (iOS 15.6+), возрастной рейтинг 18+, интерфейс на английском. Монетизация — дорогая подписка (недельный и полугодовой тарифы) плюс отдельная покупка AI-советника; разработчик зарегистрирован на Кипре. В отличие от трекеров с ручным вводом, Feenko требует доступ к банку, что упрощает обнаружение подписок, но означает передачу финансовых данных; часть статистики на сайте выглядит как незаполненные шаблонные значения, поэтому заявлений о числе пользователей нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; Premium Weekly $9.99/нед; Premium Six Month $39.99 за 6 мес; AI Advisor $9.49",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "GotYourBack Technologies LTD",
+  "developerCountry": "Кипр",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.7.60",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "macos"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "subscriptionTracking",
+   "expenseTracking",
+   "reportsAndCharts",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена; исправлено platforms — добавлен macos, поскольку minRequirements записи заявляет «macOS 12.5+ на Apple M1» (приложение доступно на Mac, как и у остальных записей батча с такой пометкой). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: userScale 10k-100k основан на 1100 оценках App Store, bankSync=yes и возрастной рейтинг 18+ не сверялись с первоисточниками.",
+  "appStoreRating": 4.2,
+  "googlePlayRating": null,
+  "ratingsCount": 1100,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.6+ (iPhone); macOS 12.5+ на Apple M1"
+ },
+ {
+  "name": "Suberry : Cancel Subscriptions",
+  "slug": "suberry",
+  "website": "https://suberry.app/",
+  "category": "personal-finance",
+  "descriptionShort": "Suberry — приватный менеджер подписок для iPhone, который находит регулярные списания через сканирование почты или подключение банка в режиме только чтение. Напоминает о продлениях и концах пробных периодов и ведёт пользователя через шаги отмены и возврата средств.",
+  "descriptionLong": "Приложение собирает все подписки в одном месте (включая списания без чеков), показывает месячную сумму, траты по категориям и календарь продлений, а для каждого сервиса предлагает пошаговую отмену или запрос возврата. Упор сделан на приватность: данные хранятся на устройстве (local-first), разбор писем выполняется локально, доступ к банку — строго read-only с возможностью отключения в любой момент; разработчик заявляет, что не продаёт данные и не хранит банковские пароли. Платформы — iPhone/iPad (Mac на Apple Silicon, visionOS), iOS 17.6+; интерфейс на английском, французском, испанском и португальском. Издатель — RLAM FZCO (ОАЭ). Продукт появился в 2026 году и активно развивается, но аудитории пока почти нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; встроенные покупки: $3.99/нед, $19.99/мес, $24.99/год, $39.99",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "RLAM FZCO",
+  "developerCountry": "ОАЭ",
+  "yearCreated": 2026,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.8",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "macos"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "subscriptionTracking",
+   "billReminders",
+   "expenseTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "français",
+   "español",
+   "português"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, platforms соответствуют minRequirements, slug уникален). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: заявления о local-first хранении и отказе от продажи данных приняты по описанию записи без проверки политики приватности, deviceSync и dataExport остались unknown.",
+  "appStoreRating": 4.4,
+  "googlePlayRating": null,
+  "ratingsCount": 7,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17.6+ (iPhone/iPad); macOS 14.6+ на Apple M1"
+ },
+ {
+  "name": "Bills io: Subscription Tracker",
+  "slug": "bills-io",
+  "website": "https://billsio.com/",
+  "category": "budgeting",
+  "descriptionShort": "Bills io — трекер регулярных счетов и подписок без подключения банка: все платежи вносятся вручную и отображаются в календаре на месяц вперёд. Позиционируется как privacy-first решение для личных и семейных финансов.",
+  "descriptionLong": "Приложение организует ежемесячные счета, годовые продления, кредиты и страховки в перспективный календарь платежей; пользователь вручную добавляет обязательства, графики и отметки об оплате. В премиум-тарифе доступны общие группы для пар и домохозяйств (сроки, ожидаемые суммы, распределение ответственности) и планирование доходов. Работает на iPhone, iPad, Mac и Apple Vision (в последних версиях требуется iOS/iPadOS/macOS 26), синхронизация — через iCloud (CloudKit); по метке приватности разработчик не собирает данные. Данные не синхронизируются с банками — это плюс для приватности и минус для автоматизации. Выпущено в 2020 году студией Studio Ember LLC (США), развивается до сих пор; интерфейс на английском и испанском.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно (Personal); Premium $0.99/мес, $9.99/год или $39.99 lifetime",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Studio Ember LLC",
+  "developerCountry": "США",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.0.2",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "macos"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "billReminders",
+   "subscriptionTracking",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "sharedAccess",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, slug уникален). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: feature offlineMode не упомянут в описании записи и не подтверждён официальным источником, minRequirements «iOS/iPadOS/macOS/visionOS 26.0+» необычно, но соответствует схеме нумерации Apple (2025+), deviceSync=yes по iCloud (CloudKit) не сверялся.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": null,
+  "ratingsCount": 34,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS/iPadOS 26.0+; macOS 26.0+; visionOS 26.0+ (для текущей версии 4.x)"
+ },
+ {
+  "name": "Reoccur: Subscriptions & Bills",
+  "slug": "reoccur",
+  "website": "https://themrhinos.com/reoccur/",
+  "category": "budgeting",
+  "descriptionShort": "Reoccur — трекер подписок и счетов от студии Them Rhinos: показывает, куда уходят деньги, разбирает регулярные платежи по категориям за месяц и год и напоминает о продлениях. Заявлен как для домашних финансов, так и для учёта счетов малого бизнеса.",
+  "descriptionLong": "Приложение автоматически определяет подписки по email-чекам, ведёт помесячную и погодовую разбивку по категориям и присылает напоминания перед продлениями; разработчик позиционирует его для создателей контента, фрилансеров и небольших команд («достаточно простое для домашних счетов и достаточно мощное для бизнеса»). Доступно на iPhone и iPad (iOS 17.6+), интерфейс на английском; по метке приватности приложение не собирает никаких данных, распространяется бесплатно, без встроенных покупок. Первая версия вышла в конце 2021 года, последнее обновление — ноябрь 2025; на сайте разработчика новая веб-версия помечена как «In development», так что темп развития невысокий, но продукт жив.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, без встроенных покупок",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Them Rhinos, LLC",
+  "developerCountry": null,
+  "yearCreated": 2021,
+  "yearLatestRelease": 2025,
+  "latestVersion": "1.2.3",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "ios",
+   "ipados"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "subscriptionTracking",
+   "billReminders",
+   "expenseTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, slug уникален). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: последний релиз — ноябрь 2025, на дату контроля прошло около 12 месяцев, статус active оставлен (порог discontinued по схеме — примерно 2 года), при следующей актуализации пересмотреть; developerCountry не определён (null).",
+  "appStoreRating": 5,
+  "googlePlayRating": null,
+  "ratingsCount": 5,
+  "dataMonetization": "no",
+  "dataStorage": "unknown",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17.6+ / iPadOS 17.6+"
+ },
+ {
+  "name": "Bill Calendar",
+  "slug": "bill-calendar",
+  "website": "https://bill-calendar.com/",
+  "category": "budgeting",
+  "descriptionShort": "Bill Calendar — календарь регулярных и разовых счетов с напоминаниями, ежедневными сводками и трекером чистого капитала. Умеет подтягивать повторяющиеся списания из подключённого банка (через Plaid) и синхронизировать данные между устройствами.",
+  "descriptionLong": "Приложение показывает по календарю и дням, сколько оплачено, осталось и всего за месяц; поддерживает частоты (monthly, biweekly, weekly, разовые, свои), флаги автоплатежа, напоминания с настраиваемым упреждением и тихими часами, а также учёт активов и долгов с графиком чистого капитала до 5 лет истории. Бесплатный тариф — ручной календарь со счётами и рекламой; Premium добавляет без рекламы кросс-устройственную синхронизацию и обзор повторяющихся списаний, найденных в подключённом через Plaid банке (реквизиты банка идут через Plaid, токены шифруются). Есть веб-версия и приложение для iPhone/iPad (iOS 15.6+), интерфейс на английском и корейском. Разработчик — BUPARK LLC (штат Вашингтон, США); сервис подчёркивает, что суммы и даты — «организационные оценки», а не подтверждение оплаты.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0 (с рекламой); Premium Monthly $6.99/мес; Premium Yearly $59.99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "BUPARK LLC",
+  "developerCountry": "США",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.5.2",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "ipados",
+   "macos"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "billReminders",
+   "subscriptionTracking",
+   "expenseTracking",
+   "manualTransactions",
+   "netWorth",
+   "reportsAndCharts",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Plaid",
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "한국어"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: перепроверено по сайту bill-calendar.com и App Store (id1617722252). Подтверждено: разработчик BUPARK LLC (Вашингтон, США), цены IAP $6.99/мес и $59.99/год, версия 1.5.2, первый релиз 07.04.2022, обновление октябрь 2026, iOS 15.6+/macOS 12.5+ M1, интеграции Plaid (Premium) и Stripe, реклама в бесплатном тарифе (подтверждена и privacy-меткой AS), языки english/한국어, Android — только «в работе». Исправлено: из features убран sharedAccess — общий доступ/семейные группы на официальном сайте не описаны (есть только межустройственная синхронизация по аккаунту), это противоречило multiUser=no. Сомнительно: рейтинг AS сброшен, null корректен на дату проверки; feature autoCategorization на сайте при проверке не виден, оставлен по данным исследователя.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "ads",
+  "dataStorage": "both",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://bill-calendar.com/",
+  "minRequirements": "iOS/iPadOS 15.6+; macOS 12.5+ на Apple M1; браузер для веб-версии"
+ },
+ {
+  "name": "DueZen: Bills & Subscriptions",
+  "slug": "duezen",
+  "website": "https://getduezen.com/",
+  "category": "budgeting",
+  "descriptionShort": "DueZen — офлайн-приложение для iPhone, объединяющее трекер счетов, подписок, бюджет и цели накоплений. Всё вводится вручную или импортируется из выписок, скриншотов и чеков; без банковских логинов, аккаунтов и серверов.",
+  "descriptionLong": "Ключевые экраны: дашборд с «Breathing Room» (сколько можно потратить) и разбивкой по категориям «Fund Flow», трекер подписок с тремя напоминаниями до списания, отслеживанием сэкономленного и проекцией годовой стоимости, сканирование чеков локальным OCR, цели накоплений с вехами и «Monthly Reflection» со оценкой финансовой дисциплины. Данные шифруются на устройстве средствами keychain, синхронизации с сервером нет (бэкапы — через iCloud Apple); заявлено отсутствие рекламы, трекеров и передачи данных брокерам. Есть виджеты, Live Activities/Dynamic Island, Siri и Shortcuts. Приложение появилось в 2026 году, сейчас бесплатно (темы и допфункции вынесены в платный DueZen Plus $4.99/мес, $29.99/год, $34.99 lifetime), Android в разработке; интерфейс на английском. Подходит тем, кто ведёт финансы вручную и ценит приватность; автоматической загрузки из банков нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно (до 10 счетов/подписок, без рекламы); DueZen Plus $4.99/мес, $29.99/год, $34.99 lifetime",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "George Guillen (Modern Methods Group LLC)",
+  "developerCountry": null,
+  "yearCreated": 2026,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.7",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "billReminders",
+   "subscriptionTracking",
+   "budgeting",
+   "goals",
+   "expenseTracking",
+   "manualTransactions",
+   "receiptScanning",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, slug уникален). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: descriptionShort заявляет импорт «из выписок, скриншотов и чеков», но importFormats пуст — вероятно, импорт идёт через фото/OCR без файловых форматов; противоречие не разрешено без проверки документации, developerCountry не определён (null).",
+  "appStoreRating": 5,
+  "googlePlayRating": null,
+  "ratingsCount": 1,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.1+"
+ },
+ {
+  "name": "Billiant: AI Bill Tracker",
+  "slug": "billiant",
+  "website": "https://billiant.app/",
+  "category": "budgeting",
+  "descriptionShort": "Billiant is a bill tracker that connects to your email inbox, automatically recognizes new bills, categorizes them, and reminds you of due dates. It visualizes your spending to help you save.",
+  "descriptionLong": "The app pulls bills from a connected mailbox, automatically identifies new bills and their categories, sends reminders ahead of payment dates (to help you avoid late fees), and visualizes your spending. It's available on iOS (iOS 13+; runs on Macs with Apple M1) and Android, with an English interface. The developer is Elliot Levin; the product launched for free back in 2019 and is billed as \"free forever and without ads,\" but the last App Store update is dated January 2024 — nearly three years without a release — so its status is assessed as discontinued. The monetization model isn't disclosed (the app is free and ad-free but requires email access), and the website offers no details on how data is stored or processed, so its privacy practices should be treated with caution.",
+  "pricingModel": "free",
+  "priceDetails": "Free, no ads (no in-app purchases)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Elliot Levin",
+  "developerCountry": null,
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.4.0",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "macos"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "billReminders",
+   "subscriptionTracking",
+   "expenseTracking",
+   "autoCategorization",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "Verified 2026: site live and sales-oriented.",
+  "appStoreRating": 4.6,
+  "googlePlayRating": null,
+  "ratingsCount": 365,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 13.0+; macOS 11.0+ on Apple M1"
+ },
+ {
+  "name": "RemindPay: Bills & Warranties",
+  "slug": "remindpay",
+  "website": "https://remindpay.app/",
+  "category": "budgeting",
+  "descriptionShort": "RemindPay — менеджер счетов и напоминаний об оплате: собирает счета (коммунальные, подписки, кредитные карты, кредиты) и гарантийные карты в одном месте и присылает уведомления до наступления срока. Особенность — отслеживание гарантий с предупреждением за 30 дней до их истечения.",
+  "descriptionLong": "Приложение ведёт список счетов с суммами и датами (включая счёт «к оплате сегодня» и общую задолженность), поддерживает подписки, кредиты и гарантийные талоны, делает резервную копию в iCloud и предлагает виджеты, Siri и интеграцию с Apple Pay. Доступно на iPhone, iPad, Apple Watch и Mac; локализация — более чем на 20 языков, включая русский. Монетизация — встроенные покупки (месячная и годовая подписка, разовая покупка). Разработчик — Rinto Andrews (частное лицо); год первого релиза на странице стора не указан, но продукт активно развивается (обновления выходят еженедельно). Подходит пользователям экосистемы Apple, которым нужны напоминания о платежах и гараниях, а не полноценный бюджет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; встроенные покупки: $1.99/мес, $8.99/год, $14.99 (разово)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Rinto Andrews",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.4.32",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "macos"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "billReminders",
+   "subscriptionTracking",
+   "expenseTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Apple Pay",
+   "iCloud",
+   "Siri"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "العربية",
+   "nederlands",
+   "français",
+   "deutsch",
+   "हिन्दी",
+   "bahasa indonesia",
+   "italiano",
+   "日本語",
+   "한국어",
+   "latviešu",
+   "lietuvių",
+   "bahasa melayu",
+   "polski",
+   "português",
+   "русский",
+   "中文（简体）",
+   "中文（繁體）",
+   "español",
+   "svenska",
+   "türkçe"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, slug уникален). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: integrations «Apple Pay/iCloud/Siri» — встроенные сервисы Apple, а не внешние сервисы в духе схемы; список из 21 языка принят по описанию стора без выборочной проверки, developerCountry не определён (null).",
+  "appStoreRating": 4.6,
+  "googlePlayRating": null,
+  "ratingsCount": 33,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17.0+; watchOS 10.4+; macOS 26.5+ (Mac-версия)"
+ },
+ {
+  "name": "PayClear: Subscription Tracker",
+  "slug": "payclear",
+  "website": "https://www.pay-clear.com/",
+  "category": "personal-finance",
+  "descriptionShort": "PayClear — ручной трекер подписок, пробных периодов и регулярных счетов без банковских подключений и регистрации. Данные хранятся локально на устройстве, напоминания работают офлайн; есть лимиты трат, мультивалютность и экспорт в CSV.",
+  "descriptionLong": "Приложение ведёт дашборд подписок и продлений, отслеживает даты окончания бесплатных пробных периодов с напоминаниями, поддерживает недельные/месячные/годовые лимиты трат с предупреждениями о приближении к лимиту, разделение счетов (bill splitting) с шеринговыми карточками оплаты, аналитику по валютам, профилям и категориям, а также «симулятор экономии» после отмены подписок. Явно приватностный продукт: нет аккаунта, банковского подключения и сканирования транзакций, данные остаются на устройстве, есть офлайн-бэкап/восстановление и экспорт CSV. Доступно на Android (Google Play) и iOS; бесплатная версия ограничена 5 активными сервисами и может показывать рекламу, разовая покупка снимает ограничения и добавляет App Lock, премиум-отчёты и Savings Simulator. Издатель — Mateusz Kozłowski (бренд MiTySoft, Польша); продукт вышел в 2026 году и активно обновляется.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно (до 5 сервисов, возможна реклама); Lifetime Unlock $7.99 (разово)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Mateusz Kozłowski (MiTySoft)",
+  "developerCountry": "Польша",
+  "yearCreated": 2026,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.3.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "ipados"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "subscriptionTracking",
+   "billReminders",
+   "expenseTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "multiCurrency",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена; исправлено platforms — добавлен ipados (minRequirements записи заявляет «iOS/iPadOS 15.0+», в platforms был только ios), minRequirements дополнен пометкой о незаявленной минимальной версии Android. По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: рейтинги в сторах отсутствуют (null) при заявленных двух платформах — приложение новое (2026), dataMonetization=ads принят по описанию бесплатной версии без проверки стора.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "ads",
+  "dataStorage": "local",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Android (минимальная версия ОС не заявлена); iOS/iPadOS 15.0+"
+ },
+ {
+  "name": "Renewa - Subscription Tracker",
+  "slug": "renewa",
+  "website": "https://leoyk.com/renewa/",
+  "category": "personal-finance",
+  "descriptionShort": "Renewa — лёгкий трекер подписок для iPhone: собирает все регулярные сервисы (стриминг, музыка, облака, спортзал) в одном списке и присылает умные напоминания о продлениях, по умолчанию за 3 дня. Есть виджеты для быстрого обзора.",
+  "descriptionLong": "Приложение ведёт список подписок с датами продлений, предупреждает о предстоящих списаниях (по данным сайта разработчика — за 3 дня), помогает не платить за забытые сервисы и показывает предстоящие расходы через виджеты на главном экране. Распространяется бесплатно, монетизация — Renewa Pro по подписке или разовой покупкой. Доступно только на устройствах Apple (iPhone/iPad, iOS 17.6+; Mac на Apple Silicon и visionOS), интерфейс на английском. Разработчик — Kaan Bas (частное лицо, страна не раскрыта). Продукт молодой и малоизвестный: оценок в App Store пока нет, дата первого релиза не публикуется, автоматической синхронизации с банками нет — данные вводятся вручную.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; Renewa Pro $3.99/мес, $19.99/год или $49.99 lifetime",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kaan Bas",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.1.1",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "macos"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "subscriptionTracking",
+   "billReminders",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: схемная проверка пройдена (поля, типы, enum'ы, features в пределах списка схемы, slug уникален). По вебу не перепроверялась (не вошла в выборку из 3 записей); сомнительно: цены Renewa Pro ($3.99/мес, $19.99/год, $49.99 lifetime) взяты со страницы разработчика без перепроверки, год выпуска и рейтинги неизвестны (null корректно), страна разработчика не раскрыта.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS/iPadOS 17.6+; macOS 14.6+ на Apple M1"
+ }
+]

@@ -1,0 +1,748 @@
+[
+  {
+    "name": "Taxfix",
+    "slug": "taxfix",
+    "website": "https://taxfix.de",
+    "category": "taxes",
+    "descriptionShort": "Немецкое мобильное приложение для подачи налоговой декларации через вопросно-ответный чат без знания налоговых форм. Есть два режима: самостоятельная подача (Basic) и подготовка декларации налоговым специалистом (Expert). Отправка идёт через официальный интерфейс ELSTER.",
+    "descriptionLong": "Taxfix ведёт пользователя через декларацию в формате простых вопросов на понятном языке (без «канцелярского немецкого»), позволяет сфотографировать документы и заранее показывает расчётную сумму возврата до подачи. Поддерживаются работники, студенты, пенсионеры, семьи, владельцы жилья в аренду без НДС, малые предприниматели и фрилансеры; не поддерживаются, например, доходы из-за рубежа и проживание за границей круглый год. Данные передаются в налоговую в зашифрованном виде через ELSTER.\nРаботает на iOS, Android и в браузере; платить нужно только при подаче декларации. Компания Taxfix SE из Берлина (основана в 2016 году, приложение запущено в 2017-м, статус «единорога» с 2022 года) заявляет о более чем 10 млн поданных деклараций и среднем возврате около 1 240 €. Ограничение — только немецкие декларации о доходах физлиц.",
+    "pricingModel": "freemium",
+    "priceDetails": "Start — бесплатно (оценка возврата); Basic — от 39,99 € за декларацию (самостоятельная подача); Expert — от 99,99 € (готовит и подаёт налоговый специалист); отдельная цена для совместной подачи супругов (около 59,99–79,99 €)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Taxfix SE",
+    "developerCountry": "Германия",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры",
+      "студенты"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "taxFiling",
+      "taxEstimates",
+      "receiptScanning",
+      "autoCategorization"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "ELSTER"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "deutsch",
+      "english"
+    ],
+    "regions": [
+      "Германия"
+    ],
+    "verificationNotes": "Проверены схема, цены и разработчик: Basic от 39,99 € и Expert от 99,99 € подтверждены страницей taxfix.de/kosten (поиск 03.11.2026); Taxfix SE подтверждён — в 2024 году Taxfix сам приобрёл TaxScouts, признаков смены владельца нет. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы.. Сомнительно: googlePlayRating 4.7 и ratingsCount 137000 не перепроверены по стору; e2eEncryption/dataExport/dataMonetization оставлены unknown — надёжного источника не найдено.",
+    "appStoreRating": null,
+    "googlePlayRating": 4.7,
+    "ratingsCount": 137000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://taxfix.de/kosten",
+    "minRequirements": null
+  },
+  {
+    "name": "SteuerSparErklärung",
+    "slug": "steuersparerklaerung",
+    "website": "https://www.steuertipps.de",
+    "category": "taxes",
+    "descriptionShort": "Немецкая классическая программа для подготовки декларации о доходах от Akademische Arbeitsgemeinschaft (группа Wolters Kluwer) с акцентом на максимизацию вычетов. Выпускается ежегодными версиями для Windows и macOS, есть приложение для смартфонов и планшетов. Отправка через ELSTER встроена.",
+    "descriptionLong": "Ежегодная налоговая программа Akademische Arbeitsgemeinschaft Verlagsgesellschaft mbH (Мангейм, входит в группу Wolters Kluwer): ведёт через декларацию с подсказками по вычетам, включает все формы и электронную подачу в Finanzamt через ELSTER; в версии 2026 заявлены 3 подачи и встроенный ИИ-помощник Alma, есть спецверсии (для пенсионеров, самозанятых, учителей) и пробная версия. Ориентирована на частных налогоплательщиков, которым нужен максимум вычетов, а не чат-интерфейс.\nМодель — разовая покупка годовой версии: загрузочная версия 2026 (налоговый год 2025) стоит в рознице порядка 26–40 € (рекомендованная цена выше), спецверсии — до ~104,95 €; существует и подписочный вариант Flex. Важно: продукт не путать с конкурирующей линейкой WISO Steuer фирмы Buhl Data Service — исторически она называлась WISO Steuer-Sparbuch / WISO Steuer-SparErklärung; сообщение исходной записи о «переходе на новый продукт BUHL tax» подтвердить не удалось. Платформы: Windows 8/10/11 и macOS; заявлено приложение для смартфонов/планшетов (онлайн-версия), полноценная веб-версия не подтверждена.",
+    "pricingModel": "onetime",
+    "priceDetails": "Загрузочная версия SteuerSparErklärung 2026 — ориентировочно 26–40 € в рознице (рекомендованная цена выше, зависит от магазина и акций); спецверсии (например, для самозанятых) — до ~104,95 €; включает 3 подачи; есть подписочный вариант Flex",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Akademische Arbeitsgemeinschaft Verlagsgesellschaft mbH (группа Wolters Kluwer)",
+    "developerCountry": "Германия",
+    "yearCreated": null,
+    "yearLatestRelease": 2025,
+    "latestVersion": "SteuerSparErklärung 2026",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "ELSTER"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "deutsch"
+    ],
+    "regions": [
+      "Германия"
+    ],
+    "verificationNotes": "Исправлена критическая ошибка разработчика: запись приписывала SteuerSparErklärung компании Buhl Data Service с сайтом buhl.de, но по данным поиска 03.11.2026 (Amazon, mysoftware.de, steuertipps.de) продукт принадлежит Akademische Arbeitsgemeinschaft (Wolters Kluwer), а Buhl — конкурент с WISO Steuer (переименован из WISO Steuer-Sparbuch ~2023). Сайт заменён на steuertipps.de, версия обновлена до 2026 (релиз 24.11.2025), platforma 'web' убрана как неподтверждённая, slug исправлен (была потеряна буква в транслитерации). Сомнительно: yearCreated не подтверждён; точные цены гуляют по магазинам; языки и поддержка кроме немецкого не проверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "smartsteuer",
+    "slug": "smartsteuer",
+    "website": "https://www.smartsteuer.de",
+    "category": "taxes",
+    "descriptionShort": "Немецкий онлайн-сервис подачи декларации о доходах в формате пошагового интервью с живым расчётом возврата. Бесплатно можно готовить декларацию, платёж 39,99 € взимается только при подаче. Входит в группу Haufe.",
+    "descriptionLong": "smartsteuer GmbH (дочерняя компания Haufe Group, Фрайбург) предлагает один продукт для деклараций за налоговые годы 2022–2025 плюс отдельные продукты по налогу на недвижимость (Grundsteuer) и бандл с Lexware Office для самозанятых. Перед подачей работает автоматическая проверка smartCheck, декларация отправляется через официальный интерфейс без учётной записи ELSTER; поддерживаются расходы на работу, самозанятость (доходы, НДС, промысловый налог), студенты и пенсионеры.\nСервис полностью браузерный — без скачивания, работает на телефоне, ноутбуке и планшете. Примечание: вопреки встречающимся описаниям, на официальном сайте не заявлена проверка декларации живым налоговым советником — только автоматический smartCheck. Сертификация сервиса TÜV Saarland, 321 отзыв на ProvenExpert.",
+    "pricingModel": "free-trial",
+    "priceDetails": "39,99 € за декларацию (платить только при подаче, подготовка бесплатна); отдельные продукты: Grundsteuer, бандл с Lexware Office",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "smartsteuer GmbH (группа Haufe)",
+    "developerCountry": "Германия",
+    "yearCreated": null,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "ELSTER",
+      "Lexware Office"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "deutsch"
+    ],
+    "regions": [
+      "Германия"
+    ],
+    "verificationNotes": "Схема и внутренняя логика записи проверены; модель «подготовка бесплатно, платёж при подаче» соответствует free-trial. Сомнительно: сертификация TÜV Saarland, упоминание 321 отзывов на ProvenExpert и принадлежность группе Haufe не перепроверялись по первоисточникам; deviceSync=yes без источника. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "TÜV Saarland"
+    ],
+    "supportChannels": [],
+    "importFormats": null,
+    "pricingUrl": "https://www.smartsteuer.de/online",
+    "minRequirements": null
+  },
+  {
+    "name": "Steuerbot",
+    "slug": "steuerbot",
+    "website": "https://www.steuerbot.com",
+    "category": "taxes",
+    "descriptionShort": "Немецкое приложение для подачи декларации в формате чат-диалога — вопросы задаются на понятном языке, без налоговых знаний. Есть расчёт возврата до оплаты и поддержка налоговых экспертов с ответом в течение 24 часов. Доступно на iOS, Android и в вебе.",
+    "descriptionLong": "Steuerbot GmbH ведёт пользователя через декларацию в чат-формате (заявленное среднее время — около 20 минут), автоматически проверяет данные и отправляет декларацию в зашифрованном виде через официальный интерфейс ELSTER. Плата взимается только при подаче (39,99 €); по данным сервиса, при возврате менее 100 € пользование бесплатно. Заявляют 400 000+ пользователей и 4,8 звезды на 120 000+ отзывов.\nС 2018 года Steuerbot входит в smartsteuer GmbH (группа Haufe); компания основана в Гамбурге в 2016 году. Ограничение — только немецкие декларации физлиц, тариф один, без вариантов с личным налоговым консультантом.",
+    "pricingModel": "free-trial",
+    "priceDetails": "Бесплатно до подачи; 39,99 € за подачу декларации; при возврате меньше 100 € — бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Steuerbot GmbH",
+    "developerCountry": "Германия",
+    "yearCreated": 2016,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "taxFiling",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "ELSTER"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "deutsch"
+    ],
+    "regions": [
+      "Германия"
+    ],
+    "verificationNotes": "Схема и внутренняя логика проверены; free-trial согласован с описанием. Сомнительно: вхождение в smartsteuer GmbH (группа Haufe) с 2018 года и цифры (400k+ пользователей, 4,8 на 120k+ отзывов) взяты из заявлений сервиса и не перепроверялись; условие «бесплатно при возврате менее 100 €» не проверено. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 4.7,
+    "ratingsCount": 82000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Steuergo",
+    "slug": "steuergo",
+    "website": "https://www.steuergo.de",
+    "category": "taxes",
+    "descriptionShort": "Немецкое онлайн-приложение для подачи декларации о доходах в диалоговом формате с подсказками по вычетам. Подготовка бесплатна, платёж — только при подаче. Есть мобильное приложение для Android и веб-версия.",
+    "descriptionLong": "Steuergo проводит через декларацию пошаговым интервью, показывает расчёт возврата в реальном времени и отправляет декларацию электронно; по обзорам (netzwelt, 2024) сервис понятный, со средним возвратом около 1 370 €. Продвигается в том числе на экспатов в Германии. Поддерживаются декларации за несколько налоговых лет.\nМодель — оплата только при подаче: 34,95 € за декларацию, пакеты 89,95 € (3 декларации) и 114,95 € (4 декларации). Юридический оператор на сайте однозначно не подтверждён (по косвенным данным — связан с Forium GmbH, Берлин); немецкие независимые обзоры и Trustpilot (3,5 из 5 на 318 отзывов) дают сдержанную картину надёжности.",
+    "pricingModel": "free-trial",
+    "priceDetails": "Бесплатно до подачи; 34,95 € за декларацию; пакет 3 декларации — 89,95 €; 4 декларации — 114,95 €",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": null,
+    "developerCountry": "Германия",
+    "yearCreated": null,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "ELSTER"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "deutsch"
+    ],
+    "regions": [
+      "Германия"
+    ],
+    "verificationNotes": "Схема и внутренняя логика проверены; модель free-trial и цены согласованы. Сомнительно: разработчик остаётся null — связь с Forium GmbH в записи сама помечена как косвенная; Trustpilot 3,5/318 и обзор netzwelt (2024) не перепроверялись. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "TaxCalc",
+    "slug": "taxcalc",
+    "website": "https://www.taxcalc.com",
+    "category": "taxes",
+    "descriptionShort": "Британское налоговое ПО, признанное HMRC: расчёт и прямая электронная подача деклараций Self Assessment. Продукт для физлиц и семей, а также полноценная линейка для бухгалтерских практик (налоги, отчётность, practice management). Настольная программа для Windows, macOS и Linux.",
+    "descriptionLong": "TaxCalc (разработчик — Acorah Software Products Limited, Великобритания) позволяет физлицам готовить и подавать декларации SA100 прямо в HMRC; экран «Check and Finish» подсвечивает ошибки и пропуски перед отправкой. Для частных лиц — платный Individual (от £42, до шести деклараций SA100 на семью за налоговый год) с 14-дневной пробной версией; бесплатный тариф на текущем сайте не представлен. Для практик доступны модули: налоговые декларации физлиц и компаний (CT600), accounts production с iXBRL-разметкой, practice management; заявлено более 12 000 фирм-пользователей.\nПрограмма устанавливается локально на Windows, macOS и Linux (FAQ официального сайта); для практик есть опция CloudConnect — доступ к данным через хостинг разработчика. Цены для бизнес-тарифов публикуются модульно на сайте. История продукта ведётся с 1983 года (первая версия для BBC Model B выпущена Which?); бренд принадлежит Acorah с 2005 года. Ограничение — только британская налоговая система (Self Assessment, corporation tax, MTD).",
+    "pricingModel": "free-trial",
+    "priceDetails": "Individual — от £42 за налоговый год (до 6 деклараций SA100); пробный период 14 дней; тарифы для практик — годовые лицензии по модулям (например, Individual 12 — £187/год, Engager от £9/мес), крупные объёмы — по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Acorah Software Products Limited",
+    "developerCountry": "Великобритания",
+    "yearCreated": 1983,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "бухгалтеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "HMRC",
+      "Companies House",
+      "Xero",
+      "QuickBooks",
+      "FreeAgent"
+    ],
+    "dataExport": "partly",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Проверено по официальному сайту 03.11.2026 (taxcalc.com, /about, /pricing, /individual): разработчик Acorah Software Products Limited (company no. 03948264, Wokingham); официальная история продукта с 1983 года (BBC Model B, Which?), Acorah владеет брендом с 2005 — yearCreated исправлен 2005→1983. Платформы исправлены ['web']→['windows','macos','linux'] по FAQ («works with Windows, Apple Macs and Linux»); ISO 27001 заявлена на странице About; телефонная поддержка, база знаний и сообщество подтверждены; интеграции Xero/QuickBooks/FreeAgent/Companies House подтверждены; экспорт отчётов в PDF/Word/Excel → dataExport=partly. pricingModel freemium→free-trial: бесплатный тариф не найден, есть 14-дневный триал, «от £42» подтверждено. Сомнительно: userScale не подтверждён; год последнего релиза не зафиксирован (активность очевидна: обновления 2026 года); deviceSync=yes держится только на CloudConnect.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": [
+      "ISO 27001"
+    ],
+    "supportChannels": [
+      "phone",
+      "help-center",
+      "community"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.taxcalc.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "GoSimpleTax",
+    "slug": "gosimpletax",
+    "website": "https://www.gosimpletax.com",
+    "category": "taxes",
+    "descriptionShort": "Признанное HMRC онлайн-ПО для расчёта и подачи декларации Self Assessment напрямую в HMRC. Показывает сумму налога в реальном времени и даёт подсказки по налоговым льготам. Начать можно бесплатно — платёж нужен при подаче или за советы по льготам.",
+    "descriptionLong": "GoSimpleTax (@GoSimpleTax Limited, Oldham, Великобритания) автоматически рассчитывает налог и подаёт декларацию с IR-меткой HMRC; поддерживаются формы SA100 и основные приложения (SA102, SA103, SA105, SA104, SA106, SA107, SA108 и др.), в тарифе Residency — SA109, в Partnership — формы SA800. Компания заявляет, что помогла более 20 000 человек подать свыше 170 000 деклараций.\nТарифы: Individual, Residency, Partnership (по подписке дешевле, чем разовая оплата), плюс тариф Making Tax Digital через Coconut с Open Banking-подключениями банков, сканированием чеков и мобильным приложением. Интеграции с FreeAgent, FreshBooks, SumUp, Xero. Ориентировано на физлиц, sole traders и частных арендодателей; только британская система Self Assessment.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный старт; Individual £69,99/налоговый год (по подписке) или £113,99 (разово); Residency £85,99/£129,99; Partnership £96,99/£150,99; Making Tax Digital £12,99/мес (через Coconut); 2 декларации от £119,99; 5 деклараций от £203,99",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "@GoSimpleTax Limited",
+    "developerCountry": "Великобритания",
+    "yearCreated": null,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "taxFiling",
+      "taxEstimates",
+      "receiptScanning"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": [
+      "HMRC",
+      "FreeAgent",
+      "FreshBooks",
+      "SumUp",
+      "Xero"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Схема и внутренняя логика проверены; тарифы и модель freemium согласованы с описанием. Сомнительно: конкретные цены (£69,99 и др.), интеграции (FreeAgent/FreshBooks/SumUp/Xero) и bankSync=yes (MTD через Coconut) не перепроверялись по gosimpletax.com; userScale 10k-100k без источника. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.gosimpletax.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "HMRC app",
+    "slug": "hmrc-app",
+    "website": "https://www.gov.uk/guidance/download-the-hmrc-app",
+    "category": "taxes",
+    "descriptionShort": "Официальное бесплатное приложение налоговой службы Великобритании (HMRC). Позволяет проверять налоговый код, NI-номер, взносы National Insurance, доходы за 5 лет, детали Self Assessment и платежи. Вход — по биометрии или NI-номеру.",
+    "descriptionLong": "HMRC app — государственное приложение для личного налогового кабинета: текущий налоговый код и зарплата до налогов, NI-номер (можно сохранить в Google/Apple Wallet) и история взносов, доходы за последние пять лет, Unique Taxpayer Reference и управление декларациями Self Assessment, оценка государственной пенсии, данные о пособиях, а также оплата налогов и возврат переплаты. Вход защищён распознаванием лица или отпечатка.\nПриложение бесплатное, без рекламы, доступно на iOS и Android; данные синхронизируются с личным налоговым аккаунтом gov.uk. HMRC продвигает его фразой «миллионы пользователей» (ранее называлось 1,8+ млн загрузок). Это информационно-платёжное приложение: полноценная подготовка и подача декларации в нём не делается — только просмотр и платежи.",
+    "pricingModel": "free",
+    "priceDetails": "Полностью бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "HM Revenue & Customs (HMRC)",
+    "developerCountry": "Великобритания",
+    "yearCreated": null,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "GOV.UK"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания"
+    ],
+    "verificationNotes": "Схема проверена; позиционирование и статус активного госприложения правдоподобны. Сомнительно: appStoreRating 4.8 не перепроверен по стору; dataMonetization=no основано на природе государственного сервиса, а не на прочтении политики конфиденциальности HMRC. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Wealthsimple Tax",
+    "slug": "wealthsimple-tax",
+    "website": "https://www.wealthsimple.com/en-ca/tax",
+    "category": "taxes",
+    "descriptionShort": "Канадское NETFILE- и Revenu Québec-сертифицированное ПО подачи деклараций (бывшее SimpleTax): на базовом тарифе действует pay-what-you-want — можно заплатить $0 или произвольную сумму, есть и платные тарифы Plus/Pro. Импортирует налоговые справки напрямую из CRA и Revenu Québec и оптимизирует вычеты.",
+    "descriptionLong": "Wealthsimple Tax — DIY-сервис подачи деклараций, приобретённый Wealthsimple в 2019 году и ребрендированный из SimpleTax. Сертифицирован CRA (NETFILE) и Revenu Québec; базовый план позволяет подать до 2 деклараций, поддерживается самозанятость (форма T2125). Справки подтягиваются автоматически из CRA/Revenu Québec, сервис заявляет оптимизацию вычетов и максимальный возврат.\nРаботает в браузере, есть мобильное приложение как обёртка над веб-версией. Оплата на базовом тарифе — произвольная (pay-what-you-want), включая $0; появились платные тарифы Plus и Pro (дополнительная поддержка и защита при проверках), так что модель фактически freemium. Ограничения: только канадские декларации физлиц; пользователи отмечают ошибки NETFILE в пик сезона и неполную поддержку некоторых сценариев (например, медицинские расходы).",
+    "pricingModel": "freemium",
+    "priceDetails": "Basic — pay-what-you-want (можно $0 или любую сумму на усмотрение пользователя); Plus и Pro — платные тарифы (живая помощь, защита при аудитах); точные цены Plus/Pro при проверке не зафиксированы",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Wealthsimple",
+    "developerCountry": "Канада",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": "Wealthsimple Tax 2025",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling",
+      "taxEstimates"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "CRA",
+      "Revenu Québec"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": null,
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Проверено поиском 03.11.2026: pay-what-you-want (включая $0) действует на тарифе Basic — подтверждено статьёй справки Wealthsimple; появились платные Plus/Pro → pricingModel исправлен free→freemium. NETFILE-сертификация 2023–2025, версия 2025 выпущена к сезону 2026 → yearLatestRelease=2026. Сомнительно: точные цены Plus/Pro не зафиксированы; замечания об ошибках NETFILE в пик сезона взяты из отзывов и не проверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "email"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.wealthsimple.com/en-ca/tax",
+    "minRequirements": null
+  },
+  {
+    "name": "StudioTax",
+    "slug": "studiotax",
+    "website": "https://www.studiotax.com",
+    "category": "taxes",
+    "descriptionShort": "Канадское NETFILE-ПО подачи деклараций от BHOK IT Consulting (Оттава), работающее с 2004 года и называемое себя пионером бесплатного налогового ПО Канады. Настольные версии для Windows и Mac, бесплатные мобильные приложения, поддержка всех провинций включая квебекский TP1.",
+    "descriptionLong": "StudioTax доступен с 2004 года («Serving Canadians since 2004»), сертифицирован CRA для NETFILE, поддерживает до 20 деклараций (максимум NETFILE), Auto-fill My Return и сценарии от простых до самозанятости. Двуязычный (английский/французский).\nМодель изменилась: версии до 2019 года были полностью бесплатны, а за настольные версии последних лет (около $15–17,50) нужно платить перед печатью или NETFILE-подачей; мобильные приложения (iOS/Android) бесплатны. Данные хранятся локально на устройстве. Пользователи отмечают сходство с бумажными формами (менее «ведённый» интерфейс) и поддержку только по email; с 2025 года пользователи жаловались на задержки сертификации CRA.",
+    "pricingModel": "freemium",
+    "priceDetails": "Мобильные приложения (iOS/Android) — бесплатно; настольная версия за налоговый год (Windows/Mac) — платная лицензия около $15–17,50 (CAD) перед печатью/подачей; версии до 2019 года — бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BHOK IT Consulting Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": 2004,
+    "yearLatestRelease": 2025,
+    "latestVersion": "StudioTax 2025",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "CRA"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "français"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Статус active подтверждён поиском 03.11.2026: StudioTax 2025 присутствует в App Store/Google Play и работает, признаков закрытия не найдено (задержки NETFILE-сертификации, упомянутые в записи, подтверждаются обсуждениями пользователей). Цена десктопа ~$17.50 согласуется с записью. Сомнительно: appStoreRating 4.7 и ratingsCount 500 не перепроверены по стору. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": 4.7,
+    "googlePlayRating": null,
+    "ratingsCount": 500,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "GenuTax",
+    "slug": "genutax",
+    "website": "https://www.genutax.ca",
+    "category": "taxes",
+    "descriptionShort": "Полностью бесплатное канадское Windows-ПО подачи деклараций в формате пошагового интервью, финансируемое пожертвованиями. Сертифицировано CRA для NETFILE (налоговые годы 2018–2025) и умеет готовить декларации за несколько лет в одной программе.",
+    "descriptionLong": "GenuTax Standard — бесплатная программа без ограничений по доходу; ежегодные обновления также бесплатны (проект живёт на пожертвования). Разработчик — GenuSource Consulting Inc., Ститтсвилл, Онтарио, Канада (в старых материалах разработчиком назывался основатель Стивен Верт — на действующем сайте имя не найдено). Поддерживает подготовку деклараций за налоговые годы вплоть до 2003-го, что редкость среди конкурентов, и NETFILE с Auto-fill My Return.\nОсобенность и ограничение одновременно: только Windows, настольная программа (последняя версия 1.92), без мобильных и веб-версий; интерфейс в стиле интервью подходит тем, кто хочет контроля над формами, но не тем, кто ищет красивые мобильные приложения.",
+    "pricingModel": "free",
+    "priceDetails": "Полностью бесплатно (финансируется пожертвованиями)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "GenuSource Consulting Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.92",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "CRA"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": null,
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Проверено по официальному сайту 03.11.2026 (genutax.ca, /Home/Download, /Help/Update, /Home/Requirements): бесплатность и пожертвования, годы 2003–2025, NETFILE-сертификация 2018–2025, до 20 деклараций, Auto-fill My Return — всё подтверждено; версия 1.92 подтверждена обеими страницами; требования Windows 7 SP1–11 + .NET → заполнено minRequirements; developer уточнён до GenuSource Consulting Inc. Сомнительно: точная дата релиза 1.92 не найдена (yearLatestRelease=2026 держится на © 2026 и актуальной сертификации); имя Стивена Верта на сайте не найдено; языки интерфейса не проверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "Windows 7 SP1–11; .NET Framework"
+  },
+  {
+    "name": "UFile",
+    "slug": "ufile",
+    "website": "https://www.ufile.ca",
+    "category": "taxes",
+    "descriptionShort": "Канадское ПО подачи деклараций от Dr Tax Software (Монреаль), используемое с 1998 года. Онлайн-версия и версия для Windows, сертификация CRA (NETFILE) и Revenu Québec, включая загрузку данных Revenu Québec. Бесплатно для студентов, новичков и налогоплательщиков с низким доходом.",
+    "descriptionLong": "UFile существует с 1998 года (подтверждено товарным знаком CIPO) и предлагает онлайн-подачу (ufile.ca), настольную версию UFile для Windows и подачу исправлений через ReFILE. Сертифицирован CRA для деклараций 2025 года и Revenu Québec (TP-1), поддерживает загрузку налоговых данных Revenu Québec и импорт Notice of Assessment. Профессиональная линейка того же разработчика — DT Max.\nОнлайн-версия бесплатна, если общий семейный доход менее $20 000, либо подаётся один T4 или пенсионный доход (OAS, CPP/QPP); далее платные семейные тарифы (Standard около $20,99, Premier около $39,99) и UFile 4 для Windows (4 декларации). Полноценная поддержка Квебека — главное отличие от многих конкурентов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Онлайн: бесплатно при семейном доходе < $20 000 или одном T4/пенсионном доходе, для студентов и новичков; Standard ~$20,99; Premier ~$39,99; UFile 4 для Windows (4 декларации) — по цене магазина UFile Shop",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Dr Tax Software Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": 1998,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "web",
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "taxFiling"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [
+      "CRA",
+      "Revenu Québec"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Канада"
+    ],
+    "verificationNotes": "Схема и внутренняя логика проверены; модель freemium и цены согласованы с описанием. Сомнительно: цены ~$20,99/$39,99 и условие бесплатности (семейный доход < $20 000) не перепроверены по ufile.ca; multiUser=shared обоснован семейной подачей без источника; возможно, есть и французский интерфейс — не проверено. Языки нормализованы к самоназваниям ('deutsch'/'english') по стандарту схемы..",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.ufile.ca",
+    "minRequirements": null
+  }
+]

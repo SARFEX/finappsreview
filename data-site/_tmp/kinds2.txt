@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<string>", line 15, in <module>
+    for o in others[:15]: print(' ', o)
+                          ~~~~~^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1251.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2265' in position 36: character maps to <undefined>
+kinds: {'pros-unbacked': 288, 'cons-unbacked': 330, 'dup-url': 323, 'other': 28}
+other samples:
+  

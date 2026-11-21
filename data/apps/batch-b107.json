@@ -1,0 +1,749 @@
+[
+ {
+  "name": "Receipt Pal",
+  "slug": "receipt-pal",
+  "website": "https://www.receiptpalapp.com",
+  "category": "personal-finance",
+  "descriptionShort": "Receipt Pal — приложение для сканирования бумажных и электронных чеков: за загруженные чеки начисляются баллы, которые обмениваются на подарочные карты (Amazon, Walmart, Target, Visa и др.). Приложение принадлежит исследовательской компании The NPD Group (с 2023 года в составе Circana) и использует данные чеков для рыночных исследований. Отличается от кэшбэк-сервисов тем, что платит за сами чеки, а не за конкретные товары.",
+  "descriptionLong": "Receipt Pal запущен в 2013 году маркетинговой исследовательской компанией The NPD Group как панельное приложение: пользователи фотографируют чеки из любых магазинов или подключают e-mail и аккаунт Amazon для автоматического приёма электронных чеков. За валидированные чеки (около 100 баллов за 4 чека) начисляются баллы, также дополнительные баллы дают опросы, мини-игры и реклама. Накопленные баллы обмениваются на электронные подарочные карты и участвуют в розыгрышах денежных призов.\nПриложение бесплатное (iOS и Android) и существует за счёт того, что агрегированные данные о покупках передаются заказчикам рыночных исследований NPD/Circana. Сильная сторона — принимаются чеки из любых магазинов без списка офферов; ограничения — низкая скорость накопления, периодические жалобы пользователей на отклонение чеков и задержки выплаты подарочных карт.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; доход формируется за счёт маркетинговых исследований на данных чеков",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "The NPD Group, Inc. (с 2023 года часть Circana)",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": "11.3",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Amazon",
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "german",
+   "japanese",
+   "polish",
+   "simplified chinese",
+   "spanish"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Проверено: структурная проверка по схеме (все 42 поля, типы/enum — ок); App Store США через iTunes lookup (id732079889): продавец The NPD Group, Inc., бесплатно, релиз 21.11.2013 (подтверждает yearCreated=2013), v11.3 от 28.10.2026 (подтверждает status=active; вписаны yearLatestRelease=2026, latestVersion=11.3), рейтинг 4.4 при 23003 оценках (вписан appStoreRating), языки EN/DE/JA/PL/ZH/ES (languages расширен), iOS 16.0+ (вписан minRequirements). Сомнения: сайт receiptpalapp.com напрямую не открылся (таймаут; подтверждён как сайт разработчика в карточке App Store); рейтинг и число оценок Google Play (3.9 / 42286), userScale=100k-1M и формулировки о баллах не перепроверены (play.google.com недоступен из среды проверки); dataMonetization=data-sharing следует из модели панели NPD/Circana, сама политика приватности не читалась.",
+  "appStoreRating": 4.4,
+  "googlePlayRating": 3.9,
+  "ratingsCount": 42286,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 16.0+ (по данным App Store)"
+ },
+ {
+  "name": "CoinOut",
+  "slug": "coinout",
+  "website": "https://coinout.com",
+  "category": "personal-finance",
+  "descriptionShort": "CoinOut — приложение, где за фото любого чека (бумажного или электронного) начисляются монеты, обмениваемые на деньги или подарочные карты. Стало известно после участия в шоу Shark Tank (сезон 9, вышел в эфир в 2018 году): сделка с Робертом Херджавеком была согласована в эфире, но в итоге не закрылась. С мая 2021 года принадлежит исследовательской компании IRI (ныне Circana) и работает как панель потребительских данных.",
+  "descriptionLong": "CoinOut основан Джеффом Виттеном и отличается тем, что принимает чеки из любого магазина без выбора конкретных офферов: пользователь сканирует чек, получает монеты и может вывести деньги на PayPal или обменять на подарочные карты. Дополнительное начисление дают «миссии» со сканированием штрих-кодов и геймификация (ежедневные бонусы, слот-спины).\nПосле покупки IRI в 2021 году приложение работает в связке с потребительской панелью IRI/Circana — агрегированные данные покупок используются для маркетинговых исследований, за счёт чего и финансируется сервис. Приложение бесплатное (iOS, Android, США). Сильная сторона — универсальность приёма чеков; ограничения — низкие выплаты за чек, периодические жалобы на заморозку аккаунтов и задержки выплат (низкие оценки на Trustpilot при высоком рейтинге в Google Play).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Coin Out Inc. (в мае 2021 года куплена IRI, ныне Circana)",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.1.31",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Clover"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "french"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Проверено: структурная проверка по схеме — ок; iTunes lookup (id942370264): продавец Coin Out Inc., бесплатно, релиз 02.01.2017 (вписан yearCreated=2017; компания основана ~2015, приложение вышло позже), v4.1.31 от 21.09.2026 (→ yearLatestRelease=2026, latestVersion, status=active), App Store США 4.65 при 90193 оценках (вписан appStoreRating), языки EN/FR (→ languages). Исправленные ошибки: покупка IRI — май 2021, а не 2020 (Business Wire, Columbia Entrepreneurship, Brewbound); эпизод Shark Tank вышел в эфир в 2018 (сезон 9), сделка с Херджавеком не закрылась после съёмок (сводки Shark Tank); Google Play по снипетам поиска ~4.1 зв. при 63k+ оценках и 1M+ загрузок (→ googlePlayRating=4.1, ratingsCount=63000, userScale=1M-10M). Сомнения: точная страница Google Play не открылась (недоступен из среды проверки) — в части регионов 4.2; вывод на PayPal и термин «монеты» не перепроверены; актуальная численность панели (1,5 млн на момент покупки в 2021) неизвестна.",
+  "appStoreRating": 4.65,
+  "googlePlayRating": 4.1,
+  "ratingsCount": 63000,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Checkout 51",
+  "slug": "checkout-51",
+  "website": "https://www.checkout51.com",
+  "category": "personal-finance",
+  "descriptionShort": "Checkout 51 — бесплатное приложение кэшбэка за продукты и топливо: каждую неделю появляются офферы на брендовые товары, которые можно купить в любом магазине, а затем получить деньги, загрузив фото чека. Работает в США и Канаде и было одним из первых крупных сервисов такого формата (Торонто, 2012).",
+  "descriptionLong": "Сервис запущен в Торонто около 2012 года и к 2015-му (после выхода на рынок США) привлёк, по словам основателя Ноа Годфри, около двух миллионов пользователей; в 2015 году компания была приобретена News Corp. Модель проста: пользователь выбирает недельные офферы, покупает товары в любом супермаркете или на АЗС, фотографирует чек — кэшбэк зачисляется на счёт, вывод оформляется чеком (cheque) при достижении минимума в $20.\nПриложение бесплатное (iOS и Android). Отличается от аналогов независимостью от конкретной сети магазинов; ограничения — небольшой размер выплат за оффер, порог вывода и, по свежим отзывам, периодические отказы по чекам.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; вывод кэшбэка от $20 (чеком)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Checkout 51 Inc. (принадлежит News Corp с 2015 года)",
+  "developerCountry": "Канада",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена (все 42 поля, типы/enum — ок); по вебу запись не перепроверялась (выборка веб-проверки — 3 других приложения батча). Не проверялись: рейтинги 4.0/4.2 и 77000 оценок (play.google.com недоступен), вывод чеком от $20, приобретение News Corp (2015) и «около 2 млн пользователей к 2015».",
+  "appStoreRating": 4,
+  "googlePlayRating": 4.2,
+  "ratingsCount": 77000,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Shopmium",
+  "slug": "shopmium",
+  "website": "https://www.shopmium.com",
+  "category": "personal-finance",
+  "descriptionShort": "Shopmium — приложение кэшбэка на брендовые продукты супермаркетов: пользователь выбирает недельные офферы, покупает товар и получает деньги назад, отсканировав штрих-код и чек. Основное присутствие — Франция (ведущее приложение экономии на продуктах) и Великобритания, всего более 10 млн загрузок в Европе.",
+  "descriptionLong": "Shopmium основано в 2011 году во Франции; в 2015 году компанию купила Quotient Technology, а после поглощения Quotient в 2023 году Shopmium входит в Neptune Retail Solutions. Кэшбэк часто покрывает до 100% цены товара (бесплатные продукты по офферам), выплаты идут на PayPal или банковский счёт; новым пользователям доступен приветственный бонус и реферальная программа.\nПриложение бесплатное (iOS и Android), работает по фото чека из любых участвующих супермаркетов (в Великобритании более 500 сетей). Сильная сторона — регулярно обновляемые офферы на известные бренды; ограничения — кэшбэк только по списанным офферам на брендовые товары и только на рынках, где работает сервис (Франция, Великобритания; попытка выхода в США шла через Quotient).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Shopmium (бренд Neptune Retail Solutions, ранее Quotient Technology)",
+  "developerCountry": "Франция",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "french",
+   "english"
+  ],
+  "regions": [
+   "Франция",
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Сомнения: переход Quotient Technology к Neptune Retail Solutions датирован в записи 2023 годом — по сообщениям СМИ сделка анонсирована осенью 2023, но закрыта в 2024 (возможна неточность года); актуальность работы в Великобритании и рейтинги (null) не проверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Makeena",
+  "slug": "makeena",
+  "website": "https://makeena.com",
+  "category": "personal-finance",
+  "descriptionShort": "Makeena — приложение кэшбэка за здоровые, органические и эко-дружелюбные продукты: пользователь находит офферы, покупает товары в любом магазине или онлайн, сканирует штрих-коды и чеки. Основано в Боулдере (Колорадо) Карен Фрейм; работает в США, выплаты — на PayPal или Venmo.",
+  "descriptionLong": "Компания Makeena появилась около 2014–2015 годов в Боулдере, штат Колорадо (основатель и CEO — Карен Фрейм), и позиционирует себя как альтернатива Ibotta с фокусом на натуральные, органические, безглютеновые, веганские и эко-бренды. Пользователь сканирует штрих-код товара и загружает чек, получает кэшбэк и баллы, которые выводятся деньгами (PayPal, Venmo) или подарочными картами.\nПриложение бесплатное (iOS и Android). Двойная аудитория: покупатели и бренды, для которых Makeena проводит продвижение и собирает данные о продажах. Сильная сторона — уникальная ниша здоровых продуктов; ограничения — небольшая база офферов и скромный масштаб (низкие рейтинги в сторах, малое число оценок).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Makeena, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Venmo"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Не проверялись: рейтинги 3.7/3.0 и 254 оценок, год создания 2015 (в описании «около 2014–2015» — расхождение в пределах года), статус active.",
+  "appStoreRating": 3.7,
+  "googlePlayRating": 3,
+  "ratingsCount": 254,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Upside",
+  "slug": "upside",
+  "website": "https://www.upside.com",
+  "category": "personal-finance",
+  "descriptionShort": "Upside (бывший GetUpside) — приложение кэшбэка на бензин, продукты и рестораны: пользователь активирует оффер, платит как обычно картой или загружает чек, и получает реальный кэшбэк без баллов и минимума для вывода. Офферы действуют более чем на 30 000 АЗС в США; компания заявляет о 5 млн+ пользователей и выплаченном более $1 млрд.",
+  "descriptionLong": "Компания основана в 2015 году под именем GetUpside (Алекс Киннир и партнёры, Арлингтон/Вашингтон) и позднее ребрендирована в Upside. Кэшбэк начисляется на топливо (до 25¢/галлон на первую заправку, в среднем несколько центов за галлон), покупки в супермаркетах (в отдельных регионах в среднем 13%) и ресторанах; офферы оплачивают сами ритейлеры, а Upside берёт комиссию за привлечение клиентов. Вывод — на банковский счёт или подарочными картами, без минимума.\nПриложение бесплатное (iOS и Android, США). Кэшбэк суммируется с бонусными программами карт. Сильная сторона — крупнейшее покрытие АЗС и понятная механика «деньги, а не баллы»; ограничения — работает только в США и только по участвующим точкам, по топливу есть лимиты на объём/частоту офферов.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; без минимума для вывода кэшбэка",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Upside Services, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Замечание: yearCreated=2016 относится к выходу первой публичной версии, «основана в 2015» в описании — к дате основания компании; противоречия нет, но источник года не проверен. Не перепроверены: заявления «30 000+ АЗС», «5 млн+ пользователей», «$1 млрд выплачено», googlePlayRating=4.5 (play.google.com недоступен) и bankSync=yes при кард-линкинг-механике.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.5,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Trunow",
+  "slug": "trunow",
+  "website": "https://www.trunow.com",
+  "category": "personal-finance",
+  "descriptionShort": "Trunow — приложение, возвращающее кэшбэк с каждой заправки: пользователь фотографирует чек с любой АЗС (или подтверждает цены на топливо) и получает 1% назад, плюс приложение показывает самые дешёвые АЗС поблизости. Кэшбэк также начисляется за чеки супермаркетов и ресторанов, вывод — на PayPal или банковский счёт.",
+  "descriptionLong": "Trunow запущено в 2017 году (первая версия в App Store датируется 2017 годом) и работает в США. Базовая модель — 1% кэшбэка с любого чека АЗС, дополнительные начисления за подтверждение и обновление цен на топливо (краудсорсинговая база цен, как у GasBuddy) и за покупки по офферам в магазинах и ресторанах.\nПриложение бесплатное (iOS и Android). По данным на 2025 год сервис продолжал расти (+28% MAU, +34% к сканированию чеков за II квартал 2025), но условия вознаграждений меняются: в ряде источников отмечено, что вывод на PayPal сейчас даёт только 50% накопленных вознаграждений, а пользователи жалуются на нестабильную работу и сбои. Ограничение — рынок США и относительно небольшие суммы выплат.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссии за мелкие выводы (около $1)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Trunow",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Сомнения: yearLatestRelease=2026 и status=active не подтверждены (сайт trunow.com и сторы из среды проверки не открывались); правило «вывод на PayPal даёт только 50% вознаграждений» и данные о росте (+28% MAU за II кв. 2025) — из вторичных обзоров, не первоисточники; рейтинги null — не проверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Dosh",
+  "slug": "dosh",
+  "website": "https://dosh.com",
+  "category": "personal-finance",
+  "descriptionShort": "Dosh is an automatic card-linked cashback app: link a debit or credit card and get money back on purchases at participating stores and restaurants — no receipts, no coupons. It was founded in Austin, Texas in 2016 and acquired by Cardlytics in 2021 for $275 million.",
+  "descriptionLong": "Dosh (Dosh, Inc., Austin, Texas) is built on card linking: once your cards are connected, cash back (typically 2–10%) accrues automatically when you pay at roughly 150,000 participating retailers, with no receipt scanning; withdrawals go to PayPal, a bank account, or Venmo. The company reported over 3 million members and more than $50 million in cash back paid.\nAfter the Cardlytics acquisition (March 2021, $275 million), the app was developed as the consumer arm of Cardlytics' card-linked advertising network. In January 2025, Cardlytics announced it was shutting down the consumer app: the last day to earn qualifying transactions was January 16, 2025, with fund withdrawals and full shutdown on February 28, 2025. The app no longer operates.",
+  "pricingModel": "free",
+  "priceDetails": "The application was free; service closed on February 28, 2025",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cardlytics (formerly Dosh, Inc.)",
+  "developerCountry": "USA",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "PayPal",
+   "Venmo"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Consumer app decommissioned by Cardlytics 2025-02-28; dosh.com is a parked lander.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Swagbucks",
+  "slug": "swagbucks",
+  "website": "https://www.swagbucks.com",
+  "category": "personal-finance",
+  "descriptionShort": "Swagbucks — крупная платформа вознаграждений от компании Prodege: баллы (SB) начисляются за кэшбэк-покупки в интернет-магазинах, сканирование чеков, опросы, игры и другие задания. Баллы обмениваются на подарочные карты или вывод на PayPal; компания заявляет о более чем $700 млн выплаченных вознаграждений.",
+  "descriptionLong": "Swagbucks запущен в феврале 2008 года компанией Prodege (Эль-Сегундо, Калифорния) как система внутренней валюты «Swag Bucks» (SB). Основные способы заработка: кэшбэк за покупки у ритейлеров-партнёров, сканирование чеков (Swagbucks Magic Receipt), платные опросы, игры, поиск, просмотр видео и выполнение предложений. Вознаграждения выводятся на PayPal или на подарочные карты (тысячи вариантов, заявлено более 7 000 выкупленных карт ежедневно).\nДоступен через сайт и мобильные приложения (iOS, Android); основной рынок — США, также работает в ряде других стран, но с меньшим набором возможностей. К 2014 году платформа заявляла о 10 млн пользователей; сегодня — около 10 млн активных участников и $700+ млн выплат. Сильная сторона — широчайший выбор способов заработка и проверенная репутация; ограничения — низкая ставка «зарплаты за время», строгие модерации аккаунтов и ориентация на американский рынок.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для участников",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Prodege, LLC",
+  "developerCountry": "США",
+  "yearCreated": 2008,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.36.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Не проверялись: заявления «$700+ млн выплачено» и «около 10 млн активных участников», googlePlayRating=4.15 и 443009 оценок (play.google.com недоступен), latestVersion=5.36.1, регионы «США, глобально».",
+  "appStoreRating": null,
+  "googlePlayRating": 4.15,
+  "ratingsCount": 443009,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "MyPoints",
+  "slug": "mypoints",
+  "website": "https://www.mypoints.com",
+  "category": "personal-finance",
+  "descriptionShort": "MyPoints — один из старейших онлайн-сервисов вознаграждений (работает с 1996 года): баллы начисляются за покупки в магазинах-партнёрах, опросы, игры и другие задания. Баллы обмениваются на подарочные карты или вывод через PayPal. С 2016 года принадлежит Prodege — компании, управляющей Swagbucks.",
+  "descriptionLong": "MyPoints.com стартовал в 1996 году в Сан-Франциско как одна из первых в интернете программ лояльности за онлайн-покупки; в апреле 2016 года куплен компанией Prodege, LLC (Эль-Сегундо, Калифорния) у United Online за $13 млн. За активности (покупки у партнёров, опросы, игры, чтение писем, сканирование чеков по Magic Receipt) начисляются баллы, которые обмениваются на подарочные карты или наличные через PayPal.\nДоступен через сайт и мобильное приложение (iOS, Android); основной рынок — США. Сильная сторона — долгая история и надёжность выплат; ограничения — небольшой размер вознаграждений за задание, интерфейс сайта устаревает, рынок ограничен США.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для участников",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Prodege, LLC",
+  "developerCountry": "США",
+  "yearCreated": 1996,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Не проверялись: сумма продажи Prodege ($13 млн, 2016), userScale=100k-1M, googlePlayRating=4.2 (play.google.com недоступен), yearLatestRelease=2026.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.2,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "InboxDollars",
+  "slug": "inboxdollars",
+  "website": "https://www.inboxdollars.com",
+  "category": "personal-finance",
+  "descriptionShort": "InboxDollars — американский сервис вознаграждений: платит наличными за опросы, игры, чтение рекламных писем, кэшбэк-покупки и сканирование чеков. Основан в 2000 году в Сент-Поле (Миннесота); с 2019 года принадлежит Prodege. Заявлено 17+ млн участников и более $700 млн выплат.",
+  "descriptionLong": "InboxDollars основан Дареном Коттером в 2000 году (компания CotterWeb Enterprises, Сент-Пол, Миннесота) как get-paid-to платформа: участники получают реальные доллары (а не баллы) за опросы, игры, чтение писем, выполнение предложений и кэшбэк за покупки, включая сканирование продуктовых чеков. Вывод — чеком или подарочными картами; порог выплаты $30 (первая выплата — после $15 бонуса за регистрацию).\nВ мае 2019 года сервис приобретён Prodege, LLC и работает в одном портфеле со Swagbucks и MyPoints. Доступен через сайт и приложения (iOS, Android), рынок — США. Сильная сторона — прямые денежные выплаты и долгая история; ограничения — высокий порог вывода, медленное накопление и ограниченный набор возможностей вне США.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для участников; порог вывода $30",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Prodege, LLC (ранее CotterWeb Enterprises)",
+  "developerCountry": "США",
+  "yearCreated": 2000,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.11",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Не проверялись: заявления «17+ млн участников» и «более $700 млн выплат», порог вывода $30, покупка Prodege в мае 2019, latestVersion=4.11 и yearLatestRelease=2026; рейтинги null — не заполнены и не проверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Upromise",
+  "slug": "upromise",
+  "website": "https://www.upromise.com",
+  "category": "personal-finance",
+  "descriptionShort": "Upromise — программа кэшбэка от Sallie Mae, направленная на накопления на образование: кэшбэк за повседневные покупки (онлайн-магазины, рестораны, продукты, АЗС) можно переводить в план сбережений 529 или на погашение студенческого кредита. Программа работает с 2000 года; заявлено, что семьи накопили с её помощью более $1 млрд.",
+  "descriptionLong": "Upromise основана в 2000 году как сервис, помогающий семьям копить на колледж через кэшбэк; в 2006 году программу купила Sallie Mae, под которой она работает до сих пор (в ноябре 2020 года программа была перезапущена с новыми функциями). Кэшбэк начисляется за покупки через кард-линкинг и у онлайн-ритейлеров-партнёров, плюс приветственный бонус ($5.29 при регистрации) и реферальные бонусы.\nДоступно через сайт и приложения (iOS, Android); рынок — США. Отличается от обычных кэшбэк-сервисов целью: деньги удобно направлять в налогово-льготный план накопления на образование 529 (подключённый к Upromise) или на оплату студенческих кредитов. Сильная сторона — уникальная интеграция с 529 и кредитами Sallie Mae; ограничения — рынок США и привязка ценности к американской системе накоплений на образование.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; приветственный бонус $5.29 за регистрацию",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Sallie Mae (Upromise)",
+  "developerCountry": "США",
+  "yearCreated": 2000,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "пары и семьи",
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 02.11.2026. Структурная проверка по схеме пройдена; по вебу запись не перепроверялась. Сомнения: интеграция PayPal (integrations) не подтверждена — выплаты Upromise исторически направляются в план 529, на погашение кредитов Sallie Mae или банковский счёт; bankSync=yes при кард-линкинг-механике спорно; даты (покупка Sallie Mae в 2006, перезапуск ноября 2020) не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

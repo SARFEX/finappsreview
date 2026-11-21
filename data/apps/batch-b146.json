@@ -1,0 +1,700 @@
+[
+ {
+  "name": "Solar Staff",
+  "slug": "solar-staff",
+  "website": "https://solar-staff.com",
+  "category": "payments",
+  "descriptionShort": "Solar Staff is a web service for automating payouts and document workflows for companies working with freelance contractors (self-employed individuals, private persons, sole proprietors) in 190+ countries. The client signs a single agency agreement and pays multiple freelancers for tasks through the platform, while the service handles contracts, contractor status verification, tax withholding and closing documents via EDI.",
+  "descriptionLong": "The platform operates on an agency model: the client company assigns tasks (in bulk or individually) and tracks their status, while Solar Staff generates closing documents (UPD, acts, invoices) and pays contractors to cards, bank accounts, e-wallets or cryptocurrency. The work catalog covers more than 200 job types; clients on the general tax regime can claim VAT deductions, and API integration with CRM, ERP and accounting systems is available (onboarding typically takes about a week). The service stresses that it is not a marketplace and does not pass contractor data to third parties.\nThe developer is OOO \"Solar Staff Rus\" (Moscow), on the market since 2014; clients include Rambler&Co, Tutu, Joom, Litres and Boxberry. Pricing is tied to turnover: plans start at 3% of the contractor's fee plus VAT, with custom rates for larger volumes. Annual audits and PCI DSS compliance are claimed. Limitations: a web service with no meaningful offline capability; work with clients is oriented toward Russia while payouts are international. In 2025, the service processed 9.3 billion rubles in payouts for more than 3,000 client companies.",
+  "pricingModel": "unknown",
+  "priceDetails": "Commission model (outside the list of scheme values): from 3% of the amount of the performer’s remuneration + VAT (example site: payment of 10,000 ₽ requires a replenishment of 12,566 ₽); with a large turnover - an individual tariff; There are no hidden fees stated.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LLC \"Solar Staff Rus\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business",
+   "freelancers"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "manualTransactions",
+   "invoicing",
+   "clientPayments",
+   "multiCurrency",
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "CIS",
+   "globally (payments in 190+ countries)"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": [
+   "PCI DSS"
+  ],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "EasyStaff",
+  "slug": "easystaff",
+  "website": "https://easystaff.io",
+  "category": "payments",
+  "descriptionShort": "EasyStaff is a platform for legal payouts to freelancers and remote teams worldwide, and for freelancers to receive payments from clients. The ecosystem includes EasyStaff Payroll (mass payouts), EasyStaff Invoice (USD/EUR invoices without a foreign bank account) and the EasyBusy marketplace.",
+  "descriptionLong": "EasyStaff Payroll lets companies pay dozens of contractors in any country and currency, with built-in compliance and simplified B2B contracts (agency model); EasyStaff Invoice (formerly EasyStart) helps freelancers accept payments from foreign clients and withdraw earnings from stock platforms such as ArtStation Marketplace; EasyStaff Connect is a task marketplace positioned as an alternative to Upwork and Fiverr. According to the 2025 annual report, freelancers earned €150 million through the platform, 19,000 freelancers received payouts, and the platform totals 45,000 freelancers and 4,500 client companies.\nThe developer is EasyStaff, headquartered in Vilnius (Lithuania), founded in 2018 by Vitaly Mikhailov. Pricing is hybrid: a flat €39 per Payroll transaction or a dynamic 3–10% commission; EUR/USD invoicing carries a commission from 6% with KYC, and companies can subscribe from $29/month; the interface is in Russian and English. No public API is advertised on the website; reviews mention actual combined commissions higher than the advertised rates.",
+  "pricingModel": "subscription",
+  "priceDetails": "Payroll subscription from $29/month; €39 per transaction or dynamic commission 3–10%; EasyStaff Invoice - commission from 6% (KYC); for companies - a tariff plan with a commission of 4% (demo panel of the site).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "EasyStaff",
+  "developerCountry": "Lithuania",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "freelancers"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "p2pTransfers",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "ArtStation Marketplace (withdrawal)"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "globally",
+   "CIS",
+   "Europe"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Timetta",
+  "slug": "timetta",
+  "website": "https://timetta.com",
+  "category": "invoicing",
+  "descriptionShort": "Timetta is a cloud PPM/PSA platform for project-based companies: timesheets, project and resource management, plus financial modules (budgets, P&L, settlements, client billing for hours). Aimed at consulting, IT integration, audit, architecture and agencies.",
+  "descriptionLong": "The platform combines the Projects (projects, programs, portfolios, Gantt chart), Tasks (task tracker, sprints, boards), Resources (resource booking and utilization), Timesheets (timesheets and absences), Finance (budgets, revenue, costs, project profitability, payment calendars), Clients (CRM and deals), Expenses, Wiki and Services apps; it offers analytics with dashboards, workflow processes and AI tools (an assistant, MCP server, agents). The cloud solution is hosted in data centers on Russian territory (Linux, PostgreSQL), complies with Federal Law 152 and is listed in the domestic software register No. 18250.\nThe developer is OOO \"Red Lab\" (INN 7751022850). The plan lineup: Timetta Lite with Free (up to 10 users) and Team (up to 50) plans, and Timetta PPM/PSA — per a 2024 billing review, licenses cost about 495 rubles per user per month; prices have been raised periodically (by 40–60% in 2022). A 14-day trial and a demo are available. Clients include Axenix (2,000+ employees), Gazprom TsPS, EVRAZ, GMCS and ALTHAUS Group. Limitations: the system is built for project businesses and Russian infrastructure; mobile apps are not officially advertised.",
+  "pricingModel": "freemium",
+  "priceDetails": "Timetta Lite: Free (up to 10 users), Team (up to 50 users); Timetta PPM/PSA - about 495 ₽/user/month (review data from 2024); 14 days free.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LLC \"Red Lab\"",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "expenseTracking",
+   "invoicing",
+   "reportsAndCharts",
+   "aiAssistant",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "FZ-152",
+   "Unified register of domestic software No. 18250"
+  ],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Yandex Rent",
+  "slug": "yandeks-arenda",
+  "website": "https://arenda.yandex.ru",
+  "category": "payments",
+  "descriptionShort": "Yandex Renta (Yandex Arenda) is a Yandex service for long-term apartment rentals (from 11 months) that handles finding tenants, the contract, electronic signature and regular rent payments. It is free for property owners — tenants pay the commission; rent is transferred to the owner on time even if the tenant is late (financial protection).",
+  "descriptionLong": "The service assesses the apartment, takes free professional photos and a 3D tour, publishes and promotes the listing, answers calls and screens candidates itself; the rental contract is drafted by lawyers and signed with a simple electronic signature. Candidates verify their identity through Gosuslugi, and the service screens them against databases of bailiffs, the Ministry of Internal Affairs and invalid documents. Financial protection for the owner is included in the tenant's fee: compensation for non-payment and vacancy (up to 15 days), property damage (up to one month's rent) and damage to neighbors (up to 300,000 rubles). For tenants, there is no deposit or agent commission, with installments available; an \"Extra\" plan for owners costs 2,990 rubles/month with expanded servicing. Yandex does not file tax reports — owners handle their own taxes. A new \"Pay Upfront\" service is also announced on the website — the owner receives rent in advance (as of November 2026).\nThe service launched in June 2021 as part of Yandex Realty; according to the service, 40,000 apartments were rented out over 4 years. Apps are available for Android (Google Play: 4.1★, ~3,860 ratings, 500,000+ installs) and iOS (App Store: 4.6★, ~6,100 ratings). Limitations: operates only in the Russian market and so far mainly in Moscow, St. Petersburg and their regions; taxes and some day-to-day matters remain with the owner.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free for owners; tenants pay a service commission included in the price of the ad (example site: rent 30,000 ₽ → tenants see 33,000 ₽); “Extra” tariff for owners - 2,990 ₽/month (deducted from the rent).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Yandex (application published by Yandex.Vertical LLC)",
+  "developerCountry": "Russia",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.41.3",
+  "status": "active",
+  "audience": [
+   "individual",
+   "couples and families"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Public services"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia",
+   "Moscow",
+   "Saint Petersburg"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.6,
+  "googlePlayRating": 4.1,
+  "ratingsCount": 9960,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 17.0+ (minimum Android version not stated)"
+ },
+ {
+  "name": "iiko",
+  "slug": "iiko",
+  "website": "https://iiko.ru",
+  "category": "business-accounting",
+  "descriptionShort": "iiko is a cloud system for automating restaurants and cafes: POS, inventory, kitchen, finance, staff, delivery and loyalty. Created by ABBYY alumni and included in the Unified Register of Russian Software.",
+  "descriptionLong": "The system covers a venue's full cycle: table and counter service, banquets and reservations; a \"smart inventory\" with mobile stocktaking and goods movement tracking; finance, staff and working time management; omnichannel delivery with a built-in website and logistics; loyalty programs, kitchen display, kiosk, EGAIS and product labeling, and EDI. The mobile POS runs on iOS and Android, with analytics in the cloud; small venues get 14 days free. Plans (rubles/month): coffee shop/bakery/food truck — 2,500, cafe — 5,000, restaurant/fast food/bar/canteen — from 8,600, restaurant chain — from 10,600.\nThe project launched in August 2005 under David Yang (ABBYY founder) and Max Nalsky, becoming a separate company in 2006; today it is AO \"Aiko\" (Moscow). Third-party sources say iiko solutions are used by more than 72,000 venues. There is an open API (api.iiko.ru) and an app store (store.iiko.ru); integrations include delivery aggregators, OneSync (courier hailing) and Sber ID in the loyalty program. Limitations: the product is oriented toward foodservice and the Russian market (Federal Law 54 fiscal requirements, EGAIS), and implementation costs with hardware are significantly higher than the base plan.",
+  "pricingModel": "subscription",
+  "priceDetails": "2,500 ₽/month (kiosk/food truck, coffee shop/bakery); 5,000 ₽/month (cafe); from 8,600 ₽/month (restaurant, fast food, delivery, bar/pub, canteen); from 10,600 ₽/month (restaurant chain); 14 days free for small establishments.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC \"Aiko\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2005,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "reportsAndCharts",
+   "financialStatements",
+   "timeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [
+   "OneSync",
+   "Sber ID",
+   "delivery aggregators"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Unified register of Russian software"
+  ],
+  "supportChannels": [
+   "phone",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "r_keeper",
+  "slug": "r-keeper",
+  "website": "https://rkeeper.ru",
+  "category": "business-accounting",
+  "descriptionShort": "r_keeper is a veteran foodservice automation system from UCS, in operation since 1992: POS, inventory, kitchen, delivery, finance and loyalty for cafes, restaurants, bars, canteens and chains. According to the developer, one in five venues in Russia and the CIS runs on the system.",
+  "descriptionLong": "System components: r_k Cashdesk (POS) and r_k Manager (menu, staff, settings) come with all plans; r_k Storehouse Pro handles inventory, purchasing, cost and recipe cards; r_k Next is an Android POS with finance and analytics; separate modules include r_k Waiter (waiter app, +667 rubles/month), r_k Delivery (+3,670 rubles/month), r_k Finance (financial accounting and P&L, +1,990 rubles/month), r_k Friends (loyalty, +1,000 rubles/month), plus a kitchen display, analytics and others. Plans: r_k Next — from 1,490 rubles/month, r_k Cloud Start — from 4,085 rubles/month, Cloud Pro — from 6,170 rubles/month, Cloud Max — from 8,500 rubles/month; a perpetual r_k LifeTime license is available for self-hosted installations.\nThe developer is OOO \"COMPANY UCS\" (Moscow); 30+ years in HoReCa with 75,000+ venue clients (KFC, Shokoladnitsa, Tanuki and others). The system works offline and in the cloud, and supports fiscal cash registers under Federal Law 54. Limitations: prices are indicative; final configuration and cost are quoted by a manager; the system is overkill for small venues.",
+  "pricingModel": "subscription",
+  "priceDetails": "r_k Next from 1,490 ₽/month; r_k Cloud Start from 4,085 ₽/month; r_k Cloud Pro from 6,170 ₽/month; r_k Cloud Max from 8,500 ₽/month; modules from +667 ₽/month (Weiter) to +3,670 ₽/month (Delivery); perpetual license r_k LifeTime (one-time purchase).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "USIES COMPANY LLC (UCS)",
+  "developerCountry": "Russia",
+  "yearCreated": 1992,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "windows",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "reportsAndCharts",
+   "financialStatements"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Poster",
+  "slug": "poster",
+  "website": "https://joinposter.com",
+  "category": "business-accounting",
+  "descriptionShort": "Poster is a cloud POS and management system for restaurants and cafes from Ukraine, running on iPad and Android with setup in 15 minutes, according to the developer. It includes a POS register, inventory, financial analytics and an add-on store.",
+  "descriptionLong": "Poster combines a POS register, inventory and stock accounting, financial analytics and reports, plus extensions: Poster Site (online ordering website), Poster QR, a Telegram delivery bot, a mobile waiter app, loyalty cards and E-POS fiscalization. The pricing model is freemium: a limited free plan and a 14-day trial; prices depend on region and number of terminals: in Ukraine, Standard from ~600–760 UAH/month, Pro from ~$62/month; in Europe, Mini €29, Business €49, Pro €69/month; in Russia via dealers — 1,520–4,720 rubles/month (2026 figures from regional pages and dealers; official pages were unreachable from the verification environment).\nThe developer is Poster POS Inc, founded around 2011; co-founder and CEO is Rodion Eroshek, with early sources linking the company to Kharkiv and more recent publications naming Dnipro. An AI assistant called Postie launched in May 2025 (per dev.ua publications). Public pages at joinposter.com loaded unreliably from the verification environment (timeouts), so plan prices were verified against secondary sources. Limitations: oriented toward foodservice and the CIS/Eastern European markets; third-party integrations (online stores, aggregators) connect through the app store.",
+  "pricingModel": "freemium",
+  "priceDetails": "Data for 2026 (secondary sources; joinposter.com is not available from the verification environment): free plan and 14 days trial period; in Ukraine Standard from ~600–760 UAH/month, Pro from ~$62/month; in Europe Mini €29, Business €49, Pro €69/month (posterpos.ee); in the Russian Federation through dealers Startup 1,520 ₽, Mini 2,320 ₽, Business 3,120 ₽, Pro 4,720 ₽/month; previous recording prices (Standard $69.99, Pro $149.99/month) are no longer valid.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Poster POS Inc",
+  "developerCountry": "Ukraine",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "reportsAndCharts",
+   "financialStatements"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "E-POS"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian",
+   "english",
+   "Ukrainian"
+  ],
+  "regions": [
+   "Ukraine",
+   "CIS",
+   "East Europe"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://joinposter.com/ru/prices",
+  "minRequirements": null
+ },
+ {
+  "name": "YCLIENTS",
+  "slug": "yclients",
+  "website": "https://www.yclients.ru",
+  "category": "business-accounting",
+  "descriptionShort": "YCLIENTS is a cloud CRM and online booking service for beauty salons and other service businesses: an electronic appointment book, client database, financial accounting, payroll calculation, POS and inventory. Operating since 2010, it connects more than 55,000 companies.",
+  "descriptionLong": "The platform automates client booking through the company's website and 15 partner platforms (Yandex Maps, 2GIS, VK and others), along with appointment book and client database management, loyalty programs, notifications via SMS/app/VK, telephony and online tips; the financial side covers revenue tracking, employee payroll calculation, cash services and payment acceptance, inventory accounting and analytics with reports. There are apps for businesses (Google Play, App Store, RuStore, AppGallery), the YPLACES client app and branded apps; 100+ ready integrations and 40+ chatbots and SMS providers are advertised.\nThe developer is OOO \"WAYCLENTS\" (Russia); the service is 15 years old, clients create about 20 million bookings per month, and client revenue for 2024 was 357 billion rubles. The model is subscription with a 7-day trial: per the independent CRMindex catalog, the entry plan costs about 943 rubles/month (up to 3 users) and the \"Standard\" plan about 3,314 rubles/month (up to 10 users); exact prices depend on staff count and options. Limitations: specialized in the service industry, with deep ties to Russian ecosystems and payments.",
+  "pricingModel": "subscription",
+  "priceDetails": "Subscription with 7 days free; according to CRMindex - minimum tariff ~943 ₽/month (up to 3 users), “Standard” ~3,314 ₽/month (up to 10 users); exact prices depend on number of employees and options.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LLC \"WAYCLENTS\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2010,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "payroll",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Yandex Maps",
+   "2GIS",
+   "VK"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.yclients.ru/info/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Evotor",
+  "slug": "evotor",
+  "website": "https://evotor.ru",
+  "category": "business-accounting",
+  "descriptionShort": "Evotor is a Russian maker of smart terminals (Android-based \"smart\" fiscal cash registers) and a platform for tracking sales and money in retail, foodservice and street vending. By early 2025, more than 1 million terminals had been activated in Russia, and the company is part of Sberbank's group.",
+  "descriptionLong": "The hardware lineup ranges from the mobile Evotor 5 ST (24,900 rubles) and Evotor 6 lite (19,900 rubles) to the Evotor 10 (39,900 rubles), Power-POS (81,590 rubles) and the Power fiscal registrar; terminals comply with Federal Law 54, the \"Chestny Znak\" labeling system and EGAIS. The software platform covers stock accounting (catalog updates, bulk price replacement, price tags), business reports, Evotor.PAY acquiring and SBP payments, smartphone payment acceptance (\"Mobile Cashier\"), bookkeeping for sole proprietors on USN/PSN, EDI and loyalty programs; the Evotor.Market store holds 900+ apps, with a cloud \"Digital Cash Register\" and a self-service register (from 139,900 rubles) also available.\nThe company AO \"Evotor\" was founded in 2016 as a joint project of Sberbank, the ATOL group and Andrey Romanenko; in 2020 Sber raised its stake to a controlling one. Per NPD Group, its share of the smart cash register market in 2024 was about 28%, with 2024 revenue of 16.9 billion rubles. An open platform (developer.evotor.ru) and app store are available to developers. Limitations: operates only within the Russian legal framework (Federal Law 54, OFD, fiscal drives); the main cost is purchasing hardware.",
+  "pricingModel": "onetime",
+  "priceDetails": "Smart terminals: Evotor 6 lite — 19,900 ₽ (with acquiring 25,890 ₽), Evotor 5 ST — 24,900 ₽, Evotor 5i — 26,900 ₽, Evotor 6 — 29,900 ₽, Evotor 7.3 — 35,900 ₽, Evotor 10 — 39,900 ₽, Power-POS — 81,590 ₽; applications and services in Evotor.Market are by subscription.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC \"Evotor\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "reportsAndCharts",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "SBP",
+   "Evotor.PAY"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": [
+   "54-FZ",
+   "EGAIS",
+   "Honest sign"
+  ],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Xero",
+  "slug": "xero",
+  "website": "https://www.xero.com",
+  "category": "business-accounting",
+  "descriptionShort": "Xero is cloud accounting for small businesses, founded in 2006 in Wellington, New Zealand: invoices, bank feeds and reconciliation, expenses, reporting and multi-currency. It stands out with unlimited users on all plans and an ecosystem of hundreds of third-party apps.",
+  "descriptionLong": "Xero runs accounting in the cloud: invoicing and payment collection, automatic bank transaction import and reconciliation, expense and petty cash tracking, customer payments, multi-currency and tax calculations, financial reporting and analytics; all plans include cash flow forecasting (30/60/180 days depending on the plan) and the JAX AI assistant; higher tiers add projects and time tracking. Every plan includes unlimited users; bank feeds, statement import (CSV/OFX/QIF/QBO) and an open API (developer.xero.com) let users connect banks and third-party services, and the app ecosystem is one of the largest in the industry. The model is subscription with regional pricing; in the US, the tiers are Early (document limits), Growing (no limits) and Established (multi-currency, projects, expense claims), with prices raised periodically (another increase in 2025).\nThe company was founded in 2006 by Rod Drury and Hamish Edwards and listed on the NZX (2007) and ASX (2012); it has about 5 million customers (per the website, 2026). Limitations: no full warehouse/inventory system, and payroll is unavailable in some countries (payroll is a paid add-on or handled via integrations); the interface is localized primarily for English-speaking markets.",
+  "pricingModel": "subscription",
+  "priceDetails": "USA (xero.com data, November 2026): Early $27/month (limits 20 invoices/5 accounts per month), Growing $59/month, Established $97/month (multi-currency, projects, expense claims); Xero Payroll - paid add-on $36/month + $6 per employee; unlimited users on all plans; Starter/Standard/Premium/Ultimate plans and prices vary in other markets; There is a trial period.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Xero Limited",
+  "developerCountry": "New Zealand",
+  "yearCreated": 2006,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "accountants",
+   "freelancers"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "receiptScanning",
+   "bankReconciliation",
+   "clientPayments",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "expenseReports",
+   "taxEstimates",
+   "cashflowProjection",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": [
+   "Stripe",
+   "Hubdoc",
+   "GoCardless"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally",
+   "New Zealand",
+   "Australia",
+   "United Kingdom",
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center",
+   "community"
+  ],
+  "importFormats": [
+   "CSV",
+   "OFX",
+   "QIF",
+   "QBO"
+  ],
+  "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+  "minRequirements": null
+ }
+]

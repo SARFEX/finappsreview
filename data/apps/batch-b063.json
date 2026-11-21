@@ -1,0 +1,790 @@
+[
+  {
+    "name": "Stockopedia",
+    "slug": "stockopedia",
+    "website": "https://www.stockopedia.com",
+    "category": "investments",
+    "descriptionShort": "Британская платформа фондовых исследований для частных инвесторов. Присваивает каждой акции авторские рейтинги StockRanks (Value, Quality, Momentum) и RiskRatings, а также предоставляет настраиваемый скринер. Позиционируется как исследовательский сервис «против шума рынка», а не брокер.",
+    "descriptionLong": "Stockopedia закрывает тысячи акций на рынках США, Великобритании и других стран авторскими факторными рейтингами StockRanks (Value, Quality, Momentum), рейтингами риска RiskRatings и подробными «досье» компаний с отчётностью и графиками. Встроенный Stock Screener позволяет фильтровать вселенную акций по сотням правил, включая пороги StockRank, есть готовые стратегии и модельные портфели (например, NAPS, который сооснователь Эд Крофт ведёт с 2014 года), а также сообщество инвесторов.\nСервис работает по подписке после 14-дневного пробного периода с гарантией возврата средств в течение 30 дней; есть скидки на первый год. Команда небольшая, покрытие мировых рынков неравномерно (глубже всего Великобритания и США), мобильного приложения нет — работа через браузер. Основан братьями Эдом и Беном Крофтами, офис — в Великобритании.",
+    "pricingModel": "subscription",
+    "priceDetails": "14-дневный бесплатный пробный период; годовые планы от £295 (по данным партнёрских страниц — базовый год около £450 со скидками первого года); 30-дневная гарантия возврата",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Stockopedia Ltd",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2012,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Великобритания",
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: год 2012, api=no и отсутствие мобильного приложения не подтверждены официальными источниками; feature investmentTracking для скринера-сервиса сомнительна (это research, а не трекинг портфеля).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "TIKR",
+    "slug": "tikr",
+    "website": "https://tikr.com",
+    "category": "investments",
+    "descriptionShort": "Исследовательский терминал TIKR даёт доступ к фундаментальным данным, транскриптам звонков и оценкам аналитиков по 100 000+ компаний мира. Позиционируется как недорогая альтернатива Bloomberg и Capital IQ для частных инвесторов. Основан в 2019 году в Хьюстоне.",
+    "descriptionLong": "TIKR собирает данные по акциям 92 стран и 136 бирж: до 30 лет финансовой отчётности, прогнозы консенсуса аналитиков, транскрипты earnings-звонков, новости и данные о владельцах. Ключевые инструменты — Valuation Builder для построения собственных прогнозов справедливой цены и скринер по всей вселенной компаний; данные поставляются на базе S&P Capital IQ.\nСервис облачный и работает в браузере; есть ограниченный бесплатный доступ, полная вселенная компаний и расширенная аналитика открываются платными планами Plus и Pro с годовой скидкой. Аудитория — розничные инвесторы и небольшие аналитические команды; русскоязычной локализации и мобильного приложения нет.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный план (данные только по США); Plus $24.95/мес или $17.95/мес при годовой оплате; Pro $54.95/мес или $37.95/мес при годовой оплате; 14-дневная гарантия возврата",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "TIKR Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [
+      "S&P Capital IQ"
+    ],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english",
+      "japanese",
+      "chinese",
+      "korean",
+      "spanish"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: перепроверено по вебу — сайт tikr.com, страница /pricing (планы Free/Plus/Pro; Plus $24.95→$17.95 годовая, Pro $54.95→$37.95 годовая — по блогу TIKR и обзорам), основание 2019, Хьюстон, TIKR Inc. (PitchBook/LinkedIn/About). Исправлено: languages (официальная страница заявляет English, Japanese, Chinese, Korean, Spanish), добавлен pricingUrl, multiUser 'teams'→null (командных планов на сайте нет), из audience убран 'средний бизнес'. Сомнения: на статической странице pricing 4-й тариф 'Ultimate' ($119.95/мес по агрегаторам) не виден — в запись не включён; dataExport=yes и multiCurrency по официальным страницам напрямую не подтверждены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://tikr.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Koyfin",
+    "slug": "koyfin",
+    "website": "https://www.koyfin.com",
+    "category": "investments",
+    "descriptionShort": "Облачная платформа рыночных данных и графиков: дашборды по акциям, ETF, валютам и макроэкономике. Создана в 2016 году как доступная альтернатива дорогим терминалам типа Bloomberg. По заявлениям разработчика, ей пользуются более полумиллиона инвесторов.",
+    "descriptionLong": "Koyfin объединяет живые рыночные котировки, фундаментальные показатели, графики, шаблоны дашбордов, скринеры, мониторинг портфелей и отчёты, которые можно делиться с клиентами. Заявленный фокус — «институциональное качество данных» по цене на порядки ниже терминалов Bloomberg и FactSet; данные акций предоставляются, среди прочего, на базе S&P Global.\nРаботает в браузере, есть мобильные приложения для iOS и Android. Доступен бесплатный план с базовыми инструментами; платные Plus и Premium открывают больше лет истории, неограниченные watchlist-ы и экспорт. Подходит инвесторам и финансовым консультантам; открытого API нет.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free $0; Plus $39/мес (при годовой оплате скидка до 30%); Premium $79/мес; Advisor Core $209/мес; Advisor Pro $299/мес; 30-дневная гарантия возврата",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Koyfin Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "S&P Global"
+    ],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: перепроверено по вебу — официальная koyfin.com/pricing (обновлена 2026-08): Free $0, Plus $39/мес, Premium $79/мес, Advisor Core $209/мес, Advisor Pro $299/мес, скидка до 30% при годовой оплате — старые «$39–49» и «$79–100» заменены; iOS-приложение подтверждено (App Store id1616697676), найдено Android-приложение (Google Play com.koyfin.app) — добавлено в platforms, из descriptionLong убрано утверждение об отсутствии Android-версии; заявление «более полумиллиона инвесторов» совпадает с текстом App Store. Сомнения: multiUser 'teams' косвенно следует из Advisor-планов для консультантских фирм, явных командных функций не проверял; importFormats CSV, api=no, deviceSync не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://www.koyfin.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "Finbox",
+    "slug": "finbox",
+    "website": "https://finbox.com",
+    "category": "investments",
+    "descriptionShort": "Finbox — «инструментарий инвестора»: скринер по 1000+ метрикам, модели справедливой стоимости (DCF и др.) и данные по 100 000+ акций на 130+ биржах. Основан в 2016 году в Милане, с 2022 года принадлежит S&P Global. Популярен у аналитиков благодаря Excel-надстройке и API.",
+    "descriptionLong": "Finbox покрывает более 100 000 компаний из 130+ бирж (данные на основе S&P Global) и предлагает скринер с тысячами метрик, готовые и собственные модели справедливой стоимости, watchlist-ы, финансовые модели и идеи. Фирменная особенность — надстройка для Excel и API для выгрузки данных, что делает сервис удобным для анализа в таблицах.\nЕсть бесплатный план с ограниченным доступом; платные планы (Starter и выше, около $10–39/мес в зависимости от срока) открывают всю библиотеку метрик, а платные «Data Boosts» — экспорт данных из скринера и моделей и доступ через API. Для оценки покупалась пробная версия за $1 на 30 дней. Сервис закрытый, облачный; интерфейс — только английский.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Starter от ~$10/мес при годовой оплате (исторически $25–39/мес по разным схемам оплаты); пробный период $1 на 30 дней; платные надстройки Data Boosts для экспорта и API",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "S&P Global Market Intelligence (Finbox, ранее Finbox.io)",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "бухгалтеры",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "S&P Global",
+      "Microsoft Excel"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: актуальные цены Starter/Data Boosts после поглощения S&P Global могли измениться; страна указана США (S&P Global), хотя продукт создан в Милане.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [
+      "CSV",
+      "Excel"
+    ],
+    "pricingUrl": "https://finbox.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "AlphaSpread",
+    "slug": "alphaspread",
+    "website": "https://www.alphaspread.com",
+    "category": "investments",
+    "descriptionShort": "Alpha Spread — платформа сравнительного анализа акций: автоматическая оценка справедливой стоимости (DCF, относительная оценка), сравнение компаний бок о бок, скринеры и бэктесты оценок. Ориентирована на розничных инвесторов и аналитиков, работает в браузере.",
+    "descriptionLong": "Alpha Spread автоматически разбирает отчётность публичных компаний и считает справедливую стоимость методами DCF и относительной оценки (мультипликаторы, WACC), показывает сравнение компаний между собой и с отраслью, разбор earnings-звонков и годовых отчётов, а также Valuation Backtest — проверку того, как историческая оценка соотносилась с последующей доходностью.\nСервис облачный; есть бесплатный доступ с лимитом расчётов (около 3 в неделю), платные планы Premium и Unlimited с годовой и пожизненной оплатой, 7-дневный пробный период и 14-дневная гарантия возврата. Работает юридическое лицо Alpha Spread Limited; страна регистрации и точный год запуска в открытых источниках однозначно не подтверждены.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (ограниченное число расчётов); Premium около $12/мес при годовой оплате; Unlimited около $25/мес; есть годовой и lifetime варианты; 7 дней бесплатно, 14-дневная гарантия возврата",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Alpha Spread Limited",
+    "developerCountry": "unknown",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. developerCountry='unknown' и yearCreated=null оставлены как есть — в открытых источниках однозначного подтверждения нет (это отражено и в описании).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.alphaspread.com/service-pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Fiscal.ai",
+    "slug": "fiscal-ai",
+    "website": "https://fiscal.ai",
+    "category": "investments",
+    "descriptionShort": "Fiscal.ai (до 2025 года — FinChat) — ИИ-терминал инвестиционных исследований: вопросы о компаниях на естественном языке, разбор отчётности, транскрипты звонков и KPI по 100 000+ публичных компаний. В 2025 году привлекла $10 млн Series A и стала поставщиком финансовых данных для ChatGPT.",
+    "descriptionLong": "Fiscal.ai позволяет вести фундаментальный анализ в диалоге с ИИ: строить графики выручки и маржи по сегментам, задавать вопросы по отчётности и транскриптам earnings-звонков, сравнивать компании и получать ответы со ссылками на первоисточники. Покрытие — свыше 100 000 публичных компаний, включая сегментные KPI и данные о владельцах.\nРаботает в браузере; есть ограниченный бесплатный доступ/пробный период, платные планы Pro и Max (годовая оплата дешевле), а также корпоративные варианты. Основана в 2023 году в Нью-Йорке четырьмя сооснователями во главе с Брейденом Деннисом; при переименовании из FinChat в Fiscal.ai подчёркнут фокус «на пересечении финансов и ИИ». Ограничение — зависимость качества ответов от данных провайдеров и англоязычный интерфейс.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный ограниченный план/пробный период; Pro $49/мес или $39/мес при годовой оплате; Max $99/мес или $79/мес при годовой оплате; корпоративные тарифы по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Fiscal.ai (ранее FinChat)",
+    "developerCountry": "США",
+    "yearCreated": 2023,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "бухгалтеры",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "aiAssistant",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "OpenAI",
+      "S&P Global"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: api=yes, цены Pro/Max и интеграция с S&P Global по официальному fiscal.ai не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://fiscal.ai/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Quartr",
+    "slug": "quartr",
+    "website": "https://quartr.com",
+    "category": "investments",
+    "descriptionShort": "Quartr — шведское мобильное приложение для качественных исследований: живые аудиотрансляции earnings-звонков тысяч компаний, транскрипты, презентации и календарь отчётов. Бесплатное для базового использования, отдельный продукт Quartr Pro — для профессионалов.",
+    "descriptionLong": "Приложение Quartr покрывает тысячи публичных компаний (6 500+ в розничной версии) и позволяет слушать earnings-звонки в прямом эфире и в записи, читать транскрипты вместе со слайдами, следить за календарём отчётов, документами компаний и ИИ-саммари. Розничная версия бесплатна; профессиональный Quartr Pro (для хедж-фондов и аналитиков) добавляет подготовку к звонкам, сравнение с пиров и анализ транскриптов по индивидуальной цене; отдельное направление — Quartr API, который поставляет отчёты и слайды в структурированном виде (его используют, например, Perplexity и Rogo).\nКомпания Quartr AB основана в 2020 году в Швеции и привлекла $18 млн инвестиций. По заявлению разработчика, мобильное приложение использует более полумиллиона человек. Ограничения: фокус именно на качественных данных (звонки, документы) — количественные терминальные функции ограничены, Pro-функции недоступны по публичной цене.",
+    "pricingModel": "freemium",
+    "priceDetails": "Мобильное приложение бесплатно; Quartr Pro — индивидуальная цена для профессионалов (по демо); Quartr API — по договору",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Quartr AB",
+    "developerCountry": "Швеция",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "investmentTracking",
+      "aiAssistant",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Perplexity",
+      "Rogo"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: рейтинги 4.7/4.8 и ratingsCount=1050 зафиксированы исследователем на дату заполнения, контролёром не пересчитаны; platform web (не мобильная) не подтверждена.",
+    "appStoreRating": 4.7,
+    "googlePlayRating": 4.8,
+    "ratingsCount": 1050,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "BamSEC",
+    "slug": "bamsec",
+    "website": "https://www.bamsec.com",
+    "category": "investments",
+    "descriptionShort": "BamSEC — платформа для работы с документами SEC: поиск по всем filings, мониторинг новых отчётов компаний, связанные транскрипты звонков и финансовые показатели. Инструмент аналитиков, юристов и инвесторов; с недавних пор входит в экосистему AlphaSense.",
+    "descriptionLong": "BamSEC открывает быстрый доступ к документам SEC (10-K, 10-Q, прокси, проспекты, кредитные соглашения), поиску по полным текстам документов всех компаний, а также «Filings & Transcripts Watch» — лентам новых filings и транскриптов с ценой акций и капитализацией. Ценится за скорость поиска и удобную навигацию по первоисточникам.\nСервис облачный, работает по подписке после бесплатного пробного периода; публичная страница цен не публикует актуальный прайс полностью — по данным сторонних обзоров, старт около $69/мес (порядка $828/год), командные и корпоративные планы — по запросу. Компания BamSEC, LLC основана в 2010 году в США и в 2020-х объединилась с AlphaSense. Русской локализации и мобильного приложения нет.",
+    "pricingModel": "free-trial",
+    "priceDetails": "Бесплатный пробный период; индивидуальная подписка от ~$69/мес (~$828/год по сторонним данным); командные планы — «contact sales»",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BamSEC, LLC (в составе AlphaSense)",
+    "developerCountry": "США",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "бухгалтеры",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "AlphaSense",
+      "SEC EDGAR"
+    ],
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: цена «от ~$69/мес» — из сторонних обзоров (на официальном прайс-листе цифр нет), год 2010 не подтверждён.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.bamsec.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "WhaleWisdom",
+    "slug": "whalewisdom",
+    "website": "https://whalewisdom.com",
+    "category": "investments",
+    "descriptionShort": "WhaleWisdom отслеживает портфели хедж-фондов и крупных инвесторов по filings 13F, 13D и 13G, показывает, что покупали «киты», и позволяет бэктестить и «клонировать» их стратегии. Работает с 2008 года, штаб-квартира в Аризоне, США.",
+    "descriptionLong": "Сервис собирает данные из регуляторных отчётов SEC о владениях институциональных инвесторов, показывает исторические позиции фондов, изменения квартал к кварталу и позволяет анализировать до 10 фондов одновременно (на старших тарифах). Фирменный инструмент — Backtester: симуляция портфеля, следующего за одним менеджером или группой менеджеров, с разными стратегиями; есть и белая книга по 13F-стратегиям.\nБазовые данные 13F за последние два года доступны бесплатно; полная история и продвинутые инструменты — по подписке Standard (около $300/год) и Pro. Ограничения: данные 13F приходят с задержкой до 45 дней после конца квартала и отражают только длинные позиции по акциям США. Интерфейс — английский, работа через браузер.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (13F за ~2 года); Standard ~$300/год или $90/квартал; Pro от ~$500/год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "WhaleWisdom (основатель Дэниел Коллинз)",
+    "developerCountry": "США",
+    "yearCreated": 2008,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "SEC EDGAR"
+    ],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: год 2008 и тарифы Standard ~$300/год / Pro ~$500/год не сверены с официальной страницей тарифов (pricingUrl пуст).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Fintel",
+    "slug": "fintel",
+    "website": "https://fintel.io",
+    "category": "investments",
+    "descriptionShort": "Fintel — платформа данных о владельцах и потоках капитала: институциональные позиции из 13F, инсайдерские сделки, короткий интерес, опционы и квант-сигналы. Основана в 2015 году Уилтоном Ризенхувером, ориентирована на активных розничных инвесторов.",
+    "descriptionLong": "Fintel агрегирует регуляторные раскрытия: позиции институциональных инвесторов (13F), короткие позиции фондов и ETF, инсайдерские покупки и продажи (Form 4), а также опционные потоки в реальном времени, оценки аналитиков, квант-рейтинги, сигналы и настраиваемые дашборды с оповещениями. Сервис помогает находить акции с высокой институциональной активностью и коротким интересом.\nРаботает по подписке (по сторонним обзорам — планы от примерно $44.85 до $285 за квартал), часть данных доступна бесплатно на страницах компаний. Компания Fintel Ventures LLC базируется в США (Лос-Анджелес; ранее ассоциировалась с Атлантой). Ограничение — данные привязаны к раскрытиям SEC и потому приходят с задержкой; интерфейс английский.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный доступ к части данных; подписки по сторонним обзорам от ~$44.85 до $285/квартал (актуальный прайс на fintel.io/pricing)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Fintel Ventures LLC",
+    "developerCountry": "США",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "SEC EDGAR"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: цены «от ~$44.85 до $285/квартал» — из сторонних обзоров; основание 2015 и юрлицо Fintel Ventures LLC не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://fintel.io/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Quiver Quantitative",
+    "slug": "quiver-quantitative",
+    "website": "https://www.quiverquant.com",
+    "category": "investments",
+    "descriptionShort": "Quiver Quantitative — платформа альтернативных данных для розничных инвесторов: сделки членов Конгресса США, инсайдерские покупки, 13F, госконтракты, лоббизм и поисковые тренды. Основана в 2020 году двумя студентами-близнецами из Висконсина.",
+    "descriptionLong": "Quiver собирает нестандартные наборы данных и переводит их в торговые сигналы: сделки сенаторов и конгрессменов по декларациям STOCK Act (с историей и рейтингом активных трейдеров), инсайдерские сделки (Form 4), позиции институционалов (13F), государственные контракты, корпоративный лоббизм, телевизионные подборки CNBC и тренды Google. Есть трекаемые стратегии (например, Congress Long-Short) и скачиваемые датасеты.\nДоступ через браузер: часть данных бесплатно, премиум-подписка (около $25/мес при годовой оплате по обзорам) открывает полный набор и инструменты; отдельно продаётся API (тарифы порядка $300/год и $750/год). Компания Quiver Quantitative основана в феврале 2020 года (Джеймс и Кристофер Кардацке), базируется в Висконсине/Чикаго и сотрудничала с Robinhood. Ограничение — данные зависят от раскрытий и задержек публикации.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (базовые датасеты); Premium около $25/мес при годовой оплате; Quiver API от ~$300/год (расширенный ~$750/год)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Quiver Quantitative (основатели Джеймс и Кристофер Кардацке)",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Robinhood",
+      "SEC EDGAR"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: структурная проверка по схеме пройдена; по вебу факты не перепроверялись. Сомнения: партнёрство с Robinhood и точные цены Premium/API (~$25/мес, ~$300/$750 в год) не сверены с официальным сайтом.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "social-media",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.quiverquant.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "OpenBB",
+    "slug": "openbb",
+    "website": "https://openbb.co",
+    "category": "investments",
+    "descriptionShort": "OpenBB — открытая платформа инвестиционных исследований: Python-библиотека и API с доступом к данным об акциях, опционах, криптовалютах и макроэкономике из десятков источников, плюс коммерческий AI-Workspace. Выросла из проекта Gamestonk Terminal и позиционируется как свободная альтернатива Bloomberg.",
+    "descriptionLong": "OpenBB Platform объединяет множество провайдеров данных (акции, опционы, крипто, форекс, макро) за единым интерфейсом: Python-библиотека, REST API и Excel-надстройка; весь код ядра открыт под AGPL-3.0, платформу можно разворачивать самостоятельно. Легаси-терминал командной строки был закрыт (sunset) в 2024 году, его функции вошли в Platform; в 2026 году компания анонсировала новый AI-терминал и консолидировала продукты вокруг «AI-native workspace». Коммерческий OpenBB Workspace — платный корпоративный продукт по подписке с ИИ-агентами и визуализацией, доступен по пробному периоду.\nКомпания OpenBB основана Дидье Родригешем Лопешем (репозиторий вырос из Gamestonk Terminal в 2021 году), штаб-квартира в США; проект набрал ~34 000 звёзд на GitHub к концу 2024 года. Подходит разработчикам и квант-аналитикам, готовым писать на Python; новичкам без кода доступен только платный Workspace. Ядро бесплатное, но сами данные многих провайдеров требуют ключей и подписок.",
+    "pricingModel": "open-core",
+    "priceDetails": "OpenBB Platform (ядро) — бесплатно, AGPL-3.0; OpenBB Workspace — коммерческая подписка, цена по запросу/пробный период",
+    "openSource": true,
+    "license": "AGPL-3.0",
+    "sourceUrl": "https://github.com/OpenBB-finance/OpenBB",
+    "developer": "OpenBB Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "5.0.0",
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица",
+      "крупный бизнес",
+      "студенты"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "multiCurrency",
+      "cryptoSupport",
+      "aiAssistant",
+      "offlineMode"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "FMP",
+      "Polygon",
+      "FRED",
+      "Alpha Vantage",
+      "yFinance"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 2026-11-01: перепроверено по вебу — GitHub OpenBB-finance/OpenBB (65.5k звёзд, не архивный, коммиты апрель 2026), файл LICENSE подтверждает AGPL-3.0 (лицензия и sourceUrl верны); последний релиз openbb-v5.0.0 от 2026-09-30 — вписан latestVersion, yearLatestRelease=2026 подтверждён; openbb_platform/pyproject.toml требует requires-python >=3.10,<4 — minRequirements исправлено с 3.9 на 3.10; developer уточнён на 'OpenBB Inc.' по копирайту LICENSE. Сомнения: репозиторий создан 2020-12-20, yearCreated=2021 оставлен (компания/бренд OpenBB — 2021); dataMonetization='no' по политике конфиденциальности не проверено; '34k звёзд к концу 2024' в описании — историческое (сейчас 65.5k).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "both",
+    "certifications": [],
+    "supportChannels": [
+      "community",
+      "help-center",
+      "email"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://openbb.co/pricing",
+    "minRequirements": "Python 3.10+ (для OpenBB Platform)"
+  }
+]

@@ -1,0 +1,728 @@
+[
+ {
+  "name": "Corptax",
+  "slug": "corptax",
+  "website": "https://corptax.com",
+  "category": "taxes",
+  "descriptionShort": "Corptax is CSC's corporate tax platform for automating the entire tax cycle of large companies: US and worldwide filings, income tax provision calculations (ASC 740/IAS 12) and analytics. It runs as a single system with transparent data and end-to-end automation of calculations. It is aimed at corporate tax departments, including 50% of the Fortune 500.",
+  "descriptionLong": "Corptax (full name CSC Corptax) is corporate tax software that CSC acquired in 2011; the platform itself is more than 40 years old. Its modules cover Single Solution (a unified architecture for the tax cycle), Provision (global and domestic deferred tax calculations under GAAP and IFRS with predictive analytics), US Compliance (federal and state filing automation), International Compliance (global planning and reporting) and Analytics and Planning (data exchange with BI applications). The product supports Pillar Two requirements (the GMT module).\n\nIt is a cloud enterprise solution with subscription-based access; pricing is not published and is provided on request. The company claims support for 1,000+ corporate clients in 100 countries, including 50% of the Fortune 500 and 60% of the Fortune 100. Support is available around the clock, including peak season, and the company cites years of awards for support quality. The product does not suit small businesses or individuals — it is designed for complex corporate tax processes.",
+  "pricingModel": "subscription",
+  "priceDetails": "Prices are not published (on request); according to the Vendr procurement catalog (2025), average annual cost ~$80,000, maximum ~$130,500/year",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Corporation Service Company (CSC)",
+  "developerCountry": "USA",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "big business",
+   "accountants"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Avalara",
+  "slug": "avalara",
+  "website": "https://www.avalara.com",
+  "category": "taxes",
+  "descriptionShort": "Avalara is a tax compliance automation platform best known for AvaTax, which calculates, collects and files indirect taxes (sales tax, VAT) for e-commerce and ERP systems. It runs on a subscription with integrations into Shopify, SAP and other platforms. It serves hundreds of thousands of direct customers, from small businesses to global manufacturers.",
+  "descriptionLong": "Avalara, founded in 2004 in Seattle and acquired by Vista Equity Partners in 2022 (~$8.4 billion), automates the entire indirect tax cycle: real-time tax calculation through AvaTax, nexus monitoring, registration, return preparation and filing, and exemption certificate management. The company says it processes more than 54 billion AvaTax API calls a year and over a million filed returns annually, operating in more than 75 countries.\n\nThe product is available through a web interface and API, plus hundreds of integrations with e-commerce platforms and ERPs. Pricing depends on transaction volume and the number of jurisdictions and is mostly provided on request; users should factor in activation fees and per-state filing charges. Avalara is frequently criticized for hidden fees, but in terms of functional coverage it is one of the market leaders; it fits businesses of any size, from Shopify startups to enterprises on SAP.",
+  "pricingModel": "subscription",
+  "priceDetails": "Prices are mainly on request; Avalara Select for sales tax and filing: from $69/state/month or $799/state/year; state registration $403 (one-time); average cost according to Vendr ~$16,717/year",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Avalara, Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 2004,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Shopify",
+   "SAP"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": "https://www.avalara.com/us/en/products/pricing.html",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxJar",
+  "slug": "taxjar",
+  "website": "https://www.taxjar.com",
+  "category": "taxes",
+  "descriptionShort": "TaxJar is a cloud sales tax automation platform for online sellers: real-time calculations, reporting, nexus monitoring and AutoFile for filing returns. Owned by Stripe since 2021. It targets small and mid-sized e-commerce and claims more than 20,000 business customers.",
+  "descriptionLong": "Founded in 2013, TaxJar automates the entire sales tax lifecycle for sellers on multiple channels: real-time tax calculation across 11,000+ jurisdictions, filing-ready reports, tracking of economic nexus thresholds, and AutoFile with a claimed 100% on-time filing record in 2025. State registrations and a flexible Sales Tax API for developers are available.\n\nThe product runs as a web app (app.taxjar.com) and an API, integrating with Amazon, Shopify, WooCommerce, eBay, Square and ERP systems. Plans: Starter from $39/month and Professional from $99/month, with AutoFile billed separately (~$75 per state return); a free 30-day trial is available. After the Stripe acquisition, TaxJar is positioned as the US filing partner for Stripe Tax. It suits online sellers in the US; capabilities are limited for enterprise scenarios and non-US taxes.",
+  "pricingModel": "subscription",
+  "priceDetails": "Free 30-day trial; Starter from $39/month; Professional from $99/month; AutoFile ~$75 per state return",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TaxJar (trademark of TPS Unlimited, Inc.; owned by Stripe)",
+  "developerCountry": "USA",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "freelancers"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "Amazon",
+   "Shopify",
+   "WooCommerce",
+   "eBay",
+   "Square",
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Vertex",
+  "slug": "vertex",
+  "website": "https://www.vertexinc.com",
+  "category": "taxes",
+  "descriptionShort": "Vertex is a corporate tax technology provider whose flagship is Vertex Indirect Tax O Series: an engine for calculating, complying with and reporting indirect taxes (sales/use tax, VAT) for ERP, billing and e-commerce. Founded in 1978, publicly traded (NASDAQ: VTEX), serving 10,000+ businesses. It targets mid-sized and large companies with complex tax processes.",
+  "descriptionLong": "Vertex Inc., headquartered in King of Prussia, Pennsylvania, has been building tax software for nearly half a century. The flagship Vertex Indirect Tax O Series delivers detailed tax calculations with 'deep, verified tax content', plus compliance and reporting that scale through integrations with ERP, billing and e-commerce platforms. The portfolio was expanded through the acquisitions of Taxamo (2021, digital taxes) and SQ1 (2022).\n\nO Series is licensed by subscription; prices are not published and depend on transaction volume, the number of entities and jurisdictions — mid-market implementations typically start in the tens of thousands of dollars per year. This is a solution for the tax departments and IT teams of large companies, not for individuals or small businesses; corporate (direct tax) reporting and analytics products are also available.",
+  "pricingModel": "subscription",
+  "priceDetails": "Prices are not published (on request); subscription depends on the volume of transactions, the number of entities and jurisdictions; implementation usually from tens of thousands of dollars/year",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Vertex Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 1978,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "medium business",
+   "big business",
+   "accountants"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Anrok",
+  "slug": "anrok",
+  "website": "https://www.anrok.com",
+  "category": "taxes",
+  "descriptionShort": "Anrok is a global sales tax/VAT compliance platform built specifically for SaaS and fast-growing digital companies: nexus monitoring, registration, calculation, filing and reconciliation in one system. An AI-focused platform with native billing integrations (Stripe, NetSuite, Zuora and more). It serves thousands of companies and processes more than $100 billion in transactions.",
+  "descriptionLong": "Anrok was founded in 2020 in San Francisco by Michelle Valentine and Kannan Goundan; the company has raised ~$109 million (a $55 million Series C in October 2025 at a $525 million valuation). The platform watches for economic nexus across 150+ countries and 11,000+ US jurisdictions, automatically registers the company and files returns when thresholds are crossed, and an HRIS integration tracks physical nexus from remote employees. Anrok Intelligence adds AI features and an MCP integration for AI assistants, and white-label is available for software vendors.\n\nIt works as a cloud web service with an API and 40+ native integrations (Stripe, Oracle NetSuite, Salesforce, Zuora, Chargebee, QuickBooks, Workday, Shopify, Xero and others). Pricing is modular: Starter is $100 per market/month at a flat rate, with Custom and ecomm plans quoted on request based on transaction volume; there is no free plan or trial on the official page — instead of a trial, a pre-sales sandbox is available. It suits SaaS companies and digital services; it is less relevant for individuals and classic retail.",
+  "pricingModel": "subscription",
+  "priceDetails": "Starter $100 per market/month (flat rate for all companies); Custom and ecomm - upon request, depending on the volume of transactions; add. Starter fees for very high volumes; There is no free plan or trial (a pre-sale sandbox is available for evaluation)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Anrok",
+  "developerCountry": "USA",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Stripe",
+   "Oracle NetSuite",
+   "Salesforce",
+   "Zuora",
+   "Chargebee",
+   "QuickBooks",
+   "Workday",
+   "WooCommerce",
+   "Shopify",
+   "Xero",
+   "Sage",
+   "Recurly",
+   "Orb",
+   "Lago",
+   "Maxio",
+   "Hyperline"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.anrok.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Kintsugi",
+  "slug": "kintsugi",
+  "website": "https://www.trykintsugi.com",
+  "category": "taxes",
+  "descriptionShort": "Kintsugi (Kintsugi AI) is an AI platform for sales tax automation for e-commerce and SaaS: nexus monitoring, registrations, filing and payment with no transaction fees. It offers a transparent per-action pricing model and support from tax experts. Positioned as a flexible Avalara alternative for small and mid-sized businesses.",
+  "descriptionLong": "Kintsugi was founded in 2022 in San Francisco (co-founders Pujun Bhatnagar, Barkin Doganay and Jeff Gibson); in April 2025 Vertex made a strategic investment, valuing the company at ~$150 million, with ~2,400 customers reported. The free plan provides nexus monitoring (physical and economic) in 100+ countries, an audit of historical liabilities and no-code integrations (QuickBooks, Stripe, Chargebee, BigCommerce). The platform automates product classification, registrations, AutoFile, deregistrations, refunds and exemption certificate management; the Kintsugi Intelligence AI module handles categorization and recommendations.\n\nPricing is transparent: Starter is $75 per filing or registration, while Premium is a fixed price quoted on request with API access, multi-country support, error insurance and SSO. There are no onboarding or implementation fees and no annual contracts. Support is 24/7 live chat, phone and a help center. The product covers the US and Canada (more countries in Premium); complex enterprise scenarios with custom requirements are better handled by Vertex or Avalara.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0 (nexus monitoring); Starter $75 submission/registration fee; Premium - custom (fixed price, volume discounts)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kintsugi AI",
+  "developerCountry": "USA",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks",
+   "Stripe",
+   "Chargebee",
+   "BigCommerce"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "Canada"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://www.trykintsugi.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Numeral",
+  "slug": "numeral",
+  "website": "https://www.numeral.com",
+  "category": "taxes",
+  "descriptionShort": "Numeral is an API-first sales tax, VAT and GST compliance platform for developers and fintech products: tax calculation through a REST API, with automatic registrations, filings and remittance. An AI-focused tax engine with SDKs for Java, Python and more. Used by 3,500+ companies.",
+  "descriptionLong": "Numeral was founded around 2023 in San Francisco (CEO Sam Ross); in 2025 it raised a $35 million Series B (at a $350 million valuation), followed by a $100 million Series C. The platform covers the entire indirect tax cycle for internet products: the tax API calculates rates and records transactions at checkout, while the service automatically determines tax obligations, registers the company in states and files returns. Documentation is available at docs.numeral.com.\n\nThe pricing model is à la carte with no mandatory subscription: a free nexus monitoring tier is available; filing a return is $75 and registering in a state is $150 (one-time); the Enterprise plan is quoted on request. It targets e-commerce and SaaS companies with engineering teams that need embeddable compliance; a standalone web interface for manual bookkeeping is not the primary use case.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free nexus monitoring tier; filing $75 per return; state registration $150 (one-time); no monthly fee; Pro/Enterprise - upon request; according to reviews 2026 - $150 for backfiling, $450 for closing an account",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Numeral",
+  "developerCountry": "USA",
+  "yearCreated": 2023,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.numeral.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Zamp",
+  "slug": "zamp",
+  "website": "https://zamp.com",
+  "category": "taxes",
+  "descriptionShort": "Zamp is a fully managed sales tax service: a platform plus a team of tax experts who handle registrations, calculations, filings, remittance and notice resolution on your behalf. A 'one price for everything' model with no per-transaction fees. It targets growing small and mid-sized e-commerce, SaaS and digital services in the US and Canada.",
+  "descriptionLong": "Zamp (Zamp Inc., Miami, Florida) pairs software with a dedicated team of former auditors and sales tax specialists in two modes: 'Done for you' (everything is handled for the client) and 'Done with you' (the client signs off on prepared work). The platform calculates tax at 'rooftop level' — down to the buyer's exact address via geocoordinates — monitors nexus, prepares and files returns, and manages notices; under the Zamp Commitment, the company reimburses penalties and interest if its filing was at fault. Claimed metrics: $400M+ in tax remitted, 150K+ on-time filings, 75K+ notices handled.\n\nIntegrations: Shopify, Stripe, QuickBooks Online, NetSuite, Xero, WooCommerce, BigCommerce, Adobe Commerce, MS Business Central; a Sales Tax API was recently launched with a free trial for developers. Pricing is a single all-inclusive payment, with exact amounts not published (available on request); SOC 2 is in progress. It suits companies that want to delegate sales tax entirely; those looking for a cheap DIY tool are better served by TaxJar or TaxCloud.",
+  "pricingModel": "subscription",
+  "priceDetails": "Single all-inclusive tariff (no transaction fees, registration and submission included); exact prices on request",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Zamp Inc.",
+  "developerCountry": "USA",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "taxFiling",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "Shopify",
+   "Stripe",
+   "QuickBooks Online",
+   "Oracle NetSuite",
+   "Xero",
+   "WooCommerce",
+   "BigCommerce",
+   "Adobe Commerce",
+   "MS Business Central"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "Canada"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://zamp.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxCloud",
+  "slug": "taxcloud",
+  "website": "https://www.taxcloud.com",
+  "category": "taxes",
+  "descriptionShort": "TaxCloud is a service for calculating, collecting and filing sales tax for growing e-commerce and SaaS across all 13,000+ US jurisdictions, a certified provider of the Streamlined Sales Tax program (free filing in 24 states). It offers subscriptions based on order volume plus separate filing plans. It claims 2,000+ customers and is positioned as an affordable alternative to Avalara.",
+  "descriptionLong": "TaxCloud (legally The Federal Tax Authority, LLC d/b/a TaxCloud) grew out of FedTax, one of the first certified service providers (CSP) of the Streamlined Sales Tax Governing Board. The service calculates tax, tracks economic nexus, manages exemption certificates, prepares reports and files returns automatically; in the 24 SST member states, registration, calculation, filing and audit support are free.\n\nPricing: Starter (for sellers on Shopify/Stripe, data import only) and Premium (real-time calculation, API, ERP integrations) subscriptions based on orders per month, plus a filing plan from $39/month or pay-as-you-go (~$20–39 per return); audit support from $99/month. A free 30-day trial with Premium features is available, and user seats are free. Integrations: Shopify, Stripe, WooCommerce, BigCommerce, QuickBooks, Chargebee, NetSuite, Magento/Adobe Commerce, Odoo, Miva; data can also be loaded via CSV. It targets small and mid-sized online businesses and accountants working with multiple clients.",
+  "pricingModel": "subscription",
+  "priceDetails": "Free 30-day trial; according to Capterra/GetApp catalogs (2025–2026): Free $0 (home staff only), Starter $19/month, Premium $79/month, submission supplement from $39/month; pay-as-you-go from ~$20 per declaration; Audit Support from $99/month; free in 24 SST states; Current amounts are in the price configurator on the official website",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "The Federal Tax Authority, LLC d/b/a TaxCloud",
+  "developerCountry": "USA",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "accountants"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "Shopify",
+   "Stripe",
+   "WooCommerce",
+   "BigCommerce",
+   "QuickBooks Online",
+   "QuickBooks Desktop",
+   "Chargebee",
+   "Oracle NetSuite",
+   "Magento",
+   "Adobe Commerce",
+   "Odoo",
+   "Miva",
+   "AcctVantage ERP"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://www.taxcloud.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Accointing",
+  "slug": "accointing",
+  "website": "https://www.accointing.com",
+  "category": "taxes",
+  "descriptionShort": "Accointing was crypto tax software and a crypto portfolio tracker — initially independent, then acquired by Glassnode (2022) and in November 2023 by Austria's Blockpit. It generated tax reports for the US, Germany and the UK and showed the portfolio in real time. The platform shut down on January 31, 2024; users were migrated to Blockpit.",
+  "descriptionLong": "Accointing (founders Mathijs Hamburger and David Riegelnig) combined crypto portfolio tracking with tax liability calculation: exchanges and wallets connected via read-only API, transactions were categorized automatically, capital gains were calculated, and ready-made tax reports were produced with a focus on the US, Germany and the UK. The pricing model was freemium: a free tier plus paid plans based on transaction volume (~$199–999/year).\n\nIn October 2022 the product was bought by Glassnode ('Accointing by Glassnode'), and in November 2023 by Blockpit. The platform officially ceased operations on January 31, 2024: Accointing no longer functions, and users were offered migration to Blockpit with their history exported to XLS. This entry remains in the catalog as a record of a discontinued product.",
+  "pricingModel": "freemium",
+  "priceDetails": "Historically: free plan; paid plans ~$199–999/year depending on transaction volume",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Accointing (later Glassnode, then Blockpit)",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "taxFiling"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "no",
+  "languages": null,
+  "regions": [
+   "USA",
+   "Germany",
+   "United Kingdom"
+  ],
+  "verificationNotes": "accointing.com 301-redirects to blockpit.io (Blockpit AG, the acquirer).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "UsTaxes",
+  "slug": "ustaxes",
+  "website": "https://ustaxes.org",
+  "category": "taxes",
+  "descriptionShort": "UsTaxes is a free, open-source web app for preparing the US federal 1040 tax return. All calculations run in the browser (a Rust engine compiled to WASM), and personal data never leaves the user's computer. A desktop version built on Tauri is available for Windows, macOS and Linux.",
+  "descriptionLong": "UsTaxes is an open-source project (repository created in March 2020, AGPL-3.0 license, ~1.7k GitHub stars) that lets users fill out the federal 1040 form with schedules (schedules 1–3, B, D, E, 8812, 8949 and others) based on W2, 1099-INT/DIV/B/DA/R, 1098-E and SSA-1099 forms; the child tax credits and EITC are supported. Tax years 2020–2025 are supported; partial support for the state of Illinois is claimed, and otherwise the app suits residents of the nine states with no income tax.\n\nData is stored locally (in the browser's localStorage) or locally in the desktop app; the server does not store personal information. The repository is under active development (latest commits in October 2026), but the last tagged release of the desktop app is app-v0.1.24 (April 2024). It is entirely free, with no ads; it suits anyone who wants a private and transparent way to prepare a simple federal return, but it does not cover complex scenarios (state returns for almost every state, corporate forms).",
+  "pricingModel": "free",
+  "priceDetails": "Completely free",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/ustaxes/UsTaxes",
+  "developer": "ustaxes community (open source)",
+  "developerCountry": null,
+  "yearCreated": 2020,
+  "yearLatestRelease": 2024,
+  "latestVersion": "app-v0.1.24",
+  "status": "active",
+  "audience": [
+   "individual",
+   "students"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "taxFiling",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

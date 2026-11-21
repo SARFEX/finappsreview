@@ -1,0 +1,802 @@
+[
+ {
+  "name": "Drebedengi",
+  "slug": "drebedengi",
+  "website": "https://drebedengi.ru",
+  "category": "personal-finance",
+  "descriptionShort": "A Russian personal and family budget tracking and planning service operating since 2007. It lets users record expenses, manage accounts, plan budgets, and save toward goals. It is available via a web version and mobile apps with sync across devices and family members.",
+  "descriptionLong": "\"Drebedengi\" is one of the first Russian-language online services for tracking income and expenses. It supports manual transaction entry, category-based budgets, accounts, savings («purchase queue» for desired spending), shared family access, and cross-device sync. It supports electronic receipts for importing expenses and cryptocurrency tracking. The service runs on a freemium model: basic features are free, advanced features require a «Premium» subscription. Limitation: per user reviews, the iOS version of the app has not been updated in a long time, while the Android version is maintained.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (0 ₽/year; up to 1000 transactions, 10 auto-checks and other restrictions); Premium 899 ₽/year",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "drebedengi.ru",
+  "developerCountry": "Russia",
+  "yearCreated": 2007,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "couples and families"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "goals",
+   "reportsAndCharts",
+   "multiCurrency",
+   "cryptoSupport",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": 11791,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.drebedengi.ru/?module=v2_aboutPrice",
+  "minRequirements": null
+ },
+ {
+  "name": "Kontur Accounting",
+  "slug": "kontur-buhgalteriya",
+  "website": "https://kontur.ru/buhgalteriya",
+  "category": "business-accounting",
+  "descriptionShort": "Kontur.Bukhgaltariya is an online accounting service from Kontur for sole proprietors and small businesses: calculating taxes and contributions, preparing and filing reports with the Federal Tax Service, SFR, and Rosstat. It includes payroll, HR records, invoicing, and primary document handling.",
+  "descriptionLong": "Kontur.Bukhgaltariya is a cloud accounting service launched by SKB Kontur in 2012 on the basis of the earlier \"Elba\" product. It automates tax calculations (USN, OSNO, patent, VAT), payroll and contribution calculations, preparation and electronic filing of reports, inventory management, and document flow with counterparties. Tariffs depend on the tax system and the number of employees; the service is actively developed and updated. It suits small businesses and accountants; for very simple scenarios — a sole proprietor with no employees — Kontur offers the lighter \"Kontur.Elba\" product.",
+  "pricingModel": "subscription",
+  "priceDetails": "Standard ~12,000 ₽/year; Comfort ~16,800 ₽/year; Optimal ~21,600 ₽/year; Maximum ~33,600 ₽/year; separate tariff “Salary”; the final price depends on the tax regime and the number of employees (for individual entrepreneurs on the simplified tax system - from ~9,600–10,900 ₽/year)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kontur LLC (SKB Kontur)",
+  "developerCountry": "Russia",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "freelancers",
+   "accountants"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates",
+   "taxFiling",
+   "payroll",
+   "invoicing",
+   "financialStatements",
+   "reportsAndCharts",
+   "expenseTracking",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://kontur.ru/buhgalteriya/price",
+  "minRequirements": null
+ },
+ {
+  "name": "Kontur Elba",
+  "slug": "kontur-elba",
+  "website": "https://elba.kontur.ru",
+  "category": "business-accounting",
+  "descriptionShort": "Kontur.Elba is Kontur's simplified online accounting service for sole proprietors and small LLCs without an accountant. It calculates taxes and contributions, prepares and files reports, issues invoices, and maintains primary documents. It runs as a cloud service on an annual subscription.",
+  "descriptionLong": "\"Elba\" was launched by SKB Kontur in 2009–2010 as an «electronic accountant» for entrepreneurs, and since 2012 it has been the «light» version of Kontur.Bukhgaltariya. The service calculates taxes under USN, patent, and OSNO, reminds users of payment and reporting deadlines, submits reports to the tax service and funds, and handles inventory management and invoice/act creation (payroll and HR on higher tiers). Bank statement uploads are supported. There is a free trial period; the tariff lineup is tied to business form, number of employees, and tax regime. It suits micro-businesses and sole proprietors without employees.",
+  "pricingModel": "subscription",
+  "priceDetails": "Economy 5,400 ₽/year; Standard 12,000 ₽/year; Business 18,700 ₽/year; Premium 23,500 ₽/year; Ultra 35,000 ₽/year; trial period 30 days free",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kontur LLC (SKB Kontur)",
+  "developerCountry": "Russia",
+  "yearCreated": 2010,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates",
+   "taxFiling",
+   "invoicing",
+   "payroll",
+   "expenseTracking",
+   "incomeTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Moe Delo",
+  "slug": "moe-delo",
+  "website": "https://www.moedelo.org",
+  "category": "business-accounting",
+  "descriptionShort": "A Russian online service for accounting, taxes, and reporting for sole proprietors and small businesses, operating since 2009. Besides self-service bookkeeping, it offers outsourcing — accounting services handled by the service's specialists. It includes invoicing with online payment and HR records.",
+  "descriptionLong": "\"My Delo\" is a cloud-based internet accounting service launched in 2009. It supports OSNO, USN, the patent regime, and combining regimes: it calculates taxes and contributions, prepares and submits reports, issues invoices with an online payment button, and maintains HR records. Higher tiers include legal and accounting consultations. Besides the self-service mode, accounting outsourcing is available (service by a specialist from about 10,000 RUB/month). It targets sole proprietors and small/medium LLCs; for sole proprietors without employees there are cheap «Mini»-level plans (from about 5,500 RUB/year).",
+  "pricingModel": "subscription",
+  "priceDetails": "Online accounting: “Mini” ~5,500 ₽/year; tariffs “Start mini”, “Start” and higher (price depends on the mode and employees); accounting services (outsourcing) from 10,000 ₽/month (“Carefree”, “My business team”, etc.)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "\"My business\"",
+  "developerCountry": "Russia",
+  "yearCreated": 2009,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business",
+   "accountants"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates",
+   "taxFiling",
+   "invoicing",
+   "clientPayments",
+   "payroll",
+   "financialStatements",
+   "expenseTracking",
+   "incomeTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Saby (SBIS)",
+  "slug": "sbis",
+  "website": "https://sbis.ru",
+  "category": "business-accounting",
+  "descriptionShort": "SBIS (Saby) is a Russian business ecosystem from the company Tensor: electronic reporting, accounting, electronic document interchange, finance, tasks, and HR management. Since January 2025, the product line has been released under the Saby brand. It runs as a cloud service with tariffs based on the number of users.",
+  "descriptionLong": "SBIS (Saby since 2025) is the flagship product of Tensor (Yaroslavl), which began as an accounting and inventory system in 1998–1999 and made its name in the market with electronic reporting from 2003. Today it is an ecosystem: filing reports with the Federal Tax Service/SFR/Rosstat, accounting and HR records, payroll, legally significant electronic document interchange, finance, tasks, and meetings. It is available via the web and client apps; there are plans for sole proprietors without employees as well as corporate plans spanning dozens of legal entities. Per company data, more than 4.5 million companies use Tensor's solutions, and the product holds a leading position in the Russian document management (SED) market.",
+  "pricingModel": "subscription",
+  "priceDetails": "Reporting for individual entrepreneurs without employees from ~5,400 ₽/year; accounting rates from ~12,000 ₽/year (“Accounting Comfort” ~12,000 ₽); zero reports from 2,500 ₽/year; corporate rates: up to 10 legal entities/individual entrepreneurs - 35,000 ₽, up to 25 - 67,500 ₽, up to 50 - 82,000 ₽; price depends on the number of users and storage volume",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tensor LLC",
+  "developerCountry": "Russia",
+  "yearCreated": 1999,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "big business",
+   "accountants"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "payroll",
+   "invoicing",
+   "financialStatements",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://saby.ru/tariffs",
+  "minRequirements": null
+ },
+ {
+  "name": "Finmap",
+  "slug": "finmap",
+  "website": "https://finmap.online",
+  "category": "corporate-finance",
+  "descriptionShort": "A Ukrainian SaaS service for management accounting and cash flow control aimed at small and mid-sized businesses. It shows income, expenses and cash flow in real time, and builds P&L and plan-versus-fact reports. Founded in 2019, it runs in the cloud with a mobile app.",
+  "descriptionLong": "Finmap was founded in January 2019 by Alexander Solovy and Ivan Kaunov; the service helps business owners see their company's financial position without any special financial expertise. Features include income and expense tracking, real-time cash flow control, P&L reports, plan-versus-fact analysis, receivables and turnover; higher-tier plans add bank integrations (up to 100) and increased transaction limits. It is available as a web service and as the \"Finansy Biznesa\" app in the App Store. Beyond the tool itself, Finmap offers a platform for finding finance professionals and consultations at $50/hour. The company has raised investment (Sigma Software, $1.2 million in 2022 and €1 million in 2023) and has operated in at least 12 countries.",
+  "pricingModel": "subscription",
+  "priceDetails": "Lite $25/month (600 transactions/month, 2 banking integrations); Pro $45/month (1,500 transactions, 15 integrations); Advanced $85/month (5,000 transactions, 100 integrations); individual tariff for large companies; Financial consultations $50/hour",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Finmap (Oleksandr Solovei, Ivan Kaunov)",
+  "developerCountry": "Ukraine",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "freelancers"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "incomeTracking",
+   "expenseTracking",
+   "cashflowProjection",
+   "reportsAndCharts",
+   "financialStatements",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian",
+   "english"
+  ],
+  "regions": [
+   "Ukraine",
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://finmap.online/ru/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "MoySklad",
+  "slug": "moysklad",
+  "website": "https://www.moy-sklad.ru",
+  "category": "business-accounting",
+  "descriptionShort": "Russia's first cloud-based trade and inventory management service, launched by Lognex in 2007–2008. It automates sales, warehouse and production accounting for small and mid-sized businesses. A free tier and a range of paid subscriptions are available.",
+  "descriptionLong": "MoySklad is a cloud SaaS system (trade, warehouse, production) created by Askar Rakhimberdiev and Oleg Alekseev; the beta launched in the fall of 2007, with the official release in February 2008. The service manages documents (invoices, acts, waybills), stock levels, cash (including a payment calendar) and counterparty settlements, with multi-currency support and bank integrations. It offers an open REST API and mobile apps. In 2011, 1C became a partner and investor. Plans range from a perpetual free tier to corporate packages; access is available from any device via a browser, with data stored in the developer's cloud.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free tariff 0 ₽ (indefinitely); Start 495 ₽/month (annual payment only); Basic 1,400 ₽/month (1,120 ₽/month when paid annually); Prof 4,100 ₽/month (3,280 ₽/month when paid annually); Corp. 7,840 ₽/month if paid annually (9,800 ₽/month if paid monthly); 14 days trial period on paid tariffs, except “Start”",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lognex LLC",
+  "developerCountry": "Russia",
+  "yearCreated": 2007,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "financialStatements",
+   "reportsAndCharts",
+   "multiCurrency",
+   "expenseTracking",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": [
+   "1C"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.moysklad.ru/subscription",
+  "minRequirements": null
+ },
+ {
+  "name": "Galaktika ERP",
+  "slug": "galaktika-erp",
+  "website": "https://galaktika.ru",
+  "category": "corporate-finance",
+  "descriptionShort": "A Russian enterprise-grade ERP system for large companies, holdings and the public sector. The first release came out in 1994; development is led by the Galaktika Corporation, part of the Astra Group. The products are included in the Unified Register of Russian Software.",
+  "descriptionLong": "Galaktika ERP is a comprehensive information system for managing the resources of enterprises and holding structures, part of the Galaktika Business Suite of business solutions. Its development history traces back to a team at the Institute of Theoretical Cybernetics in Minsk (work beginning in 1984–85), with the first version of the system released in 1994. The system covers financial management, budgeting, bookkeeping and payroll, reporting and analytics; it supports multiple currencies. In December 2017 its main products were added to the Unified Register of Russian Software. It targets large and mid-sized businesses and the public sector; pricing is not published, and implementation is project-based. The current version is Galaktika ERP 9.1.",
+  "pricingModel": "unknown",
+  "priceDetails": "Prices are not published - upon request (contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Galaktika Corporation",
+  "developerCountry": "Russia",
+  "yearCreated": 1994,
+  "yearLatestRelease": null,
+  "latestVersion": "9.1",
+  "status": "active",
+  "audience": [
+   "big business",
+   "medium business"
+  ],
+  "platforms": [
+   "windows",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "payroll",
+   "budgeting",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia",
+   "CIS"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Moy Nalog",
+  "slug": "moy-nalog",
+  "website": "https://npd.nalog.ru",
+  "category": "taxes",
+  "descriptionShort": "\"Moy nalog\" is the official app of Russia's Federal Tax Service (FNS) for payers of the professional income tax (self-employed individuals). It lets you register for the self-employment tax regime in minutes, generate and send receipts and invoices to clients, view your income, and pay the tax — no office visits or declarations. Completely free.",
+  "descriptionLong": "\"Moy nalog\" is the official mobile app of Russia's Federal Tax Service for the 'Professional Income Tax' regime introduced in 2019. The app replaces a cash register and an accountant for the self-employed: registering self-employed status with your passport in a few minutes, generating receipts and invoices for services, automatic calculation and payment of tax at 4% on income from individuals and 6% from businesses, an activity reference list, transaction history, and certificates of registration and income. No declarations need to be filed — the tax is calculated on the income recorded in the app. The app is free, data is stored on FNS servers and syncs with your personal tax account; the service works only for Russian tax residents and only with Russia's self-employment regime. It is the most widely used product in this collection: more than 10 million installs on Google Play with a rating of about 3.3 (complaints most often concern login and technical glitches); unofficial clone apps appear in the stores — the official one is published by FNS Russia ('Cabinet of the Taxpayer').",
+  "pricingModel": "free",
+  "priceDetails": "For free; NPD tax: 4% on income from individuals, 6% from legal entities/individual entrepreneurs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Federal Tax Service of Russia (Federal Tax Service)",
+  "developerCountry": "Russia",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.10.2-prod",
+  "status": "active",
+  "audience": [
+   "freelancers"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxEstimates",
+   "invoicing",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Federal Tax Service of Russia (personal account)"
+  ],
+  "dataExport": "partly",
+  "api": "yes",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 3.3,
+  "ratingsCount": 202000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Nalogi FL",
+  "slug": "nalogi-fl",
+  "website": "https://www.nalog.gov.ru",
+  "category": "taxes",
+  "descriptionShort": "A mobile taxpayer account for individuals from the Russian Federal Tax Service. It shows tax assessments and arrears, allows filing 3-NDFL declarations and requests, and paying property taxes. Released in Russia in March 2018.",
+  "descriptionLong": "\"Nalogi FL\" (\"Individual Taxes\") is the official mobile app of Russia's Federal Tax Service, mirroring the capabilities of the web-based taxpayer account for individuals. Through it, users can view property tax assessments (real estate, vehicles, land) and arrears, pay them, file a 3-NDFL declaration and requests (including refunds and credits), request certificates and track audit statuses. Sign-in is via a Gosuslugi account (ESIA), a login/password issued by the tax office, or an electronic signature. The app is free and updated by the FTS; it works only for individual taxpayers in Russia.",
+  "pricingModel": "free",
+  "priceDetails": "For free",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Federal Tax Service of Russia (Federal Tax Service)",
+  "developerCountry": "Russia",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.90.1",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxFiling",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "State services (USIA)"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.8,
+  "googlePlayRating": 2.8,
+  "ratingsCount": 390000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Kontur Extern",
+  "slug": "kontur-ekstern",
+  "website": "https://extern.kontur.ru",
+  "category": "taxes",
+  "descriptionShort": "An electronic reporting service from Kontur for filing with all government bodies: the FTS, SFR, Rosstat and other agencies. Positioned as an \"ecosystem for accountants\" — beyond reporting, it includes bookkeeping, document recognition and work with the unified tax account. A cloud service sold by subscription.",
+  "descriptionLong": "Kontur.Ekstern is one of the most popular services in Russia for preparing and sending electronic reports, developed by SKB Kontur since the mid-2000s. Plans include unlimited filing to the FTS, SFR and Rosstat, built-in error checking and packages of additional forms; since 2024 the product has expanded into bookkeeping, document recognition and working with the unified tax account (ENS). Pricing depends on the region, tax regime, number of employees and set of options; a trial period is available. It targets accountants at companies and sole proprietors of any size, including accounting firms (the \"Obshchiy\" plan).",
+  "pricingModel": "subscription",
+  "priceDetails": "Individual entrepreneur without VAT, tariff “Optimal + Reporting without VAT”: 10,900 ₽/year (1 year), 21,300 ₽ (2 years); tariffs “Accounting” and “General”; the final price depends on the region, tax regime and number of employees",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kontur LLC (SKB Kontur)",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "accountants",
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "financialStatements",
+   "reportsAndCharts",
+   "payroll"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Takskom",
+  "slug": "takskom",
+  "website": "https://taxcom.ru",
+  "category": "taxes",
+  "descriptionShort": "A Russian operator of electronic document exchange and e-reporting in operation since 2000. It lets companies and sole proprietors file reports with government bodies, run EDI with counterparties, and obtain electronic signature keys. A cloud service with plans based on organization type and the set of reports.",
+  "descriptionLong": "Takskom has specialized in secure electronic document exchange and e-reporting systems since 2000; together with the Ministry of Finance and the FTS it ran pilot projects on legally significant EDI, and in 2012 it was among the first to receive an EDO operator identifier. The product line includes filing reports with the FTS, SFR and Rosstat (for example, the \"Online-Sprinter\" plan), EDI with counterparties, electronic signature keys, and OFD connectivity. Plans include packages of document submissions and a trial period. It serves businesses of any size and accountants; exact prices depend on the tax regime, organization type and number of reports.",
+  "pricingModel": "subscription",
+  "priceDetails": "Online Sprinter: license 7,150 ₽/year per user, extension 1,700 ₽/year; the price depends on the taxation regime (STS/OSNO), type of organization (IP/LLC) and the number of reports; there is a trial period",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Taxkom LLC",
+  "developerCountry": "Russia",
+  "yearCreated": 2000,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "accountants",
+   "small business",
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web",
+   "windows"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "financialStatements",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [
+   "1C"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

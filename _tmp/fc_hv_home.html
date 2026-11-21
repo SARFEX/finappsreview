@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hunter Vault: Gamified Budget App — Works Offline, No Account</title>
+  <meta name="description" content="Free gamified budget & expense tracker with XP, quests & ranks. Works offline, no account needed to start. Track expenses, manage debt, and level up your finances.">
+  <meta name="author" content="Hunter Vault">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://huntervault.app/">
+
+  <!-- NOTE: keywords meta removed intentionally — Google ignores it and it only exposed target terms (and the trademark issue). -->
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://huntervault.app/">
+  <meta property="og:site_name" content="Hunter Vault">
+  <meta property="og:title" content="Hunter Vault: Gamified Personal Finance Tracker">
+  <meta property="og:description" content="Transform boring budgeting into an immersive RPG experience. Track expenses, manage your budget, and pay off debt while leveling up your Hunter Power.">
+  <meta property="og:image" content="https://huntervault.app/assets/og-image-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="p:domain_verify" content="1631fe700efd32b273fd384359025c2b"/>
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://huntervault.app/">
+  <meta name="twitter:title" content="Hunter Vault: Gamified Personal Finance Tracker">
+  <meta name="twitter:description" content="Transform boring budgeting into an immersive RPG experience. Track expenses, manage your budget, and pay off debt while leveling up your Hunter Power.">
+  <meta name="twitter:image" content="https://huntervault.app/assets/og-image-v2.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+
+  <!-- Preload LCP-critical font files. @font-face declarations are bundled into style.min.css. -->
+  <link rel="preload" href="/assets/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Preload above-fold assets -->
+  <link rel="preload" as="image" href="/assets/bg/hero.webp" type="image/webp">
+  <link rel="preload" as="image" href="/assets/hero/home-phone-2026-10.webp" imagesrcset="/assets/hero/home-phone-2026-10-320.webp 320w, /assets/hero/home-phone-2026-10-560.webp 560w, /assets/hero/home-phone-2026-10.webp 850w" imagesizes="(max-width: 474px) 78vw, 370px" type="image/webp">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://huntervault.app/#organization",
+        "name": "Hunter Vault",
+        "alternateName": ["HunterVault", "Hunter Vault Finance Tracker", "Hunter Vault RPG Finance Tracker", "Hunter Vault: Level Up Finance"],
+        "url": "https://huntervault.app/",
+        "foundingDate": "2026",
+        "description": "Hunter Vault is a gamified, offline-first personal finance app that turns budgeting, expense tracking, and debt payoff into an RPG-style progression system with XP, quests, and ranks.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://huntervault.app/assets/icon-only.webp",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.hunter.vault",
+          "https://apps.apple.com/app/hunter-vault-finance-tracker/id6761086056",
+          "https://x.com/huntervault_app",
+          "https://www.instagram.com/huntervaultarise/",
+          "https://www.facebook.com/huntervaultfinancetracker",
+          "https://discord.com/invite/FRUhCmzecG",
+          "https://www.producthunt.com/products/hunter-vault-rpg-finance-tracker-app",
+          "https://www.youtube.com/@huntervaultapp"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "support@huntervault.app"
+        },
+        "founder": {
+          "@type": "Person",
+          "@id": "https://huntervault.app/#alger",
+          "name": "Alger Makiputin",
+          "jobTitle": "Software Developer & Creator of Hunter Vault",
+          "url": "https://huntervault.app/about/",
+          "image": "https://huntervault.app/assets/alger-profile-pic.webp",
+          "sameAs": [
+            "https://algermakiputin.com",
+            "https://www.linkedin.com/in/alger-makiputin/",
+            "https://github.com/algermakiputin",
+            "https://www.youtube.com/algermakiputin"
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://huntervault.app/#website",
+        "url": "https://huntervault.app/",
+        "name": "Hunter Vault",
+        "publisher": { "@id": "https://huntervault.app/#organization" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://huntervault.app/#app",
+        "url": "https://huntervault.app/",
+        "name": "Hunter Vault",
+        "operatingSystem": "Android, iOS",
+        "applicationCategory": "FinanceApplication",
+        "description": "A gamified personal finance tracker inspired by RPG progression. Track expenses, manage your budget, and pay off debt while leveling up your Hunter Power with XP, quests, and rank progression.",
+        "author": { "@id": "https://huntervault.app/#organization" },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Hunter Vault Free",
+            "price": 0,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Awakened Hunter (one-time, lifetime)",
+            "price": 15.99,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "featureList": [
+          "Gamified finance with XP, quests, ranks, and streaks",
+          "Expense tracking",
+          "Budget planner with category limits",
+          "Safe-to-Spend calculation",
+          "Debt payoff tracker",
+          "Savings goal tracker",
+          "Bill tracker with due dates",
+          "Recurring transactions",
+          "Money vaults to organize funds by purpose",
+          "Reports that answer first: cash flow, spending and income",
+          "Daily, weekly, and no-spend money habits",
+          "Adventure: a village your money habits bring back to life",
+          "Hunter Shop with themes, frames and a Treat Board for real-life rewards",
+          "Huntee AI assistant and AI Smart Import (optional, credit-based)",
+          "Shared Vault for up to 6 people and optional cloud sync",
+          "Works offline and private by default — no account needed to start"
+        ],
+        "screenshot": [
+          "https://huntervault.app/assets/listing-ss-v3/01-home.webp",
+          "https://huntervault.app/assets/listing-ss-v3/02-raids.webp",
+          "https://huntervault.app/assets/listing-ss-v3/03-quests.webp",
+          "https://huntervault.app/assets/listing-ss-v3/04-budget.webp",
+          "https://huntervault.app/assets/listing-ss-v3/08-reports.webp"
+        ],
+        "downloadUrl": [
+          "https://play.google.com/store/apps/details?id=com.hunter.vault",
+          "https://apps.apple.com/app/hunter-vault-finance-tracker/id6761086056"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://huntervault.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Hunter Vault?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hunter Vault is a gamified personal finance tracker and budgeting app inspired by RPGs and anime like Solo Leveling. It turns everyday financial habits into quests, rewards smart money decisions with XP and rank upgrades, and helps you track expenses, manage income, pay off debt, and reach savings goals — and core budgeting works offline with no account required." }
+          },
+          {
+            "@type": "Question",
+            "name": "How does a gamified budgeting app work?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hunter Vault turns financial actions into game mechanics. Daily quests reward real money habits with XP and Gold. Debt payments, finished goals and achievements earn XP that climbs your Hunter Rank from E to S. Savings goals and debts show their progress and finish dates. Instead of relying on willpower, gamification builds financial habits naturally — by making progress visible and every good decision feel rewarding." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Hunter Vault free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hunter Vault is free to download with core features available at no cost — expense tracking, budget management, quests, and rank progression are all included in the free tier. Awakened Hunter, the premium upgrade, is a one-time purchase of $15.99 USD that removes the free limits, so budgeting never needs a subscription. No account is needed to start, and your data stays on your device by default." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my financial data safe?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hunter Vault is offline-first — your financial data stays on your device by default, with no bank connection and no account required. It only leaves your device if you turn on an online feature: optional cloud sync (a separate subscription) backs it up, Huntee and Smart Import send the relevant data or statement to Google Gemini, and the opt-in Weekly Hunter Board shares quest and streak data but never amounts. Firebase Analytics collects aggregate usage data that never includes your financial data, and we never sell your data." }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Hunter Vault different from other budgeting apps?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Most budgeting apps feel like work — Hunter Vault feels like a game. Instead of spreadsheets and bar charts, you level up a Hunter character, complete daily quests, and rise through ranks from E to S. It combines the discipline of a serious finance tracker with the motivation loop of an RPG, making it far easier to stay consistent with your money habits long-term." }
+          },
+          {
+            "@type": "Question",
+            "name": "What can I track with Hunter Vault?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hunter Vault covers the full personal finance stack: expense and income tracking, budgets with a daily pace, bills, debt payoff with Dungeon Raids and the War Plan, savings with Crystal Goals, reports, and a daily quest log that turns financial habits into missions. Core budgeting works offline." }
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://huntervault.app/#howto",
+        "name": "How to reach S-Rank with Hunter Vault",
+        "description": "Three steps to go from financial chaos to S-Rank freedom using Hunter Vault's gamified budgeting system.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Initialize Your Vault",
+            "text": "Add your income, expenses, and debts. Your financial dimension becomes visible for the first time — and your rank is assigned."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Clear Daily Quests",
+            "text": "Log expenses, earn XP for every smart choice, and complete daily directives. Consistency is how you build Hunter Power."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Rise to Sovereign",
+            "text": "Watch your rank climb as debt dungeons fall and your vault grows. Every goal completed brings you one step closer to S-Rank freedom."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.min.css">
+
+  <!-- Meta Pixel is loaded by consent.js only after consent is granted. -->
+</head>
+<!-- Google tag (gtag.js) — library download deferred until idle/first interaction -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  // Consent Mode v2 default — denied until accepted; honor a stored choice.
+  var __hvConsent;
+  try { __hvConsent = localStorage.getItem('hv_consent'); } catch (e) {}
+  var __hvGrant = __hvConsent === 'granted' ? 'granted' : 'denied';
+  gtag('consent', 'default', {
+    ad_storage: __hvGrant,
+    ad_user_data: __hvGrant,
+    ad_personalization: __hvGrant,
+    analytics_storage: __hvGrant,
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+
+  gtag('js', new Date());
+  gtag('config', 'G-ZM2KDQ0G38');
+
+  // Defer the gtag.js library download until the browser is idle or the user first
+  // interacts — whichever comes first. The dataLayer calls above queue until then,
+  // and consent updates from consent.js queue the same way, so nothing is lost.
+  (function () {
+    var loaded = false;
+    function loadGtag() {
+      if (loaded) return;
+      loaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-ZM2KDQ0G38';
+      document.head.appendChild(s);
+    }
+    ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (evt) {
+      window.addEventListener(evt, loadGtag, { once: true, passive: true });
+    });
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(loadGtag, { timeout: 5000 });
+    } else {
+      setTimeout(loadGtag, 4000);
+    }
+  })();
+</script>
+<script src="/consent.js" defer></script>
+<script src="/store-links.js" defer></script>
+<body>
+  <!-- Particle Background -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Hunter Vault Home">
+        <img src="./assets/hunter-vault-logo.webp?v=2" alt="Hunter Vault" width="40" height="40" loading="eager" decoding="async" style="object-fit:contain;" />
+        <div class="nav-logo-text"><span>HUNTER</span> VAULT</div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/features/">Features</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li class="nav-dropdown" id="nav-tools-dd">
+          <button class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false" id="nav-tools-btn">
+            Tools
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <span class="nav-dropdown-tag">// Debt &amp; Budgeting</span>
+            <a href="/tools/debt-payoff-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Debt Payoff Calculator</span>
+              <span class="nav-dropdown-item-desc">See your debt-free date instantly</span>
+            </a>
+            <a href="/tools/debt-snowball-vs-avalanche-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Snowball vs Avalanche</span>
+              <span class="nav-dropdown-item-desc">Compare debt strategies side by side</span>
+            </a>
+            <a href="/tools/50-30-20-budget-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">50/30/20 Budget Calculator</span>
+              <span class="nav-dropdown-item-desc">Split your income in seconds</span>
+            </a>
+            <span class="nav-dropdown-tag">// Saving &amp; Spending</span>
+            <a href="/tools/emergency-fund-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Emergency Fund Calculator</span>
+              <span class="nav-dropdown-item-desc">How much safety net do you need?</span>
+            </a>
+            <a href="/tools/sinking-fund-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Sinking Fund Calculator</span>
+              <span class="nav-dropdown-item-desc">Plan contributions to any goal</span>
+            </a>
+            <a href="/tools/safe-to-spend-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Safe-to-Spend Calculator</span>
+              <span class="nav-dropdown-item-desc">Know exactly what you can spend</span>
+            </a>
+            <a href="/tools/savings-challenge-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Savings Challenge Calculator</span>
+              <span class="nav-dropdown-item-desc">Turn savings into a daily XP game</span>
+            </a>
+            <a href="/tools/ipon-challenge/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Ipon Challenge Generator</span>
+              <span class="nav-dropdown-item-desc">52-week, 365-day and ₱100k charts</span>
+            </a>
+            <span class="nav-dropdown-tag">// Gaming</span>
+            <a href="/tools/gaming-spending-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Gaming Spending Calculator</span>
+              <span class="nav-dropdown-item-desc">Track your total gaming costs</span>
+            </a>
+            <a href="/tools/gacha-spending-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Gacha Spending Calculator</span>
+              <span class="nav-dropdown-item-desc">See how much you've really spent</span>
+            </a>
+            <span class="nav-dropdown-tag">// Selling</span>
+            <a href="/tools/shopee-profit-calculator/" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-dropdown-item-title">Shopee Profit Calculator</span>
+              <span class="nav-dropdown-item-desc">Real profit after marketplace fees</span>
+            </a>
+            <a href="/tools/" class="nav-dropdown-item" role="menuitem" style="border-top:1px solid rgba(255,255,255,0.06); margin-top:0.35rem; padding-top:0.7rem;">
+              <span class="nav-dropdown-item-title" style="color:var(--neon-blue,#00d4ff);">View All Tools →</span>
+              <span class="nav-dropdown-item-desc">Every free calculator in one place</span>
+            </a>
+          </div>
+        </li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="#download" class="nav-cta">Download</a></li>
+      </ul>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Command Panel Overlay (mobile / tablet) -->
+  <div class="nav-panel" id="nav-panel" aria-hidden="true" role="dialog" aria-label="Navigation menu">
+    <div class="nav-panel-inner">
+      <span class="nav-panel-tag">// NAVIGATION</span>
+
+      <ul class="nav-panel-links">
+        <li>
+          <a href="/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </span>
+            <span class="nav-panel-label">Home</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="/features/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </span>
+            <span class="nav-panel-label">Features</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="/blog/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </span>
+            <span class="nav-panel-label">Blog</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="/about/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </span>
+            <span class="nav-panel-label">About</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="/contact/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span class="nav-panel-label">Contact</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+      </ul>
+
+      <span class="nav-panel-tag" style="margin-top:1rem;">// TOOLS</span>
+      <ul class="nav-panel-links">
+        <li>
+          <a href="/tools/debt-payoff-calculator/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </span>
+            <span class="nav-panel-label">Debt Payoff Calculator</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="/tools/debt-snowball-vs-avalanche-calculator/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </span>
+            <span class="nav-panel-label">Snowball vs Avalanche</span>
+            <span class="nav-panel-arrow">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="/tools/50-30-20-budget-calculator/" class="nav-panel-item">
+            <span class="nav-panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </span>
+            <span class="nav-panel-label">50/30/20 Budget Calcul

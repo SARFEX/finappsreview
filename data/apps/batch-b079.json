@@ -1,0 +1,772 @@
+[
+ {
+  "name": "WorldRemit",
+  "slug": "worldremit",
+  "website": "https://www.worldremit.com",
+  "category": "payments",
+  "descriptionShort": "WorldRemit — приложение для международных денежных переводов в более чем 130 стран. Получатель может забрать деньги на банковский счёт, мобильный кошелёк, наличными в пунктах выдачи или как пополнение телефона. Сервис ориентирован на переводы диаспор домой с показом комиссии и курса до отправки.",
+  "descriptionLong": "Приложение WorldRemit (группа Zepz) позволяет отправлять деньги за границу 24/7 с банковского счёта, карты или локальных способов оплаты (Interac, iDEAL, Klarna/Sofort, Poli, Trustly, Apple Pay, mobile money — набор зависит от страны). Доставка — на банковский счёт, в мобильные кошельки (M-Pesa, GCash, Maya, CoinsPH и др.), наличными в партнёрских пунктах (в т.ч. Equity Bank, BDO, M Lhuillier) и как пополнение мобильного счёта. Есть сохранённые получатели, повторные переводы, отслеживание статуса в реальном времени и круглосуточная отправка.\n\nСервис работает только онлайн — без собственной сети офисов отправителя; доступность способов оплаты и доставки сильно зависит от страны отправителя и получателя, при регуляторных проверках аккаунт может быть временно заморожен (жалобы пользователей в отзывах). Комиссия и курс показываются до подтверждения перевода. Разработчик — WorldRemit Ltd., Лондон (с 2021 в группе Zepz); компания основана в 2010 году.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; комиссия за каждый перевод зависит от страны, суммы и способа оплаты и показывается до отправки; дополнительный доход — маржа валютного курса",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "WorldRemit Ltd. (группа Zepz)",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2010,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "M-Pesa",
+   "GCash",
+   "Maya",
+   "CoinsPH",
+   "Interac",
+   "iDEAL",
+   "Klarna (Sofort)",
+   "Poli",
+   "Trustly",
+   "Apple Pay"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок; веб-проверка (Wikipedia, AndroidRank): год 2010, Лондон, владелец Zepz, «130+ стран» подтверждены; ratingsCount 230000 совпадает с AndroidRank (230 474). Сомнительно: googlePlayRating 4.3 не подтверждён напрямую (страница Play недоступна из сети проверки; AndroidRank даёт среднее 4.63 за всю историю); userScale >10M опирается на бейдж «10M+ загрузок» в Play, прямого подтверждения нет (сайт worldremit.com отдаёт 403).",
+  "appStoreRating": null,
+  "googlePlayRating": 4.3,
+  "ratingsCount": 230000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Xoom",
+  "slug": "xoom",
+  "website": "https://www.xoom.com",
+  "category": "payments",
+  "descriptionShort": "Xoom — сервис денежных переводов PayPal для отправки денег за границу, оплаты зарубежных счетов и пополнения мобильных телефонов. Переводы доступны примерно в 160 стран из США, Канады и Европы. Работает под брендом «Xoom, a PayPal Service» с входом через аккаунт PayPal.",
+  "descriptionLong": "Приложение Xoom (куплено PayPal в 2015 году) позволяет переводить деньги на банковские счета и карты получателей, на выдачу наличными и на пополнение телефона, а также оплачивать счета за границей. Отправитель может платить с банковского счёта, дебетовой или кредитной карты и через PayPal; комиссия и итоговая сумма получателя показываются до отправки, лимит по одной операции — до 10 000 EUR/USD в поддерживаемых регионах.\n\nОграничения: сервис доступен отправителям из ограниченного набора стран (прежде всего США, Канада, Европа), комиссия от ~4.99 USD плюс маржа курса; по отзывам, комиссия при оплате кредитной картой заметно выше. Компания Xoom основана в 2001 году в США, с 2015 принадлежит PayPal (США).",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; комиссия за перевод от ~4.99 USD (зависит от суммы, страны и способа оплаты); оплата кредитной картой ~3.4% + 0.20 USD; дополнительно маржа валютного курса",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Xoom, a PayPal Service (PayPal)",
+  "developerCountry": "США",
+  "yearCreated": 2001,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "США",
+   "Канада",
+   "Европа"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Исправлено: убран feature billReminders (у Xoom подтверждена оплата счетов за границей, но не напоминания о платежах; соответствующего ключа в схеме нет). Цены (от ~4.99 USD, лимит до 10 000), языки и оценки сторов вебом в этой сессии не перепроверялись.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.8,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Western Union",
+  "slug": "western-union",
+  "website": "https://www.westernunion.com",
+  "category": "payments",
+  "descriptionShort": "Western Union — приложение классического сервиса денежных переводов с сетью агентов более чем в 200 странах и территориях. Переводить можно на банковский счёт, в мобильный кошелёк или для получения наличными в пунктах агентов. Приложение добавило к офлайновой сети цифровые переводы, отслеживание и оплату комиссии онлайн.",
+  "descriptionLong": "Мобильное приложение Western Union (Western Union Apps) позволяет отправлять деньги из телефона на банковские счета, мобильные кошельки и для получения наличными в агентской сети компании, отслеживать переводы по номеру и повторять отправки сохранённым получателям. Сервис работает с 1851 года (компания со штаб-квартирой в Денвере, США, торгуется на NYSE как WU), а мобильные переводы — одно из его цифровых направлений.\n\nКомиссия зависит от коридора, суммы, способа оплаты и доставки и показывается до отправки; доход компании складывается из переводных комиссий и маржи курса. Основное ограничение — цены заметно выше «цифровых» конкурентов на ряде направлений и зависимость быстрых опций от страны. Доступность функций меняется от страны к стране (существуют региональные версии приложения, например европейская).",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; комиссия за перевод зависит от коридора, суммы, способа оплаты и доставки, показывается до отправки; доход также в марже валютного курса",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Western Union Apps (The Western Union Company)",
+  "developerCountry": "США",
+  "yearCreated": 1851,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "español",
+   "français"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок; исправлена опечатка в описании («торгуемся» → «торгуется»). yearCreated 1851 — год основания компании, год выхода приложения не установлен (оставлено по конвенции батча). yearLatestRelease пуст; оценки сторов вебом не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "MoneyGram",
+  "slug": "moneygram",
+  "website": "https://www.moneygram.com",
+  "category": "payments",
+  "descriptionShort": "MoneyGram — приложение для международных переводов более чем в 200 стран и территорий с выдачей наличными в 480 000+ агентских пунктах. Помимо переводов на счёт, карту, кошелёк и наличными, в приложении есть оплата счетов в США и конвертация в цифровой доллар USDC. Комиссия и курс показываются до отправки.",
+  "descriptionLong": "Приложение MoneyGram® Money Transfer позволяет отправлять деньги на банковский счёт, дебетовую карту, мобильный кошелёк или для получения наличными в сети агентов, отслеживать перевод в реальном времени и находить ближайшие пункты. Дополнительно: оплата тысяч счетов американских компаний, удержание средств в цифровом виде и конвертация в USDC (доступность зависит от страны), вход по биометрии. Компания работает с 1940 года, штаб-квартира в Далласе, США (NMLS #898432 и лицензии переводчика штата Нью-Йорк указаны в приложении).\n\nОграничения: набор услуг зависит от страны отправителя/получателя, комиссия и курс меняются по коридорам; сами разработчики в примечаниях советуют сравнивать и комиссию, и курс при выборе оператора. Сервис больше всего силён в коридорах США — Латинская Америка/Азия/Африка с получением наличными.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; комиссия за перевод зависит от суммы, страны, способа оплаты и доставки; доход — из комиссий и валютной маржи",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MoneyGram (MoneyGram International)",
+  "developerCountry": "США",
+  "yearCreated": 1940,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "USDC"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. yearCreated 1940 — год основания предшественника (Travelers Express), сам бренд MoneyGram моложе; оставлено как в описании. cryptoSupport (USDC) и NMLS #898432 вебом не перепроверялись; оценки сторов не проверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Ria Money Transfer",
+  "slug": "ria-money-transfer",
+  "website": "https://www.riamoneytransfer.com",
+  "category": "payments",
+  "descriptionShort": "Ria Money Transfer — сервис международных переводов (принадлежит Euronet Worldwide) в около 190 стран с большой сетью пунктов выдачи наличных. Через приложение деньги можно отправить на счёт, карту, в кошелёк или для получения наличными, отслеживая перевод в реальном времени. Первый перевод по промокоду — без комиссии.",
+  "descriptionLong": "Приложение Ria от компании Ria Financial (основана в 1987 году, Буэна-Парк, Калифорния; с 2007 в составе Euronet Worldwide) предназначено для переводов физлицами прежде всего в Латинскую Америку, Азию и Африку. Доступны банковские переводы, зачисление на карту, мобильные кошельки и выдача наличными в агентской сети; есть сохранённые получатели, статус перевода в реальном времени и промо-предложения вроде бесплатного первого перевода.\n\nКомиссия зависит от коридора, суммы и способа оплаты и показывается перед отправкой; часть дохода — в валютном курсе. Мобильное приложение массово выходило в Европу в 2020 году. Ограничение — сильная зависимость условий от страны отправителя; веб-версия и пункты агентов дублируют приложение.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; 0 комиссии за первый перевод по промокоду; далее комиссия зависит от коридора и способа оплаты, плюс маржа курса",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ria Financial (Euronet Worldwide)",
+  "developerCountry": "США",
+  "yearCreated": 1987,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "глобально",
+   "Латинская Америка",
+   "Азия",
+   "Африка"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Глубокая веб-проверка не проводилась: userScale >10M, оценки 4.8/4.8, год 1987 и страны не перепроверены — при актуализации сверить со страницами сторов и сайтом.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.8,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "OFX",
+  "slug": "ofx",
+  "website": "https://www.ofx.com",
+  "category": "payments",
+  "descriptionShort": "OFX — австралийский сервис международных переводов и обмена валют без комиссии за перевод (доход — в марже курса). Рассчитан на крупные суммы, регулярные переводы и малый бизнес, с круглосуточной поддержкой и лимитом до 25 000 USD на клиентов без аккаунта. Приложение даёт курсы, трекинг и переводы 24/7.",
+  "descriptionLong": "Приложение OFX (ранее OzForex; OFX Group, Сидней, Австралия) специализируется на международных переводах больших сумм: без переводной комиссии, с курсом лучше банковского, лимиты выше, чем у розничных сервисов, и круглосуточная телефонная/онлайн-поддержка. В приложении доступны отслеживание трендов валют, котировки, переводы в нерабочее время и уведомления о курсе. Компания заявляет более миллиона клиентов и ~3250 переводов в день.\n\nОсобенности и ограничения: пересылка может занимать дольше, чем у «мгновенных» переводных приложений; для разовых мелких сумм сервис обычно невыгоден по сравнению с фиксированно-комиссионными приложениями. История компании: работает с конца 1990-х (источники расходятся — 1988 против 1998), под брендом OFX — с 2015.",
+  "pricingModel": "free",
+  "priceDetails": "Без комиссии за перевод; доход — маржа валютного курса; для клиентов без аккаунта лимит 25 000 USD на первую операцию",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "OFX Group Limited",
+  "developerCountry": "Австралия",
+  "yearCreated": 1998,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "Австралия",
+   "США",
+   "ЕС",
+   "Великобритания"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Глубокая веб-проверка не проводилась. yearCreated 1998 — по OzForex; расхождение источников (1988 против 1998) упомянуто в самом описании. minRequirements «Android 8.1+; iOS 15+» и оценки не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Android 8.1+; iOS 15+"
+ },
+ {
+  "name": "XE Money Transfer",
+  "slug": "xe-money-transfer",
+  "website": "https://www.xe.com",
+  "category": "payments",
+  "descriptionShort": "XE — приложение сервиса валютных курсов XE.com: конвертер валют в реальном времени и международные переводы в 190+ странах на 130+ валют. Переводы выполняются 24/7, комиссия начинается с нуля, а доход складывается из курса обмена. Владелец — Euronet Worldwide (купила XE в 2015).",
+  "descriptionLong": "Мобильное приложение Xe объединяет известный с 1993 года сервис валютных курсов (изначально Xenon Laboratories, Онтарио, Канада) с денежными переводами, построенными на платформе приобретённого в 2014 HiFX. Пользователь следит за живыми курсами, настраивает оповещения о курсе и отправляет переводы на счета получателей; средства держатся на сегрегированных трастовых счетах, переводы сопровождаются гарантией компании.\n\nОграничения: переводы — только на банковские счета (без выдачи наличными), зачисление может занять от 1 до 4 рабочих дней в зависимости от валюты; точная маржа курса не всегда прозрачна. Отдельно XE продаёт Currency Data API с курсами для разработчиков и бизнеса.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; комиссии за переводы от 0 (зависят от валюты и суммы) плюс маржа курса; подписка на Currency Data API — отдельно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "XE.com Inc. (Euronet Worldwide)",
+  "developerCountry": "Канада",
+  "yearCreated": 1993,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Глубокая веб-проверка не проводилась. Замечание: api=yes относится к продаваемому Currency Data API (курсы для разработчиков), а не к API переводов пользователя; оставлено как есть. ratingsCount 380000 и оценки сторов не перепроверены.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.8,
+  "ratingsCount": 380000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.xe.com/send-money/",
+  "minRequirements": null
+ },
+ {
+  "name": "Paysend",
+  "slug": "paysend",
+  "website": "https://paysend.com",
+  "category": "payments",
+  "descriptionShort": "Paysend — британский финтех для переводов с карты на карту в 170+ стран по фиксированной низкой комиссии. Переводы в большинстве случаев приходят за минуты, получателю не нужен аккаунт в сервисе — деньги зачисляются прямо на его карту. Есть также запрос денег и бизнес-платежи.",
+  "descriptionLong": "Приложение Paysend (основано в 2015 году, Эдинбург, Великобритания) делает ставку на card-to-card переводы: отправитель платит фиксированную комиссию (например, 1 GBP за перевод), деньги списываются с его карты и зачисляются на карту получателя в поддерживаемой стране — обычно за минуты. Дополнительно доступны запрос денег из 50+ стран, локальные способы доставки и бизнес-сервис Paysend Business (приём платежей и выплаты).\n\nОграничения: лимиты на переводы и набор стран зависят от страны отправителя; в отзывах встречаются жалобы на проверки и блокировки аккаунтов. Заявленные метрики: более 10 млн загрузок в Google Play, высокая оценка сервиса на Trustpilot.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; фиксированная комиссия за card-to-card перевод (например, 1 GBP); дополнительно возможна маржа курса",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Paysend plc",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Visa",
+   "Mastercard"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль: веб-проверка — рейтинг Play 4.0 и ~192 тыс. оценок подтверждены (сторонние данные по пакету com.paysend.app); последнее обновление октябрь 2026 подтверждает yearLatestRelease 2026; «12M+ клиентов» и 10M+ загрузок подтверждают userScale >10M; веб-версия есть (блог Paysend: «log in on the web») → в platforms добавлен web. Сомнительно: на сайте Paysend бейдж 4.7 (глобальное среднее компании, а не рейтинг Play); комиссия «1 GBP» как пример на текущем сайте не подтверждена.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4,
+  "ratingsCount": 192000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.0+"
+ },
+ {
+  "name": "TransferGo",
+  "slug": "transfergo",
+  "website": "https://transfergo.com",
+  "category": "payments",
+  "descriptionShort": "TransferGo — литовский сервис недорогих и быстрых переводов из Европы, ориентированный на диаспоры. Деньги доставляются на банковский счёт, карту или для выдачи наличными в 164 страны на 40+ валют. Скорость и цена перевода выбираются из нескольких вариантов доставки.",
+  "descriptionLong": "Приложение TransferGo (UAB TransferGo Lithuania, Вильнюс; основано в 2012 году, лицензировано Банком Литвы как учреждение электронных денег) предлагает переводы из европейских стран с выбором скорости доставки — от экономных вариантов, приходящих за несколько дней, до экспресс-переводов за минуты. Компания заявляет более 8 млн пользователей и переводы в 164 страны.\n\nОсобенности: комиссия зависит от выбранной скорости и способа оплаты; часть стоимости заложена в валютный курс (по оценкам сравнителей — до ~2,2%). Ограничения: сервис «заточен» под отправителей из Европы; оценка в Google Play ниже, чем у большинства конкурентов, тогда как в App Store и на Trustpilot рейтинг высокий.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; комиссия зависит от скорости доставки и способа оплаты; маржа валютного курса до ~2,2%",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "UAB TransferGo Lithuania",
+  "developerCountry": "Литва",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "lietuvių",
+   "русский"
+  ],
+  "regions": [
+   "ЕС",
+   "глобально"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Глубокая веб-проверка не проводилась: googlePlayRating 3.7, appStoreRating 4.8, userScale и языки не перепроверены; при актуализации сверить со сторами.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 3.7,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Taptap Send",
+  "slug": "taptap-send",
+  "website": "https://taptapsend.com",
+  "category": "payments",
+  "descriptionShort": "Taptap Send — приложение для переводов мигрантов из США, Канады, ЕС, Великобритании, ОАЭ и Австралии в 70+ стран Африки, Азии и Латинской Америки. Большинство переводов — без комиссии, доход сервис берёт в обменном курсе. Деньги приходят «за минуты» на мобильные кошельки, счета, карты или наличными.",
+  "descriptionLong": "Приложение Taptap Send (Taptap Send, Inc.; основано в 2018 году, Лондон) создано специально для диаспор: отправка за пару экранов, получатели из списка контактов, отслеживание статуса. Доставка — в мобильные деньги (M-Pesa, Orange Money, Airtel и др.), на банковские счета, карты и к выдаче наличными в зависимости от страны. Компания заявляет «миллионы клиентов» и переводы на миллиарды долларов с момента запуска.\n\nОграничения: работает только из перечисленных стран-отправителей и на ограниченный список стран получения; комиссия 0 — не на всех коридорах (на остальных — низкая, заложенная в курс). Оценка в Google Play около 4.7 при более чем 10 млн загрузок.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; большинство переводов без комиссии; на остальных коридорах комиссия низкая и заложена в курс обмена",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Taptap Send, Inc.",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "M-Pesa",
+   "Orange Money",
+   "Airtel Money"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "США",
+   "Канада",
+   "ЕС",
+   "Великобритания",
+   "ОАЭ",
+   "Австралия"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Глубокая веб-проверка не проводилась: сайт не открывался из сети проверки; год 2018, страна (Великобритания) и оценки сторов не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 359000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Sendwave",
+  "slug": "sendwave",
+  "website": "https://www.sendwave.com",
+  "category": "payments",
+  "descriptionShort": "Sendwave — приложение для мгновенных переводов без комиссии из США, Канады, Великобритании и ЕС в Африку, Латинскую Америку и Азию. С 2021 года входит в группу Zepz (владелец WorldRemit). Деньги доставляются в мобильные кошельки, на банковские счета и карты получателей.",
+  "descriptionLong": "Приложение Sendwave (основано в 2014 году; приобретено WorldRemit/группой Zepz в феврале 2021) изначально обслуживало диаспоры в США и Канаде, отправляющие деньги в африканские мобильные кошельки (M-Pesa, MTN, Airtel и др.). Сегодня сервис покрывает Африку, Азию и Латинскую Америку, поддерживает переводы на счета и карты, сохранение получателей и отслеживание статуса; комиссия в большинстве коридоров — 0, доход берётся в обменном курсе.\n\nОграничения: доступно отправителям из США, Канады, Великобритании и ЕС (авторизация на передачу денег именно в этих юрисдикциях), список стран получения ограничен; заявленная аудитория — более 1 млн пользователей. Оценки: ~4.5 в Google Play (около 131 тыс. оценок), 4.7 в App Store.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; переводы без комиссии на большинстве коридоров (комиссия включена в обменный курс)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Sendwave (группа Zepz / WorldRemit)",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "M-Pesa",
+   "MTN Mobile Money",
+   "Airtel Money"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "США",
+   "Канада",
+   "Великобритания",
+   "ЕС"
+  ],
+  "verificationNotes": "Контроль: схема — без ошибок. Глубокая веб-проверка не проводилась: вхождение в Zepz, год 2014, userScale 1M-10M и оценки сторов не перепроверены.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": 4.5,
+  "ratingsCount": 131000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Small World",
+  "slug": "small-world",
+  "website": "https://www.smallworldfs.com",
+  "category": "payments",
+  "descriptionShort": "Small World is a London-based international remittance service with cash, bank account or mobile wallet delivery to about 190 countries. In June 2024 the company halted all services and entered special administration under Grant Thornton, so the app is effectively non-functional.",
+  "descriptionLong": "Small World Financial Services (founded in 2005, London) allowed cash transfers for pickup at 250,000+ locations, bank account deposits and mobile wallet payouts, positioning its fees as lower than banks'. At its peak the company claimed coverage of ~190 countries and a transfer volume of around 5.2 billion GBP.\n\nThe key issue is its status: on 10 June 2024 Small World stopped accepting and processing transfers, and on 18 June 2024 special administrators were appointed (Grant Thornton UK LLP); sending money through the app and website is no longer possible, and customers received their funds through the administration process. For this reason the app is considered defunct; there are no current rates or support.",
+  "pricingModel": "free",
+  "priceDetails": "Previously: the commission depended on the corridor and delivery method; service stopped June 10, 2024",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Small World Financial Services Group Limited",
+  "developerCountry": "United Kingdom",
+  "yearCreated": 2005,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "Collapsed into administration 2024-06/07 (Guardian, MoneySavingExpert); domain now hosts unrelated content.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.1,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

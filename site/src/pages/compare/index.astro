@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site-config';
+import apps from '../../data/apps.json';
+import { getComparePairs } from '../../data/curated';
+
+const bySlug = new Map(apps.map((a) => [a.slug, a]));
+
+const pairs = getComparePairs().flatMap((pair) => {
+  const appA = bySlug.get(pair.aSlug);
+  const appB = bySlug.get(pair.bSlug);
+  return appA && appB ? [{ appA, appB, why: pair.why }] : [];
+});
+---
+<BaseLayout
+  title={`Finance App Comparisons | ${SITE.name}`}
+  description={`${pairs.length} pairs of finance apps face to face: pricing, platforms, features, status, and open source. Choose based on facts.`}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Comparisons', href: '/compare/' },
+  ]}
+>
+  <h1>Finance App Comparisons</h1>
+  <p class="lead">
+    {pairs.length} app pairs in an "X vs Y" format: a table of key criteria,
+    who each participant suits, and links to full comparisons.
+  </p>
+  <div class="grid">
+    {pairs.map((p) => (
+      <a class="card app-card" href={`/compare/${p.appA.slug}-vs-${p.appB.slug}/`}>
+        <span class="name">{p.appA.name} vs {p.appB.name}</span>
+        <span class="desc">{p.why}</span>
+      </a>
+    ))}
+  </div>
+</BaseLayout>

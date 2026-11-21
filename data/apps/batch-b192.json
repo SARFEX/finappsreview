@@ -1,0 +1,773 @@
+[
+  {
+    "name": "Miter",
+    "slug": "miter",
+    "website": "https://www.miter.com",
+    "category": "business-accounting",
+    "descriptionShort": "Платформа управления рабочей силой для строительных и полевых подрядчиков: учёт рабочего времени, расчёт зарплаты, HR, компенсации расходов и полевые операции в одной системе. Отдельно выделяется автоматизацией certified payroll — отчётов WH-347 по Davis-Bacon и prevailing wage. Ориентирована на американских подрядчиков, включая подрядчиков с профсоюзами и мультиштатными командами.",
+    "descriptionLong": "Miter объединяет мобильный таймтрекинг (бригады отмечают приход/уход с выбором проекта и статьи затрат), интегрированный расчёт зарплаты, HR-функции (онбординг, учёт сотрудников, полностью нагруженная стоимость труда), компенсации расходов, планирование графиков и полевые отчёты. Ключевая особенность — автоматическое формирование federal WH-347 и государственных отчётов certified payroll из данных начислений, расчёт prevailing wage и интеграция с LCPtracker для проектов с госфинансированием.\nПродукт облачный (SaaS), доступен через браузер и мобильные приложения iOS и Android; цены не публикуются, используется модель по запросу (по сторонним данным — от ~$50/мес плюс ~$6,5–7 за сотрудника, официально не подтверждено). Компания заявляет, что через платформу получают зарплату около 2% рабочих американской строительной отрасли. Основной рынок — США; для подрядчиков вне США и без функции payroll-комплаенса применение ограничено.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены по запросу (демо/квота); по сторонним данным от ~$50/мес плюс ~$6,50–7 за сотрудника (разработчиком официально не подтверждено)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Miter HR, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.178.0 (iOS, 2026-10-24)",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "timeTracking",
+      "payroll",
+      "expenseTracking",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "LCPtracker",
+      "Sage Intacct",
+      "Sage 100 Contractor",
+      "NetSuite"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено по miter.com (2026-11): сайт и домен подтверждены; позиционирование payroll/HR/расходы/полевые операции и certified payroll/prevailing wage — совпадает; на главной бейдж AICPA SOC 2, заявление REST API, интеграции Sage Intacct/Sage 100 Contractor/NetSuite, поддержка phone/email/in-app chat. Исправлено: api unknown→yes, добавлены интеграции, в поддержку добавлены chat и phone. Сомнения: «SOC 2 Type II» (на сайте только SOC 2), год основания 2021 и охват ~2% рабочих отрасли — напрямую не подтверждены; цены не публикуются.",
+    "appStoreRating": 4.66,
+    "googlePlayRating": 4.4,
+    "ratingsCount": 2782,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SOC 2 Type II"
+    ],
+    "supportChannels": [
+      "email",
+      "chat",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+ (мобильное приложение); веб-браузер для офисной части"
+  },
+  {
+    "name": "Siteline",
+    "slug": "siteline",
+    "website": "https://www.siteline.com",
+    "category": "invoicing",
+    "descriptionShort": "Облачная система биллинга для коммерческих субподрядчиков: подготовка и отправка pay applications (платёжных заявок), отслеживание оплаты, lien waivers и комплаенс-документы. Заявляет ускорение биллингового цикла до 6 раз и сокращение дебиторской задолженности. Ведёт всю месячную биллинговую цепочку — от заявки до контроля оплат генподрядчиком.",
+    "descriptionLong": "Siteline автоматизирует полный цикл месячного биллинга субподрядчика: расчёты retainage, previous billing и stored materials по формам, требуемым каждым генподрядчиком, подготовка pay application, напоминания генподрядчикам, трекинг lien waivers (включая lower-tier/vendor waivers с оценкой «в 6 раз быстрее») и контроль дебиторки с заявленным сокращением просрочки примерно на 30% и обзором cash flow в реальном времени. Отдельно продаётся модуль управления lien waivers (~$1000/мес с неограниченными отказами, шаблонами, проектами и пользователями).\nПродукт облачный, работает в браузере; нативных мобильных приложений не выявлено. Тарифы не публикуются напрямую — цена зависит от объёма pay application и выставляется годовой подпиской; есть бесплатная демо. Есть партнёрская интеграция с Foundation Software; Siteline часто сравнивают с Procore (где Siteline закрывает именно биллинг). Подходит коммерческим субподрядчикам в США; за пределами строительного биллинга США не применяется.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены по запросу (custom quote; пакеты Siteline Suite и Vendor Management, зависят от объёма биллинга и интеграций); ~$1000/мес за модуль lien waivers — по сторонним данным, не подтверждено",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Siteline, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "reportsAndCharts",
+      "cashflowProjection",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Foundation Software",
+      "Sage 300 CRE",
+      "Sage 100 Contractor",
+      "Sage Intacct",
+      "Vista by Viewpoint",
+      "Viewpoint Spectrum",
+      "QuickBooks Contractor",
+      "QuickBooks Online",
+      "ComputerEase",
+      "Acumatica",
+      "CMiC Platform",
+      "COINS",
+      "NetSuite",
+      "Microsoft Dynamics 365",
+      "Textura",
+      "GCPay",
+      "Procore Pay"
+    ],
+    "dataExport": "partly",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено по siteline.com/pricing (2026-11): страница тарифов существует, цены только по кастомной квоте (пакеты Siteline Suite и Vendor Management), unlimited users без per-seat, web-based и mobile-optimized (нативных приложений нет), predictive cash flow forecasting и billing projections, экспорт отчётов Excel/CSV, поддержка chat/email/knowledge base; в FAQ заявлены интеграции с GC-порталами Textura, GCPay, Procore Pay; список ERP — из формы квоты (ERP sync). Исправлено: cashflowForecast partly→yes, dataExport unknown→partly, supportChannels +chat, priceDetails уточнён, расширены интеграции. Сомнения: конкретные цены не публикуются; ~$1000/мес за модуль lien waivers — сторонние данные; «6x быстрее» и «−30% A/R» — маркетинговые заявления.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "chat",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.siteline.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Payapps",
+    "slug": "payapps",
+    "website": "https://www.payapps.com",
+    "category": "invoicing",
+    "descriptionShort": "Облачная платформа автоматизации платёжных заявок (progress claims) между субподрядчиками и генподрядчиками: подача заявки, оценка, согласование и оплата в едином процессе. Стандартизирует документы и сокращает административную нагрузку и споры. С 2024 года принадлежит Autodesk.",
+    "descriptionLong": "Payapps стандартизирует и автоматизирует workflow платёжных заявок: субподрядчик готовит заявку по согласованной форме, генподрядчик оценивает и одобряет её, платформа фиксирует статусы и историю, поддерживает SOA (schedule of values), вариации, lien/compilation-документы и отчётность. Компания заявляет 42 000+ пользователей платформы и $12+ млрд обработанных платежей; продукт активно используется крупными австралийскими и международными подрядчиками.\nПродукт облачный (веб, браузер), нативных мобильных приложений не выявлено. Модель — фиксированная годовая плата в зависимости от числа проектов и заявок, точные тарифы по запросу; по сторонним данным, планы субподрядчика от ~$46/мес (базовый, 1 контракт/мес) до ~$275/мес, часть стоимости может перекладываться на генподрядчика, требующего платформу. Основные рынки — Австралия, Новая Зеландия, Великобритания и Северная Америка. Ограничение: ценность максимальна, когда платформу используют обе стороны процесса.",
+    "pricingModel": "subscription",
+    "priceDetails": "Фиксированная годовая плата по числу проектов/заявок, по запросу; по сторонним данным от ~$46/мес (Basic, 1 контракт/мес) до ~$275/мес (Ultimate)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Payapps Ltd (Autodesk)",
+    "developerCountry": "Австралия",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "invoicing",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Австралия",
+      "Новая Зеландия",
+      "Великобритания",
+      "США",
+      "Канада"
+    ],
+    "verificationNotes": "Схемная проверка пройдена (поля/типы/allowedValues, features из списка, валюты в ценах, описания на русском своими словами). Веб-перепроверка не выполнялась — не входит в тройку выбранных для веб-контроля. Сомнения: наличие payapps.com/pricing, цены ~$46–275/мес (сторонние данные), год основания 2015 и вхождение в Autodesk с 2024 не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.payapps.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "GCPay",
+    "slug": "gcpay",
+    "website": "https://www.gcpay.com",
+    "category": "invoicing",
+    "descriptionShort": "Облачная платформа управления платежами между генподрядчиками и субподрядчиками: создание и согласование pay applications, цифровой обмен lien waivers, контроль комплаенс-документов. С 2024 года входит в Autodesk (приобретена через Payapps). Порталом пользуются более 14 000 организаций.",
+    "descriptionLong": "GCPay автоматизирует pay application management (создание, подача и утверждение заявок с пошаговыми workflow), цифровой обмен lien waivers (генподрядчик генерирует, запрашивает и собирает отказы на любом этапе заявки), трекинг комплаенс-документов с оповещениями об истечении срока и предупреждениями по tier vendor, а также совместную работу и утверждения с настраиваемыми workflow. В отличие от ручных процессов с оплатой за проект, GCPay продаётся по подписке.\nПродукт облачный (веб-портал, база помощи help.gcpay.com); официальных мобильных приложений не выявлено. Заявленная цена начинается от $99/мес, для крупных организаций — по запросу. По пресс-релизу о партнёрстве с AvidXchange, порталом регулярно пользуются 14 000+ компаний. Ориентирована на генподрядчиков и субподрядчиков на рынке США; за пределами строительного платёжного процесса США не применяется.",
+    "pricingModel": "subscription",
+    "priceDetails": "Подписка от $99/мес; крупные организации — по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "GCPay (Payapps Ltd, Autodesk)",
+    "developerCountry": "США",
+    "yearCreated": 2002,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "invoicing",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "AvidXchange"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: год основания 2002 и стартовая цена $99/мес не перепроверены; pricingUrl не указан, хотя цена заявлена публично — страница тарифов может существовать; вхождение в Autodesk через Payapps не проверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Built Technologies",
+    "slug": "built-technologies",
+    "website": "https://getbuilt.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Платформа управления строительным финансированием для банков, частных кредиторов, застройщиков и генподрядчиков: draw management, бюджеты, платежи и комплаенс. Флагманский продукт — Construction Loan Administration (CLA). Компания заявляет $350 млрд управляемого объёма займов у ~625 клиентов.",
+    "descriptionLong": "Built автоматизирует полный цикл строительного кредитования: заявки на транши (draw requests) от заёмщиков и строителей, утверждения, бюджетный трекинг, платежи и графики draw; модуль draw inspections координирует инспекции через сеть из 6000+ инспекторов с отчётами примерно за сутки; AI-функции ускоряют обработку и проверку планов и стоимости. Приобретение lienwaivers.io добавило управление lien waivers. Компания заявляет $350+ млрд объёма займов на платформе и 200 000+ проектов с 2015 года.\nПродукт облачный (enterprise SaaS, позиционируется как AI-native), есть мобильные приложения для инспекторов (Built Inspect, iOS и Android). Цены не публикуются — модель по запросу и зависит от объёма портфеля; есть упрощённая версия CLA для небольших кредиторов. Основной рынок — США; интеграции с Sage, Yardi, Procore, Sage Intacct. Не предназначена для физлиц и розничных пользователей — только кредитно-строительная отрасль.",
+    "pricingModel": "unknown",
+    "priceDetails": "Цены по запросу (enterprise SaaS, зависит от объёма портфеля займов); отраслевые гиды дают ~$150–800 на активный строительный заём в год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Built Technologies, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "budgeting",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": [
+      "Sage",
+      "Yardi",
+      "Procore",
+      "Sage Intacct"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Исправлено: pricingModel free-trial→unknown — бесплатного пробного периода нет, цены по запросу (по описанию записи). Схемная проверка пройдена. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: фактическая модель монетизации (подписка/по запросу) не подтверждена; цифры $350 млрд и ~625 клиентов — заявления компании.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Levelset",
+    "slug": "levelset",
+    "website": "https://www.levelset.com",
+    "category": "payments",
+    "descriptionShort": "Платформа управления lien-правами для строительной отрасли: предварительные уведомления (preliminary notices), lien waivers и отказы, мониторинг платежей, чтобы подрядчики и поставщики получали оплату и избегали сюрпризных liens. С 2021 года принадлежит Procore. Заявляла 250 000+ пользователей на 6,5 млн проектов.",
+    "descriptionLong": "Levelset автоматизирует платёжную документацию в строительстве: подготовка и отправка preliminary notices по требованиям штатов, обмен и трекинг lien waivers/releases, проверка платёжного поведения по объектам, lien compliance и напоминания. Продукт тесно интегрирован с Procore (приложение «Lien Waivers & Notices with Levelset» в Procore App Marketplace), где workflows по отказам выполняются внутри Procore. К моменту поглощения Procore ($500 млн, 2021) компания заявляла 250 000+ пользователей и 500 000+ подключённых подрядчиков и поставщиков.\nПродукт облачный (веб); часть инструментов тарифицируется отдельно — например, lien waiver software около $59 за получателя. Ориентирована на подрядчиков, поставщиков и кредитные команды на рынке США, где законодательство по liens различается по штатам; за пределами США продукт не применяется.",
+    "pricingModel": "freemium",
+    "priceDetails": "Часть функций бесплатно (сканирование документов, проверка платежей); lien waivers ~$59 за получателя, уведомления и пакеты — по запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Levelset (Procore Technologies)",
+    "developerCountry": "США",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Procore"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена; features оставлен пустым — ключей схемы под lien/notices нет, неподтверждённое не вписывал. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: freemium, $59 за получателя и 250 000+ пользователей — данные на момент поглощения Procore (2021), могли устареть.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Billd",
+    "slug": "billd",
+    "website": "https://billd.com",
+    "category": "corporate-finance",
+    "descriptionShort": "Финансовая компания для коммерческих субподрядчиков: финансирование закупки материалов с оплатой поставщикам вперёд и сроками до 120 дней, авансы под pay applications и кредитные линии. К 2023 году профинансировала материалов более чем на $1 млрд. Решает проблему кассовых разрывов между закупкой материалов и оплатой от генподрядчика.",
+    "descriptionLong": "Billd платит поставщикам материалов наличными авансом, а субподрядчик расплачивается с Billd в течение до 120 дней (заявляется ~2,99% в месяц, точные условия индивидуальны), что позволяет получать скидки за предоплату и не зависеть от условий поставщиков. Дополнительно доступны авансы под платёжные заявки (pay app advances) и гибкие кредитные линии. Андеррайтинг строится на выручке, дебиторке и конкретных проектах, а не только на личном кредитном рейтинге; типовые требования — от ~625 кредитного скоринга, $100 тыс.+ годовой выручки, 1+ год работы.\nПродукт облачный (веб, заявки и аккаунт онлайн), одобрение в течение 24 часов, возможное финансирование в тот же день. Работает только с коммерческими субподрядчиками США; для прочих сегментов и частных лиц недоступна.",
+    "pricingModel": "unknown",
+    "priceDetails": "Финансирование материалов ~2,99%/мес, сроки до 120 дней; лимиты и условия индивидуально по заявке",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Billd, LLC",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Исправлено: pricingModel free-trial→unknown — это кредитная услуга, а не ПО с пробным периодом; условия финансирования отражены в priceDetails. Схемная проверка пройдена. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: ~2,99%/мес и требования к заёмщикам — сторонние данные, не подтверждены разработчиком.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Handle.com",
+    "slug": "handle-com",
+    "website": "https://www.handle.com",
+    "category": "payments",
+    "descriptionShort": "Облачная платформа мониторинга платёжной комплаенс-цепочки в строительстве: lien-права, предварительные уведомления, lien waivers, трекинг оплат и рисков. Позиционируется для кредитных отделов крупных строительных компаний («Powering the Largest Credit Teams in Construction»). Автоматизирует рутинные задачи жизненного цикла строительных платежей.",
+    "descriptionLong": "Handle автоматизирует ручные процессы вокруг строительных платежей: управление pay applications (запрос платежей, отправка документов, подтверждение объёмов выполненных работ), lien rights и уведомления (автоматические preliminary notices и lien waivers), трекинг входящих оплат и cash flow по проектам, сбор и контроль комплаенс-документов от субподрядчиков и поставщиков. Есть интеграции с учётными системами, в том числе QuickBooks. Компания привлекла более $40 млн (включая Series A $10 млн от Energize Ventures и Series B $27 млн, стратегические инвестиции Amex Ventures и Suffolk Technologies).\nПродукт облачный (веб), цены не публикуются — рассчитываются индивидуально по объёму заявок и уведомлений. Ориентирована на подрядчиков, поставщиков и кредитные команды в США, где применимо lien-законодательство штатов.",
+    "pricingModel": "unknown",
+    "priceDetails": "Цены по запросу (индивидуально по объёму pay application и уведомлений)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Handle, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Проверено по handle.com (2026-11, webReader): сайт активен — © 2026 Handle, Inc., материалы 2025–2026 гг., status=active подтверждён; позиционирование lien/notice/waiver/payments совпадает. Исправлено: developer 'Handle.com'→'Handle, Inc.' (футер сайта), pricingModel free-trial→unknown (цены по запросу, пробного периода нет). Сомнения: год основания 2018 официально не подтверждён; интеграция Fiserv из пресс-релизов 2023 в записи не отражена; страница ERP-интеграций не проверена.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Acorn Finance",
+    "slug": "acorn-finance",
+    "website": "https://acornfinance.com",
+    "category": "payments",
+    "descriptionShort": "Маркетплейс потребительских кредитов для проектов благоустройства и ремонта: домовладельцы сравнивают персональные предложения от 20+ национальных кредиторов (до $100 000), а подрядчики встраивают финансирование в свои продажи. Позиционируется как «первый embedded lending marketplace» для home improvement. Для подрядчиков есть мобильное приложение.",
+    "descriptionLong": "Acorn Finance соединяет домовладельцев с сетью кредитных партнёров: предквалификация с мягкой проверкой кредитной истории (без влияния на скоринг), займы от $1 000 до $100 000, ставки заявлены от ~6,99%. Для подрядчиков платформа и приложение (iOS и Android) позволяют за секунды отправлять клиенту ссылки на варианты финансирования, отслеживать предложения и считать платежи; компания заявляет, что не берёт setup-взносов, месячных платежей и dealer fees — доход формируют кредитные партнёры (по отзывам подрядчиков, фактические комиссии могут быть заложены в сделки).\nПродукт облачный плюс мобильное приложение для подрядчиков; сеть заявлена как 10 000+ подрядчиков/мерчантов. Работает только на рынке США и только с кредитными партнёрами этой юрисдикции; сама компания кредитором не является — решения принимают партнёры.",
+    "pricingModel": "free",
+    "priceDetails": "Для подрядчиков и потребителей бесплатно (без setup, месячных платежей и dealer fees); доход — от партнёров-кредиторов, APR по займам зависит от кредитора",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Acorn Finance (Headway Sales, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.0.0 (iOS, 2026-07-17)",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "10k-100k",
+    "features": [],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: appStoreRating не заполнен, хотя iOS-приложение существует (2.0.0) — рейтинг не проверен; '20+ кредиторов', ставки от ~6,99%, 10 000+ подрядчиков — заявления компании; free при доходе от кредитных партнёров — по данным записи.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+ (приложение подрядчика); Android — см. Google Play"
+  },
+  {
+    "name": "Wisetack",
+    "slug": "wisetack",
+    "website": "https://wisetack.com",
+    "category": "payments",
+    "descriptionShort": "Платформа pay-over-time финансирования для очных услуг: клиенты домашних сервисов, авто-сервисов и других полевых бизнесов получают рассрочку от $500 до $65 000 прямо на месте работ. Финансирование встраивается в полевые приложения — Jobber, FieldPulse, Workiz и другие. Для бизнеса нет абонентской платы.",
+    "descriptionLong": "Wisetack позволяет сервисному бизнесу предлагать клиентам мгновенное потребительское финансирование на месте: клиент подаёт заявку через ссылку из сметы/инвойса, решение моментальное, оплата — ежемесячными платежами; условия заявлены прозрачными, APR от 0% до 35,9% в зависимости от кредитоспособности, есть длинные сроки (включая 7- и 10-летние варианты после расширения лимита до $65 000 в 2026 году). Для мерчанта нет стоимости внедрения и подписки: стандартная комиссия 3,9% за транзакцию по процентным планам, акционные 0%-планы дороже (4,9–9,9%). Кредитование осуществляется через банковских партнёров (Hatch Bank, U.S. Bank, Citizens, LendingClub).\nДля мерчантов есть приложение в App Store; основная работа — через интеграции с вертикальными SaaS (Jobber, FieldPulse, Workiz, PaintScout, Arborgold, Contractor Accelerator). Работает только в США; доступность 0%-программ зависит от мерчанта и кредитного партнёра. Американ Banker оценивал сеть в «десятки тысяч» малых сервисных бизнесов.",
+    "pricingModel": "unknown",
+    "priceDetails": "Для бизнеса без абонплаты; комиссия 3,9% за транзакцию (0%-акционные планы — 4,9–9,9%); для заёмщиков APR 0–35,9%",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Wisetack, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "0.0.5 (iOS, 2026-09-09)",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Jobber",
+      "FieldPulse",
+      "Workiz",
+      "PaintScout",
+      "Arborgold",
+      "Hatch Bank",
+      "U.S. Bank",
+      "Citizens",
+      "LendingClub"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Исправлено: pricingModel free→unknown — противоречит собственному priceDetails (комиссия 3,9% за транзакцию; pay-per-use моделью схемы не покрыт). Схемная проверка пройдена. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: версия 0.0.5, рейтинг 5.0 (3 оценки), лимит $65 000 и банковские партнёры не перепроверены.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 3,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 17.0+ (приложение мерчанта)"
+  },
+  {
+    "name": "Hearth",
+    "slug": "hearth",
+    "website": "https://www.gethearth.com",
+    "category": "payments",
+    "descriptionShort": "Платформа продаж и финансирования для подрядчиков по ремонту и благоустройству: сметы и предложения, контракты, инвойсы, цифровые приёмы платежей и встроенное потребительское финансирование через сеть из 18+ кредиторов. Позиционируется как «estimating & invoicing software» для home improvement. Есть мобильное приложение для подрядчиков.",
+    "descriptionLong": "Hearth совмещает CRM-инструменты продаж подрядчика (квалифицированные сметы/quotes, контракты, настраиваемые и отложенные инвойсы, напоминания об оплате, приём цифровых платежей) с embedded-финансированием: клиенты проходят мягкую предквалификацию без влияния на кредитный скоринг, а подрядчик получает варианты займов от 18+ кредиторов, заявлено отсутствие dealer fees. Приложение Hearth for Contractors (iOS и Android) позволяет отправлять сметы, контракты и инвойсы с опцией финансирования и принимать платежи с телефона.\nМодель монетизации смешанная: годовая подписка (по сторонним данным, обычно $2 000–6 000/год плюс разовый setup ~$99) плюс доход от кредитных партнёров; точные тарифы лучше подтверждать у компании. Работает на рынке США; финансирование доступно только через партнёров-кредиторов США и зависит от кредитоспособности клиента.",
+    "pricingModel": "subscription",
+    "priceDetails": "Годовая подписка ~$2 000–6 000/год + разово $99 setup (по сторонним данным); финансирование клиентов — без dealer fees, доход от кредиторов",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Hearth",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "5.0.0 (iOS, 2026-09-17)",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-перепроверка не выполнялась (не входит в тройку выбранных). Сомнения: категория payments погранична (позиционируется как estimating & invoicing — можно аргументировать invoicing); цены $2 000–6 000/год и setup $99 — сторонние данные; рейтинг 3.43 (298 оценок) не перепроверен.",
+    "appStoreRating": 3.43,
+    "googlePlayRating": null,
+    "ratingsCount": 298,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.4+ (приложение подрядчика); Android — см. Google Play"
+  },
+  {
+    "name": "Service Finance",
+    "slug": "service-finance",
+    "website": "https://www.svcfin.com",
+    "category": "payments",
+    "descriptionShort": "Национальная лицензированная сбытовая финансовая компания США (sales finance company) и одобренный FHA Title I кредитор: установочное (POS) кредитование потребителей для HVAC, окон, дверей, солнечной энергетики и других улучшений жилья. Предлагает 50+ программ финансирования, которые дилеры подключают на месте продажи. Есть приложения для дилеров и заёмщиков.",
+    "descriptionLong": "Service Finance Company, LLC финансирует потребительские покупки через подрядчиков и дилеров: installment-кредиты и POS-программы (заявлено 50+ программ, включая промо-ставки вроде 0% на длительные сроки), с решением по заявке на месте — дилеры подают заявки через приложение Service Finance Dealer App (iOS и Android). Заёмщики управляют счётом через Service Finance Borrower App и веб-портал: баланс и выписки, разовые и регулярные платежи. Компания основана в 2004 году профессионалами home improvement и банковской сферы.\nПродукт для B2B2C-сценария США: дилеры работают по договору (условия и комиссии — по соглашению), потребительские ставки зависят от программы и кредитоспособности; международной доступности нет. Оценки дилерского приложения в App Store низкие (2,05), что отражает жалобы на UX, а не финансовое состояние компании.",
+    "pricingModel": "unknown",
+    "priceDetails": "Условия для дилеров — по договору; 50+ кредитных программ для потребителей, ставки зависят от программы и кредитоспособности",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Service Finance Company, LLC",
+    "developerCountry": "США",
+    "yearCreated": 2004,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.13.0 (iOS Dealer App, 2026-08-26)",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "физлица"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Исправлено: pricingModel free-trial→unknown (кредитные программы для дилеров, пробного периода нет); certifications очищено — FHA Title I это одобрение кредитора, а не сертификация безопасности (факт сохранён в описании). Схемная проверка пройдена. Сомнения: multiUser=shared (дилер/заёмщик — разные стороны, а не общий доступ) — спорная трактовка; веб-перепроверка не выполнялась.",
+    "appStoreRating": 2.05,
+    "googlePlayRating": null,
+    "ratingsCount": 130,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+ (Dealer App); Android — см. Google Play"
+  }
+]

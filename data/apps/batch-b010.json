@@ -1,0 +1,771 @@
+[
+ {
+  "name": "Safe{Wallet}",
+  "slug": "safe-wallet",
+  "website": "https://safe.global",
+  "category": "crypto",
+  "descriptionShort": "Safe{Wallet} (ранее Gnosis Safe) — некастодиальный кошелёк на базе мультиподписных смарт-аккаунтов: транзакция выполняется только после подтверждений заданного числа владельцев. Ориентирован на команды, DAO и проекты, которым нужен совместный контроль над казной. Основной интерфейс — веб-приложение app.safe.global, есть мобильные приложения и браузерное расширение.",
+  "descriptionLong": "Safe предоставляет программируемые смарт-аккаунты с настраиваемой схемой M-из-N подписей, поддержкой множества сетей Ethereum-экосистемы (Ethereum, Gnosis Chain, Optimism, Base и др.), модулем транзакций с очередями подтверждений и SDK для интеграции. Проект вырос из внутреннего инструмента Gnosis (2017–2018), в 2022 году выделился в независимую организацию Safe; в 2025 году для развития кошелька создана дочерняя компания Safe Labs. Смарт-контракты Safe — одни из наиболее аудированных в отрасли, через них проходит защита средств на десятки миллиардов долларов.\nПродукт бесплатен, пользователь оплачивает только комиссии блокчейна. Код открыт (контракты, фронтенд кошелька, SDK на GitHub safe-global). Ограничение: это не «обычный» кошелёк для розничных платежей — создание и использование аккаунтов требует понимания смарт-аккаунтов, а классический мобильный клиент был заменён новым приложением Safe{Mobile}.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; оплачиваются только сетевые комиссии блокчейна (gas).",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "sourceUrl": "https://github.com/safe-global/safe-wallet-monorepo",
+  "developer": "Safe Labs GmbH / Safe Ecosystem Foundation",
+  "developerCountry": "Германия",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.104.2 (web); 1.0.16 (Safe{Mobile})",
+  "status": "active",
+  "audience": [
+   "крупный бизнес",
+   "средний бизнес",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "WalletConnect"
+  ],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): сверено с GitHub — репозиторий кошелька safe-global/safe-wallet-monorepo существует, лицензия GPL-3.0 (исправлено: при openSource=true лицензия не была указана; sourceUrl уточнён с org-профиля на монорепо); последний релиз web-v1.104.2 (28.10.2026). App Store США: Safe{Mobile} 1.0.16 (29.09.2026), продавец Safe Labs GmbH, Free, iOS 15.1+, рейтинг 2.3 при 12 оценках (в записи 2.33 — оставлено как более точное). Не перепроверено: браузерное расширение, dataExport=no, e2eEncryption=no, userScale.",
+  "appStoreRating": 2.33,
+  "googlePlayRating": null,
+  "ratingsCount": 12,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.1+"
+ },
+ {
+  "name": "AlphaWallet",
+  "slug": "alphawallet",
+  "website": "https://alphawallet.com",
+  "category": "crypto",
+  "descriptionShort": "AlphaWallet is a fully open-source, non-custodial wallet for Ethereum networks with ERC20/ERC721/ERC875 token support and a built-in Web3 dApp browser. It is distinguished by the TokenScript framework, which adds interactive logic to tokens. It suits users who value code transparency and whitelabel deployment under their own token.",
+  "descriptionLong": "AlphaWallet is positioned by its developers as 'the only fully open-source self-custodial wallet for Ethereum': separate repositories for iOS and Android are published on GitHub under the MIT license, and projects can build their own branded wallets on top of it. The app works with all Ethereum-compatible networks, supports DeFi and NFTs, and features a built-in dApp browser with a whitelist-based protection for it.\nThe product is free, with no subscription monetization. A significant limitation — development has effectively stalled: the last Android release, 3.87, shipped in December 2024, and the iOS version is not searchable in the US App Store, so the app is gradually losing relevance against actively developed competitors.",
+  "pricingModel": "free",
+  "priceDetails": "For free; Only blockchain network fees are paid.",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/AlphaWallet",
+  "developer": "AlphaWallet",
+  "developerCountry": null,
+  "yearCreated": 2018,
+  "yearLatestRelease": 2024,
+  "latestVersion": "3.87",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "WalletConnect"
+  ],
+  "dataExport": "no",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "Verified: site up, GitHub Android release v3.87 (2024-12).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Coin98 Super Wallet",
+  "slug": "coin98-super-wallet",
+  "website": "https://coin98.com",
+  "category": "crypto",
+  "descriptionShort": "Coin98 Super Wallet — некастодиальный мультичейн-кошелёк и DeFi-платформа: обмен, перпетуальная торговля, earn-продукты и dApp-браузер на 150+ сетях. Создан вьетнамской командой Coin98 и позиционируется как «AI-powered финансовая платформа» с заявкой на 10+ млн пользователей. Есть мобильные приложения, браузерное расширение и веб-версия.",
+  "descriptionLong": "Coin98 начинался как вьетнамская крипто-комьюнити-команда и выпустил кошелёк около 2017 года; позже продукт был переименован в Super Wallet и расширен до торговой платформы (свопы, перпетуалы, стейкинг/earn, покупка криптовалюты и даже акций, физические карты). Кошелёк поддерживает импорт мультичейн-кошельков, локализацию, в том числе вьетнамскую, и распространён прежде всего в Юго-Восточной Азии — браузерное расширение заявляет 10+ млн пользователей из 170+ стран.\nПриложение бесплатное; платформа зарабатывает на комиссиях трейдинга и сервисов. Ключевые некастодиальные функции (ключи на устройстве) сочетаются с облачным бэкапом и синхронизацией. Для пользователей вне азиатского рынка часть сервисов (карты, акции) может быть недоступна, а публичной документации по конфиденциальности в рамках этого исследования собрано мало.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссии сети, свопов и трейдинга.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "COIN98 WALLET LTD",
+  "developerCountry": "Вьетнам",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "16.15.5",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency",
+   "stakingDeFi",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "WalletConnect"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "vietnamese"
+  ],
+  "regions": [
+   "глобально",
+   "Юго-Восточная Азия"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось. Сомнительно: заявка «10+ млн пользователей» в описании при userScale 1M-10M; версия 16.15.5, рейтинг 4.49 и годLatestRelease=2026 не сверялись.",
+  "appStoreRating": 4.49,
+  "googlePlayRating": null,
+  "ratingsCount": 659,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "social-media",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Coin Wallet",
+  "slug": "coin-wallet",
+  "website": "https://coin.space",
+  "category": "crypto",
+  "descriptionShort": "Coin Wallet — открытый некастодиальный мультивалютный кошелёк от Coinspace LLC, работающий «с 2015 года» без обязательной регистрации: доступ к средствам есть только у владельца seed-фразы. Поддерживает Bitcoin, Ethereum, Litecoin, Monero, XRP и тысячи токенов на 23 блокчейнах. Отличается необычно широкой платформенной поддержкой — от мобильных до десктопа и Tor.",
+  "descriptionLong": "Coin Wallet работает на всех основных платформах: iOS, Android, веб, macOS, Windows, Linux и Tor. Внутри — покупка, продажа, обмен (swap), отправка и хранение криптовалют; ключи хранятся у пользователя, приватной регистрации нет. Код опубликован на GitHub (организация CoinSpace).\nПродукт бесплатный. Лицензия основного репозитория — MIT (подтверждено в GitHub); независимый аудит безопасности не подтверждён. Разработчик заявляет более 24 млн пользователей, однако независимого подтверждения нет, а число оценок в магазинах приложений измеряется сотнями.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссии сети и обменников внутри приложения.",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/CoinSpace/CoinSpace",
+  "developer": "Coinspace LLC",
+  "developerCountry": null,
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": "6.31.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android",
+   "macos",
+   "windows",
+   "linux"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): сверено с coin.space и GitHub: Coinspace LLC и «operating since 2015» подтверждены; репозиторий CoinSpace/CoinSpace существует, лицензия MIT (заполнено, было null); платформы web/iOS/Android/macOS/Windows/Linux (плюс Tor) подтверждены. Сайт заявляет «over 24 million users» — userScale исправлен с 10k-100k на >10M по заявлению разработчика; независимого подтверждения нет, счётчик оценок App Store ~508. Google Play из среды контроля недоступен — рейтинг и загрузки Play не проверены (googlePlayRating остался null); аудит безопасности не подтверждён.",
+  "appStoreRating": 4.57,
+  "googlePlayRating": null,
+  "ratingsCount": 508,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Klever Wallet",
+  "slug": "klever-wallet",
+  "website": "https://klever.io",
+  "category": "crypto",
+  "descriptionShort": "Klever Wallet — некастодиальный мультичейн-кошелёк со встроенным обменом, стейкингом и покупкой/продажей криптовалюты через фиатные шлюзы. Развивается швейцарской компанией Klever (основана в 2019 году выходцем из экосистемы Tron) и охватывает Bitcoin, Ethereum, TRON, Solana и другие сети. Дополнительно предлагается аппаратный холодный кошелёк.",
+  "descriptionLong": "Klever (K5 Wallet ecosystem) позиционируется как «all-in-one hot and cold wallet»: мобильное приложение с самостоятельным хранением ключей, мультивалютностью, стейкингом, свопами, интеграцией фиатных покупок через MoonPay и специальным «Bitcoiner Mode» для держателей BTC. Компания заявляет более 4 млн пользователей в 190+ странах; у приложения также есть собственный блокчейн-стек (KleverChain) и токен KLV.\nПриложение бесплатное, монетизация — комиссии на обмены/покупки и экосистема KLV. Основные платформы — iOS и Android; полноценной веб- или десктоп-версии кошелька нет, что ограничивает сценарии для пользователей, работающих с нескольких устройств.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссии обменов, стейкинга и фиатных операций.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Klever (KLEVER SERVICOS DE INTERMEDIACAO DE NEGOCIOS LTDA)",
+  "developerCountry": "Швейцария",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.9.13",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "MoonPay"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось. Сомнительно: developerCountry=Швейцария при юрлице KLEVER SERVICOS DE INTERMEDIACAO DE NEGOCIOS LTDA с португальским названием — возможна путаница юрисдикций; рейтинг 4.77, версия 5.9.13 и заявка 4 млн пользователей не сверялись.",
+  "appStoreRating": 4.77,
+  "googlePlayRating": null,
+  "ratingsCount": 1136,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Nexus Wallet",
+  "slug": "nexus-wallet",
+  "website": "https://nexuswallet.com",
+  "category": "crypto",
+  "descriptionShort": "Nexus Wallet — официальный некастодиальный кошелёк Litecoin Foundation, созданный на замену закрываемому Litewallet. Ставка сделана на приватность: поддержка MWEB (MimbleWimble Extension Blocks) для конфиденциальных транзакций, низкие комиссии и покупка Litecoin внутри приложения. Приложение моноактивное — работает только с Litecoin.",
+  "descriptionLong": "Nexus Wallet спроектирован студией Squareblack и построен Litecoin Foundation; релиз на Android и iOS состоялся в июне 2025 года. Код открыт — публичный репозиторий litecoin-foundation/nexus на GitHub под лицензией GPL-3.0. Фонд официально сворачивает Litewallet (прекращение поддержки объявлено к 31 декабря 2025 года), и внутри старого приложения пользователям предлагается миграция в Nexus. Ключевые функции — самостоятельное хранение seed-фразы, MWEB-транзакции с сокрытием сумм, невысокие комиссии отправки и встроенная покупка LTC.\nПриложение бесплатное и пока молодое: у iOS-версии считанное число оценок, функциональность ограничена одним активом, а восстановление средств зависит от корректного бэкапа seed-фразы — транзакции Litecoin необратимы.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссии сети Litecoin.",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "sourceUrl": "https://github.com/litecoin-foundation/nexus",
+  "developer": "Litecoin Foundation Limited",
+  "developerCountry": null,
+  "yearCreated": 2025,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.3.3",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Flexa"
+  ],
+  "dataExport": "no",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): сверено с вебом. Сайт nexuswallet.com существует («Nexus Wallet for Litecoin», «Designed by Squareblack»); полное название в сторах — «Nexus Wallet for Litecoin» (в записи краткое, оставлено). App Store США: продавец Litecoin Foundation Limited, версия 1.3.3 (11.08.2026), Free, iOS 16+, рейтинг 3.3 при 6 оценках — совпадает. Исправлено: код открыт — публичный репозиторий litecoin-foundation/nexus под GPL-3.0 (ошибочно стояло openSource=false, license/sourceUrl пустые); iOS-версия не «анонсирована», а выпущена в июне 2025 (litecoin.com); добавлена интеграция Flexa (checkout — в анонсе и README). Не проверено: страна Litecoin Foundation, Google Play.",
+  "appStoreRating": 3.33,
+  "googlePlayRating": null,
+  "ratingsCount": 6,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 16.0+"
+ },
+ {
+  "name": "Nault",
+  "slug": "nault",
+  "website": "https://nault.cc",
+  "category": "crypto",
+  "descriptionShort": "Nault — кошелёк для сети Nano с мгновенными переводами без комиссий, развивавшийся как community-проект вместо NanoVault. Полностью клиентское подписание транзакций, веб-версия в браузере и десктоп-приложения для Windows, macOS и Linux. Код открыт под лицензией MIT.",
+  "descriptionLong": "Nault называет себя «самым продвинутым кошельком Nano» с акцентом на безопасность, скорость и надёжность: подписание происходит полностью на стороне клиента, приватные ключи не покидают устройство, а баланс и транзакции читаются через публичные ноды Nano. Проект возродился из NanoVault как community-driven разработка, релизы публикуются на GitHub; веб-версия доступна прямо на nault.cc.\nКошелёк бесплатный и открытый (MIT). Существенное ограничение — активная разработка прекратилась: последний релиз v1.18.3 датирован сентябрём 2023 года, поэтому на 2026 год проект стоит рассматривать как замороженный, хотя веб-сервис продолжает работать.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; переводы в сети Nano без комиссий.",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/Nault/Nault",
+  "developer": null,
+  "developerCountry": null,
+  "yearCreated": 2020,
+  "yearLatestRelease": 2023,
+  "latestVersion": "1.18.3",
+  "status": "discontinued",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось. Статус discontinued согласуется с заявленным последним релизом v1.18.3 (сен. 2023 — более 2 лет до даты проверки); работоспособность веб-сервиса nault.cc не проверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CoinMarketCap",
+  "slug": "coinmarketcap",
+  "website": "https://coinmarketcap.com",
+  "category": "crypto",
+  "descriptionShort": "CoinMarketCap — крупнейший агрегатор данных о криптовалютах с мобильным приложением и бесплатным трекером портфеля. Приложение показывает цены, капитализации и графики тысяч активов, присылает алерты и агрегирует новости. С 2020 года принадлежит Binance.",
+  "descriptionLong": "Мобильное приложение CoinMarketCap (iOS/Android, с поддержкой Apple Watch) даёт цены в реальном времени, ранжирование по капитализации, виджеты на главный экран, новости и алерты. Встроенный портфельный трекер синхронизирует активы более чем на 25 блокчейнах, позволяет вести отдельные портфели под разные стратегии и предлагает быстрый AI-анализ доходности. Для разработчиков доступен отдельный платный API рыночных данных.\nЯдро продукта бесплатно, рекламы и подписки в самом приложении не заявлено; сервис живёт на данных, рекламе и партнёрствах, а также на API-тарифах. Основные ограничения: трекер привязан к аккаунту CoinMarketCap (облако), а автосинхронизация с биржами и кошельками ограничена по сравнению со специализированными трекерами вроде CoinStats.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; отдельный платный API для разработчиков.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CoinMarketCap, LLC",
+  "developerCountry": null,
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.23.3",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Binance"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось: принадлежность Binance с 2020, версия 5.23.3 и рейтинги (4.81, 173 099 оценок) не сверялись.",
+  "appStoreRating": 4.81,
+  "googlePlayRating": null,
+  "ratingsCount": 173099,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CoinGecko",
+  "slug": "coingecko",
+  "website": "https://www.coingecko.com",
+  "category": "crypto",
+  "descriptionShort": "CoinGecko — независимый агрегатор криптоданных (основан в 2014 году, с 2023 года принадлежит Bullish) с мобильным приложением и бесплатным портфельным трекером. Приложение даёт цены, капитализации, NFT floor-цены, графики, новости и алерты по 10 000+ активов. Выделяется прозрачной методологией рейтингов и богатым бесплатным API.",
+  "descriptionLong": "Приложение CoinGecko (iOS/Android) синхронизирует портфель между устройствами через аккаунт, трекает до 20 монет даже без регистрации, поддерживает свыше 10 000 криптовалют и NFT. Премиум-подписка (~$10/мес или $99.90/год, 14 дней бесплатно) убирает рекламу, поднимает лимит он-чейн-кошельков до 100 на 19+ сетях и открывает дополнительную аналитику. Отдельно доступен широко используемый публичный API и аддон для Google Sheets.\nПродукт подойдёт частным инвесторам, которым нужны рыночные данные и лёгкий трекинг портфеля, а не торговля: покупать и обменивать активы внутри приложения нельзя. Веб-платформа функциональнее мобильной, но часть инструментов рассчитана на англоязычную аудиторию.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Premium ~$10/мес или $99.90/год (14-дневный пробный период).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Gecko Labs Pte. Ltd.",
+  "developerCountry": "Сингапур",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.60.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Google Sheets"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось: поглощение Bullish (2023), цены Premium (~$10/мес, $99.90/год) и рейтинги не сверялись.",
+  "appStoreRating": 4.81,
+  "googlePlayRating": null,
+  "ratingsCount": 27202,
+  "dataMonetization": "ads",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CoinStats",
+  "slug": "coinstats",
+  "website": "https://coinstats.app",
+  "category": "crypto",
+  "descriptionShort": "CoinStats — трекер криптопортфеля, агрегирующий данные с сотен бирж, кошельков и DeFi-протоколов в одном интерфейсе с аналитикой прибыль/убыток. Основан в 2017 году Нареком Геворгяном, штаб-квартира в Ереване (Армения); заявляет более 1 млн пользователей. Доступен на iOS, Android и вебе, есть публичный API.",
+  "descriptionLong": "CoinStats подключает свыше 1000 кошельков, бирж и DeFi-протоколов (через API-ключи и публичные адреса), показывает P&L портфеля, цены, графики, NFT и новости; заявлена поддержка 300+ подключений и алерты по ценам. Есть бесплатный базовый план и Premium-подписка (полная цена порядка $260/год, регулярные акции снижают её до ~$30/год), а также отдельный платный API для разработчиков.\nСервис облачный: данные портфеля хранятся на серверах CoinStats и синхронизируются между устройствами, самостоятельного офлайн-режима нет. Подходит активным крипто-инвесторам с активами на разных площадках; ограничения — зависимость точности аналитики от корректности подключений и закрытый код.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Premium ~$260/год (акции до ~$30/год, ~$1.66/мес при годовой оплате).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CoinStats (Coinstat Ltd / COINSTATSAPP LLC)",
+  "developerCountry": "Армения",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.31.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Binance",
+   "Coinbase",
+   "MetaMask",
+   "WalletConnect"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось. Сомнительно: priceDetails внутренне несостыкован — ~$1.66/мес при годовой оплате даёт ~$20/год, а не ~$30/год; без источника определить верное значение нельзя.",
+  "appStoreRating": 4.76,
+  "googlePlayRating": null,
+  "ratingsCount": 86079,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Delta",
+  "slug": "delta",
+  "website": "https://delta.app",
+  "category": "investments",
+  "descriptionShort": "Delta — трекер инвестиционного портфеля для криптовалют, акций, ETF, форекса и сырьевых товаров в одном приложении, с 2019 года принадлежащий группе eToro (разработчик — Opus Labs CVBA). Показывает живые цены, доходность и алерты по связанным брокерским и биржевым аккаунтам. Базовая функциональность бесплатна, есть тарифы PRO и PRO+.",
+  "descriptionLong": "Delta начинался как крипто-трекер (2017) и после покупки eToro расширился до мультиактивного портфельного трекера: криптовалюты, акции, ETF, форекс, индексные фонды и сырьевые товары, с автосинхронизацией подключённых аккаунтов и live-ценами. В ноябре 2025 года линейка тарифов обновлена: Free, PRO ($6.99/мес, годовая — от $4.49/мес) и PRO+ ($13.99/мес, годовая — от $8.99/мес) с расширенными метриками, неограниченными подключениями, реал-тайм котировками и бонусными привилегиями.\nПриложение облачное с синхронизацией через аккаунт, доступно на iOS, Android и вебе. Ограничения: это именно трекер, торговать внутри нельзя; глубокая аналитика и автоподключения активов спрятаны за платными тарифами, а поддержка не-крипто активов зависит от рынка.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; PRO $6.99/мес (годовая от $4.49/мес); PRO+ $13.99/мес (годовая от $8.99/мес).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Opus Labs CVBA (группа eToro)",
+  "developerCountry": "Бельгия",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2026.3.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "eToro"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось: тарифы PRO/PRO+ ($6.99/$13.99 в месяц, годовые скидки), версия 2026.3.1 и userScale 100k-1M не сверялись.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": null,
+  "ratingsCount": 11000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://delta.app/en/pro",
+  "minRequirements": null
+ },
+ {
+  "name": "Crypto Pro",
+  "slug": "crypto-pro",
+  "website": "https://cryptopro.app",
+  "category": "investments",
+  "descriptionShort": "Crypto Pro — приватный трекер криптопортфеля без рекламы и аналитики: данные шифруются и хранятся локально на устройстве, аккаунт для работы не нужен. Показывает цены в реальном времени, графики, новости, виджеты и алерты; доступен на iPhone, iPad, Mac, Apple Watch и Android. Позиционируется как «кошелёк-трекер, который не следит за тобой» с 2015 года.",
+  "descriptionLong": "Crypto Pro сочетает бесплатную базовую часть (живые цены, портфель, алерты, виджеты) с Premium-подпиской ($7.99/мес или $31.99/год), открывающей подключение биржевых API, импорт кошельков, свечные графики и теханализ. Ключевое отличие — приватность: разработчик заявляет, что не использует аналитику и трекинг, данные пользователя шифруются и остаются на устройстве, монетизация через рекламу отсутствует.\nПриложение особенно глубоко интегрировано в экосистему Apple (Watch, виджеты, Vision Pro), но есть и Android-версия. Ограничения: небольшой независимый разработчик, синхронизация между устройствами и часть функций привязаны к экосистеме Apple, а публичных данных о числе пользователей нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free; Crypto Pro Premium $7.99/мес или $31.99/год.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Crypto Inc.",
+  "developerCountry": null,
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": "10.0.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "macos",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр (01.11.2026): проверено соответствие схеме (нарушений нет); по вебу не перепроверялось. Сомнительно: dataStorage=local при deviceSync=yes — синхронизация между устройствами обычно требует облака (возможно, iCloud пользователя, тогда корректно); dataMonetization=no принято со слов разработчика.",
+  "appStoreRating": 4.72,
+  "googlePlayRating": null,
+  "ratingsCount": 46617,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

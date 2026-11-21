@@ -1,0 +1,111 @@
+{
+  "target": "TurboTax",
+  "urlKey": "turbotax",
+  "targetSlug": "turbotax",
+  "targetName": "TurboTax",
+  "title": "TurboTax Alternatives: 12 Cheaper Ways to File in 2026",
+  "description": "Checked in November 2026: 12 live TurboTax alternatives - FreeTaxUSA, TaxAct, H&R Block, Cash App Taxes and free or offline filers - with real prices compared.",
+  "intro": "TurboTax is alive and remains the default DIY filing choice in the US: a step-by-step interview, document import, tiers from a free edition to live expert help, and crypto support via 1099-DA import. It is also one of the most expensive ways to file, which is why interest in TurboTax alternatives keeps growing: paid tiers climb as the season progresses (Deluxe starts around $59-69 early in February 2026 and lists near $79-99 later), state returns cost extra, and the push toward Full Service from about $200 starts early. The 12 apps below are live products from our catalog, re-checked against official sources on November 8, 2026, and grouped by what people actually want when they switch: cheaper equivalents of the same DIY interview (FreeTaxUSA, TaxAct, TaxSlayer, OLT.com, 1040.com), flat pricing or human help (Jackson Hewitt, Taxfyle, H&R Block), genuinely free filing (Cash App Taxes, the IRS's Free File Fillable Forms), and free or offline tools that keep data on your own device (UsTaxes, OpenTaxSolver). Each entry notes where it genuinely differs from TurboTax rather than restating its feature list.",
+  "alternatives": [
+    {
+      "slug": "freetaxusa",
+      "blurb": "The most direct cheap swap: federal filing is free for any situation - including self-employment and itemizing - while a state return costs $15.99, Deluxe Support $7.99, Pro Support $64.99 and optional Audit Defense $19.99. Over 900 federal and state forms, web only (no mobile app). Last year's return can be imported from TurboTax, H&R Block and other major filers via a PDF upload at freetaxusa.com/switch.",
+      "bestFor": "Free federal filing with a $15.99 state add-on"
+    },
+    {
+      "slug": "taxact",
+      "blurb": "The closest match to TurboTax's interview-style flow with similar form coverage at lower list prices: Deluxe $29.99, Premier $49.99 and Self-Employed $69.99, each plus $39.99 for a state return. Promotional discounts are frequent, but Premier's federal price climbs to roughly $84.99 later in the season, so filing early pays. Accuracy and maximum-refund guarantees included; web, iOS and Android.",
+      "bestFor": "A familiar interview-style flow at a lower price"
+    },
+    {
+      "slug": "taxslayer",
+      "blurb": "A Georgia family-run service that undercuts TurboTax at every tier: Simply Free at $0 (state included, limited to simple situations), Classic $44.99, Premium $64.99 and Self-Employed $74.99, with a state return adding $47.99 on paid tiers. Active-duty military get their own discounted product. Full federal and state form coverage, web plus iOS and Android apps.",
+      "bestFor": "Full-featured filing at a lower price with military discounts"
+    },
+    {
+      "slug": "jackson-hewitt",
+      "blurb": "The flat-price pick: fully online filing costs $25 total - federal plus every state return at no extra charge - no matter how complex the situation. The long-standing office network (founded 1982, headquartered in Jersey City) offers in-person preparation with a new-client promo of \"$149 or less\" that varies by season and office, and refund-advance loans with fees deducted from the refund instead of paid upfront. Web, iOS and Android.",
+      "bestFor": "One flat $25 online price that already includes state returns"
+    },
+    {
+      "slug": "h-r-block",
+      "blurb": "Backed by America's largest network of tax preparers (22 million clients a year): Free Online at $0, paid tiers from about $15.99 at season start, Deluxe around $35 early in the season rising to a ~$65 list price, Premium ~$105 and Self-Employed up to ~$130 federal plus up to $49 per state. Online Assist adds paid live specialist help, an AI Tax Assist chatbot answers questions, and desktop editions run on Windows and macOS.",
+      "bestFor": "Online filing with a path to live expert help"
+    },
+    {
+      "slug": "cash-app",
+      "blurb": "The free money app from Block (57 million monthly actives as of Q1 2025) doubles as a tax filer through Cash App Taxes: federal and state returns are 100% free even with deductions, credits or self-employment income, filed in the app or at cash.app/taxes. The catch is state coverage - e-filing is supported in 40 states plus Washington, D.C., so it is not an option everywhere.",
+      "bestFor": "Free federal and state filing inside a payments app"
+    },
+    {
+      "slug": "olt-com",
+      "blurb": "One of the cheapest IRS-authorized filing services: the federal return costs $0 and a state return $9.95. OLT.com has operated out of St. Joseph, Missouri since the late 1990s and takes part in the IRS Free File program, so eligible filers can use it free through the IRS portal. Web only, with a plain interface - fewer conveniences than TurboTax, but the prices are hard to argue with.",
+      "bestFor": "Free federal filing and a $9.95 state return"
+    },
+    {
+      "slug": "1040-com",
+      "blurb": "A single flat price of $34.99 covers both the federal return and a state return, whatever forms you need - no tiers to compare and no state surcharge. Run by Drake Software (the Taxwell group) out of Franklin, North Carolina, and an IRS Free File participant. The simplest price structure among TurboTax alternatives: one product, one price.",
+      "bestFor": "One flat $34.99 price for federal plus state"
+    },
+    {
+      "slug": "free-file-fillable-forms",
+      "blurb": "The IRS's own electronic version of its paper 1040 forms: completely free with no income cap, but no interview, no guidance and no automatic calculation of tax benefits - you need to know which forms to fill. Federal only, web-based. It opens each January and, as of our November 2026 check, is closed for the off-season, with filing resuming in January 2027.",
+      "bestFor": "Confident filers who want the IRS's own free forms"
+    },
+    {
+      "slug": "taxfyle",
+      "blurb": "For people who would rather hand the return to a professional: the app matches you with a vetted CPA or IRS Enrolled Agent who prepares and files it for you. Pricing is per form and calculated at checkout - a simple federal return costs less, while states, itemizing and schedules add to the total. A standalone pro review of a return you finished yourself is also offered. Founded in 2015 in Miami; web plus mobile apps.",
+      "bestFor": "A licensed pro files for you at a per-form price"
+    },
+    {
+      "slug": "ustaxes",
+      "blurb": "A free, open-source filer for people who keep data local: all calculations run in the browser on a Rust engine compiled to WebAssembly - personal data never leaves your computer - with a Tauri desktop build for Windows, macOS and Linux. Federal 1040 preparation with tax-year 2025 support merged in April 2026; the latest tagged desktop release is from 2024, so updates are slower than commercial rivals.",
+      "bestFor": "Free open-source filing that keeps data on your device"
+    },
+    {
+      "slug": "opentaxsolver",
+      "blurb": "The fully offline option: a free open-source program for Windows, macOS and Linux that computes US federal and state returns and auto-fills the official government PDFs for printing and mailing - there is no e-file at all, by design. The 2026 build (OTS2025 v23.07) was released in the fall of 2026. Intended for people who already understand how to prepare a return; a voluntary fundraiser supports development.",
+      "bestFor": "Offline preparation with print-and-mail filing"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the cheapest TurboTax alternative in 2026?",
+      "a": "FreeTaxUSA files any federal return for $0 and adds a state return for $15.99; OLT.com charges $0 federal plus $9.95 per state. If you want a flat price that already includes states, Jackson Hewitt files online for $25 total and 1040.com charges $34.99 for federal plus state. All are live, IRS-authorized services re-checked in November 2026."
+    },
+    {
+      "q": "Which TurboTax alternatives are completely free?",
+      "a": "Cash App Taxes files federal and state returns free (40 states plus Washington, D.C.). The IRS's Free File Fillable Forms are free with no income cap but cover only the federal return and give no guidance. UsTaxes and OpenTaxSolver are free open-source programs, and FreeTaxUSA keeps federal filing free for any situation while charging only for state returns."
+    },
+    {
+      "q": "Can I switch from TurboTax without losing my past returns?",
+      "a": "Yes. FreeTaxUSA supports importing last year's return from TurboTax, H&R Block, TaxAct, TaxSlayer, Cash App and OLT via a PDF upload at freetaxusa.com/switch, and TaxAct transfers prior-year returns as well. Whichever service you pick, keep your previous return PDF or data file and your prior-year AGI handy - that is enough to start fresh elsewhere."
+    },
+    {
+      "q": "Do any TurboTax alternatives work offline?",
+      "a": "Yes. OpenTaxSolver is a downloadable Windows, macOS and Linux program that computes your return offline and fills the official PDFs for print-and-mail filing - no e-file by design. UsTaxes runs all calculations locally in its browser or desktop app without your data leaving the device, and H&R Block still offers desktop editions for Windows and macOS alongside its online service."
+    },
+    {
+      "q": "Is TurboTax still worth using in 2026?",
+      "a": "TurboTax is alive and actively sold for the 2026 season, and it is still the most polished option: the step-by-step interview, document import, crypto (1099-DA) support and a Full Service tier from about $200 where an expert files for you. Its prices vary by season and climb as April approaches - the main reason people compare it with cheaper alternatives like FreeTaxUSA or TaxAct."
+    }
+  ],
+  "sources": [
+    "https://turbotax.intuit.com",
+    "https://www.freetaxusa.com/pricing",
+    "https://www.freetaxusa.com/switch",
+    "https://www.taxslayer.com",
+    "https://www.taxact.com",
+    "https://www.hrblock.com",
+    "https://www.jacksonhewitt.com",
+    "https://www.olt.com",
+    "https://www.1040.com",
+    "https://www.taxfyle.com",
+    "https://www.irs.gov/e-file-providers/free-file-fillable-forms",
+    "https://cash.app/taxes",
+    "https://cash.app",
+    "https://github.com/ustaxes/UsTaxes",
+    "https://ustaxes.org",
+    "https://opentaxsolver.sourceforge.net"
+  ]
+}

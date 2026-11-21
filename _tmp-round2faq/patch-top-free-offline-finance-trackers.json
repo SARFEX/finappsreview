@@ -1,0 +1,128 @@
+{
+ "bluecoins|onbalance": [
+  {
+   "q": "Is Bluecoins or onbalance completely free?",
+   "a": "onbalance is: both of its store listings show a zero price with no ads and no in-app purchases. Bluecoins is free to use but ad-supported, and its Premium is a single one-time in-app purchase rather than a subscription."
+  },
+  {
+   "q": "Which one keeps data more private?",
+   "a": "onbalance encrypts records on the device, and even its device-to-device sync is end-to-end encrypted, so the developer cannot read entries. Bluecoins keeps the ledger on the phone with optional cloud backup and sync — privacy there depends on your backup choices."
+  },
+  {
+   "q": "I run a tiny side business — which fits?",
+   "a": "onbalance was built for solopreneurs: several ventures, partner sharing via invite links, crypto alongside fiat, and cash-flow projection that flags future gaps. Bluecoins is the personal-finance workhorse — budgets, detailed reports and QIF/CSV statement import — so household books suit it better."
+  }
+ ],
+ "bluecoins|fingrom": [
+  {
+   "q": "Which of these is free without ads?",
+   "a": "Fingrom: it is free, open source and carries no advertising at all, on desktop and mobile alike. Bluecoins is free with ads on Android and removes them through a one-time Premium purchase."
+  },
+  {
+   "q": "Which works on a desktop?",
+   "a": "Fingrom runs on Windows, macOS, Linux, the web, Android and iOS. Bluecoins is mobile-only — Android plus an iOS release — with no desktop build."
+  },
+  {
+   "q": "Can I import my statements into either app?",
+   "a": "Bluecoins imports QIF and CSV — the usual migration route from Quicken or MS Money. Fingrom reads CSV, QIF and OFX, so it accepts one format more. Neither app connects to a bank directly."
+  }
+ ],
+ "bluecoins|money-manager-ex": [
+  {
+   "q": "Is Money Manager Ex really free compared with Bluecoins?",
+   "a": "Yes — completely free, open source and ad-free, continuously developed since 2006. Bluecoins' core is free but shows ads, with a one-time Premium purchase to remove them."
+  },
+  {
+   "q": "Which has investment tracking?",
+   "a": "Money Manager Ex: stocks and fixed assets sit in the same ledger as budgets, recurring transactions and net worth. Bluecoins concentrates on spending — budgets, detailed reports and multi-currency accounts — and has no investment module."
+  },
+  {
+   "q": "What platforms does each cover?",
+   "a": "Money Manager Ex runs on Windows, macOS and Linux plus Android and iOS apps. Bluecoins is Android-first with an iOS version and no desktop build — pick MMEX when the ledger work happens on a computer."
+  }
+ ],
+ "monefy|onbalance": [
+  {
+   "q": "Do either Monefy or onbalance cost anything?",
+   "a": "onbalance costs nothing at all — no price, no ads and no in-app purchases on either store. Monefy's core is free; the Premium tier is an auto-renewing subscription, listed at $59.99 on the US App Store without a stated billing period."
+  },
+  {
+   "q": "Which is faster for logging a purchase?",
+   "a": "Monefy is the speed pick: one or two taps record an expense, with no sign-up required. onbalance also needs nothing but the amount, and adds cash-flow projection on top of the quick entry."
+  },
+  {
+   "q": "How do they sync between devices?",
+   "a": "Monefy syncs only through your personal Google Drive or Dropbox account or across a local Wi-Fi link. onbalance syncs device-to-device with end-to-end encryption — in both cases the developer never sees your data."
+  }
+ ],
+ "fingrom|onbalance": [
+  {
+   "q": "Both are free — is there any catch?",
+   "a": "Neither charges, but the licenses differ: Fingrom is open source under CC BY-NC-ND 4.0, which restricts commercial reuse and forks, while onbalance is closed source yet fully free with no ads or in-app purchases."
+  },
+  {
+   "q": "Which one works on more devices?",
+   "a": "Fingrom — Windows, macOS, Linux, web, Android and iOS from one project. onbalance is mobile-only (iOS, iPadOS, Android), though its iOS app does install on Apple-silicon Macs."
+  },
+  {
+   "q": "Which suits a household versus a side business?",
+   "a": "Fingrom is the household tool: budgets, goals, bill reminders and reports. onbalance leans toward solopreneurs — several ventures, partner sharing, cash-flow projection — which is why the catalog files it under business accounting."
+  }
+ ],
+ "money-manager-ex|onbalance": [
+  {
+   "q": "Is there any cost difference?",
+   "a": "No — both are free outright: Money Manager Ex is open source with no ads, and onbalance ships with no ads or in-app purchases according to its store listings."
+  },
+  {
+   "q": "Desktop or phone — where do they run?",
+   "a": "Money Manager Ex is desktop-first (Windows, macOS, Linux) with Android and iOS companions; onbalance lives on iOS, iPadOS and Android only. Choose MMEX when the ledger belongs on a computer."
+  },
+  {
+   "q": "Which tracks more of my finances?",
+   "a": "Money Manager Ex reaches further: investment tracking and net worth next to budgets and recurring transactions. onbalance answers with cash-flow projection, crypto support, several ventures and partner sharing — planning ahead rather than asset tracking."
+  }
+ ],
+ "fingrom|monefy": [
+  {
+   "q": "Which one is fully free?",
+   "a": "Fingrom — free, open source, no ads, no upgrade to buy. Monefy is freemium: the free core works fully offline, and Monefy Premium is an auto-renewing subscription listed at $59.99 on the US App Store."
+  },
+  {
+   "q": "Is there a desktop version?",
+   "a": "Yes for Fingrom: Windows, macOS, Linux and a web build sit next to the mobile clients. Monefy is Android and iOS only, so desktop users should pick Fingrom."
+  },
+  {
+   "q": "Which reports more about my spending?",
+   "a": "Fingrom: reports and charts, goals, bill reminders and cash-flow projection on top of everyday tracking. Monefy keeps analysis deliberately simple — its strength is the one-or-two-tap entry, not reporting."
+  }
+ ],
+ "monefy|money-manager-ex": [
+  {
+   "q": "Which app costs nothing at all?",
+   "a": "Money Manager Ex — completely free, open source and ad-free. Monefy's basic tracking is free too, but its Premium upgrade is an auto-renewing subscription rather than a one-time unlock."
+  },
+  {
+   "q": "Which one suits a phone-only workflow?",
+   "a": "Monefy: it is built around one-or-two-tap entries on Android and iOS, with no sign-up. Money Manager Ex is desktop-first with mobile companions, so the full ledger work happens at a computer."
+  },
+  {
+   "q": "Where does my data live?",
+   "a": "Both keep it local: Monefy stores the database on the device and syncs only to your own Drive or Dropbox or over local Wi-Fi; MMEX keeps the ledger file on the machine unless you move it yourself."
+  }
+ ],
+ "fingrom|money-manager-ex": [
+  {
+   "q": "Both free and open source — what differs?",
+   "a": "Reach and surface: Fingrom adds bill reminders, goals and cash-flow projection to everyday tracking and runs on six platforms including the web; Money Manager Ex, maintained since 2006, reaches into investment and net-worth tracking instead."
+  },
+  {
+   "q": "Which imports statements from old software?",
+   "a": "Both take statement files: Fingrom reads CSV, QIF and OFX, Money Manager Ex QIF and CSV. Export from Quicken-style programs in a matching format and import — neither app connects to a bank."
+  },
+  {
+   "q": "Is there a web version of either?",
+   "a": "Fingrom has one — a web build runs next to its installed clients. Money Manager Ex ships installed programs and mobile apps only, with no browser edition."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "target": "Quicken Simplifi",
+ "urlKey": "quicken",
+ "targetSlug": "quicken-simplifi",
+ "targetName": "Quicken / Quicken Simplifi",
+ "title": "Quicken / Quicken Simplifi Alternatives: 11 Real Replacements",
+ "description": "Живые замены Quicken и Quicken Simplifi: Monarch, YNAB, Copilot, CountAbout с импортом истории Quicken, Tiller и бесплатные варианты — цены, платформы, приватность.",
+ "intro": "Кому страница: пользователям Quicken Classic и Quicken Simplifi, которые ищут замену. Сам Simplifi жив (в отличие от Mint, который закрылся) — но уходят по конкретным причинам: цена дорожает при продлении (первый год $3.99/мес, далее $6.99/мес — примерно +75%), классический Quicken больше не продаётся разовой покупкой и теряет поддержку старых версий, после обновлений ломается загрузка транзакций из банков, десктоп-версия привязана к одному компьютеру и различается между Windows и Mac, а отчёты слабее, чем у современных подписок. Список собран только из живых приложений каталога (индекс all-index.json, 2169 записей), цены и платформы сверены с дайджестами категорий budgeting / personal-finance / business-accounting и находками исследователя; Moneydance, Moneyspire и Banktivity в базе нет, поэтому они не включены. Отдельно отмечены: импорт истории Quicken (CountAbout, PocketSmith), табличный контроль (Tiller), бесплатные варианты (Empower, Rocket Money, Actual Budget, onbalance) и приватность (onbalance, Actual Budget).",
+ "alternatives": [
+  {
+   "slug": "monarch-money",
+   "blurb": "Самая частая рекомендация №1 в подборках и на reddit как «наследник» Simplifi: Flex Budgeting, подписки, инвестиции, мощные отчёты и сохранённые отчёты, доступ для пар. Core $99.99/год (≈$8.33/мес) или $14.99/мес, триал 7 дней; web, iOS, Android.",
+   "bestFor": "Полная замена Simplifi с сильными отчётами, инвестициями и бюджетом для пар"
+  },
+  {
+   "slug": "ynab",
+   "blurb": "Стандарт «конвертного» zero-based бюджетирования, которого нет в Simplifi: каждый доллар получает работу. $109/год или $14.99/мес, пробный период 34 дня, одна подписка на 6 человек; без инвестиций — чистый бюджет, поэтому дешевле и проще.",
+   "bestFor": "Тем, кому от Quicken нужен в первую очередь жёсткий zero-based бюджет"
+  },
+  {
+   "slug": "copilot-money",
+   "blurb": "Самый отполированный вариант для Apple (iPhone, iPad, Mac, web) с AI-ассистентом и обучаемой на правках категоризацией, обзор подписок; $109/год (или $9/мес), триал 1 месяц. Минус — нет Android, веб отстаёт от Apple-приложений.",
+   "bestFor": "Пользователям экосистемы Apple, готовым платить за полировку интерфейса"
+  },
+  {
+   "slug": "countabout",
+   "blurb": "Импортирует полную историю Quicken (QFX/QIF/OFX: транзакции, счета, категории, получатели) — миграция без ручного переформатирования CSV; принимает данные и из Simplifi. Без рекламы и продажи данных: Basic $19.99/год, с банковской синхронизацией $54.99/год, триал 45 дней.",
+   "bestFor": "Переезд с Quicken Classic с полной историей транзакций и минимумом затрат"
+  },
+  {
+   "slug": "tiller-3",
+   "blurb": "Автоматические банковские фиды прямо в Google Sheets и Excel за $79/год (30 дней триала): полный контроль над данными в виде таблицы, шаблоны бюджета, капитала и долгов, авто-категоризация. Полноценного мобильного приложения нет — только web, Windows, macOS.",
+   "bestFor": "Тем, кто уходит с Quicken ради таблиц и хочет контролировать каждую формулу"
+  },
+  {
+   "slug": "onbalance",
+   "blurb": "Бесплатный офлайн-first трекер расходов с e2e-шифрованием: транзакции вводятся вручную, банковских подключений нет вовсе, без рекламы и встроенных покупок; мультивалютность и прогноз денежного потока. iOS/iPadOS/Android — для тех, кто не доверяет банковским агрегаторам.",
+   "bestFor": "Приватный ручной учёт расходов офлайн, без банковских подключений и подписки"
+  },
+  {
+   "slug": "pocketsmith",
+   "blurb": "Веб-альтернатива с календарным бюджетированием и прогнозом балансов до 60 лет, мультивалютностью и собственным импортёром данных Quicken (CSV/OFX/QFX/QIF). Есть бесплатный тариф (2 счёта, 12 бюджетов), платные от $9.99/мес при оплате за год; web, iOS, Android.",
+   "bestFor": "Планирование с календарём платежей и долгосрочным прогнозом баланса"
+  },
+  {
+   "slug": "empower-personal-dashboard",
+   "blurb": "Бесплатная замена в части инвестиций и чистого капитала: портфельная аналитика, пенсионное планирование, отчёты по связанным счетам США. Бюджетинг слабее, чем у Simplifi, а бесплатный дашборд — воронка к платному wealth management.",
+   "bestFor": "Бесплатный мониторинг инвестиций, чистого капитала и пенсионного плана"
+  },
+  {
+   "slug": "actual-budget",
+   "blurb": "Бесплатный open-source с конвертным бюджетом в стиле YNAB и локальным хранением базы: данные на вашем сервере, шифрование end-to-end. Платформы: web, Windows, macOS, Linux; нативных мобильных приложений нет, банковский синк — через сторонний SimpleFIN (~$15/год).",
+   "bestFor": "Приватники и self-hosting: бесплатный конвертный бюджет на своём сервере"
+  },
+  {
+   "slug": "lunch-money",
+   "blurb": "Независимое приложение без рекламы и внешних инвестиций: нативная мультивалютность для 30+ стран, крипто-кошельки, публичный API. Единый тариф $100/год или $10/мес после 30 дней триала; web, iOS, Android.",
+   "bestFor": "Мультивалютный учёт для тех, кто живёт в нескольких валютах и странах"
+  },
+  {
+   "slug": "rocket-money",
+   "blurb": "Бесплатный тариф находит регулярные списания и помогает отменять подписки; Premium за цену «сколько не жалко» добавляет переговоры по счетам (комиссия с сэкономленного). Бюджетирование слабее, чем у Quicken — это дополнение, а не полная замена.",
+   "bestFor": "Контроль подписок и счетов бесплатно, с платной отменой и переговорами"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Какая бесплатная альтернатива Quicken Simplifi?",
+   "a": "Empower Personal Dashboard бесплатно закрывает инвестиции, чистый капитал и пенсионное планирование; Rocket Money — подписки и счета. Для бюджета: Actual Budget (бесплатный open-source с конвертным бюджетом) и onbalance (бесплатный офлайн-трекер расходов с e2e-шифрованием). У самого Simplifi бесплатного плана нет."
+  },
+  {
+   "q": "Как перенести данные из Quicken в новую программу?",
+   "a": "CountAbout импортирует полную историю Quicken (транзакции, счета, категории) напрямую, без переформатирования, и принимает данные из Simplifi; PocketSmith имеет собственный импортёр Quicken и принимает CSV/OFX/QFX/QIF. В YNAB, Monarch и Tiller придётся идти через экспорт в CSV с ручным переформатированием."
+  },
+  {
+   "q": "Есть ли десктопные офлайн-аналоги Quicken без подписки?",
+   "a": "Из живого каталога — Actual Budget: бесплатный open-source для Windows, macOS и Linux с локальной базой и e2e-шифрованием. Tiller ведёт данные в Google Sheets и Excel (web/Windows/macOS). Классических десктопных программ вроде Moneydance, Moneyspire или Banktivity в базе каталога нет."
+  },
+  {
+   "q": "Где дешевле, чем Simplifi после продления?",
+   "a": "По данным исследователя, Simplifi стоит $3.99/мес в первый год и $6.99/мес далее (≈+75%). Дешевле выходят CountAbout ($19.99–54.99/год), Tiller ($79/год), Lunch Money ($100/год), Monarch ($99.99/год) и YNAB ($109/год); полностью бесплатны onbalance, Actual Budget, Empower и тариф Free в Rocket Money."
+  },
+  {
+   "q": "Какая замена работает одновременно на Android и iOS?",
+   "a": "Monarch Money, YNAB, CountAbout, PocketSmith, Lunch Money и Rocket Money доступны на web, iOS и Android; onbalance — iOS/iPadOS/Android. Copilot Money — только iPhone/iPad/Mac/web без Android; у Actual Budget и Tiller нативных мобильных приложений нет."
+  }
+ ],
+ "sources": [
+  "https://robberger.com/quicken-alternatives",
+  "https://treasury.sh/alternatives/monarch-money",
+  "https://themilitarywallet.com/quicken-alternatives/",
+  "https://countabout.com/quicken-alternative",
+  "https://www.pocketsmith.com/quicken-alternative",
+  "https://www.reddit.com/r/quicken/comments/1pxroti/quicken_alternatives",
+  "https://www.reddit.com/r/personalfinance/comments/1w2qm73/quicken_alternatives",
+  "https://www.reddit.com/r/simplifimoney/comments/1j146iw/less_expensive_simplifi_alternative",
+  "https://www.reddit.com/r/MonarchMoney/comments/1o5ky72/comparing_and_switching_from_simplifi_to_monarch",
+  "https://www.reddit.com/r/MonarchMoney/comments/1htesqg/monarch_simplifi_copilot_or_ynab",
+  "https://community.quicken.com/discussion/7969926/problem-downloading-from-banking-institutions",
+  "https://www.investopedia.com/articles/personal-finance/091615/3-best-alternatives-quicken-software.asp"
+ ]
+}

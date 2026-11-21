@@ -1,0 +1,502 @@
+[
+ {
+  "name": "Fanurio",
+  "slug": "fanurio",
+  "website": "https://www.fanuriotimetracking.com",
+  "category": "invoicing",
+  "descriptionShort": "Fanurio — кроссплатформенное десктопное приложение учёта времени и выставления счетов для фрилансеров и небольших команд. Отслеживает работу по проектам с помощью таймера и ручного ввода и превращает учтённые часы и расходы в детальные счета. Выпускается с 2006 года, распространяется как разовая лицензия.",
+  "descriptionLong": "Fanurio ведёт учёт рабочего времени по проектам и задачам (таймер с напоминаниями о запуске/остановке или ручной ввод), учитывает возмещаемые расходы и командировки, строит отчёты и графики по времени и деньгам. На основе учтённых часов формируются детальные счета, включая повторяющиеся и счета в формате ZUGFeRD, с пользовательскими шаблонами. Приложение написано на Java и работает локально на macOS, Windows и Linux (одна лицензия на все платформы); в ветке v4.0-beta появились серверная версия, назначение задач и CLI.\nПродукт закрытый, позиционирован на фрилансеров и малые команды; поддержка и новые версии входят в год обслуживания, после окончания которого можно работать на последней версии дальше. Интерфейс и документация в основном на английском; Cloudflare-защита сайта ограничивает доступ к некоторым страницам, поэтому часть деталей (языки, форматы импорта) не удалось подтвердить по официальным источникам.",
+  "pricingModel": "onetime",
+  "priceDetails": "Standalone $59/пользователь (разовая лицензия + 1 год обновлений); Server (beta) $89–119/пользователь; продление обслуживания $19–59/год; апгрейд Standalone→Server $30; возврат в течение 90 дней",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Fanurio Time Tracking SRL (ранее Atelier Software)",
+  "developerCountry": "Румыния",
+  "yearCreated": 2006,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.5 (release candidate, октябрь 2026); ветка 4.0-beta4 (апрель 2024)",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "manualTransactions",
+   "incomeTracking",
+   "invoicing",
+   "clientPayments",
+   "multiCurrency",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром (веб, 2026-11-01): сайт fanuriotimetracking.com (главная, purchase.html, news, changelog). Подтверждены: разработчик Fanurio Time Tracking SRL (© 2006–2026), версия 3.5 RC от 05.10.2026 (status=active и yearLatestRelease=2026 верны), цены Standalone $59 / Server $89 (обычно $119) / обслуживание $19–59/год / апгрейд $30 / возврат 90 дней, платформы macOS/Windows/Linux, закрытый код (openSource=false). Правки данных не потребовались. Сомнительно: feature clientPayments (Fanurio учитывает оплаты по счетам, но сам не принимает платежи от клиентов) и multiUser=shared (десктоп однопользовательский; совместная работа заявлена только в серверной ветке 4.0-beta).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.fanuriotimetracking.com/purchase.html",
+  "minRequirements": null
+ },
+ {
+  "name": "Avaza",
+  "slug": "avaza",
+  "website": "https://www.avaza.com",
+  "category": "invoicing",
+  "descriptionShort": "Avaza — облачный комплект для фрилансеров и сервисных команд из Сиднея: учёт времени, расходы, сметы, проекты и инвойсы с клиентским порталом. Работает в браузере и мобильных приложениях, есть бесплатный тариф и оплата за активных пользователей.",
+  "descriptionLong": "Avaza объединяет таймшиты (с аппрувом), учёт расходов, ресурсное планирование, чат и выставление счетов: учтённое время и расходы конвертируются в счета, клиенты получают доступ к порталу, менеджеры видят бюджеты проектов и отчёты. Ролевая модель разделяет администраторов, финансистов, пользователей таймшитов/расходов и планируемых ресурсов; дополнительные пользователи добавляются за фиксированную плату.\nПродукт закрытый, SaaS, без установки: всё работает через браузер, есть мобильные приложения для iPhone/iPad и Android. Тарифы: Free ($0), Startup $11.95, Basic $23.95, Business $47.95 в месяц (USD); базовый бесплатный план ограничен 5 активными проектами и 5 счетами в месяц. Сильные стороны — широта функций за умеренную цену; ограничения — ориентация на сервисный бизнес, отсутствие полноценных десктоп-клиентов.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0; Startup $11.95/мес; Basic $23.95/мес; Business $47.95/мес (USD; доп. пользователи $2–7/мес)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Avaza Pty Ltd",
+  "developerCountry": "Австралия",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "expenseTracking",
+   "manualTransactions",
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "sharedAccess",
+   "spendManagement",
+   "expenseReports"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Xero",
+   "QuickBooks",
+   "Zapier",
+   "PayPal"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://www.avaza.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Time Doctor",
+  "slug": "time-doctor",
+  "website": "https://www.timedoctor.com",
+  "category": "invoicing",
+  "descriptionShort": "Time Doctor — платформа аналитики и учёта рабочего времени для удалённых и гибридных команд, основанная в 2012 году. Автоматически отслеживает активность и скриншоты, считает продуктивность, ведёт посещаемость и переработки, а в старших тарифах передаёт отработанное время в расчёт зарплаты и биллинг клиентов.",
+  "descriptionLong": "Time Doctor снимает таймшиты по проектам и задачам, делает скриншоты и запись экрана, считает онлайн/оффлайн-время, рейтинги продуктивности и метрики work-life balance; в тарифе Standard есть payroll, в Premium — ИИ-отчёты (Benchmarks AI, детекторы «мигателей мыши»), SSO и открытый API, в Enterprise — приватное облако и кастомные BI-дашборды. Есть 60+ интеграций, клиенты платформы могут получать доступ к отчётам по своим проектам (client login).\nПродукт закрытый, SaaS, штаб-квартира в Лас-Вегасе (США), команда распределённая. Тарифные планы Basic, Standard, Premium, Enterprise и опциональные аддоны (HRIS/Payroll-интеграции по $200/мес) продаются по индивидуальным ценам через 14-дневный триал — открытого прайса нет. Платформа ориентирована на контроль сотрудников, что подходит не всем командам; заявляет 250K+ пользователей в эталонных данных Benchmarks AI.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены не публикуются (по запросу/демо); планы Basic, Standard, Premium, Enterprise; 14-дневный триал; аддоны HRIS и Payroll по $200/мес за интеграцию",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Time Doctor, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "timeTracking",
+   "manualTransactions",
+   "incomeTracking",
+   "payroll",
+   "reportsAndCharts",
+   "sharedAccess",
+   "spendManagement"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [
+   "Zapier",
+   "QuickBooks",
+   "Slack",
+   "Jira",
+   "Asana",
+   "Trello",
+   "HubSpot"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "help-center",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.timedoctor.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Productive",
+  "slug": "productive",
+  "website": "https://productive.io",
+  "category": "business-accounting",
+  "descriptionShort": "Productive — платформа управления сервисным бизнесом (агентства, консалтинг, IT-услуги) из Загреба: бюджеты и маржинальность проектов, ресурсное планирование, трекинг времени, инвойсинг и прогнозы в одной системе. Работает по подписке от 3 мест с 14-дневным триалом.",
+  "descriptionLong": "Productive объединяет продажи (CRM, сделки), планирование ресурсов, учёт времени (таймер, ручной ввод, аппрувы, cost rates), финансовый блок: бюджеты проектов, счёта клиентам, расходы, признание выручки, прогноз доходности и Scenario Builder; ИИ-ассистент, отчёты и дашборды, автоматизации. Интеграции: Xero, QuickBooks Online, Exact, e-conomic, Fortnox, Twinfield, HRIS (Rippling, BambooHR, Personio), Slack, Jira, Zapier, HubSpot; открытый API и webhooks. Локализация интерфейса на английский, немецкий, французский, испанский и итальянский.\nПродукт закрытый, SaaS; заявляет 2000+ компаний-клиентов, SOC 2 Type II и соответствие GDPR. Тарифы: Essential $10/пользователь/мес (год) или $12/мес; Professional $25/$29; Ultimate — по запросу; минимум 3 места. Сильная сторона — глубокая финчасти для агентств; ограничение — избыточна для одиночных фрилансеров и требует минимум 3 мест.",
+  "pricingModel": "subscription",
+  "priceDetails": "Essential $10/пользователь/мес (год) или $12/мес; Professional $25 (год) / $29 (мес); Ultimate — по запросу; минимум 3 места; 14-дневный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "The Productive company d.o.o.",
+  "developerCountry": "Хорватия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "малый бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "timeTracking",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "invoicing",
+   "clientPayments",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cashflowProjection",
+   "aiAssistant",
+   "sharedAccess",
+   "expenseReports",
+   "spendManagement",
+   "financialStatements",
+   "budgeting"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [
+   "Xero",
+   "QuickBooks Online",
+   "Exact",
+   "e-conomic",
+   "Fortnox",
+   "Twinfield",
+   "Rippling",
+   "BambooHR",
+   "Personio",
+   "Slack",
+   "Jira",
+   "Zapier",
+   "HubSpot",
+   "Google Calendar",
+   "Office 365"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english",
+   "deutsch",
+   "français",
+   "español",
+   "italiano"
+  ],
+  "regions": [
+   "глобально",
+   "ЕС"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "SOC 2 Type II",
+   "GDPR"
+  ],
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center",
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://productive.io/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Deel",
+  "slug": "deel",
+  "website": "https://www.deel.com",
+  "category": "payments",
+  "descriptionShort": "Deel — платформа для найма, оформления и массовых выплат международным командам: подрядчики, Employer of Record, глобальный payroll и комплаенс в 150+ странах. Работает по модели оплаты за каждого оформленного работника, заявляет 40 000+ клиентов и обработанный payroll свыше $20 млрд.",
+  "descriptionLong": "Deel закрывает цикл глобального найма: приём на работу подрядчиков и сотрудников (EOR в 130+ странах, US PEO), локально-комплаентные контракты, автоматические инвойсы, выплаты в 120+ валютах, налоговые формы и льготы; вокруг этого — HRIS, Deel IT, оборудование, ИИ-агенты и открытый Deel API с интеграциями. Клиент управляет всем из веб-платформы и мобильного приложения.\nПродукт закрытый, SaaS/B2B; компания основана в 2019 году в Сан-Франциско (США) Алексом Буазизом и Шуо Ваном. Ценообразование поуслугное: найм (ATS) от $14/работник/мес; подрядчики от $49/мес, Contractor of Record от $325/мес; EOR от $599/сотрудник/мес, US PEO от $125/сотрудник/мес. Сильные стороны — глобальный охват и выплаты; ограничения — ориентирован на бизнес, а не на физлиц, и требует крупных расходов на каждого оформленного работника.",
+  "pricingModel": "subscription",
+  "priceDetails": "Найм (ATS) от $14/работник/мес; подрядчики от $49/подрядчик/мес; Contractor of Record от $325/мес; EOR от $599/сотрудник/мес; US PEO от $125/сотрудник/мес (USD)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Deel Labs, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "payroll",
+   "p2pTransfers",
+   "multiCurrency",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks",
+   "Xero",
+   "NetSuite",
+   "Slack",
+   "Google Workspace",
+   "LinkedIn",
+   "Zapier"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english",
+   "español",
+   "deutsch",
+   "français",
+   "日本語",
+   "中文",
+   "português",
+   "italiano",
+   "nederlands",
+   "한국어",
+   "svenska",
+   "dansk"
+  ],
+  "regions": [
+   "глобально",
+   "150+ стран"
+  ],
+  "verificationNotes": "Схема проверена контролёром, противоречий нет; веб-перепроверка не проводилась (запись не вошла в выборку из 3 записей). Сомнительно: userScale=1M-10M без источника в записи (заявлено 40 000+ клиентов и payroll $20+ млрд — 1M+ работников правдоподобно, но не подтверждено); feature p2pTransfers — массовые выплаты работодателей работникам не являются P2P-переводами.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.deel.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Remote",
+  "slug": "remote",
+  "website": "https://remote.com",
+  "category": "payments",
+  "descriptionShort": "Remote — платформа глобальной занятости: Employer of Record в 90+ странах, глобальный payroll, управление подрядчиками в 190+ странах и выплаты в 70+ валютах. Заявляет прозрачные цены без базовой платы, 30 000+ компаний-клиентов и собственный комплаенс-движок.",
+  "descriptionLong": "Remote ведёт оформление и выплаты международным сотрудникам и подрядчикам: локальные контракты, онбординг, payroll с расчётом gross-to-net и налоговой отчётностью в каждой стране, согласование инвойсов, комплаенс-скрининг и опции переноса риска (Contractor Management Plus со страховкой до $100 тыс. на подрядчика, Contractor of Record с неограниченной индемнити и Remote IP Guard). Всё работает на единой платформе Remote Platform с интеграциями HRIS/финансовых систем, отчётностью, автоматизацией и ИИ.\nПродукт закрытый, SaaS/B2B; основан в 2019 году Йобом ван дер Вуртом и Марселу Лебре, работает как распределённая команда (регистрации в США/Европе). Тарифы: Global Payroll от $29/сотрудник/мес; Contractor Management от $29/подрядчик/мес, Plus от $99, Contractor of Record от $325; EOR от $599/сотрудник/мес; US PEO от $99/сотрудник/мес. Ориентирован на бизнес; сильная сторона — прозрачный прайсинг и собственная инфраструктура выплат.",
+  "pricingModel": "subscription",
+  "priceDetails": "Global Payroll от $29/сотрудник/мес; Contractor Management от $29/подрядчик/мес; Contractor Management Plus от $99/мес; Contractor of Record от $325/мес; EOR от $599/сотрудник/мес; US PEO от $99/сотрудник/мес (USD)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Remote Technology, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "payroll",
+   "p2pTransfers",
+   "multiCurrency",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks",
+   "Xero",
+   "NetSuite",
+   "BambooHR",
+   "Workday",
+   "Slack",
+   "Zapier"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english",
+   "deutsch",
+   "français",
+   "español",
+   "nederlands",
+   "português",
+   "中文",
+   "ελληνικά"
+  ],
+  "regions": [
+   "глобально",
+   "90+ стран (EOR)",
+   "190+ стран (подрядчики)"
+  ],
+  "verificationNotes": "Схема проверена контролёром, противоречий нет; веб-перепроверка не проводилась (запись не вошла в выборку из 3 записей). Сомнительно: feature p2pTransfers — выплаты подрядчикам/сотрудникам через платформу не являются P2P-переводами; userScale оставлен unknown (заявление о 30 000+ компаний не конвертируется в масштаб пользователей без источника).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://remote.com/pricing",
+  "minRequirements": null
+ }
+]

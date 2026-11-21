@@ -1,0 +1,747 @@
+[
+ {
+  "name": "HomeBudget",
+  "slug": "homebudget",
+  "website": "https://www.anishu.com",
+  "category": "personal-finance",
+  "descriptionShort": "HomeBudget — семейный трекер расходов «Expense Management Software for the Home» от Anishu, Inc.: учитывает расходы, доходы, счета к оплате и остатки на счетах с бюджетами по категориям. Ключевая особенность — Family Sync, автоматический обмен данными между устройствами домочадцев, в том числе на разных платформах. Платное приложение с бесплатной Lite-версией.",
+  "descriptionLong": "Приложение ведёт учёт расходов (включая повторяющиеся записи и фото чеков), доходов, счетов с напоминаниями и счетов (checking, savings, credit, cash) с переводами между ними; поддерживает бюджеты по категориям с переносом остатка (rollover) и классификацией трат на фиксированные/переменные/произвольные, отчёты с трендами за 6 месяцев и круговыми/столбчатыми диаграммами. Family Sync синхронизирует общий бюджет между устройствами семьи поверх 3G/WiFi, смешивая iOS, Android, Mac и Windows; есть резервное копирование/восстановление и импорт выписок OFX/QFX/CSV. Доступно на iPhone/iPad, Android, Mac, Windows и Kindle; для каждой платформы покупается отдельно, полная версия платная (на iOS 4,99 $), есть бесплатная Lite-версия; подписки нет — Family Sync входит в стоимость покупки. Подходит семьям, ведущим бюджет вручную без подключения банков; автоматической загрузки транзакций из банков нет.",
+  "pricingModel": "onetime",
+  "priceDetails": "iOS «HomeBudget with Sync» 4,99 $ (разовая покупка; каждая платформа покупается отдельно); HomeBudget Lite (w/ Sync) — бесплатно; подписки нет",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Anishu, Inc.",
+  "developerCountry": null,
+  "yearCreated": 2009,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.6.5",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "android",
+   "macos",
+   "windows"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "billReminders",
+   "multiCurrency",
+   "reportsAndCharts",
+   "sharedAccess",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: iTunes Lookup API (com.anishu.homebudget, US) — v3.6.5 от 14.05.2026, рейтинг 4.63 при 1256 оценках, цена $4.99, первый релиз 27.02.2009; anishu.com/homebudget.html — платформы iPhone/iPad, Android, Mac, Windows, Kindle, гайды Family Sync и «OFX/QFX/CSV Data Import». В описании iOS-версии подписки нет — заявление о «подписке на синхронизацию сверх 100 записей» относилось к другому приложению Anishu (Finances) и удалено; мультивалюта подтверждена описанием («Support for multiple currencies and automatic exchange rate conversion»). Сомнительно: точные лимиты Lite-версии (20 расходов/10 доходов) источником не подтверждаются — числа убраны.",
+  "appStoreRating": 4.63,
+  "googlePlayRating": null,
+  "ratingsCount": 1256,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "OFX",
+   "QFX",
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Money Manager Expense & Budget",
+  "slug": "money-manager-expense-budget",
+  "website": "https://realbyteapps.com",
+  "category": "personal-finance",
+  "descriptionShort": "Трекер личных финансов от Realbyte Inc., позиционируемый как приложение №1 для планирования, анализа расходов и управления личными активами на Android. Ведёт учёт доходов и расходов в стиле двойной записи, управляет бюджетами и показывает отчёты за день, неделю и месяц. Бесплатная версия содержит рекламу и покупки, есть платный вариант Plus/Next.",
+  "descriptionLong": "Приложение «Money Manager» (в последних версиях продвигается как «Money Manager Next») предназначено для персонального учёта операций: запись расходов и доходов, обзоры финансовых данных по дням, неделям и месяцам, управление бюджетом и личными активами. Учёт построен по принципу двойной бухгалтерии, что отличает его от многих простых трекеров; данные хранятся на устройстве, возможна подписка на расширенную версию (~2,49 $/мес на iOS). Доступно на Android и iOS (в App Store с ноября 2012 года), свыше 10 млн установок в Google Play при рейтинге ~4,8 и сотнях тысяч отзывов. Разработчик — Realbyte Inc. из Сеула, Южная Корея. Подходит для ручного учёта личных финансов; банковская синхронизация и ИИ-функции не заявляются.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатная версия с рекламой и встроенными покупками; платная версия — без рекламы и без лимита счетов (в бесплатной — 15); подписка Money Manager Next ~2,49 $/мес (по данным исследователя, контролёром не перепроверено)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Realbyte Inc.",
+  "developerCountry": "Южная Корея",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.15.2 (iOS); 4.12.x (Android)",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "netWorth",
+   "offlineMode"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: Google Play (com.realbyteapps.moneymanagerfree) — рейтинг 4.8, 459 тыс. отзывов, 10M+ загрузок, реклама + встроенные покупки, обновлено 08.07.2026 (What's new: 4.12.x); сайт разработчика в метаданных Play — realbyteapps.com, адрес — Сеул, Сеочогу (юрлицо (주)리얼바이트). iTunes API — iOS v2.15.2 от 26.10.2026, рейтинг 4.8 (19 694 оценки), релиз 05.11.2012. Исправлено: website (была ссылка на Google Play вместо сайта разработчика), googlePlayRating 4.6→4.8, ratingsCount 468 000→459 000, yearLatestRelease 2025→2026, добавлен latestVersion. Сомнительно: подписка Money Manager Next ~2,49 $/мес контролёром не перепроверена; yearCreated 2012 — по дате выхода на iOS, сайт разработчика указывает © 2010 (Android-версия, возможно, старше).",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.8,
+  "ratingsCount": 459000,
+  "dataMonetization": "ads",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Expense Manager",
+  "slug": "expense-manager",
+  "website": "https://sites.google.com/site/expensemgr",
+  "category": "personal-finance",
+  "descriptionShort": "Бесплатный трекер расходов и доходов от Bishinews для Android с календарным видом операций и календарным бюджетом. Заявляется как полностью бесплатное приложение без скрытых платежей и внутриигровых покупок. Долгоживущий ветеран категории с бэкапом и синхронизацией через Dropbox, Google Drive и SD-карту.",
+  "descriptionLong": "Expense Manager от Bishinews ведёт учёт расходов и доходов с календарём операций и «calendar budget», показывает бюджетные диаграммы и сводки; поддерживает трекинг чеков с облачным бэкапом, настраиваемые цвета графиков и тёмную тему. Резервное копирование выполняется автоматически в Dropbox, Google Drive и на SD-карту, есть ручной бэкап базы данных и синхронизация с Dropbox через настройки. Полная версия бесплатна; параллельно существует отдельное платное приложение Expense Manager Pro. Продукт существует много лет (справочный центр и changelog ведутся на сайтах Google Sites), но точный год первого выпуска и дата последнего обновления из открытых источников подтвердить не удалось.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (полный функционал, без внутренних покупок); отдельное платное приложение Expense Manager Pro",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bishinews",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Dropbox",
+   "Google Drive"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: в App Store у Bishinew Incorporated iOS-версии «Expense Manager» нет — там отдельные продукты (EZ Expense Manager и др.) → платформы скорректированы до Android; Google Play (com.expensemanager) — «Updated on: May 4, 2026» → yearLatestRelease=2026, статус active подтверждён (обновляется). Категория изменена expense-management→personal-finance: это личный трекер расходов, а не корпоративное управление тратами. Сомнительно: рейтинг и число оценок в Play напрямую не получены (страница не открылась), последняя версия не зафиксирована; Dropbox/Google Drive как интеграции взяты у исследователя без прямой выверки.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Expensify",
+  "slug": "expensify",
+  "website": "https://www.expensify.com",
+  "category": "expense-management",
+  "descriptionShort": "Платформа автоматизации расходов: сканирование чеков (SmartScan), согласование отчётов, возмещения ACH, корпоративная Expensify Card, счета и оплата счетов. Работает от фрилансеров до крупных компаний в 200+ странах. С 2025 года упрощены тарифы: плоский Collect и расширенный Control.",
+  "descriptionLong": "Expensify автоматизирует полный цикл корпоративных расходов: импорт банковских карт, сканирование чеков, онлайн-согласование отчётов и возмещения на расчётный счёт, плюс корпоративная карта Expensify Card, трэвел, выставление счетов и оплата счетов. В 2025 году линейка тарифов упрощена: Collect за 5 $/участник/мес для команд до ~9 человек и Control от 9 $/активный участник/мес (при годовой подписке и оплате ≥50% трат картой; до 36 $/мес при помесячной оплате) с расширенными workflow, мультиворкспейсами и бухгалтерскими интеграциями; для физлиц есть бесплатный план Submit (в т.ч. с безлимитным SmartScan). Компания основана Дэвидом Барреттом (seed-раунд в январе 2009 года), в ноябре 2021-го вышла на Nasdaq (EXFY); около 1,27 млн активных пользователей у ~180 тыс. малых и средних компаний. Облачный SaaS-продукт; клиентское приложение открыто (репозиторий Expensify/App на GitHub, лицензия MIT), серверная часть закрыта. Подходит бизнесу, для личных финансов избыточен.",
+  "pricingModel": "freemium",
+  "priceDetails": "Submit — бесплатный план для физлиц (в т.ч. безлимитный SmartScan); Collect $5/участник/мес; Control — custom pricing, от ~$9/активный участник/мес (на сайте в зоне EUR указано «as low as €8»); скидки за годовой контракт и оплату Expensify Card",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/Expensify/App",
+  "developer": "Expensify, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2009,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "receiptScanning",
+   "invoicing",
+   "spendManagement",
+   "expenseReports"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "yes",
+  "integrations": [
+   "QuickBooks",
+   "Xero",
+   "NetSuite",
+   "Sage Intacct",
+   "Workday",
+   "Gusto"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: expensify.com/pricing — Submit бесплатен для физлиц («Individuals can use New Expensify for free with unlimited SmartScans»), Collect €5/участник/мес, Control — custom pricing «as low as €8 per active member/month» (в записи оставлены $5/$9 по US-странице; возможно гео-расхождение); интеграции QuickBooks, Xero, NetSuite, Sage Intacct, Workday, Gusto подтверждены страницей тарифов; официальная документация API на integrations.expensify.com → api=yes; GitHub Expensify/App — публичный клиент (React Native, iOS/Android/web) под MIT, активен (313+ тыс. коммитов) → openSource=true + sourceUrl. Не перепроверено: «для команд до ~9 человек» у Collect, ~1,27 млн пользователей / ~180 тыс. компаний, рейтинги сторов.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.expensify.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Ramp",
+  "slug": "ramp",
+  "website": "https://ramp.com",
+  "category": "expense-management",
+  "descriptionShort": "Платформа управления корпоративными тратами: неограниченные виртуальные и физические карты, трэвел, учёт расходов и оплата счетов с ИИ-поиском возможностей экономии (заявляется средняя экономия 5%). Базовый набор бесплатен — заработок на interchange-комиссиях с карт. Для бизнеса в США.",
+  "descriptionLong": "Ramp объединяет корпоративные карты с встроенными лимитами, автоматический сбор чеков, автокодирование транзакций, командировочные политики, счета к оплате (AP) и синхронизацию с ERP в реальном времени; сотрудники могут закрывать расходы через SMS или Slack. Базовый план бесплатен (монетизация за счёт interchange с карт), Ramp Plus — 15 $/пользователь/мес плюс платформенный сбор — добавляет кастомные политики согласования и трэвел-политики. Компания основана в 2019 году в Нью-Йорке Эриком Глиманом и Каримом Атиехом; к 2025 году обслуживает более 70–85 тыс. компаний, годовая выручка превысила 1 млрд $, оценка 32 млрд $ (раунд Lightspeed, ноябрь 2025). Работает только для бизнеса США; для личных финансов не предназначен.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (карты и платформа без подписки); Ramp Plus $15/пользователь/мес + платформенный сбор",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ramp",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "spendManagement",
+   "expenseTracking",
+   "receiptScanning",
+   "aiAssistant",
+   "expenseReports"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: у Ramp есть мобильные приложения в App Store (id1628197245) и Google Play (com.ramp.android.app) → платформы дополнены ios/android (в App Store — iPhone/iPad/Apple Watch). Остальное контролёром не перепроверялось: цены (Free / Plus $15 + платформенный сбор), 70–85 тыс. компаний, выручка >$1 млрд, оценка $32 млрд, dataMonetization=no.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Brex",
+  "slug": "brex",
+  "website": "https://www.brex.com",
+  "category": "expense-management",
+  "descriptionShort": "Корпоративные карты с повышенными лимитами без личной гарантии, бизнес-банкинг и автоматизация расходов (карты, бюджеты, закупки, bill pay) в одной платформе для стартапов и растущих компаний. Политики трат контролируются в реальном времени. Тариф от бесплатного Essentials.",
+  "descriptionLong": "Brex совмещает корпоративные карты (до 30x более высокие лимиты, повышенные rewards в категориях софт/трэвел/ридыширы), счета для бизнеса (cash management) и управление тратами: expense management, бюджетирование, закупки и bill pay. Тарифы: Essentials — бесплатно; Premium — 12 $/пользователь/мес (по обзорам требуется минимальный остаток средств ~50 000 $); Enterprise — по запросу. Компания основана в 2017 году в Сан-Франциско, ~30 тыс. бизнес-клиентов, пиковая оценка 12,3 млрд $ (2022); в январе 2026 года Capital One объявила о покупке Brex за 5,15 млрд $ (по сообщениям, сделка закрыта в апреле 2026). Ориентирована на стартапы и технологические компании США; для физлиц не подходит.",
+  "pricingModel": "freemium",
+  "priceDetails": "Essentials — бесплатно; Premium $12/пользователь/мес (по обзорам — при минимальном остатке ~$50 000); Enterprise — по запросу (contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Brex",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "spendManagement",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: покупка Brex компанией Capital One подтверждена (пресс-релиз Capital One, Reuters 22.01.2026: $5,15 млрд, ~50/50 cash/stock; по сообщениям, закрыта в апреле 2026); пиковая оценка $12,3 млрд датирована 2022 годом — в записи было «(2025)», исправлено. Мобильные приложения подтверждены: App Store (id1472905508), Google Play (com.brex.mobile) → добавлены ios/android. Не перепроверялось: тарифы Essentials/Premium ($12/пользователь/мес, требуемый минимальный остаток ~$50 000), ~30 тыс. клиентов.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Navan",
+  "slug": "navan",
+  "website": "https://www.navan.com",
+  "category": "expense-management",
+  "descriptionShort": "Платформа корпоративных путешествий и расходов (бывшая TripActions, ребрендинг в феврале 2023 года): бронирование поездок из глобального инвентаря, оплата компанией вместо возмещений и мгновенные отчёты о расходах. ИИ-персонализация для часто летающих сотрудников. Тарифы на трэвел бесплатны, expense-модуль платный.",
+  "descriptionLong": "Navan объединяет корпоративное бронирование (перелёты, отели, в том числе переговорные тарифы), корпоративные карты, учёт расходов и возмещения в одном приложении; поддерживает неограниченное число политик и workflow согласования, настраиваемые отчёты и интеграцию с существующими expense-системами через Navan Connect. Тарифная модель: travel-модуль бесплатен (монетизация за счёт бронирований), Navan Expense — низкая ставка порядка 9–10 $/пользователь/мес, корпоративные тарифы — по запросу (публичного прайса нет). Компания основана в 2015 году в Пало-Альто как TripActions (Ариэль Коэн и Илан Твиг), привлекла ~2,2 млрд $ финансирования; LTM-показатели на 2023 год: 613 млн $ выручки и 7,6 млрд $ gross bookings. Ориентирована на средний и крупный бизнес; из недостатков в отзывах отмечают ограниченную отчётность по счетам.",
+  "pricingModel": "freemium",
+  "priceDetails": "Travel — бесплатно; Navan Expense ~$9–10/пользователь/мес; корпоративные тарифы — по запросу (демо/contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Navan (TripActions)",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "spendManagement",
+   "expenseTracking",
+   "expenseReports",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 2026-11-01: у Navan есть мобильные приложения в App Store (id1054446923) и Google Play (com.tripactions.alpha) → платформы дополнены ios/android. Не перепроверялось: ставка Navan Expense ~$9–10/пользователь/мес, финансовые показатели (613 млн $ выручки, 7,6 млрд $ gross bookings на 2023), привлечённое финансирование ~2,2 млрд $. Встречается утверждение, что Navan Expense бесплатен для компаний до 300 сотрудников — официального подтверждения при этой проверке не найдено.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SAP Concur",
+  "slug": "sap-concur",
+  "website": "https://www.concur.com",
+  "category": "expense-management",
+  "descriptionShort": "Классическая enterprise-система управления командировочными расходами, заявками и счетами: захват чеков, согласование отчётов, корпоративные поездки и работа со счетами. Глубоко интегрирована с SAP ERP/S/4HANA и другими финансовыми системами. Крупнейший игрок сегмента T&E после покупки SAP в 2014 году за 8,3 млрд $.",
+  "descriptionLong": "SAP Concur ведёт историю с 1993 года (Concur Technologies, Белвью, Вашингтон, основатели Раджив и Стив Сингх и Майк Хилтон) и сегодня объединяет бронирование поездок, управление расходами и счетами в одной связанной платформе. Тарифы переведены с per-user на модель per-expense-report с неограниченным числом пользователей: Base ~7 $ за отчёт, Plus ~11 $ за отчёт (продвинутые согласования, ИИ-функции автоматического аудита), Premium — по запросу; итоговая цена зависит от конфигурации, объёма и интеграций с SAP ERP/S/4HANA и другими финансовыми системами. Есть мобильные приложения; аудитория — преимущественно средний и крупный бизнес, на момент покупки SAP у Concur было порядка 25 тыс. клиентских компаний и ~40 млн пользователей (широко цитируемые оценки). Тяжёлый enterprise-продукт: внедрение и скрытые издержки (implementation, интеграции) отмечаются в обзорах.",
+  "pricingModel": "subscription",
+  "priceDetails": "Base ~$7 за expense report; Plus ~$11 за expense report; Premium — custom pricing (contact sales); цены зависят от конфигурации и интеграций",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SAP SE",
+  "developerCountry": "Германия",
+  "yearCreated": 1993,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "spendManagement",
+   "expenseTracking",
+   "receiptScanning",
+   "expenseReports",
+   "invoicing",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [
+   "SAP ERP",
+   "SAP S/4HANA"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.concur.com/about/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Teampay",
+  "slug": "teampay-2",
+  "website": "https://app.teampay.co",
+  "category": "expense-management",
+  "descriptionShort": "Spend management for distributed teams through requests made right in Slack and Microsoft Teams: an employee requests access to funds and receives a virtual Mastercard, while the platform itself chases receipts, codes spending, and enforces policies. Since April 2024 Teampay has belonged to Paystand and been folded into the Paystand Expense product.",
+  "descriptionLong": "Teampay (New York, founded around 2016–2017) automates procurement and spending: spend requests are submitted in Slack/Teams, approved purchases are paid with virtual Mastercards preloaded with budgets, receipts are requested automatically, spending is coded, and policies are enforced in real time — giving finance control and visibility before, rather than after, the money is spent. It raised roughly $65–68 million, including a $20 million round in January 2023. On April 25, 2024, Paystand announced the acquisition of Teampay, combining its spend management with Paystand's B2B payments network (more than 1 million businesses); Teampay's capabilities became part of the Paystand Expense product. No public pricing is published, and after the acquisition the brand's independent development is unclear.",
+  "pricingModel": "unknown",
+  "priceDetails": "Prices are not published (on request); after purchasing Paystand, the product is positioned as Paystand Expense",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Teampay (as part of Paystand)",
+  "developerCountry": "USA",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "spendManagement",
+   "expenseTracking",
+   "autoCategorization",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Mastercard"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Acquired by Paystand (2024-04); teampay.com is down, the product operates as Teampay by Paystand at app.teampay.co.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "EMI Calculator",
+  "slug": "emi-calculator",
+  "website": "https://www.lufick.com",
+  "category": "personal-finance",
+  "descriptionShort": "Андроид-калькулятор кредитов от индийской студии Lufick (Дели): расчёт EMI по жилищным, автомобильным и другим займам, график амортизации и сравнение нескольких кредитов. Включает также банковские калькуляторы FD, RD, PPF, SIP и расчёт VAT/GST. Бесплатное приложение для планирования займов и инвестиций.",
+  "descriptionLong": "EMI Calculator (пакет com.finance.emi.calculate в Google Play) — инструмент планирования займов: расчёт ежемесячного платежа (EMI) с режимами Basic/PRO/Advanced, статистика по кредиту, сравнение займов, управление несколькими кредитными профилями с уведомлениями о платежах и возможностью смоделировать изменение ставки или досрочное погашение. Дополнительно содержит банковские калькуляторы (FD, RD, PPF, SIP/взаимные фонды), калькулятор VAT/GST и справку по финансовым инструментам (плюсы/минусы, требования, налоговые вычеты); результатами можно делиться по email/SMS/мессенджерам. По данным зеркала Uptodown, актуальная версия 15.4 (июнь 2026), требуется Android 5.0+, приложение бесплатное. Заявленный в плане разработчик — Lufick (Дели, основана в 2016, также известна Document Scanner); зеркало Uptodown указывает иное имя издателя (Infonity Developer), package name совпадает с карточкой Google Play Lufick; подтверждённый счётчик установок и рейтинги из Play напрямую получить не удалось.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (по данным Google Play / Uptodown)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lufick",
+  "developerCountry": "Индия",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "15.4",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": null,
+  "regions": [
+   "Индия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Android 5.0+"
+ },
+ {
+  "name": "Aura",
+  "slug": "aura",
+  "website": "https://www.aura.com",
+  "category": "personal-finance",
+  "descriptionShort": "Комплексная подписка на цифровую безопасность: мониторинг кредитов трёх бюро, защита от кражи личности со страховкой, мониторинг даркнета, плюс VPN, антивирус и менеджер паролей в одном приложении. Тарифы Individual/Couple/Family с 14-дневным пробным периодом. Основана в 2017 году в Бостоне Hari Ravichandran.",
+  "descriptionLong": "Aura объединяет финансовый мониторинг (трёхбюро кредитный мониторинг и фрод-алерты), защиту идентичности (дарквеб-мониторинг, страховое покрытие до 1–2 млн $), антивирус, VPN и менеджер паролей; семейный план покрывает до 5 взрослых и детей с функцией Safe Gaming. Тарифы (при годовой оплате): Individual ~12 $/мес ($108/год), Couple ~20 $/мес, Family ~30–32 $/мес; помесячная оплата дороже, есть 14-дневный триал и спецпредложения (например, для клиентов T-Mobile — $8/мес первый год). Приложение «Aura: Security & Protection» доступно на iOS и Android, рейтинг 4.7 в App Store США. Компания Aura (Бостон, США, основана в 2017 году) оценивалась в ~1,6 млрд $ с выручкой ~385 млн $ в 2024 году. Это сервис подписки на защиту, а не инструмент учёта финансов: бюджетов и транзакций нет.",
+  "pricingModel": "subscription",
+  "priceDetails": "Individual ~$12/мес ($108/год); Couple ~$20/мес ($204/год); Family ~$30–32/мес (до 5 взрослых + дети); 14-дневный бесплатный триал; цены при помесячной оплате выше",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Aura",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.7,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.aura.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "IdentityForce",
+  "slug": "identityforce",
+  "website": "https://www.identityforce.com",
+  "category": "personal-finance",
+  "descriptionShort": "Премиальный сервис защиты личности и кредитного мониторинга: мониторинг даркнета, медицинских записей и транзакций, услуги реставрации личности, а в плане UltraSecure+Credit — мониторинг кредитов трёх бюро с ежеквартальными скорингами. С 2021 года принадлежит TransUnion (через покупку Sontiq за 638 млн $), а не Discover, как иногда указывают.",
+  "descriptionLong": "IdentityForce предлагает два основных плана: UltraSecure (~19,90 $/мес или ~$199,90/год; по обзорам встречаются скидки до $16,66/мес при годовой оплате) с мониторингом личности, даркнета и медзаписей, и UltraSecure+Credit (~на 5 $/мес дороже), добавляющий трёхбюро кредитный мониторинг и ежеквартальные кредитные скоры; есть семейные планы (~$249,90/год). Входит страховка от кражи личности и круглосуточная поддержка реставрации; мобильное приложение для iOS и Android позволяет управлять подпиской, получать алерты и пользоваться VPN на мобильных. История владельцев: IdentityForce и EZShield объединились в Sontiq (2019), который 1 декабря 2021 года куплен TransUnion за 638 млн $; бренд продолжает работать как платный продукт «Identity Force, a TransUnion brand» (по обзорам 2024–2025 годов). Примечание: бесплатный сервис Discover (powered by IdentityForce) был закрыт самим Discover — к владению брендом Discover отношения не имеет. Ориентирована на физлиц и семьи в США.",
+  "pricingModel": "subscription",
+  "priceDetails": "UltraSecure ~$19.90/мес ($199.90/год); UltraSecure+Credit ~+$5/мес к UltraSecure; семейный план ~$249.90/год; возможны промо-ставки",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "IdentityForce (бренд TransUnion)",
+  "developerCountry": "США",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

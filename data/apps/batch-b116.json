@@ -1,0 +1,749 @@
+[
+  {
+    "name": "Tigo Money",
+    "slug": "tigo-money",
+    "website": "https://py.tigomoney.com",
+    "category": "payments",
+    "descriptionShort": "Tigo Money — мобильный кошелёк телеком-группы Millicom (бренд Tigo), работающий в Парагвае и ряде стран Центральной Америки (Гватемала, Сальвадор, Гондурас) и Боливии. Позволяет переводить деньги, оплачивать коммунальные услуги и пополнять счёт через агентов и QR-коды. Заточен под финансовую инклюзию: работает без банковского счёта, по номеру телефона любого оператора.",
+    "descriptionLong": "Tigo Money — сервис мобильных денег оператора Tigo (группа Millicom). Приложение «Billetera Tigo Money Paraguay» позволяет отправлять и получать переводы (в том числе международные «giros»), оплачивать счета за воду, электричество, телефон и кабельное ТВ, пополнять баланс Tigo и покупать интернет-пакеты, а также платить продавцам по QR-коду. Пополнение кошелька — банковским переводом, личным QR-кодом или через агентскую сеть; регистрация — по номеру мобильного телефона (любого оператора) с проверкой ID и фото лица. В Парагвае государство использовало Tigo Money для выплаты субсидий примерно 500 тыс. семей как инструмент финансовой инклюзии.\nПо данным годового отчёта Millicom, на конец 2025 года у Tigo Money было около 2,8 млн активных пользователей в странах присутствия. Сервис ведёт историю с 2011 года как первый лицензированный сервис мобильных денег в ряде рынков; в 2025 году Millicom объявила о выделении Tigo Money в самостоятельное бизнес-подразделение. Ограничения: функциональность сильно зависит от страны, рейтинг приложения в App Store невысокий, часть пользователей жалуется на нестабильную работу.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатное (App Store: Free); тарифы и комиссии на переводы и платежи зависят от страны и услуги, единая страница цен не публикуется",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tigo (группа Millicom); продавец в App Store — Telefónica Celular del Paraguay S.A.",
+    "developerCountry": "Люксембург (штаб-квартира Millicom); основной рынок — Парагвай и Центральная Америка",
+    "yearCreated": 2011,
+    "yearLatestRelease": 2026,
+    "latestVersion": "8.2.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "испанский"
+    ],
+    "regions": [
+      "Парагвай",
+      "Гватемала",
+      "Сальвадор",
+      "Гондурас",
+      "Боливия"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: формальная проверка по схеме пройдена; веб-проверка — tigomoney.com отдаёт 301 на millicom.com, поэтому website заменён на портал продукта py.tigomoney.com; веб-версия кошелька подтверждена (moneyapp.tigo.com.py по справке Tigo). App Store (PY): продавец Telefónica Celular del Paraguay S.A., версия 8.2.3, обновление 7.09.2026 (годLatestRelease исправлен с 2025; год не отображается в сторе и восстановлен по формату даты), рейтинг 2.2 из 771 оценок (было 3.1/13 — исправлено), iOS 16.0+. Name оставлен как бренд сервиса «Tigo Money» — карточки в сторах называются «Billetera Tigo Money Paraguay» (упомянуто в описании). Сомнения: Google Play из песочницы недоступен (googlePlayRating не проверен); перечень стран, включая Боливию, повторно не сверен.",
+    "appStoreRating": 2.2,
+    "googlePlayRating": null,
+    "ratingsCount": 771,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+ (для версии приложения 8.x)"
+  },
+  {
+    "name": "Mercado Bitcoin",
+    "slug": "mercado-bitcoin",
+    "website": "https://www.mercadobitcoin.com.br",
+    "category": "crypto",
+    "descriptionShort": "Mercado Bitcoin (MB) — крупнейшая бразильская платформа цифровых активов, работающая с 2013 года. Приложение позволяет покупать и продавать Bitcoin, Ethereum, Solana, Tether и другие криптовалюты, а также инвестировать в другие классы активов. Позиционируется как первая криптобиржа Бразилии с более чем 4 млн клиентов.",
+    "descriptionLong": "Mercado Bitcoin — бразильская биржа цифровых активов, основанная в 2013 году и ставшая первой криптобиржей страны; в 2021 году её материнская группа 2TM стала первым крипто-«единорогом» Бразилии (первым крипто-«единорогом» Латинской Америки в мае 2021 года стал мексиканский Bitso). В приложении для Android и iOS можно торговать BTC, ETH, SOL, USDT и другими криптовалютами, а на сайте доступен обширный портфель продуктов (свыше 800 активов по данным сайта) с поддержкой 24/7. Компания заявляет о более чем 4 млн клиентов (Google Play: «over 4 million clients»; сайт: «+4,5 milhões de clientes») и целях расширения, включая выход в Португалию через отдельное приложение MB Europa (450+ криптовалют).\nМодель монетизации — комиссии за сделки, а не подписка. Ограничения: основной рынок — Бразилия (отдельные приложения/условия для Португалии), это кастодиальная биржа — ключи от активов хранит платформа.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение и открытие счёта бесплатны; монетизация — торговые комиссии по тарифам площадки (мейкер/тейкер), подписки нет",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Mercado Bitcoin (Grupo 2TM)",
+    "developerCountry": "Бразилия",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "português",
+      "english"
+    ],
+    "regions": [
+      "Бразилия",
+      "Португалия"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: веб-проверка — утверждение «первый крипто-единорог Латинской Америки» о 2TM неверно: 2TM — первый крипто-единорог Бразилии (раунд SoftBank, 2021), первым в Латинской Америке в мае 2021 стал Bitso; описание исправлено. Сомнения: год последнего релиза (2025) и рейтинги сторов не перепроверены — Google Play и mercadobitcoin.com.br из песочницы недоступны.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Foxbit",
+    "slug": "foxbit",
+    "website": "https://foxbit.com.br",
+    "category": "crypto",
+    "descriptionShort": "Foxbit — одна из старейших бразильских криптобирж, работающая с 2013 года. Приложение позволяет покупать и продавать криптовалюты и следить за инвестициями. Известна кэшбэком на транзакции и простым мобильным приложением.",
+    "descriptionLong": "Foxbit — бразильская биржа Bitcoin и других криптовалют, действующая с 2013 года (по данным отраслевых обзоров — одна из двух старейших бирж страны вместе с Mercado Bitcoin). Приложение «Foxbit Exchange» для Android и iOS позволяет покупать, продавать и отслеживать криптовалюты; в декабре 2017 года биржа отчитывалась о ~300 тыс. пользователей и временно приостанавливала регистрацию из-за наплыва спроса. Площадка также развивает OTC-направление (Foxbit Invest в 2021 году провела через OTC более R$ 803 млн) и программу кэшбэка на транзакции.\nМонетизация — комиссии за сделки, подписки нет. Рейтинг в App Store — 4,4 при ~5,6 тыс. оценок; среди типичных жалоб пользователей — проблемы с вёрсткой интерфейса и выводами средств. Ограничения: рынок — Бразилия; это кастодиальная платформа.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение и счёт бесплатны; доход — комиссии за торговые операции по тарифам биржи",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Foxbit",
+    "developerCountry": "Бразилия",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "português",
+      "english"
+    ],
+    "regions": [
+      "Бразилия"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка (типы, enum-ы, платформы, противоречия) — расхождений нет; рейтинг 4.4 при ~5,6 тыс. оценок согласуется с описанием, но со страницы App Store не перепроверен. Сомнения: год последнего релиза 2025 при дате контроля 2026-11-02 не проверен (Google Play из песочницы недоступен).",
+    "appStoreRating": 4.4,
+    "googlePlayRating": null,
+    "ratingsCount": 5600,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Bitso",
+    "slug": "bitso",
+    "website": "https://bitso.com",
+    "category": "crypto",
+    "descriptionShort": "Bitso — крупнейшая криптобиржа Латинской Америки, основанная в Мексике в 2014 году. Приложение позволяет покупать 150+ криптовалют от $10, получать доходность на стейблкоины и переводить деньги. Обслуживает более 9 млн клиентов в Мексике, Бразилии, Аргентине и Колумбии.",
+    "descriptionLong": "Bitso — мексиканская криптоплатформа из Мехико (основана в 2014 году Даниэлем Фогелем, Беном Питерсом и Пабло Гонсалесом), ставшая в 2021 году первым крипто-«единорогом» Латинской Америки. Приложение «Bitso: Ahorra e Invierte fácil» сочетает покупку и продажу криптовалют (более 150 активов по карточке Google Play, минимум от $10), доходность на стейблкоины, переводы и платежи; для пользователей в Мексике заявлена торговля без комиссий. Bitso также обрабатывает значительную часть биткоин-канала денежных переводов из США в Мексику. По данным компании на конец 2024 года — более 9 млн клиентов.\nПлатформа регулируется в Мексике. Ограничения: полный функционал и набор активов различаются по странам (Мексика, Бразилия, Аргентина, Колумбия), часть пользователей отмечает ограниченный выбор монет и качество поддержки.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; покупки криптовалюты от $10 USD; торговля без комиссий для пользователей в Мексике (по данным сайта), в других странах — комиссии по тарифам",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bitso (Bitso.com)",
+    "developerCountry": "Мексика",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "p2pTransfers",
+      "stakingDeFi"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "испанский",
+      "english",
+      "português"
+    ],
+    "regions": [
+      "Мексика",
+      "Бразилия",
+      "Аргентина",
+      "Колумбия"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: веб-проверка — приложение на Google Play (com.bitso.wallet) публикует сам Bitso, упоминание Qubitz Technologies не подтвердилось (удалено из developer); официальный Play-листинг заявляет 150+ криптовалют (в записи было 200+ — исправлено; сайт bitso.com из песочницы не открылся для сверки); основатели по открытым источникам — Daniel Vogel, Ben Peters, Pablo Gonzalez (были ошибочные «Пабло Монтеро и Альберто Вега» — исправлено); статус первого крипто-единорога Латинской Америки (май 2021) и ~9 млн клиентов подтверждены. Сомнения: год последнего релиза и рейтинги сторов не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Ripio",
+    "slug": "ripio",
+    "website": "https://ripio.com",
+    "category": "crypto",
+    "descriptionShort": "Ripio — один из старейших криптосервисов Латинской Америки, основанный в Буэнос-Айресе в 2013 году как BitPagos. Приложение Ripio Wallet позволяет покупать, продавать и хранить 100+ цифровых активов. Помимо розничного приложения компания развивает криптокарту с кэшбэком и B2B-инфраструктуру Crypto as a Service.",
+    "descriptionLong": "Ripio — аргентинская криптоплатформа, работающая на рынке с 2013 года (изначально как BitPagos, платёжный сервис для бизнеса в биткоине) и отмечавшая в 2023 году 10-летие экосистемы. Приложение «Ripio App | Crypto Wallet» для Android и iOS даёт возможность покупать, продавать, отправлять и хранить более 100 активов (BTC, ETH, USDT, токенизированные акции xStocks и др.), есть криптокарта с кэшбэком. Параллельно компания предлагает B2B-продукт Crypto as a Service — покупку, продажу, отправку и кастодию криптовалют под собственным брендом для компаний, dApps и кошельков.\nЭто кастодиальный сервис с комиссионной моделью монетизации, без подписки. Ограничения: основной рынок — Аргентина и другие страны Латинской Америки, функциональность зависит от юрисдикции.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; доход — комиссии за операции купли-продажи по тарифам платформы",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Ripio",
+    "developerCountry": "Аргентина",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "испанский",
+      "english"
+    ],
+    "regions": [
+      "Аргентина",
+      "Латинская Америка"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка — расхождений нет (openSource=false, лицензия и репозиторий пустые — согласовано). Год 2013 (старт как BitPagos) соответствует описанию; рейтинги, последний релиз и масштаб пользователей по вебу не перепроверены (запись не входила в выборку из трёх).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Lemon Cash",
+    "slug": "lemon-cash",
+    "website": "https://lemon.me",
+    "category": "crypto",
+    "descriptionShort": "Lemon — аргентинский крипто-кошелёк и финтех-приложение, запущенное в 2019 году как первый в стране «двойной кошелёк» (песо + криптовалюты). Предлагает карту Visa с кэшбэком в биткоине, ежедневный доход на баланс и инвестиции в криптовалюты и акции США. Заявляет более 5,5 млн пользователей и активно расширяется в Латинской Америке.",
+    "descriptionLong": "Lemon Cash (lemon.me) — аргентинский финтех, основанный в 2019 году Марсело Кавадзоли. Приложение «Lemon - Billetera Virtual» объединяет счёт в песо и криптокошелёк, покупку и продажу Bitcoin и других активов, инвестиции в акции США (10 000+ компаний), ежедневный доход на баланс, QR-платежи, оплату счетов и переводы из-за рубежа. Фирменная фишка — карта Lemon Visa (виртуальная и физическая) с кэшбэком в биткоине; в Аргентине также запущена первая кредитная карта, обеспеченная биткоином. В 2025 году компания закрыла раунд B на $20 млн (всего привлечено свыше $66 млн) и расширяется в Латинской Америке — в частности, в Перу, где ожидает более 2 млн пользователей к 2026 году.\nВторая по величине криптобиржа Аргентины (более 5,5 млн пользователей). Ограничения: некоторые функции (например, международные платежи без налогов) доступны только в Аргентине; это кастодиальный сервис.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение и базовый счёт бесплатны; доход — комиссии на операции и условия карт Visa (детали на сайте)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Lemon Cash (Lemon App / Lemoncash)",
+    "developerCountry": "Аргентина",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Visa"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "испанский",
+      "english"
+    ],
+    "regions": [
+      "Аргентина",
+      "Перу",
+      "Латинская Америка"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка — расхождений нет. Пограничное поле: Visa в integrations — карточная сеть, а не сервис обмена данными; оставлено как элемент платёжной платформы. Заявленные 5,5 млн пользователей, раунд B 2025 и присутствие в Перу по вебу не перепроверены (запись не входила в выборку из трёх).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "social-media",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Buenbit",
+    "slug": "buenbit",
+    "website": "https://www.buenbit.com",
+    "category": "crypto",
+    "descriptionShort": "Buenbit — латиноамериканская криптоплатформа из Аргентины (основана в 2018 году) для покупки цифровых долларов, стейблкоинов и криптовалют с доходом на баланс. В конце 2025 года приобретена платформой Nexo, с апреля 2026 года пользователи мигрируют в Nexo, карта Buenbit отключена. Приложение фактически сворачивается.",
+    "descriptionLong": "Buenbit — криптобиржа и кошелёк, основанная в 2018 году в Буэнос-Айресе; работала в Аргентине и Перу, позволяя покупать «цифровые доллары» и стейблкоины с начислением дохода на баланс, и была зарегистрирована аргентинским регулятором CNV. С момента основания платформа обработала более $2 млрд оборота; в июле 2021 года привлекла $11 млн раунда A для экспансии по Латинской Америке.\nВ декабре 2025 года компания была приобретена криптоплатформой Nexo (сумма сделки оценивалась СМИ примерно в $30 млн). С 1 апреля 2026 года начался принудительный перенос счетов: при входе в приложение пользователи видят уведомление о переводе аккаунта в Nexo, карта Buenbit автоматически отключается (объявление от 31 марта 2026 года). Фактически самостоятельное приложение прекращает существование — это ограничение и ключевая особенность текущего статуса записи.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение было бесплатным; комиссии за операции — по тарифам платформы; после поглощения Nexo условия переходят к Nexo",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Buenbit (с декабря 2025 года принадлежит Nexo)",
+    "developerCountry": "Аргентина",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "discontinued",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Nexo"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "испанский"
+    ],
+    "regions": [
+      "Аргентина",
+      "Перу"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка — расхождений нет; status=discontinued согласуется с описанием (покупка Nexo в декабре 2025, принудительный перенос счетов с 1 апреля 2026). Факты сделки и сроков миграции по вебу не перепроверены (запись не входила в выборку из трёх); Nexo в integrations — следствие поглощения, а не классическая интеграция.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "belo",
+    "slug": "belo",
+    "website": "https://belo.app",
+    "category": "crypto",
+    "descriptionShort": "belo — аргентинский мультивалютный кошелёк с виртуальной и физической картой, ориентированный на международные платежи. Позволяет получать платежи из-за рубежа, переводить и тратить деньги в 30+ странах. Заявляет более 3 млн пользователей в Аргентине, популярен у фрилансеров и удалённых работников.",
+    "descriptionLong": "belo (belo.app) — «глобальный» мультивалютный цифровой кошелёк аргентинского происхождения (запущен около 2021 года). Приложение для Android и iOS сочетает крипто- и фиатные счета: можно получать платежи из-за рубежа, отправлять деньги более чем в 30 стран, покупать криптовалюты, платить виртуальной и физической картой; для пользователей в Аргентине заявлены выгодные курсы. Сервис регистрируется по документу, удостоверяющему личность, из списка поддержанных стран (справка help.belo.app).\nВ Instagram компания заявляет более 3 млн пользователей в Аргентине. Позиционирование — фрилансеры и удалённые сотрудники, получающие доход в валюте. Ограничения: доступные функции сильно зависят от страны residency; это кастодиальный сервис.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; доход — комиссии и спреды на операции, условия карт (детали на сайте)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "belo",
+    "developerCountry": "Аргентина",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "multiCurrency",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "испанский",
+      "english"
+    ],
+    "regions": [
+      "Аргентина",
+      "Латинская Америка",
+      "глобально (отправка в 30+ стран)"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка — расхождений нет. Масштаб 1M-10M опирается только на заявление компании (Instagram, 3+ млн пользователей) — независимого подтверждения нет. Год 2021, регионы и рейтинги по вебу не перепроверены (запись не входила в выборку из трёх).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Chivo Wallet",
+    "slug": "chivo-wallet",
+    "website": "https://www.chivowallet.com",
+    "category": "crypto",
+    "descriptionShort": "Chivo Wallet — государственный биткоин-кошелёк Сальвадора, запущенный в 2021 году вместе с законом о Bitcoin. Позволяет бесплатно отправлять и получать биткоины и доллары США, снимать наличные в сети банкоматов Chivo. В 2026 году государство продало контрольную долю американской компании Linguard Labs, готовится частный перезапуск.",
+    "descriptionLong": "Chivo Wallet — официальный кошелёк правительства Сальвадора для Bitcoin и доллара США, запущенный в сентябре 2021 года в рамках закона о Bitcoin; привлекателен бесплатными переводами BTC и USD между сальвадорцами, сетью банкоматов Chivo в Сальвадоре и США, а на старте — бонусом $30 в биткоинах (отменён в 2024 году). После соглашения с МВФ обязательный приём биткоина был отменён, государство объявило о выходе из крипто-экосистемы и продаже кошелька; обновления и государственные стимулы прекратились.\nПо данным на октябрь 2026 года, правительство продало контрольную долю американской компании Linguard Labs (Калифорния; сделка, по сообщениям прессы, исполнена 20 мая 2026 года) и объявило о публично-частном партнёрстве по перезапуску Chivo как платёжной платформы с бесплатными переводами из США. Приложение (текущая версия 3.1.0) всё ещё доступно в Google Play и App Store. Ограничения: полезен прежде всего в Сальвадоре; репутация испорчена техническими проблемами запуска и отменой государственных бонусов; будущее развитие зависит от нового владельца.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение и переводы Bitcoin/доллар между пользователями — бесплатно; без подписок",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Правительство Сальвадора; с 2026 года — Linguard Labs (контрольная доля)",
+    "developerCountry": "Сальвадор",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2025,
+    "latestVersion": "3.1.0",
+    "status": "unknown",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "испанский",
+      "english"
+    ],
+    "regions": [
+      "Сальвадор",
+      "США (переводы и банкоматы)"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: веб-проверка — продажа контрольной доли Linguard Labs подтверждена (анонс около 9 октября 2026, исполнение во 2 квартале 2026, публично-частное партнёрство с сохранением миноритарной доли государства, перезапуск с бесплатными переводами из США); версия 3.1.0 в App Store датирована 27.08.2025, поэтому yearLatestRelease=2025 (было null); status изменён с active на unknown: обновлений с августа 2025 нет, приложение ещё доступно в сторах, но активная разработка не подтверждена (для discontinued недостаточно двух лет без поддержки). Сомнения: рейтинг App Store по поиску ~3.6-3.8, точное значение со страницы стора не снято — оставлено null.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Gemini",
+    "slug": "gemini",
+    "website": "https://www.gemini.com",
+    "category": "crypto",
+    "descriptionShort": "Gemini — нью-йоркская криптобиржа братьев Уинклвоссов с упором на безопасность и регулирование. Приложение позволяет покупать, продавать и хранить криптовалюты, есть продвинутый терминал ActiveTrader, стейкинг, кредитная карта Gemini. В 2025 году компания провела IPO на Nasdaq.",
+    "descriptionLong": "Gemini — криптовалютная биржа и кастодиальный кошелёк, основанная в 2014 году Кэмероном и Тайлером Уинклвоссами в Нью-Йорке; известна ставкой на соответствие требованиям регулятора Нью-Йорка (NYDFS) и безопасность. Мобильное приложение «Gemini: Buy Crypto & Bitcoin» (Android/iOS) позиционируется как «супер-апп»: простая покупка и продажа криптовалют, расширенная торговля через ActiveTrader, стейкинг, кредитная карта Gemini, а в 2025–2026 годах — также рынки предсказаний через дочернюю структуру. В августе-сентябре 2025 года компания провела IPO на Nasdaq (около $317 млн привлечений, выручка за 2024 год — $142,2 млн).\nМонетизация — комиссии за сделки: удобный (простой) интерфейс берёт базовую комиссию около 0,50%, тарифы ActiveTrader ниже; есть отдельный тариф для деривативов. Рейтинги приложения: ~4,8 в App Store и ~3,9 в Google Play по обзорам 2026 года. Ограничения: доступность продуктов зависит от юрисдикции; это кастодиальная платформа.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссия простого интерфейса ~0,50% за сделку, тарифы ActiveTrader ниже; отдельная сетка для деривативов (gemini.com/fees)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Gemini Space Station, LLC (Gemini Trust Company)",
+    "developerCountry": "США",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "stakingDeFi"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально (доступность зависит от страны)"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка — расхождений нет; api=yes и pricingUrl (gemini.com/fees) соответствуют публично известным данным. Сомнения: рейтинги 4.8 (App Store) и 3.9 (Google Play) со страниц сторов не перепроверены; юридическая форма материнской компании после IPO 2025 (Gemini Space Station LLC или Inc.) не уточнена (запись не входила в выборку из трёх).",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 3.9,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.gemini.com/fees",
+    "minRequirements": null
+  },
+  {
+    "name": "Kraken",
+    "slug": "kraken",
+    "website": "https://www.kraken.com",
+    "category": "crypto",
+    "descriptionShort": "Kraken — старейшая действующая американская криптобиржа, основанная в 2011 году (публично запущена в 2013). Приложение позволяет торговать 500+ криптовалютами, делать ставки (стейкинг), торговать фьючерсами, а с 2025 года — и пользоваться платёжным приложением Krak. Заявляет более 13 млн клиентов по всему миру.",
+    "descriptionLong": "Kraken — криптобиржа, основанная Джесси Пауэллом в 2011 году и публично запущенная в 2013 году; одна из самых долго работающих площадок отрасли. Мобильные приложения (Kraken для розничных пользователей и Kraken Pro для трейдеров) дают доступ к торговле сотнями криптовалют, стейкингу и фьючерсам; в 2025 году платформа расширилась за пределы крипто — в акции, фьючерсы и запустила отдельное P2P-платёжное приложение Krak (доступно в 160+ странах, переводы в крипто- и фиатных валютах). По данным Википедии, у биржи около 15 млн пользователей; сам Kraken говорит о «более 13 млн клиентов».\nМонетизация — комиссии за торговлю (мейкер/тейкер) и маржа продуктов; публичный REST/WebSocket API подтверждён документацией биржи. Ограничения: набор продуктов и доступность зависят от юрисдикции; это кастодиальная платформа.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссии мейкер/тейкер по тарифам биржи (см. kraken.com/fees), отдельные тарифы для Pro и деривативов",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Kraken (Payward, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "stakingDeFi"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: формальная проверка по схеме пройдена; поиск даёт официальную страницу комиссий kraken.com/features/fee-schedule — pricingUrl обновлён с /features/fees; сам kraken.com из песочницы не открылся (таймаут), живость ссылки напрямую не проверена. api=yes и userScale >10M (13+ млн клиентов) согласуются с открытыми данными; рейтинги сторов не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.kraken.com/features/fee-schedule",
+    "minRequirements": null
+  },
+  {
+    "name": "Strike",
+    "slug": "strike",
+    "website": "https://strike.me",
+    "category": "crypto",
+    "descriptionShort": "Strike — биткоин-приложение на Lightning Network от компании Zap (основатель Джек Маллерс, 2019 год). Позволяет покупать биткоин от $1, мгновенно переводить деньги с минимальными комиссиями и получать зарплату в биткоинах. Доступно пользователям в 95+ странах.",
+    "descriptionLong": "Strike — платёжное приложение на базе Bitcoin Lightning Network, анонсированное Джеком Маллерсом (компания Zap) в 2019 году. Приложение позволяет покупать биткоин от $1, отправлять и получать мгновенные переводы по Lightning Address с низкими комиссиями, выводить на кошельки бесплатно и конвертировать зарплату в BTC (функция «get paid in bitcoin»). В 2023 году Strike объявил о глобальной экспансии (доступность для ~3 млрд человек в 65+ странах), к 2024-2025 годам заявляется присутствие в 95+ странах; в 2024 году сервис запустился в Великобритании.\nМонетизация — спред на покупку биткоина и комиссии на отдельные операции, при этом P2P-переводы заявлены без комиссии. Ограничения: функциональность фиата (банковские счёта, зарплата) зависит от страны (прежде всего США и ряд других рынков); это кастодиальный сервис.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; покупка BTC от $1; P2P-переводы без комиссии по данным сервиса; спред/комиссии на покупку криптовалюты",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Strike (Zap Solutions, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Bitcoin Lightning Network"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "испанский"
+    ],
+    "regions": [
+      "США",
+      "Латинская Америка",
+      "глобально (95+ стран, набор функций зависит от страны)"
+    ],
+    "verificationNotes": "Контроль 2026-11-02: схемная и перекрёстная проверка — расхождений нет. Сомнение: yearCreated 2019 соответствует анонсу продукта, публичный запуск мог состояться в 2020 — по вебу не перепроверено (запись не входила в выборку из трёх). Bitcoin Lightning Network в integrations — сеть, а не сервис; оставлено как ключевая технология.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

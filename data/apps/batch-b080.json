@@ -1,0 +1,790 @@
+[
+  {
+    "name": "Sharemoney",
+    "slug": "sharemoney",
+    "website": "https://www.sharemoney.com",
+    "category": "payments",
+    "descriptionShort": "Сервис международных денежных переводов из США для частных лиц, работающий под брендом группы Omnex. Отправляет деньги в более чем 30 стран — с доставкой наличными в пунктах выдачи, на банковский счёт, в мобильные кошельки или на дом. Отличается фиксированными низкими комиссиями (первый перевод бесплатный) и поддержкой на нескольких языках.",
+    "descriptionLong": "Sharemoney позволяет отправлять переводы из США в страны Латинской Америки, Африки и Азии (Доминиканская Республика, Мексика, Колумбия, Бразилия, Вьетнам, Сьерра-Леоне, Гана, Нигерия, Филиппины и др.). Получатель может забрать деньги наличными в более чем 175 000 пунктов (Caribe Express, OXXO, Soriana и др.), получить зачисление на счёт в банках-партнёрах, на мобильный кошелёк (GCash, bKash, MTN, Orange Money, Wave и др.) или доставку на дом в отдельных странах. Доступны отслеживание перевода, повторная отправка в один тап, уведомления и промо-скидки на комиссию.\n\nСервис работает по лицензии Money Service Business в США (регуляторы — NYDFS, Департамент банков Техаса, FinCEN), оплата — дебетовой или кредитной картой. Поддержка — чат в приложении и по WhatsApp, а также бесплатный телефон на английском, испанском, вьетнамском, португальском и французском. Компания заявляет о более чем $25 млрд отправленных средств и рейтинге 4.6 на Trustpilot (4000+ отзывов). Приложения доступны для iOS и Android; сайтовая отправка доступна через sharemoney.com. Интерфейс — на восьми языках.",
+    "pricingModel": "free-trial",
+    "priceDetails": "Первый перевод бесплатно; далее комиссия от $3.99 за каждые $100–$200 (зависит от страны, валюты и способа оплаты); ежемесячный купон $1 на скидку",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Sharemoney Inc. (Omnex Group, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.7.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Caribe Express",
+      "OXXO",
+      "Soriana",
+      "GCash",
+      "bKash",
+      "GrabPay",
+      "Maya",
+      "MTN",
+      "Orange Money",
+      "Wave"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish",
+      "portuguese",
+      "french",
+      "vietnamese",
+      "dutch",
+      "german",
+      "italian"
+    ],
+    "regions": [
+      "США",
+      "Латинская Америка",
+      "Африка",
+      "Азия"
+    ],
+    "verificationNotes": "Схема проверена скриптом (.qa-tmp/validate_b080.py). По вебу: App Store (id1176560273) — версия 2.7.0, обновлена 10.10.2026, рейтинг 4.8, около 2 тыс. оценок (в записи было 2.6/4.7/924 — исправлено), продавец Sharemoney Inc., iOS 13.0+, 8 языков интерфейса — совпадает с полем languages. Сайт: «zero fees on your first transfer» — первый перевод бесплатно подтверждён. dataMonetization=data-sharing подтверждён privacy policy (sharemoney.com/us/en/privacy-policy): передача данных рекламным партнёрам для показа рекламы по истории посещений и партнёрам совместного маркетинга (продажа данных при этом отрицается). userScale снижен 1M-10M→unknown: источник на 1M+ пользователей не найден. Не перепроверены: 175 тыс. пунктов выдачи, $25 млрд объёма, Trustpilot 4.6/4000+ отзывов.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": 2000,
+    "dataMonetization": "data-sharing",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 13.0+; iPadOS 13.0+"
+  },
+  {
+    "name": "Viamericas",
+    "slug": "viamericas",
+    "website": "https://www.viamericas.com",
+    "category": "payments",
+    "descriptionShort": "Американский оператор денежных переводов, работающий с 2000 года, с тысячами агентских пунктов в США и сетью более 100 000 точек выплат по миру. Его потребительское приложение ViaNex позволяет отправлять деньги из США более чем в 90 стран. Помимо переводов компания занимается оплатой счетов, пополнением телефонов и процессингом чеков.",
+    "descriptionLong": "Viamericas Corporation (штаб-квартира в Бетесде, Мэриленд) обслуживает коридоры в Латинскую Америку, Азию и Африку — по данным сайта, сеть охватывает более 100 000 точек оплаты в более чем 80 странах. Мобильное приложение ViaNex (iOS, Android) даёт отправлять деньги из США круглосуточно с низкими комиссиями и курсом рядом с рыночным; по данным независимых обзоров, наценка на обменный курс составляет примерно 1,07–3,85% в зависимости от страны. Через приложение также доступны оплата счетов и пополнение мобильных счетов.\n\nКомпания развивает и B2B-направление: ViaNex предлагает набор API, через которые агенты, банки и партнёры подключаются к сети Viamericas (переводы, bill pay, top-up, комплаенс). Потребительское приложение обновляется нерегулярно (последняя версия 1.40.13 вышла в июле 2025 года) и имеет мало оценок в App Store, поэтому основной канал сервиса — агентская сеть и онлайн-отправка через сайт.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия за перевод зависит от коридора и способа оплаты; наценка к обменному курсу ~1,07–3,85% (по независимым обзорам)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Viamericas Corporation",
+    "developerCountry": "США",
+    "yearCreated": null,
+    "yearLatestRelease": 2025,
+    "latestVersion": "1.40.13",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Латинская Америка",
+      "Азия",
+      "Африка"
+    ],
+    "verificationNotes": "Схема проверена скриптом. По вебу: corporate.viamericas.com (www.viamericas.com редиректит туда) — 100 000+ точек выплат в 80+ странах ✓; ViaNex — цифровой канал и «full set of APIs» для агентов и партнёров → api=yes оставлен, но API партнёрский (B2B), не self-serve. App Store (id1179485598): Vianex Money Transfer, версия 1.40.13 от 29.07.2025, рейтинг 4.0 (4 оценки), iOS 13.0+, язык english — совпадает с записью. yearCreated 2000→null: 2000 — год основания компании, а не приложения; ViaNex анонсирован в окт. 2016 (PR Newswire), история версий App Store видна с дек. 2017, точный год первого релиза не подтверждён. Сомнительно: status=active при том, что приложение не обновлялось ~16 мес. (сервис жив, новости 2025 г.); googlePlayRating=1.9 взят из поисковой выдачи (страница Play напрямую не открылась). Имя записи «Viamericas» vs официальное имя приложения «Vianex Money Transfer» — оставлено для согласованности каталога, требует решения владельца.",
+    "appStoreRating": 4.0,
+    "googlePlayRating": 1.9,
+    "ratingsCount": 4,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 13.0+"
+  },
+  {
+    "name": "Pangea",
+    "slug": "pangea",
+    "website": "https://pangeamoneytransfer.com",
+    "category": "payments",
+    "descriptionShort": "Приложение для денежных переводов из США в 24 страны Латинской Америки, Азии, Африки и Европы с комиссией, зависящей от коридора и способа оплаты. Позиционирует отправку «менее чем за 30 секунд» с минимальным количеством формальностей и отслеживанием в реальном времени. С 2021 года принадлежит Enova International.",
+    "descriptionLong": "Pangea: Smart Money Transfers (ранее Pangea Money Transfer, основана в 2012 году в Чикаго) позволяет отправителям из США переводить деньги в 24 страны — основные коридоры Мексика, Доминиканская Республика и другие страны Латинской Америки, а также Филиппины и ряд стран Азии и Африки. В приложении доступны первый перевод без комиссии для новых клиентов (далее комиссия зависит от страны назначения и способа оплаты — калькулятор на сайте), оплата с банковского счёта или картой (за кредитную карту возможна надбавка), отслеживание статуса и повторная отправка в один тап.\n\nКомпания была куплена Enova International в марте 2021 года и продолжает работать как платёжная платформа; в июне 2026 года прошёл ребрендинг в «Pangea: Smart Money Transfers». Приложения доступны для iOS и Android, отправка возможна и через сайт (app.pangeamoneytransfer.com). Продукт ориентирован на частных отправителей-мигрантов; публичной статистики по числу пользователей компания не раскрывает (App Store — около 39 тыс. оценок, Google Play — свыше 15 тыс. отзывов, Trustpilot 4.5 из более чем 4 тыс. отзывов).",
+    "pricingModel": "free-trial",
+    "priceDetails": "Первый перевод без комиссии (для новых клиентов); далее комиссия зависит от страны назначения и способа оплаты (калькулятор на сайте); возможна надбавка за оплату кредитной картой",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Pangea Universal Holdings, Inc. (Enova International)",
+    "developerCountry": "США",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": "10.37.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Cebuana Lhuillier"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "spanish",
+      "chinese"
+    ],
+    "regions": [
+      "США",
+      "Латинская Америка",
+      "Азия",
+      "Африка"
+    ],
+    "verificationNotes": "Схема проверена скриптом. По вебу: сайт работает (© 2026, ребрендинг «Pangea: Smart Money Transfers» в июне 2026); App Store (id905853115) — версия 10.37.0, обновлена за несколько дней до проверки, рейтинг 4.8/39 тыс. оценок, продавец Pangea Universal Holdings, Inc., iOS 15.1+, языки english/spanish/chinese — совпадает с записью. Исправлено по сайту: «фиксированная комиссия $2.95 независимо от суммы» не подтверждена (FAQ: комиссия зависит от страны и способа оплаты, первый перевод без комиссии); «более чем в 40 стран» → 24 страны (FAQ сайта); добавлена платформа web (регистрация и отправка онлайн через app.pangeamoneytransfer.com); заполнен googlePlayRating=4.8. Не перепроверены: Google Play напрямую (страница не открылась, рейтинг из поисковой выдачи), «свыше 15 тыс. отзывов» в Google Play, Trustpilot 4.5/4000+.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 4.8,
+    "ratingsCount": 39420,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  },
+  {
+    "name": "Instarem",
+    "slug": "instarem",
+    "website": "https://www.instarem.com",
+    "category": "payments",
+    "descriptionShort": "Сервис трансграничных переводов и мультивалютных платежей, запущенный в Сингапуре в 2014 году под именем InstaReM. Входит в платёжную компанию Nium и остаётся её потребительским брендом: переводы по низкому проценту с курсом, близким к среднерыночному. В приложение также встроена мультивалютная карта amaze.",
+    "descriptionLong": "Instarem позволяет частным лицам отправлять деньги по международным коридорам (Азия — прежде всего Сингапур, Гонконг, Индия, Малайзия; с 2022 года и из США — в Индию, Мексику, на Филиппины, в Китай и Японию; а также из ЕС, Великобритании и Австралии). Модель ценообразования — прозрачный процент от суммы (в зависимости от коридора примерно 0,25–0,6%) и обменный курс, близкий к среднерыночному, без скрытых наценок.\n\nОтдельное направление — карта и сервис amaze: виртуальная и физическая мультивалютная карта, объединяющая другие карты пользователя, без комиссий за конвертацию валюты при расходах за рубежом и с кэшбэком; в приложении есть amaze Wallet и amaze Link. Бизнес-пользователям доступны массовые выплаты. Инфраструктура обслуживается материнской компанией Nium Pte Ltd (Сингапур). Приложения — для iOS и Android, отправка доступна и через сайт. Число пользователей публично не раскрывается; в App Store у приложения менее тысячи оценок.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия за перевод ~0,25–0,6% от суммы в зависимости от коридора; карта amaze — без комиссий за конвертацию валюты; регулярные промо-акции для новых пользователей",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Instarem (Nium Pte Ltd)",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.19.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Сингапур",
+      "Индия",
+      "США",
+      "ЕС",
+      "Великобритания",
+      "Австралия",
+      "Гонконг",
+      "Малайзия"
+    ],
+    "verificationNotes": "Схема проверена скриптом (validate_b080.py); глубокой веб-проверки не было — запись не входила в выборку из 3. Внутренних противоречий не найдено: features из списка схемы, platforms заполнены, цены заданы процентами. Сомнительно: pricingModel=freemium — перечисление схемы плохо описывает пошлинную модель переводов; userScale=unknown и googlePlayRating=null при существующем приложении в Google Play — пробел данных, а не ошибка.",
+    "appStoreRating": 3.8,
+    "googlePlayRating": null,
+    "ratingsCount": 689,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  },
+  {
+    "name": "WorldFirst",
+    "slug": "worldfirst",
+    "website": "https://www.worldfirst.com",
+    "category": "payments",
+    "descriptionShort": "Мультивалютная платёжная платформа для малого и среднего бизнеса, фрилансеров и продавцов на маркетплейсах, основанная в Лондоне в 2004 году. Позволяет получать выручку на локальные реквизиты в 20+ валютах, платить поставщикам и менять валюту по конкурентному курсу. С 2019 года входит в Ant Group (Ant International).",
+    "descriptionLong": "WorldFirst (World Account) даёт бизнесу мультивалютные счета с локальными реквизитами для приёма платежей от покупателей и маркетплейсов (заявлено о подключении к 120+ маркетплейсам), платежи поставщикам (в том числе в Китай) в 100+ валютах по 210+ странам и регионам, обмен валюты и мгновенные переводы между своими счетами. По данным компании, к октябрю 2025 года она обслужила более 1,2 млн клиентов, а всего с 2004 года — свыше миллиона бизнесов с объёмом переводов более $500 млрд.\n\nСовременное мобильное приложение «WorldFirst: Global Payments» вышло в августе 2024 года (iOS и Android), основная работа с платформой ведётся через веб-интерфейс. Владелец — Ant Group через Ant International (Сингапур); штаб-квартира и юрлицо — в Великобритании (World First Services Limited). Комиссии зависят от операции и коридора и единым прайсом не публикуются; базовое обслуживание счёта бесплатное. Ориентирована на продавцов Amazon, eBay и других маркетплейсов, агентств и фрилансеров, а не на частные переводы.",
+    "pricingModel": "freemium",
+    "priceDetails": "Открытие и обслуживание мультивалютного счёта — бесплатно; комиссии за приём платежей, выплаты и конвертацию зависят от операции и коридора (публикуются в тарифах на сайте)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "World First Services Limited (Ant Group / Ant International)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2004,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.28.1",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "clientPayments",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "polish",
+      "chinese",
+      "turkish"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схема проверена скриптом; глубокой веб-проверки не было. Исправлено: убран feature p2pTransfers — противоречит собственному описанию записи (платформа бизнес-платежей и расчётов с маркетплейсами, «а не на частные переводы»). Сомнительно: multiUser=teams не подтверждено источником; userScale=1M-10M опирается на заявление компании (1,2 млн клиентов к окт. 2025); languages (english/polish/chinese/turkish) не перепроверены; googlePlayRating не заполнен.",
+    "appStoreRating": 4.38,
+    "googlePlayRating": null,
+    "ratingsCount": 90,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 14.0+"
+  },
+  {
+    "name": "CurrencyFair",
+    "slug": "currencyfair",
+    "website": "https://www.currencyfair.com",
+    "category": "payments",
+    "descriptionShort": "Ирландский сервис международных переводов и обмена валют, основанный в 2009 году в Дублине. Уникальная особенность — биржа обмена, где встречные заявки пользователей сопоставляются между собой, что даёт курс лучше банковского. Также доступен обычный режим перевода с фиксированной комиссией.",
+    "descriptionLong": "CurrencyFair позволяет клиентам из Великобритании, ЕС и Австралии переводить деньги в десятки стран: средства можно обменять через P2P-биржу (пользователь сам задаёт курс, и заявка сопоставляется со встречной) либо мгновенно по курсу сервиса с небольшой наценкой. Тариф — фиксированная комиссия €3 (или эквивалент в валюте) за перевод плюс в среднем около 0,45% к среднерыночному курсу; компания заявляет о накопленном объёме обменов более €18,5 млрд.\n\nСервис работает через веб-интерфейс и мобильные приложения (iOS — с 2015 года, Android), деньги зачисляются на банковские счета получателей. Целевая аудитория — физлица и малый бизнес с регулярными международными платежами (переезды, ипотеки за рубежом, оплаты поставщикам). Доступна регистрация корпоративных счетов. Интерфейс — на английском, французском и немецком.",
+    "pricingModel": "freemium",
+    "priceDetails": "Фиксированная комиссия €3 (или эквивалент) за перевод + наценка ~0,45% к среднерыночному курсу; на бирже P2P можно назначать свой курс",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CurrencyFair Limited",
+    "developerCountry": "Ирландия",
+    "yearCreated": 2009,
+    "yearLatestRelease": 2026,
+    "latestVersion": "11.4.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french",
+      "german"
+    ],
+    "regions": [
+      "Великобритания",
+      "ЕС",
+      "Австралия"
+    ],
+    "verificationNotes": "Схема проверена скриптом; глубокой веб-проверки не было. Внутренне непротиворечиво: фикс. комиссия €3 указана с валютой, p2pTransfers оправдан P2P-биржей обмена. Сомнительно (не перепроверено по вебу): год выхода iOS-приложения 2015, наценка ~0,45%, объём €18,5 млрд, рейтинг 4.38/110 оценок; googlePlayRating не заполнен.",
+    "appStoreRating": 4.38,
+    "googlePlayRating": null,
+    "ratingsCount": 110,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "NALA",
+    "slug": "nala",
+    "website": "https://www.nala.com",
+    "category": "payments",
+    "descriptionShort": "Приложение для денежных переводов из США, Великобритании и ЕС в Африку (а также в Индию) с нулевой комиссией за перевод. Основано выходцем из Танзании, развивается после Y Combinator. Зарабатывает не на комиссиях, а на небольшой марже в обменном курсе и на B2B-платформе Rafiki.",
+    "descriptionLong": "NALA (NALA INC) позволяет отправлять деньги в Кению, Танзанию, Уганду, Руанду, Нигерию и другие африканские страны и в Индию. Деньги приходят на мобильные кошельки (M-Pesa, MTN MoMo, Orange Money) и банковские счета, часто в течение минут. Комиссия за перевод — нулевая: выручка формируется за счёт разницы обменного курса (курс зависит от суммы перевода) и B2B-платёжной платформы Rafiki с собственными платёжными рельсами для расчётов бизнеса с Африкой.\n\nКомпания основана предпринимателем Бенджамином Фернандесом; стартовав как локальное P2P-приложение в Танзании, после Y Combinator она переключилась на международные переводы. В июле 2024 года NALA привлекла $40 млн серии A, а по данным на конец 2024 года имела более 500 000 зарегистрированных клиентов. Приложения доступны для iOS и Android; интерфейс — на английском и французском. Часть функций (например, накопительные продукты) доступна не на всех рынках.",
+    "pricingModel": "free",
+    "priceDetails": "Комиссия за перевод 0; заработок на марже обменного курса (курс зависит от суммы и коридора)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "NALA INC",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.1.334",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "M-Pesa",
+      "MTN MoMo",
+      "Orange Money"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french"
+    ],
+    "regions": [
+      "США",
+      "Великобритания",
+      "ЕС",
+      "Африка",
+      "Индия"
+    ],
+    "verificationNotes": "Схема проверена скриптом. По вебу: NALA основана Бенджамином Фернандесом (Танзания); источники датируют основание 2017–2018 (Ventureburn — июнь 2017, YC-приём и Seedstars — конец 2018), поэтому yearCreated исправлен 2021→2018: 2021 — это запуск переводов из США после YC, а не первая версия приложения. Раунд $40 млн подтверждён поиском. Сомнительно: pricingModel=free (переводы без комиссии, заработок на марже курса — схема enum не имеет pay-per-use); «500 000+ клиентов на конец 2024», languages english/french и version 1.1.334 не перепроверены.",
+    "appStoreRating": 4.78,
+    "googlePlayRating": null,
+    "ratingsCount": 5681,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  },
+  {
+    "name": "Afriex",
+    "slug": "afriex",
+    "website": "https://www.afriex.com",
+    "category": "payments",
+    "descriptionShort": "Приложение для мгновенных трансграничных переводов с нулевой комиссией, построенное на стейблкоин-инфраструктуре: средства конвертируются в стейблкоины и перемещаются через блокчейн. Работает по коридорам в Африку и между более чем 50 странами мира. Основано в 2019 году выходцами из Нигерии.",
+    "descriptionLong": "Afriex (Afriex Inc) позволяет отправлять деньги из США и других стран в Нигерию, Гану, Кению и десятки других стран, а также между пользователями приложения. Технически перевод проходит через конвертацию в стейблкоины (USDC/USDT), что даёт зачисление за секунды и нулевую комиссию при отправке ($50 или $5000 — комиссия $0); небольшой сбор берётся при выводе средств. Выручка формируется на разнице обменных курсов.\n\nКомпания основана в 2019 году (основатели Топе Алаби и Обиридж Джон), прошла Y Combinator и в 2022 году привлекла $10 млн серии A при оценке $60 млн. Заявляется о более чем 600 000 пользователей и обработанном объёме свыше $1 млрд. Приложения — для iOS и Android; интерфейс — на английском. Стейблкоин-механика пользователю не видна, напрямую криптовалютой приложение не оперирует.",
+    "pricingModel": "free",
+    "priceDetails": "Комиссия за перевод 0; небольшой сбор при выводе средств; заработок на разнице обменных курсов",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Afriex Inc",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "11.111.77",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Stripe"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "français",
+      "deutsch",
+      "amharic"
+    ],
+    "regions": [
+      "США",
+      "Африка",
+      "глобально"
+    ],
+    "verificationNotes": "Схема проверена скриптом. По вебу: afriex.com работает; в футере — «Afriex is a corporation registered in Delaware, USA» (FinCEN MSB, FINTRAC, лицензия ЦБ Нигерии) → developerCountry исправлен unknown→США; основатели Топе Алаби и Джон Обиридж, $10 млн Series A (Dragonfly Capital, 2022, оценка ~$60 млн) подтверждены Forbes/Wikipedia; 600 000+ пользователей и «50+ стран, zero fees» — по сайту (в записи было «40+», исправлено). languages расширен en/fr/de/am по языковому переключателю официального сайта (поддомены afriexapp.com); список языков приложения в сторе не проверен. integrations дополнен Stripe (обработчик пополнений кошелька в США по футеру сайта). Не перепроверены: «небольшой сбор при выводе средств», версия 11.111.77, статус в сторах.",
+    "appStoreRating": 4.74,
+    "googlePlayRating": null,
+    "ratingsCount": 8657,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  },
+  {
+    "name": "Chipper Cash",
+    "slug": "chipper-cash",
+    "website": "https://chippercash.com",
+    "category": "payments",
+    "descriptionShort": "Африканская финтех-платформа с бесплатными локальными P2P-переводами и трансграничными платежами между странами Африки, США и Великобритании. Работает в Гане, Нигерии, Руанде, Танзании, Уганде и других странах. Заявляет более 7 миллионов пользователей.",
+    "descriptionLong": "Chipper Cash (юрлицо Critical Ideas, Inc., Сан-Франциско) была основана в 2018 году Хамом Серунджоги и Майджидом Мужаледом. Приложение даёт бесплатные мгновенные P2P-переводы внутри стран присутствия, трансграничные переводы между африканскими странами и в США/Великобританию (с комиссией, зависящей от коридора), оплату счетов, покупку акций и криптоактивов в отдельных рынках, а также виртуальные карты. Монетизация — на трансграничных операциях и дополнительных сервисах, а не на локальных P2P.\n\nКомпания привлекла более $250 млн (серия C с оценкой свыше $2 млрд, 2021), а в 2025 году объявила о партнёрстве с Ripple для крипто-инфраструктуры трансграничных платежей. Приложения доступны для iOS и Android. Аудитория — физлица в Африке и африканская диаспора в США и Великобритании; в сервисе заявляется более 7 млн пользователей.",
+    "pricingModel": "freemium",
+    "priceDetails": "Локальные P2P-переводы бесплатны; комиссии на трансграничных коридорах и за дополнительные сервисы зависят от страны",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Critical Ideas, Inc. (Chipper Cash)",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.161.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Ripple"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Африка",
+      "США",
+      "Великобритания"
+    ],
+    "verificationNotes": "Схема проверена скриптом; глубокой веб-проверки не было. Внутренне непротиворечиво (основатели, юрлицо Critical Ideas, Inc. соответствуют открытым данным). Сомнительно (не перепроверено): партнёрство с Ripple (2025), «более 7 млн пользователей», оценка >$2 млрд, languages english; integrations=[Ripple] — скорее инфраструктурный партнёр, чем сервис обмена пользовательскими данными.",
+    "appStoreRating": 4.33,
+    "googlePlayRating": null,
+    "ratingsCount": 14614,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  },
+  {
+    "name": "Wave Mobile Money",
+    "slug": "wave-mobile-money",
+    "website": "https://www.wave.com",
+    "category": "payments",
+    "descriptionShort": "Сервис мобильных денег для Западной Африки (Сенегал, Кот-д’Ивуар, Мали, Буркина-Фасо и др.) с моделью «депозиты и снятия бесплатно, переводы — 1%». Первый франкоязычный африканский единорог. Заявляет 20+ миллионов активных пользователей в месяц и более 150 000 агентов.",
+    "descriptionLong": "Wave (основана в 2018 году Дрю Дурбином и Линкольном Квирком) предоставляет счёт мобильных денег через приложение и сеть агентов: внесение и снятие наличных у агентов Wave бесплатны, P2P-переводы стоят фиксированно 1% от суммы, бесплатны также оплата счетов и покупка эфирного времени. Модель вдвое-вчетверо дешевле конкурентов (Orange Money, MTN MoMo) и заставила их снижать тарифы. Доступны агенты для кассовых операций, бесплатная линия поддержки и приложение с интерфейсом на французском и английском.\n\nКомпания работает под надзором BCEAO (центральный банк стран Западноафриканского экономического и валютного союза) и имеет американскую корневую структуру (Сан-Франциско) с операциями в Западной Африке; в 2021 году привлекла $200 млн серии A и стала первым франкоязычным африканским единорогом. Заявляет более 20 млн активных пользователей в месяц. Отдельное приложение Wave для iOS позволяет отправлять деньги в Африку из США. Основной клиент — массовый пользователь без банковского счёта.",
+    "pricingModel": "freemium",
+    "priceDetails": "P2P-переводы — 1% от суммы; депозиты и снятия у агентов Wave — бесплатно; оплата счетов и покупка эфирного времени — бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Wave Mobile Money Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "26.10.28",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "french",
+      "english"
+    ],
+    "regions": [
+      "Западная Африка",
+      "Сенегал",
+      "Кот-д’Ивуар",
+      "Мали",
+      "Буркина-Фасо",
+      "Уганда",
+      "США"
+    ],
+    "verificationNotes": "Схема проверена скриптом. По вебу: юрлицо потребительского приложения исправлено на Wave Mobile Money Inc. — так в юридических условиях на wave.com и у продавца приложения в App Store; «Wave Global Employment Inc.» из записи — продавец приложения Wave Business, а не потребительского. В описании стора фигурирует и Гамбия (в regions нет, но «Западная Африка» её покрывает). Не перепроверены: 150 тыс. агентов, 20 млн+ активных пользователей в месяц, $200 млн Series A (2021), версия 26.10.28; приложение запущено в Сенегале в нояб. 2017 (LinkedIn), год 2018 в записи оставлен.",
+    "appStoreRating": 4.57,
+    "googlePlayRating": null,
+    "ratingsCount": 3546,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "KoronaPay",
+    "slug": "koronapay",
+    "website": "https://koronapay.com",
+    "category": "payments",
+    "descriptionShort": "Сервис онлайн-денежных переводов от российской платёжной системы «Золотая Корона»: переводы без открытия счёта более чем в 50 стран — по СНГ, в Азию и Турцию; европейское направление KoronaPay Europe закрыто в 2026 году. Комиссия зависит от коридора, на многих направлениях — 0%. Переводы доступны онлайн, в приложении и через банки-партнёры.",
+    "descriptionLong": "KoronaPay (переводы «Золотой Короны», разработчик — АО «Центр финансовых технологий», Новосибирск) позволяет отправлять переводы с банковской карты в десятки стран: СНГ (Казахстан, Узбекистан, Киргизия, Таджикистан и др.), Турцию, Китай, Вьетнам, страны Европы и другие. Получить деньги можно на карту (зачисление без комиссии), онлайн в приложении или наличными в пунктах обслуживания. Комиссия рассчитывается по стране, сумме, валюте и способу оплаты; на многих коридорах действует нулевая комиссия, в том числе при разнице валют оплаты и получения.\n\nМобильное приложение «Корона» доступно на iOS и Android с 2016 года и на 17 языках; сервис также интегрирован в банках и торговых сетях. В 2026 году KoronaPay Europe объявила об уходе с европейского рынка после санкций: новые переводы в Европе прекращены, лицензия кипрского регулятора отозвана в июле 2026 года; при этом сервис из России и в другие регионы продолжает работать, приложение активно обновляется (последняя версия — октябрь 2026 года). В российском App Store у приложения более 41 тысячи оценок.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия зависит от страны, суммы, валюты и способа оплаты; на многих коридорах 0%; зачисление получателю на карту без комиссии",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Золотая Корона (АО «Центр финансовых технологий»)",
+    "developerCountry": "Россия",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.208.1",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "русский",
+      "english",
+      "украинский",
+      "казахский",
+      "киргизский",
+      "узбекский",
+      "таджикский",
+      "азербайджанский",
+      "грузинский",
+      "румынский",
+      "турецкий",
+      "греческий",
+      "итальянский",
+      "французский",
+      "немецкий",
+      "испанский",
+      "китайский"
+    ],
+    "regions": [
+      "СНГ",
+      "Россия",
+      "Турция",
+      "Азия"
+    ],
+    "verificationNotes": "Схема проверена скриптом. По вебу: уход KoronaPay Europe с рынка Европы датируется 2026 годом, а не 2025 (Forbes.ru/Habr/plusworld: анонс в августе 2026, отзыв лицензии ЦБ Кипра 23.07.2026, новые переводы в Европе уже недоступны) — исправлено в описании, «Европа» убрана из regions. Статус active оставлен: сервис из России и по СНГ/Азии работает, приложение обновляется. Не перепроверены: 17 языков интерфейса, версия 2.208.1 (окт. 2026), 41 тыс. оценок в российском App Store, детали нулевой комиссии по коридорам.",
+    "appStoreRating": 4.38,
+    "googlePlayRating": null,
+    "ratingsCount": 41133,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "RemitBee",
+    "slug": "remitbee",
+    "website": "https://remitbee.com",
+    "category": "payments",
+    "descriptionShort": "Канадский сервис онлайн-переводов для диаспор, основанный в 2014 году в Миссиссоге (Онтарио). Переводы свыше 500 CAD бесплатны, для меньших сумм действует фиксированная комиссия. Также предлагает обмен валют и переводы оплаты обучения для студентов.",
+    "descriptionLong": "RemitBee позволяет отправлять деньги из Канады в 80+ стран (основные коридоры — Индия, Филиппины, Китай, страны Африки и Латинской Америки) с зачислением на банковские счета, мобильные кошельки и наличными. Базовое условие: переводы на сумму свыше 500 CAD — без комиссии, до этой суммы — фиксированная небольшая комиссия; наценка к обменному курсу оценивается независимыми обзорами примерно в 0,3–0,5%. Партнёрство с Visa Direct даёт мгновенные зачисления на карты.\n\nСервис позиционируется для иммигрантов, международных студентов (оплата обучения) и частых переводчиков; заявляет более 500 000 клиентов в Канаде. Доступен через веб-сайт и мобильные приложения (iOS и Android) на английском, французском, испанском и китайском. Компании принадлежит гарантия возврата и страхование переводов. Регистрация регулируется канадским законодательством о платёжных сервисах (FINTRAC).",
+    "pricingModel": "freemium",
+    "priceDetails": "Переводы свыше 500 CAD — бесплатно; до 500 CAD — фиксированная комиссия; наценка к курсу ~0,3–0,5%",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Remitbee Incorporated",
+    "developerCountry": "Канада",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.1.160",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Visa Direct"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "french",
+      "spanish",
+      "chinese"
+    ],
+    "regions": [
+      "Канада",
+      "Индия",
+      "Филиппины",
+      "Китай",
+      "Африка",
+      "Латинская Америка"
+    ],
+    "verificationNotes": "Схема проверена скриптом; глубокой веб-проверки не было. Внутренне непротиворечиво (порог бесплатного перевода 500 CAD указан с валютой). Сомнительно (не перепроверено): «более 500 000 клиентов», партнёрство с Visa Direct, языки english/french/spanish/chinese, версия 3.1.160; googlePlayRating не заполнен.",
+    "appStoreRating": 4.51,
+    "googlePlayRating": null,
+    "ratingsCount": 70,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.6+"
+  }
+]

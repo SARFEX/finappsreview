@@ -1,0 +1,707 @@
+[
+ {
+  "name": "PayBox",
+  "slug": "paybox",
+  "website": "https://www.payboxapp.com",
+  "category": "payments",
+  "descriptionShort": "PayBox — израильский цифровой кошелёк для переводов друзьям, групповых сборов и оплаты в магазинах. Позволяет держать баланс вне банка, открывать личные и общие «Box»-копилки и получать проценты на остаток. Принадлежит Bank Discount и работает только внутри Израиля.",
+  "descriptionLong": "Приложение сочетает P2P-переводы и социальные функции: можно отправлять запросы денег, создавать неограниченные по времени группы для сбора средств (видно, кто заплатил, а кому напомнить), открывать личный «Box» для накоплений или бюджета и совместный «Box» для общих расходов с картой для оплаты в магазинах и онлайн. Баланс в приложении приносит проценты (при соблюдении условий, максимальная сумма для начисления — 20 000 ₪). PayBox также выпускает бесплатную цифровую кредитную карту без годовой платы и предоставляет кредиты через партнёра KaL (до 200 000 ₪ на банковский счёт, срок 3–84 месяца, APR 8,25–18,15%). Интерфейс — на иврите, что затрудняет использование из-за рубежа. Компания основана в 2014 году, позднее приобретена Israel Discount Bank; соответствует стандарту PCI DSS Level 1.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение и переводы бесплатно; цифровая карта PayBox без платы за выпуск; кредиты через KaL — APR 8,25–18,15%, срок 3–84 месяца",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PayBox Payment Solutions Ltd. (принадлежит Israel Discount Bank)",
+  "developerCountry": "Израиль",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers",
+   "sharedAccess",
+   "goals",
+   "expenseTracking",
+   "budgeting",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "иврит"
+  ],
+  "regions": [
+   "Израиль"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по схеме пройдена (поля, типы, allowedValues, features). Веб-перепроверка не проводилась. Сомнения: сертификация PCI DSS Level 1, условия кредита через KaL (APR 8,25–18,15%) и максимум 20 000 ₪ для процентов — факты исследователя без независимой сверки; deviceSync=yes и multiUser=shared (общий «Box») правдоподобны, но не подтверждены документацией.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "PCI DSS Level 1"
+  ],
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Sparkle",
+  "slug": "sparkle",
+  "website": "https://sparkle.ng",
+  "category": "personal-finance",
+  "descriptionShort": "Sparkle — нигерийский цифровой банк (Sparkle MFB, лицензия Центрального банка Нигерии), открывающий счёт за несколько минут со смартфона. Предлагает платежи, сбережения, кредиты и инструменты управления деньгами. Позиционируется как «lifestyle bank» для нигерийцев.",
+  "descriptionLong": "Основана в 2019 году Узорой Дози (экс-CEO Diamond Bank); полноценные операции стартовали в 2020-м после получения лицензии CBN, в 2021-м привлечён seed-раунд $3,1 млн. Приложение позволяет открыть счёт без бумажных документов, совершать переводы и платежи, управлять картой, откладывать деньги и видеть сводку расходов за месяц («Month in View»). Есть отдельные инструменты для малого бизнеса. Работает по модели необанка с лицензией микрофинансового банка; доступен на Android и iOS. Оценки пользователей в Google Play со временем снизились (около 3,4 звезды по данным страницы разработчика), что говорит о смешанном опыте пользователей.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие счёта бесплатно; комиссия за некоторые переводы и обслуживание карт (точные тарифы на сайте не публиковались в собранных источниках)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Sparkle MFB (Sparkle Nigeria)",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers",
+   "goals",
+   "reportsAndCharts",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Нигерия"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по schema/criteria.json пройдена (поля, типы, allowedValues, features). Веб-перепроверка не проводилась. Сомнения: googlePlayRating 3,4 и категория personal-finance (можно считать payments) взяты из материалов исследователя без независимой сверки.",
+  "appStoreRating": null,
+  "googlePlayRating": 3.4,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Weyay",
+  "slug": "weyay",
+  "website": "https://www.weyaybank.com",
+  "category": "personal-finance",
+  "descriptionShort": "Weyay — первый полностью цифровой банк Кувейта, запущенный National Bank of Kuwait (NBK) для молодёжи. Счёт открывается в приложении за минуты по фото гражданского ID. Ориентирован на студентов и молодых людей от 15 лет.",
+  "descriptionLong": "Банк анонсирован NBK в ноябре 2021 года, сначала в бета-тестировании, затем в общем доступе. Приложение позволяет открыть счёт без визита в отделение (нужен гражданский ID Кувейта), совершать платежи и переводы через инфраструктуру NBK, а также копить автоматически: есть функция Round-up, округляющая покупки в пользу сбережений. В 2024 году добавлены персонализированные функции. Оценка в App Store около 4,7 при тысячах оценок; пользователи хвалят поддержку и простой интерфейс. Доступен только в Кувейте и только для владельцев гражданского ID; для детей 8–14 лет у NBK есть отдельный продукт Jeel.",
+  "pricingModel": "free",
+  "priceDetails": "Открытие и ведение счёта бесплатно; отдельные комиссии за операции могут применяться по тарифам банка (в собранных источниках не детализированы)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "National Bank of Kuwait (NBK)",
+  "developerCountry": "Кувейт",
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals",
+   "p2pTransfers",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "арабский",
+   "english"
+  ],
+  "regions": [
+   "Кувейт"
+  ],
+  "verificationNotes": "Контролёр (веб-проверка): сайт weyaybank.com, разработчик NBK (пакет приложения com.nbk.weyay), запуск в бете ноябрь 2021, платформы Android/iOS, отдельный продукт Jeel для детей 8–14 — подтверждены поиском (пресс-релиз NBK, fintechnews.ae от 25.11.2021). Не перепроверено напрямую: appStoreRating 4,7 (страница App Store из среды недоступна), бесплатность обслуживания, языки.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Djamo",
+  "slug": "djamo",
+  "website": "https://www.djamo.com",
+  "category": "personal-finance",
+  "descriptionShort": "Djamo — необанк для Кот-д'Ивуара и Сенегала, где счёт и карта Visa открываются в приложении за пару минут. Предлагает платежи, переводы, сбережения и зарплатные счёта для франкоязычной Западной Африки. По данным компании, более 1 млн пользователей и 10 000 МСП (апрель 2025).",
+  "descriptionLong": "Компания основана в 2020 году Режисом Бамба и Хассаном Бурги, публичный запуск приложения — 2021 год; в 2021-м Djamo стала первой ивуарийской компанией в Y Combinator, в 2025-м привлекла раунд $17 млн. Приложение позволяет открыть счёт без отделений, получать зарплату, платить картой Visa, переводить деньги, откладывать на цели и пользоваться продуктами для малого бизнеса. По заявлению компании, 60% клиентов ранее не имели банковского счёта; приложение сертифицировано по PCI DSS, в Google Play более 5 млн установок и порядка 56,9 тыс. оценок. Работает пока только в Кот-д'Ивуаре и Сенегале; интерфейс — на французском.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие счёта бесплатно; комиссии за карту и часть операций (детальные тарифы в собранных источниках не приведены)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Djamo",
+  "developerCountry": "Кот-д'Ивуар",
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "goals",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Visa"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "français"
+  ],
+  "regions": [
+   "Кот-д'Ивуар",
+   "Сенегал"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по схеме пройдена. Веб-перепроверка не проводилась. Сомнения: userScale 1M-10M и appStoreRating 4,6 опираются на заявления компании (1 млн пользователей, апрель 2025), независимой сверки нет; языки указаны только français — возможен английский интерфейс, не подтверждено.",
+  "appStoreRating": 4.6,
+  "googlePlayRating": null,
+  "ratingsCount": 56900,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "PCI DSS"
+  ],
+  "supportChannels": [
+   "email",
+   "chat",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Lupiya",
+  "slug": "lupiya",
+  "website": "https://lupiya.com",
+  "category": "personal-finance",
+  "descriptionShort": "Lupiya — замбийский необанк и микрокредитор, выросший из цифровой микрофинансовой платформы. Приложение выдаёт мгновенные займы, принимает платежи, делает переводы и предлагает сбережения. Работает с физлицами и малым бизнесом в Замбии.",
+  "descriptionLong": "Компания основана Эвелин Каингу примерно в 2015–2016 годах (источники расходятся) как онлайн-площадка микрозаймов, затем получила микрофинансовые лицензии и развилась в полноценный цифровой банк; для расширения в другие страны Африки привлечено в сумме $11,25 млн (Series A). В приложении доступны мгновенные кредиты (в том числе программы для госслужащих и для женщин-предпринимателей «Lupiya For Women»), платежи, переводы, оплата счетов, пополнение кошелька и сберегательно-инвестиционные продукты. Платформа делает акцент на финансовой инклюзии и отмечалась ITC (International Trade Centre). Доступна на Android и iOS; надёжных публичных данных о числе пользователей и рейтингах сторов в собранных источниках нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Приложение бесплатно; доход — проценты по займам и комиссии за операции (ставки по займам в собранных источниках не приведены)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lupiya",
+  "developerCountry": "Замбия",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers",
+   "investmentTracking",
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Замбия"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по схеме пройдена. Веб-перепроверка не проводилась. Сомнения: год основания — источники расходятся (2015–2016), в записи 2016, в описании оговорено; features investmentTracking опирается на «сберегательно-инвестиционные продукты» без независимой сверки.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Grey",
+  "slug": "grey",
+  "website": "https://grey.co",
+  "category": "payments",
+  "descriptionShort": "Grey — финтех для африканских фрилансеров и удалённых работников: бесплатные виртуальные счета в USD, GBP и EUR для получения международных платежей. Также предлагает виртуальные долларовые карты и переводы более чем в 150 стран. Основан в 2020 году в Нигерии.",
+  "descriptionLong": "Сервис открыл виртуальные зарубежные счета (США, Великобритания, ЕС), чтобы пользователи из стран с ограниченным доступом к PayPal получали оплату как локальные клиенты; есть переводы в 150+ стран, бесплатный P2P, обмен валют и Grey Business с корпоративным USD-счётом и выплатами в 170+ стран. Счета и карты без платы за обслуживание; за виртуальную карту — разовые $4, остальные комиссии (пополнение, конвертация, вывод) считаются на странице fee-calculator. Компания основана в июле 2020 года Идореньином Обонгом и Феми Агедо, в 2022-м подняла seed $2 млн; заявляла о 100 тыс. пользователей в 2022-м и почти миллионе к середине 2024-го, расширилась в Латинскую Америку и зарегистрирована как платёжный провайдер по канадскому RPAA. Оценка на Trustpilot около 4 звёзд; поддержка и вывод средств периодически вызывают нарекания в отзывах.",
+  "pricingModel": "freemium",
+  "priceDetails": "Счета и обслуживание бесплатно; виртуальная карта — $4 разово; комиссии за конвертацию/вывод по калькулятору на сайте",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Grey Technology Limited",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "p2pTransfers",
+   "multiCurrency",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Африка",
+   "Латинская Америка",
+   "Канада"
+  ],
+  "verificationNotes": "Контролёр: из integrations удалён PayPal — прямая интеграция не подтверждается; по справке support.grey.co и блогу Grey аккаунт лишь привязывается в PayPal как внешний банковский (прямого API-соединения нет). Остальное перепроверялось только структурно: userScale 100k-1M согласуется с «почти миллион к середине 2024» (заявление компании), pricingUrl и рейтинг Trustpilot независимо не сверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat",
+   "community",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://grey.co/fee-calculator",
+  "minRequirements": null
+ },
+ {
+  "name": "Cleva",
+  "slug": "cleva",
+  "website": "https://www.getcleva.com",
+  "category": "payments",
+  "descriptionShort": "Cleva — нигерийский финтех (Y Combinator W24) с долларовыми счетами для получения международных платежей. Позволяет нигерийцам открыть USD-счёт на своё имя, принимать оплату от клиентов и платить виртуальной картой. Основан в 2023 году выходцами из Stripe и AWS.",
+  "descriptionLong": "Флагманский продукт запущен в августе 2023 года: USD-счёт в США для фрилансеров, удалённых работников, контент-мейкеров и предпринимателей; для регистрации нужен нигерийский BVN. Сейчас доступны мультивалютные счета (USD, GBP, EUR), виртуальная USD-карта для онлайн-платежей и подписок, переводы и сбережения в долларах по конкурентным курсам; выводы через лицензированных партнёров — сама Cleva является NBFC, а не банком. Компания привлекла pre-seed $1,5 млн при поддержке Y Combinator; на сайте заявлено «более 1 млн пользователей», на Trustpilot отзывы близки к максимальным. Сервис ориентирован на Нигерию и африканские рынки.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие счёта бесплатно; «бесплатные выводы» и комиссии за конвертацию/карту по тарифам сайта (точные суммы в собранных источниках не приведены)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cleva Technologies Inc.",
+  "developerCountry": "Нигерия / США",
+  "yearCreated": 2023,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "multiCurrency",
+   "p2pTransfers",
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Нигерия",
+   "Африка"
+  ],
+  "verificationNotes": "Контролёр (веб-проверка): по собственным ToS (getcleva.com/legal) оператор — Cleva Technologies Inc., зарегистрирована в Делавэре (США), FinCEN MSB, не банк; developer исправлен с «Cleva (getcleva.com)», страна указана как Нигерия / США (операционный офис и рынок — Нигерия, юрлицо — США). userScale 1M-10M оставлен по заявке компании «более 1 млн пользователей», которую вторичные источники подтверждают частично (встречается и 700k+); сайт напрямую из среды не открылся, тарифы не сверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Raenest",
+  "slug": "raenest",
+  "website": "https://www.raenest.com",
+  "category": "payments",
+  "descriptionShort": "Raenest (ранее Geegpay) — нигерийская платформа мультивалютных счетов и карт для африканских фрилансеров и команд. Позволяет получать оплату из-за рубежа (Upwork, Deel и др.), конвертировать, копить и тратить. Заявляет более 1 млн пользователей и свыше $2 млрд обработанных платежей.",
+  "descriptionLong": "Geegpay основан в 2020 году Виктором Аладе как сервис виртуальных зарубежных счетов; вокруг него выросла материнская компания Raenest (оценки года основания в источниках расходятся: 2021–2022), объединившая частный продукт и Raenest Business для компаний. В приложении можно открыть бесплатные виртуальные счета в USD и других валютах, получать выплаты с фриланс-платформ, переводить и обменивать деньги, платить картой и пользоваться программой привилегий Raenest Perks. В феврале 2025-м привлечён раунд $11 млн, заявлена экспансия на рынок США. В Google Play более 1 млн установок, рейтинг около 4,5 (24,6 тыс. оценок), в App Store — около 4,6 по данным самой компании.",
+  "pricingModel": "freemium",
+  "priceDetails": "Счета бесплатно; комиссии за конвертацию и вывод по тарифам платформы (точные ставки в собранных источниках не приведены)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Raenest (Raenest Technologies)",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "multiCurrency",
+   "p2pTransfers",
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Upwork",
+   "Deel"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Африка",
+   "США"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по схеме пройдена. Веб-перепроверка не проводилась. Сомнения: multiUser=teams обоснован существованием Raenest Business, но права доступа/роли независимо не подтверждены; googlePlayRating 4,5 и ratingsCount 24 600, а также appStoreRating «около 4,6 по данным самой компании» в поле не перенесены — не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.5,
+  "ratingsCount": 24600,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "FIB",
+  "slug": "fib",
+  "website": "https://fib.iq",
+  "category": "personal-finance",
+  "descriptionShort": "FIB (First Iraqi Bank) — первый полностью цифровой банк Ирака: счёт открывается в приложении за несколько минут по удостоверению личности. Внутри — переводы между людьми, конвертация IQD/USD/EUR и платежи. Работает через собственную лицензированную банковскую инфраструктуру.",
+  "descriptionLong": "Приложение «First Iraqi Bank» построено вокруг полностью цифрового онбординга: четыре шага — скачать приложение, создать счёт, внести деньги и пользоваться банком; без отделений, с биометрической идентификацией и многофакторной защитой. Поддерживаются P2P-переводы, конвертация между иракским динаром, долларом и евро, планирование доставки наличных на снятие и заказ сбора наличных для пополнения; FIB первым из иракских цифровых банков подключился к межбанковской клиринговой системе ICS. Есть отдельные приложения для бизнеса и корпоративных клиентов. Базируется в Багдаде; заявляет «сотни тысяч иракских пользователей», рейтинг личного приложения в Google Play — около 4,4. Часть отзывов отмечает неудобство интерфейса и технические сбои.",
+  "pricingModel": "free",
+  "priceDetails": "Открытие счёта и приложение бесплатно; комиссии за отдельные операции по тарифам банка (в собранных источниках не детализированы)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "First Iraqi Bank (FIB)",
+  "developerCountry": "Ирак",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "p2pTransfers",
+   "multiCurrency",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "арабский",
+   "english"
+  ],
+  "regions": [
+   "Ирак"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по схеме пройдена. Веб-перепроверка не проводилась. Сомнения: yearCreated неизвестен (null — корректно, но стоит заполнить при актуализации); googlePlayRating 4,4 и userScale 100k-1M («сотни тысяч пользователей») не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.4,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Lula",
+  "slug": "lula",
+  "website": "https://lula.co.za",
+  "category": "payments",
+  "descriptionShort": "Lula — южноафриканская платформа бизнес-банкинга для МСП, выросшая из онлайн-кредитора Lulalend. Объединяет бизнес-счета и быстрое финансирование: до R5 млн с выплатой в течение 24 часов. Позиционируется как первый в ЮАР «всё-в-одном» банк для малого бизнеса.",
+  "descriptionLong": "Компания основана в 2014 году в Кейптауне Trevor Gosling и Neil Welman как Lulalend — первый в ЮАР онлайн-кредитор необеспеченного оборотного капитала; в 2023 году произошёл ребрендинг в Lula и запуск полноценной банковской платформы (приложение — с 2023-го, в сентябре 2024-го добавлено управление несколькими компаниями из одного профиля). Клиенты получают бизнес-счёт, инструменты управления денежным потоком, оборотный кредит (Revolving Credit Facility) и займы до R5 млн; при счёте Lula финансирование возможно за 2 часа, в остальных случаях — в течение 24 часов после одобрения. Решения по кредитам принимает собственная скоринговая технология. Продукт предназначен только для зарегистрированных южноафриканских бизнесов; надёжных публичных данных о числе пользователей и рейтингах сторов в собранных источниках нет.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие бизнес-счёта бесплатно (базовый план); проценты и комиссии по кредитам и платные планы — по тарифам на сайте (суммы в собранных источниках не приведены)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lula (Lulalend (Pty) Ltd)",
+  "developerCountry": "ЮАР",
+  "yearCreated": 2023,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "spendManagement",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "ЮАР"
+  ],
+  "verificationNotes": "Контролёр: структурная проверка по схеме пройдена. Веб-перепроверка не проводилась. Сомнения: features spendManagement и bankReconciliation не подтверждены независимым источником (в описании — только бизнес-счёт, кредиты и управление денежным потоком); yearCreated 2023 — год запуска приложения Lula, компания (Lulalend) существует с 2014, это отражено в описании.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Tabby",
+  "slug": "tabby",
+  "website": "https://tabby.ai",
+  "category": "payments",
+  "descriptionShort": "Tabby — крупнейший сервис BNPL («купи сейчас — заплати потом») в Заливе, работающий в ОАЭ, Саудовской Аравии и Кувейте. Позволяет делить покупки на 4 беспроцентных платежа онлайн и в 30 000+ магазинах-партнёрах. Заявляет более 10 млн пользователей; в 2023 году стал первым финтех-единорогом MENA.",
+  "descriptionLong": "Основан в 2019 году в Дубае Hosam Arab и Daniil Barkalov, штаб-квартира с 2023 года в Эр-Рияде; в сентябре 2026-го оценка в рамках Series F достигла $6,5 млрд. Приложение (текущее название «Tabby: Send, spend and save») объединяет рассрочку на 4 платежа без процентов, виртуальную и физическую карту Tabby Card, переводы денег, кешбэк и накопительные цели; напоминает о предстоящих платежах и отслеживает заказы. Компания расширяется в broader financial services (включая кредиты), годовой объём транзакций — свыше $6 млрд. Для покупателя сервис бесплатен — доход формируют комиссии мерчантов и платные продвинутые продукты; просрочки могут влиять на доступ к сервису. Оценка в Google Play — 4,7 при ~1,3 млн оценок, более 10 млн установок.",
+  "pricingModel": "freemium",
+  "priceDetails": "Для покупателя бесплатно (беспроцентные рассрочки на 4 платежа); комиссии платят мерчанты; платные кредитные продукты — по тарифам сервиса",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tabby (Tabby FZ-LLC)",
+  "developerCountry": "ОАЭ / Саудовская Аравия",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers",
+   "goals",
+   "billReminders",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [
+   "Apple Pay",
+   "Google Pay"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "العربية"
+  ],
+  "regions": [
+   "ОАЭ",
+   "КСА",
+   "Кувейт"
+  ],
+  "verificationNotes": "Контролёр (веб-проверка): Series F подтверждена — сентябрь 2026, $233 млн, оценка $6,5 млрд, штаб-квартира в Эр-Рияде (Forbes Middle East, fintechnews.ae); сайт tabby.ai подтверждает бесплатность для покупателя («no interest or fees») и название Tabby FZ-LLC в футере — developer исправлен с «Tabby Fintech FZ-LLC». bankSync «yes» понижен до unknown: автоматическая загрузка транзакций из банков не подтверждена (найденный «Tabby AI Bookkeeper» с подключением банков — другой продукт). Не перепроверено напрямую (страницы сторов из среды не открылись): googlePlayRating 4,7, ratingsCount 1,3 млн, userScale >10M («join millions» на сайте согласуется, но без счётчика).",
+  "appStoreRating": null,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 1300000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

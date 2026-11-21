@@ -1,0 +1,753 @@
+[
+ {
+  "name": "Frappe Books",
+  "slug": "frappe-books",
+  "website": "https://frappe.io/books",
+  "category": "business-accounting",
+  "descriptionShort": "Бесплатное настольное приложение бухгалтерского учёта с двойной записью, выставлением счетов и складским учётом. Работает полностью офлайн на Windows, macOS и Linux. Предназначено для малого бизнеса и фрилансеров, особенно в Индии (готовность к GST).",
+  "descriptionLong": "Frappe Books — настольное приложение для малого бизнеса с полноценной бухгалтерией по принципу двойной записи: счета и инвойсы с современными шаблонами, стандартные финансовые отчёты, учёт складских запасов, прайс-листы, скидки и купоны, поддержка нескольких валют. Данные хранятся локально на устройстве, приложение работает офлайн. Исходный код открыты под лицензией AGPL-3.0 (репозиторий github.com/frappe/books, создан в 2018 году). По данным поиска 2026 года, развитие классической десктопной версии прекращено — репозиторий GitHub заархивирован, разработчики сместили фокус на веб-версию; последний релиз десктопного приложения v0.36.0 вышел в ноябре 2025 года. Подходит небольшим компаниям, которым нужен бесплатный офлайн-учёт; не подходит тем, кому нужна облачная синхронизация и активная поддержка.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source, без подписок и платных тарифов)",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/frappe/books",
+  "developer": "Frappe Technologies Pvt. Ltd.",
+  "developerCountry": "Индия",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2025,
+  "latestVersion": "v0.36.0",
+  "status": "discontinued",
+  "audience": [
+   "малый бизнес",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "manualTransactions",
+   "multiCurrency",
+   "reportsAndCharts",
+   "financialStatements",
+   "offlineMode"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "Индия (GST)"
+  ],
+  "verificationNotes": "Проверено по GitHub API (frappe/books): лицензия AGPL-3.0 подтверждена, репозиторий заархивирован, создан 2018-01-08, последний релиз v0.36.0 от 2025-11-06 — поля license/yearCreated/yearLatestRelease/latestVersion/status подтверждены, status=discontinued обоснован. Сайт frappe.io/books напрямую не проверялся; описание возможностей не перепроверялось.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "LeanLaw",
+  "slug": "leanlaw",
+  "website": "https://www.leanlaw.co",
+  "category": "invoicing",
+  "descriptionShort": "Облачный тайм-биллинг для юридических фирм, встроенный в QuickBooks Online через двустороннюю синхронизацию. Покрывает почасовую, фиксированную и contingency-оплату, трастовые счета (IOLTA) и приём электронных платежей. Рассчитан на малые и средние юридические фирмы.",
+  "descriptionLong": "LeanLaw — облачное приложение юридического биллинга, которое превращает QuickBooks Online в систему биллинга для юридической практики: учёт времени и расходов, профессиональные инвойсы, трастовый учёт IOLTA, приём электронных платежей от клиентов, отчёты по выручке в реальном времени. В тарифе Pro — шаблоны инвойсов, файлы LEDES, права доступа и учёт по делам (matters); тарифы Contingency и Elite добавляют работу с расчётами по соглашениям (Settlement Wizard), ведение линьо и компенсаций. Работает по подписке за пользователя в месяц, есть 7-дневный бесплатный пробный период; исходный код закрыт. Ключевое ограничение — сильная привязка к QuickBooks Online как к системе бухгалтерского учёта.",
+  "pricingModel": "subscription",
+  "priceDetails": "Core $55/пользователь/мес; Pro $75/пользователь/мес; Contingency и Elite — цена по запросу; 7-дневный бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LeanLaw Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "expenseTracking",
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks Online"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка по схеме пройдена. Веб-проверка не проводилась: цены Core $55 / Pro $75, двусторонняя интеграция QuickBooks Online, developerCountry=США и yearCreated=2016 не перепроверены — основные сомнительные места при актуализации.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.leanlaw.co/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Clio",
+  "slug": "clio",
+  "website": "https://www.clio.com",
+  "category": "invoicing",
+  "descriptionShort": "Облачная платформа управления юридической практикой: дела, документы, учёт времени, биллинг, счета и приём оплат. Одна из самых распространённых систем юридического рынка. Ориентирована на фирмы любого размера — от соло-практик до крупных компаний.",
+  "descriptionLong": "Clio (юридическое лицо Themis Solutions Inc.) — облачная платформа practice management: управление делами и документами, клиентский intake и CRM (модуль Clio Grow), учёт рабочего времени, биллинг и счета, приём онлайн-платежей (Clio Payments), отчётность, а также ИИ-функции (Clio Duo; Clio Work — ИИ-платформа на базе Vincent AI, появившаяся после приобретения vLex в 2025 году, около $199/пользователь/мес). Работает по подписке за пользователя в месяц с несколькими уровнями тарифов (EasyStart и старше) и дополнениями; исходный код закрыт. Мобильные приложения для iOS и Android. Сильные стороны — широта экосистемы и интеграций; ограничения — цена, заметно растущая с тарифом и дополнениями.",
+  "pricingModel": "subscription",
+  "priceDetails": "Clio Manage от $49/пользователь/мес (EasyStart; в 2026 линейка частично переведена на Starter/Core/Signature/Elite, старшие тарифы — цена по запросу); дополнения Clio Grow (CRM), Clio Payments, Clio Duo (ИИ); Clio Work (ИИ на базе Vincent AI) — около $199/пользователь/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Themis Solutions Inc. (Clio)",
+  "developerCountry": "Канада",
+  "yearCreated": 2008,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Перепроверено веб-поиском: юрлицо Themis Solutions Inc. (футер clio.com «© 2008–2026 Themis Solutions Inc. (Clio)»), штаб-квартира Burnaby, Канада; стартовый тариф $49/пользователь/мес подтверждён сторонними обзорами; Clio Work — реальный продукт (ИИ на базе Vincent AI после покупки vLex в 2025), около $199/пользователь/мес. Сайт clio.com закрыт Cloudflare-чallengе — точные цены старших тарифов не подтверждены; в 2026 линейка частично обновлена (Starter/Core/Signature/Elite, часть тарифов по запросу). yearCreated=2008 и рейтинг/число оценок не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.clio.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "MyCase",
+  "slug": "mycase",
+  "website": "https://www.mycase.com",
+  "category": "invoicing",
+  "descriptionShort": "Облачная платформа управления юридической практикой для малых фирм: дела, документы, тайм-биллинг, счета и приём онлайн-платежей. Включает клиентский портал и финансовую отчётность. Ценится за простой интерфейс и конкурентную по сравнению с Clio цену.",
+  "descriptionLong": "MyCase — all-in-one платформа для юридических фирм (с 2022 года принадлежит AffiniPay, ребрендированному в 8am): управление делами с настраиваемыми workflow и шаблонами документов, учёт рабочего времени, выставление счетов, онлайн-оплата клиентами, клиентский портал, управление контактами и документы; финансовая отчётность зависит от тарифа. Тарифная линейка — Basic, Pro и Advanced с оплатой за пользователя в месяц; исходный код закрыт; есть мобильные приложения. Ориентирована прежде всего на малые юридические фирмы; по сравнению с Clio имеет более узкую экосистему сторонних интеграций.",
+  "pricingModel": "subscription",
+  "priceDetails": "Basic $60/пользователь/мес; Pro $120/пользователь/мес; Advanced $150/пользователь/мес (при годовой оплате дешевле)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MyCase (AffiniPay / 8am)",
+  "developerCountry": "США",
+  "yearCreated": 2010,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "timeTracking",
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка по схеме пройдена. Веб-проверка не проводилась: цены Basic $60 / Pro $120 / Advanced $150, принадлежность AffiniPay/8am (с 2022) и developerCountry=США не перепроверены — основные сомнительные места при актуализации.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.mycase.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Jobber",
+  "slug": "jobber",
+  "website": "https://www.getjobber.com",
+  "category": "invoicing",
+  "descriptionShort": "Операционная платформа для выездных сервисных бизнесов — клининга, газонов, HVAC, сантехники: квоты и сметы, планирование работ, диспетчеризация, счета и сбор оплат на месте. Включает CRM клиентов и мобильные приложения. Рассчитана на компании от соло-подрядчиков до команд 15+ человек.",
+  "descriptionLong": "Jobber (Jobber Inc., Эдмонтон, Канада, основана в 2011 году) — SaaS-платформа для сервисного бизнеса «на выезде»: подготовка и отправка смет, календарь и назначение работ, диспетчеризация, инвойсы и приём оплат, CRM, коммуникации с клиентами, задачи, учёт времени и доступ для субподрядчиков. Мобильные приложения для iOS и Android (по данным поиска, рейтинг около 4.4 в Google Play). Работает по подписке с тарифами Core, Connect и Grow, цена зависит от числа пользователей и способа биллинга; компания заявляет о 100 000+ сервисных компаниях в 47+ странах. Исходный код закрыт. Основное ограничение, отмечаемое пользователями, — итоговая стоимость с необходимыми функциями и дополнениями заметно выше базовой цены.",
+  "pricingModel": "subscription",
+  "priceDetails": "Core от около $39/мес; Connect около $129–145/мес; Grow от около $199/мес (цены растут с числом пользователей; при годовой оплате дешевле); есть бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Jobber Inc.",
+  "developerCountry": "Канада",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "timeTracking",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Структурная проверка по схеме пройдена. Веб-проверка не проводилась: цены Core/Connect/Grow, рейтинг Google Play 4.4, userScale=100k-1M и заявление «100 000+ сервисных компаний в 47+ странах» не перепроверены — основные сомнительные места при актуализации.",
+  "appStoreRating": null,
+  "googlePlayRating": 4.4,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.getjobber.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Housecall Pro",
+  "slug": "housecall-pro",
+  "website": "https://www.housecallpro.com",
+  "category": "invoicing",
+  "descriptionShort": "Платформа для сервисных компаний «на выезде»: диспетчеризация выездов, счета, приём оплат на месте и напоминания клиентам. Mobile-first решение с финансовыми сервисами для подрядчиков. Заявляет о 200 000+ сервисных компаниях.",
+  "descriptionLong": "Housecall Pro (Сан-Диего, США, основана в 2013 году) — мобильная SaaS-платформа для домашних сервисов: планирование и диспетчеризация выездов, сметы и инвойсы, онлайн- и полевые оплаты (комиссия эквайринга от 2.59%), напоминания и коммуникации с клиентами, маркетинговые модули. Интеграция с QuickBooks доступна начиная с тарифа Essentials. Тарифы Basic (1 пользователь), Essentials и MAX с 14-дневным бесплатным пробным периодом и без контрактов; ряд функций доступен только платными дополнениями, что пользователи отмечают как скрытый рост стоимости. По данным поиска, рейтинг около 4.5 в Google Play (порядка 6.7 тыс. оценок) и 4.6 в App Store. Исходный код закрыт.",
+  "pricingModel": "subscription",
+  "priceDetails": "Basic $59/мес; Essentials $149/мес; MAX от $299/мес (при годовой оплате; при месячной дороже); 14-дневный бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Housecall Pro, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "QuickBooks Online"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Структурная проверка по схеме пройдена. Веб-проверка не проводилась: цены Basic $59 / Essentials $149 / MAX $299, рейтинги 4.6 (App Store) и 4.5 (Google Play), ratingsCount=6749 и комиссия эквайринга 2.59% не перепроверены — основные сомнительные места при актуализации.",
+  "appStoreRating": 4.6,
+  "googlePlayRating": 4.5,
+  "ratingsCount": 6749,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.housecallpro.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Buckets",
+  "slug": "buckets-2",
+  "website": "https://www.budgetwithbuckets.com",
+  "category": "personal-finance",
+  "descriptionShort": "Настольное приложение bucket-бюджетирования (вариация конвертного метода) с упором на приватность: без рекламы, данные остаются на компьютере. Неограниченный по времени бесплатный пробный режим и разовая лицензия на все устройства; исходный код закрыт.",
+  "descriptionLong": "Buckets — десктопное приложение личного бюджетирования по методу «buckets» (близко к конвертному бюджетированию YNAB): доход распределяется по «ведрам» расходов, есть семейный доступ — одна лицензия действует на компьютерах всех членов семьи, а бюджеты синхронизируются между устройствами через собственный самохостинговый relay-сервер. Работает офлайн на Windows, macOS и Linux; данные хранятся локально. Есть мобильные приложения: Android (Google Play, app.buckets.mobile.stable) и iOS (публичная бета через TestFlight). Исходный код закрыт: публичный репозиторий github.com/buckets/application (создан в 2017 году) содержит только README, changelog и трекер ошибок, без кода и лицензии. Модель монетизации — разовая лицензия $64 на все устройства при бессрочном полнофункциональном бесплатном пробном периоде; подписки и рекламы нет. Подключение банков возможно через SimpleFIN Bridge, плюс импорт файлов. Интерфейс переведён более чем на 20 языков, включая русский. Последний десктопный релиз v0.80.0 вышел в мае 2025 года. Подходит тем, кто хочет приватный офлайн-бюджет без подписки.",
+  "pricingModel": "onetime",
+  "priceDetails": "Неограниченный бесплатный пробный период; разовая лицензия $64 на все устройства; без подписки и рекламы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "One Part Rain, LLC",
+  "developerCountry": "unknown",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2025,
+  "latestVersion": "v0.80.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "manualTransactions",
+   "reportsAndCharts",
+   "offlineMode",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "SimpleFIN Bridge"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "dansk",
+   "deutsch",
+   "eesti",
+   "english",
+   "español",
+   "français",
+   "italiano",
+   "magyar",
+   "nederlands",
+   "norsk",
+   "polski",
+   "português",
+   "română",
+   "svenska",
+   "türkçe",
+   "čeština",
+   "български",
+   "русский",
+   "українська",
+   "עברית",
+   "العربية",
+   "한국어"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Перепроверено: сайт budgetwithbuckets.com, GitHub API, Google Play, веб-поиск. Исправлено: openSource true→false (в репозитории github.com/buckets/application только README, changelog и иконка — кода и лицензии нет, продукт закрытый); developer=null→One Part Rain, LLC (футер сайта); platforms +android (стабильная версия в Google Play) и +ios (публичная бета через TestFlight, testflight.apple.com/join/Qg4fHoZM); bankSync no→yes и integrations=SimpleFIN Bridge (заявлено на сайте); multiUser no→shared (одна лицензия на семью, relay-синхронизация); languages — 22 языка с сайта вместо одного; supportChannels +email и +chat. Цена $64 разово и бессрочный триал подтверждены. Сомнительно: developerCountry не найдена (unknown); статус active при последнем десктоп-релизе v0.80.0 в мае 2025 (репо не заархивирован, сайт продаёт продукт — до порога discontinued «~2 года» ещё не дошло); точный список форматов импорта не подтверждён.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "community",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.budgetwithbuckets.com",
+  "minRequirements": null
+ },
+ {
+  "name": "monetr",
+  "slug": "monetr",
+  "website": "https://monetr.app",
+  "category": "personal-finance",
+  "descriptionShort": "Бюджетное приложение с акцентом на планирование вокруг зарплаты и повторяющихся расходов, вдохновлённое закрытым банком Simple. Доступно как платный облачный сервис или бесплатное self-hosted решение. Исходный код публичен по source-available лицензии FSL-1.1-MIT.",
+  "descriptionLong": "monetr — веб-приложение бюджетирования «от зарплаты до зарплаты»: задаются расписания пополнения (funding schedules) по дням выплаты, и приложение автоматически распределяет деньги по повторяющимся расходам (аренда, подписки) и целям. Есть централизованный учёт транзакций, синхронизация с банками через Plaid и импорт OFX, полноценный REST API для автоматизаций. Исходный код публичен по лицензии FSL-1.1-MIT (source-available, превращается в MIT через два года после выпуска версии; github.com/monetr/monetr, репозиторий с 2021 года, первый публичный тег v0.0.1 — октябрь 2021, облачный запуск — январь 2025); self-hosted версия бесплатна (минимум около 512 МБ ОЗУ, 1 ГБ диска), облачная версия стоит $4/мес после 30-дневного пробного периода. Веб-интерфейс; доступно также в Umbrel App Store. Подходит пользователям, которые хотят контролировать свои данные или планировать бюджет вокруг зарплаты; функции шире (отчёты, инвестиции) пока ограничены.",
+  "pricingModel": "freemium",
+  "priceDetails": "Self-hosted — бесплатно; облачная версия $4/мес после 30-дневного бесплатного пробного периода",
+  "openSource": true,
+  "license": "FSL-1.1-MIT",
+  "sourceUrl": "https://github.com/monetr/monetr",
+  "developer": "monetr LLC",
+  "developerCountry": "unknown",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v1.21.1",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "goals",
+   "subscriptionTracking",
+   "manualTransactions",
+   "bankReconciliation",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Plaid"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "США (банк-синхронизация через Plaid)"
+  ],
+  "verificationNotes": "Перепроверено: monetr.app и monetr.app/pricing, GitHub API. Исправлено: license null→FSL-1.1-MIT (по LICENSE.md; source-available, не OSI, конвертация в MIT через 2 года после выпуска версии); developer null→monetr LLC (копирайт в LICENSE и футер сайта); yearCreated 2025→2021 (репо создан 2021-09-02, первый публичный тег v0.0.1 — 2021-10-16; заявление об облачном запуске в январе 2025 из исходного описания не перепроверено); cashflowForecast partly→yes и features +cashflowProjection (раздел прогноза на сайте). Цены подтверждены: self-host «Free Forever», облако $4/мес, триал 30 дней. Сомнительно: feature bankReconciliation не перепроверена по документации; openSource=true оставлено по определению схемы («исходный код публично доступен»), хотя FSL — не признанная OSI открытая лицензия.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [
+   "OFX"
+  ],
+  "pricingUrl": "https://monetr.app",
+  "minRequirements": "Self-hosted: около 512 МБ ОЗУ, 1 ГБ диска"
+ },
+ {
+  "name": "Econumo",
+  "slug": "econumo",
+  "website": "https://econumo.com",
+  "category": "personal-finance",
+  "descriptionShort": "Веб-приложение личных и семейных финансов для совместного ведения бюджета парами и семьями. Мультивалютность, общие счета, таблицный бюджет и ИИ-помощник через MCP. Доступно в облаке по разовой оплате или бесплатно self-hosted.",
+  "descriptionLong": "Econumo — веб-приложение для личных и семейных финансов: совместный доступ к счетам для партнёров и членов семьи, бюджетирование в формате таблицы, цели накоплений, мультивалютность, заметки, ручной ввод транзакций и API для интеграций и автоматизаций. Работает в любом современном браузере; интерфейс переведён на 11 языков, включая английский, немецкий, испанский, французский, итальянский, русский и китайский. Есть ИИ-помощник через протокол MCP (подключение Claude, Codex и других совместимых ассистентов для проверки балансов и записи транзакций). Исходный код открыт под лицензией MIT (github.com/econumo/econumo); self-hosted версия бесплатна, облачная стоит $29.99 разово за пользователя с 45-дневным пробным периодом. Банковская автосинхронизация отсутствует — только ручной ввод.",
+  "pricingModel": "freemium",
+  "priceDetails": "Self-hosted — бесплатно (MIT); облачная версия $29.99 разово за пользователя; 45-дневный бесплатный пробный период",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/econumo/econumo",
+  "developer": "Econumo",
+  "developerCountry": "unknown",
+  "yearCreated": 2024,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v1.7.2",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "manualTransactions",
+   "goals",
+   "multiCurrency",
+   "sharedAccess",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english",
+   "deutsch",
+   "español",
+   "français",
+   "italiano",
+   "русский",
+   "简体中文"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по GitHub API (econumo/econumo): лицензия MIT подтверждена, репозиторий создан 2024-11-11 (заполнен yearCreated=2024), последний релиз v1.7.2 от 2026-11-01 (заполнены yearLatestRelease=2026 и latestVersion), push от 2026-11-01 — активен. Сайт econumo.com напрямую не открывался; цена $29.99 разово и 45-дневный триал не перепроверены; расхождение «11 языков» в описании против 7 в списке languages оставлено как есть.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://econumo.com",
+  "minRequirements": null
+ },
+ {
+  "name": "YAFFA",
+  "slug": "yaffa",
+  "website": "https://www.yaffa.cc",
+  "category": "personal-finance",
+  "descriptionShort": "Бесплатное self-hosted веб-приложение личных финансов с открытым кодом: учёт денег, расходов, бюджетов и инвестиций. Отличается поддержкой долгосрочного финансового планирования. Данные остаются на собственном сервере пользователя.",
+  "descriptionLong": "YAFFA («Yet Another Finance App») — self-hosted веб-приложение личных финансов: учёт счетов и транзакций с автокатегоризацией, бюджеты и управление расходами, мультивалютность, учёт инвестиций (ценные бумаги и holdings), а также инструменты долгосрочного планирования — проекция накоплений, пенсии и остатков на счетах на годы вперёд. Написано на PHP (Laravel) с базой MySQL, разворачивается через Docker или вручную; есть live-демо. Исходный код открыт под лицензией MIT (github.com/kantorge/yaffa, репозиторий с сентября 2020 года; последняя версия v4.4.0 — 31 октября 2026 года, проект активно развивается). Проект числится в каталоге Awesome Selfhosted. Подходит технически подкованным пользователям, готовым обслуживать собственный сервер; облачной версии и мобильных приложений нет.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source, self-hosted)",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/kantorge/yaffa",
+  "developer": "Knut (kantorge)",
+  "developerCountry": "unknown",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v4.4.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "manualTransactions",
+   "investmentTracking",
+   "multiCurrency",
+   "autoCategorization",
+   "portfolioAnalytics"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по GitHub API (kantorge/yaffa): лицензия MIT подтверждена, репозиторий создан 2020-09-21, исправлен latestVersion v4.3.0→v4.4.0 (релиз 2026-10-31, push 2026-10-31 — проект активен). Сайт yaffa.cc напрямую не открывался; dataMonetization=no следует из self-hosted архитектуры, явного заявления разработчика не найдено; features portfolioAnalytics и autoCategorization не перепроверены по документации.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "PHP (Laravel), MySQL; разворачивается через Docker"
+ },
+ {
+  "name": "Ocular",
+  "slug": "ocular",
+  "website": "https://simonwep.github.io/ocular/",
+  "category": "personal-finance",
+  "descriptionShort": "Минималистичное open-source веб-приложение бюджетирования для планирования бюджета на месяцы и годы вперёд. Self-hosted решение с акцентом на простоту и приватность. Подходит для самостоятельного разворачивания.",
+  "descriptionLong": "Ocular (автор Simon Reinisch, известный как simonwep) — «fancy, simplistic, beautiful and straight-forward» open-source приложение для отслеживания бюджета, ориентированное на планирование на несколько лет вперёд. Лёгкое веб-приложение, работающее в браузере; разворачивается самостоятельно (self-hosted), в том числе обсуждается размещение за reverse proxy; есть запрос на добавление в одно-клик хостинг PikaPods. Исходный код открыт под лицензией MIT (github.com/simonwep/ocular, репозиторий с марта 2022 года; последняя версия v2.4.1 — сентябрь 2026 года). Проект нишевый: без банковской синхронизации, мобильных приложений и облачного сервиса — подходит энтузиастам self-hosting, которым нужен простой визуальный бюджетный трекер.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (open source, self-hosted)",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/simonwep/ocular",
+  "developer": "Simon Reinisch (simonwep)",
+  "developerCountry": "unknown",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v2.4.1",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено по GitHub API (simonwep/ocular): лицензия MIT подтверждена, репозиторий создан 2022-03-24, последний релиз v2.4.1 от 2026-09-05 — совпадает с записью; автор Simon Reinisch (simonwep) подтверждён профилем. Страница проекта simonwep.github.io/ocular напрямую не открывалась; dataMonetization=no следует из self-hosted архитектуры без серверной части, явного заявления разработчика не найдено; deviceSync=unknown оставлено.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

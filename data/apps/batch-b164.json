@@ -1,0 +1,752 @@
+[
+ {
+  "name": "TaxTron",
+  "slug": "taxtron",
+  "website": "https://taxtron.ca",
+  "category": "taxes",
+  "descriptionShort": "TaxTron is Canadian tax software for preparing and filing T1 (personal) and T2 (corporate) returns, CRA-certified for both NETFILE and EFILE. It comes in desktop versions for Windows and Mac, a web version, and a professional edition for preparers. It is free if the filer's income is below a threshold.",
+  "descriptionLong": "TaxTron is a family of programs from the Canadian company TaxTron Inc. (affiliated with the Softron Tax office network) for preparing and e-filing Canadian tax returns: T1 for individuals via NETFILE and T2 for corporations, including filing with the CRA and Revenue Quebec. There are desktop versions for Windows and Mac, the browser-based TaxTron Web, and a T1 Professional edition for professional preparers filing through EFILE. The site emphasizes a step-by-step 'guided tour' for newcomers, free webinars, tax courses, and reference materials. The software is free when the filer's income is below a threshold (about $31,000); above it, a license must be purchased (Single, Family covering several family members, Professional — unlimited). Interface and support are in English and French; it is local software for the Canadian tax system and not usable outside Canada.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free for income below $31,000 (NETFILE); Individual License $19.99 (Windows/Mac); Family License $39.99 (Windows/Mac); T2 Corporate $129.99; T1 licenses - up to 20 declarations; T1 Professional - price at taxtronpro.ca; amounts in CAD",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TaxTron Inc.",
+  "developerCountry": "Canada",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "T2 2026",
+  "status": "active",
+  "audience": [
+   "individual",
+   "accountants"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "CRA NETFILE",
+   "CRA EFILE",
+   "Revenue Quebec"
+  ],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "Canada"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": [
+   "NETFILE (CRA)",
+   "EFILE (CRA)"
+  ],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://taxtron.ca",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxFreeway",
+  "slug": "taxfreeway",
+  "website": "https://www.taxfreeway.ca",
+  "category": "taxes",
+  "descriptionShort": "TaxFreeway is NETFILE-certified Canadian software for preparing and filing personal tax returns with no restrictions on income types. It runs on Windows, Mac, and iPad, with an interface built as a single screen showing the actual tax forms. It costs less than most competitors and is free for low-income families.",
+  "descriptionLong": "TaxFreeway is software for preparing and e-filing Canadian personal returns through NETFILE, listed in the CRA's official certified software directory (tax years 2018–2025). Its signature feature is an 'all on one screen' interface showing the real tax forms — no step-by-step interview — plus an optimizer for pension income splitting, medical expenses, and donations. It supports Auto-fill my return (AFR) — pre-filling with CRA data — filing T1134 and T1135, ReFILE for amended returns, and PDF output with a 2D barcode. Platforms: Windows, Mac, and iPad (App Store version). It is free when total family income is up to $20,000, with NETFILE and printing at no extra charge. The product is designed solely for the Canadian tax system; the developer is not explicitly named on the site.",
+  "pricingModel": "onetime",
+  "priceDetails": "Free for household income up to $20,000; Windows $9.95 for 20 declarations (CAD); Mac $14.95 for 20 declarations (CAD); iPad - App Store Level 20 price (~$20 USD)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": null,
+  "developerCountry": "Canada",
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "latestVersion": "TaxFreeway 25",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "ipados"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "CRA NETFILE",
+   "CRA Auto-fill my return",
+   "CRA ReFILE"
+  ],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Canada"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": [
+   "NETFILE (CRA)"
+  ],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.taxfreeway.ca",
+  "minRequirements": null
+ },
+ {
+  "name": "ATO app",
+  "slug": "ato-app",
+  "website": "https://www.ato.gov.au/online-services/online-services-for-individuals-and-sole-traders/ato-app",
+  "category": "taxes",
+  "descriptionShort": "The ATO app is the official free app of the Australian Taxation Office for managing your tax and super affairs from your phone. It lets you lodge myTax returns, keep deduction records in myDeductions, and track the status of your return and refund. It is completely free, with no paid features.",
+  "descriptionLong": "The ATO app is the Australian Taxation Office's mobile app, first released in July 2013 and since then the main mobile channel for taxpayers dealing with the ATO; at the time of its announcement it had reached 2 million registered users. Through it you can lodge your tax return in myTax with pre-filled data and track its processing and refund, use the built-in myDeductions record-keeping tool (expenses, trips, receipt photos, income for sole traders), find your tax file number, get deadline reminders, and use built-in security features. The app is free with no in-app purchases; sign-in uses government identification (myID). Its value is limited to the Australian tax system — outside Australia the app is of no use.",
+  "pricingModel": "free",
+  "priceDetails": "Completely free, no purchases or subscriptions required",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Australian Taxation Office",
+  "developerCountry": "Australia",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "ATO online services (prefill)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Australia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Etax",
+  "slug": "etax",
+  "website": "https://www.etax.com.au",
+  "category": "taxes",
+  "descriptionShort": "Etax is an Australian online tax filing service run by registered tax agents Etax Accountants. Your return is completed online with automatic pre-filling from the ATO, and you can chat with accountants in real time along the way. You pay a flat fee for filing — no percentage of your refund.",
+  "descriptionLong": "Etax.com.au is an online service for preparing and lodging Australian tax returns, operating since 1998 and positioning itself as a pioneer of online refunds in Australia; the company Etax Accountants is based in Brisbane and is a registered tax agent (TPB). The service automatically pulls data (prefill) from ATO systems, suggests occupation-specific deductions (including guides for couriers and rideshare drivers), has a tax agent review your return, and offers live chat with accountants; there is a mobile app for lodging returns, photographing receipts, and tracking deductions. Payment is a flat fee per return, shown before you sign off; no percentage of the refund is taken. The service suits individuals and workers with simple income; it is a fully Australian product tied to the local tax system.",
+  "pricingModel": "free-trial",
+  "priceDetails": "Standard Fast Etax Return - AU$87.49 (with tax agent verification); payment after filling, before signing; no percentage of the refund is taken",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Etax Accountants (Etax.com.au)",
+  "developerCountry": "Australia",
+  "yearCreated": 1998,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "expenseTracking",
+   "manualTransactions",
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "ATO (prefill)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Australia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "TPB Registered Tax Agent"
+  ],
+  "supportChannels": [
+   "chat",
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.etax.com.au",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxTank",
+  "slug": "taxtank",
+  "website": "https://taxtank.com.au",
+  "category": "taxes",
+  "descriptionShort": "TaxTank is an Australian web platform that connects personal finance and tax: income, expenses, budgets, property, investments, and business are tracked in 'Tanks' with live tax calculated under Australian law in real time. It works by subscription in the browser, with data pulled in via Open Banking bank feeds. It is not a registered tax agent.",
+  "descriptionLong": "TaxTank (TaxTank Pty Ltd, Australia) is a 'real-time' web app for personal tax and finance: records are organized in modular container-'Tanks' (Money, Sole, Work, Property, Holdings, Spare), and a built-in engine based on Australian tax law calculates tax live as you enter data. It offers Open Banking bank feeds (with manual import as a fallback), depreciation and CGT tools for property, shares, and crypto, deduction management, document storage, budgeting, goals, and reports suitable for DIY filing via myTax or handing to an accountant; an AI chat and onboarding are advertised, with collaborative editing possible alongside accountants, co-owners, and advisers. The model is an annual subscription priced per Tank, with a 14-day free trial; industry professionals use it for free. The product works only with the Australian tax system and is browser-only (no mobile app); the company is not registered as a tax agent under TASA 2009.",
+  "pricingModel": "subscription",
+  "priceDetails": "Tariffs AUD, written off annually: Money Tank $6/month; Holdings Tank $6/month; Sole Tank $9/month; Work Tank $9/month; Property Tank $15/month; Spare Tank is free with any paid plan; 14 days trial",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TaxTank Pty Ltd",
+  "developerCountry": "Australia",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors",
+   "freelancers"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "goals",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "taxEstimates",
+   "reportsAndCharts",
+   "autoCategorization",
+   "aiAssistant",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "Open Banking"
+  ],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Australia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://taxtank.com.au/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Tax2Win",
+  "slug": "tax2win",
+  "website": "https://tax2win.in",
+  "category": "taxes",
+  "descriptionShort": "Tax2Win is an Indian online ITR filing service with both DIY and expert-assisted (eCA) options. It covers salary returns, capital gains, F&O, business, and NRI cases, plus help responding to income tax notices. It automatically picks the right ITR form and compares tax regimes.",
+  "descriptionLong": "Tax2Win is an e-filing platform founded in 2015 in Jaipur, India, by Abhishek Soni and Vertika Kedia, and authorized by the Income Tax Department as an intermediary. The service offers filing in a few steps with AI-assisted ITR form selection and a comparison of the old and new tax regimes, plus plans with support from practising accountants (eCA): from simple salary returns to income from securities, futures and options (F&O), business, and non-resident returns; tax planning and notice assistance are offered separately. There is a free basic option for small incomes and paid plans starting from a few hundred rupees. The product is entirely tied to the Indian tax system; a mobile app could not be confirmed in search results — the website is the main channel.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free plan (simple declarations, according to third-party reviews - for income up to ₹1 lakh); eCA Assisted tariffs from ~₹499 (Standard - salary, one property, etc.); higher rates for capital, F&O and business",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tax2Win (founded by Abhishek Soni, Vertika Kedia)",
+  "developerCountry": "India",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers",
+   "investors"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Income Tax Department (e-filing)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "हिन्दी"
+  ],
+  "regions": [
+   "India"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Authorization Income Tax Department (e-return intermediary)"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center",
+   "chat"
+  ],
+  "importFormats": [
+   "Form 16"
+  ],
+  "pricingUrl": "https://tax2win.in/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxBuddy",
+  "slug": "taxbuddy",
+  "website": "https://www.taxbuddy.com",
+  "category": "taxes",
+  "descriptionShort": "TaxBuddy is an Indian platform and mobile app for quick ITR filing with AI assistance and consultations from tax experts. It targets salaried employees, sole proprietors, and non-residents, including managing income tax notices. It offers inexpensive DIY plans and expert-supported filing.",
+  "descriptionLong": "TaxBuddy is an ITR filing service from the Mumbai company SSBA Innovations Pvt. Ltd. (founder Suhit Bangar, ex-IRS; the company was founded in 2018, with launch in 2019–2020). The platform offers self-filing with automation and AI assistance, as well as plans with live support from tax experts for complex cases: multiple income sources, business income, NRI status; a separate line of service covers tax notices and scrutiny. More than 1 million users and a high Google Play rating are claimed (per the service itself). Plans are positioned as having 'no hidden charges,' and DIY filing starts at a token price. It works through the website and Android/iOS apps, and covers only the Indian tax system.",
+  "pricingModel": "freemium",
+  "priceDetails": "DIY feed from ₹24; expert support - tariff plans depending on complexity (salary, capital, business, NRI); the exact grid of plans is published on the website",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SSBA Innovations Pvt. Ltd.",
+  "developerCountry": "India",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers",
+   "investors"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Income Tax Department (e-filing)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "India"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.9,
+  "googlePlayRating": 4.9,
+  "ratingsCount": 12500,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "Form 16"
+  ],
+  "pricingUrl": "https://www.taxbuddy.com",
+  "minRequirements": null
+ },
+ {
+  "name": "myITreturn",
+  "slug": "myitreturn",
+  "website": "https://www.myitreturn.com",
+  "category": "taxes",
+  "descriptionShort": "myITreturn is an Indian online ITR filing service that has been operating since 2006, run by the company Skorydov Systems. The return is filled out like a simple questionnaire, with free self-filing and paid expert assistance available. Tax planning and notice support are offered separately.",
+  "descriptionLong": "myITreturn is one of the oldest Indian e-filing services: Skorydov Systems Pvt. Ltd. was founded in 2006 in Mumbai, and the service is registered with the Income Tax Department as an authorized e-Return Intermediary. Filing is built as a questionnaire with simple questions: you answer, and the service prepares the return itself; salary income, multiple employers, house property, and other income sources are supported, with plans that include specialist assistance, tax planning, and protection/help with notices. Self-filing is free or costs a nominal amount (discounts for bank customers), while expert filing starts at ₹1,499; the unemployed, students, and family pension recipients can use the service for free. The company's own mobile app for Android and iOS launched in July 2024. The service handles only the Indian tax system.",
+  "pricingModel": "freemium",
+  "priceDetails": "Self-submission - free (or ₹99–₹199 on promotions); expert submission - from ₹1,499; free for the unemployed, students and family pension recipients; prices in INR, excluding taxes",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Skorydov Systems Private Limited",
+  "developerCountry": "India",
+  "yearCreated": 2006,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "students"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Income Tax Department (e-filing)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "India"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Authorized E-Return Intermediary (Income Tax Department India)"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "Form 16"
+  ],
+  "pricingUrl": "https://www.myitreturn.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "EZTax.in",
+  "slug": "eztax-in",
+  "website": "https://eztax.in",
+  "category": "taxes",
+  "descriptionShort": "EZTax.in is an Indian TaxTech platform from MYD Labs covering ITR, GST, and TDS filing in both self-service and expert-assisted variants. Self-filing starts free and runs through an AI portal with guidance and a tax optimizer. A mobile app for filing ITRs is also available.",
+  "descriptionLong": "EZTax.in is a tax compliance platform from MYD Labs Private Limited (India), operating since 2016 and positioned as an AI-driven tax compliance service: income tax returns (ITR), GST, and TDS filing, plus accounting software. Self-filing runs through a web portal with Tax Optimizer, Creative-Audit, and contextual help features, with data pre-filling (including online via an ERI); expert plans have tax professionals prepare and file the return with consultations. GST compliance plans and EZTax Prime — a bundled annual support package — are sold separately. A mobile app for filing ITRs (Android) launched in May 2024. Prices are low and seasonally discounted; the service is tied to the Indian tax system.",
+  "pricingModel": "freemium",
+  "priceDetails": "Self-service ITR - from ₹0 to ₹249+; Expert Assisted Easy - ₹974 (promo discount from ₹1,299); Expert Assisted Medium - ₹1,650 (from ₹2,200); GST and Prime tariffs - separately on the website; GST 18% is added to prices",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MYD Labs Private Limited",
+  "developerCountry": "India",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Income Tax Department (e-filing)",
+   "ERI (prefill)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "India"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.8,
+  "ratingsCount": 4400,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "Form 16"
+  ],
+  "pricingUrl": "https://eztax.in",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxSpanner",
+  "slug": "taxspanner",
+  "website": "https://www.taxspanner.com",
+  "category": "taxes",
+  "descriptionShort": "TaxSpanner is a veteran of the Indian online filing market: the service has run since 2007 and is regarded as the country's first online tax software. It offers DIY and CA-assisted ITR filing, tax planning, and dedicated NRI scenarios. After launch, the company was acquired.",
+  "descriptionLong": "TaxSpanner is an online tax filing service founded in 2007 in New Delhi and known as India's first online ITR filing platform. It offers self-filing and plans with support from chartered accountants (CA), including returns with capital gains income, tax planning, and financial wellness programs for company employees; dedicated scenarios cover non-resident (NRI) taxation and filing updated ITR-U returns with additional tax computed by filing window. Pricing consists of fixed packages per return with surcharges for prior years and add-on services. SPANACROSS IT Solutions was acquired by ZikZuk Technologies in November 2022, and in September 2024 Zaggle bought 98% of TaxSpanner's shares — the service continues to operate under the TaxSpanner brand. Details on current pricing and recent updates are scarce in public sources — the current status is best checked on the website.",
+  "pricingModel": "onetime",
+  "priceDetails": "CA-Accompanied Filing ~₹2,550 (including Form 16 and Salary); additional services ~₹999 + taxes (for example, filing for previous years); 50% discount on filing for tax planning plan clients",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SPANACROSS IT Solutions (TaxSpanner brand); Since September 2024 belongs to Zaggle",
+  "developerCountry": "India",
+  "yearCreated": 2007,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking",
+   "retirementPlanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Income Tax Department (e-filing)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "India"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "Form 16"
+  ],
+  "pricingUrl": "https://www.taxspanner.com",
+  "minRequirements": null
+ },
+ {
+  "name": "All India ITR",
+  "slug": "all-india-itr",
+  "website": "https://www.allindiaitr.com",
+  "category": "taxes",
+  "descriptionShort": "All India ITR is an Indian expert-assisted tax filing platform operating since 2016 in Gurugram as an authorized intermediary of the Income Tax Department. You upload your Form 16, select your income sources, and receive a prepared return; there is a mobile app plus tools like a tax calculator and HRA calculator.",
+  "descriptionLong": "All India ITR is an income tax filing service run by Corwhite Solutions Pvt Ltd (Gurugram, India; the platform was launched in 2016 by Vikas Dahiya). The format is expert-assisted filing: you pick your income sources, upload your Form 16, review the suitable plans, and get a prepared and filed return, plus tax planning; the app offers filing initiation, a history of past returns, a tax calculator, and HRA exemption calculation tools. Pricing depends on the set of income sources and the complexity of the return, with exact amounts published on the site when you select services. The Android app is regularly updated to meet Google Play requirements. The product is tied to the Indian tax system.",
+  "pricingModel": "onetime",
+  "priceDetails": "Tariffs depend on the selected income sources and complexity; specific amounts are shown on the website after selecting services (“view plans”)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Corwhite Solutions Pvt Ltd",
+  "developerCountry": "India",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Income Tax Department (e-filing)"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "India"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Authorization by Income Tax Department (ERI)"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "Form 16"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

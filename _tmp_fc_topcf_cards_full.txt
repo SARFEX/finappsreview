@@ -1,0 +1,249 @@
+Traceback (most recent call last):
+  File "<string>", line 15, in <module>
+    print(json.dumps(c, ensure_ascii=False, indent=1))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1251.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u20bd' in position 173: character maps to <undefined>
+===== business-accounting onbalance found: 1
+{
+ "slug": "onbalance",
+ "name": "onbalance",
+ "category": "business-accounting",
+ "pricingModel": "free",
+ "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+ "platforms": [
+  "ios",
+  "ipados",
+  "android"
+ ],
+ "features": [
+  "expenseTracking",
+  "incomeTracking",
+  "manualTransactions",
+  "cryptoSupport",
+  "multiCurrency",
+  "cashflowProjection",
+  "offlineMode",
+  "sharedAccess"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "yearLatestRelease": 2026,
+ "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android."
+}
+===== personal-finance pocketsmith found: 1
+{
+ "slug": "pocketsmith",
+ "name": "PocketSmith",
+ "category": "personal-finance",
+ "pricingModel": "freemium",
+ "priceDetails": "Free (manual import, 2 accounts, 12 budgets, 6 month forecast); Foundation $9.99/month billed annually or $14.95/month; Flourish $16.66/month (annual) or $24.95/month; Fortune $26.66/month (annual) or $39.95/month - prices in USD; 14-day return guarantee",
+ "platforms": [
+  "web",
+  "android",
+  "ios"
+ ],
+ "features": [
+  "budgeting",
+  "expenseTracking",
+  "incomeTracking",
+  "manualTransactions",
+  "billReminders",
+  "netWorth",
+  "multiCurrency",
+  "reportsAndCharts",
+  "cashflowProjection",
+  "autoCategorization",
+  "sharedAccess"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "yearLatestRelease": 2026,
+ "descriptionShort": "PocketSmith is a personal finance web service that makes you the CFO of your own household: a transactions calendar, budgets, and forecasts of daily account balances up to 60 years ahead. It connects bank feeds in Australia, New Zealand, the UK, Canada, the US and global accounts. Mobile and desktop apps, a public API and an MCP server for connecting AI assistants are available."
+}
+===== personal-finance projectionlab found: 1
+{
+ "slug": "projectionlab",
+ "name": "ProjectionLab",
+ "category": "personal-finance",
+ "pricingModel": "freemium",
+ "priceDetails": "Basic - free; Premium $129/year; Pro $549/year (for consultants, 10 client places, additional clients $2/month); there are free trial periods Premium and Pro",
+ "platforms": [
+  "web"
+ ],
+ "features": [
+  "netWorth",
+  "reportsAndCharts",
+  "cashflowProjection",
+  "taxEstimates",
+  "retirementPlanning",
+  "investmentTracking"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "yearLatestRelease": 2026,
+ "descriptionShort": "ProjectionLab is a web-based financial scenario planner: it simulates your financial future and helps you \"build plans you love.\" It models life events, historical strategies and Monte Carlo simulations, showing balances, cash flow and taxes decades ahead. No bank linking is required — data is entered manually, which the product presents as a privacy principle; at the same time, its privacy policy allows sharing information with online advertising partners (with an opt-out)."
+}
+===== personal-finance cushion found: 1
+{
+ "slug": "cushion",
+ "name": "Cushion",
+ "category": "personal-finance",
+ "pricingModel": "subscription",
+ "priceDetails": "Pro $18/month if billed monthly ($15/month if billed annually); Supporter $24/month ($20/month on an annual basis); Subsidized $12/month ($10/month on an annual basis); 14-day free trial",
+ "platforms": [
+  "web"
+ ],
+ "features": [
+  "invoicing",
+  "incomeTracking",
+  "goals",
+  "timeTracking",
+  "cashflowProjection",
+  "reportsAndCharts"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "yearLatestRelease": null,
+ "descriptionShort": "A web app for freelancers: it forecasts potential income from projects and retainers and tracks invoices and client payment habits. It combines financial goals, budget and work schedule in a single timeline. It does not connect to banks — all data is entered manually."
+}
+===== personal-finance copilot-money found: 1
+{
+ "slug": "copilot-money",
+ "name": "Copilot Money",
+ "category": "personal-finance",
+ "pricingModel": "subscription",
+ "priceDetails": "Single subscription: $9/month or $109/year instead of $119 (copilot.money/pricing, limited offer); the App Store card shows subscription products of $18/month and $109/year; trial period 1 month (according to the App Store)",
+ "platforms": [
+  "ios",
+  "ipados",
+  "macos",
+  "web"
+ ],
+ "features": [
+  "budgeting",
+  "expenseTracking",
+  "manualTransactions",
+  "subscriptionTracking",
+  "netWorth",
+  "investmentTracking",
+  "autoCategorization",
+  "reportsAndCharts",
+  "aiAssistant",
+  "cashflowProjection"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": 4.8,
+ "googlePlayRating": null,
+ "ratingsCount": 31000,
+ "yearLatestRelease": 2026,
+ "descriptionShort": "A personal finance assistant for Apple platforms and the web: budgets, transactions, investments and net worth with automatic syncing from more than 16,000 banks and financial institutions. It stands out for its built-in AI assistant that cleans up transactions, watches trends and suggests budget changes, but only acts with the user's approval. Sold as a single subscription with no plan tiers."
+}
+===== personal-finance moneywiz found: 1
+{
+ "slug": "moneywiz",
+ "name": "MoneyWiz",
+ "category": "personal-finance",
+ "pricingModel": "subscription",
+ "priceDetails": "Free (demo mode); Standard $29.99/year; Premium $59.99/year or $5.99/month (prices for the USA on the site and App Store)",
+ "platforms": [
+  "ios",
+  "ipados",
+  "macos"
+ ],
+ "features": [
+  "budgeting",
+  "expenseTracking",
+  "incomeTracking",
+  "manualTransactions",
+  "billReminders",
+  "goals",
+  "investmentTracking",
+  "netWorth",
+  "multiCurrency",
+  "reportsAndCharts",
+  "autoCategorization",
+  "cashflowProjection",
+  "aiAssistant",
+  "sharedAccess"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": 4.6,
+ "googlePlayRating": null,
+ "ratingsCount": 2200,
+ "yearLatestRelease": 2026,
+ "descriptionShort": "MoneyWiz is a personal finance manager for Apple devices (iPhone, iPad, Mac, Apple Watch) that brings accounts, budgets, recurring payments, investments and reports together in one app. Data syncs across devices via the built-in SYNCbits platform and iCloud. It stands out for its deep integration into the Apple ecosystem and, on the Premium plan, support for bank connections."
+}
+===== personal-finance toshl found: 1
+{
+ "slug": "toshl",
+ "name": "Toshl",
+ "category": "personal-finance",
+ "pricingModel": "freemium",
+ "priceDetails": "Free (basic accounting); Pro $4.99/month or $39.99/year; Medici (with bank connections) - paid tariff, prices to be confirmed",
+ "platforms": [
+  "android",
+  "ios",
+  "web"
+ ],
+ "features": [
+  "expenseTracking",
+  "incomeTracking",
+  "budgeting",
+  "manualTransactions",
+  "multiCurrency",
+  "reportsAndCharts",
+  "cashflowProjection"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": null,
+ "googlePlayRating": null,
+ "ratingsCount": null,
+ "yearLatestRelease": null,
+ "descriptionShort": "A personal finance tracker with expense and income tracking, budgets and visual cash flow graphs (\"River flow\"), available on Android, iOS and the web. It supports multiple currencies and bank connections, with a playful tone captured in its tagline \"Know your finances. Have fun!\". Core features are free, with advanced ones behind the Pro subscription."
+}
+===== personal-finance foreseenly found: 1
+{
+ "slug": "foreseenly",
+ "name": "Foreseenly™ Cash Flow Forecast",
+ "category": "personal-finance",
+ "pricingModel": "free",
+ "priceDetails": "Free (full functionality); voluntary developer support via in-app purchases (features do not open): 4.99 USD/month, 24.99 USD for 6 months, 49.99 USD/year",
+ "platforms": [
+  "ios",
+  "ipados",
+  "macos"
+ ],
+ "features": [
+  "cashflowProjection",
+  "budgeting",
+  "manualTransactions",
+  "debtPayoffPlan",
+  "offlineMode"
+ ],
+ "openSource": false,
+ "status": "active",
+ "appStoreRating": 4.7,
+ "googlePlayRating": null,
+ "ratingsCount": 171,
+ "yearLatestRelease": 2026,
+ "descriptionShort": "A cash flow forecasting app for iPhone, iPad, Mac and Apple Watch: it shows your future balance day by day based on income, bills and plans. No bank connections required and no ads. Created by independent studio QApps LLC."
+}
+===== personal-finance zenmoney found: 1

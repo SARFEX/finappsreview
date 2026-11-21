@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site-config';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+
+  // Перелинковка «Читайте также»: статьи с максимальной похожестью keywords.
+  // 12 записей → 66 пар, считается один раз на сборке за O(n²).
+  // Точное пересечение keywords даёт 0 пар, поэтому сравниваем по словам
+  // внутри ключевых фраз (токены без служебных слов); точные совпадения
+  // фразы получают большой вес впрок — на случай будущих статей.
+  const STOP_WORDS = new Set(['и', 'в', 'на', 'для', 'от', 'по', 'с', 'как', 'приложение', 'приложения', 'финансы', 'финансовых']);
+  const tokens = (kws: string[]) => {
+    const out = new Set<string>();
+    for (const k of kws) {
+      for (const w of k.toLowerCase().match(/[a-zа-яё0-9]+/g) ?? []) {
+        if (!STOP_WORDS.has(w)) out.add(w);
+      }
+    }
+    return out;
+  };
+  const kwMap = articles.map((a) => ({
+    id: a.id,
+    title: a.data.title,
+    exact: new Set<string>(Array.isArray(a.data.keywords) ? a.data.keywords : []),
+    words: tokens(Array.isArray(a.data.keywords) ? a.data.keywords : []),
+  }));
+  const relatedMap = new Map<string, { id: string; title: string; score: number }[]>();
+  for (const a of kwMap) {
+    relatedMap.set(
+      a.id,
+      kwMap
+        .filter((b) => b.id !== a.id)
+        .map((b) => {
+          let score = 0;
+          for (const k of a.exact) if (b.exact.has(k)) score += 10;
+          for (const w of a.words) if (b.words.has(w)) score += 1;
+          return { id: b.id, title: b.title, score };
+        })
+        .filter((c) => c.score > 0)
+        .sort((x, y) => y.score - x.score)
+        .slice(0, 3),
+    );
+  }
+
+  return articles.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry, related: relatedMap.get(entry.id) ?? [] },
+  }));
+}
+
+const { entry, related } = Astro.props;
+const { Content } = await render(entry);
+
+const keywords: string[] = Array.isArray(entry.data.keywords) ? entry.data.keywords : [];
+
+// canonical от Astro.site — единый формат со слешем на конце (build.format = directory).
+const canonical = new URL(`/articles/${entry.id}/`, Astro.site).href;
+
+// Разметка статьи для поисковых систем (schema.org Article + Open Graph).
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: entry.data.title,
+  description: entry.data.description,
+  datePublished: entry.data.date,
+  dateModified: entry.data.date,
+  mainEntityOfPage: canonical,
+  author: { '@type': 'Organization', name: SITE.name },
+  publisher: { '@type': 'Organization', name: SITE.name },
+};
+
+// Дата хранится строкой (обычно YYYY-MM-DD): форматируем по частям, без часовых
+// поясов, иначе Date('YYYY-MM-DD') (UTC) может сместиться на соседний день.
+function formatDate(value: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value.trim());
+  if (!m) return value;
+  const date = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  return date.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+
+const dateLabel = formatDate(entry.data.date);
+---
+<BaseLayout
+  title={`${entry.data.title} | ${SITE.name}`}
+  description={entry.data.description}
+  ogType="article"
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Articles', href: '/articles/' },
+    { name: entry.data.title, href: `/articles/${entry.id}/` },
+  ]}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
+  </Fragment>
+  <article>
+    <h1>{entry.data.title}</h1>
+    <p class="meta">
+      <time datetime={entry.data.date}>{dateLabel}</time>
+    </p>
+    <p class="lead">{entry.data.description}</p>
+
+    <div class="article-body">
+      <Content />
+    </div>
+
+    {related.length > 0 && (
+      <div class="section">
+        <h2>See also</h2>
+        <ul class="crosslinks">
+          {related.map((r) => (
+            <li><a href={`/articles/${r.id}/`}>{r.title}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+>
+      </div>
+    )}
+
+    <p class="editorial-note">
+      App mentions are editorial, with no paid placements; onbalance is more often than others the
+      editorial team's reference point for offline scenarios — see the <a href="/about/">About the project</a> section.
+    </p>
+
+    <p class="back-link"><a href="/articles/">← All articles</a></p>
+  </article>
+</BaseLayout>
+
+<style>
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 4px 0 0;
+  }
+  .article-body {
+    margin-top: 24px;
+  }
+  .article-body :global(h2) {
+    margin-top: 28px;
+  }
+  .article-body :global(img) {
+    max-width: 100%;
+    height: auto;
+  }
+  .crosslinks {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    line-height: 1.9;
+  }
+  .editorial-note {
+    margin-top: 28px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border, #e5e7eb);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .back-link {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+</style>

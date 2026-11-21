@@ -1,0 +1,838 @@
+[
+  {
+    "name": "DCENT Wallet",
+    "slug": "d-cent-wallet",
+    "website": "https://dcentwallet.com",
+    "category": "crypto",
+    "descriptionShort": "Семейство некастодиальных кошельков от корейской IoTrust: аппаратные устройства с дактилоскопическим датчиком (Biometric Wallet), карточный DCENT S, флагман DCENT X и мобильное приложение-кошелёк. Поддерживает более 100 блокчейн-сетей и более 10 000 токенов. Выделяется биометрическим подтверждением транзакций и глубокой интеграцией с экосистемой XRP.",
+    "descriptionLong": "DCENT (прежнее написание — D'CENT; ребрендинг в сентябре 2026) — линейка кошельковых решений: Biometric Wallet с отпечатком пальца, карточный холодный кошелёк DCENT S, устройство DCENT X и программный App Wallet (до 100 кошельков в приложении). Приложение на Android и iOS объединяет управление устройствами и программными кошельками: отправка/получение, обмен и кроссчейн-свопы, встроенный DApp-браузер, отслеживание DeFi-позиций и стейкинг, рыночные данные. Транзакции проверяются симуляцией безопасности Blockaid. Поддержано более 100 сетей и более 10 000 токенов, включая Bitcoin, Ethereum, XRP, Solana.\nПродукт для держателей криптовалют, особенно активных пользователей XRP и DeFi; доступен глобально (отдельный корейский магазин). Ограничения: прошивки устройств закрытые, для полного набора функций нужен Android/iOS, покупка устройств платная. Компания IoTrust Co., Ltd. работает с 2018 года, офис — Сеул, Корея.",
+    "pricingModel": "onetime",
+    "priceDetails": "DCENT X — $230; Biometric Wallet — $109 (обычная цена $159); DCENT S — $29; приложение бесплатное",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "IoTrust Co., Ltd.",
+    "developerCountry": "Республика Корея",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "multiCurrency",
+      "offlineMode",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "MetaMask",
+      "Blockaid",
+      "MoonPay",
+      "Changelly",
+      "ChangeNOW",
+      "Simplex"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "한국어",
+      "日本語"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 01.11.2026: сайт dcentwallet.com проверен — ребрендинг D'CENT→DCENT (сент. 2026), IoTrust Co., Ltd. (Сеул), запуск 2018, DCENT X «From $230», 100+ сетей / 10 000+ токенов, интеграции Blockaid/MetaMask/MoonPay/Changelly/ChangeNOW/Simplex, языки en/ko/ja — совпадает с записью. Не проверено: цены DCENT S ($29) и Biometric Wallet ($109/$159), рейтинги в сторах, свежесть прошивок.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://store.dcentwallet.com",
+    "minRequirements": null
+  },
+  {
+    "name": "BitBox",
+    "slug": "bitbox",
+    "website": "https://bitbox.swiss",
+    "category": "crypto",
+    "descriptionShort": "Швейцарские аппаратные кошельки BitBox02 и BitBox02 Nova с открытым ПО и фирменным приложением BitBoxApp для настольных и мобильных платформ. Выпускаются в редакциях Bitcoin-only и Multi. Выделяются производством в Швейцарии, полностью открытым кодом и микро-SD-резервным копированием.",
+    "descriptionLong": "BitBox — линейка аппаратных кошельков компании Shift Crypto AG (Швейцария): классический BitBox02 и новая BitBox02 Nova со стеклянным OLED-дисплеем, сенсорным управлением и поддержкой iPhone/iPad по Bluetooth. Обе модели выпускаются в редакциях Multi (множество монет) и Bitcoin-only. Фирменное приложение BitBoxApp доступно на Windows, macOS, Linux, Android и iOS и включает кошелёк Lightning (в бета-статусе), прошивки устройств открыты.\nПроект развивается более десяти лет; используется двухчиповая архитектура с сертифицированным secure element EAL6+. Резервные копии делаются на карту micro-SD. Ориентирован на пользователей, ценящих проверяемый open source и швейцарское производство; ограничение — покупка устройства (в официальном магазине shop.bitbox.swiss: Nova — €145.83, классический BitBox02 — €124.17 на 11.2026), список монет в Multi-редакции ограничен поддерживаемыми.",
+    "pricingModel": "onetime",
+    "priceDetails": "BitBox02 Nova — €145.83; BitBox02 — €124.17 (официальный магазин shop.bitbox.swiss, 11.2026; итоговая цена зависит от страны и налогов); приложение бесплатное",
+    "openSource": true,
+    "license": "Apache-2.0 (прошивка bitbox02-firmware)",
+    "sourceUrl": "https://github.com/BitBoxSwiss/bitbox02-firmware",
+    "developer": "Shift Crypto AG",
+    "developerCountry": "Швейцария",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "BitBoxApp 4.52.0; прошивка 9.27.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "multiCurrency",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Electrum",
+      "Sparrow"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "deutsch",
+      "français",
+      "italiano",
+      "español",
+      "日本語"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 01.11.2026: bitbox.swiss — Shift Crypto AG (Швейцария), BitBoxApp «runs on Windows, macOS, Linux, Android and iOS», «firmware and BitBoxApp are fully open source» — совпадает. GitHub API: лицензия прошивки Apache-2.0, релизы прошивка v9.27.1 (31.08.2026) и BitBoxApp v4.52.0 (15.09.2026) — совпадают. Цены исправлены по официальному магазину (Nova €145.83, BitBox02 €124.17; ранее было ~$196/€175); USD-цену магазина получить не удалось (таймаут), статус НДС в отображаемой цене не проверен.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [
+      "EAL6+ (сертифицированный secure element)"
+    ],
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://shop.bitbox.swiss/",
+    "minRequirements": null
+  },
+  {
+    "name": "COLDCARD",
+    "slug": "coldcard",
+    "website": "https://coldcard.com",
+    "category": "crypto",
+    "descriptionShort": "Bitcoin-only аппаратный кошелёк-подписант канадской Coinkite с полностью air-gap рабочим процессом: PSBT передаются через MicroSD, QR, NFC или USB. Не требует фирменного приложения или аккаунта. Выделяется двойными secure elements разных вендоров, проверяемой воспроизводимой прошивкой и набором PIN-механизмов защиты от принуждения.",
+    "descriptionLong": "COLDCARD (модели Mk5 и Q) — автономный подписант транзакций только для Bitcoin. Настройка и весь жизненный цикл — вход по PIN, создание сида (требуется пользовательская энтропия: нажатия клавиш, кости или монеты), экспорт адресов, подписание PSBT, обновление прошивки — работают без подключения к компьютеру. Модель Q добавляет камеру QR-сканирования, клавиатуру, защищённые заметки и пароли, Seed Vault и Key Teleport; обе модели используют два secure element разных производителей (Microchip ATECC608 и Maxim DS28C36B) и подписанную проверяемую прошивку.\nКошелёк для опытных биткоин-пользователей, multisig-сценариев и максимальной Operational Security (duress/brick PIN, anti-phishing слова, прозрачный корпус, тампер-мешки). Ограничения: только Bitcoin (кроме режима офлайн-хранилища чужих seed-фраз), нет Bluetooth, для новичков сложен; с 2021 года код переведён из полностью открытого в модель «source verifiable» (прошивка публична, но под собственной лицензией). Актуальные стандартные прошивки (страница Downloads на 11.2026) — 5.6.2 (Mk4/Mk5) и 1.5.2Q (Q); обе помечены как «Fixed release» после security-обновления, на сайте действует баннер COLDCARD Security Update с рекомендацией проверить seed.",
+    "pricingModel": "onetime",
+    "priceDetails": "COLDCARD Q — $319 (list $369); COLDCARD Mk5 — $219 (list $269)",
+    "openSource": true,
+    "license": "собственная source-available лицензия (публичная проверяемая; SPDX NOASSERTION)",
+    "sourceUrl": "https://github.com/coldcard/firmware",
+    "developer": "Coinkite Inc.",
+    "developerCountry": "Канада",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "5.6.2 (Mk4/Mk5); 1.5.2Q (Q)",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Electrum",
+      "Sparrow",
+      "Nunchuk",
+      "BlueWallet"
+    ],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 01.11.2026: coldcard.com и store.coinkite.com — Coinkite; цены Q $319 (list $369), Mk5 $219 (list $269) — совпадают; двойные secure elements ATECC608+DS28C36B, air-gap PSBT (QR/MicroSD/NFC/USB), Trick PIN, Q-only функции — совпадают. GitHub API: лицензия репозитория firmware NOASSERTION, репозиторий активен (push 27.10.2026). Исправлено: текущая стандартная прошивка Mk5/Mk4 — 5.6.2, а не 5.6.3 (страница Downloads); Q 1.5.2Q подтверждена.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [
+      "PSBT"
+    ],
+    "pricingUrl": "https://store.coinkite.com/store/new-products",
+    "minRequirements": null
+  },
+  {
+    "name": "OneKey",
+    "slug": "onekey",
+    "website": "https://onekey.so",
+    "category": "crypto",
+    "descriptionShort": "Открытые аппаратные кошельки OneKey (Pro 2, Pro, Classic 1S, Classic 1S Pure) с мультисетевым приложением, браузерным расширением и веб-версией. Поддерживает тысячи криптовалют на Bitcoin, Ethereum, Solana и других сетях. Выделяется полностью открытым кодом, сертификацией ISO/IEC 27001 и поддержкой крупных фондов (YZi Labs, Coinbase Ventures).",
+    "descriptionLong": "OneKey — экосистема self-custody кошельков ONEKEY LIMITED: аппаратные устройства (флагман OneKey Pro 2 с AMOLED-дисплеем и портфолио на экране, OneKey Pro, компактные Classic 1S и батарейный Pure, Bitcoin-издание), мобильное приложение, десктоп-приложение, браузерное расширение и веб-приложение. Приложение позволяет торговать криптой (свопы), стейкать, смотреть портфель, подключаться к dApp; аппаратные кошельки работают по QR air-gap, USB и Bluetooth, интегрируются с MetaMask и Sparrow. Код приложений и прошивок открыт на GitHub, безопасность аудирована SlowMist.\nОриентирован и на новичков (быстрый старт с email), и на продвинутых пользователей; доступен на Windows, macOS, Linux, Android, iOS, Chrome. Ограничения: часть функций торговли зависит от сторонних провайдеров; лицензии ключевых репозиториев — собственные (NOASSERTION). Устройства платные: Classic 1S — около $59–79, Pro — около €279, Pro 2 — см. магазин.",
+    "pricingModel": "onetime",
+    "priceDetails": "Classic 1S — ок. $59–79; Classic 1S Pure — ок. $79; Pro — ок. €279; Pro 2 — цена в официальном магазине; приложения бесплатны",
+    "openSource": true,
+    "license": "собственная (репозитории firmware и app-monorepo — SPDX NOASSERTION)",
+    "sourceUrl": "https://github.com/OneKeyHQ",
+    "developer": "ONEKEY LIMITED",
+    "developerCountry": "unknown",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "OneKey App 6.6.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "multiCurrency",
+      "portfolioAnalytics",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "MetaMask",
+      "Sparrow",
+      "WalletConnect"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "русский",
+      "deutsch",
+      "español",
+      "français",
+      "日本語",
+      "中文",
+      "한국어",
+      "português",
+      "italiano"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [
+      "ISO/IEC 27001",
+      "EN 18031 (сертификация EU NB)",
+      "EAL6+ (secure element)",
+      "аудит SlowMist"
+    ],
+    "supportChannels": [
+      "chat",
+      "help-center",
+      "community",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Tangem Wallet",
+    "slug": "tangem-wallet",
+    "website": "https://tangem.com",
+    "category": "crypto",
+    "descriptionShort": "Аппаратный кошелёк в виде набора NFC-карт (2–3 карты или кольцо) швейцарской Tangem AG с мобильным приложением на Android и iOS. Приватный ключ генерируется и хранится в сертифицированном чипе Samsung и не покидает карту. Выделяется seedless-подходом с мультикарточным резервным копированием и настройкой за считанные минуты.",
+    "descriptionLong": "Tangem Wallet — холодное хранение без проводов и зарядки: карта прикладывается к смартфону по NFC, ключ создаётся чипом офлайн и не извлекается; набор из 2–3 карт работает как равнозначные ключи-резервы. Приложение Tangem (Android/iOS) поддерживает более 16 000 монет и токенов на 87+ сетях: покупка, продажа, обмен, стейкинг, рыночная аналитика, NFT, WalletConnect; seed-фраза опциональна (можно импортировать или использовать). Прошивка не обновляется и дважды независимо аудирована (Kudelski Security, 2018; Riscure, 2023), код приложения открыт на GitHub; компания заявляет, что не собирает персональные данные и не содержит серверов для обработки транзакций.\nРассчитан на новичков и массового пользователя (компания работает в 170 странах, интерфейс на десятке языков); гарантия на карты — 25+ лет, защита IP69K. Ограничения: без NFC-смартфона кошелёк не работает; операции покупки/обмена выполняются сторонними провайдерами.",
+    "pricingModel": "onetime",
+    "priceDetails": "Набор 2 карты — $54.90; 3 карты — $69.90; Family Pack — $129.80; Tangem Ring (кольцо + 2 карты) — $160; Tangem Pro Kit — $180; приложение бесплатное",
+    "openSource": true,
+    "license": "собственная (репозитории tangem-app-android/ios — SPDX NOASSERTION)",
+    "sourceUrl": "https://github.com/tangem",
+    "developer": "Tangem AG",
+    "developerCountry": "Швейцария",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "6.6 (iOS-приложение, 30.10.2026)",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "multiCurrency",
+      "offlineMode",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "WalletConnect",
+      "MoonPay"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "español",
+      "deutsch",
+      "français",
+      "日本語",
+      "中文",
+      "한국어",
+      "türkçe"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 01.11.2026: tangem.com/pricing — Tangem AG (Цуг, CHE-390.112.525); цены подтверждены (2 карты $54.90, 3 карты $69.90, Family $129.80, Ring $160; добавлен Pro Kit $180). iTunes API: рейтинг 4.887 (25 067 оценок, US), версия 6.6 от 30.10.2026 — обновлено (было 4.9 и 5.38); ratingsCount 37200 — это округлённые «37.2K reviews» из Google Play. Play: 4.8 — совпадает; страница Play US показывает обновление 27.11.2025, свежий Android-релиз не подтверждён. GitHub: приложения открыты, но лицензия NOASSERTION — заполнено. userScale подтверждён сайтом (3M+ загрузок, 6M+ устройств). dataMonetization изменён no→unknown: в Play Data safety заявлена передача App activity/Device ID третьим лицам.",
+    "appStoreRating": 4.89,
+    "googlePlayRating": 4.8,
+    "ratingsCount": 37200,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [
+      "EAL6+ (чип Samsung S3D232A)",
+      "аудит Kudelski Security (2018)",
+      "аудит Riscure (2023)",
+      "IP69K"
+    ],
+    "supportChannels": [
+      "help-center",
+      "chat",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://tangem.com/en/pricing/",
+    "minRequirements": "смартфон с NFC"
+  },
+  {
+    "name": "CoolWallet",
+    "slug": "coolwallet",
+    "website": "https://www.coolwallet.io",
+    "category": "crypto",
+    "descriptionShort": "Кошельки-карточки формата кредитной карты с Bluetooth от тайваньской CoolBitX: CoolWallet Pro (флагман), CoolWallet S и батарейный NFC-вариант CoolWallet Go. Управление — через приложение CoolWallet App на Android и iOS. Выделяется тонким форм-фактором и передачей данных по Bluetooth с заявленным сквозным шифрованием.",
+    "descriptionLong": "CoolWallet — аппаратные кошельки в виде тонкой карты: CoolWallet Pro (продвинутый), CoolWallet S (стандартный, снят с производства с 31 июля 2025) и CoolWallet Go (входной, NFC, без батареи, комплект из 2 карт). Приватные ключи генерируются в secure element карты и не передаются по Bluetooth; сама передача данных между картой и телефоном, по заявлению разработчика, защищена сквозным шифрованием. Приложение CoolWallet App (Android/iOS, версия 4.32.0) — некастодиальное: холодные и «горячие» кошельки в одном интерфейсе, покупка, обмен, стейкинг, Web3-браузер, WalletConnect, защита от фишинга; поддержаны Bitcoin, Ethereum, Solana, Kaspa, Dogecoin, Toncoin и EVM-сети, тысячи токенов.\nКомпания CoolBitX на рынке с 2014 года, заявляет более 300 000 пользователей и ноль инцидентов взлома. Аудитория — владельцы криптовалют, ценящие мобильность (карта всегда с собой). Ограничения: обязателен смартфон, прошивки закрыты, модель S снята с производства.",
+    "pricingModel": "onetime",
+    "priceDetails": "CoolWallet Go — $69 (2 карты); CoolWallet Pro — $149; набор Pro + Go — $199; приложение бесплатное",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CoolBitX Technology Ltd.",
+    "developerCountry": "Тайвань",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "CoolWallet App 4.32.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "multiCurrency",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "yes",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "WalletConnect"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "中文",
+      "日本語",
+      "français"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "chat",
+      "help-center",
+      "social-media",
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.coolwallet.io",
+    "minRequirements": null
+  },
+  {
+    "name": "SecuX Wallet",
+    "slug": "secux-wallet",
+    "website": "https://secuxtech.com",
+    "category": "crypto",
+    "descriptionShort": "Линейка аппаратных кошельков тайваньской SecuX Technology: V20, W20, W10 и NFT-кошелёк Nifty, с мобильным приложением и крупным защищённым экраном. Поддерживает более 10 000 монет и токенов. Выделяется vault-классом исполнения и доступной ценой входных моделей.",
+    "descriptionLong": "SecuX Wallet — аппаратные кошельки SecuX Technology (основана в 2018 в Синьчжу, Тайвань; первые модели V20/W20/W10 представлены в 2020). Модели V20 и W20 имеют цветной сенсорный экран, скрытые кошельки и поддержку более 10 000 активов (Bitcoin, Ethereum, XRP, Cardano, Polygon и др.), W10 — входной уровень, Nifty — ориентация на NFT-коллекционеров; есть серия X-SEED для резервного копирования seed-фраз. Управление — через фирменное мобильное приложение (Android/iOS) с покупкой, обменом и стейкингом; обновления прошивки регулярные (v1.83 добавила Stellar).\nАудитория — частные держатели криптовалют и NFT, включая новичков. Ограничения: прошивки и приложение закрыты, независимые аудиты публично не заявлены; для более новой модели NeoX в 2025 году публиковалась критика по безопасности — при выборе модели стоит проверять актуальные обзоры. Цены: W10 $69, V20/W20 $99, Nifty $199.",
+    "pricingModel": "onetime",
+    "priceDetails": "SecuX W10 — $69; SecuX V20 — $99; SecuX W20 — $99; SecuX Nifty — $199; приложение бесплатное",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "SecuX Technology Inc.",
+    "developerCountry": "Тайвань",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2025,
+    "latestVersion": "прошивка v1.83 (V20/W20/W10)",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "multiCurrency",
+      "offlineMode",
+      "stakingDeFi"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://secuxtech.com/pages/online-shop",
+    "minRequirements": null
+  },
+  {
+    "name": "GridPlus Lattice1",
+    "slug": "gridplus-lattice1",
+    "website": "https://gridplus.io",
+    "category": "crypto",
+    "descriptionShort": "Настольный аппаратный кошелёк Lattice1 от американской GridPlus с большим 5-дюймовым сенсорным экраном и сменными картами SafeCards: один экран — неограниченное число кошельков. Подключается к MetaMask и любым поддерживаемым им сетям, а также к Bitcoin. Выделяется модульной архитектурой и банковским уровнем защиты чипов.",
+    "descriptionLong": "Lattice1 — сетевой аппаратный кошелёк для «крипто-натиков»: постоянное устройство с 5-дюймовым полноцветным touchscreen, WiFi и слотом для карт SafeCards — съёмных защищённых модулей (каждый — PIN-защищённый HSM со своим seed). Кошельков можно создавать неограниченно, карты переносимы и работают офлайн. Устройство подключается к MetaMask и приложениям на всех поддерживаемых им сетях (EVM + Bitcoin), показывает данные транзакций целиком с тегами адресов и контрактов. Для разработчиков открыт SDK (MIT) и lattice-connect-v2, можно поднять собственный прокси-сервер.\nКомпания GridPlus основана в 2017 году (Сан-Франциско, затем Остин, Техас); Lattice1 начал поставляться покупателям на рубеже 2020–2021 годов. Аудитория — активные DeFi-пользователи и держатели множества адресов. Ограничения: высокая цена ($397), устройство стационарное, прошивка устройства закрыта (открыты SDK и инструменты), мобильного приложения нет.",
+    "pricingModel": "onetime",
+    "priceDetails": "Lattice1 — $397 (в комплекте 1 SafeCard); SafeCard 2-pack — $40; периодические акции со скидкой",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "GridPlus, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "multiCurrency",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "MetaMask"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контролёр 01.11.2026: устранено противоречие со схемой — sourceUrl обнулён, так как openSource=false (публичен только SDK с MIT-лицензией; ссылка сохранена в descriptionLong). Сама запись по вебу не перепроверялась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://gridplus.io/products/grid-lattice1",
+    "minRequirements": null
+  },
+  {
+    "name": "Foundation Passport",
+    "slug": "foundation-passport",
+    "website": "https://foundation.xyz",
+    "category": "crypto",
+    "descriptionShort": "Bitcoin-ориентированный открытый аппаратный кошелёк Foundation Passport от американской Foundation Devices, собираемый в США. Новое поколение Passport Prime позиционируется как «Human Authority Hardware»: Bitcoin, коды 2FA, аппаратный security key, 50 ГБ шифрованного хранилища и ОС KeyOS. Выделяется open source архитектурой и микроядром на Rust.",
+    "descriptionLong": "Passport — семейство air-gapped устройств Foundation Devices (Бостон, основана весной 2020): классический Passport (ныне Passport Core, $199) для самостоятельного хранения Bitcoin и новый Passport Prime ($349, анонсирован в декабре 2024 с раундом $6.4M). Prime работает под управлением KeyOS — микроядерной ОС на Rust с изолированными sandbox-приложениями; модули: Bitcoin-кошелёк, офлайн-коды 2FA, аппаратный security key (NFC/USB), 50 ГБ шифрованного файлового хранилища, зашифрованный Bluetooth QuantumLink. Сопутствующее приложение Envoy (Android, iOS, F-Droid) используется для настройки, обновлений и кошелька; платформа открыта для сторонних приложений.\nПрошивки и приложения открыты, независимый аудит аппаратной архитектуры провёл Keylabs. Аудитория — биткоин-пользователи и все, кому нужен аппаратный «хранитель цифровой полномочий». Ограничения: Bitcoin-only в кошельковой функции, высокая цена Prime, экосистема приложений молода. Последние версии на сайте: Envoy 2.2.14, KeyOS 1.2.1.",
+    "pricingModel": "onetime",
+    "priceDetails": "Passport Prime — $349; Passport Core — $199; Envoy бесплатен",
+    "openSource": true,
+    "license": null,
+    "sourceUrl": "https://github.com/Foundation-Devices",
+    "developer": "Foundation Devices, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "Envoy 2.2.14; KeyOS 1.2.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Sparrow",
+      "Nunchuk"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [
+      "независимый аудит Keylabs (Passport Prime)"
+    ],
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://foundation.xyz",
+    "minRequirements": null
+  },
+  {
+    "name": "Arculus",
+    "slug": "arculus",
+    "website": "https://www.getarculus.com",
+    "category": "crypto",
+    "descriptionShort": "Аппаратный кошелёк в виде металлической карты с NFC от американской CompoSecure, управляемый мобильным приложением Arculus Wallet. Доступ защищён трёхфакторной схемой: карта + PIN + биометрия телефона. Выделяется премиальным форм-фактором платёжной карты, без кабелей и батареи.",
+    "descriptionLong": "Arculus — холодное хранение ключей на металлической карте: чтобы подписать транзакцию, карту прикладывают к смартфону по NFC; карта без батареи и разъёмов, ключи хранятся в secure element. Приложение Arculus Wallet (Android/iOS, версия 3.10.1) поддерживает Bitcoin, Ethereum, десятки других криптовалют и NFT, WalletConnect, внутриприложеные обмены (партнёр N.exchange, с 2025) и перевод фиатных средств через интеграцию с MoneyGram Access (2025).\nПродукт выпущен CompoSecure — многолетним производителем металлических платёжных карт; в 2022 году он был назван «самой инновационной cold storage-картой» на отраслевых наградах. Аудитория — частные пользователи, которым привычен формат банковской карты; ограничения — обязателен NFC-смартфон, закрытый код, список монет определяется поддержкой приложения. Ключевая карта (Key Card) стартовала по цене $99 (октябрь 2021); актуальную цену нужно проверять на сайте.",
+    "pricingModel": "onetime",
+    "priceDetails": "Arculus Key Card — $99 (цена запуска, октябрь 2021; текущую цену уточнять на сайте); приложение бесплатное",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CompoSecure, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "Arculus Wallet 3.10.1",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "multiCurrency",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "WalletConnect",
+      "MoneyGram",
+      "N.exchange"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "смартфон с NFC"
+  },
+  {
+    "name": "KeepKey",
+    "slug": "keepkey",
+    "website": "https://keepkey.com",
+    "category": "crypto",
+    "descriptionShort": "Классический открытый аппаратный кошелёк (представлен в 2014 году), ныне развиваемый командой ShapeShift. Поддерживает 11 основных блокчейн-сетей, прошивка открыта и воспроизводимо собирается, обновления бесплатны. Выделяется большим экраном и низкой ценой (~$49), но обновляется реже конкурентов.",
+    "descriptionLong": "KeepKey — один из первых аппаратных кошельков Bitcoin-экосистемы (анонсирован в 2014, приобретён ShapeShift в 2015). Устройство с крупным экраном хранит ключи офлайн и подписывает транзакции; управляется через KeepKey Desktop (Windows, macOS, Linux) и браузерные расширения, интегрируется с платформой ShapeShift для обменов прямо с кошелька. Прошивка открыта (репозиторий keepkey-firmware, лицензия LGPL-3.0), сборки воспроизводимы, поддержано 11 нативных цепей; свежие релизы 7.14.x (октябрь 2026, включая security-релиз 7.14.2 от 16.10.2026 и Bitcoin-only сборку).\nАудитория — бюджетный вход в аппаратное хранение и пользователи ShapeShift. Ограничения: темп обновлений ниже, чем у лидеров рынка; KeepKey Desktop для балансов и трансляций использует публичную инфраструктуру (что отмечает сам разработчик как компромисс приватности). Цена устройства — около $49.",
+    "pricingModel": "onetime",
+    "priceDetails": "около $49 за устройство; прошивка и обновления бесплатны",
+    "openSource": true,
+    "license": "LGPL-3.0",
+    "sourceUrl": "https://github.com/keepkey/keepkey-firmware",
+    "developer": "ShapeShift (KeepKey)",
+    "developerCountry": "unknown",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "7.14.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "multiCurrency",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "ShapeShift",
+      "MetaMask"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "help-center",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "ShapeShift Wallet",
+    "slug": "shapeshift-wallet",
+    "website": "https://shapeshift.com",
+    "category": "crypto",
+    "descriptionShort": "Некастодиальный мультичейн-кошелёк и DEX-агрегатор ShapeShift: обмен активов прямо из своих кошельков без аккаунтов и KYC. Доступен как веб-платформа (app.shapeshift.com) и мобильное приложение. Выделяется принадлежностью ShapeShift DAO, открытым кодом и обширным набором своп-провайдеров.",
+    "descriptionLong": "ShapeShift Wallet — self-custody платформа, управляемая ShapeShift DAO (управление через токен FOX): пользователь торгует напрямую из собственных кошельков — ключи остаются у него, аккаунты и KYC не требуются. Поддержаны десятки сетей (к началу 2026 — 46 цепей и 17 своп-провайдеров), включая Bitcoin, Ethereum, стабильные монеты и Zcash; есть покупка/продажа, стейкинг/earn, отслеживание портфеля, WalletConnect, аппаратные кошельки (включая KeepKey). Версия 4.0 (декабрь 2025) перецентрировала продукт на приватность; мобильное приложение 3.7.2 (февраль 2026) ускорило загрузку, в 2026 выпущены ShapeShift Widget и API для разработчиков.\nКод открыт (репозиторий shapeshift/web, лицензия MIT, активные коммиты). Аудитория — DeFi-пользователи, ценящие приватность и self-custody. Ограничения: торговля зависит от сторонних ликвидных провайдеров (их спреды и комиссии), набор функций различается между веб- и мобильной версиями.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (open source); оплата — только сетевые комиссии и спреды сторонних своп-провайдеров",
+    "openSource": true,
+    "license": "MIT",
+    "sourceUrl": "https://github.com/shapeshift/web",
+    "developer": "ShapeShift DAO",
+    "developerCountry": "unknown",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.7.2 (мобильное приложение); платформа v4.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "cryptoSupport",
+      "stakingDeFi",
+      "multiCurrency",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "KeepKey",
+      "MetaMask",
+      "WalletConnect",
+      "THORChain",
+      "Uniswap"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": null,
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": [],
+    "supportChannels": [
+      "community",
+      "help-center",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

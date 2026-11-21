@@ -1,0 +1,735 @@
+[
+ {
+  "name": "Kiddie Kredit",
+  "slug": "kiddie-kredit",
+  "website": "https://kiddiekredit.com",
+  "category": "personal-finance",
+  "descriptionShort": "Kiddie Kredit — мобильное приложение финансовой грамотности для детей примерно 4–12 лет: родители назначают домашние дела, а ребёнок за их выполнение получает «кредитные» баллы и учится понимать, как устроены кредитные рейтинги. За chores начисляется внутренняя валюта Bamboo Bucks и учебный Kredit Score от 0 до 100. Это обучающая симуляция, а не реальный кредитный рейтинг — реальные деньги через приложение не проводятся.",
+  "descriptionLong": "Приложение от основателя Эвана Лифарта (Evan Leaphart, Майами, Флорида) превращает ведение домашних дел в игру, имитирующую кредитную систему: родители создают «цифровой график chores», одобряют выполнение, а ребёнок собирает баллы, трофеи за серии и движет своим учебным «кредитным рейтингом» из пяти компонентов, повторяющих реальные кредитные привычки. Проект получил поддержку Dwyane Wade и Baron Davis, собрал около $1,4 млн и развился в бренд Kredit Academy с продуктами Kredit Quest (запущен в апреле 2025) и планируемой подростковой картой. Приложение заявляло о партнёрстве с Equifax (2021) в области финансового образования youth-аудитории. Ограничения: нет реальных платежей и банков, интерфейс английский, аудитория узкая (дети до ~12 лет), число пользователей скромное (порядка 12 тысяч семей).",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатное приложение; план Family Plus доступен по подписке с 7-дневным пробным периодом (цена в открытых источниках не публикуется)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kiddie Kredit / Kredit Academy (основатель Evan Leaphart)",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": "3.0.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена (все поля, типы, allowedValues); по вебу не перепроверялось. Сомнительно: latestVersion 3.0.0 без даты релиза; minRequirements — по APK-агрегаторам, не с официального сайта; рейтинги и число оценок не заполнены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Android 5.0+ (по данным APK-агрегаторов)"
+ },
+ {
+  "name": "Acorns Early",
+  "slug": "acorns-early",
+  "website": "https://www.acorns.com/early/",
+  "category": "payments",
+  "descriptionShort": "Acorns Early — детский «банк»: дебетовые карты Visa/Mastercard, автоматические карманные деньги, chores и копилки для детей 6–18 лет под контролем родителей. Ранее продукт был известен как GoHenry. В подписку Gold входят также кастодиальные инвестсчета UGMA/UTMA (Early Invest) с матчем 1%.",
+  "descriptionLong": "Acorns Early (бывш. GoHenry, основан в 2012 в Великобритании, куплен Acorns в 2023 и ребрендирован в 2024) выпускает детям дебетовые карты (эмитенты nbkc Bank и Community Federal Savings Bank) и даёт родителям инструменты: автопополнение карманных денег, назначение chores с оплатой, цели-копилки с автосбережением, более 100 обучающих «Money Missions», уведомления о тратах в реальном времени, блокировки и лимиты. Акции Early Invest (кастодиальный счёт UGMA/UTMA с 1% матчем на первые $7 000 взносов в год) доступны в тарифе Gold, как и родительские инвестиционные инструменты Acorns. Работает по подписке в мобильных приложениях iOS/Android. Ограничения: только для резидентов США; в 2026 объявлена продажа UK-бизнеса GoHenry банку Barclays (~£180 млн по сообщениям СМИ, закрытие сделки ожидается в IV квартале 2026). У сервиса более 1,4 млн активных аккаунтов (на момент сделки), у Acorns в целом — 16+ млн клиентов за всю историю.",
+  "pricingModel": "subscription",
+  "priceDetails": "Acorns Early Lite $8/мес (приложение + карты до 4 детей); Acorns Gold $12/мес (плюс инвестинструменты Acorns, Early Invest с матчем 1%)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Acorns Grow, Inc. (бренд Acorns Early, ранее GoHenry)",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": "9.12.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "ipados"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "goals",
+   "gamification",
+   "investmentTracking",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "Visa",
+   "Mastercard",
+   "nbkc Bank",
+   "Community Federal Savings Bank"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контроль 2026-09-28: цены Lite $8/мес и Gold $12/мес подтверждены по официальной странице acorns.com/early (через поиск; прямой fetch в этой среде блокирован сертификатом); продавец в App Store — Acorns Grow Incorporated; версия обновлена 8.96.0 → 9.12.0 (обновление ~за 4 дня до проверки), добавлены ipados и minRequirements (iOS/iPadOS 15.0+). Продажа UK-бизнеса GoHenry Barclays уточнена: сделка объявлена в 2026, закрытие ожидается в IV кв. 2026. Не перепроверено: матч 1% на первые $7 000, рейтинги и число оценок.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.acorns.com/early/",
+  "minRequirements": "iOS/iPadOS 15.0+; Android — не заявлено"
+ },
+ {
+  "name": "Bloom",
+  "slug": "bloom",
+  "website": "https://joinbloom.com",
+  "category": "investments",
+  "descriptionShort": "Bloom — приложение для обучения и начала инвестирования, рассчитанное на подростков 13+ и молодёжь. Даёт реальный брокерский портфель с нулевой комиссией и дробными акциями от $1 под родительским контролем, плюс 200+ обучающих уроков и ИИ-собеседника Bloom AI. Работает по подписке.",
+  "descriptionLong": "Bloom (запущен около 2021, собрал $4,4 млн seed-финансирования; о нём писал TechCrunch) совмещает инвестсчёт с финансовым образованием: интерактивные уроки (заявляется 200–300, от преподавателей вузов), инвестиционные турниры-симуляции и реальная торговля акциями и ETF без комиссий с дробными долями; доступна и торговля криптовалютами. Подростки 13–17 лет инвестируют через счета с родительским контролем, на один план можно добавить до 5 детей. Заявлено более 1 млн загрузок приложения. Ограничения: полноценное инвестирование доступно только в США, управление счётом — через мобильные приложения, подписка обязательна для доступа к урокам и счёту.",
+  "pricingModel": "subscription",
+  "priceDetails": "$15/мес или $120/год; без скрытых комиссий за торговлю, без минимума на счёте",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bloom (joinbloom.com)",
+  "developerCountry": "США",
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "студенты"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "cryptoSupport",
+   "aiAssistant",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: features cryptoSupport и aiAssistant, метрика 1M+ загрузок и цена $15/мес взяты исследователем без повторной проверки контролёром.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "EarlyBird",
+  "slug": "earlybird",
+  "website": "https://getearlybird.io",
+  "category": "investments",
+  "descriptionShort": "EarlyBird is an app for custodial (UGMA/UTMA) investment accounts for children: parents open the account, and friends and relatives can send gift contributions for meaningful dates. ETF portfolios are invested, and the child controls the assets upon reaching adulthood. It worked on a subscription; in May 2025 it was acquired by Acorns and the standalone app was shut down.",
+  "descriptionLong": "EarlyBird (founded in 2019 by Jordan Wexler and Caleb Frankel, public launch around the turn of 2020–2021) specializes in UGMA custodial accounts: multiple 'sponsors' can be invited to a child's account to make one-time or recurring gift contributions, and there's an account page for sharing with family. Portfolios are built from ETFs; the account is taxable (unlike a 529), and funds can be spent on any needs of the child. On May 15, 2025, Acorns announced the acquisition of EarlyBird; per deal reports, customer accounts were closed on June 23, 2025, and the product was folded into Acorns Early Invest — custodial UGMA/UTMA accounts — with the founders joining Acorns. Pricing changed over time: $5.99/month or $49.99/year in the App Store after a 7-day trial; the remaining outdated site listed a Premium plan at $2.95/month for one child or $4.95/month for two or more. Limitations: US only, custodial accounts (UGMA/UTMA) only.",
+  "pricingModel": "subscription",
+  "priceDetails": "Product closed (2025). Historical: $5.99/month or $49.99/year after 7-day trial (in-app purchases in the App Store); on the outdated landing page, the Premium tariff remained $2.95/month (1 child) or $4.95/month (2+ children)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "EarlyBird (acquired by Acorns in May 2025, product closed)",
+  "developerCountry": "USA",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2025,
+  "latestVersion": "2.46",
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "couples and families",
+   "investors"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "investmentTracking",
+   "goals",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Acquired by Acorns 2025-05; accounts closed 2025-06-23; earlybird.io parked.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Backer",
+  "slug": "backer",
+  "website": "https://backer.com",
+  "category": "investments",
+  "descriptionShort": "Backer — платформа для накоплений на образование ребёнка через 529-планы: семья открывает или привязывает 529-счёт и создаёт страницу для подарочных взносов от родных и друзей. Деньги идут напрямую в 529-план и растут без налога на квалифицированные образовательные расходы. Заработок — с комиссий за взносы.",
+  "descriptionLong": "Backer (бренд компании Principly, Inc. — SEC-зарегистрированного инвестиционного консультанта; основана в 2017 как CollegeBacker) работает и как потребительский сервис, и как инфраструктура: через 529 Gifting API партнёры и брокеры-дилеры принимают подарочные взносы в десятки giftable 529-планов (заявляется 68 из 95). Платформе принадлежат также SavingForCollege.com и TrumpAccounts.com. Заявленные метрики: 455 000+ обработанных взносов, 277 000+ охваченных людей, $100 млн+ накоплений. Взносы — от $5, разовые или регулярные (ACH или карта с комиссией). Ограничения: только резиденты США, работоспособность зависит от конкретного 529-плана; UGMA/529-нюансы налогообложения нужно учитывать отдельно.",
+  "pricingModel": "freemium",
+  "priceDetails": "Backer Basic $0 + $1,99 за каждый взнос (картой: 3% + $1,99); Backer Pro $29,99/год или $2,99/мес — без комиссии за взносы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Principly, Inc. (d/b/a Backer, ранее CollegeBacker)",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "goals",
+   "investmentTracking",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "Stripe",
+   "NC 529 Plan"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: тарифы ($1,99 за взнос, Pro $29,99/год), метрики (68 из 95 планов, 455k+ взносов) и api=yes (партнёрский 529 Gifting API) не перепроверены контролёром.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": "https://backer.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Bankaroo",
+  "slug": "bankaroo",
+  "website": "https://www.bankaroo.com",
+  "category": "personal-finance",
+  "descriptionShort": "Bankaroo — «виртуальный банк» для детей примерно 5–12 лет: родители или учителя заводят детям счета, начисляют карманные деньги за дела и задания, дети ведут бюджет, цели и накопления в игровой форме. Реальные деньги через сервис не проходят. Используется семьями и школами; есть отдельный школьный тариф.",
+  "descriptionLong": "Проект основан в 2011 году 11-летней Даниэль (Дани) Гафни вместе с отцом Этаем Гафни как семейный проект, публично заработал в 2013; к 2015 школу Bankaroo проходили более 250 зарегистрированных школ. Дети учатся распределять «деньги» по счетам (в базовой версии — счёт, в Plus — текущий, сберегательный и благотворительный), ставить цели накоплений и отслеживать баланс; сервис работает в браузере и в мобильных приложениях, синхронизируя данные по аккаунту. School Edition тарифицируется по числу учеников (первый класс до 20 учеников бесплатен), семейная версия — разовая покупка в сторах (страница тарифов сайта заявляла $5; в Google Play отображается $6,99), расширение Bankaroo Plus с дополнительными счетами покупается внутри приложения. Ограничения: никакой связи с реальными банками и картами, интерфейс английский, продукт ориентирован на начальную финансовую грамотность. Около 2023 создатели объявляли о планах закрыть сервис, затем проект был передан семье Rodgers, которая объявила о продолжении работы без прерываний сервиса (пост на официальном сайте).",
+  "pricingModel": "freemium",
+  "priceDetails": "Семейная версия: бесплатно в вебе; мобильное приложение — разовая покупка (сайт заявлял $5, в Google Play отображается $6,99); Bankaroo Plus (доп. счета) — внутриприложенческая покупка. School Edition: класс до 20 учеников бесплатно; далее 21–40 — $10/мес, 41–60 — $20/мес, 61–100 — $30/мес, 101–200 — $50/мес, 201–500 — $100/мес; годовые пакеты $100/$200/$300/$500/$1000 в год, школа свыше 500 учеников — $2000/год (страница тарифов от сентября 2021)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bankaroo; основатели Danielle и Etay Gafni, с ~2024 проект ведёт семья Rodgers",
+  "developerCountry": null,
+  "yearCreated": 2011,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи",
+   "студенты"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "goals",
+   "manualTransactions",
+   "gamification",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-09-28: сайт доступен; страница тарифов подтверждена напрямую (семейная веб-версия бесплатна, мобильная — разовая покупка $5, школы $10/$20/$30/$50/$100 в месяц или годовые пакеты) — priceDetails переписан; в Google Play приложение живо (обновлено 13.07.2025 → yearLatestRelease 2025), отображается $6,99. Передача проекта семье Rodgers подтверждена постом на сайте (через 13 лет работы, ≈2024); объявление о закрытии (~2023) — по сторонним обзорам, первоисточник не смотрелся. userScale — по заявлению сайта о 500 000+ детей/семей/учителей (кумулятивно). Сомнительно: рейтинг Google Play (~3,4 по сниппету) не внесён; developerCountry не подтверждён (null).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": "https://bankaroo.com/bankaroo-for-schools-pricing-update",
+  "minRequirements": null
+ },
+ {
+  "name": "Homey",
+  "slug": "homey",
+  "website": "https://homeyapp.net",
+  "category": "personal-finance",
+  "descriptionShort": "Homey — семейное приложение chores и карманных денег: родители назначают обязательные «responsibilities» и оплачиваемые «jobs», дети зарабатывают деньги и управляют копилками-целями. Заработанное можно трекать как IOU (наличными) или переводить на банковский счёт ребёнка в США. Базовые функции бесплатны, расширенные — по подписке.",
+  "descriptionLong": "Homey от HomeyLabs (Мемфис, Теннесси; первое появление в App Store около 2015, публичный запуск в апреле 2017) делит домашние дела на неоплачиваемые обязанности и оплачиваемые работы, учит детей «отложенному удовольствию» и накоплению: дети ставят savings jars с финансовыми целями и копят на них. В Premium/Unlimited добавляются несколько копилок на ребёнка, пополнение и списание из кошелька, настраиваемые права и — только для США — подключение банковского счёта для реального перевода карманных денег. Данные синхронизируются между устройствами всей семьи. Ограничения: банковские переводы только в США, интерфейс английский, бесплатный тариф ограничен тремя участниками семьи; приложение не путать с умным домом Homey от Athom.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (до 3 аккаунтов семьи); Premium/Unlimited $4,99/мес или $49,99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "HomeyLabs",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "пары и семьи",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "goals",
+   "manualTransactions",
+   "gamification",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: цены Premium $4,99/мес или $49,99/год, год запуска 2015 и pricingUrl на FAQ не перепроверены контролёром.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.homeyapp.net/faq",
+  "minRequirements": null
+ },
+ {
+  "name": "OurHome",
+  "slug": "ourhome",
+  "website": "https://ourhomeapp.com",
+  "category": "personal-finance",
+  "descriptionShort": "OurHome — бесплатное семейное приложение для организации быта: график chores, общая корзина покупок, семейный календарь и геймифицированная система очков и наград. Дети за выполнение задач получают очки, которые обменивают на придуманные родителями вознаграждения. Реальные деньги через приложение не ходят — вся «экономика» внутренняя.",
+  "descriptionLong": "OurHome от австралийской компании Elusios (Мельбурн; сооснователи Джулс Милсид-Харрис и Дин Пилиуссос) мотивирует детей на домашние дела через очки и награды, позволяет назначать задачи по комнатам и срокам, вести список покупок и календарь событий; есть режим для соседей по квартире. Данные общие для всей семьи и синхронизируются между устройствами. Приложение бесплатно и популярно в родительских сообществах; в источниках встречались сообщения о временном удалении из Google Play в 2023 и проблемах входа, однако актуальные листинги в App Store и Google Play доступны. Ограничения: нет финансовых инструментов как таковых — ни денег, ни карт, ни банков; монетизация внутри приложения не выражена.",
+  "pricingModel": "free",
+  "priceDetails": "Полностью бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Elusios (Elusios Pty Ltd)",
+  "developerCountry": "Австралия",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "пары и семьи",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "gamification",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: yearCreated неизвестен (null), монетизация не ясна (pricingModel=free), сообщение об удалении из Google Play в 2023 — по сторонним источникам.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "S'moresUp",
+  "slug": "s-moresup",
+  "website": "https://www.smoresup.com",
+  "category": "personal-finance",
+  "descriptionShort": "S'moresUp — семейный менеджер chores и наград: родители назначают задачи и рутины, дети выполняют их и получают награды, есть внутренняя экономика и модуль MoneyWise для Kids с управлением карманными деньгами. Позиционируется как «семейный супер-апп» с календарём и планировщиком быта. Бесплатная версия ограничена, Premium — по подписке.",
+  "descriptionLong": "S'moresUp от Rotation 5 (основана в 2017 Прией Раджендран и Ривзом Ксавье; штаб-квартира в Лос-Альтос, США) сочетает трекер домашних дел с игровой мотивацией: расширенное планирование chores, одобрение с фото-подтверждением, штрафы, трофеи и внутренняя валюта; модуль MoneyWise for Kids добавляет управление карманными деньгами. В 2025 компания объявила расширение «It's a Family Thing!» в сторону семейного супер-аппа. Заявлялось 130 000+ семей и 300 000+ пользователей (апрель 2025). После 45-дневного (или 450 chores) Premium-триала остаётся ограниченная бесплатная версия. Ограничения: реальные платежи детям ограничены учётом карманных денег (без банковских карт), интерфейс английский, цены Premium заметно выросли в 2025–2026.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (с ограничениями); Premium $9,99/мес или $79,99–99,99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Rotation 5 (Rotation Five)",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "пары и семьи",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "gamification",
+   "sharedAccess",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: диапазон годовой цены Premium $79,99–99,99 и метрики 130k+ семей не перепроверены; рост цен в 2025–2026 упомянут без источника.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SupportPay",
+  "slug": "supportpay",
+  "website": "https://www.supportpay.com",
+  "category": "personal-finance",
+  "descriptionShort": "SupportPay — платформа для разведённых родителей и современных семей: делит, отслеживает, оплачивает и документирует алименты, общие расходы на детей, счета и платежи. Ведёт историю расчётов и переписок, которую можно использовать как документальное подтверждение. Есть бесплатный тариф с лимитом и премиум-подписки.",
+  "descriptionLong": "SupportPay основана в 2013 году Шери Этвуд (Sheri Atwood), которая создавала сервис из личного опыта родителя-одиночки; компания привлекла внимание после участия в Shark Tank в 2015. Платформа позволяет разделять расходы между родителями, фиксировать платежи и долги, отправлять и принимать оплату, прикладывать подтверждения и вести историю по каждому ребёнку — в мобильных приложениях и в вебе. Тарифная сетка: бесплатный план с лимитом 3 расхода в месяц и Premium-планы для одного родителя и для семьи (обоих родителей) с 7-дневным пробным периодом. Ограничения: интерфейс английский, платёжные и банковские возможности ориентированы на США.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (до 3 расходов в месяц); Premium Single $14,99/мес или $12,99/мес при годовой оплате; семейный план — отдельный тариф; 7 дней Premium бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SupportPay (основатель Sheri Atwood)",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "manualTransactions",
+   "p2pTransfers",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: тарифы (Premium Single $14,99/мес) и семейный план без цены не перепроверены; bankSync=unknown.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://supportpay.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "2houses",
+  "slug": "2houses",
+  "website": "https://www.2houses.com",
+  "category": "personal-finance",
+  "descriptionShort": "2houses — платформа для ко-парентинга после развода: календарь опеки, защищённые сообщения, общий журнал и финансовый модуль для учёта детских расходов и возмещений. Одна подписка покрывает обоих родителей и детей. Работает в вебе и в мобильных приложениях.",
+  "descriptionLong": "2houses создана в Бельгии (спроектирована/запущена в 2011) и по данным LinkedIn насчитывает более 250 000 зарегистрированных пользователей. Ключевые инструменты: расписание опеки и событий, финансовый журнал с трекингом расходов, отчётами по категориям и периодам, запросами на возмещение и отслеживанием оплат, общий журнал с фото и новостями о детях, хранилище документов. Оплата — одна на семью, стоимость можно делить между родителями; есть 14-дневный пробный период. Ограничения: никаких реальных платежей между родителями (только учёт и взаиморасчёты «на бумаге»), судебная значимость записей зависит от юрисдикции.",
+  "pricingModel": "subscription",
+  "priceDetails": "$14,17/мес за одну семейную подписку (~$99/год при годовой оплате); 14 дней бесплатно; одну цену можно делить между родителями",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "2houses",
+  "developerCountry": "Бельгия",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "expenseTracking",
+   "manualTransactions",
+   "sharedAccess",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально",
+   "ЕС"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: цены $14,17/мес (~$99/год) и 250 000+ пользователей не перепроверены; certification GDPR — источник заявления не смотрелся.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "GDPR"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.2houses.com/en/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "coParenter",
+  "slug": "coparenter",
+  "website": "https://www.coparenter.com",
+  "category": "personal-finance",
+  "descriptionShort": "coParenter — приложение для совместного воспитания после развода или расставания: помогает договариваться, разрешать споры с помощью встроенного механизма переговоров/медиации и фиксировать договорённости, включая детские расходы. Работает по подписке после 30-дневного пробного периода.",
+  "descriptionLong": "coParenter (публичный запуск в конце 2018; сооснователи Джонатан Вер и Шари Клаф, создавалась с участием судьи по семейным делам) предлагает коммуникацию, планирование, документирование решений и онлайновое разрешение споров без адвокатов и суда; некоторые суды назначали приложение в спорах об опеке, что, однако, сопровождалось критикой по части приватности (расследование The Markup/Mozilla). В функциональность входит учёт детских расходов и взаиморасчётов между родителями. Подписка покупается в сторах: на одного родителя или общий план на обоих. Ограничения: нет бесплатного тарифа (только 30-дневный триал), интерфейс английский, основная юрисдикция — США.",
+  "pricingModel": "free-trial",
+  "priceDetails": "30 дней бесплатно; далее Monthly $12,99/мес или Annual $119,99/год на одного родителя; Shared (оба родителя) $19,99/мес или ~$199,99/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "coParenter (сооснователи Jonathan Verk и Shari Clough)",
+  "developerCountry": "США",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "manualTransactions",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Структурная проверка схемы пройдена; по вебу не перепроверялось. Сомнительно: цены ($12,99/мес, $119,99/год, Shared $19,99/мес) и 30-дневный триал не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

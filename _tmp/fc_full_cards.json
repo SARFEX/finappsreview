@@ -1,0 +1,294 @@
+[
+ {
+  "name": "Koinly",
+  "slug": "koinly",
+  "website": "https://koinly.io",
+  "category": "taxes",
+  "descriptionShort": "Koinly is a crypto tax calculation and portfolio tracking service: it automatically imports transactions from 800+ exchanges and wallets, computes cost basis and gains/losses, and produces tax reports for 100+ countries. A permanent free tier covers importing and tax previews; paid plans are needed to download reports.",
+  "descriptionLong": "Koinly (London, UK; founded in 2017–2018 depending on the source) runs as a cloud web service: transactions are pulled in via API and CSV, transfers are matched automatically, and operations are classified (including income, staking, DeFi, and NFTs). The result is ready-made tax forms: IRS Form 8949 and Schedule D for the US, HMRC reports for the UK, and reports for dozens of other countries; there are integrations with tax services and partnerships (Revolut, MoonPay). Plans are purchased per tax year (roughly $49/$99/$179 depending on transaction count, up to ~$399); the free plan, with no transaction limit, provides portfolio tracking and a tax preview but no report downloads. Per the company's partners, the service is used by more than 2 million investors. It suits individual investors and accountants; the service itself does not usually file returns — it prepares reports for filing.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free — indefinitely (without downloading reports); paid plans for the tax year: New Investor ~$49, Hobbyist ~$99, Trader ~$179 (up to ~$399 depending on region and number of transactions)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Koinly",
+  "developerCountry": "United Kingdom",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors",
+   "accountants"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxEstimates",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "incomeTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "autoCategorization",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Coinbase",
+   "Binance",
+   "Kraken",
+   "MetaMask",
+   "TurboTax",
+   "Revolut",
+   "MoonPay"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "globally",
+   "USA",
+   "United Kingdom",
+   "EU"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [
+   "CSV",
+   "API"
+  ],
+  "pricingUrl": "https://koinly.io/prices/",
+  "minRequirements": null
+ },
+ {
+  "name": "CoinTracker",
+  "slug": "cointracker",
+  "website": "https://www.cointracker.com",
+  "category": "taxes",
+  "descriptionShort": "CoinTracker is a crypto tax and portfolio tracking service: it syncs exchanges and wallets, matches transfers, computes cost basis and tax liability, and prepares filing-ready forms (Form 8949, 1099-DA). An official Coinbase partner; it imports into TurboTax and H&R Block. More than 3 million users.",
+  "descriptionLong": "CoinTracker has been operating since 2017 (US) as a cloud web service with mobile apps (over 300,000 app downloads in the App Store). The free plan offers unlimited portfolio tracking and a preview of the tax summary; paid plans are required to download official tax forms. It supports 500+ wallets, exchanges, and blockchains, tax reporting for the US, UK, Canada, Italy, Germany, Spain, Brazil, and other countries, plus tax-loss harvesting tools and reconciliation of the new 1099-DA form, and it is in its sixth year of partnership with Coinbase. It suits both individual investors and those filing through TurboTax, H&R Block, or an accountant; there is no full-fledged budgeting or regular-expense tracking.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free - portfolio tracking and tax preview; paid plans for downloading tax forms (exact prices - on the pricing page of the site)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CoinTracker",
+  "developerCountry": "USA",
+  "yearCreated": 2017,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors",
+   "accountants"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "taxEstimates",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "reportsAndCharts",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Coinbase",
+   "TurboTax",
+   "H&R Block"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "globally",
+   "USA",
+   "United Kingdom",
+   "Canada",
+   "EU",
+   "Brazil"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [
+   "API",
+   "CSV"
+  ],
+  "pricingUrl": "https://www.cointracker.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "CoinLedger",
+  "slug": "coinledger",
+  "website": "https://coinledger.io",
+  "category": "taxes",
+  "descriptionShort": "CoinLedger (formerly CryptoTrader.Tax) is a crypto tax platform: it imports transactions from 1000+ exchanges, wallets, and blockchains, computes gains/losses and income, and produces filing-ready tax reports. Portfolio tracking, importing, and report previews are free; there is also a \"Done For You\" tier handled by specialists.",
+  "descriptionLong": "Coin Ledger, Inc. was founded in 2018 in Kansas City (US) by three co-founders — David Kemmerling, Lucas Wyland, and Mitchell Cookson; the rebrand from CryptoTrader.Tax took place in early 2022 alongside a $6 million raise. The web service connects Coinbase, Kraken, Binance, MetaMask, OpenSea, and other sources via read-only APIs and wallet addresses, supports reporting for the US, UK, Canada, Australia, and other countries, exports to TurboTax Online/Desktop and TaxAct, and produces tax-loss harvesting reports (about $50 million in tax savings claimed). According to the company, the service is used by more than 700,000 investors, with ~$70 billion in transactions processed. The DIY tiers are billed per tax year; the service does not file returns itself (aside from integrations with tax software).",
+  "pricingModel": "freemium",
+  "priceDetails": "Free - import, tracking and preview of reports; DIY plans - from $49 for downloading a report for the tax year; Done For You – from $3,500",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Coin Ledger, Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "taxEstimates",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "cryptoSupport",
+   "reportsAndCharts",
+   "multiCurrency",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Coinbase",
+   "Kraken",
+   "Binance",
+   "MetaMask",
+   "OpenSea",
+   "TurboTax",
+   "TaxAct"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "globally",
+   "USA",
+   "United Kingdom",
+   "Canada",
+   "Australia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [
+   "CSV",
+   "API"
+  ],
+  "pricingUrl": "https://coinledger.io/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "onbalance",
+  "slug": "onbalance",
+  "website": "https://onbalance.app",
+  "category": "business-accounting",
+  "descriptionShort": "onbalance is a free mobile app for private finance tracking and cash-flow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS and Android.",
+  "descriptionLong": "onbalance is developed by SmartHead LLC (San Francisco, USA); its first App Store release came out on August 14, 2025, with an interface in English and Russian. The app is positioned as \"offline-first\": data is available without internet, and bank connections and external integrations are absent by design (\"No external integrations or data sharing\"). Finances are tracked across multiple ventures and projects with support for different currencies, including cryptocurrencies; transaction entry is simplified — you can get by with just an amount, with no required fields. The key feature is cash-flow planning: visualizing future balances and spotting cash shortfalls early. Data is stored on the device and synced across devices with end-to-end encryption; per the developer, no one — including their team — can read it without the user's key (app privacy policy dated July 3, 2025, plus a security whitepaper on the website). As of version 2.0.0 (May 28, 2026), organizations can be shared via invite links; multi-business support is advertised. The model is completely free, with no ads or in-app purchases. Limitations: no web version, no bank synchronization and no full desktop app (the iOS app installs on Macs with Apple Silicon and on Apple Vision Pro). Per the developer, the target audience is freelancers and content creators, real estate agents and event organizers, craftspeople and marketplace sellers, and renovation and construction crews. It suits micro-businesses with manual bookkeeping; it does not suit anyone who needs automatic bank transaction imports.",
+  "pricingModel": "free",
+  "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SmartHead LLC",
+  "developerCountry": "USA",
+  "yearCreated": 2025,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.1.1",
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "macos",
+   "android"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "cryptoSupport",
+   "multiCurrency",
+   "cashflowProjection",
+   "offlineMode",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "yes",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english",
+   "Russian"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "community"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": "iOS/iPadOS 15.0+; macOS 12.0+ (Apple M1 and later, install iOS version); visionOS 1.0; Android - minimum OS version not stated"
+ }
+]

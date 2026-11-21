@@ -1,0 +1,264 @@
+{
+ "texts": [
+  {
+   "a": "cashew",
+   "b": "vento",
+   "why": "Choose Cashew if you want an open-source tracker that also runs in a browser and upgrades to a lifetime license for $19.99; choose Vento if your budgeting lives entirely on the phone inside a closed, offline-first app. The overlap is wide — both store data locally, build budgets and track subscriptions and goals — but they split on code and reach: Cashew publishes its source and adds a web version to iOS and Android, while Vento is closed-source and ships only for iOS, iPadOS and Android. Ratings separate them too: Cashew's iOS apps score 4.9 and its Android app 4.89 across roughly 28,000 ratings, whereas Vento publishes none. Vento counters with analytics depth — heatmaps, trends and burn rate — plus optional Google Drive sync with claimed AES-256 encryption, but asks $29.99 a year or $79.99 for lifetime.",
+   "verdict": "Cashew suits anyone who wants free core budgeting, verifiable code and a cheap one-time upgrade across phone and browser; Vento fits privacy-minded iPhone and Android users who prefer a closed offline app with burn-rate analytics and accept paying more for it.",
+   "keyDifferences": [
+    "Open source: Cashew publishes its code; Vento is closed-source",
+    "Platforms: Cashew covers iOS, Android and the web; Vento stays mobile-only on iOS, iPadOS and Android",
+    "Lifetime upgrade: $19.99 for Cashew Pro against $79.99 for Vento lifetime",
+    "Ratings: about 28,000 public ratings at 4.9 and 4.89 for Cashew; Vento lists none"
+   ],
+   "pickAIf": "you want an open-source tracker with a browser version and a one-time $19.99 upgrade.",
+   "pickBIf": "you budget on the phone only and value heatmaps, trends and burn-rate analytics in an offline app.",
+   "description": "Cashew vs Vento: an open-source tracker with a web version and a $19.99 lifetime plan against a closed offline-first app for phones with burn-rate analytics.",
+   "faq": [
+    {
+     "q": "Which premium costs less?",
+     "a": "Cashew Pro costs $1.49 per month, $11.99 per year or $19.99 once for a lifetime. Vento's Premium runs $3.99 per month, $29.99 per year and $79.99 as a one-off — Cashew wins at every interval."
+    },
+    {
+     "q": "Which is open source?",
+     "a": "Cashew — an open-source Flutter app. Vento is closed source, though it keeps all data in on-device SQLite with no ads or trackers."
+    },
+    {
+     "q": "Which platforms do they run on?",
+     "a": "Cashew covers Android, iOS and the web. Vento is iOS, iPadOS and Android — browser access means Cashew."
+    }
+   ]
+  },
+  {
+   "a": "hledger",
+   "b": "gnucash",
+   "why": "One keeps your books in a plain-text, version-controllable journal and one in a desktop GUI with formal statements — that divide settles the choice: hledger if you live in text files, GnuCash if you want windows and menus. Both are free GPL software with double-entry cores, yet their scopes diverge: GnuCash, released since 1998, bundles budgeting, invoicing, financial statements and bank reconciliation, while hledger, developed since 2007, answers with a command line, a terminal UI, a web interface, crypto support and time tracking. Platforms split as well: GnuCash reaches Windows, macOS, Linux and an Android app, whereas hledger runs on Windows, macOS, Linux and in a browser instead of on a phone.",
+   "verdict": "hledger is built for terminal users and programmers who want accounting data as plain text they can diff and script; GnuCash is for desktop users who need invoices, budgets and formal financial statements without touching a command line.",
+   "keyDifferences": [
+    "Interface: plain-text journal editable in any editor (hledger) versus a desktop GUI (GnuCash)",
+    "Scope: GnuCash adds invoicing, financial statements and reconciliation; hledger adds crypto support and time tracking",
+    "Platforms: GnuCash has an Android app; hledger offers a web interface instead",
+    "Lineage: GnuCash releases since 1998; hledger developed since 2007"
+   ],
+   "pickAIf": "you live in the terminal and want accounts stored as plain text you can diff and script.",
+   "pickBIf": "you want a click-through desktop program with invoices, budgets and formal reports for home or a small business.",
+   "description": "hledger vs GnuCash: a plain-text double-entry journal you edit in any editor against a desktop GUI with invoicing, budgets and formal financial statements.",
+   "faq": [
+    {
+     "q": "Which suits a plain-text workflow?",
+     "a": "hledger — transactions live in a readable double-entry text journal, with reports via command line, terminal UI or web interface. GnuCash is a desktop GUI program with accounts, invoices and reconciliation."
+    },
+    {
+     "q": "Are both apps free to use?",
+     "a": "Yes — hledger is free open source written in Haskell, and GnuCash is free software released since 1998. Neither has a paid tier."
+    },
+    {
+     "q": "Which has invoicing?",
+     "a": "GnuCash — invoicing sits beside budgets, investment tracking and bank reconciliation. hledger tracks time and expenses and reports on them; formal invoicing is not its job."
+    }
+   ]
+  },
+  {
+   "a": "kmymoney",
+   "b": "homebank-2",
+   "why": "Neither costs anything, so the choice rides on scope: pick KMyMoney for investment tracking and net-worth reporting on a double-entry core, HomeBank for a leaner ledger fed by OFX/QIF/CSV statement import. Both run on Windows, macOS and Linux as free open-source desktop programs, but their pedigrees differ — KMyMoney comes from the KDE community and mirrors commercial managers like Quicken, while HomeBank has been developed by a single author, Maxime Doyen, since the mid-1990s. Neither card lists automatic bank syncing: HomeBank says so openly and offers only OFX/QIF/CSV import, while KMyMoney's feature list centers on statement reconciliation.",
+   "verdict": "KMyMoney fits households that also track investments and want Quicken-style depth with double-entry accuracy; HomeBank suits people who want a fast, simple personal ledger that imports OFX/QIF/CSV statements and stays out of the way.",
+   "keyDifferences": [
+    "Investing: KMyMoney tracks investments and net worth; HomeBank's feature list has neither",
+    "Import: HomeBank works only with OFX/QIF/CSV statements; KMyMoney centers on reconciliation",
+    "Pedigree: KMyMoney is a KDE community project; HomeBank is maintained by one developer since the mid-1990s"
+   ],
+   "pickAIf": "you need investment tracking and net-worth reports alongside everyday budgeting.",
+   "pickBIf": "you just want a free desktop ledger with quick entry and OFX/QIF/CSV statement import.",
+   "description": "KMyMoney vs HomeBank: a KDE double-entry manager with investment and net-worth tracking against a lean free ledger that imports OFX, QIF and CSV statements.",
+   "faq": [
+    {
+     "q": "KMyMoney or HomeBank — which is free?",
+     "a": "Both: free open-source desktop programs — KMyMoney from the KDE community, HomeBank by Maxime Doyen, evolving since the mid-1990s. Neither charges or shows ads."
+    },
+    {
+     "q": "Which tracks investments and net worth?",
+     "a": "KMyMoney — investment and net-worth tracking sit next to budgets and reconciliation. HomeBank covers accounts, budgets, categories, filters and charts without an investment module."
+    },
+    {
+     "q": "Which mirrors commercial programs like Quicken?",
+     "a": "KMyMoney — it is designed for non-technical users and mirrors capabilities of Microsoft Money and Quicken, including statement download. HomeBank is the simpler set-and-forget option."
+    }
+   ]
+  },
+  {
+   "a": "ynab",
+   "b": "monarch-money",
+   "why": "YNAB gives you 34 days to decide and then charges $14.99 monthly or $109 yearly, while Monarch Money offers a 7-day trial with a cheaper Core annual plan at $99.99 and a Plus tier at $199.99 billed yearly only. The feature gap runs the other way: Monarch tracks investments, portfolio analytics, crypto and net worth, whereas YNAB's card lists none of these and concentrates on the four-rule zero-based method, goals and debt payoff. Ratings sit close — YNAB holds 4.8 on the App Store against Monarch's 4.89 — but Monarch draws on roughly 116,000 ratings versus about 25,400, and only Monarch adds an iPadOS app.",
+   "verdict": "YNAB is for freelancers and irregular incomes that need the strict zero-based method and a long trial before paying; Monarch Money targets households that want budgeting bundled with investment, crypto and net-worth tracking.",
+   "keyDifferences": [
+    "Trials: 34 days free on YNAB against 7 days on Monarch Money",
+    "Price: $109 per year for YNAB versus $99.99 for Monarch Core (Plus tier $199.99, annual only)",
+    "Investing: Monarch covers portfolio analytics, crypto and net worth; YNAB lists none",
+    "Ratings: about 116,000 App Store ratings at 4.89 for Monarch; about 25,400 at 4.8 for YNAB"
+   ],
+   "pickAIf": "you live on an irregular income and want a long trial to learn the zero-based method.",
+   "pickBIf": "you want budgeting bundled with investment, crypto and net-worth tracking on iPad too.",
+   "description": "YNAB vs Monarch Money: a 34-day trial and the zero-based four-rule method against investment, crypto and net-worth tracking for $99.99 a year instead of $109.",
+   "faq": [
+    {
+     "q": "Which subscription is cheaper?",
+     "a": "Monarch's Core at $14.99/month or $99.99/year edges out YNAB's $14.99/month or $109/year — Monarch also has a Plus tier at $199.99/year (annual only). YNAB includes a 34-day trial; Monarch offers 7 days."
+    },
+    {
+     "q": "Which follows the four-rule method?",
+     "a": "YNAB — every dollar gets a job, and its zero-based four-rule method is a whole philosophy with educational content around it. Monarch is a dashboard-first service that pulls accounts automatically and adds a net-worth timeline."
+    },
+    {
+     "q": "Which shows investments?",
+     "a": "Monarch Money: investment tracking, portfolio analytics and crypto support are in its feature set. YNAB concentrates on budgeting — goals and debt payoff rather than portfolios."
+    }
+   ]
+  },
+  {
+   "a": "monarch-money",
+   "b": "quicken-simplifi",
+   "why": "Quicken Simplifi is the pick when price leads: $3.99 monthly for the first year (an offer valid through November 29, 2026) renewing at $6.99, against $14.99 monthly or $99.99 yearly for Monarch's Core — Monarch Money is what you buy for investing depth. What you get differs accordingly: Monarch's plan includes portfolio analytics, crypto support, cash-flow projection and shared household access, none of which appears on Simplifi's card, which sticks to budgeting, a spending plan, goals and net worth across 14,000-plus bank connections. Store scores lean toward Monarch: 4.89 from about 116,000 App Store ratings against 4.54 from roughly 12,000, and only Monarch adds an iPadOS app.",
+   "verdict": "Monarch Money is the household pick when investments, crypto and projections matter as much as the budget; Quicken Simplifi is the low-price option for automatic bank tracking and a straightforward spending plan.",
+   "keyDifferences": [
+    "Price: about $47.88 for the first Simplifi year and $83.88 on renewal versus $99.99 per year for Monarch Core",
+    "Investing: Monarch adds portfolio analytics, crypto and cash-flow projection; Simplifi does not",
+    "Sharing: household shared access is listed for Monarch only",
+    "Ratings: 4.89 across about 116,000 App Store ratings for Monarch; 4.54 across about 12,000 for Simplifi"
+   ],
+   "pickAIf": "you want portfolio analytics, crypto tracking and projections alongside the household budget.",
+   "pickBIf": "you want the cheapest subscription that still syncs 14,000-plus banks automatically.",
+   "description": "Monarch Money vs Quicken Simplifi: investing depth with crypto for $99.99 a year against budgeting across 14,000+ banks at $3.99 monthly the first year.",
+   "faq": [
+    {
+     "q": "Which costs less per year?",
+     "a": "Quicken Simplifi: $3.99/month for the first year when ordered directly from Quicken (offer through November 29, 2026), renewing at $6.99/month, billed annually. Monarch Core runs $14.99/month or $99.99/year."
+    },
+    {
+     "q": "Which syncs more banks?",
+     "a": "Simplifi claims more than 14,000 banks and investment platforms; Monarch pulls from banks, cards and investment platforms automatically. Both are cloud services — neither is manual-first."
+    },
+    {
+     "q": "Which handles subscriptions and bills?",
+     "a": "Both: Simplifi puts bills and subscriptions on one dashboard with a Spending Plan; Monarch adds bill and subscription reminders to its goals and budgeting."
+    }
+   ]
+  },
+  {
+   "a": "ynab",
+   "b": "actual-budget",
+   "why": "One costs $14.99 monthly or $109 yearly and the other is free open-source software you can host on your own server — that single fact shapes the whole YNAB-versus-Actual-Budget decision. YNAB automates: bank connections, auto-categorization, goals and a debt payoff plan inside the four-rule zero-based method, while Actual's community-built card lists none of those, offering envelope budgeting, a local-first database, end-to-end encrypted budget files and optional managed sync at roughly $1.50 monthly on Fly.io. YNAB holds 4.8 on the App Store and 4.6 on Google Play across roughly 25,400 ratings, while Actual's card has no store scores to compare.",
+   "verdict": "YNAB wins for people who want automation, method coaching and polished mobile apps for $109 a year; Actual Budget wins for self-hosters and privacy-minded users who will trade setup work for a zero subscription and data on their own server.",
+   "keyDifferences": [
+    "Cost: free open source (or about $1.50 monthly for managed sync hosting) versus $109 per year",
+    "Automation: YNAB lists auto-categorization, goals and debt payoff; Actual's card lists none of them",
+    "Data: Actual runs local-first with end-to-end encrypted budget files; YNAB is a managed cloud service",
+    "Source: Actual is community-maintained open source; YNAB is closed"
+   ],
+   "pickAIf": "you want bank connections, auto-categorization and goals without touching a server.",
+   "pickBIf": "you can run a sync server and want envelope budgeting with no subscription at all.",
+   "description": "YNAB vs Actual Budget: a $109-a-year subscription with auto-categorization and goals against free open-source envelope budgeting hosted on your own server.",
+   "faq": [
+    {
+     "q": "Can I get YNAB-style budgeting for free?",
+     "a": "Yes — Actual Budget is free open-source envelope budgeting, local-first, with the only cost being sync-server hosting (about $1.50/month managed on Fly.io). YNAB charges $14.99/month or $109/year after a 34-day trial."
+    },
+    {
+     "q": "Where does my data live?",
+     "a": "Actual Budget: the database lives on your device, syncing through your own or a third-party server. YNAB is a cloud service with real-time sync between web and mobile apps."
+    },
+    {
+     "q": "Which connects to banks?",
+     "a": "YNAB offers bank connections as part of its subscription. Actual Budget's catalog record lists reconciliation and manual entry — no automated bank feeds."
+    }
+   ]
+  },
+  {
+   "a": "pocketguard",
+   "b": "goodbudget",
+   "why": "PocketGuard is the pick for hands-off budgeters: it connects banks, auto-categorizes spending and boils everything down to the 'In Your Pocket' figure after bills, goals and subscriptions, but its free tier was retired in 2026, leaving a 7-day trial and then $12.99 monthly or $74.99 yearly. Goodbudget asks the opposite of you: fill category envelopes by hand on web, Android or iOS, with a free plan capped at twenty envelopes, one account and two devices, and a Premium step at $10 monthly or $80 yearly that unlocks unlimited envelopes, US bank auto-sync, five devices and seven years of history. Feature lists barely overlap — PocketGuard adds net worth, debt payoff and bill reminders, while Goodbudget leans on shared access for couples and families, which PocketGuard's card does not mention.",
+   "verdict": "PocketGuard serves individuals who want automation and subscription hunting without manual work; Goodbudget serves couples and families who budget together with hand-filled envelopes and want a genuinely usable free plan.",
+   "keyDifferences": [
+    "Cost: PocketGuard requires a subscription ($74.99 yearly) after its 7-day trial; Goodbudget runs free on a limited plan",
+    "Automation: bank auto-categorization on PocketGuard versus manual envelope entry on Goodbudget",
+    "Features: PocketGuard adds net worth, debt payoff and bill reminders; Goodbudget counters with shared household access",
+    "Stores: 4.6 on the App Store for PocketGuard; Goodbudget shows 4.7 on iOS but 2 on Google Play"
+   ],
+   "pickAIf": "you want bank syncing, subscription detection and one clear number to spend from.",
+   "pickBIf": "you budget together as a couple or family and prefer envelopes filled by hand.",
+   "description": "PocketGuard vs Goodbudget: automated bank tracking behind a $74.99 plan against manual envelope budgeting for couples with a free tier and $80 Premium.",
+   "faq": [
+    {
+     "q": "Does PocketGuard still have a free plan?",
+     "a": "No — the free tier retired in 2026; there is a 7-day trial, then Plus/Premium at $12.99/month or $74.99/year, with a lifetime offer visible only in-app. Goodbudget keeps a real free tier: 10 regular and 10 annual envelopes, 1 account, 2 devices."
+    },
+    {
+     "q": "Which connects to banks?",
+     "a": "PocketGuard — automatic transaction downloads feed its \"In Your Pocket\" figure. Goodbudget reserves US bank auto-sync for Premium ($10/month or $80/year); its free tier is manual."
+    },
+    {
+     "q": "Which budgets with envelopes?",
+     "a": "Goodbudget, literally — income is allocated into envelopes and spending is deducted from them, built for couples and families. PocketGuard's model is spendable money after bills and goals."
+    }
+   ]
+  },
+  {
+   "a": "goodbudget",
+   "b": "timelybills",
+   "why": "TimelyBills undercuts Goodbudget where money talks: its top Pro Plus tier runs $5.99 monthly or $39.99 yearly against Goodbudget Premium at $10 monthly or $80 yearly, and both have free entry points — Goodbudget with a limited envelope set, TimelyBills ad-supported. TimelyBills packs bill reminders, subscription tracking, an AI assistant that warns about overspending, auto-categorization and family budgets, while Goodbudget's card carries none of those and centers on manual envelope allocation with shared access. Platform reach favors Goodbudget — web, Android and iOS versus TimelyBills' Android and iOS apps — yet store scores flip the picture, with TimelyBills at 4.7 on Google Play and Goodbudget at 2.",
+   "verdict": "Goodbudget is the envelope-method choice for couples who want a web version and shared budgets; TimelyBills is the bill-discipline choice for people who need payment reminders and AI overspending alerts more than envelopes.",
+   "keyDifferences": [
+    "Paid tiers: $39.99 yearly for TimelyBills Pro Plus against $80 yearly for Goodbudget Premium",
+    "Bills: TimelyBills sends bill, rent and loan reminders; Goodbudget's card lists no reminders",
+    "Extras: TimelyBills has an AI overspending assistant and auto-categorization; Goodbudget relies on manual entry",
+    "Platforms: Goodbudget adds a web app; TimelyBills stays on Android and iOS"
+   ],
+   "pickAIf": "you want envelope budgeting on the web with shared household access.",
+   "pickBIf": "you keep forgetting due dates and want cheap premium bill reminders with AI alerts.",
+   "description": "Goodbudget vs TimelyBills: shared envelope budgeting with a web app against bill reminders, AI overspending assistant and family budgets from $39.99 a year.",
+   "faq": [
+    {
+     "q": "Which one reminds me about bills?",
+     "a": "TimelyBills — paying bills, subscriptions, rent and loans on time is its core, with an AI assistant that warns about them. Goodbudget's reminders are secondary to its envelope method."
+    },
+    {
+     "q": "How do their free tiers compare?",
+     "a": "Goodbudget: 10 regular plus 10 annual envelopes, 1 account, 2 devices, 1 year of history. TimelyBills is free with advertising, and its premium steps run Basic $0.99/month, Pro $1.99/month, Pro Plus $5.99/month or $39.99/year."
+    },
+    {
+     "q": "Which suits family budgeting?",
+     "a": "Both support shared budgets: Goodbudget is designed for couples and families sharing envelopes; TimelyBills includes personal and family budgets with bill tracking."
+    }
+   ]
+  },
+  {
+   "a": "buckwheat",
+   "b": "beecount",
+   "why": "Both apps are free, open-source and carry no advertising, so the decision comes down to platforms and how you log spending: Buckwheat is an Android-only daily budget companion with home-screen widgets, while BeeCount reaches Android, iOS and the web and lets you record purchases by voice, photo or chat. BeeCount's list runs further — receipt scanning, automatic categorization, subscription tracking and reports, with syncing through self-hosted cloud, iCloud, WebDAV or S3 — where Buckwheat's card keeps to a daily budget, expense records, widgets and offline mode. Buckwheat shows 4.6 on Google Play from about 1,300 ratings; BeeCount publishes no store rating.",
+   "verdict": "Buckwheat is the lightweight daily nudge for Android users who want widgets and nothing else; BeeCount is the multi-device option for people who want AI-driven entry, receipt scanning and their own sync backend.",
+   "keyDifferences": [
+    "Platforms: BeeCount covers Android, iOS and web; Buckwheat is Android-only",
+    "Entry: voice, photo and chat input plus receipt scanning on BeeCount; widgets on Buckwheat",
+    "Sync: BeeCount offers iCloud, WebDAV, S3 or self-hosted cloud; Buckwheat lists offline use",
+    "Ratings: 4.6 on Google Play for Buckwheat from about 1,300 ratings; BeeCount shows none"
+   ],
+   "pickAIf": "you are on Android and want a widget-driven daily budget reminder with zero cost.",
+   "pickBIf": "you switch between iOS, Android and web and want AI entry plus your own sync backend.",
+   "description": "Buckwheat vs BeeCount: an Android-only daily budget with widgets and a 4.6 Google Play score against AI entry by voice, photo or chat on Android, iOS and web.",
+   "faq": [
+    {
+     "q": "Which is free without ads?",
+     "a": "Both: Buckwheat is free with no ads by design, and BeeCount carries no advertising, subscriptions or hidden fees. Neither has a paid tier."
+    },
+    {
+     "q": "Which supports entry by voice or photo?",
+     "a": "BeeCount — AI-powered entry records spending by voice, photo or chat, offline-first with no accounts. Buckwheat is a deliberate manual habit: widgets on the home screen remind you to log every purchase."
+    },
+    {
+     "q": "Which platforms do they run on?",
+     "a": "Buckwheat is Android-only. BeeCount runs on Android, iOS and the web."
+    }
+   ]
+  }
+ ]
+}

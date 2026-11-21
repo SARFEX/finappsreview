@@ -1,0 +1,427 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+        <meta name="viewport" content="width=device-width">
+        <!--[if lte IE 9]>
+            <script type="text/javascript">
+                var sPath = window.location.pathname;
+                var sPage = sPath.substring(sPath.lastIndexOf('/') + 1);
+                if (sPage != "browserupgrade")
+                window.location="browserupgrade";
+            </script>
+        <![endif]-->
+        <title>Expensify - Pricing</title>
+        <link rel="icon" type="image/png" href="https://d2k5nsl2zxldvw.cloudfront.net/images/expensify__favicon.png">
+
+    
+        <meta name="keywords" content="expense report, expense report template, expenses, small business expense, expense reimbursement, card import, travel expense, conference"/>
+        <meta name="description" content="Import expenses directly from a credit card to create free expense reports quickly.  Approve reports online and reimburse directly to a checking account with one click."/>
+        <meta name="robots" Content="Index,Follow" />
+    
+
+            <link rel="stylesheet" type="text/css" href="https://d2k5nsl2zxldvw.cloudfront.net/dist/css-gz/style.bb272ef9.css.gz" />
+    
+                                    <script type="text/template" id="template_Admin_Domains_Main" class="js_template">
+    <div class="page-header">
+        <div class="floatRight">
+            <button id="admin_button_create_domain" class="btn btn-success">
+                New Domain</a>
+            </button>
+        </div>
+
+        <h1>Domains</h1>
+    </div>
+
+    <div id="settings_domainControl_domains_controlledmessage" class="alertsBanner alertsBanner-hint">
+        Your account is under Domain Control.
+    </div>
+
+    <!-- Domains Table -->
+    <div id="settings_domainControl_domains_tableSection">
+        <div id="settings_domainControl_domains_tableContainer"></div>
+    </div>
+</script>
+                            <script type="text/template" id="template_Admin_Policies_Main" class="js_template">
+    <div class="page-header">
+        <div id="newpolicy_button_container"></div>
+
+        <h1>Workspaces</h1>
+    </div>
+
+    <div id="admin_policies_container"></div>
+
+    <div id="policy_message" class="contentCard landingContainer">
+        <div class="contentCard-title">
+            <h3>Pick a workspace that’s right for you, no credit card needed.</h3>
+        </div>
+        <p>Expense workspaces allow you to create rules that meet the unique needs of your organization. Add employees, manage categories, enable tax reporting and more! Once you’re done, transfer your company’s expense data into your accounting software using our simple, but powerful export options. <a href="/pricing">Learn more...</a></p>
+        <br>
+        <div id="policy_cards"></div>
+    </div>
+</script>
+
+<script type="text/template" id="template_Admin_Policies_Container" class="js_template">
+    <div id="admin_policy_banner_container"></div>
+    <div id="admin_policy_table_container"></div>
+</script>
+                            <!-- This file will be removed after Stripe Connect beta is no longer needed. -->
+<script type="text/template" id="template_Dialog_AchReimburse_main" class="js_template">
+    <div id="dialog_newACH" class="">
+        <div id="reimbursementDialogBanner" class="dialogHero">
+            <% if (!isInvoiceOrBill) { %>
+                <div class="calendarBox">
+                    <div class="calendarBox-month"></div>
+                    <div class="calendarBox-number"></div>
+                </div>
+            <% } %>
+            <div class="dialogHeroText">
+                <h2 class="js_reimbursementBannerTitle"></h2>
+                <p class="js_reimbursementBannerText"></p>
+            </div>
+        </div>
+
+        <div class="dialog_wrapper">
+
+            <div class="clearfix marginTop marginBottom30">
+                <div class="width-60per floatLeft js_reimbursementForm">
+                    <!-- List of bank accounts -->
+                    <div id="js_chooseBankAccountMessageBox" class="message message_alert hidden">
+                        <p id="js_chooseBankAccountMessage"></p>
+                    </div>
+                    <h3 class="marginBottom">
+                        <% if (isInvoiceOrBill) { %>
+                            Which account should we use for this bill?
+                        <% } else { %>
+                            Which account should we draw from?
+                        <% } %>
+                    </h3>
+                    <div class="js_bankAccountList"></div>
+                </div>
+
+                <div id="reimbursementDetails" class="width-40per floatLeft">
+                    <h3 class="marginBottom marginLeft10">Details:</h3>
+                    <ul id="sameAccountWarning" class="paddedList marginBottom hidden">
+                        <li class="message_alert noMargin">
+                            <h3><span class="expensicons expensicons-error-circle expensicons-sm yellow"></span> We can't reimburse this</h3>
+                            <p>It looks like you are trying to reimburse to the same bank account as the withdrawal bank account. Please make sure to select a different bank account to reimburse from, or ask the submitter to change their default reimbursement bank account.</p>
+                        </li>
+                    </ul>
+                    <ul id="regularDetails" class="paddedList">
+                        <li class="highlighted lineHeightInput">
+                            <div class="floatRight">
+                                <h2 class="js_reportAmount"></h2>
+                            </div>
+                            <span class="depreciated">Report Total</span>
+                        </li>
+                        <li id="timeEstimateSection">
+                            <div class="floatRight">
+                                <span class="js_timeEstimate"></span>
+                            </div>
+                            <span class="depreciated">Estimated Delivery </span>
+                            <a href="https://community.expensify.com/discussion/5634/deep-dive-how-long-will-it-take-for-me-to-receive-my-reimbursement/" class="dialogHelpLink" target="_blank" rel="noopener noreferrer">Learn more about ACH processing.</a>
+                        </li>
+                        <li id="employeeAccountNotSetup" class="hidden message_hint topNotch marginTop20">
+                            <p>Heads up: <span id="employeeEmail"></span> hasn't set up their ACH account yet, but we'll reimburse this when they do.</p>
+                        </li>
+                        <li class="js_ACHLimitSection hidden">
+                            <div class="floatRight">
+                                <span class="js_achLimit"></span>
+                            </div>
+                            <span class="depreciated">Individual Report ACH Limit</span>
+                            <div class="expensicons expensicons-error-circle expensicons-sm yellow inlineBlock" data-toggle="tooltip" title="The ACH limit has been reached."></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div>
+                By clicking <strong>Accept Terms</strong>, I accept the <a href="https://use.expensify.com/achterms" target="_blank" rel="noopener noreferrer">terms and conditions</a>.
+            </div>
+
+            <div class="dialogFooter textRight">
+                <button class="btn btn-primary-outline reports_popup_pay_mark">
+                    I'll do it manually — just mark as <% isInvoiceOrBill ? 'paid' : 'reimbursed' %>
+                </button>
+                <button class="btn btn-success-outline js_reimburse">
+                    Accept Terms &amp;
+                    <% if (isInvoiceOrBill) { %>
+                        Pay
+                    <% } else { %>
+                        Reimburse
+                    <% } %>
+                </button>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="template_Dialog_AchReimburse_account" class="js_template">
+    <ol class="form marginBottom20">
+        <li class="radio noMargin clearfix">
+            <% if( hasAccess ) { %>
+            <input type="radio" name="newACH_bankAccountID" value="<%- bankAccountID %>" data-bankaccountclientid="<%- bankAccountClientID %>" class="reimbursementAccountRadio floatLeft" />
+            <% } %>
+            <div class="floatLeft <% if( !hasAccess ) print( 'disabled' ) %>">
+                <table class="tableLeftHeader" border="0" cellspacing="0" cellpadding="5">
+                    <tr class="borderBottom">
+                        <th>Account Name</th>
+                        <td><%- addressName %></td>
+                    </tr>
+                    <tr class="borderBottom">
+                        <th>Account Number</th>
+                        <td><%- accountNumber %></td>
+                    </tr>
+                    <tr>
+                        <th>Routing Number</th>
+                        <td><%- routingNumber %></td>
+                    </tr>
+                </table>
+            </div>
+        </li>
+    </ol>
+</script>
+
+
+<script type="text/template" id="template_Dialog_AchReimburse_select" class="js_template">
+    <ol class="form">
+        <li class="radio noMargin clearfix">
+            <input type="radio" id="newACH_otherAccount" name="newACH_bankAccountID" value="" class="reimbursementAccountRadio floatLeft" />
+            <select id="newACH_selectBank" class="floatLeft">
+                <option selected disabled>Choose a different account</option>
+            </select>
+        </li>
+    </ol>
+</script>
+                            <script type="text/template" id="template_Dialog_AddCSV_main" class="js_template">
+    <div id="dialog_csv_card">
+        <div class="last-card-error"></div>
+        <div class="message_error hidden" id="uploadcsv_uploadError"></div>
+        <div class="message_error hidden" id="uploadcsv_errorCommit"></div>
+        <div class="message_error hidden" id="uploadcsv_errorConsole"></div>
+
+        <div class="section" id="import_step1">
+            <div id="addCard_upload" class="center">
+                <div id="import_step1_upload">
+                    <img role="presentation" src="https://d2k5nsl2zxldvw.cloudfront.net/images/illustrations/emptystate__csv.svg" width="200" height="200" />
+                    <div class="marginBottom30">
+                        <h2>Upload transactions directly from your bank</h2>
+                        <p>Supported file types: CSV, XLS, OFX, QFX</p>
+                    </div>
+                    <button class="btn btn-success btn-lg" id="uploadQFX_button">Upload</button>
+                </div>
+             </div>
+        </div><!-- close step1 -->
+
+        <div class="section hidden" id="import_step2_csv">
+            <div id="uploadcsv_accountDetailsContainer" class="marginBottom40">
+                <h3>File Settings</h3>
+                <ol class="form">
+                    <li id="uploadcsv_columnLayoutSelectorContainer">
+                        <label>Default Layout</label>
+                        <select id="uploadcsv_columnLayoutSelector" class="long"></select>
+                    </li>
+                    <li>
+                        <label>Mapping Name</label>
+                        <input type="text" id="uploadcsv_account_bankName" />
+                    </li>
+
+                    <li>
+                        <label>Card Display Name</label>
+                        <input type="text" id="uploadcsv_account_accountName" />
+                    </li>
+
+                    <li>
+                        <label>Date Format <a href="https://help.expensify.com/articles/expensify-classic/spending-insights/Export-Expenses-And-Reports#date-formats" target="_blank" rel="noopener noreferrer" id="uploadcsv_dateFormat_qtip" class="floatRight help_link qtip-bottom" title="Enter a format using formula date formats or leave it blank and we will try to guess the format. Click to find out more about formula date formats."></a></label>
+                        <input type="text" id="uploadcsv_dateFormat" />
+                    </li>
+
+                    <li>
+                        <label>Currency</label>
+                        <select id="uploadcsv_account_currencySelector" class="long"></select>
+                    </li>
+
+                    <li class="uploadcsv_xls">
+                        <label>Offset From Top</label>
+                        <input type="text" id="uploadcsv_account_offset" />
+                    </li>
+                </ol>
+            </div>
+
+            <div id="addcard_csvUploadContainer">
+                <div class="message_error hidden" id="uploadcsv_errorContainer"></div>
+
+                <div id="uploadcsv_columnSelection">
+                    <h3>Select column-expense attribute mappings for this file</h3>
+                    <div class="message_error" id="uploadcsv_missingColumnNote">
+                        An attribute-value mapping is missing. Please assign a column to each of the three attributes: merchant, date, and amount.
+                    </div>
+
+                    <table id="uploadcsv_columnMapSelectorContainer" class="table table-compact marginBottom"></table>
+
+                    <div class="marginTop40 marginBottom30">
+                        <h3>Output Preview <span class="small depreciated"><span id="uploadcsv_displayRows"></span><span id="uploadcsv_totalRows"></span> rows)</span></h4>
+                        <table id="uploadcsv_exampleTable" class="table table-compact">
+                            <thead>
+                                <tr>
+                                    <th class="datecolumn">Date</th>
+                                    <th class="merchantcolumn">Merchant</th>
+                                    <th class="amountcolumn">Amount</th>
+                                    <th class="categorycolumn">Category</th>
+                                    <th class="tagcolumn">Tag</th>
+                                    <!--FIXME: bring these in when AUTH is updated th class="commentcolumn"><b>Comment</b></th-->
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div><!-- close step3_csv -->
+
+        <div id="addcard_done">
+            <button id="js_csvDone" class="btn btn-lg btn-primary-outline">Done</button>
+        </div>
+    </div><!-- /#dialog_csv_card -->
+
+    <div class="dialogFooter clearfix hidden js_csvUploadFooter">
+        <button id="uploadcsv_acceptLayoutButton" class="btn btn-lg btn-success-outline floatRight">Add Expenses</button>
+        <div class="uploadOptions">
+            <div class="inlineBlock width-240px lineHeightInput-lg">
+                <input type="checkbox" id="uploadcsv_account_reimbursable" checked />
+                <label for="uploadcsv_account_reimbursable" class="noMargin">Transactions are Reimbursable</label>
+            </div>
+            <div class="inlineBlock width-200px lineHeightInput-lg">
+                <input type="checkbox" id="uploadcsv_account_flipSign" />
+                <label for="uploadcsv_account_flipSign" class="noMargin">Flip Amount Sign</label>
+            </div>
+        </div>
+    </div>
+
+</script>
+                            <script type="text/template" id="template_Dialog_AddPerson_main" class="js_template">
+    <div id="dialog_addPerson">
+        <div class="dialog_wrapper">
+            <div class="expensicons expensicons-lg expensicons-invite blue floatLeft"></div>
+            <div id="addPerson_infoMessage"></div>
+
+            <form id="addPersonForm" class="noMargin form stackedLabels">
+                <div id="addPersonForm_email" class="clearfix marginBottom20">
+                    <label>Email or Phone</label>
+                    <input type="text" name="emailList" class="text large fullWidth" id="addPerson_email" />
+                </div>
+
+                <div id="addPersonForm_policy" class="clearfix marginBottom20 js_policySelect">
+                    <label>Workspace:</label>
+                    <span id="addPerson_policyList">
+                    <select id="addPerson_policySelector" class="large fullWidth"></select>
+                </span>
+                </div>
+
+                <div id="addPersonForm_admin" class="clearfix marginBottom20 js_policy">
+                    <label>Role:</label>
+                    <select id="addPerson_admin" class="large fullWidth">
+                        <option value="user">Employee</option>
+                        <% if(canBeAuditor){ %>
+                        <option value="auditor">Auditor</option>
+                        <% } %>
+                        <option value="admin">Workspace Admin</option>
+                    </select>
+                    <div class="depreciated helperLabel js_roleDescription marginTop5"><strong>Employees</strong> can submit reports as well as approve any reports submitted to them on this workspace.</div>
+                </div>
+
+                <div id="addPersonForm_submitsTo" class="clearfix marginBottom20 js_policy">
+                    <label>Submits to:</label>
+                    <select id="addPerson_submitSelector" class="large fullWidth"></select>
+                </div>
+
+                <div id="addPersonForm_forwardsTo" class="clearfix marginBottom20 js_policy">
+                    <label>Approves to:</label>
+                    <select id="addPerson_forwardSelector" class="large fullWidth"></select>
+                </div>
+
+                <div id="addPersonForm_message" class="clearfix marginBottom20 js_policy">
+                    <label>Add a personal message (optional):</label>
+                    <textarea id="addPerson_welcomeMessage" class="fullWidth" rows="5" cols="50">
+                </textarea>
+                </div>
+
+                <div id="addPerson_additionalMessage"></div>
+
+                <div id="alreadyAddedWarning" class="message_alert hidden">
+                    <p>The following emails were removed because they are already a member of your workspace. Please update the email list or continue.</p>
+                    <ul id="alreadyAddedList" class="bullets"></ul>
+                </div>
+                <div id="invalidWarning" class="message_alert hidden">
+                    <p>The following emails were removed because they were invalid. Please update the email list or continue.</p>
+                    <ul id="invalidList" class="bullets"></ul>
+                </div>
+                <div id="existingWarning" class="message_alert hidden">
+                    <p>The following Expensify accounts were previously closed. All of the previously submitted expense data will still be visible to the users if you reopen their accounts. Please update the email list or continue.</p>
+                    <ul id="existingList" class="bullets"></ul>
+                </div>
+
+                <div id="addPerson_submit" class="btn btn-lg btn-success-outline floatRight">
+                    Invite
+                </div>
+
+                <div class="lineHeightInput-lg">
+                    <a href="https://www.expensify.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</script>
+                            <script type="text/template" id="template_Dialog_Admin_DeleteDomain" class="js_template">
+    <p>Are you sure you want to reset the domain <strong><%= domainName %></strong>? By resetting this domain, the following will be PERMANENTLY DELETED:</p>
+    <ul class="bullets">
+        <li>Company card connections and any unreported user expenses from those cards</li>
+        <li>SAML settings</li>
+        <li>Group settings</li>
+        <li>Travel data and access to Expensify Travel</li>
+    </ul>
+    <p>All accounts, workspaces, reports, expenses and other data will remain.</p>
+    
+    <p><strong>Note:</strong> This domain will remain visible as long as you own a login associated with the domain. To remove visibility of it from the Domains page, visit your <a href='/settings?param={"section":"account","subsection":"loginTableContainer"}'>Contact Methods</a> settings to remove the linked email.</p>
+    
+    <div class="formLarge">
+        <p>Please type the full name of this domain (<%= domainName %>) below to confirm:</p>
+        <input type="text" class="confirmTextBox center"></input>
+    </div>
+    <div class="center marginTop">
+        <button class="btn btn-secondary-outline js_cancel">Cancel</button>
+        <button class="btn btn-danger-outline js_remove_domain disabled">Reset Domain</button>
+    </div>
+</script>
+                            <script type="text/template" id="template_Dialogs_ValidateDomain_main" class="js_template">
+    <div>
+        <p>You will need to verify ownership of this domain before you can continue. You may need to consult your organization's IT department to complete the verification.</p>
+    </div>
+
+    <div class="js_validateDialogInstructionContainer marginTop"></div>
+
+    <div class="center marginTop">
+        <button class="btn btn-success-outline js_validateDomain">Verify Domain</button>
+    </div>
+</script>
+
+<script type="text/template" id="template_Dialogs_ValidateDomain_warningSpam" class="js_template">
+    <div class="js_domainValidation_alert message_alert">
+        <strong>Heads up!</strong><br />
+        For the protection of existing users on your domain,
+        we will <strong>send an email to all Expensify users on the domain</strong> to let them
+        know that their account is going to be under domain control immediately after verification completes.
+    </div>
+</script>
+
+
+<script type="text/template" id="template_Dialogs_ValidateDomain_dns" class="js_template">
+    <p>You'll need to edit the DNS records for <strong><%- domainName %></strong>.</p>
+    <p>If you use the DNS service provided by your registrar, they will likely have a help page to describe the process. If they don't you can use the pages from <a target="_blank" rel="noopener noreferrer" href="https://godaddy.com/help/manage-dns-records-680">GoDaddy</a> or <a target="_blank" rel="noopener noreferrer" href="https://www.namecheap.com/support/knowledgebase/article.aspx/317/78/how-do-i-add-spf-or-txt-records-for-my-domain">Namecheap</a> for a reference.</p>
+    <ol class="numbers marginBottom">
+        <li>Log into or access your DNS service provider.<div class="marginLeft19">This might be your Domain Name Registrar like NameCheap or GoDaddy, or a dedicated DNS service provider like DNSMadeEasy or Amazon Route53, or it could be internally managed by your company's IT department.</div></li>
+        <li>Go to the page to edit the DNS records for <strong><%- domainName %></strong>.
+            <div class="marginLeft19">This tool might be c

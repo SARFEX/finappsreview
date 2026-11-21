@@ -1,0 +1,33 @@
+[
+ {
+  "platform": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/comments/10y48qj/akaunting_self_hosted_accounting_solution_no_way/j7w6hm6/",
+  "author": "cinemafunk",
+  "date": "2023-02-09",
+  "quote": "It's scam. I purchased their backup and restore app. They stopped offering it and continued to charge me for for it without a refund. I've reached out multiple times, and they don't respond in the forums.",
+  "sentiment": "negative",
+  "topic": "Купленное приложение backup/restore сняли с продажи, деньги не вернули, поддержка молчит"
+ },
+ {
+  "platform": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/comments/10y48qj/akaunting_self_hosted_accounting_solution_no_way/k2lworl/",
+  "author": "planmoretrips",
+  "date": "2023-09-28",
+  "quote": "Tried it and it is garbage. Stay away. There is no trial period and they don't give refunds. Can't do basic things like mass editing of imported transactions. I prefer Wave Accounting.",
+  "sentiment": "negative",
+  "topic": "Опыт использования: «мусор», нет пробного периода и возвратов, нет массового редактирования импортированных транзакций"
+ },
+ {
+  "platform": "reddit",
+  "url": "https://www.reddit.com/r/selfhosted/comments/10y48qj/akaunting_self_hosted_accounting_solution_no_way/j7w3b4q/",
+  "author": "scoobybejesus",
+  "date": "2023-02-09",
+  "quote": "Double entry accounting, the most basic and critical of features, is an up charge. The software has no value to me.",
+  "sentiment": "negative",
+  "topic": "Двойная запись — ключевая функция — только за доплату"
+ }
+]
+pros[0:3]: [{"text": "Аккуратный, приятный интерфейс и наглядные простые дашборды", "support": 4}, {"text": "Простота использования и быстрое освоение программы", "support": 2}, {"text": "Закрывает базовые потребности малого бизнеса и небольших организаций", "support": 3}]
+cons[0:3]: [{"text": "Ключевые функции (двойная запись, payroll, POS, банковские интеграции) доступны только за доплату; пользователей постоянно подталкивают к облаку и платным модулям", "support": 3}, {"text": "Обманчивый, по мнению пользователей, маркетинг «open source»: сомнения в честности бесплатной версии, смена лицензии GPL на BSL, обвинения в «bait and switch» и «скаме»", "support": 4}, {"text": "Много багов: мультивалютность (покупки, оплаты, редактирование счетов), платные модули не работают как заявлено, ложные напоминания клиентам о просрочке оплаченных счетов", "support": 3}]
+verdict: Судя по цитатам, картина полярная. Хвалят: аккуратный и понятный интерфейс с простыми дашбордами, лёгкость освоения, пригодность для малого бизнеса и некоммерческих организаций, цену в разы ниже альтернатив (бесплатная self-hosted версия плюс недорогие модули) и качественные Docker-образы. Жалуются: ключевые функции — двойная запись, payroll, POS, банковские интеграции — только за доплату, жёсткие
+extra keys: ['slug', 'name', 'opinions', 'pros', 'cons', 'verdict']

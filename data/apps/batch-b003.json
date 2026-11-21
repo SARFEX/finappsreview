@@ -1,0 +1,699 @@
+[
+ {
+  "name": "Identity Guard",
+  "slug": "identity-guard",
+  "website": "https://www.identityguard.com",
+  "category": "personal-finance",
+  "descriptionShort": "Сервис защиты от кражи личности и мониторинга кредита: следит за кредитными отчётами трёх бюро, банковскими счетами, тёмным вебом и утечками данных. Входит в экосистему Aura и включает страховое покрытие до $1 млн. Ориентирован на потребителей и семьи в США.",
+  "descriptionLong": "Identity Guard — американский сервис защиты личности, работающий более 25 лет (с 1996 года под Intersections Inc., с 2019 года принадлежит Aura). Сервис мониторит имя, номер Social Security, водительские права, кредитные файлы Equifax, Experian и TransUnion, банковские счета и операции с высоким риском, а в старших тарифах — соцсети, титулы на недвижимость и 401(k)/инвестиционные счёта. Есть мобильное приложение для iOS и Android с уведомлениями в реальном времени, безопасным браузером и менеджером паролей.\n\nТарифы: Value (базовая защита без кредитного мониторинга), Total (3 бюро + ежемесячный скор) и Ultra (полный мониторинг + 3-бюро годовой отчёт и Experian Credit Lock), для individual и family (5 взрослых и дети). Все планы включают страховку от кражи личности на $1 млн и поддержку на английском из США. Ограничения: работает только в США, кредитный скор — по модели Experian/VantageScore, сконцентрирован на безопасности, а не на ведении бюджета.",
+  "pricingModel": "subscription",
+  "priceDetails": "Individual: Value $8.99/мес, Total $19.99/мес, Ultra $29.99/мес (Family: $14.99/$24.99/$39.99; при оплате за год скидки, напр. Family Value $7.50/мес, Family Ultra $25.00/мес в годовом исчислении); 60-дневная гарантия возврата на годовые планы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Aura",
+  "developerCountry": "США",
+  "yearCreated": 1996,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, веб-проверка 01.11.2026: подтверждены год 1996 (Intersections Inc.) и владение Aura (с 2019), цены Individual Value/Total/Ultra $8.99/$19.99/$29.99, рейтинги ~4.2 App Store / ~3.1 Google Play (листинг Google Play, обзоры). Сомнения: сайт identityguard.com из среды проверки недоступен (таймаут); семейные цены в источниках расходятся (Family Value $12.50–14.99/мес); bankSync=yes означает фрод-мониторинг счетов (планы Total/Ultra), а не импорт транзакций для учёта; приложения Identity Guard мигрируют в приложение Aura (статус active оставлен — сервис продаётся); userScale 1M–10M оставлен, т.к. «38 млн защищённых» — кумулятивная маркетинговая цифра.",
+  "appStoreRating": 4.2,
+  "googlePlayRating": 3.1,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "ID Watchdog",
+  "slug": "id-watchdog",
+  "website": "https://www.idwatchdog.com",
+  "category": "personal-finance",
+  "descriptionShort": "Сервис защиты от кражи личности, принадлежащий бюро Equifax: мониторинг кредитных отчётов одного или всех трёх бюро, сканирование тёмного веба и публичных записей, оповещения о высокорисковых операциях. Продаётся напрямую и через программы льгот работодателей. Есть семейный план с расширенной защитой детей.",
+  "descriptionLong": "ID Watchdog (основан в 2005 году в Денвере, куплен Equifax в 2017 году) отслеживает признаки мошенничества по «миллиардам точек данных»: кредитные файлы Equifax, TransUnion и Experian, тёмный веб и чат-форумы с крадеными данными, публичные записи, базу смены адресов USPS и нестандартное кредитование (payday-займы и т.п.). Приложение показывает кредитный скор, управление блокировками (в т.ч. Child Credit Lock для детей), VPN и защиту устройства в старших планах.\n\nСемейный план даёт каждому взрослому отдельный аккаунт и больше функций защиты несовершеннолетних, чем у большинства конкурентов (по заявлению компании). Ограничения: рынок — только США, часть функций зависит от плана и не продаётся поодиночке, интерфейс по отзывам не самый простой. Отдельная страница публичных тарифов на сайте не публикуется; цены видны при оформлении (работает и через работодателей).",
+  "pricingModel": "subscription",
+  "priceDetails": "unknown — публичный прайс на сайте не опубликован; доступен через работодателей (employee pricing) и при оформлении онлайн",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Equifax Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2005,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена (поля, типы, enum'ы); по вебу ключевые факты не перепроверялись. Сомнения: pricingModel=subscription без опубликованного прайса и рейтинг Play 3.3 не сверены со сторами; отсутствие appStoreRating не проверено.",
+  "appStoreRating": null,
+  "googlePlayRating": 3.3,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "IDShield",
+  "slug": "idshield",
+  "website": "https://www.idshield.com",
+  "category": "personal-finance",
+  "descriptionShort": "Сервис защиты личности от LegalShield (PPLSI): круглосуточный мониторинг личности, кредитных бюро и тёмного веба плюс восстановление личности лицензированными частными детективами. Отличается именно «человеческой» помощью при инциденте, а не только алертами. Действует в США и Канаде.",
+  "descriptionLong": "IDShield — продукт Pre-Paid Legal Services, Inc. d/b/a LegalShield (бренд идёт от плана Identity Theft Shield начала 2000-х). Мониторит персональные данные, тёмный веб, соцсети и кредитные бюро: планы с мониторингом одного бюро (Experian) или трёх (Experian, Equifax, TransUnion) с оповещениями об изменениях. Ключевое отличие — полный сервис восстановления: при случае кражи личности члену назначается выделенный лицензированный частный детектив, работающий с делом до восстановления статуса. Функция PrivacyCheck находит данные на сайтах брокеров данных; в план входят VPN, защита от вредоносного ПО и родительский контроль. Покрытие расходов по идентификационному фроду — до $3 млн (страховка American Bankers Insurance Company of Florida / Assurant).\n\nИндивидуальные и семейные планы (супруг/партнёр и дети до 18) включают весь набор функций. Мобильные приложения iOS/Android требуют членства. Ограничения: только рынок Северной Америки, функции зависят от выбранного числа бюро.",
+  "pricingModel": "subscription",
+  "priceDetails": "unknown — точные текущие цены на сайте не показаны; в обзорах планы IDShield стартуют около $14.95/мес (1 бюро) и выше за 3 бюро / family",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Pre-Paid Legal Services, Inc. d/b/a LegalShield",
+  "developerCountry": "США",
+  "yearCreated": 2003,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена; по вебу ключевые факты не перепроверялись. Сомнения: цена «около $14.95/мес» — из обзоров, а не с официального сайта; поддержка французского (Канада) и покрытие $3 млн не сверены с первоисточником.",
+  "appStoreRating": null,
+  "googlePlayRating": 3.7,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Complete ID",
+  "slug": "complete-id",
+  "website": "https://www.completeid.com",
+  "category": "personal-finance",
+  "descriptionShort": "An identity protection and credit monitoring service from Experian for Costco members at a discounted price. It includes dark web, SSN, and financial account monitoring, a monthly VantageScore, and specialist identity restoration help with insurance of up to $1 million. Available only to current Costco members in the US.",
+  "descriptionLong": "Complete ID is a service provided by Experian exclusively for Costco members (essentially a rebranded Experian IdentityWorks). The plan includes: dark web, SSN, and criminal records monitoring, alerts on financial account takeovers, alternative loan monitoring, lost wallet replacement, an annual credit report with three-bureau monitoring, a monthly Experian VantageScore 3.0, Experian CreditLock, digital tools (password manager, safe browser, VPN), and a Digital Identity Manager. Restoration specialists guide the customer through every stage; expense coverage is up to $1 million (underwritten by American Bankers Insurance Company of Florida / Assurant).\n\nChild monitoring is available for up to 5 children under 18. Support is US-based phone support during limited hours. A significant limitation: per 2026 reviews, the service has stopped accepting new customers and remains available only to existing Costco member subscribers; no official mobile apps have been found — management is primarily through the web.",
+  "pricingModel": "subscription",
+  "priceDetails": "unknown - exact current prices are not published; reviews start around $8.99/month for Costco Executive members",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Experian",
+  "developerCountry": "USA",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "couples and families"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Closed to new enrollments (2026 reviews); existing Costco members retain access.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "EverSafe",
+  "slug": "eversafe",
+  "website": "https://www.eversafe.com",
+  "category": "personal-finance",
+  "descriptionShort": "Сервис мониторинга банковских, инвестиционных и кредитных счетов, заточенный под защиту пожилых людей и их семей от мошенничества и финансовой эксплуатации. Объединяет все счёта в один дашборд, применяет ИИ-детекцию скам-писем (CATCH) и позволяет назначить «доверенных лиц». Работает в США.",
+  "descriptionLong": "EverSafe (Elderscan, LLC, Бетесда, Мэриленд; запущен около 2014 года) создан после случая финансовой эксплуатации матери основателя. Сервис ежедневно сканирует банковские, инвестиционные и кредитные счёта, а также все три кредитных бюро, присылает «умные» оповещения члену семьи и назначенным доверенным лицам (Trusted Advocates), ведёт 6-месячный «ретроспективный» анализ истории операций с машинным обучением и проверку утечек/тёмного веба. В 2025–2026 годах компания приобрела CATCH.ai — ИИ-детекцию фишинговых и скам-писем. Заявлены шифрование данных in-transit/at rest, регулярные независимые SOC-2 ревизии и покрытие $1 млн при краже личности у члена сервиса.\n\nТарифы Essentials / Plus / Gold с семейной скидкой около 40%, 30-дневный пробный период, гарантия цены и возврат за неиспользованный период. Продукт также продаётся финансовым организациям и профессионалам (например, Raymond James). Отдельное мобильное приложение официально не подтверждено в найденных источниках — основной интерфейс веб; поддержка круглосуточная из США. Ограничение: рынок США.",
+  "pricingModel": "subscription",
+  "priceDetails": "Essentials $7.49/мес; Plus $16.99/мес; Gold $26.99/мес; семейные планы со скидкой ~40%; 30-дневный бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Elderscan, LLC (d/b/a EverSafe)",
+  "developerCountry": "США",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: исправлено — CATCH.ai убран из integrations (это приобретённая разработчиком технология внутри продукта, а не внешний сервис для обмена данными). По вебу факты (цены тарифов, SOC 2, 30-дневный триал) не перепроверялись; e2eEncryption=no — вывод из заявленного шифрования in-transit/at rest (сквозное не заявлено); отсутствие мобильного приложения не сверено.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "SOC 2"
+  ],
+  "supportChannels": [
+   "phone",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.eversafe.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Credit Versio",
+  "slug": "credit-versio",
+  "website": "https://www.creditversio.com",
+  "category": "personal-finance",
+  "descriptionShort": "DIY-софт для самостоятельного ремонта кредита: ежемесячно импортирует кредитные отчёты трёх бюро, находит ошибки и генерирует неограниченное число писем-претензий по законам о защите потребителей. Пользователь сам печатает и отправляет письма. Работает как веб-сервис в связке с подпиской на кредит-мониторинг (SmartCredit).",
+  "descriptionLong": "Credit Versio — американский DIY-инструмент оспаривания записей в кредитных отчётах. Сервис автоматически загружает отчёты и скоры Equifax, Experian и TransUnion каждый месяц (через партнёрский кредит-мониторинг SmartCredit/CreditScoreIQ), запатентованный алгоритм сканирует отчёты на ошибки и предлагает споры; генерируются письма со ссылками на FCRA и другие законы. Неограниченное число споров включено, но рассылку пользователь делает сам (и сам платит за почту) — в отличие от «агентских» сервисов ремонта кредита.\n\nЦенообразование построено на связке: 7-дневный пробный период за $1, далее подписка на сопутствующий кредит-мониторинг (около $27.95–$29.95/мес); тем, у кого уже есть SmartCredit Basic/Premium, Credit Versio доступен бесплатно. Мобильных приложений и публичного API нет; аудитория — потребители в США, ведущие ремонт своего кредита самостоятельно.",
+  "pricingModel": "subscription",
+  "priceDetails": "Пробный период 7 дней за $1; далее кредит-мониторинг SmartCredit Basic ~$27.95/мес или Premium ~$29.95/мес (включает неограниченные споры Credit Versio); для действующих подписчиков SmartCredit — бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Credit Versio",
+  "developerCountry": "США",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "SmartCredit"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена; по вебу не перепроверялось. Сомнения: связка цен со SmartCredit ($27.95–29.95/мес) и статус active не сверены с официальным сайтом; supportChannels оставлен null (подтверждённых каналов нет).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://www.creditversio.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "DisputeBee",
+  "slug": "disputebee",
+  "website": "https://disputebee.com",
+  "category": "personal-finance",
+  "descriptionShort": "Софт для оспаривания записей в кредитных отчётах в двух вариантах: план Individual для потребителей, ремонтирующих свой кредит, и план Business для компаний по ремонту кредита с управлением клиентами. Автоматизирует импорт отчётов, генерацию писем-претензий и отслеживание ответов бюро. Работает как веб-сервис (США).",
+  "descriptionLong": "DisputeBee (создан в 2018 году) использует «фактологический метод» споров: пользователь импортирует свой кредитный отчёт (по отзывам — через подписку агрегатора вроде IdentityIQ), софт находит негативные записи и генерирует письма бюро, коллекторам и кредиторам; письма отправляются, ход споров и изменения в отчётах отслеживаются в системе. План Individual ($49/мес) рассчитан на частных пользователей; план Business ($129/мес) добавляет импорт отчётов клиентов, неограниченное число участников команды, шаблонные и кастомные письма — то есть готовый инструмент для кредит-ремонт-компаний.\n\nОграничения: сервис сам не вытягивает отчёты из бюро — нужна сторонняя подписка на кредит-мониторинг; мобильных приложений и публичного API нет; применимость — США (законы FCRA и кредитная система США).",
+  "pricingModel": "subscription",
+  "priceDetails": "Individual $49/мес; Business $129/мес; отдельная подписка на кредит-мониторинг (например, IdentityIQ) может требоваться для импорта отчётов",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "DisputeBee",
+  "developerCountry": "США",
+  "yearCreated": 2018,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "IdentityIQ"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр, веб-проверка 01.11.2026: домен подтверждён — disputebee.com (www редиректит на apex), страница /pricing отвечает 200; исправлена опечатка в pricingUrl (было disputabee.com) и website приведён к каноническому. Цены Individual $49/мес и Business $129/мес подтверждены (обзоры 2024–2026, Finmasters); год 2018 (основатель Lee Schmidt) и отсутствие мобильных приложений (только веб) подтверждены (disputebee.com/about-us, поиск). Сомнение: сайт рендерится через JS, цифры цен сверены по поисковой выдаче и обзорам, а не по HTML страницы.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://disputebee.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "ClearScore",
+  "slug": "clearscore",
+  "website": "https://www.clearscore.com",
+  "category": "personal-finance",
+  "descriptionShort": "Бесплатный доступ к кредитному скору и отчёту (Equifax) с планом улучшения кредитного здоровья Credit Health, оповещениями о фроде (Protect) и маркетплейсом кредитных продуктов. Зарабатывает на комиссиях кредиторов, а не с пользователей. Работает в Великобритании, ЮАР, Канаде, Австралии и Новой Зеландии.",
+  "descriptionLong": "ClearScore (основан в 2015 году в Лондоне) одним из первых сделал кредитные скор и отчёт бесплатными для потребителей: сейчас у сервиса более 24 млн пользователей в Великобритании, ЮАР, Канаде, Австралии и Новой Зеландии (на февраль 2025). Пользователь видит свой скор и полный отчёт от бюро-партнёра (в Великобритании — Equifax; в официальном листинге Google Play упомянуты также скоры TransUnion), историю изменений, получает алерты о новых записях и потенциальном фроде (ClearScore Protect) и следует персональному плану улучшения кредитного здоровья (Credit Health). Модель заработка — независимый кредитный брокер: комиссия от кредиторов и провайдеров за оформленные через маркетплейс продукты; компания заявляет, что не ранжирует предложения по размеру комиссии.\n\nМобильные приложения доступны на iOS и Android. Ограничения: ведения бюджета и ручного учёта операций нет — это скор + отчёт + подбор продуктов; полнота данных зависит от страны и бюро-партнёра.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для пользователей (комиссии платят кредиторы за оформленные продукты)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ClearScore",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Equifax",
+   "TransUnion"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания",
+   "ЮАР",
+   "Канада",
+   "Австралия",
+   "Новая Зеландия"
+  ],
+  "verificationNotes": "Контролёр, веб-проверка 01.11.2026: рейтинг Google Play ~3.9 и ~97 400 оценок подтверждены (листинг com.clearscore.mobile); 24+ млн пользователей (февраль 2025) и работа в Новой Зеландии подтверждены — добавлена НЗ в regions/описания, «25 млн» исправлено на «24+ млн»; в официальном листинге Play упомянуты скоры TransUnion и Equifax — TransUnion добавлен в integrations, формулировка про бюро уточнена. Сомнения: сайт clearscore.com недоступен из среды проверки (403), бюро-партнёр по каждой стране и appStoreRating не сверены.",
+  "appStoreRating": null,
+  "googlePlayRating": 3.9,
+  "ratingsCount": 97400,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "checkmyfile",
+  "slug": "checkmyfile",
+  "website": "https://www.checkmyfile.com",
+  "category": "personal-finance",
+  "descriptionShort": "Британский сервис, объединяющий кредитные данные Experian, Equifax и TransUnion в одном детальном отчёте — самом подробном в Великобритании. Работает по подписке с 30-дневным бесплатным пробным периодом, поддержка команды кредитных аналитиков. Только для рынка Великобритании.",
+  "descriptionLong": "checkmyfile (Труро, Великобритания; работает с 2000 года и считается первым британским мульти-агентским кредитным отчётом) показывает данные всех трёх кредитных агентств рядом, включая больше деталей, чем дают бесплатные сервисы: полный перечень записей и историю запросов кредиторов. Подписка £14.99/мес после 30-дневного бесплатного пробного периода, отмена в любой момент онлайн. Пользователям помогают кредитные аналитики (email-поддержка).\n\nСервис — веб-ориентированный: официального мобильного приложения в найденных источниках нет (в Google Play существует только стороннее «гид»-приложение с похожим именем — не продукт checkmyfile). Ограничения: только Великобритания; это инструмент просмотра и оспаривания записей, а не ведения финансов; по отзывам пользователю нужно не забыть отменить подписку после триала.",
+  "pricingModel": "free-trial",
+  "priceDetails": "30 дней бесплатно, далее £14.99/мес, отмена в любой момент",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "checkmyfile",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2000,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Experian",
+   "Equifax",
+   "TransUnion"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена; по вебу не перепроверялось. Сомнения: pricingModel=free-trial (пробный период, далее платно) можно трактовать и как subscription; цена £14.99/мес и отсутствие официального мобильного приложения не сверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "TotallyMoney",
+  "slug": "totallymoney",
+  "website": "https://www.totallymoney.com",
+  "category": "personal-finance",
+  "descriptionShort": "Бесплатный британский сервис кредитного скоринга на данных TransUnion: «живой» скор, отчёт и уведомления об изменениях, плюс подбор кредитных продуктов под профиль пользователя. Зарабатывает на комиссиях кредиторов как FCA-авторизованный брокер. Доступен как веб и приложения iOS/Android.",
+  "descriptionLong": "TotallyMoney (Лондон, основан как сайт сравнения TotallyMoney.com в середине 2000-х) даёт британцам бесплатный и бессрочный доступ к кредитному скору (Live Score) и отчёту на данных TransUnion: soft-search не влияет на кредитную историю, приложение показывает, как платежи влияют на скор, помогает отслеживать расходы и не пропускать платежи, присылает уведомления об изменениях в отчёте. Монетизация — комиссии кредиторов за оформленные через сервис продукты (кредитные карты, займы, ипотеки), подобранные по профилю пользователя; компания FCA-авторизована как кредитный брокер.\n\nПриложения для iOS (оценка ~4.8, ~8.6 тыс. оценок) и Android (сайт заявляет ~4.6). Ограничения: только Великобритания и данные одного бюро (TransUnion); полноценного бюджетирования и ручного учёта операций нет.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (скор, отчёт и приложение без оплаты; компания получает комиссии от кредиторов)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TotallyMoney.com Limited",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2006,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "TransUnion"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена; по вебу не перепроверялось. Сомнения: рейтинги 4.8/4.6, счётчик 8600 оценок и год 2006 не сверены со сторами.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.6,
+  "ratingsCount": 8600,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "CreditRegistry",
+  "slug": "creditregistry",
+  "website": "https://www.creditregistry.ng",
+  "category": "personal-finance",
+  "descriptionShort": "Потребительский сервис нигерийского кредитного бюро CreditRegistry: бесплатный годовой кредитный отчёт, собственный скор SMARTScore, история платежей и отношение долга к доходу через портал CreditConnection. Первое частное кредитное бюро Нигерии, лицензированное Центральным банком. Рынок — Нигерия.",
+  "descriptionLong": "CreditRegistry (формально CR Services (Credit Bureau) Plc, основано в 2003 году Тайво Аджедуном) — крупнейшее частное кредитное бюро Нигерии, лицензированное Центральным банком Нигерии. Для потребителей действует портал CreditConnection: по закону каждый нигериец имеет право на один бесплатный кредитный отчёт в год; там же доступен SMARTScore — первый кредитный скор Нигерии, а также история платежей, отношение долга к доходу и общая кредитная производительность.\n\nБюро также продаёт банкам и другим кредиторам скоринг и проверку заёмщиков (SMARTScore для оценки рисков). Для конечного пользователя это веб-портал (массовое отдельное мобильное приложение в найденных источниках не подтверждено). Ограничения: рынок Нигерии; функциональность — просмотр отчёта и скора, без бюджетирования и автозагрузки банковских операций; цены на платные услуги сверх бесплатного годового отчёта публично не расписаны.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатный годовой кредитный отчёт и SMARTScore (по закону Нигерии о правах потребителя); платные услуги — по запросу, цены не публикуются",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CR Services (Credit Bureau) Plc (CreditRegistry)",
+  "developerCountry": "Нигерия",
+  "yearCreated": 2003,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Нигерия"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена; по вебу не перепроверялось. Сомнения: аудитория «крупный бизнес» (продажи скоринга банкам) — интерпретация исследователя; портал CreditConnection, SMARTScore и статус active не сверены с официальным сайтом.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Crystobol",
+  "slug": "crystobol",
+  "website": "https://crystobol.metropol.co.ke",
+  "category": "personal-finance",
+  "descriptionShort": "Приложение кенийского кредитного бюро Metropol CRB: проверка статуса в CRB, кредитный отчёт, кредитный скор и официальный сертификат об отсутствии негативных записей (Clean Certificate). Доступно на Android, через веб и USSD *433#. Рынок — Кения.",
+  "descriptionLong": "Crystobol — официальное приложение Metropol Credit Reference Bureau (Кения; бюро ведёт историю с 1996 года, лицензировано как CRB; приложение запущено в 2020 году и в 2023-м получило награду как лучшее приложение мониторинга кредитного скора). Пользователь после регистрации (регистрационный сбор порядка KSh 100) видит свой CRB-статус (Excellent/Good/Poor), кредитный отчёт и скор; ежегодный отчёт доступен бесплатно по правилам ЦБ Кении. Ключевая функция — оформление Certificate of Clearance («чистого» сертификата), который в Кении требуют при тендерах и выдаче кредитов (плата за обработку порядка KSh 2200).\n\nДоступ к сервисам — через приложение на Android, веб-портал crystobol.metropol.co.ke и USSD-код *433#. Ограничения: Android-приложение имеет низкую оценку в Google Play (~1.6); функциональность ограничена кредитными данными бюро; рынок — Кения.",
+  "pricingModel": "freemium",
+  "priceDetails": "Регистрация ~KSh 100; ежегодный кредитный отчёт бесплатно; сертификат об отсутствии долгов (Clean Certificate) ~KSh 2200 (плата за обработку)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Metropol CRB (Metropol Corporation Ltd.)",
+  "developerCountry": "Кения",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Кения"
+  ],
+  "verificationNotes": "Контролёр, 01.11.2026: схемная проверка пройдена; по вебу не перепроверялось. Сомнения: рейтинг Google Play 1.6, сборы KSh 100/2200 и награда 2023 года не сверены с первоисточниками.",
+  "appStoreRating": null,
+  "googlePlayRating": 1.6,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

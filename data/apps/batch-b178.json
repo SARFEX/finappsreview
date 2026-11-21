@@ -1,0 +1,681 @@
+[
+ {
+  "name": "Selfwealth",
+  "slug": "selfwealth",
+  "website": "https://www.selfwealth.com.au",
+  "category": "investments",
+  "descriptionShort": "Selfwealth — австралийская платформа для самостоятельной торговли с плоской комиссией $9,50 за сделку на биржах ASX и США. Позволяет торговать акциями и ETF, сравнивать свой портфель с рыночными показателями, есть готовые управляемые портфели. С мая 2025 года принадлежит сингапурской финтех-компании Syfe.",
+  "descriptionLong": "Selfwealth работает с 2016 года по модели фиксированной комиссии: $9,50 AUD за сделку на ASX и $9,50 USD за сделку на рынке США независимо от суммы ордера, без платы за открытие, ведение и закрытие счёта. В платформе доступен трейдинг австралийскими акциями и ETF, а также американскими акциями; отложенные котировки бесплатны, данные в реальном времени — в платной подписке Premium. Отдельная особенность — сравнение структуры и результатов портфеля с рынком и другими инвесторами. Действуют промо-ставки: $0 комиссии на акции США (до 31.10.2026) и первые три сделки. В 2025 году на площадке появились готовые управляемые портфели (Managed Investments) с платой от 0,25% годовых в зависимости от тира баланса. Ограничения: персональных советов нет, выбор инструментов ограничен австралийскими и американскими акциями и ETF. В 2025 году после конкурирующих заявок Betashares и Syfe компания была приобретена Syfe (Svava Pte Ltd) и делистингована с ASX.",
+  "pricingModel": "freemium",
+  "priceDetails": "Комиссия $9,50 AUD за сделку на ASX; $9,50 USD за сделку на рынке США (акция: $0 на акции США до 31.10.2026); без платы за открытие/ведение/закрытие счёта; Managed Investments — от 0,25% годовых (зависит от тира баланса); SelfWealth Premium — платная подписка (данные реального времени), цена не подтверждена",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SelfWealth Ltd (с 2025 года принадлежит Syfe / Svava Pte Ltd)",
+  "developerCountry": "Австралия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Австралия"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: проверены официальный сайт selfwealth.com.au (живёт под брендом Syfe; страница /pricing подтверждает $9,50 AUD/USD за сделку и отсутствие платы за открытие/ведение/закрытие счёта), покупка Syfe (Svava Pte Ltd) закрыта 07.05.2025, делистинг с ASX — подтверждено по прессе/ASX-анонсам; наличие приложений подтверждено в App Store (id1550865298, Selfwealth: Trade & Invest) и Google Play (au.com.selfwealth.mobilev2). По найденному исправлено: бренд теперь пишется 'Selfwealth', добавлены управляемые портфели (Managed Investments от 0,25%/год) и промо $0 на акции США до 31.10.2026 — прежняя фраза 'без управления портфелем' устарела. Сомнительно: подписка Premium на текущем сайте не упомянута, цена не подтверждена; год создания 2016, ratingsCount и рейтинги сторов не перепроверялись.",
+  "importFormats": [],
+  "pricingUrl": "https://www.selfwealth.com.au/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Raiz Invest",
+  "slug": "raiz-invest",
+  "website": "https://www.raizinvest.com.au",
+  "category": "investments",
+  "descriptionShort": "Raiz Invest — австралийское приложение микроинвестиций, которое автоматически инвестирует «сдачу» с покупок (round-ups) и регулярные взносы в готовые портфели ETF. Доступны консервативные и агрессивные портфели, кастомные и ESG-портфель Sapphire. Публичная компания на ASX с более чем $2 млрд под управлением.",
+  "descriptionLong": "Raiz Invest (ASX: RZI) связывается с банковскими картами пользователя, округляет покупки и инвестирует разницу, дополняя это регулярными пополнениями и функцией возврата денег Raiz Rewards. Портфели собираются из низкозатратных ETF и ребалансируются автоматически; есть SMSF-решения. Плата взимается ежемесячно и зависит от портфеля и баланса; при крупных суммах переходит на процент от активов (порядка 0,275% годовых). Сервис рассчитан на начинающих инвесторов и людей, которые хотят пассивно откладывать небольшие суммы. Ограничения: ежемесячная плата заметна на малых балансах, нет выбора отдельных акций. По данным компании на ноябрь 2024 года — 315 634 активных клиента и AU$1,59 млрд под управлением (в ноябре 2025 года FUM превысил $2 млрд).",
+  "pricingModel": "subscription",
+  "priceDetails": "Ежемесячная плата от ~$3,50 AUD/мес (зависит от портфеля и баланса); при балансе от ~$20 000 AUD — 0,275% годовых; портфель Sapphire — $3,50 AUD/мес + 0,275% годовых",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Raiz Invest Australia Limited (ASX: RZI)",
+  "developerCountry": "Австралия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы",
+   "студенты"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "goals",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Австралия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": 45000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.raizinvest.com.au/fees/",
+  "minRequirements": null
+ },
+ {
+  "name": "Spaceship",
+  "slug": "spaceship",
+  "website": "https://spaceship.com.au",
+  "category": "investments",
+  "descriptionShort": "Spaceship — австралийское инвестиционное приложение с готовыми портфелями управляемых фондов Spaceship Voyager, супераннуацией Spaceship Super и (с 2025 года) инвестициями в американские акции и ETF. Создано в 2016 году сооснователем Airwallex Джеком Жангом. Рассчитано на пассивное инвестирование небольшими суммами.",
+  "descriptionLong": "Spaceship Voyager позволяет регулярно инвестировать в один из нескольких готовых портфелей ( growth-портфели вроде Universe и GrowthX, индексные Origin и Explorer) за единую месячную подписку $3 AUD, которая списывается только при балансе от $100; сверху фонды берут управленческие расходы порядка 0,15–0,50% годовых. Минимальные суммы очень низкие, пополнения автоматизированы. Продуктовая линейка включает также супераннуацию (пенсионные счета) и сервис покупки американских ETF и акций от AU$10, запущенный в 2025 году. Приложение ориентировано на молодых австралийских инвесторов без опыта. Ограничения: плоская месячная плата ощутима на малых балансах, нет выбора отдельных акций в Voyager, нет персональных советов.",
+  "pricingModel": "subscription",
+  "priceDetails": "Spaceship Voyager — $3 AUD/мес при балансе от $100 (ниже — бесплатно); управленческие расходы портфелей ~0,15–0,50% годовых; инвестиции в акции США от AU$10",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Spaceship Capital Ltd",
+  "developerCountry": "Австралия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы",
+   "студенты"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Австралия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.spaceship.com.au/voyager/",
+  "minRequirements": null
+ },
+ {
+  "name": "Stockspot",
+  "slug": "stockspot",
+  "website": "https://stockspot.com.au",
+  "category": "investments",
+  "descriptionShort": "Stockspot — первый австралийский робо-эдвайзер (основан в 2013 году экс-портфельным управляющим UBS Крисом Брики), который формирует диверсифицированные портфели из низкозатратных ETF под риск-профиль клиента и управляет ими автоматически. Сервис включает ребалансировку и базовую консультационную поддержку. Под управлением — свыше $1,5 млрд AUD.",
+  "descriptionLong": "Stockspot определяет риск-профиль клиента и создаёт портфель из ETF (акции, облигации, золото), затем автоматически ребалансирует его и реинвестирует доходы; всё сопровождается онлайн-дашбордом и мобильным приложением с аналитикой портфеля и выписками. Минимальная сумма — $1 000 AUD; тарификация многоуровневая: с сентября 2025 года для балансов до $20 000 действует плоская плата $1 AUD в месяц, для крупных сумм — годовая ставка от ~0,528% (включая GST, уровень Platinum) плюс комиссии самих ETF (~0,24–0,28% годовых). Сервис подходит долгосрочным пассивным инвесторам, которым нужен «сетт-энд-форгет» портфель с элементами совета. Ограничения: нет выбора отдельных акций, для больших балансов общая стоимость выше, чем у чистого DIY-брокера.",
+  "pricingModel": "subscription",
+  "priceDetails": "Балансы до $20 000 AUD — $1 AUD/мес; от ~$100 000 AUD — годовая ставка от ~0,66% понижается до 0,528% (Platinum); сверху комиссии ETF ~0,24–0,28% годовых; минимум для старта $1 000 AUD",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Stockspot Pty Ltd",
+  "developerCountry": "Австралия",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Австралия"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: содержимое по вебу не перепроверялось; исправлена только опечатка 'экс-порфельным' → 'экс-портфельным' в кратком описании. Сомнительно: новый тариф '$1 AUD/мес для балансов до $20 000' (с сентября 2025), dataExport=yes и multiUser=shared не подтверждались по официальным источникам.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.stockspot.com.au/how-it-works/pricing",
+  "minRequirements": "iOS 15.1+ (приложение); веб-браузер"
+ },
+ {
+  "name": "Questrade",
+  "slug": "questrade",
+  "website": "https://www.questrade.com",
+  "category": "investments",
+  "descriptionShort": "Questrade — крупнейший независимый онлайн-брокер Канады (основан в 1999 году) с нулевой комиссией на акции и ETF. Предлагает мобильные приложения Questrade: Invest & Trade (на движке QuestMobile) и Questrade Edge Mobile, настольную платформу Edge Desktop и управляемые портфели Questwealth. Известен бесплатным переносом счетов от других брокеров.",
+  "descriptionLong": "Questrade даёт самостоятельным инвесторам доступ к канадским и американским рынкам: торговля акциями и ETF без комиссии (онлайн-сделки), опционы с базовой платой 99¢ USD за контракт, паевые фонды ($9,95 за сделку), а также robo-портфели Questwealth Portfolios. Приложение Questrade: Invest & Trade (на движке QuestMobile) рассчитано на простые операции и отслеживание портфеля, Edge Mobile и Edge Desktop — на активных трейдеров с расширенными ордерами и настраиваемым интерфейсом. У компании есть публичный API для доступа к счетам и котировкам. Подходит как начинающим (простое приложение, без комиссий), так и трейдерам; ограничения — высокая комиссия за паевые фонды и плата за расширенные рыночные данные. Активы под администрированием выросли примерно с $60 млрд (конец 2024) до $85+ млрд (2025); сторонние оценки числа клиентов — порядка 2 млн.",
+  "pricingModel": "freemium",
+  "priceDetails": "Акции и ETF — $0 комиссии (онлайн-сделки); опционы — базово 99¢ USD за контракт с понижением до $0 по объёму; паевые фонды — $9,95 за сделку; платы за счёт отсутствуют; Questwealth Portfolios — управление от 0,25% годовых (0,20% при активах от $100 000); расширенные рыночные данные — платное дополнение",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Questrade, Inc. (Questrade Financial Group)",
+  "developerCountry": "Канада",
+  "yearCreated": 1999,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web",
+   "windows"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "yes",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "Канада"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: проверены questrade.com/pricing (подтверждены $0 комиссии на акции и ETF для онлайн-сделок, паевые фонды $9,95 за сделку, опционы 99¢ USD за контракт с тирами до $0, Questwealth от 0,25%/0,20% годовых, базовые котировки включены и расширенные — платное дополнение, бесплатный перенос счёта, формулировка 'крупнейший независимый онлайн-брокер Канады' со ссылкой на Investor Economics Spring 2024), публичный API подтверждён документацией questrade.com/api/documentation и регистрацией приложений на apphub.questrade.com, Edge Desktop для Windows и мобильные приложения подтверждены официальными страницами и сторами. По найденному исправлено: QuestMobile теперь движок основного приложения 'Questrade: Invest & Trade', уточнены детали опционов и тарифа Questwealth. Не перепроверялись: год основания 1999, оценка ~2 млн клиентов, рейтинги сторов, членство CIPF.",
+  "importFormats": [],
+  "pricingUrl": "https://www.questrade.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Qtrade Direct Investing",
+  "slug": "qtrade-direct-investing",
+  "website": "https://www.qtrade.ca",
+  "category": "investments",
+  "descriptionShort": "Qtrade Direct Investing — канадский онлайн-брокер (работает как подразделение Aviso Financial), который в октябре 2025 года перешёл на нулевые комиссии за акции и ETF. Предлагает счета RRSP, TFSA и маржинальные, robo-портфели Qtrade Guided Portfolios и ежемесячный отчёт Q Review. Неоднократно отмечался в канадских отраслевых рейтингах среди ведущих платформ для самостоятельной торговли.",
+  "descriptionLong": "Qtrade Direct Investing предоставляет самостоятельную торговлю акциями, ETF, облигациями и паевыми фондами на канадском и американском рынках через веб-платформу и мобильные приложения. С октября 2025 года сделки с акциями и ETF бесплатны (ранее — $8,75 за сделку), опционы — $1,25 за контракт, действует плата за неактивность; при этом сохраняются сильные исследовательские инструменты, отчёты и поддержка, за которые платформу регулярно ставили на первое место в Канаде. Отдельно доступно управляемое решение Qtrade Guided Portfolios. Брокер тесно интегрирован с канадскими кредитными союзами (white-label решения для партнёров). Подходит канадским частным инвесторам всех уровней; ограничения — доступность только для резидентов Канады и плата за неактивность при малых активах.",
+  "pricingModel": "freemium",
+  "priceDetails": "Акции и ETF — $0 комиссии (с октября 2025); опционы — $1,25 за контракт; плата за неактивность при малых балансах; Qtrade Guided Portfolios — по отдельному тарифу",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Qtrade Direct Investing (division of Aviso Financial Inc.)",
+  "developerCountry": "Канада",
+  "yearCreated": 2000,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "Канада"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: содержимое по вебу не перепроверялось; переформулировано рекламное превосходство в кратком описании ('Многократно признавался лучшей онлайн-платформой Канады') в нейтральную форму — без потери смысла, но само утверждение о наградах по вебу не подтверждалось. Сомнительно: переход на нулевые комиссии в октябре 2025 и плата за неактивность не проверялись по qtrade.ca.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "CIPF"
+  ],
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.qtrade.ca/en/pricing.html",
+  "minRequirements": null
+ },
+ {
+  "name": "National Bank Direct Brokerage",
+  "slug": "national-bank-direct-brokerage",
+  "website": "https://nbdb.ca",
+  "category": "investments",
+  "descriptionShort": "National Bank Direct Brokerage (NBDB) — онлайн-брокер подразделения National Bank Financial и первый брокер крупного канадского банка, отменивший комиссии на все сделки с акциями и ETF (с 2021 года). Предлагает счета для самостоятельной торговли через веб-платформу и мобильное приложение NBC Wealth. Работает по модели без советов.",
+  "descriptionLong": "NBDB позволяет канадским частным инвесторам торговать акциями, ETF и паевыми фондами без комиссии (опционы — $1,25 за контракт без базовой комиссии), открывать счета RRSP/TFSA/маржинальные и получать исследовательские материалы. С августа 2021 года банк первым среди крупных банковских брокеров Канады обнулил комиссии на онлайн-сделки; котировки в реальном времени доступны по отдельной подписке от $19,99/мес. В 2025 году прежнее приложение NBDB было снято с обновления, а функциональность перенесена в новое приложение NBC Wealth. Сервис подходит инвесторам, которым важны бесплатные сделки и поддержка крупного банка; ограничения — нет персональных советов и сравнительно слабые инструменты для активных трейдеров по сравнению с независимыми платформами.",
+  "pricingModel": "freemium",
+  "priceDetails": "Акции, ETF и паевые фонды — $0 комиссии; опционы — $1,25 за контракт (без базовой комиссии); котировки в реальном времени — от $19,99/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "National Bank Direct Brokerage (division of National Bank Financial Inc.)",
+  "developerCountry": "Канада",
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "english",
+   "français"
+  ],
+  "regions": [
+   "Канада"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "CIPF"
+  ],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://nbdb.ca/en/pricing-commissions.html",
+  "minRequirements": null
+ },
+ {
+  "name": "Webull Mexico",
+  "slug": "flink",
+  "website": "https://miflink.com",
+  "category": "investments",
+  "descriptionShort": "Flink is a Mexican app for investing in US and Mexican shares with fractional shares from US$5 and top-ups from 100 MXN, launched in 2018. It was acquired by Webull in November 2023, and in April 2025 the Flink brand was transformed into Webull México. The standalone Flink app is no longer being developed as a separate brand.",
+  "descriptionLong": "Flink was one of the first Mexican platforms to open the US market to retail investors: fractional shares and ETFs from US$5, fixed-return investment plans (7 and 28 days) and an interest-bearing account tied to the Banxico rate. Trades were made in the app at low commissions. In May 2022 Webull announced the acquisition of Flink (along with Vifaru Casa de Bolsa); the deal closed in November 2023, and on 9 April 2025 the platform announced its transformation into Webull México with an updated app. Flink's customer base (over 1.6 million users as of 2025) moved to Webull México. For those looking specifically for the Flink app, the current service is now called Webull México.",
+  "pricingModel": "freemium",
+  "priceDetails": "Replenishment from 100 MXN; fractional shares and ETFs from $5 USD; commissions for transactions are low and depend on the instrument (the current grid is not confirmed)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Flink (Vifaru Casa de Bolsa; owned by Webull since 2023)",
+  "developerCountry": "Mexico",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "investors",
+   "students"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "español"
+  ],
+  "regions": [
+   "Mexico"
+  ],
+  "verificationNotes": "Acquired by Webull; Flink brand fully rebranded as Webull Mexico (2025-04).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Kuspit",
+  "slug": "kuspit",
+  "website": "https://www.kuspit.com",
+  "category": "investments",
+  "descriptionShort": "Kuspit — мексиканская онлайн-кеса де брока, работающая с 2012 года и считающаяся первой полностью цифровой брокерской компанией страны. Позволяет инвестировать с 100 MXN в более чем 3 500 инструментов: акции, инвестиционные фонды (долговые, долевые, индексные ETF), CETES. Есть автоматический советник RIK и демо-счёт с 1 млн виртуальных песо.",
+  "descriptionLong": "Kuspit даёт розничным инвесторам в Мексике доступ к фондовому и долговому рынку через приложение и веб-кабинет: покупка акций, фондов и ETF, автоматизированные сберегательные и пенсионные планы (в том числе корпоративные программы для сотрудников), робот-советник RIK для автоматических инвестиций и тренировочный счёт с виртуальными деньгами. Компания заявляла нулевые комиссии при покупке и продаже собственных фондов и индексных ETF, при этом пользователи отмечали недавние изменения тарифной схемы; комиссии по акциям зависят от инструмента. В 2025 году Kuspit расширяет линейку продуктов для компаний. Подходит начинающим инвесторам и для автоматических накопительных планов; ограничения — работа только с мексиканским рынком и переменное качество клиентской поддержки по отзывам.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие счёта — бесплатно; старт от 100 MXN; фонды и индексные ETF — покупка/продажа без комиссии (по заявлениям компании, схема могла измениться); комиссии по акциям зависят от инструмента",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Kuspit Casa de Bolsa, S.A. de C.V.",
+  "developerCountry": "Мексика",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "no",
+  "languages": [
+   "español"
+  ],
+  "regions": [
+   "Мексика"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: год основания 2012 подтверждён (Milenio: Kuspit работает с 2012 года); позиционирование 'первая полностью цифровая кеса де брока Мексики' подтверждено (Rankia); наличие приложений подтверждено в App Store (id1568546658) и Google Play (com.kuspit.app.v2), веб-платформа — по обзору Rankia; минимум 100 MXN, демо-счёт с 1 млн виртуальных песо и 3 500+ инструментов подтверждаются сторонними источниками. Сомнительно: официальную сетку комиссий (без комиссий на собственные фонды/индексные ETF) подтвердить по сайту не удалось — в записи оставлена оговорка об изменении схемы; рейтинги сторов и статус открытости кода по вебу не перепроверялись (закрытый продукт, публичного репозитория не найдено).",
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Avenue",
+  "slug": "avenue",
+  "website": "https://avenue.co",
+  "category": "investments",
+  "descriptionShort": "Avenue — платформа группы Itaú (брокер Avenue Securities), позволяющая инвесторам из Латинской Америки открывать международные счета в долларах и покупать тысячи американских акций и ETF. Доступна конвертация валюты прямо в приложении, включая цифровой доллар USDC. Приложения выпускаются на испанском и португальском языках.",
+  "descriptionLong": "Avenue (ранее Avenue Securities, первый закрытие сделки по приобретению компанией Itaú — 30 ноября 2023 года) обслуживает клиентов из Мексики и Бразилии, желающих хранить и наращивать капитал в долларах: международный счёт, обмен валюты внутри приложения, инвестиции в американские акции, ETF и цифровой доллар USDC, аналитика и расчёт потенциальной доходности. Есть дополнительные приложения (Global Wallet, myProfit). Комиссии за сделки зависят от рынка; точную актуальную сетку подтвердить по открытым источникам не удалось. Целевая аудитория — частные инвесторы Латинской Америки, прежде всего из Мексики и Бразилии. Ограничения: рынок ограничен активами США, требуется конвертация в доллары со спредом, подробные тарифы публикуются не во всех регионах.",
+  "pricingModel": "unknown",
+  "priceDetails": null,
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Avenue Securities (empresa Itaú)",
+  "developerCountry": "США",
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "multiCurrency",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "español",
+   "português"
+  ],
+  "regions": [
+   "Мексика",
+   "Бразилия",
+   "Латинская Америка"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "XP Investimentos",
+  "slug": "xp-investimentos",
+  "website": "https://www.xpi.com.br",
+  "category": "investments",
+  "descriptionShort": "XP Investimentos — крупнейшая независимая брокерская компания Бразилии (основана в 2001 году в Рио-де-Жанейро) с 4,8 млн активных клиентов и более чем R$2 трлн активов. Приложение даёт доступ к акциям, фондам, CDB, LCA/LCI, COE, CRI/CRA, фьючерсам и государственным облигациям Tesouro Direto. Сочетает DIY-торговлю с премиальной инвестиционной консультацией.",
+  "descriptionLong": "Приложение XP Investimentos охватывает практически весь спектр бразильского рынка: акции B3, фиксированный доход (CDB, LCA/LCI), фонды, COE, CRI/CRA, фьючерсы, Tesouro Direto, а также международные инвестиции. В июне 2025 года компания выпустила обновлённую версию приложения с новой архитектурой, вдвое сократив время выполнения основных операций. Модель работы — открытие счёта бесплатно с комиссиями по типам активов (многие операции без комиссии), плюс сеть инвестиционных консультантов (escritórios XP) и премиальный сервис для крупных клиентов. Подходит бразильским розничным инвесторам от начинающих до состоятельных, которым нужен доступ к полному рынку; ограничения — ориентация на бразильский рынок и португальский язык, отзывы о стабильности приложения неоднородны.",
+  "pricingModel": "freemium",
+  "priceDetails": "Открытие счёта — бесплатно; комиссии зависят от типа актива (многие операции без комиссии); премиальные консультации и escritórios XP — по индивидуальным условиям",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "XP Investimentos (XP Inc.)",
+  "developerCountry": "Бразилия",
+  "yearCreated": 2001,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "investmentTracking",
+   "portfolioAnalytics",
+   "reportsAndCharts",
+   "retirementPlanning",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "partly",
+  "api": "unknown",
+  "languages": [
+   "português"
+  ],
+  "regions": [
+   "Бразилия"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

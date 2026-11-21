@@ -1,0 +1,780 @@
+[
+  {
+    "name": "Paddle",
+    "slug": "paddle",
+    "website": "https://www.paddle.com",
+    "category": "payments",
+    "descriptionShort": "Paddle — платёжная и биллинг-платформа класса Merchant of Record для SaaS и цифровых продуктов: она сама становится продавцом в сделке и берёт на себя глобальные налоги с продаж, соответствие требованиям, фрод и поддержку покупателей. Подходит разработчикам и компаниям, которые продают ПО и подписки по всему миру. Отличается моделью «всё в одном» без ежемесячной платы — только процент с транзакций.",
+    "descriptionLong": "Paddle предоставляет чекаут, управление подписками (обновления, апгрейды, dunning), выставление счетов, автоматический расчёт, сбор и декларирование глобальных налогов (VAT/GST/налог с продаж), защиту от фрода и обработку платежей, выступая Merchant of Record. Платформа доступна как веб-приложение (дашборд продавца) и через REST API/SDK для интеграции чекаута в сайт или приложение. Поддерживает подписочные, разовые и гибридные модели ценообразования, отчёты по выручке и аналитику.\nОсновное ограничение — комиссия с каждой транзакции заметно выше классических процессинговых платформ (например, Stripe), а утверждение аккаунта и вывод средств проходят проверку комплаенса; продукты дешевле $10 обслуживаются только по индивидуальным тарифам. Ориентирована на компании, продающие ПО, SaaS и цифровые товары, а не на физические товары.",
+    "pricingModel": "unknown",
+    "priceDetails": "Pay-as-you-go: 5% + 50¢ за транзакцию чекаута, без ежемесячной платы; тариф для крупного объёма — индивидуальный (Custom pricing)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paddle.com Market Ltd",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2012,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "taxFiling"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "PayPal",
+      "Apple Pay",
+      "Google Pay"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по вебу 2026-11-01: paddle.com/pricing — Pay-as-you-go 5% + 50¢, без месячной платы, Custom для крупных объёмов (совпадает с priceDetails); юрлицо Paddle.com Market Limited, Англия и Уэльс, № 08172165 (paddle.com/legal/terms). Исправлено pricingModel: subscription → unknown — реальная модель pay-as-you-go в allowedValues схемы отсутствует, месячной платы нет. Год 2012 и dataMonetization не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.paddle.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "FastSpring",
+    "slug": "fastspring",
+    "website": "https://fastspring.com",
+    "category": "payments",
+    "descriptionShort": "FastSpring — платформа Merchant of Record для продажи софта, игр и цифровых продуктов: чекаут, подписки, глобальные налоги, защита от фрода и выставление счетов под ключ. Рассчитана на поставщиков ПО и игровых студий. В отличие от процессинговых сервисов, компания берёт на себя роль продавца и всю налоговую отчётность.",
+    "descriptionLong": "FastSpring работает как Merchant of Record: для каждой транзакции она является продавцом и отвечает за сбор и декларирование налогов и VAT по всему миру, инвойсинг, чарджбэки и фрод. Платформа даёт настраиваемый чекаут, управление подписками, выдачу лицензий, магазин на своём домене, аналитику продаж; доступна через веб-дашборд и REST API. Компания заявляет о обслуживании более 4000 поставщиков ПО, включая Adobe и TechSmith.\nОсновные ограничения: тарифы не публикуются открыто (ставка согласовывается с отделом продаж), а целевая аудитория — именно цифровая дистрибуция ПО и игр, для физических товаров и обычного эквайринга платформа не предназначена.",
+    "pricingModel": "unknown",
+    "priceDetails": "Цены не публикуются — индивидуальная комиссия по согласованию с продажами (Revenue share, обычно процент + фиксированная надбавка за транзакцию)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bright Market, LLC (FastSpring)",
+    "developerCountry": "США",
+    "yearCreated": 2005,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "taxFiling"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "PayPal",
+      "QuickBooks",
+      "Zapier"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. По вебу 2026-11-01 (страница fastspring.com/pricing напрямую не открылась — по поиску): цены не публикуются, индивидуальная ставка по согласованию — совпадает с priceDetails. Исправлено pricingModel: free-trial → unknown — пробного периода с последующей платой нет, модели «индивидуальная ставка» в enum схемы нет. Не перепроверено: 4000+ клиентов, Adobe/TechSmith, год 2005, userScale <10k.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Lemon Squeezy",
+    "slug": "lemon-squeezy",
+    "website": "https://www.lemonsqueezy.com",
+    "category": "payments",
+    "descriptionShort": "Lemon Squeezy — платформа Merchant of Record для продажи SaaS, подписок и цифровых загрузок: чекаут без кода, лицензионные ключи, глобальные налоги и мультивалютность. Ориентирована на инди-разработчиков и небольшие софтверные компании. Выделяется простотой запуска магазина и Developer-friendly API с вебхуками.",
+    "descriptionLong": "Lemon Squeezy как Merchant of Record берёт на себя приём платежей, регулярные списания по подпискам, восстановление неоплаченных платежей, автоматическую налоговую комплаенс-поддержку, фрод-защиту и выдачу лицензионных ключей. Платформа включает готовый магазин на своём домене, no-code чекаут-ссылки и встраиваемые формы, дашборд с метриками (MRR, churn, конверсия триалов) и полноценный REST API с вебхуками. Поддерживает PayPal и мультивалютные продажи.\nВ июле 2024 года компания была куплена Stripe; по официальному обновлению января 2026 года платформа продолжает работать и принимать регистрации, а долгосрочный план — предложить пользователям миграцию на новый продукт Stripe Managed Payments (частное превью). Это создаёт неопределённость дальнейшего развития, хотя дата закрытия не объявлена.",
+    "pricingModel": "unknown",
+    "priceDetails": "5% + 50¢ за транзакцию, без ежемесячной платы; +1.5% для покупателей вне США; +1.5% за PayPal; минимальная выплата $50",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Lemon Squeezy, LLC (принадлежит Stripe, Inc.)",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "taxFiling"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "PayPal",
+      "Zapier"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено поиском 2026-11-01: 5% + 50¢ за транзакцию, без месячной платы, MoR, принадлежит Stripe с 2024 — совпадает с записью; собственная страница тарифов недоступна (HTTP 403). Исправлено pricingModel: subscription → unknown — pay-as-you-go в allowedValues схемы нет, месячной платы нет. Не перепроверено: userScale <10k, январское обновление 2026 о Stripe Managed Payments.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.lemonsqueezy.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Polar",
+    "slug": "polar",
+    "website": "https://polar.sh",
+    "category": "payments",
+    "descriptionShort": "Polar — открытая платформа монетизации для разработчиков: Merchant of Record с чекаутом, подписками, биллингом по потреблению и глобальными налогами. Изначально создана для финансирования open-source проектов, теперь ориентирована на продажу SaaS и digital-товаров, включая AI-продукты. Отличается открытым исходным кодом и официальной поддержкой GitHub Sponsors.",
+    "descriptionLong": "Polar выступает Merchant of Record: берёт на себя приём платежей, налоговую комплаенс-поддержку (VAT/GST/налог с продаж) и выплаты, предоставляя разработчикам чекаут, управление подписками, лицензии, учёт цифровых продуктов и биллинг по использованию (usage-based). Код платформы полностью открыт (репозиторий polarsource/polar, лицензия Apache-2.0); продукт развивается открыто и активно обновляется (активность в репозитории — 2026 год). Поддерживает организационные аккаунты с командой и интеграцию с GitHub (спонсорство, бейджи финансирования).\nПлатформа молодая и сфокусирована на разработчиках ПО и AI-приложений; для классического корпоративного биллинга, ERP-сценариев и физических товаров она не предназначена. Юридическое лицо Polar Software Inc. зарегистрировано в США (Делавэр), штаб-квартира и команда — в Швеции (Стокгольм) и распределённо.",
+    "pricingModel": "freemium",
+    "priceDetails": "Starter — бесплатно (5.00% + 50¢ за транзакцию); Pro — $20/мес (3.80% + 40¢); Growth — $100/мес (3.60% + 35¢); Scale — $400/мес (3.40% + 30¢); Startup Program — 12 месяцев бесплатно для ранних AI-стартапов",
+    "openSource": true,
+    "license": "Apache-2.0",
+    "sourceUrl": "https://github.com/polarsource/polar",
+    "developer": "Polar Software Inc.",
+    "developerCountry": "Швеция",
+    "yearCreated": 2023,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "taxFiling",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Stripe",
+      "GitHub"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по вебу 2026-11-01: polar.sh — тарифы совпадают точно (Starter free 5.00%+50¢; Pro $20/мес 3.80%+40¢; Growth $100 3.60%+35¢; Scale $400 3.40%+30¢; Startup Program — Scale бесплатно 12 мес); футер: Polar Software, Inc.; GitHub polarsource/polar — Apache-2.0, создан 2023-01-26, активен (push 2026-11-01). Ошибок не найдено. Сомнение: сайт теперь позиционирует Polar прежде всего как биллинг для AI-компаний; developerCountry «Швеция» — по команде/HQ, юрлицо зарегистрировано в США (Делавэр).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "community",
+      "email"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://polar.sh/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "RevenueCat",
+    "slug": "revenuecat",
+    "website": "https://www.revenuecat.com",
+    "category": "payments",
+    "descriptionShort": "RevenueCat — биллинг-инфраструктура для мобильных приложений: SDK и дашборд для управления встроенными подписками App Store и Google Play без собственного бэкенда. Рассчитана на разработчиков мобильных приложений с подписочной моделью. Выделяется кроссплатформенными SDK и аналитикой выручки по подпискам.",
+    "descriptionLong": "RevenueCat предоставляет SDK для iOS, Android и веба, которые абстрагируют работу со встроенными покупками (StoreKit и Google Play Billing): проверка покупок, управление подписками, синхронизация покупок между устройствами и платформами по одному аккаунту клиента, dunning и вебхуки. Дашборд показывает MRR, churn, конверсию триалов и когортную аналитику; данные доступнее через REST API и интеграции с аналитическими платформами. Компания основана в 2017 году в Сан-Франциско и работает по модели процента от отслеживаемой выручки (MTR).\nВажно: RevenueCat сама не является процессинговой платформой — деньги идут через App Store, Google Play или подключённый веб-биллинг (например, Stripe), а RevenueCat управляет подписками и данными о покупателях. Для интернет-магазинов без мобильных приложений и для классического эквайринга платформа не подходит.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (Pro-функции) до $2 500 в месяц отслеживаемой выручки (MTR); далее 1% от MTR в месяц; Enterprise — по индивидуальному запросу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "RevenueCat, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts",
+      "clientPayments",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Apple App Store",
+      "Google Play Billing",
+      "Stripe",
+      "Segment",
+      "Amplitude"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена (состав и типы полей, allowedValues — ок). По вебу не перепроверялись: границы тарифа Free до $2 500 MTR и 1% далее, год 2017.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center",
+      "community"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.revenuecat.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "ChargeOver",
+    "slug": "chargeover",
+    "website": "https://chargeover.com",
+    "category": "invoicing",
+    "descriptionShort": "ChargeOver — облачная система автоматизированного регулярного биллинга и выставления повторяющихся счетов для B2B-компаний. Автоматизирует инвойсинг, приём платежей, напоминания должникам и отчётность. Отличается плоской фиксированной ценой без процента от выручки и без годовых контрактов.",
+    "descriptionLong": "ChargeOver автоматизирует цикл регулярных платежей: подписки с фиксированной, тарифной (tiered), объёмной (volume) и дополненной (add-on) ценовой моделью, автоматические счета, напоминания об оплате и обновлении карт, dunning, самообслуживание клиентов через биллинг-портал и более 40 отчётов. Принимает платежи по картам, ACH и PayPal; интегрируется с QuickBooks, Xero и Salesforce. Работа ведётся через веб-интерфейс и REST API; доступен бесплатный песочный аккаунт для тестовых транзакций.\nОграничения: тариф строится по числу активных платящих клиентов (при превышении лимита происходит автоматический переход на следующий уровень), а комиссии платёжного шлюза и мерчант-аккаунта (~2.9% + $0.30 за транзакцию) в тариф не входят. Продукт рассчитан на малый и средний recurring-бизнес, а не на крупный enterprise.",
+    "pricingModel": "subscription",
+    "priceDetails": "Планы от $229/мес (включает 200 активных клиентов в месяц); без годовых контрактов; цена не зависит от объёма выручки; песочница бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "ChargeOver",
+    "developerCountry": "США",
+    "yearCreated": 2011,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "billReminders"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "QuickBooks",
+      "Xero",
+      "Salesforce",
+      "PayPal"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Исправлено: из features удалён autoCategorization (поиск 2026-11-01: категоризация — функция QuickBooks; ChargeOver синхронизирует данные с маппингом счетов). taxFiling в features отсутствует — корректно для не-MoR платформы. Цена $229/мес не перепроверена.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://chargeover.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Maxio",
+    "slug": "maxio",
+    "website": "https://maxio.com",
+    "category": "invoicing",
+    "descriptionShort": "Maxio — платформа биллинга и финансовых операций для B2B SaaS и подписочного бизнеса, возникшая из слияния Chargify и SaaSOptics (2022). Объединяет подписочный биллинг, признание выручки и аналитику SaaS-метрик. Ориентирована на компании, которым нужна отчётность по стандартам ASC 606/GAAP.",
+    "descriptionLong": "Maxio закрывает цикл «заказ — счёт — признание выручки»: подписочный и потребляемый (usage-based) биллинг, выставление счетов, автоматическое признание выручки по ASC 606/GAAP, расчёт SaaS-метрик (MRR, churn, cohort-анализ) и отчётность для инвесторов и аудиторов. В 2025 году платформа дополнилась CPQ-модулем после покупки RevOps.io. Заявляет о более чем 2000 клиентов среди SaaS-, AI- и подписочных компаний; работа ведётся через веб-дашборд и API.\nОграничения: полная стоимость и enterprise-тарифы не публикуются (запрос через отдел продаж); продукту меньше двадцати лет как единой платформе — он наследует Chargify (биллинг, основан в 2009) и SaaSOptics (финансы). Рассчитана на B2B-подписочные бизнесы, а не на розничный e-commerce.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (Contact Sales); сторонние источники упоминают план Grow от ~$599/мес при биллингах до $100 тыс./мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Maxio",
+    "developerCountry": "США",
+    "yearCreated": 2022,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. По составу features замечаний нет (taxFiling отсутствует — корректно: подача деклараций не заявлена, в записи только биллинг и признание выручки по ASC 606/GAAP). Не перепроверено: слияние 2022, покупка RevOps.io (2025), план Grow ~$599/мес по сторонним источникам, userScale <10k.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Stax Bill",
+    "slug": "stax-bill",
+    "website": "https://staxbill.com",
+    "category": "invoicing",
+    "descriptionShort": "Stax Bill (ранее Fusebill) — платформа подписочного биллинга для B2B-компаний: тарифные планы, автоматические счета, dunning и автоматизация дебиторской задолженности. Позиционируется для малого и среднего recurring-бизнеса. Отличается прозрачными тарифами и возможностью white-label клиентского портала.",
+    "descriptionLong": "Stax Bill автоматизирует подписочный биллинг: создание тарифов (стандартные, ступенчатые, объёмные модели), разовые и регулярные счета, управление жизненным циклом подписки, dunning и восстановление выручки, аналитику и отчёты, автоматизацию налога с продаж и признание выручки. Поддерживает карты, ACH и PayPal, встроенный платёжный шлюз Stax, white-label портал чекаута для клиентов; доступна через веб-интерфейс и API. Продукт вырос из канадского Fusebill (Оттава, основан в 2012), купленного американским Stax в 2021 году.\nОграничения: план Growth привязан к объёму ежемесячных биллингов (до $85 тыс.) и оплачивается годом, а расширенная поддержка и внедрение тарифицируются отдельно; для больших корпоративных сценариев предназначен только индивидуальный Enterprise-план.",
+    "pricingModel": "subscription",
+    "priceDetails": "Growth — от $499/мес (годовая оплата, до $85 тыс. ежемесячных биллингов, без надбавок); Enterprise — индивидуальный запрос",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Stax Payments (продукт Fusebill, ребрендинг в Stax Bill)",
+    "developerCountry": "США",
+    "yearCreated": 2012,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Исправлено: developerCountry Канада → США (проверено поиском 2026-11-01: HQ Stax Payments — Орландо, Флорида; канадский Fusebill — происхождение продукта, куплен в 2021 и переименован). taxFiling в features отсутствует — корректно. Цена Growth $499/мес не перепроверена.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://staxbill.com/pricing/",
+    "minRequirements": null
+  },
+  {
+    "name": "BillingPlatform",
+    "slug": "billingplatform",
+    "website": "https://billingplatform.com",
+    "category": "invoicing",
+    "descriptionShort": "BillingPlatform — облачная enterprise-платформа биллинга, поддерживающая любые модели монетизации: подписки, потребление (usage), гибридные и формульные тарифы в одной системе. Ориентирована на крупные компании с высокими объёмами биллинга. Выделяется масштабируемостью и сочетанием биллинга, счетов и признания выручки.",
+    "descriptionLong": "BillingPlatform закрывает цикл quote-to-cash для корпоративных клиентов: управление подписками и потреблением, биллинг по любым ценовым моделям (включая формульные), выставление счетов, признание выручки, интеграция с CRM и ERP. Компания заявляет обработку более 50 тыс. счетов в день и свыше $4 млрд ежемесячных биллингов; работает через веб-интерфейс и API. Штаб-квартира — Денвер (Колорадо), офисы по всему миру.\nОграничения: цены не публикуются — расчёт по запросу через отдел продаж в зависимости от объёмов; внедрение ориентировано на enterprise-сегмент и обычно требует проекта интеграции, поэтому для малого бизнеса платформа избыточна.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (Contact Sales)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "BillingPlatform",
+    "developerCountry": "США",
+    "yearCreated": 2009,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. По составу features замечаний нет (taxFiling отсутствует — корректно: подача деклараций не заявлена). Не перепроверено: 50 тыс. счетов в день, $4 млрд биллинга, год 2009.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Aria Systems",
+    "slug": "aria-systems",
+    "website": "https://www.ariasystems.com",
+    "category": "invoicing",
+    "descriptionShort": "Aria Systems — поставщик Aria Billing Cloud: enterprise-платформа биллинга подписок и потребления для телекома, медиа и крупных SaaS. Автоматизирует сложные повторяющиеся и usage-based модели выручки в масштабе. Работает с 2002 года и нацелена на компании корпоративного уровня.",
+    "descriptionLong": "Aria Billing Cloud — SaaS-платформа для автоматизации сложных повторяющихся, подписочных и потребляемых (usage-based) моделей монетизации: тарификация, выставление счетов, приём платежей, признание выручки и мультивалютные/многострановые сценарии, включая биллинг партнёров. Доступна через веб-интерфейс и API и позиционируется для крупных предприятий (заявления платформы — ориентация на сегмент $1B+ выручки). Компания основана в 2002 году, штаб-квартира в Сан-Франциско.\nОграничения: цены не публикуются (только по запросу), внедрения длительные и рассчитаны на корпоративные команды; для малого и среднего бизнеса платформа не предназначена.",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (Contact Sales)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Aria Systems, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2002,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "enterprise",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. По составу features замечаний нет (taxFiling отсутствует — корректно). Не перепроверено: год 2002, ориентация на сегмент $1B+.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Ordway",
+    "slug": "ordway",
+    "website": "https://ordwaylabs.com",
+    "category": "invoicing",
+    "descriptionShort": "Ordway — платформа биллинга и автоматизации выручки для среднего B2B-сегмента: подписочный и потребляемый биллинг, счета, признание выручки и закрытие периода. Ориентирована на растущие SaaS-компании с GAAP-отчётностью. Отличается объединением биллинга и ревеню-операций в одном продукте.",
+    "descriptionLong": "Ordway Labs автоматизирует путь от заказа до признания выручки: сложные тарифные модели (подписки, потребление, гибриды), выставление счетов, приём платежей, расчёт признания выручки и ускорение финансового закрытия. Продукт доступен как облачное веб-приложение с API; целевая аудитория — растущие SaaS- и подписочные компании, которым нужны GAAP-отчёты без ручных таблиц.\nОграничения: цены не публикуются — расчёт по запросу; публичных данных о числе пользователей нет. Компания основана в 2018 году, штаб-квартира в Балтиморе (Мэриленд, США).",
+    "pricingModel": "subscription",
+    "priceDetails": "Цены не публикуются — по запросу (Contact Sales)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Ordway Labs",
+    "developerCountry": "США",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "средний бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts",
+      "financialStatements"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. По составу features замечаний нет (taxFiling отсутствует — корректно). Не перепроверено: год 2018, штаб-квартира в Балтиморе.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Kill Bill",
+    "slug": "kill-bill",
+    "website": "https://killbill.io",
+    "category": "invoicing",
+    "descriptionShort": "Kill Bill — свободная open-source платформа биллинга подписок и потребления с API-first архитектурой. Можно развернуть самостоятельно или использовать облако Kill Bill Cloud. Отличается отсутствием лицензионных и транзакционных комиссий и гибкостью подключения платёжных шлюзов.",
+    "descriptionLong": "Kill Bill — зрелая биллинг-платформа (репозиторий создан в 2012 году) для подписочных и usage-based моделей: каталог тарифов, генерация счетов, управление жизненным циклом подписки, пробные периоды, скидки, реституции и dunning. Архитектура API-first (REST, плагины), через плагины подключаются платёжные шлюзы, интеграционные ERP-системы и инструменты фрод-контроля. Код распространяется под Apache-2.0; доступен self-hosted вариант или облачный Kill Bill Cloud.\nОграничения: это инфраструктура для разработчиков, а не готовый продукт с интерфейсом для бухгалтерии — требуется интеграционная работа; бесплатная поддержка ограничена сообществом (рассылка, GitHub), а коммерческая поддержка/облако стоят от $9 999 в месяц. Число публичных версий исчисляется сотнями релизов, проект активно развивается (активность в 2026 году).",
+    "pricingModel": "open-core",
+    "priceDetails": "Бесплатно (open source, без лицензионных и транзакционных комиссий); Kill Bill Cloud и коммерческая поддержка — от $9 999/мес при годовой оплате",
+    "openSource": true,
+    "license": "Apache-2.0",
+    "sourceUrl": "https://github.com/killbill/killbill",
+    "developer": "Kill Bill (Kill Bill.io)",
+    "developerCountry": null,
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": "0.24.22",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "clientPayments",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "no",
+    "deviceSync": "yes",
+    "multiUser": "teams",
+    "bankSync": "no",
+    "integrations": [
+      "Stripe",
+      "Adyen",
+      "Braintree",
+      "PayPal"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по вебу 2026-11-01: killbill.io/pricing — OSS бесплатно (Apache-2.0, self-hosted) + Aviate $9 999/мес при годовой оплате; GitHub killbill/killbill — Apache-2.0, создан 2012-10-21, последний релиз killbill-0.24.22 (2026-09-29) — всё совпадает с записью, исправлений по сути не потребовалось. Сомнение: юрлицо/страна разработчика по сайту не определены (null оставлен); platforms «web» условна — это серверное ПО (self-hosted или облако).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "community",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

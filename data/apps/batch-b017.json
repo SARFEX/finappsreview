@@ -1,0 +1,686 @@
+[
+ {
+  "name": "SoFi",
+  "slug": "sofi",
+  "website": "https://www.sofi.com",
+  "category": "personal-finance",
+  "descriptionShort": "SoFi (Social Finance) — американская цифровая финансовая платформа: онлайн-банк, инвестиции, кредиты и ипотека в одном приложении. Начав в 2011 году с рефинансирования студенческих займов, компания выросла в «финансовый супермаркет» для физлиц. Отличается объединением вкладов, трат и инвестирования в едином интерфейсе без ежемесячных комиссий за базовые счета.",
+  "descriptionLong": "SoFi основана в 2011 году выпускниками Stanford GSB как сервис рефинансирования студенческих кредитов; сегодня это полноценный цифровой банк (SoFi Bank, N.A.) с текущим счётом Checking and Savings без комиссий за обслуживание, высокодоходным вкладом, брокером SoFi Invest (акции, ETF, взаимные фонды, криптовалюты, доступ к IPO), кредитами, ипотекой и карьерными сервисами. По данным компании, в декабре 2024 года число членов превысило 10 млн, а по данным Wikipedia на 2026 год — свыше 17 млн клиентов. Ставка по сбережениям переменная (базовая около 3,30% APY, повышенная — с прямым депозитом или в рамках подписки SoFi Plus, которая с марта 2026 года стоит около $10/мес). Приложение доступно на iOS и Android. Ограничения: полноценные банковские услуги только в США, часть операций платная (исходящие переводы, мгновенные переводы около $4,95).",
+  "pricingModel": "freemium",
+  "priceDetails": "Checking & Savings — бесплатно, без комиссий за обслуживание; SoFi Plus — около $10/мес (с марта 2026); инвестиции — без комиссии за торговлю; часть операций платная (исходящие переводы, мгновенные переводы ~$4,95)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SoFi Technologies, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "investmentTracking",
+   "cryptoSupport",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена: поля, типы, enum, платформы, валюты в ценах. По вебу не перепроверялось. Сомнительно: дата введения платы SoFi Plus ($10/мес, «с марта 2026») и ставка APY — нужна сверка с sofi.com; googlePlayRating и ratingsCount оставлены null без проверки.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Ally Bank",
+  "slug": "ally-bank",
+  "website": "https://www.ally.com",
+  "category": "personal-finance",
+  "descriptionShort": "Ally Bank — крупный онлайн-банк США без отделений, выросший из автофинансовой компании GMAC (1919); как цифровой банк для физлиц работает с 2009 года. Предлагает текущие и сберегательные счета, CD-вклады, автокредиты и инвестиции. Известен отсутствием ежемесячных комиссий и «ведёрками» сбережений (savings buckets) для накопления по целям.",
+  "descriptionLong": "Ally Bank был запущен в мае 2009 года, когда GMAC Bank был преобразован в цифровой банк для физлиц; материнская компания в 2010 году сменила название на Ally Financial (корни — GMAC, основанная General Motors в 1919 году). В приложении «Ally: Bank, Auto & Invest» (iOS, Android) объединены банковские счета, брокер Ally Invest и автокредиты; доступен мобильный депозит чеков (eCheck Deposit), вклады с «ведёрками» для целей накопления, CD, включая безштрафовые. Депозиты застрахованы FDIC через Ally Bank; у компании около 3,5 млн вкладчиков-физлиц. Ограничения: нет физических отделений, наличные пополнять менее удобно, чем в традиционном банке; обслуживание только в США.",
+  "pricingModel": "free",
+  "priceDetails": null,
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ally Financial Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2009,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "goals",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена (поля, типы, enum, платформы, валюты). По вебу не перепроверялось: ~3,5 млн вкладчиков, комиссии и год последнего релиза не сверялись с ally.com и сторами.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Marcus by Goldman Sachs",
+  "slug": "marcus-by-goldman-sachs",
+  "website": "https://www.marcus.com",
+  "category": "personal-finance",
+  "descriptionShort": "Marcus — бренд онлайн-банка Goldman Sachs Bank USA для физлиц, запущенный в 2016 году. Продукты: высокодоходный сберегательный счёт, CD-вклады (включая безштрафовые) и персональные кредиты. Никаких комиссий за открытие и обслуживание и никаких текущих счетов или банкоматной сети — только сбережения и кредитование.",
+  "descriptionLong": "Marcus by Goldman Sachs запущен в 2016 году как направление потребительского онлайн-банкинга Goldman Sachs. Основные продукты — High-Yield Online Savings Account (около 3,50% APY на 2025 год, ставка переменная), срочные и безштрафовые CD и персональные займы; по счетам нет комиссий за открытие, обслуживание и овердрафт, нет требований к минимальному остатку. Мобильное приложение (iOS и Android) позволяет управлять вкладами, отслеживать ставки и переводить средства. Ограничения: нет чековых счетов, дебетовых карт и сети банкоматов; сервис доступен только в США. В обзорах 2026 года продукт стабильно попадает в рейтинги лучших онлайн-сбережений (U.S. News, NerdWallet).",
+  "pricingModel": "free",
+  "priceDetails": "Счета без комиссий за открытие и обслуживание, без минимального депозита; High-Yield Savings ~3,50% APY (2025, ставка переменная)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Goldman Sachs Bank USA",
+  "developerCountry": "США",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена. По вебу не перепроверялось: APY ~3,50% (2025) и работоспособность приложения Marcus в 2026 не сверялись; bankSync=no соответствует отсутствию чековых счетов, но официально не подтверждено.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "One",
+  "slug": "one",
+  "website": "https://www.onepay.com",
+  "category": "personal-finance",
+  "descriptionShort": "One (ONE Finance) — финтех-приложение, основанное в 2019 году и с 2022 года принадлежащее финтех-венчуру Walmart (совместно с Ribbit Capital). Объединяет счёт с дебетовой картой, ранний прямой депозит, высокодоходные накопления и кэшбэк (до 3% на покупки в Walmart). В 2025 году бизнес объединён с Walmart-приложением OnePay — домен one.app перенаправляет на onepay.com.",
+  "descriptionLong": "One была основана в 2019 году как ONE Finance в партнёрстве с банком Coastal Community Bank, объединяя траты, сбережения и займы в одном счёте. В 2022 году её приобрело финтех-предприятие Walmart (проект Hazel с Ribbit Capital); к 2025 году бизнес вырос примерно до 7 млн клиентов с платёжным потоком порядка $50 млрд в год (CNBC), а в июне 2025 года OnePay получил программу кредитных карт Walmart вместо Capital One (партнёр Synchrony). Продукты: счёт с ранним директ-депозитом, дебетовая карта с кэшбэком (в т.ч. 3% на покупки в Walmart), высокодоходные «карманы» сбережений. Приложения для iOS и Android. Ограничения: обслуживание только в США; бренд One фактически консолидирован под OnePay.",
+  "pricingModel": "free",
+  "priceDetails": "Обслуживание счёта бесплатно; кэшбэк до 3% на покупки в Walmart; ставки по сбережениям переменные",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "One Finance, Inc. (поддерживается Walmart; бренд объединён с OnePay)",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "incomeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена. Исправлено: integrations [\"Walmart\"] → null — Walmart является владельцем/мерчантом кэшбэка, а не сервисом обмена данными по определению схемы. Объединение с OnePay и цифра ~7 млн клиентов не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Oxygen",
+  "slug": "oxygen",
+  "website": "https://oxygen.us",
+  "category": "personal-finance",
+  "descriptionShort": "Oxygen was a US neobank for freelancers, gig workers and small business (founded 2017–2018, YC; the neobank publicly launched in 2020). It offered personal and business accounts, a metal card, cashback and LLC formation services. In March 2024, Oxygen closed all deposit accounts and exited banking.",
+  "descriptionLong": "Oxygen (the company was founded in October 2017; most sources, including Y Combinator, date the launch to 2018, with the neobank's public launch in 2020) positioned itself as \"the neobank for freelancers and digital nomads\": personal and business accounts built on partner bank The Bancorp Bank, debit cards (including a metal one), cashback, paid Element tiers with expanded perks, and a partner LLC formation service via CorpNet. According to 2024 reports, the company left its partner banking program after fraud and compliance problems and in March 2024 closed all deposit accounts, returning funds to customers; media reports said the business pivoted to health insurance. As of 2026, oxygen.us is a placeholder (\"Oxygen services are currently unavailable\") with a brief company history. Given the shutdown, the entry is marked discontinued; current pricing is no longer published.",
+  "pricingModel": "unknown",
+  "priceDetails": "Before closing: free basic plan and paid Element plans (about $15/month according to reviews); after account closure (March 2024) tariffs do not apply",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Oxygen (Oxygen.fi, Inc.)",
+  "developerCountry": "USA",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [
+   "The Bancorp Bank",
+   "CorpNet"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Site shows 'Oxygen services are currently unavailable' (placeholder since 2025-10).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Aspiration",
+  "slug": "aspiration",
+  "website": "https://www.greenfi.com",
+  "category": "personal-finance",
+  "descriptionShort": "Aspiration — «зелёный» необанк США: счёт Spend & Save, дебетовая карта из переработанного пластика и программа Plant Your Change, где округление покупок идёт на посадку деревьев. В апреле 2025 года, после перехода потребительского бренда к Mission Financial Partners, сервис перезапущен под именем GreenFi.",
+  "descriptionLong": "Aspiration основана в 2013 году в Калифорнии как устойчивая финансовая платформа и заявляла, что не финансирует нефтегазовую отрасль за счёт депозитов клиентов. Ключевые функции: гибридный счёт Spend & Save с процентом на остаток (ставки в разные годы достигали 3–5% APY), кэшбэк до 5–6% у «этичных» магазинов Conscience Coalition, программа Plant Your Change (запущена в 2020 году; за первый год клиенты «посадили» миллион деревьев) и кредитная карта Aspiration Zero (2021). Тарифы: базовый план «плати сколько считаешь нужным» (вплоть до $0) и Plus за $7.99/мес. В 2024 году потребительский бренд купила Mission Financial Partners, и 22 апреля 2025 года сервис перезапущен как GreenFi (greenfi.com, seed-раунд $17 млн). Ограничения: только США; экологические заявления компании подвергались критике (расследование ProPublica, 2021).",
+  "pricingModel": "freemium",
+  "priceDetails": "Базовый план — «плати сколько считаешь нужным» (включая $0); Plus — $7.99/мес; минимум $10 для открытия счёта",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Aspiration, Inc. / GreenFi (Mission Financial Partners)",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена. По вебу не перепроверялось: перезапуск как GreenFi (22.04.2025), тарифы и seed-раунд $17 млн не сверялись; статус active оставлен, так как сервис продолжает работать под именем GreenFi — при актуализации рассмотреть переименование записи.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "GO2bank",
+  "slug": "go2bank",
+  "website": "https://www.go2bank.com",
+  "category": "personal-finance",
+  "descriptionShort": "GO2bank — мобильный банк компании Green Dot, запущенный в конце 2020 года как флагманский необанк для аудитории вне традиционного банкинга. Счёт с дебетовой картой, кэшбэком, защищённой кредитной картой для построения кредитной истории и пополнением наличными в 90 000+ розничных точках. Ежемесячная плата $5 отменяется при прямом депозите.",
+  "descriptionLong": "GO2bank запущен Green Dot Corporation (анонсирован в конце 2020 года) как «главный мобильный банк» вместо старых предоплаченных карт компании. Счёт (FDIC через Green Dot Bank) стоит $5/мес, но плата не взимается при прямом депозите зарплаты или госпособий от $500 за расчётный период. Возможности: кэшбэк на дебетовых покупках, обеспеченная кредитная карта для кредитного билдинга, ранний прямой депозит, пополнение наличными в более чем 90 000 розничных точек, снятие в бесплатной сети банкоматов; часть операций платная (например, $1.50 за транзакцию вне сети). Приложения для iOS и Android; в отзывах пользователи жалуются на не всегда очевидное раскрытие комиссий. Доступен только в США.",
+  "pricingModel": "freemium",
+  "priceDetails": "$5/мес (отменяется при прямом депозите от $500 за период); пополнение и снятие в сети — бесплатно, вне сети $1.50 за транзакцию; прочие сборы по тарифам банка",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Green Dot Corporation",
+  "developerCountry": "США",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена. По вебу не перепроверялось: комиссии ($5/мес, $1.50 вне сети) и сеть пополнения 90 000+ точек не сверялись с go2bank.com.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Zolve",
+  "slug": "zolve",
+  "website": "https://zolve.com",
+  "category": "personal-finance",
+  "descriptionShort": "Zolve — необанк, основанный в 2021 году в Бангалоре для переезжающих в США: счёт и кредитную карту можно оформить ещё до въезда в страну по загранпаспорту и визе. Не требует SSN или американской кредитной истории, учитывая кредитную историю на родине. Ориентирован на студентов (F-1) и держателей виз H-1B/L-1.",
+  "descriptionLong": "Zolve основана в 2021 году в Бангалоре Рагхунанданом G и в сентябре 2021 года запустилась как первый необанк, дающий иммигрантам кредитные карты и счета в банках США сразу по прибытии; студенты могут подать заявку из Индии по паспорту, визе F-1 и документу I-20. Продукты: счёт без ежемесячного обслуживания и минимального остатка с доходностью до ~5.13% APY при выполнении условий (базовая ставка около 2.02%, до 3.05% с активной картой, выше — с прямым депозитом), FDIC-страхование через банки-партнёры, доступ к 60 000+ банкоматам, бесплатные входящие переводы и международные переводы; кредитные карты Classic ($0 годовых) и Signature ($99/год, отменяется при трате $20,000+), которые передают данные в кредитные бюро США. Приложения для iOS и Android. Ограничения: аудитория — новоприбывшие в США (также Канаду); ставки меняются.",
+  "pricingModel": "freemium",
+  "priceDetails": "Счёт — бесплатно (без ежемесячной платы и минимума), до ~5.13% APY при условиях; карта Classic — $0 годовых; Signature — $99/год; без комиссий за подачу заявки",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Zolve (Zolve Innovations Inc.)",
+  "developerCountry": "США (основана в Индии, Бангалор)",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "студенты",
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "multiCurrency"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "Индия"
+  ],
+  "verificationNotes": "Схема проверена. По вебу не перепроверялось: ставки APY (~5.13% при условиях), цены карт ($0/$99) и статус в 2026 не сверялись; developerCountry оставлен составным («США (основана в Индии)»), юр. домициль не подтверждён.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": "https://zolve.com/us/bank-account",
+  "minRequirements": null
+ },
+ {
+  "name": "MAJORITY",
+  "slug": "majority",
+  "website": "https://www.majority.com",
+  "category": "personal-finance",
+  "descriptionShort": "MAJORITY — цифровой банковский сервис для мигрантов в США, основанный в 2019 году выходцами из Klarna и запущенный в 2020-м в Хьюстоне. За $6.99 в месяц включает счёт с FDIC-страхованием, дебетовую карту Visa, международные переводы, международные звонки и скидки сообщества. Счёт можно открыть по загранпаспорту, без SSN.",
+  "descriptionLong": "MAJORITY основана в 2019 году в Стокгольме (CEO Эрик Сёдерберг, экс-Klarna) и в феврале 2020 года дебютировала в США в Хьюстоне, изначально при цене $5/мес; сейчас подписка стоит $6.99/мес с 30-дневным бесплатным пробным периодом. Членство включает FDIC-застрахованный счёт (через банк-партнёр Axiom Bank, N.A.), дебетовую карту Visa, переводы за границу, бесплатные международные звонки, скидки от местных бизнесов и доступ к сети порядка 55 000 банкоматов. Счёт открывается по паспорту/ID без SSN — сервис нацелен на мигрантов без американской кредитной истории. Приложения для iOS и Android. Компания привлекла около $90 млн; последний известный раунд — $20 млн в мае 2024 года. Ограничения: только США, модель только по подписке.",
+  "pricingModel": "subscription",
+  "priceDetails": "$6.99/мес после 30-дневного бесплатного пробного периода (ранее $5–5.99/мес)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "MAJORITY (Majority USA Technologies, Inc.)",
+  "developerCountry": "США (основана в Швеции)",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "p2pTransfers"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [
+   "Axiom Bank"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Схема проверена. По вебу не перепроверялось: цена $6.99/мес, банк-партнёр Axiom Bank и раунды финансирования не сверялись; yearLatestRelease неизвестен (null).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Atlas",
+  "slug": "atlas",
+  "website": "https://atlascard.com",
+  "category": "personal-finance",
+  "descriptionShort": "Atlas — премиальный карточный продукт финтех-компании Point (бывш. Point Card, запущена в 2020 году), с 2023 года перезапущенный как Atlas Card. Это инвайт-премиальная charge-карта с текстовым консьержем, привилегиями в ресторанах, путешествиях и частной авиации. Домен point.app ведёт на atlascard.com.",
+  "descriptionLong": "Point Card от финтех-компании Point был запущен в июле 2020 года как «премиальная» дебетовая карта с щедрыми наградами (цена менялась: $60/год → $49/год → $9.99/мес или $100/год, также был тариф Titan — обзор CNBC Select). В 2023 году бренд перезапущен как Atlas Card — инвайт-премиальная charge-карта со стальным носителем и членством порядка $999/год (высшие уровни, по сообщениям СМИ, до ~$3,000/год), с банком-партнёром Lead Bank. Привилегии: текстовый консьерж (путешествия, рестораны, события), Priority Pass, программы отелей, бонусы Slate Aviation, отсутствие комиссий за иностранные транзакции. Доступ: iOS-приложение; для Android-пользователей и веба официальный доступ — через веб-приложение app.atlascard.com (по справке поддержки Atlas), нативного Android-приложения нет. Ограничения: инвайт-доступ, высокая цена, продукт смещён от «наград за траты» к люксовому клубу «сервис, доступ, закрытая сеть».",
+  "pricingModel": "subscription",
+  "priceDetails": "Atlas Card — около $999/год (высшие уровни до ~$3,000/год, инвайт); ранее Point Card — $9.99/мес или $100/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Point (Point Digital Finance, Inc.)",
+  "developerCountry": "США",
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [
+   "Lead Bank",
+   "Priority Pass"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверено по вебу 2026-11-01: point.app → 301 на atlascard.com; инвайт-карта Point/Atlas через Lead Bank, ~$999/год, Visa Infinite подтверждены (atlascard.com/legal/terms через поиск, обсуждения Jan 2024). Исправлены platforms [\"android\",\"ios\"] → [\"ios\",\"web\"]: нативного Android-приложения не найдено, справка поддержки Atlas направляет Android-пользователей на веб-приложение app.atlascard.com. Не удалось подтвердить: точный листинг iOS-приложения в App Store (поиск выдаёт тёзку Exto Inc., id1617487581, $8.99/4 недели — другой продукт) и точное юр. имя (Crunchbase: «formerly Point Up»); прямые запросы atlascard.com и app.atlascard.com не отвечали (таймаут).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Cash App",
+  "slug": "cash-app",
+  "website": "https://cash.app",
+  "category": "payments",
+  "descriptionShort": "Cash App — платёжное приложение Block (бывш. Square), запущенное в октябре 2013 года как сервис P2P-переводов. Сегодня это «супер-апп»: мгновенные переводы, прямой депозит, дебетовая карта Cash Card, сбережения, покупка биткойнов и акций. По данным Block, у приложения 57 млн месячных активных пользователей (Q1 2025).",
+  "descriptionLong": "Cash App был запущен Square, Inc. (ныне Block, Inc.) в октябре 2013 года как P2P-сервис переводов и стал главным источником выручки компании (валовая прибыль $6.3 млрд в 2025 году, свыше $200 млрд годового платёжного объёма). Функции: мгновенные переводы между пользователями, прямой депозит зарплаты, дебетовая карта Cash Card (26 млн держателей), сберегательные функции, торговля биткойном и акциями, а также займы Cash App Borrow и налоговый сервис Cash App Taxes. Доступен в США и Великобритании; в США рейтинг 4.8 в App Store (около 8.8 млн оценок по данным обзоров 2026 года). Приложения для iOS и Android. Ограничения: лимиты на переводы для неверифицированных пользователей, известны случаи мошенничества в P2P; вне США функциональность сокращена.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; платные опции — мгновенный вывод средств (процент), комиссии биткойн-операций и функции для бизнес-профилей",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Block, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers",
+   "cryptoSupport",
+   "investmentTracking",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [
+   "Bitcoin"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "Великобритания"
+  ],
+  "verificationNotes": "Схема проверена. Исправлено: из features удалён multiCurrency — приложения в США и UK работают каждое в одной валюте (USD и GBP), мультивалютных счетов нет; подтверждения по официальным источникам не найдено. ratingsCount 8.8 млн и рейтинг 4.8 — из обзоров 2026, по вебу не сверялись; «Bitcoin» в integrations оставлен (покупка/переводы BTC), но по строгому определению схемы сомнителен.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": 8800000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Lili",
+  "slug": "lili",
+  "website": "https://lili.co",
+  "category": "business-accounting",
+  "descriptionShort": "Lili — американский финтех для фрилансеров и малого бизнеса, основанный в 2018 году: бизнес-счёт с автоматической налоговой «копилкой» Tax Bucket, кэшбэк-картой и доходностью до 4% APY. Базовый тариф Lili Core бесплатный, платные планы добавляют налоговые отчёты и повышенный кэшбэк.",
+  "descriptionLong": "Lili (lili.co) основана в 2018 году и позиционируется как «онлайн-платформа бизнес-банкинга для растущего малого бизнеса»; сам финтех не является банком — счета FDIC-застрахованы через банки-партнёров (до $3 млн по заявлению компании). Ключевые функции: Tax Bucket — автоматическое отложение процента с каждого дохода на налоги и ежеквартальные платежи, кэшбэк по карте (на платных тарифах), APY до 4.00% на балансе до $1 млн, субсчета для нескольких бизнесов, отчёты для налоговой подготовки. Тарифы: Lili Core бесплатно, Lili Pro $15/мес, Lili Smart $35/мес, Lili Premium $55/мес (по обзорам 2024–2025; ранее Pro стоил $4.99/мес). Приложения для iOS и Android. Ограничения: только США и только бизнес-сценарии — физлицам «про запас» счёт не подходит.",
+  "pricingModel": "freemium",
+  "priceDetails": "Lili Core — бесплатно; Lili Pro — $15/мес; Lili Smart — $35/мес; Lili Premium — $55/мес (30-дневный пробный период платных планов)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lili Financial Services LTD (ранее Lili AI, Inc.)",
+  "developerCountry": "США",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates",
+   "expenseTracking",
+   "incomeTracking"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверено по вебу 2026-11-01: тарифы подтверждены — Core $0, Pro $15/мес, Smart $35/мес, Premium $55/мес (lili.co/plans, справка Lili, NerdWallet). Исправлено: category personal-finance → business-accounting (позиционирование «Banking for small businesses», App Store id1447800744); developer → «Lili Financial Services LTD (ранее Lili AI, Inc.)» по строке Seller в App Store. Прямой fetch lili.co не отвечал (таймаут) — данные сайта взяты через поиск.",
+  "appStoreRating": 4.6,
+  "googlePlayRating": 4.1,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

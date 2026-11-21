@@ -1,0 +1,71 @@
+[
+  {
+    "name": "onbalance",
+    "slug": "onbalance",
+    "website": "https://onbalance.app",
+    "category": "business-accounting",
+    "descriptionShort": "onbalance is a free mobile app for private financial tracking and cashflow planning, built for solopreneurs and small business owners. Transactions are entered manually, the app works offline, and data is protected with end-to-end encryption and never shared with third parties. Available on iOS/iPadOS, macOS (Apple Silicon) and Android.",
+    "descriptionLong": "onbalance is developed by SmartHead LLC (San Francisco, USA); the first version shipped in the App Store on August 14, 2025, with an English and Russian interface. The app is positioned as offline-first: data is available without an internet connection, and bank connections and external integrations are absent by design (\"No external integrations or data sharing\"). Finances are organized across multiple ventures and projects with support for different currencies, including cryptocurrencies; transaction entry is streamlined — an amount alone is enough, with no required fields. The signature feature is cashflow planning: visualizing future balances and spotting cash gaps early. Data is stored on the device and synced between devices with end-to-end encryption; according to the developer, no one — including their team — can read it without the user's key (the app's privacy policy dated July 3, 2025, and the security whitepaper on the website). Since version 2.0.0 (May 28, 2026), shared access to an organization is available via invite links; multi-business support is advertised. The model is completely free, with no ads or in-app purchases. Limitations: there is no web version, no bank synchronization, and no full desktop app (the iOS app runs on Macs with Apple Silicon and on Apple Vision Pro). Per the developer, the target audience includes freelancers and content creators, realtors and event organizers, artisans and marketplace sellers, and repair and construction crews. It suits micro-businesses with manual bookkeeping; it does not suit those who need automatic transaction imports from banks.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно; без покупок внутри приложения и рекламы (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD сайта: offer price '0' USD)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "SmartHead LLC",
+    "developerCountry": "США",
+    "yearCreated": 2025,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.1.1",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "ipados",
+      "macos",
+      "android"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "cryptoSupport",
+      "multiCurrency",
+      "cashflowProjection",
+      "offlineMode",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "yes",
+    "e2eEncryption": "yes",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "yes",
+    "api": "no",
+    "languages": [
+      "english",
+      "русский"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено контролёром 2026-11-03. Источники: (1) сайт onbalance.app (главная + JSON-LD): название, free, офлайн-first, on-device end-to-end шифрование, синхронизация, «Get a full export anytime», no external connections/AI, Discord-сообщество, featureList «Multi-business support», Offer price 0 USD; (2) iTunes Lookup API id=6748141364 (US): seller SmartHead LLC, Free, версия 2.1.1, первый релиз 2025-08-14, обновление 2026-09-03, iOS 15.0+, жанр Finance/Productivity, 0 оценок; (3) страница App Store US: совместимость iPhone/iPad/iPod (iOS 15.0+), Mac (macOS 12.0+, Apple M1+), Apple Vision (visionOS 1.0+), языки English and Russian, строки In-App Purchases в разделе Information нет; (4) Google Play digital.smarthead.onbalance.production: SmartHead, 100+ загрузок, обновлено 08.07.2026, price 0, Data safety «No data shared with third parties», support email hi@onbalance.app, адрес SmartHead LLC 5616 Geary Blvd Ste 207, San Francisco, CA 94121, US, описание (E2EE, offline-first, разные валюты включая крипто, прогноз балансов, ручной ввод без обязательных полей). Исправлено: dataExport unknown→yes (заявление о полном экспорте на сайте); platforms +macos (совместимость Mac с Apple M1+ в App Store; ранее противоречила собственным minRequirements). Схемная валидация пройдена: все обязательные поля, enum-значения и ключи features соответствуют schema/criteria.json. Сомнения: точная дата и механика совместного доступа v2.0.0 (28.05.2026, ссылки-приглашения) независимо не подтверждены — косвенно согласуется с «Multi-business support» (JSON-LD) и упоминанием organizations в release notes Google Play; категория business-accounting — оценочная (сторы относят к Finance, приложение не «бухгалтерия» без счетов/отчётности, но это ближайший бизнес-раздел таксономии); минимальная версия Android не заявлена в Play; userScale <10k — по 100+ загрузкам в Play и 0 оценок в App Store. Whitepaper (/blog/whitepaper) существует (sitemap, ссылка с главной), но детально не прочитан (таймаут при загрузке).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "community"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS/iPadOS 15.0+; macOS 12.0+ (Apple M1 и новее, установка iOS-версии); visionOS 1.0; Android — минимальная версия ОС не заявлена"
+  }
+]

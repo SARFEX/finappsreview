@@ -1,0 +1,699 @@
+[
+ {
+  "name": "Keplr",
+  "slug": "keplr",
+  "website": "https://www.keplr.app",
+  "category": "crypto",
+  "descriptionShort": "Keplr — некастодиальный мультичейн-кошелёк, изначально созданный для экосистемы Cosmos, а сейчас поддерживающий также Bitcoin, Ethereum и другие сети. Доступен как браузерное расширение и мобильное приложение. Известен прежде всего как основной кошелёк для стейкинга и голосования по управленческим предложениям в сетях Cosmos.",
+  "descriptionLong": "Keplr от компании Chainapsis позволяет создавать и управлять аккаунтами в десятках сетей на Cosmos SDK, переводить активы через протокол IBC, участвовать в стейкинге (включая нативный стейкинг Bitcoin через Babylon) и голосовать по предложениям управления. Для dApp Keplr подключается напрямую из браузера, есть режим «Suggest Chain» для добавления нестандартных сетей на Cosmos SDK и общедоступный реестр цепочек keplr-chain-registry; поддерживаются аппаратные кошельки Ledger. Кошелёк некастодиальный: ключи хранятся у пользователя на устройстве. Основной код расширения в публичном доступе сейчас не обнаружен — в организации Chainapsis на GitHub открыты только реестры цепочек, контрактов, приложений и отдельный кошелёк Vizor (Zcash), исходников мобильного Keplr среди них нет. В Google Play у приложения средняя оценка 3.9 (около 3 тыс. оценок) с жалобами на поведение транзакций и работу поддержки. Разработчик заявлял более 2 млн пользователей (подтверждается вторичными источниками на конец 2025 года). Подходит активным пользователям экосистемы Cosmos и IBC; для простых платежей новичкам может быть избыточен.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Chainapsis",
+  "developerCountry": "Южная Корея",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "stakingDeFi",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Ledger"
+  ],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 01.11.2026. Google Play (живая выдача): оценка 3.9, ~3,01 тыс. отзывов, 500K+ загрузок, карточка обновлена 08.12.2025, разработчик «Team Keplr», юрлицо в Сеуле (Южная Корея) — отсюда заполнены developerCountry и supportChannels; оценка/число исправлены с 3.77/3100. GitHub org Chainapsis: исходников кошелька нет (только реестры; vizor-wallet — отдельный Zcash-кошелёк), openSource=false подтверждено. userScale 1M-10M держится на вторичных подтверждениях «>2 млн пользователей» (BingX 12.2025 и др.); мобильные загрузки 500K+. Сомнительно: Chrome Web Store был недоступен — год последнего релиза понижен до 2025 по дате обновления Google Play, возможен более свежий релиз расширения; в карточке GP заявлено «Contains ads» при «No data collected» — dataMonetization оставлен unknown; api=yes (dApp-интеграция) и deviceSync=no не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": 3.9,
+  "ratingsCount": 3010,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Varial",
+  "slug": "varial",
+  "website": "https://varialwallet.com",
+  "category": "crypto",
+  "descriptionShort": "Varial — некастодиальный кошелёк для сети Stellar, развиваемый Stellar Development Foundation; до октября 2025 года носил название Freighter. Доступен как браузерное расширение и мобильное приложение. Помимо хранения и переводов XLM и других активов Stellar включает каталог приложений экосистемы Discover и встроенные обмены (swaps).",
+  "descriptionLong": "Проект запущен Stellar Development Foundation в 2020 году как Freighter — некастодиальный кошелёк и расширение для подписи транзакций в браузере, изначально задуманный как «референсная реализация» для разработчиков Stellar. В октябре 2025 года на конференции Meridian переименован в Varial со сменой фокуса на «точку входа» в экосистему Stellar: добавлены каталог приложений Discover, встроенные обмены со маршрутизацией ликвидности, управление NFT («Collectibles») и заявлены планы развития DeFi-направления. Кошелёк поддерживает работу с токенами платформы смарт-контрактов Soroban. Исходный код открыт — репозиторий stellar/freighter (Apache-2.0), релизы выходят регулярно (v5.51.0 в октябре 2026). Ключи хранятся у пользователя; расширение исторически было ориентировано на разработчиков, после ребрендинга позиционируется шире — как потребительский кошелёк.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "sourceUrl": "https://github.com/stellar/freighter",
+  "developer": "Stellar Development Foundation",
+  "developerCountry": "США",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.51.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено контролёром 01.11.2026 по GitHub и API GitHub: stellar/freighter — лицензия Apache-2.0, README «Varial (formerly Freighter)», репозиторий создан 23.03.2020 (подтверждает yearCreated=2020), последний пуш 30.10.2026, не архивирован; релиз 5.51.0 от 28.10.2026 (latestVersion и yearLatestRelease подтверждены). Платформы подтверждены: Google Play (org.stellar.freighterwallet), App Store, браузерное расширение; по отзывам пользователей в европейском сегменте Play Store приложение может быть недоступно — при детализации regions это учесть. Открытым остаётся вопрос оценки/числа оценок в сторах (null) — не проверялось.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "LOBSTR",
+  "slug": "lobstr",
+  "website": "https://lobstr.co",
+  "category": "crypto",
+  "descriptionShort": "LOBSTR — кошелёк и платформа для активов сетей Stellar (XLM) и XRP Ledger (XRP), доступная на вебе, Android и iOS. Ориентирован на простоту: покупка, отправка и получение активов, управление списком активов. Команда связана с разработчиками SpectroCoin (Литва).",
+  "descriptionLong": "LOBSTR предоставляет простой интерфейс для XLM и XRP: покупка криптовалюты (включая интеграцию MoonPay), переводы, управление активами; к платформе прилагается расширение-подписант для подключения к сервисам экосистемы Stellar и отдельное приложение LOBSTR Vault для мультисиг-подтверждений. Разработчик заявляет среднюю оценку 4.7 по магазинам приложений на базе более 30 тыс. отзывов и более 10 млн транзакций в месяц; у основного приложения в Google Play оценка 4.6 при примерно 22,9 тыс. отзывов. Исходный код приложения закрыт. Критика пользователей касается в основном мультисиг-приложения LOBSTR Vault (путаница с настройкой) и работы поддержки. Отдельные сторонние каталоги относят основание продукта к 2014 году, но публичного первоисточника даты запуска найти не удалось.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссии при покупке криптовалюты через встроенные сервисы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "LOBSTR",
+  "developerCountry": "Литва",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "MoonPay"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.6,
+  "ratingsCount": 22900,
+  "dataMonetization": "unknown",
+  "dataStorage": "unknown",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Xaman",
+  "slug": "xaman",
+  "website": "https://xaman.app",
+  "category": "crypto",
+  "descriptionShort": "Xaman — некастодиальный мобильный кошелёк для XRP Ledger от XRPL Labs, до конца 2023 года известный как XUMM. Позволяет создавать неограниченное число XRPL-аккаунтов, отправлять и получать XRP, стейблкоины и другие выпущенные токены, а также подписывать транзакции. Назван в честь майянского бога торговли и путешественников.",
+  "descriptionLong": "Xaman — один из основных способов работы с XRP Ledger вне холодного хранения: управление неограниченным числом аккаунтов XRPL, переводы XRP и выпущенных токенов, функция Xaman Swap с маршрутизацией ликвидности по XRPL, поддержка сети Xahau, интеграция аппаратных карт Tangem (поставлено более 50 тыс.) и фиатного он-рампа C14. Ключи хранятся у пользователя; приложение бесплатное, есть платные функции Xaman Pro (оплата в XRP) — часть пользователей в отзывах отмечает «доплаты за удобство». К 2024 году заявлено более 1 млн установок; пользователи удерживают около 1,5 млрд XRP, пиковая дневная активность — порядка 36 тыс. уникальных пользователей (февраль 2024). Ребрендинг XUMM в Xaman анонсирован в мае 2023 года и завершён в конце 2023 года. Исходный код мобильного приложения не опубликован.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; Xaman Pro — платные функции (оплата в XRP)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "XRPL Labs",
+  "developerCountry": "Нидерланды",
+  "yearCreated": 2019,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Tangem",
+   "C14"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "HashPack",
+  "slug": "hashpack",
+  "website": "https://www.hashpack.app",
+  "category": "crypto",
+  "descriptionShort": "HashPack — некастодиальный кошелёк для сети Hedera (HBAR), позиционируемый разработчиком как ведущий кошелёк этой сети. Поддерживает dApp, DeFi, NFT-галерею, нативный стейкинг и несколько аккаунтов. Доступен как расширение и мобильное приложение.",
+  "descriptionLong": "HashPack от HashPack Labs работает с сетью Hedera: создание аккаунтов (бесплатное создание заявлено), переводы HBAR и токенов, подключение к dApp и DeFi, встроенная NFT-галерея и нативный стейкинг. Запущен около 2020 года и, по описанию в магазине приложений, стал наиболее широко используемым кошельком экосистемы Hedera; для интеграции dApp существует SDK HashConnect. В Google Play у приложения оценка около 3.1 на базе примерно 1160 отзывов; в App Store оценок мало, стабильного среднего нет. Исходный код приложения не опубликован. Подходит пользователям экосистемы Hedera; за её пределами кошелёк не работает.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "HashPack Labs",
+  "developerCountry": null,
+  "yearCreated": 2020,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 3.1,
+  "ratingsCount": 1160,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Pera Wallet",
+  "slug": "pera-wallet",
+  "website": "https://perawallet.app",
+  "category": "crypto",
+  "descriptionShort": "Pera Wallet — официальный мобильный кошелёк блокчейна Algorand, выросший из приложения Algorand Wallet (2019) и перезапущенный под именем Pera в феврале 2022 года. Позволяет хранить, покупать и обменивать алго, токены и NFT. Исходный код мобильного приложения открыт.",
+  "descriptionLong": "Pera Wallet развивается командой Pera при поддержке Algorand Foundation и Borderless Capital — в 2023 году Foundation привлёк команду для ускорения роста экосистемы, и только за 2023 год было заявлено более 1 млн новых установок. Возможности: хранение и переводы ALGO и ASA-токенов, обмены, NFT; в 2025 году запущена первая для Algorand схема самохранимого кошелька с passkey-доступом, в 2026-м — Shared Accounts (нативный мультисиг, позволяющий нескольким участникам совместно управлять одним аккаунтом). Исходники мобильного приложения опубликованы (perawallet/pera-react-native, Apache-2.0) вместе с SDK для подключения dApp (Pera Connect, WalletConnect). В App Store приложение получает очень высокие оценки (около 4.9), но количество оценок невелико и различается по регионам. Работает только с сетью Algorand.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "sourceUrl": "https://github.com/perawallet/pera-react-native",
+  "developer": "Pera Wallet",
+  "developerCountry": null,
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "cryptoSupport",
+   "stakingDeFi",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "WalletConnect"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.9,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Petra",
+  "slug": "petra",
+  "website": "https://petra.app",
+  "category": "crypto",
+  "descriptionShort": "Petra — самохранимый (self-custodial) кошелёк блокчейна Aptos от Aptos Labs, выпущенный вместе с запуском сети в 2022 году (первоначально как Aptos Wallet). Доступен как браузерное расширение и мобильное приложение. Особенность — «Keyless»-аккаунты со входом через Google/Apple без сид-фразы.",
+  "descriptionLong": "Petra позволяет хранить и переводить активы Aptos, собирать NFT и подключаться к приложениям экосистемы Aptos; поддерживает необычную для кошельков схему Keyless-аккаунтов, где вход выполняется через существующие учётные записи (Google, Apple), а ключи и мнемоника шифруются на устройстве пользователя. Исходный код приложения не опубликован — на GitHub у Aptos Labs ведётся только публичный трекер задач (aptos-labs/petra-wallet). В Google Play у приложения оценка 4.5 (около 2940 отзывов, более 100 тыс. установок), в App Store — около 4.8 при малом числе оценок; среди жалоб пользователей — периодические сбои Android-версии (например, белый экран при запуске). Подходит пользователям экосистемы Aptos, включая новичков благодаря входу без сид-фразы.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Aptos Labs",
+  "developerCountry": "США",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 4.5,
+  "ratingsCount": 2940,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Slush",
+  "slug": "slush",
+  "website": "https://slush.app",
+  "category": "crypto",
+  "descriptionShort": "Slush — самохранимый кошелёк сети Sui от Mysten Labs, компании-разработчика блокчейна Sui; ранее носил название Sui Wallet. Позиционируется как «суперприложение» экосистемы: покупка, продажа, обмен и стейкинг SUI, работа с токенами и NFT. Доступен на iOS, Android и как браузерное расширение.",
+  "descriptionLong": "Slush объединяет прежний официальный Sui Wallet и продукт Stashed в единое приложение (объединение и ребрендинг завершены в апреле 2025 года). Кошелёк некастодиальный: пользователь держит ключи, централизованного хранилища средств нет; заявлены покупка, обмен и стейкинг SUI напрямую из приложения. Mysten Labs — оригинальный разработчик блокчейна Sui, что делает Slush «официальным» кошельком сети. В App Store оценка около 4.1 (236 оценок), в Google Play около 4.2. Исходный код приложения не опубликован. Подходит пользователям экосистемы Sui; для других блокчейнов не предназначен.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Mysten Labs",
+  "developerCountry": "США",
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.1,
+  "googlePlayRating": 4.2,
+  "ratingsCount": 236,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Suiet",
+  "slug": "suiet",
+  "website": "https://suiet.app",
+  "category": "crypto",
+  "descriptionShort": "Suiet — некастодиальный кошелёк сети Sui с акцентом на простоту и приватность: разработчик заявляет принцип «ничего не отслеживаем» и хранение данных на устройстве пользователя. Основная форма — браузерное расширение; выпущен в 2022 году. Один из популярных кошельков экосистемы Sui наряду со Slush.",
+  "descriptionLong": "Suiet (произносится «свит») позволяет покупать, продавать и управлять SUI-токенами и NFT, чеканить NFT прямо из кошелька и получать тестовые токены в один клик; заявлены биометрическая защита (TouchID/FaceID), «zero-trust»-архитектура, шифрование по умолчанию и отсутствие какого-либо трекинга пользователей. Сайт проекта утверждает, что код «открыт с первого дня» и доступен для аудита на GitHub, однако публичный репозиторий с основной кодовой базой кошелька в организации suiet обнаружить не удалось — открыты лишь SDK и вспомогательные компоненты (wallet-kit и др., MIT), поэтому основную кодовую базу считать публично доступной нельзя. Дата первого публичного выпуска по сайту — около сентября 2022 года. Точных данных о числе пользователей нет.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Suiet",
+  "developerCountry": null,
+  "yearCreated": 2022,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Nightly",
+  "slug": "nightly",
+  "website": "https://nightly.app",
+  "category": "crypto",
+  "descriptionShort": "Nightly — мультичейн-кошелёк, поддерживающий более 90 сетей, включая Solana, Aptos, Sui, NEAR, Polkadot, Movement и Ethereum. Доступен как мобильное приложение и браузерное расширение. Делает ставку на новые сети и кроссчейн-операции.",
+  "descriptionLong": "Nightly позволяет покупать, обменивать криптовалюту и «зарабатывать» (стейкинг) с кроссчейн-транзакциями более чем в 35 сетях, а также отслеживать токены и NFT по всем подключённым сетям. Кошелёк некастодиальный; распространяется через Chrome Web Store (оценка 4.9 при более чем 1 тыс. отзывов), Google Play и App Store — в последних двух выборки оценок малочисленны, стабильного среднего привести нельзя. Разработчик — команда Nightly; публичный репозиторий приложения не обнаружен, открытого кода нет. Точных данных о числе пользователей нет. Подходит пользователям сразу нескольких новых блокчейнов, которым нужен один кошелёк вместо отдельных приложений.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Nightly",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "multiCurrency",
+   "stakingDeFi"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Glow",
+  "slug": "glow",
+  "website": "https://glow.xyz",
+  "category": "crypto",
+  "descriptionShort": "Glow — мобильный кошелёк экосистемы Solana с упором на простоту и дружелюбный интерфейс, выпущенный в конце 2021 года. Позволяет управлять активами и NFT, отправлять и получать SOL. Есть расширение для браузера и Glow ID — вход в приложения через социальные аккаунты.",
+  "descriptionLong": "Glow позиционировался как максимально простой кошелёк Solana: установка «за секунды», удобная работа с монетами и коллекционными предметами (NFT), сжигание спам-токенов с возвратом SOL, система идентификации Glow ID для входа в dApp. Доступны приложения для iOS и Android и расширение для Chrome/Firefox. Для интеграции в dApp опубликован открытый SDK glow-js (сам кошелёк закрыт). По данным сторонних обзоров, кошелёк продолжает работать и доступен в магазинах, но темп обновлений заметно снизился — последняя версия iOS-приложения относится к 2024 году, поэтому статус активной разработки неочевиден. Точных данных о числе пользователей нет; подходит новичкам в Solana, но с оговоркой о замедлившейся поддержке.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Glow",
+  "developerCountry": null,
+  "yearCreated": 2021,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "unknown",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Yoroi Wallet",
+  "slug": "yoroi-wallet",
+  "website": "https://yoroi-wallet.com",
+  "category": "crypto",
+  "descriptionShort": "Yoroi is a light non-custodial wallet for Cardano from EMURGO, one of the founders of the Cardano blockchain, released in 2019. It is available as a Chrome/Firefox extension and mobile apps, supporting ADA, Cardano assets, the Ergo network, and ADA staking. In April 2026 the app was rebranded as SecondFi, and in July 2026 EMURGO announced the wallet's complete shutdown following a hack.",
+  "descriptionLong": "Yoroi is a 'light' Cardano client: it does not require downloading the entire blockchain and works as a browser extension (Chrome, Firefox) and a mobile app; it also supports the Ergo network. It lets you store and transfer ADA and tokens, participate in ADA staking for rewards, and store NFTs. The project has been developed by EMURGO since 2019; the source code is open (the Emurgo/yoroi repository, Apache-2.0), with the latest releases (v7.0.5) in March 2026. The wallet is known for password and biometric support.\n\nIn April 2026 (announced at Money20/20, per EMURGO's press release of 22 April 2026), the app was rebranded as SecondFi — a 'neofinance' multichain platform supporting over 10,000 assets (the com.emurgo package was retained, while the official website continued to be called Yoroi). In June 2026, a transaction-signing vulnerability allowed attackers to drain roughly 16 million ADA (~$2.4–2.6 million) from 374 addresses, and on 6–7 July 2026 EMURGO announced the complete shutdown of SecondFi and Yoroi: normal operation will not resume even after audits are complete, with activity limited to reimbursing affected users. The Cardano community also noted confusion over legitimate sources for reinstalling. There is no precise data on the number of users.",
+  "pricingModel": "free",
+  "priceDetails": "For free",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "sourceUrl": "https://github.com/Emurgo/yoroi",
+  "developer": "EMURGO",
+  "developerCountry": null,
+  "yearCreated": 2019,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual",
+   "investors"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "stakingDeFi",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "no",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "Rebranded to SecondFi (2025-11) then wound down by EMURGO after a security incident; last release v5.9 (2025-06); no v7.0.5 exists.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

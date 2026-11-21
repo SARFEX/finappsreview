@@ -1,0 +1,716 @@
+[
+  {
+    "name": "Wisesheets",
+    "slug": "wisesheets",
+    "website": "https://www.wisesheets.io",
+    "category": "investments",
+    "descriptionShort": "Wisesheets — аддон для Excel и Google Sheets, который подтягивает финансовые данные по акциям, ETF, криптовалютам и форексу прямо в электронные таблицы. Пользователь строит собственные модели и скринеры с помощью функций вроде =WISEPRICE(). Рассчитан на частных инвесторов и аналитиков, предпочитающих работать в таблицах.",
+    "descriptionLong": "Аддон подтягивает в Excel и Google Sheets финансовую отчётность (отчёт о прибылях, баланс, денежный поток) с историей до 20 лет (в более ранних материалах компания заявляла 30+ лет), ключевые метрики и коэффициенты, цены, дивиденды, данные по криптовалютам и опционам по более чем 50 000 тикеров; есть скрининг и готовые шаблоны (DCF-модели, списки наблюдения, трекеры опционов). Работает по подписке сразу в обеих таблицах; компания заявляет более 70 000 пользователей с момента запуска, 370 млн запросов данных в месяц и пользователей в более чем 40 странах (на сайте — более 80 000 инвесторов). Команда базируется в Торонто (Канада), основатель и CEO — Гильермо Вальес; в июле 2026 запущены публичный финансовый API и MCP-сервер для разработчиков и ИИ-агентов. Ограничения: это не самостоятельное приложение, а надстройка к таблицам — без навыков работы с Excel/Google Sheets польза ограничена; интерфейс на английском; точный действующий прайс и год основания компании напрямую не подтверждены.",
+    "pricingModel": "subscription",
+    "priceDetails": "Подписка; тарифы от менее $10/мес (годовые планы от ~$60 по обзорам марта 2026), старшие тарифы до ~$50/мес; точный прайс на wisesheets.io напрямую не подтверждён",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Wisesheets",
+    "developerCountry": "Канада",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "multiCurrency",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "dataExport": "yes",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схема проверена скриптом (поля/типы/allowedValues валидны). Веб-проверка: пресс-релиз GlobeNewswire/Yahoo (март 2026) — Торонто, Канада, основатель Guillermo Valles, 70k+ пользователей, 50k+ тикеров; GlobeNewswire (июль 2026) — запуск публичного API и MCP-сервера. Исправлено: developerCountry null→Канада; api unknown→yes; features: удалён offlineMode (нигде не подтверждён, аддон работает на онлайн-данных); dataStorage local→both (Excel локально, Google Sheets в облаке); priceDetails уточнён по пресс-релизам. Сомнительно: точные тарифы не подтверждены (wisesheets.io из сети проверки недоступен — таймауты); форекс/мультивалютность и наличие пробного периода напрямую не подтверждены; год основания не найден; deviceSync=no оставлено (аддон сам не синхронизирует данные, их хранит таблица пользователя).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://www.wisesheets.io/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "VectorVest",
+    "slug": "vectorvest",
+    "website": "https://www.vectorvest.com",
+    "category": "investments",
+    "descriptionShort": "VectorVest — платформа анализа и прогнозирования акций, ежедневно оценивающая тысячи бумаг США и других рынков по системе рейтингов Value, Safety и Timing (VST) с итоговой рекомендацией Buy/Sell/Hold. Ориентирована на активных частных инвесторов. Отличается собственным закрытым алгоритмом оценки вместо голых графиков.",
+    "descriptionLong": "Система разработана математиком доктором Бартом ДиЛиддо; первый коммерческий продукт вышел в 1988 году, компания VectorVest, Inc. сегодня базируется в Корнелиусе, Северная Каролина (США). Каждый день анализируются более 9500 американских акций (с международными рынками — свыше 18000); ключевые индикаторы — Relative Value (потенциал роста против доходности корпоративных облигаций AAA), Relative Safety (риск по истории цен и волатильности) и Timing; платформа также рассчитывает рекомендованные стоп-цены. Доступна через веб-платформу и настольные инструменты, по подписке с 30-дневным пробным периодом за $9.95. Ограничения: высокая цена по меркам розничных сервисов, агрессивный маркетинг заявленной доходности (компания ссылается на бэктест со средней годовой доходностью около 56,79%), закрытая методология.",
+    "pricingModel": "subscription",
+    "priceDetails": "Пробный период 30 дней — $9.95; Basic ~$69/мес; Enhanced ~$99/мес; Premium ~$149/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "VectorVest, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 1988,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "windows"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Канада",
+      "Европа",
+      "Австралия"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена (поля, типы, allowedValues, platforms непусты, features в списке). Веб-проверка не проводилась: мобильные приложения VectorVest, актуальность тарифов ($69/$99/$149) и заявленная доходность 56,79% не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://www.vectorvest.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "ChartMill",
+    "slug": "chartmill",
+    "website": "https://www.chartmill.com",
+    "category": "investments",
+    "descriptionShort": "ChartMill — онлайн-скринер акций США, Канады и Европы с более чем 230 критериями фильтрации по фундаментальным и техническим показателям. Включает графики, списки наблюдения, оповещения и идеи для сделок. Подходит активным частным инвесторам, выбирающим акции вручную.",
+    "descriptionLong": "Сервис позволяет комбинировать критерии по движению цены, относительной силе, фундаментальным показателям, финансовой отчётности и отчётностям компаний; есть анализ рыночных паттернов, списки наблюдения, алерты и новый AI Screening Builder (бета) для поиска акций на естественном языке. Доступен бесплатный тариф с ограничениями, полная функциональность — по подписке (премиум-план по данным обзоров около $29.97/мес, есть месячная и годовая оплата). Платформа работает в браузере; отдельные мобильные приложения не заявлены. Разработчик — европейская команда, однако юридические реквизиты и год запуска в ходе проверки надёжно подтвердить не удалось.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (ограниченный); Premium ~$29.97/мес, есть годовая оплата; точные тарифы на сайте",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": null,
+    "developerCountry": null,
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Канада",
+      "Европа"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: тариф ~$29.97/мес, разработчик (developer=null) и год запуска не перепроверены; pricingUrl=null — отдельная страница тарифов не искалась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "WallStreetZen",
+    "slug": "wallstreetzen",
+    "website": "https://www.wallstreetzen.com",
+    "category": "investments",
+    "descriptionShort": "WallStreetZen — платформа исследования акций для частных инвесторов, занятых рынком неполный рабочий день. Присваивает каждой бумаге Zen Score (1–100) и рейтинги Zen Ratings на основе 115 квантифицированных факторов, а также оценивает брокеров и действия аналитиков и инсайдеров. Базовые рейтинги бесплатны, полная модель — по подписке.",
+    "descriptionLong": "Сервис объединяет фундаментальный анализ, скринеры, отслеживание оценок аналитиков и инсайдерских сделок; Zen Ratings позиционируются как модель, отбирающая акции с высоким потенциалом роста (компания заявляет среднюю доходность около 32% по акциям с рейтингом A с 2003 года). Отдельно издаётся информационный бюллетень Zen Investor. Тарифы: бесплатный Basic и Premium ($19.50/мес при годовой оплате, ~$234/год — по обзору 2026 года и справке сервиса). Контактный адрес в политике конфиденциальности — Гонконг (Цим-Ша-Цуй); год основания по независимым источникам не подтверждён (встречается дата около 2020 года); собственных мобильных приложений нет, работает в браузере с мобильной версией сайта.",
+    "pricingModel": "freemium",
+    "priceDetails": "Basic — бесплатно; Premium $19.50/мес при годовой оплате (~$234/год); по обзору 2026 — $1 пробный период и 90-дневная гарантия возврата",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "WallStreetZen",
+    "developerCountry": "Гонконг",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схема валидна. Веб-проверка: политика конфиденциальности wallstreetzen.com подтверждает контактный адрес в Гонконге (developerCountry подтверждена, из описания убрано «требует подтверждения»); справка help.wallstreetzen.com — нативных приложений нет, platforms=web верно; цена Premium $19.50/мес при годовой оплате подтверждена обзором PortfolioGlance (2026) и статьёй справки. Сомнительно: год основания (около 2020 — из каталогов, не подтверждено), $1 триал и 90-дневная гарантия — по стороннему обзору, не по официальной странице.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Simply Wall St",
+    "slug": "simply-wall-st",
+    "website": "https://simplywall.st",
+    "category": "investments",
+    "descriptionShort": "Simply Wall St — визуальная платформа исследования акций, известная фирменными «снежинками» (Snowflake): шестигранными диаграммами, суммирующими ценность, перспективы, историю, финансовое здоровье и дивиденды компании. Охватывает более 50000 компаний по мировым рынкам. Рассчитана на частных долгосрочных инвесторов без финансового образования.",
+    "descriptionLong": "Компания основана в 2014 году в Сиднее (Австралия) предпринимателем Элом Бентли. Сервис превращает фундаментальные данные в структурированные визуальные отчёты, списки наблюдения и скринеры; монетизация — по модели freemium (бесплатный тариф и платные планы, по обзорам — от ~$10/мес, ~$120/год; исторически уровни Free, Plus, Premium), без опоры на рекламу. Доступна через браузер и мобильные приложения, синхронизирующиеся с аккаунтом; компания заявляет более 7 млн инвесторов по миру. Ограничения: анализ строится на готовых количественных шаблонах и не заменяет глубокую фундаментальную работу; для трейдинга и технического анализа мало приспособлена.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; платные планы от ~$10/мес (~$120/год) — Plus и Premium",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Simply Wall St Pty Ltd",
+    "developerCountry": "Австралия",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "ipados"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "sharedAccess"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: рейтинги 4.6/4.6, userScale 1M-10M и фича sharedAccess не перепроверены.",
+    "appStoreRating": 4.6,
+    "googlePlayRating": 4.6,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://simplywall.st/plans",
+    "minRequirements": null
+  },
+  {
+    "name": "Danelfin",
+    "slug": "danelfin",
+    "website": "https://danelfin.com",
+    "category": "investments",
+    "descriptionShort": "Danelfin — ИИ-платформа анализа акций, ежедневно обрабатывающая более 10000 метрик на бумагу и присваивающая каждой акции и ETF AI Score от 1 до 10 — вероятность обгона рынка в ближайшие 3 месяца. Охватывает акции США и Европы и американские ETF. Адресована розничным инвесторам и финтех-компаниям (отдельные API-планы).",
+    "descriptionLong": "Компания основана в 2018 году в Испании Томашем Диаго, Гильермо Фернандесом и Аароном Гонсалесом; в июне 2024 года привлекла €2 млн. Сервис публикует историю эффективности своих рейтингов, поддерживает списки наблюдения и подбор портфеля по рейтингам; доступны веб-платформа, мобильные приложения и API для разработчиков (ранжирование, рейтинги). Платные планы стартуют примерно с $29/мес или $264/год при годовой оплате; есть отдельные API-планы. Ограничения: методология ИИ-скоринга непрозрачна для пользователя, анализ сфокусирован на коротком трёхмесячном горизонте, что подходит не всякому долгосрочному инвестору.",
+    "pricingModel": "subscription",
+    "priceDetails": "Платные планы от ~$29/мес или ~$264/год; отдельные API-планы; наличие бесплатного тарифа не подтверждено",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Danelfin",
+    "developerCountry": "Испания",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "aiAssistant",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "Европа"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: api=yes, тарифы ~$29/мес, платформы ios/android и данные об основании (Испания, 2018) не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://danelfin.com/plans-pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Moby",
+    "slug": "moby",
+    "website": "https://moby.co",
+    "category": "investments",
+    "descriptionShort": "Moby — мобильное приложение инвестиционных исследований, сочетающее ИИ и команду аналитиков с опытом работы в хедж-фондах: готовые инвестиционные идеи, модельные портфели и ежедневные обзоры рынка по акциям и криптовалютам. Рассчитано на розничных инвесторов. Ключевое отличие — компактные «разборы» вместо длинных отчётов.",
+    "descriptionLong": "Приложение основано около 2019 года в США выходцами из хедж-фондов и технологических компаний. Бесплатный уровень даёт ежедневные рыночные обновления и часть идей; Premium (по данным магазинов приложений ~$199.95/год в США, регулярно встречаются промо — год за $99) открывает подборки идей аналитиков, модельные портфели и полный контент. Приложение доступно на iOS и Android, заявлено более миллиона установок в Google Play и несколько миллионов пользователей суммарно. Ограничения: это сервис готовых идей, а не инструмент собственного анализа; качество рекомендаций не гарантируется, а промо-цены отличаются от базовых.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный уровень; Premium ~$199.95/год (промо-предложения от $99/год)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Moby",
+    "developerCountry": "США",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "cryptoSupport",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: userScale 1M-10M опирается на 1M+ установок в Google Play и заявления компании — не перепроверено; платформы и цены (~$199.95/год, промо $99) не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Charlie",
+    "slug": "charlie",
+    "website": "https://stockcard.io",
+    "category": "investments",
+    "descriptionShort": "Charlie — ИИ-ассистент анализа акций платформы Stock Card: структурированные карточки компаний по десятишаговой системе (фундаменталы, оценка, движение цены) и скринеры на естественном языке. Создан для розничных инвесторов, которым нужна простая дорожная карта исследования акции. Развивается командой Stock Card после её перехода к ИИ-продукту.",
+    "descriptionLong": "Платформа Stock Card выросла из краудфандингового стартапа; в конце 2024 года команда объявила о фокусе на Charlie — ИИ-ассистенте, отвечающем на вопросы об акциях в рамках последовательного фреймворка анализа. Доступны веб-платформа, бесплатный тариф и платные уровни; по сторонним обзорам планы стоят примерно Plus ~$22/мес, Pro ~$59/мес, Elite ~$134/мес, при этом актуальные цены не подтверждены официальной страницей тарифов в ходе проверки. Точный год запуска и юридические реквизиты компании надёжно не установлены. Продукт подходит новичкам, которым нужен пошаговый разбор компаний; для профессионального анализа данных и бэктестов он не предназначен.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Plus ~$22/мес; Pro ~$59/мес; Elite ~$134/мес (по сторонним обзорам, не подтверждено)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Stock Card",
+    "developerCountry": "США",
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: цены Plus/Pro/Elite остались по сторонним обзорам (собственной страницы тарифов не найдено), сайт stockcard.io и привязка бренда Charlie к Stock Card не перепроверены; yearCreated неизвестен (null).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Tykr",
+    "slug": "tykr",
+    "website": "https://tykr.com",
+    "category": "investments",
+    "descriptionShort": "Tykr — скринер акций с образовательной составляющей, который присваивает каждой бумаге простой вердикт «On Sale», «Watch» или «Overpriced» и оценку безопасности по алгоритму, вдохновлённому стоимостным инвестированием Уоррена Баффета. Охватывает более 50 000 акций, свыше 1 500 ETF и криптовалюты. Адресован новичкам в стоимостном инвестировании.",
+    "descriptionLong": "Продукт основан Шоном Теппером; компания Tykr LLC зарегистрирована в Пьюоки, Висконсин (США), веб-приложение запущено в 2020 году, мобильные приложения на iOS и Android вышли в 2024-м. Сервис объясняет, почему акция дешёва или переоценена (критерии и «4M»: Мотивация, Стены помощи, Разум, Цена), и когда стоит рассматривать покупку/продажу; охват — более 50 000 акций, свыше 1 500 ETF и криптовалюты, есть портфельный трекер, алерты и ИИ-помощник (AI Investing Helper). Доступен как веб-приложение (app.tykr.com) и мобильные приложения; на тарифах доступно подключение 1–5 брокеров из более чем 25 поддерживаемых. Тарифы по странице pricing (проверено в ноябре 2026): Premium $14.99/мес или $99.99/год; Premium Plus $49.99/мес или $399.99/год; Advanced $119.99/мес или $999.99/год; на каждом плане 30-дневный пробный период и 30-дневная гарантия возврата денег. Ограничения: упрощённая методика не заменяет полноценного фундаментального анализа, технический анализ и трейдинг почти не затронуты.",
+    "pricingModel": "subscription",
+    "priceDetails": "Premium $14.99/мес или $99.99/год; Premium Plus $49.99/мес или $399.99/год; Advanced $119.99/мес или $999.99/год; 30-дневный пробный период и 30-дневная гарантия возврата",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tykr LLC (Sean Tepper)",
+    "developerCountry": "США",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы",
+      "студенты"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "cryptoSupport",
+      "gamification",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США",
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: схема валидна. Веб-проверка tykr.com/pricing (страница обновлена 2026-07): подтверждены тарифы (Premium $14.99/мес или $99.99/год; Premium Plus $49.99/$399.99; Advanced $119.99/$999.99), 30-дневный триал и гарантия, платформы «Web App + Mobile App (iOS и Android)» — в platforms добавлен ios (был пропущен), подключение 25+ брокеров и AI Investing Helper (добавлен aiAssistant в features). Crunchbase: Tykr LLC, запуск веб-версии 2020 — yearCreated подтверждён. Сомнительно: конкретные имена брокеров для integrations на странице тарифов не названы (integrations оставлен пустым); фича gamification не перепроверялась.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://tykr.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Portfolio Visualizer",
+    "slug": "portfolio-visualizer",
+    "website": "https://www.portfoliovisualizer.com",
+    "category": "investments",
+    "descriptionShort": "Portfolio Visualizer — онлайн-набор инструментов количественного анализа портфелей: бэктесты взаимных фондов, ETF и акций, факторный регрессионный анализ (модели типа Фамы-Френча), симуляция Монте-Карло, оптимизация и тактическое распределение активов. Ориентирован на самостоятельных частных инвесторов и консультантов. Отличается глубиной аналитики и бесплатным базовым доступом.",
+    "descriptionLong": "Инструмент запущен около 2014 года Туомо Лампиненом; сайт работал под управлением Silicon Cloud Technologies LLC, которая была приобретена компанией SRL Global (Лондон). Возможности включают бэктестирование портфелей с ребалансировкой и денежными потоками, факторную регрессию, симуляции Монте-Карло для пенсионного планирования, оптимизацию и тактические модели распределения активов. Модель freemium: бесплатный аккаунт с ограничениями (в частности, история бэктеста около 10 лет, что вызвало недовольство пользователей), платные планы Pro около $30/мес для полного доступа. Работает в браузере. Ограничения: интерфейс технически насыщен и требует понимания статистики; для трейдинга в реальном времени не предназначен.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (ограниченная история ~10 лет); платные планы около $30/мес (Pro)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Silicon Cloud Technologies LLC (SRL Global)",
+    "developerCountry": "США",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: покупка SRL Global, тариф ~$30/мес и ограничение бесплатной истории ~10 лет не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": "https://www.portfoliovisualizer.com/subscription",
+    "minRequirements": null
+  },
+  {
+    "name": "Portfolio Charts",
+    "slug": "portfolio-charts",
+    "website": "https://portfoliocharts.com",
+    "category": "investments",
+    "descriptionShort": "Portfolio Charts — независимый бесплатный сайт с бэктестами исторических стратегий индексного инвестирования: доходность, просадки, безопасные ставки изъятия и пенсионный анализ. Ведёт его один инженер под псевдонимом Tyler, публикующий данные с 2015 года. Адресован долгосрочным buy-and-hold инвесторам, выбирающим портфель на десятилетия.",
+    "descriptionLong": "Сайт предлагает профессионального уровня бэктесты диверсифицированных портфелей с историческими данными с 1970 года: расчёт безопасных ставок изъятия (SWR), анализ просадок и времени до восстановления, библиотеку известных портфелей (включая авторские Golden Butterfly и Pinwheel, а также Permanent Portfolio, All-Weather, Three-Fund и другие). Данные можно пересчитывать в покупательную способность разных стран с локальными ETF. Инструменты бесплатны, без подписки и рекламы; методология публично документирована. Ограничения: набор тикеров и период данных ограничены (с 1970 года), нет поддержки индивидуальных акций и живых котировок, сайт ориентирован на изучение стратегий, а не на повседневное ведение портфеля.",
+    "pricingModel": "free",
+    "priceDetails": "Полностью бесплатно; отдельных платных тарифов не заявлено",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tyler (Portfolio Charts)",
+    "developerCountry": "США",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "retirementPlanning",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: модель free без рекламы, авторство (Tyler, 2015) и данные с 1970 года не перепроверены.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "testfolio",
+    "slug": "testfolio",
+    "website": "https://testfol.io",
+    "category": "investments",
+    "descriptionShort": "testfolio — веб-бэктестер портфелей из ETF, акций, фондов и пользовательских серий данных: сравнение распределений активов, ребалансировка, денежные потоки, тактические стратегии, оптимизация и пенсионные симуляции Монте-Карло. Зарекомендовал себя среди самостоятельных инвесторов на Reddit (r/LETFs, r/Bogleheads) как бесплатная альтернатива Portfolio Visualizer. Основная часть функций остаётся бесплатной, есть платные тарифы Pro.",
+    "descriptionLong": "Сервис поддерживает бэктесты с моделированием ребалансировки и вводов/выводов, исторические метрики риска и доходности, анализ плечевых ETF (LETF), Signal Analyzer для исследования форвардной доходности и пенсионный анализ с симуляциями Монте-Карло (перцентили, изъятия, денежные потоки). В независимом сравнении бэктестеров (апрель 2025) testfolio показал наименьшие отклонения от эталонного расчёта на Python — вместе с PortfolioMetrics. Платформа выросла из бесплатного инструмента (заметную известность получил примерно в 2023–2024) и позже ввёл платные уровни Pro/Pro+; базовый доступ бесплатен. Разработчик не раскрывает личность публично и общается с пользователями через сабреддит r/Testfolio; год запуска и юридические данные не подтверждены.",
+    "pricingModel": "freemium",
+    "priceDetails": "Базовый инструмент бесплатен; платные тарифы Testfolio Pro / Pro+ (точные цены не подтверждены)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": null,
+    "developerCountry": null,
+    "yearCreated": null,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "portfolioAnalytics",
+      "reportsAndCharts",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Контроль 2026-11-01: структурная проверка по схеме пройдена. Веб-проверка не проводилась: цены Pro/Pro+ разработчиком не публикуются — priceDetails без валюты корректен; личность разработчика не раскрыта, developer=null оправдан.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "community"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

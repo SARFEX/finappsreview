@@ -1,0 +1,263 @@
+{
+ "texts": [
+  {
+   "a": "splitwise",
+   "b": "tricount",
+   "why": "For trips where some participants won't install anything, Tricount is the easier pick: the app is free with no ads or limits, and members can be added to a count without installing it. Splitwise, the classic shared-bill tracker, instead keeps a running who-owes-whom ledger across groups and adds a web version to iOS and Android. Price is the sharpest split: Tricount costs nothing, while Splitwise Pro runs $2.99–4.99 per month (about $39.99 a year) to unlock receipt scanning, charts and automatic currency conversion. Store ratings point the same way: Tricount holds 4.8 on the App Store and 4.9 on Google Play (280k ratings) versus Splitwise's 4.01 and 4.0 (195k).",
+   "verdict": "Pick Tricount for occasional trips, dinners and shared flats where you want a free, ad-free mobile splitter; take Splitwise when you need a web dashboard and a long-lived balance history across many groups.",
+   "keyDifferences": [
+    "Price: Tricount is fully free with no ads or limits; Splitwise locks receipt scanning, charts and currency conversion behind Pro at $2.99–4.99/month (~$39.99/year)",
+    "Platforms: Splitwise adds a web version to iOS and Android; Tricount is mobile-only",
+    "Ratings: Tricount averages 4.8–4.9 across the stores with 280k ratings; Splitwise sits at 4.0–4.01 with 195k",
+    "Offline: Tricount's card lists offline mode; Splitwise runs on cloud sync without one"
+   ],
+   "pickAIf": "your group keeps long-running who-owes-whom balances and you want to manage them from the web as well as phones.",
+   "pickBIf": "you want a zero-cost, ad-free expense splitter that participants can join without installing anything.",
+   "description": "Splitwise vs Tricount: a freemium shared-expense ledger with a web version against a free, ad-free mobile counter with no limits. Compare pricing and ratings.",
+   "faq": [
+    {
+     "q": "Is Tricount really free?",
+     "a": "Yes — no ads, subscriptions or daily limits, with its costs covered after purchasing by bunq. Splitwise's groups and mutual debts are free too, but Pro features (receipt scanning, charts, automatic currency conversion) run $2.99–4.99/month in-app or about $39.99/year."
+    },
+    {
+     "q": "Do my friends need to install anything?",
+     "a": "Not for Tricount — participants join without installing the app. Splitwise works through shared groups in the app or on the web, so members typically install or log in."
+    },
+    {
+     "q": "Which has receipt scanning?",
+     "a": "Splitwise — receipt scanning belongs to its Pro tier. Tricount's card lists manual entry with multi-currency and reports but no scanning."
+    }
+   ]
+  },
+  {
+   "a": "settle-up",
+   "b": "splid",
+   "why": "A one-time $3.99 Splid Plus removes the group limits for good, while Settle Up gates its full version behind a recurring Premium subscription (Basic stays free with ads and restrictions). Settle Up answers with reach: Android, iOS and the web, plus a public API and even Bitcoin Lightning support, while Splid stays on iOS and Android only. Splid's counter is offline work — you can create an offline group and sync it later — and a higher App Store score, 4.9 versus Settle Up's 4.82, though from far fewer ratings (4,200 against 50,779).",
+   "verdict": "Buy Splid if you split costs away from the internet (camping, road trips) and dislike subscriptions; choose Settle Up when synced access from phones and the web matters more than a one-off payment.",
+   "keyDifferences": [
+    "Pricing: Splid Plus is a single $3.99 purchase; Settle Up Premium is a subscription with an ad-supported free Basic tier",
+    "Platforms: Settle Up runs on Android, iOS and the web; Splid is available on mobile only",
+    "Offline: Splid supports fully offline groups synced later; Settle Up is built around cloud sync between members",
+    "Adoption: Settle Up counts 50,779 ratings at 4.8–4.82; Splid has 4,200 ratings but a higher 4.9 App Store score"
+   ],
+   "pickAIf": "your group logs expenses from phones and desktops and wants the app to suggest who should pay next.",
+   "pickBIf": "you need an offline-ready splitter with a one-time payment instead of a recurring subscription.",
+   "description": "Settle Up vs Splid: subscription-based shared expenses with web and API against a $3.99 one-time splitter that works offline. Compare platforms and prices.",
+   "faq": [
+    {
+     "q": "Which works fully offline?",
+     "a": "Splid — you can create an offline group and sync it later; it is built for splitting expenses without a connection. Settle Up syncs expenses between group members and suggests who should pay next, which assumes connectivity."
+    },
+    {
+     "q": "What do the paid tiers cost?",
+     "a": "Splid Plus is a one-time $3.99 (a 2-Groups option is $2.99). Settle Up's basic version is free with ads and restrictions, and Premium is a subscription with prices shown in the app (including a group option, from 2025)."
+    },
+    {
+     "q": "Which has a public API?",
+     "a": "Settle Up — it exposes a public API alongside Bitcoin Lightning support. Splid sticks to its app experience on iOS and Android."
+    }
+   ]
+  },
+  {
+   "a": "expensify",
+   "b": "sap-concur",
+   "why": "Per-member flat rates meet per-report billing: Expensify charges $5 per member on Collect and $18 on Control ($36 pay-per-use, down to $9 with the Expensify Card), while SAP Concur bills about $7 per Base expense report and $11 per Plus report, with Premium quoted per deal. Expensify also keeps a free plan for individuals with unlimited SmartScan receipt scanning; Concur publishes no free tier at all. Scale differs as much as price: Expensify serves everyone from freelancers to large companies in 200+ countries, while Concur is the enterprise T&E suite wired into SAP ERP/S/4HANA with corporate travel and invoice processing.",
+   "verdict": "Take Expensify for a fast-moving team that wants free individual scanning and predictable per-seat costs; take SAP Concur when enterprise travel, requests and SAP ERP integration justify per-report fees.",
+   "keyDifferences": [
+    "Price model: Expensify charges per member ($5 Collect, $18 Control on annual billing); Concur charges per finished report (~$7 Base, ~$11 Plus)",
+    "Free tier: Expensify has a free individual plan with unlimited SmartScan; SAP Concur lists no free plan",
+    "Enterprise depth: Concur integrates with SAP ERP/S/4HANA and covers travel, requests and invoices; Expensify pairs scanning with cards, invoicing and bill pay in 200+ countries"
+   ],
+   "pickAIf": "your team wants receipt scanning on a free plan and per-seat pricing that stays predictable as it grows.",
+   "pickBIf": "your enterprise needs travel, requests and invoice workflows inside SAP ERP with approval chains billed per report.",
+   "description": "Expensify vs SAP Concur: per-member pricing with a free SmartScan plan against per-report enterprise billing inside SAP landscapes. Compare costs and coverage.",
+   "faq": [
+    {
+     "q": "Which is the enterprise choice?",
+     "a": "SAP Concur — travel, requests and invoice processing inside SAP ERP/S/4HANA-class landscapes, priced about $7 per expense report on Base and $11 on Plus. Expensify serves everyone from freelancers to large companies through self-serve per-member plans."
+    },
+    {
+     "q": "Which opens free?",
+     "a": "Expensify: Submit is free for individuals with unlimited SmartScan, then Collect $5 and Control $18 per member monthly on annual billing. SAP Concur has no free tier and quotes Premium through sales."
+    },
+    {
+     "q": "Is either open source?",
+     "a": "Expensify publishes its source code; SAP Concur is closed, enterprise software."
+    }
+   ]
+  },
+  {
+   "a": "ramp",
+   "b": "brex",
+   "why": "Both platforms start free, but the paid paths split: Ramp Plus costs $15 per user per month plus a platform fee on a base that lives off card interchange, while Brex Premium is $12 per user and reviews mention a roughly $50,000 minimum balance. Scope differs too — Ramp bundles unlimited virtual and physical cards, travel, bill pay and an AI credited with about 5% average savings; Brex pairs its cards with business banking on one platform — budgets, procurement and bill pay included — and enforces spending policies in real time. Geography can decide it: Ramp's cards are issued across four regions — the US, Canada, the UK and the wider EEA — with Enterprise adding local currency in 30+ countries, while Brex's card names no region list.",
+   "verdict": "Ramp fits teams in its four card regions that want spend management on a free, interchange-funded platform; Brex suits funded startups holding large balances that want banking and cards in one place.",
+   "keyDifferences": [
+    "Paid tier: Ramp Plus is $15/user/month plus a platform fee; Brex Premium is $12/user/month with a reported ~$50k minimum balance",
+    "Business model: Ramp's base package is free and funded by card interchange; Brex stacks banking, cards and budgets starting from a free Essentials tier",
+    "Footprint: Ramp issues cards in four regions (US, Canada, UK, EEA) with 30+ local currencies on Enterprise; Brex publishes no region list",
+    "Automation: Ramp's AI is credited with ~5% average savings; Brex enforces spending policies in real time"
+   ],
+   "pickAIf": "your company operates in Ramp's four card regions and wants core spend management free with AI-flagged savings.",
+   "pickBIf": "your startup keeps a large cash balance and wants business banking, corporate cards and procurement on one platform.",
+   "description": "Ramp vs Brex: interchange-funded free spend management against banking-first corporate cards with a $12 Premium tier. Compare pricing, features and regions.",
+   "faq": [
+    {
+     "q": "Ramp or Brex for a startup's cards?",
+     "a": "Both target startups, differently: Brex issues higher-limit cards with no personal guarantee plus business banking, budgets, procurement and bill pay — Essentials at zero, Premium at $12 per user monthly — a tier that reviews associate with an about-$50,000 minimum balance. Ramp pairs free cards and platform with AI savings detection claiming an average 5%, and Plus at $15/user/month plus a platform fee."
+    },
+    {
+     "q": "Which requires a minimum balance?",
+     "a": "Brex's Premium, per third-party reviews — around $50,000. Ramp lists no minimum balance; its costs are the Plus subscription and platform fee."
+    },
+    {
+     "q": "Which has AI features?",
+     "a": "Ramp — AI-driven savings detection is a headline capability. Brex automates spending policies in real time rather than advertising an AI assistant."
+    }
+   ]
+  },
+  {
+   "a": "invoice-fly",
+   "b": "bookipi",
+   "why": "If you send only a few invoices a month, Bookipi's free tier (about 3 invoices per 30 days) may cover you, while Invoice Fly offers a trial and then paid plans. Once you pay, the math: Invoice Fly runs $8.99 weekly or $98.99 yearly on the website ($12.99 monthly in the App Store), Bookipi $12.99 monthly or $129.99 yearly. Both cover iOS, Android, iPadOS and web with payment acceptance, but Bookipi adds GST support, Tap to Pay and AI generators for websites and contracts, while Invoice Fly leans to contractors with signatures, receipt scanning and time tracking. The rating bases also differ: Invoice Fly shows 226,711 ratings at 4.75/4.7 versus Bookipi's 82,585 at 4.89/4.7.",
+   "verdict": "Choose Invoice Fly for contractor-style estimates and invoicing with signatures and time tracking at $98.99/year; choose Bookipi for a free monthly invoice allowance with GST and Tap to Pay.",
+   "keyDifferences": [
+    "Free use: Bookipi allows about 3 invoices per 30 days for free; Invoice Fly gives a trial, then paid plans from $8.99/week",
+    "Paid pricing: Invoice Fly is $98.99/year (or $12.99/month in the App Store); Bookipi is $129.99/year or $12.99/month",
+    "Extras: Bookipi adds GST, Tap to Pay and AI website/contract generators; Invoice Fly adds signatures, receipt scanning and time tracking",
+    "Audience: Invoice Fly targets contractors and tradespeople; Bookipi targets small businesses built around card payments"
+   ],
+   "pickAIf": "you are a contractor who needs estimates, signatures and time tracking built into the invoice flow.",
+   "pickBIf": "you send few invoices each month and want free GST-ready invoicing with card and Tap to Pay acceptance.",
+   "description": "Invoice Fly vs Bookipi: a trial-based contractor invoicing app against a freemium platform with GST and Tap to Pay. Compare plans, prices and rating bases.",
+   "faq": [
+    {
+     "q": "How do their pricing models differ?",
+     "a": "Invoice Fly charges a trial-then-subscription: $8.99/week or $98.99/year on the web (the App Store also shows $12.99/month). Bookipi is freemium — about 3 free invoices per 30 days, then $12.99/month or $129.99/year (plus 10% GST in Australia)."
+    },
+    {
+     "q": "Which supports Tap to Pay?",
+     "a": "Bookipi — card payments including Tap to Pay sit beside GST support in its Australian invoicing app. Invoice Fly accepts payments too but highlights templates, receipt scanning and signatures."
+    },
+    {
+     "q": "Who is each built for?",
+     "a": "Invoice Fly targets contractors and tradespeople with mobile invoice and estimate building. Bookipi targets small businesses and freelancers and is adding AI tools — website, contract and business-plan generators."
+    }
+   ]
+  },
+  {
+   "a": "billdu",
+   "b": "vyapar",
+   "why": "Two regional small-business suites meet here: Billdu grew out of Slovakia's miniFaktúra and sells Lite–Premium at $4.99–19.99 per month on annual billing, while Vyapar is one of India's most used billing apps (10M+ Google Play installs) with Silver–Gold plans at ₹3,399–4,299 plus GST per year and international tiers from $79.99/year. Vyapar keeps a free basic mobile version; Billdu allows only a 7-day trial (30 days via Google Play). Platforms diverge too: Billdu runs on Android, iOS, iPadOS and the web, Vyapar pairs its mobile apps with a Windows desktop program — and Vyapar's Google Play score is 4.9 from 198,000 ratings against Billdu's 4.7.",
+   "verdict": "Pick Billdu for a European micro-business that invoices across phone and web with estimates and inventory; pick Vyapar for an Indian shop that needs GST billing, reports and a Windows desktop app.",
+   "keyDifferences": [
+    "Market focus: Vyapar is built around Indian GST billing with 10M+ installs; Billdu serves European micro-businesses from Slovakia",
+    "Pricing: Billdu Lite–Premium costs $4.99–19.99/month billed annually; Vyapar Silver–Gold runs ₹3,399–4,299 + GST/year, international from $79.99/year",
+    "Free use: Vyapar keeps a free basic mobile tier; Billdu limits you to a 7-day trial (30 days on Google Play)",
+    "Platforms: Billdu covers Android, iOS, iPadOS and web; Vyapar adds a Windows desktop app"
+   ],
+   "pickAIf": "your business bills clients in Europe from phone or web and wants estimates, inventory and receipt scanning.",
+   "pickBIf": "you run an Indian small business that needs GST invoices, inventory and reports with a Windows desktop option.",
+   "description": "Billdu vs Vyapar: a Slovak invoicing and estimates suite against an Indian GST billing app with 10M+ installs. Compare pricing, platforms and free tiers.",
+   "faq": [
+    {
+     "q": "Which app handles Indian GST billing?",
+     "a": "Vyapar — one of India's most widely used billing apps (10M+ installs) with GST invoices, inventory and business reports. Billdu is a European product from Slovakia without GST-specific tooling."
+    },
+    {
+     "q": "What does Vyapar cost?",
+     "a": "Silver: ₹3,399/year on desktop or ₹3,999 for desktop plus mobile; Gold: ₹3,699 and ₹4,299 respectively, all plus GST; international plans from $79.99/year. Billdu's Lite starts at $7.99/month ($4.99 annually) after a 7-day trial (30 days on Google Play)."
+    },
+    {
+     "q": "Which runs on Windows?",
+     "a": "Both: Vyapar ships a Windows desktop app alongside Android and iOS; Billdu runs on iOS, Android and the web."
+    }
+   ]
+  },
+  {
+   "a": "fakturoid",
+   "b": "fakturownia",
+   "why": "Which one fits depends on your tax office: Fakturoid calculates Czech taxes and contributions and exports to Czech accounting software, while Fakturownia builds Polish VAT invoices with KSeF integration included free in every tariff. The free tiers differ — Fakturoid's Zdarma plan covers up to 5 clients, Fakturownia's free plan up to 3 invoices per month — and so do paid steps: 199–519 Kč per month (halved on annual payment) versus roughly 9.99–22.77 zł. Fakturoid also ships Android and iOS apps alongside the web, while Fakturownia stays web-only. Both services include a 30-day trial.",
+   "verdict": "Choose Fakturoid if you are a Czech freelancer or small firm that wants taxes counted, reminders and mobile apps; choose Fakturownia if you invoice in Poland and need KSeF in every plan.",
+   "keyDifferences": [
+    "Localization: Fakturoid handles Czech taxes, contributions and accounting exports; Fakturownia covers Polish VAT with free KSeF in all tariffs",
+    "Free tier: Fakturoid's Zdarma plan covers up to 5 clients; Fakturownia's free plan covers up to 3 invoices per month",
+    "Price steps: Fakturoid 199–519 Kč/month (halved on annual payment) versus Fakturownia's ~9.99–22.77 zł",
+    "Platforms: Fakturoid adds Android and iOS apps; Fakturownia is web-only"
+   ],
+   "pickAIf": "you run a Czech business and want an invoicing service that counts taxes and syncs with Czech accounting.",
+   "pickBIf": "you invoice on the Polish market and want KSeF without extra fees even on the cheapest plan.",
+   "description": "Fakturoid vs Fakturownia: Czech invoicing with tax calculation against Polish VAT invoices with free KSeF in all plans. Compare tiers, prices and platforms.",
+   "faq": [
+    {
+     "q": "Which country is each service for?",
+     "a": "Fakturoid is Czech — built for OSVČ (self-employed) and small firms, able to calculate taxes and contributions and export to Czech accounting programs. Fakturownia is Polish — VAT invoices with KSeF integration free in every tariff."
+    },
+    {
+     "q": "What do their free tiers allow?",
+     "a": "Fakturoid's Zdarma plan covers up to 5 clients. Fakturownia's free plan covers up to 3 invoices per month."
+    },
+    {
+     "q": "How much are the paid plans?",
+     "a": "Fakturoid: Na lehko 199 Kč/month (99 Kč annual), up to Na maximum 519 Kč/month (259 Kč), VAT included, 30-day trial. Fakturownia: Start about 9.99 zł/month, Standard about 22.77 zł, senior packages from about 8 zł annually, also 30 days free."
+    }
+   ]
+  },
+  {
+   "a": "gnucash",
+   "b": "manager",
+   "why": "Since 1998 GnuCash has shipped as free GPL software, and Manager's desktop edition is free too — with no time, usage or ad limits — so the real split is scope and deployment. GnuCash covers personal finance plus small-business accounting with investment tracking, bank reconciliation and budgets, fully offline on Windows, macOS, Linux and Android. Manager answers with payroll, multi-currency, dozens of interface languages and three shapes: a free desktop app, a free self-hosted Server edition whose source carries the FSL-1.1-Apache-2.0 license, and a flat-rate cloud plan for unlimited users and businesses.",
+   "verdict": "GnuCash suits a single user who wants investments and statement reconciliation offline at zero cost; Manager fits a small company that needs payroll, several users and an optional hosted cloud.",
+   "keyDifferences": [
+    "Deployment: Manager offers a free desktop app, a free self-hosted Server and a flat $59/month cloud; GnuCash is an offline desktop program with an Android companion",
+    "Scope: GnuCash adds investment tracking and bank reconciliation; Manager adds payroll and a multi-user cloud with unlimited businesses",
+    "License: GnuCash is GPL free software; Manager's Server source is published under FSL-1.1-Apache-2.0 alongside a paid cloud edition"
+   ],
+   "pickAIf": "you want personal or small-business books with investments and reconciliation, offline and for free.",
+   "pickBIf": "you need payroll, several users and a hosted or self-hosted server on top of a free desktop app.",
+   "description": "GnuCash vs Manager: GPL offline accounting with investment tracking against a free desktop app with payroll and a flat-rate cloud. Compare scope and licenses.",
+   "faq": [
+    {
+     "q": "Is GnuCash really free?",
+     "a": "Yes — free software under the GPL since 1998, with no paid tier. Manager is free too on desktop and self-hosted Server; only its hosted cloud edition is a paid flat-rate plan."
+    },
+    {
+     "q": "Which tracks investments?",
+     "a": "GnuCash — investment tracking sits beside budgets and bank reconciliation. Manager answers with payroll, multi-currency and unlimited businesses; investments are not in its feature set."
+    },
+    {
+     "q": "Can I use either on a phone?",
+     "a": "GnuCash has an Android companion next to Windows, macOS and Linux builds. Manager runs on desktop and as a web app — no native mobile client."
+    }
+   ]
+  },
+  {
+   "a": "frappe-books",
+   "b": "akaunting",
+   "why": "Desktop-first or browser-first is the fork in the road: Frappe Books runs offline on Windows, macOS and Linux from a local database, while Akaunting lives in the browser as a web app you can self-host or rent. Cost splits just as clearly: Frappe Books is entirely free and open source with no paid plans, whereas Akaunting is open-core — self-hosted Standard costs nothing but Premium, Elite and Ultimate run $72, $168 and $684 per year (lifetime licenses $756–$7,224), and cloud plans span $12–218 per month. Feature emphasis differs too: Frappe Books covers double-entry books, invoices, inventory and P&L/balance-sheet reports; Akaunting adds payroll and budgeting, with paid modules in its App Store.",
+   "verdict": "Frappe Books fits freelancers and small firms that want fully free offline double-entry accounting on the desktop; Akaunting suits teams that prefer a browser app, self-hosting control and paid payroll or budgeting modules.",
+   "keyDifferences": [
+    "Cost: Frappe Books is free with no paid plans; Akaunting charges $72–$684/year self-hosted and $12–$218/month in the cloud",
+    "Platforms: Frappe Books is a desktop app for Windows, macOS and Linux working offline; Akaunting is web-only, self-hosted or cloud",
+    "License: Frappe Books is open source; Akaunting's source is under a Business Source License with paid modules",
+    "Features: Akaunting lists payroll and budgeting; Frappe Books focuses on double-entry accounting, invoices and standard financial reports"
+   ],
+   "pickAIf": "you want zero-cost, offline double-entry accounting that stays on your own desktop.",
+   "pickBIf": "you want browser-based books with self-hosting options and are ready to pay for premium modules.",
+   "description": "Frappe Books vs Akaunting: free offline desktop bookkeeping against a web app with paid self-hosted and cloud tiers. Compare costs, licenses and deployment.",
+   "faq": [
+    {
+     "q": "Which is a desktop app and which runs in the browser?",
+     "a": "Frappe Books is a desktop program for Windows, macOS and Linux on a local database. Akaunting is web software — self-hosted or used as a cloud service from $12/month."
+    },
+    {
+     "q": "How do their licenses differ?",
+     "a": "Frappe Books is genuinely open source with no paid plans. Akaunting publishes source under a Business Source License and sells app tiers — self-hosted Premium $72/year to Ultimate $684/year, with lifetime licenses available."
+    },
+    {
+     "q": "Which includes payroll?",
+     "a": "Akaunting — payroll is in its feature set (paid tiers). Frappe Books concentrates on invoicing, quotations, payments, inventory and standard reports."
+    }
+   ]
+  }
+ ]
+}

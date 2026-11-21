@@ -1,0 +1,240 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import logosManifest from "../../data/logos.json";
+import { CATEGORY_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
+import { CATEGORY_GUIDES } from '../../data/article-guides';
+import apps from '../../data/apps.json';
+import { getTops } from '../../data/curated';
+
+export function getStaticPaths() {
+  const byCategory = new Map<string, typeof apps>();
+  for (const app of apps) {
+    const c = app.category || 'unknown';
+    if (!byCategory.has(c)) byCategory.set(c, []);
+    byCategory.get(c)!.push(app);
+  }
+  return [...byCategory.entries()].map(([key, list]) => ({
+    params: { id: key },
+    props: {
+      list: list.sort((a, b) => a.name.localeCompare(b.name, 'en')),
+    },
+  }));
+}
+
+const { list } = Astro.props;
+const logoManifest = logosManifest.has;
+const logoFor = (slug) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
+const key = Astro.params.id as string;
+const label = CATEGORY_LABELS[key] ?? key;
+// Статьи-гайды по категории (обратная перелинковка из статей).
+const guides = CATEGORY_GUIDES[key] ?? [];
+
+// Топы, тематически связанные с категорией: в их редакционном срезе (order)
+// минимум два приложения этой категории. Перелинковка «категория → топы»,
+// детерминированная: по убыванию числа приложений среза, затем по слагу.
+const categorySlugs = new Set(list.map((a) => a.slug));
+const relatedTops = getTops()
+  .map((top) => {
+    const cut = Array.isArray(top.order) ? top.order : [];
+    const inCategory = cut.filter((s) => categorySlugs.has(s)).length;
+    return { top, inCategory };
+  })
+  .filter(({ inCategory }) => inCategory >= 2)
+  .sort((a, b) => b.inCategory - a.inCategory || a.top.slug.localeCompare(b.top.slug));
+
+// A–Z-группировка: Map «первая буква → приложения».
+const groups = new Map<string, typeof list>();
+for (const app of list) {
+  const letter = (app.name[0] ?? '#').toUpperCase();
+  if (!/[A-Z]/.test(letter)) continue;
+  if (!groups.has(letter)) groups.set(letter, []);
+  groups.get(letter)!.push(app);
+}
+const others = list.filter((a) => !/[A-Z]/.test((a.name[0] ?? '').toUpperCase()));
+const letters = [...groups.keys()];
+const platformsOf = (app: (typeof apps)[number]) =>
+  (Array.isArray(app.platforms) ? app.platforms : []).map((p) => PLATFORM_LABELS[p] ?? p).slice(0, 3);
+const priceOf = (app: (typeof apps)[number]) =>
+  app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : null;
+---
+<BaseLayout
+  title={`${label} — finance apps (${list.length})`}
+  description={`Apps in the “${label}” category: ${list.length} in total. Compare pricing, platforms and features.`}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: label, href: `/category/${key}/` },
+  ]}
+>
+  <h1>{label}</h1>
+  <p class="lead">{list.length} apps in the “{label}” category. Click an app for a full 42-criterion review.</p>
+
+  {/* Фильтр: ценообразование и open-source — vanilla JS, данные в data-атрибутах карточек. */}
+  <div class="filters" role="group" aria-label="Filter apps">
+    <button class="fchip on" data-f="pricing" data-v="all" type="button">All pricing</button>
+    <button class="fchip" data-f="pricing" data-v="free" type="button">Free</button>
+    <button class="fchip" data-f="pricing" data-v="freemium" type="button">Freemium</button>
+    <button class="fchip" data-f="pricing" data-v="subscription" type="button">Subscription</button>
+    <button class="fchip" data-f="pricing" data-v="onetime" type="button">One-time</button>
+    <button class="fchip" data-f="os" data-v="1" type="button">Open-source only</button>
+  </div>
+
+  {letters.length > 1 && (
+    <nav class="letter-nav" aria-label="Alphabetical index">
+      {letters.map((l) => <a href={`#letter-${l}`}>{l}</a>)}
+      {others.length > 0 && <a href="#letter-0-9">#</a>}
+    </nav>
+  )}
+
+  <div class="grid" id="appGrid">
+    {list.map((app) => (
+      <a
+        class="card app-card"
+        href={`/app/${app.slug}/`}
+        data-pricing={app.pricingModel ?? ''}
+        data-os={app.openSource === true ? '1' : '0'}
+      >
+        <span class="name-row">
+          {logoFor(app.slug) && <img class="thumb" src={logoFor(app.slug)} alt="" width="22" height="22" loading="lazy" />}
+          <span class="name">
+          {app.name}
+          {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+        </span>
+        <span class="desc">{app.descriptionShort}</span>
+        <span class="meta-row">
+          {priceOf(app) && <span class="chip">{priceOf(app)}</span>}
+          {platformsOf(app).map((p) => <span class="chip">{p}</span>)}
+          {app.openSource === true && <span class="chip accent">Open-source</span>}
+        </span>
+      </a>
+    ))}
+  </div>
+  {others.length > 0 && (
+    <div class="section">
+      <h2 id="letter-0-9">#</h2>
+      <div class="grid">
+        {others.map((app) => (
+          <a class="card app-card" href={`/app/${app.slug}/`}>
+            <span class="name">{app.name}</span>
+            <span class="desc">{app.descriptionShort}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+  {relatedTops.length > 0 && (
+    <div class="section">
+      <h2>Related tops</h2>
+      <p class="muted">
+        Curated lists with two or more apps from this category in their editorial ranking.
+      </p>
+      <ul class="crosslinks">
+        {relatedTops.map(({ top, inCategory }) => (
+          <li><a href={`/top/${top.slug}/`}>{top.title}</a> <span class="muted">({inCategory} apps here)</span></li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {guides.length > 0 && (
+    <div class="section">
+      <h2>Category guides</h2>
+      <ul class="crosslinks">
+        {guides.map((g) => (
+          <li><a href={`/articles/${g.slug}/`}>Guide: {g.title}</a></li>
+        ))}
+      </ul>
+    </div>
+  )}
+
+  <script>
+    (function () {
+      var state = { pricing: 'all', os: false };
+      var cards = document.querySelectorAll('#appGrid .app-card');
+      function apply() {
+        cards.forEach(function (c) {
+          var el = c;
+          var okPricing = state.pricing === 'all' || el.dataset.pricing === state.pricing;
+          var okOs = !state.os || el.dataset.os === '1';
+          el.style.display = okPricing && okOs ? '' : 'none';
+        });
+        document.querySelectorAll('.letter-nav a').forEach(function (a) {
+          var letter = a.getAttribute('href').replace('#letter-', '');
+          var section = document.getElementById('letter-' + letter);
+          if (!section) return;
+          var any = section.querySelectorAll('.app-card:not([style*="none"])').length > 0
+            || (letter === '0-9' && othersVisible());
+          a.style.display = any ? '' : 'none';
+        });
+        function othersVisible() {
+          return document.querySelectorAll('#letter-0-9 .app-card:not([style*="none"])').length > 0;
+        }
+      }
+      document.querySelectorAll('.fchip').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = b.dataset.f;
+          if (f === 'os') { state.os = !state.os; b.classList.toggle('on', state.os); }
+          else {
+            state.pricing = b.dataset.v;
+            document.querySelectorAll('.fchip[data-f="pricing"]').forEach(function (x) { x.classList.toggle('on', x === b); });
+          }
+          apply();
+        });
+      });
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  .crosslinks {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    line-height: 1.9;
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 14px;
+  }
+  .fchip {
+    font-family: inherit;
+    font-size: 12.5px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .fchip:hover { border-color: var(--accent-line); color: var(--text); }
+  .fchip.on {
+    color: var(--accent);
+    border-color: var(--accent-line);
+    background: var(--accent-soft);
+    font-weight: 600;
+  }
+  .letter-nav {
+    position: sticky;
+    top: 60px;
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 8px 10px;
+    margin: 0 0 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  .letter-nav a {
+    min-width: 26px;
+    text-align: center;
+    padding: 2px 4px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+    border-radius: 4px;
+  }
+  .letter-nav a:hover { color: var(--accent); background: var(--accent-soft); text-decoration: none; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+  .meta-row .chip { font-size: 10.5px; padding: 2px 7px; }
+</style>

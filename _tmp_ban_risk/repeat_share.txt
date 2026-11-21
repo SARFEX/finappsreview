@@ -1,0 +1,28 @@
+Share of each page (by chars in >=60-char sentences) that appears verbatim on >=2 pages:
+multiuser.txt   : 7121/102150 chars repeated = 7.0%
+cashflow.txt    : 2781/42325 chars repeated = 6.6%
+billreminder.txt: 6110/66254 chars repeated = 9.2%
+ai.txt          : 3004/21057 chars repeated = 14.3%
+retirement.txt  : 968/26811 chars repeated = 3.6%
+creditscore.txt : 1609/25034 chars repeated = 6.4%
+
+House-style recurring phrases per page (count):
+  'the text says so instead of'                 mult:0 cash:1 bill:0 ai.t:1 reti:0 cred:0
+  'smoothed over'                               mult:0 cash:0 bill:0 ai.t:0 reti:0 cred:1
+  'rather than smoothing'                       mult:0 cash:0 bill:0 ai.t:0 reti:0 cred:0
+  'the gap is documented'                       mult:0 cash:0 bill:1 ai.t:0 reti:0 cred:0
+  're-verified'                                 mult:1 cash:0 bill:3 ai.t:0 reti:0 cred:3
+  're-checked'                                  mult:3 cash:0 bill:3 ai.t:0 reti:0 cred:0
+  'fact-check'                                  mult:0 cash:0 bill:0 ai.t:1 reti:2 cred:1
+  'what it lacks'                               mult:4 cash:5 bill:4 ai.t:4 reti:4 cred:4
+  'why this top'                                mult:1 cash:1 bill:1 ai.t:1 reti:1 cred:1
+  'how were these apps picked'                  mult:1 cash:0 bill:1 ai.t:0 reti:0 cred:1
+  'the editorial cut'                           mult:1 cash:0 bill:1 ai.t:1 reti:0 cred:1
+  'treat it as'                                 mult:1 cash:0 bill:0 ai.t:1 reti:0 cred:0
+  'treat the'                                   mult:0 cash:0 bill:0 ai.t:1 reti:0 cred:0
+  'no indexable official page'                  mult:1 cash:0 bill:0 ai.t:0 reti:0 cred:0
+  'rest on the catalog'                         mult:0 cash:0 bill:0 ai.t:0 reti:0 cred:1
+  "follow the catalog's digests"                mult:0 cash:0 bill:2 ai.t:1 reti:0 cred:0
+  'not because of who built it'                 mult:1 cash:0 bill:0 ai.t:0 reti:0 cred:0
+  'one list, ranked by the editors'             mult:1 cash:1 bill:1 ai.t:1 reti:1 cred:1
+  'last updated: november 11, 2026'             mult:1 cash:1 bill:1 ai.t:1 reti:0 cred:1

@@ -1,0 +1,25 @@
+# зависимости
+node_modules/
+site/node_modules/
+
+# сборка и кэш Astro
+site/dist/
+site/.astro/
+
+# локальные артефакты воркфлоу-агентов
+.zcode/workflow-drafts/*.mjs
+*.log
+
+# отчёты прогонов (генерируются, не источник правды)
+site/seo-audit-report.json
+data-site/opinions-render-report.json
+data-site/opinions-report.json
+data-site/opinions-render-report.json
+
+# служебное
+.DS_Store
+Thumbs.db
+
+# temp-каталоги агентов
+.controller-tmp/
+.ctrl-b045/

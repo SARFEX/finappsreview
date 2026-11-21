@@ -1,0 +1,358 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import logosManifest from "../../data/logos.json";
+import { FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
+import { SITE } from '../../data/site-config';
+import apps from '../../data/apps.json';
+import { openSourceLabel } from '../../data/licenses';
+import { getComparePairs, getCompareGroups, getTops } from '../../data/curated';
+
+export function getStaticPaths() {
+  const bySlug = new Map(apps.map((a) => [a.slug, a]));
+  return getComparePairs().flatMap((pair) => {
+    const appA = bySlug.get(pair.aSlug);
+    const appB = bySlug.get(pair.bSlug);
+    if (!appA || !appB) return [];
+    return [
+      {
+        params: { pair: `${pair.aSlug}-vs-${pair.bSlug}` },
+        props: {
+          appA,
+          appB,
+          why: pair.why,
+          verdict: typeof pair.verdict === 'string' && pair.verdict.trim() !== '' ? pair.verdict : null,
+          keyDifferences: Array.isArray(pair.keyDifferences) ? pair.keyDifferences : [],
+          pickAIf: typeof pair.pickAIf === 'string' && pair.pickAIf.trim() !== '' ? pair.pickAIf : null,
+          pickBIf: typeof pair.pickBIf === 'string' && pair.pickBIf.trim() !== '' ? pair.pickBIf : null,
+          // Короткое редакционное meta description (150–160 знаков) из пакета
+          // compare-texts. Без него meta собирается из лида и режется на 300
+          // символах с «…» — машинный обрыв посреди предложения.
+          description:
+            typeof pair.description === 'string' && pair.description.trim() !== ''
+              ? pair.description.trim()
+              : null,
+          // FAQ страницы сравнения (3–5 вопросов) — из того же пакета compare-texts.
+          // Рендерится блоком внизу страницы и дублируется FAQPage JSON-LD в head.
+          faq: Array.isArray(pair.faq) ? pair.faq : [],
+        },
+      },
+    ];
+  });
+}
+
+const logoManifest = logosManifest.has;
+const logoFor = (slug) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
+const { appA, appB, why, verdict, keyDifferences, pickAIf, pickBIf, description, faq } = Astro.props;
+
+const isDefined = (v: unknown) =>
+  v !== null && v !== undefined && v !== 'unknown' && !(Array.isArray(v) && v.length === 0);
+
+const text = (v: unknown) => {
+  if (!isDefined(v)) return null;
+  return Array.isArray(v) ? v.join(', ') : String(v);
+};
+
+const platformLabels = (app: typeof appA) =>
+  (Array.isArray(app.platforms) ? app.platforms : []).map((p) => PLATFORM_LABELS[p] ?? p);
+
+const featureLabels = (app: typeof appA) =>
+  (Array.isArray(app.features) ? app.features : []).map((f) => FEATURE_LABELS[f] ?? f);
+
+const statusOf = (app: typeof appA) =>
+  app.status && app.status !== 'unknown' ? (STATUS_LABELS[app.status] ?? app.status) : null;
+
+const openSourceOf = (app: typeof appA) => openSourceLabel(app);
+
+const ratingOf = (app: typeof appA) => {
+  if (typeof app.appStoreRating !== 'number') return 'Not enough public ratings';
+  const count = typeof app.ratingsCount === 'number' ? ` · ${app.ratingsCount.toLocaleString('en-US')} ratings` : '';
+  return `${app.appStoreRating.toFixed(1)}/5${count} (App Store)`;
+};
+
+const factRow = (app: typeof appA, key: string) =>
+  isDefined((app as Record<string, unknown>)[key])
+    ? text((app as Record<string, unknown>)[key])
+    : null;
+
+const websiteOf = (app: typeof appA) =>
+  isDefined(app.website) && typeof app.website === 'string' ? app.website : null;
+
+interface Row {
+  label: string;
+  a: string | null;
+  b: string | null;
+  chipsA?: string[];
+  chipsB?: string[];
+  shared?: string[];
+}
+
+// Фичи-диф: уникальные — по колонкам, общие — одной смердженной строкой ниже.
+const featSet = (app: typeof appA) => new Set(Array.isArray(app.features) ? app.features : []);
+const fsA = featSet(appA);
+const fsB = featSet(appB);
+const uniqueA = [...fsA].filter((f) => !fsB.has(f)).map((f) => FEATURE_LABELS[f] ?? f);
+const uniqueB = [...fsB].filter((f) => !fsA.has(f)).map((f) => FEATURE_LABELS[f] ?? f);
+const sharedFeatures = [...fsA].filter((f) => fsB.has(f)).map((f) => FEATURE_LABELS[f] ?? f);
+
+const rows: Row[] = [
+  { label: 'Pricing', a: text(appA.priceDetails), b: text(appB.priceDetails) },
+  { label: 'Platforms', a: text(platformLabels(appA)), b: text(platformLabels(appB)) },
+  { label: 'Features', a: null, b: null, chipsA: uniqueA, chipsB: uniqueB },
+  { label: 'Shared features', a: null, b: null, shared: sharedFeatures },
+  { label: 'Bank sync', a: factRow(appA, 'bankSync'), b: factRow(appB, 'bankSync') },
+  { label: 'Data storage', a: factRow(appA, 'dataStorage'), b: factRow(appB, 'dataStorage') },
+  { label: 'Device sync', a: factRow(appA, 'deviceSync'), b: factRow(appB, 'deviceSync') },
+  { label: 'E2E encryption', a: factRow(appA, 'e2eEncryption'), b: factRow(appB, 'e2eEncryption') },
+  { label: 'Multi-user', a: factRow(appA, 'multiUser'), b: factRow(appB, 'multiUser') },
+  { label: 'Status', a: statusOf(appA), b: statusOf(appB) },
+  { label: 'Open source', a: openSourceOf(appA), b: openSourceOf(appB) },
+  { label: 'Rating', a: ratingOf(appA), b: ratingOf(appB) },
+];
+
+const siteA = websiteOf(appA);
+const siteB = websiteOf(appB);
+
+// --- Связь пары с топами (кластер топ↔пары): пары, входящие в редакционные
+// топы из data-site/compare-groups.json. Рендерим строку «Оба приложения
+// в топе …» со ссылками на страницы топов; у пар вне топов строки нет.
+const pairKey = [appA.slug, appB.slug].sort().join('|');
+const pairTops = getCompareGroups()
+  .filter((g) => g.pairs.some((p) => [p.a, p.b].sort().join('|') === pairKey))
+  .map((g) => getTops().find((t) => t.slug === g.top))
+  .filter((t) => Boolean(t)) as { slug: string; title: string }[];
+
+const pageJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: `${appA.name} vs ${appB.name} — comparison`,
+  description: why,
+  url: new URL(`/compare/${appA.slug}-vs-${appB.slug}/`, Astro.site).href,
+  about: [
+    { '@type': 'SoftwareApplication', name: appA.name, url: new URL(`/app/${appA.slug}/`, Astro.site).href },
+    { '@type': 'SoftwareApplication', name: appB.name, url: new URL(`/app/${appB.slug}/`, Astro.site).href },
+  ],
+};
+
+// FAQPage JSON-LD — только если у пары задан faq (как на страницах топов).
+const faqJsonLd =
+  Array.isArray(faq) && faq.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      }
+    : null;
+---
+<BaseLayout
+  title={`${appA.name} vs ${appB.name} — comparison | ${SITE.name}`}
+  description={description ?? `${appA.name} vs ${appB.name}: ${why}`}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Comparisons', href: '/compare/' },
+    { name: `${appA.name} vs ${appB.name}`, href: `/compare/${appA.slug}-vs-${appB.slug}/` },
+  ]}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(pageJsonLd)} />
+    {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
+  </Fragment>
+
+  <article>
+    <div class="app-header">
+      <h1>{appA.name} vs {appB.name}</h1>
+    </div>
+    {why && <p class="lead">{why}</p>}
+    {(siteA || siteB) && (
+      <p class="site-link">
+        Official websites:{' '}
+        {siteA && (
+          <a href={siteA} rel="nofollow noopener" target="_blank">{new URL(siteA).hostname.replace(/^www./, "")}</a>
+        )}
+        {siteA && siteB && ' · '}
+        {siteB && (
+          <a href={siteB} rel="nofollow noopener" target="_blank">{new URL(siteB).hostname.replace(/^www./, "")}</a>
+        )}
+      </p>
+    )}
+
+    {pairTops.length > 0 && (
+      <p class="muted top-note">
+        Both apps are featured in the {SITE.name} round-up{pairTops.length > 1 ? 's' : ''}:{' '}
+        {pairTops.map((t, i) => (
+          <>
+            {i > 0 && ' · '}
+            <a href={`/top/${t.slug}/`}>{t.title}</a>
+          </>
+        ))}
+        .
+      </p>
+    )}
+
+    {keyDifferences.length > 0 && (
+      <div class="section key-diffs">
+        <h2>Key differences</h2>
+        <ul>
+          {keyDifferences.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    <div class="section">
+      <h2>Comparison</h2>
+      <div class="table-scroll">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th scope="col">Criterion</th>
+            <th scope="col">
+              <a href={`/app/${appA.slug}/`}>{logoFor(appA.slug) && <img class="compare-logo" src={logoFor(appA.slug)} alt="" width="30" height="30" loading="lazy" />}{appA.name}</a>
+            </th>
+            <th scope="col">
+              <a href={`/app/${appB.slug}/`}>{logoFor(appB.slug) && <img class="compare-logo" src={logoFor(appB.slug)} alt="" width="30" height="30" loading="lazy" />}{appB.name}</a>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              <td colspan={row.shared ? 2 : undefined}>
+                {row.shared ? (
+                  <div class="tag-list">
+                    {row.shared.map((f) => <span class="chip">{f}</span>)}
+                  </div>
+                ) : row.chipsA ? (
+                  <div class="tag-list">
+                    {row.chipsA.map((f) => <span class="chip accent">{f}</span>)}
+                  </div>
+                ) : (
+                  row.a ?? '—'
+                )}
+              </td>
+              {!row.shared && (
+                <td>
+                  {row.chipsB ? (
+                    <div class="tag-list">
+                      {row.chipsB.map((f) => <span class="chip accent">{f}</span>)}
+                    </div>
+                  ) : (
+                    row.b ?? '—'
+                  )}
+                </td>
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    {(verdict || pickAIf || pickBIf) && (
+      <div class="section">
+        <h2>Who it fits</h2>
+        {verdict && <p>{verdict}</p>}
+        {pickAIf && <p>Pick {appA.name} if: {pickAIf}</p>}
+        {pickBIf && <p>Pick {appB.name} if: {pickBIf}</p>}
+      </div>
+    )}
+
+    {Array.isArray(faq) && faq.length > 0 && (
+      <div class="section">
+        <h2>FAQ</h2>
+        <div class="faq-list">
+          {faq.map((item) => (
+            <div class="faq-item">
+              <h3>{item.q}</h3>
+              <p>{item.a}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+    <p class="muted">
+      See the full reviews: {' '}
+      <a href={`/app/${appA.slug}/`}>{appA.name}</a> and{' '}
+      <a href={`/app/${appB.slug}/`}>{appB.name}</a>.
+    </p>
+  </article>
+
+  <p class="muted disclaimer">
+    This comparison was compiled by the {SITE.name} editorial team from public data; the order of participants
+    expresses no preference and is not a ranking. See the <a href="/about/">about the project</a> section for the methodology.
+    Links to official websites are nofollow. Data is collected from public sources and may become outdated;
+    verify prices and terms on official websites.
+  </p>
+
+  <style>
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      margin-top: 12px;
+    }
+    .compare-table th,
+    .compare-table td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .compare-table thead th {
+      background: var(--surface-2);
+      font-size: 16px;
+    }
+    .compare-table tbody th[scope='row'] {
+      color: var(--muted);
+      font-weight: 400;
+      white-space: nowrap;
+      width: 140px;
+    }
+    .compare-table td:nth-child(2),
+    .compare-table td:nth-child(3) {
+      width: calc((100% - 140px) / 2);
+    }
+    .key-diffs ul {
+      margin: 8px 0 0;
+      padding-left: 22px;
+    }
+    .key-diffs li {
+      margin: 4px 0;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .faq-item h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .faq-item p {
+      margin: 0;
+    }
+    .disclaimer {
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      margin-top: 40px;
+    }
+    @media (max-width: 640px) {
+      .compare-table tbody th[scope='row'] {
+        white-space: normal;
+        width: 90px;
+      }
+      .compare-table th,
+      .compare-table td {
+        padding: 8px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</BaseLayout>

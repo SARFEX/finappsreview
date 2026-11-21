@@ -1,0 +1,766 @@
+[
+  {
+    "name": "Dougs",
+    "slug": "dougs",
+    "website": "https://www.dougs.fr",
+    "category": "business-accounting",
+    "descriptionShort": "Dougs — французский онлайн-бухгалтер (expert-comptable en ligne) с мобильным приложением для ведения учёта «без бумажной волокиты». Предназначен для малого бизнеса, ИП и создаваемых компаний во Франции. Совмещает программу учёта с услугами реального бухгалтера и подачей деклараций.",
+    "descriptionLong": "Приложение Dougs позволяет вести бухгалтерию в реальном времени со смартфона: банковская синхронизация, выставление счетов и электронная фактуризация (e-facturation), загрузка документов, теледекларации (télédéclarations) и доступ к выделенному бухгалтеру. Сервис позиционируется как «100 % sans paperasse»; программа учёта сертифицирована DGFiP. Работает в облаке по подписке, есть 30-дневный бесплатный пробный период; также платная услуга онлайн-регистрации компании (цена на текущей странице тарифов не публикуется). Платформы: iOS, Android и веб.\nОграничения: сервис ориентирован только на Францию и французскую систему налогообложения; интерфейс на французском и английском. По данным dougs.fr и независимых обзоров 2026 года у Dougs около 49 000 клиентов; рейтинги в сторах высокие (около 4,7–4,8).",
+    "pricingModel": "subscription",
+    "priceDetails": "Пробный период 30 дней; Sociétés: Liberté от 79 € HT/мес, Sérénité от 99 € HT/мес, Exclusivité от 129 € HT/мес; Profession libérale (BNC): Essentiel 49 € HT/мес; доп. опции: расчёт зарплаты от 15 € HT/мес, e-commerce 10 € HT/мес, HR от 19 € HT/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Dougs",
+    "developerCountry": "Франция",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.36.1",
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры",
+      "бухгалтеры"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "bankReconciliation",
+      "reportsAndCharts",
+      "financialStatements",
+      "taxFiling"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "français",
+      "english"
+    ],
+    "regions": [
+      "Франция"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка всех 12 записей по schema/criteria.json — без ошибок. Веб-проверка: dougs.fr/tarifs — пакеты Sociétés от 79 € HT/мес, PL Essentiel 49 € HT/мес, триал 30 дней подтверждены; прежние «пакеты от 10 € и 19 €» в записи были ошибкой (это цены доп-опций) — priceDetails исправлен. Цена регистрации компании (150 €) на текущей странице тарифов не подтверждена — убрана из описания. Год: источники расходятся (основание 2015 / публичный запуск 2016) — оставлен 2016. Рейтинги AS 4.7 / GP 4.8 сходятся. Открытый код: публичного репозитория нет (поиск GitHub: 0 официальных), closed подтверждён.",
+    "appStoreRating": 4.71,
+    "googlePlayRating": 4.8,
+    "ratingsCount": 1009,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "phone",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.dougs.fr/tarifs",
+    "minRequirements": "iOS 16.4+; iPadOS 16.4+"
+  },
+  {
+    "name": "MyInvestor",
+    "slug": "myinvestor",
+    "website": "https://myinvestor.es",
+    "category": "investments",
+    "descriptionShort": "MyInvestor — испанский брокер-банк группы Andbank с мобильным приложением «Банк и инвестиции». Позволяет копить и инвестировать с телефона: индексные и активные фонды, акции и ETF, автоматизированные портфели (roboadvisor) от 150 € и процентный текущий счёт. Выделяется низкими комиссиями и отсутствием платы за хранение.",
+    "descriptionLong": "Приложение MyInvestor даёт доступ к фондам собственной управляющей компании Andbank Wealth Management и международных управляющих (от 1 €, без наценки платформы), к покупке акций и ETF с комиссией 0,12 % (минимум 1 € без Premium) и конвертацией валюты 0,30 %, а также к автоматизированным портфелям от 150 €. Есть текущий счёт без комиссий и дебетовая карта. Работает в облаке через аккаунт; платформы — iOS, Android и веб. Компания заявляет о более чем 1 миллионе клиентов (2026), на конец 2025 — 750 000 клиентов и объём бизнеса свыше 13,8 млрд €.\nОграничения: полноценная работа рассчитана на резидентов Испании; интерфейс на испанском и английском; оценка приложения в App Store относительно низкая (около 3,6).",
+    "pricingModel": "freemium",
+    "priceDetails": "Приложение и счёт — 0 €; фонды — без наценки платформы (от 1 €); акции/ETF 0,12 % за сделку (мин. 1 € без Premium); конвертация валюты 0,30 %; roboadvisor-портфели от 150 €",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "MyInvestor Banco S.A.",
+    "developerCountry": "Испания",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.134.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "español",
+      "english"
+    ],
+    "regions": [
+      "Испания"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: googlePlayRating=null при ratingsCount=4603 — источник счётчика неясен; комиссии и «1 млн клиентов» не перепроверены; pricingUrl=null, наличие отдельной страницы цен не подтверждено.",
+    "appStoreRating": 3.56,
+    "googlePlayRating": null,
+    "ratingsCount": 4603,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.4+; iPadOS 16.4+"
+  },
+  {
+    "name": "Renta 4",
+    "slug": "renta-4",
+    "website": "https://www.r4.com",
+    "category": "trading",
+    "descriptionShort": "Renta 4 — мобильное приложение испанского инвестиционного банка Renta 4 Banco для торговли и инвестиций. Даёт доступ к акциям, ETF, фондам, фиксированному доходу и пенсионным планам с реальными котировками. Сильная сторона — доступ к профессиональному брокеру Испании; ограничение — услуги сосредоточены на испанском рынке.",
+    "descriptionLong": "Приложение Renta 4 Banco позволяет покупать и продавать ценные бумаги, следить за портфелем и заказами, подключать котировки в реальном времени (1 или 5 позиций по подписке на сервис), а также оформлять фонды Renta 4 Gestora и международных управляющих. Отдельные приложения — R4 Pay (управление дебетовыми картами). Работает в облаке через брокерский счёт; платформы — iOS, Android и веб. Первое мобильное приложение для биржевых операций банк запустил в марте 2014 года; текущая версия приложения вышла в 2023 году.\nКомиссии: хранение (custodia) 0,40 % годовых + НДС (минимум 1,50 €/мес + НДС), сделки с испанскими акциями от 2 €, действует тариф «tarifa plana» с фиксированными ценами для сделок до 6000 €. Оценка приложения в сторах низкая (около 3 из 5).",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; хранение 0,40 %/год + НДС (мин. 1,50 €/мес + НДС); акции испанского рынка от 2 € за сделку; тариф tarifa plana для сделок до 6000 €; сервис котировок в реальном времени по подписке",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Renta 4 Banco S.A.",
+    "developerCountry": "Испания",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.9.0",
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "español",
+      "english"
+    ],
+    "regions": [
+      "Испания"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: pricingModel=free корректен только для самого приложения (торговые комиссии — в priceDetails); «tarifa plana до 6000 €» и версии 2.9.0 не перепроверены; Google Play рейтинг не заполнен, наличие приложения в Play не проверено.",
+    "appStoreRating": 3.04,
+    "googlePlayRating": null,
+    "ratingsCount": 253,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "phone"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  },
+  {
+    "name": "Contasimple",
+    "slug": "contasimple",
+    "website": "https://www.contasimple.com",
+    "category": "invoicing",
+    "descriptionShort": "Contasimple — облачное приложение фактуризации, учёта и налогов для испанских автономо (фрилансеров) и микробизнеса. Позволяет за секунды создавать счета, бюджеты и накладные, вести расходы и заполнять налоговые модели. Входит в французскую группу Cegid и поддерживает проверяемую электронную фактуру Verifactu.",
+    "descriptionLong": "Contasimple By Shine создаёт счета, бюджеты (presupuestos) и накладные с экспортом в PDF, ведёт учёт продаж и расходов, синхронизированный с бухгалтерией и налогами, и позволяет заполнять налоговые модели (303 ИВА, 130, 100, 115, 111, 347, 390 и др.). Есть сканирование счетов (OCR) и безлимитная проверяемая электронная фактуризация в старших тарифах. Работает в облаке; платформы — веб, iOS и Android; языки — испанский, каталанский, английский. Разработчик — Contasimple S.L. (группа Cegid); продукт создан около 2011–2012 годов испанской компанией Solinof.\nОграничения: система заточена под испанское налоговое законодательство; часть функций (OCR, подача моделей) доступна только в платных тарифах.",
+    "pricingModel": "freemium",
+    "priceDetails": "Básico — 0 €/мес; Professional — 19,95 €/мес (по акции 15,95 €/мес); Ultimate — до 500 счетов/год с полной поддержкой налоговых моделей; электронная фактура Verifactu в Professional и Ultimate без доплаты",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Contasimple S.L.",
+    "developerCountry": "Испания",
+    "yearCreated": 2011,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.24.2",
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "receiptScanning",
+      "taxEstimates",
+      "taxFiling",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": null,
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "español",
+      "català",
+      "english"
+    ],
+    "regions": [
+      "Испания"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: yearCreated=2011 при «около 2011–2012» в описании; принадлежность Cegid/Shine и тарифы с Verifactu не перепроверены; multiUser и bankSync оставлены null (не выяснено).",
+    "appStoreRating": 3.39,
+    "googlePlayRating": null,
+    "ratingsCount": 93,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.6+"
+  },
+  {
+    "name": "Cuéntica",
+    "slug": "cuentica",
+    "website": "https://cuentica.com",
+    "category": "invoicing",
+    "descriptionShort": "Cuéntica — испанское онлайн-приложение управления и фактуризации для автономо и малых компаний из Сарагосы. Позволяет выставлять счета без ограничений, регистрировать расходы, следить за поступлениями и платежами и автоматически готовить налоговые модели. Ценится за простоту и интуитивный интерфейс.",
+    "descriptionLong": "Cuéntica покрывает фактуризацию (свои шаблоны, логотип, электронный формат Facturae), учёт и классификацию расходов, пересылку билетов и счетов по email, контроль дебиторской и кредиторской задолженности. Модуль Fiscalidad автоматически генерирует готовые к подаче налоговые модели (130, 303, 390 и др.), а в варианте Fiscalidad Tutelada добавляется персональное консультирование; есть онлайн-оформлениеalta как автономо и синхронизация с банками в старших планах. Продукт — облачный веб-сервис (собственного мобильного приложения в App Store/Google Play не найдено); заявлен API для интеграций. Основана в Сарагосе, публичный запуск — февраль 2012 года.\nОграничения: только испанский рынок и испанское законодательство; синхронизация с банками и API — в старших тарифах.",
+    "pricingModel": "subscription",
+    "priceDetails": "Base — 15 €/мес; модуль Fiscalidad — +9 €/мес; Fiscalidad Tutelada (с консультациями) — 35 €/мес; по данным обзоров есть планы от 9 €/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Cuéntica",
+    "developerCountry": "Испания",
+    "yearCreated": 2012,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "invoicing",
+      "expenseTracking",
+      "incomeTracking",
+      "manualTransactions",
+      "taxFiling",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": null,
+    "api": "yes",
+    "languages": [
+      "español"
+    ],
+    "regions": [
+      "Испания"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: status=active не подтверждён по вебу; «планы от 9 €/мес по обзорам» противоречат Base 15 €/мес и не подтверждены; multiUser=shared, cashflowForecast=partly, api=yes не перепроверены. Платформа web-only согласуется с отсутствием приложения в сторах (по данным исследователя).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "phone",
+      "email",
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Bit2Me",
+    "slug": "bit2me",
+    "website": "https://bit2me.com",
+    "category": "crypto",
+    "descriptionShort": "Bit2Me — испанская криптоплатформа с приложением для покупки, продажи и хранения криптовалют. Поддерживает более 400 криптоактивов, обмен в один клик, портфель и историю операций, а также бесплатные переводы между пользователями через Bit2Me Pay. Первая испанская платформа, получившая регистрацию как провайдер криптоуслуг и лицензию MiCA.",
+    "descriptionLong": "Приложение Bit2Me позволяет обменивать криптовалюты в один клик, управлять портфелем и историей транзакций, использовать кошелёк с полным функционалом и сервис Bit2Me Pay (бесплатные переводы между пользователями до 2000 € в криптоэквиваленте). Для активных трейдеров есть Bit2Me Pro с пониженными комиссиями. Платформа регулируется как CASP (лицензия MiCA, ранее — регистрация в Банке Испании, первая в Испании в феврале 2022); заявлено более 1,3 млн зарегистрированных пользователей. Приложения на iOS и Android; языки — испанский, английский, немецкий, французский, польский, португальский. Компания Bit2Me (Bitcoinforme S.L.) основана в Мадриде в 2014 году.\nОграничения: пользователи в отзывах отмечают, что фактические комиссии при покупке бывают выше заявленных «до 0,95 %»; это прежде всего брокерская платформа, а не биржа с книгой ордеров (для неё есть Bit2Me Pro).",
+    "pricingModel": "freemium",
+    "priceDetails": "Приложение бесплатно; комиссия покупки/продажи до 0,95 % (зависит от объёма); Bit2Me Pro — пониженные комиссии; Bit2Me Pay — переводы до 2000 € без комиссии",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bit2Me (Bitcoinforme S.L.)",
+    "developerCountry": "Испания",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.77.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "español",
+      "english",
+      "deutsch",
+      "français",
+      "polski",
+      "português"
+    ],
+    "regions": [
+      "ЕС"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнение: certifications содержит регуляторные лицензии (MiCA/CASP, регистрация в Банке Испании), а не сертификаты безопасности по схеме (SOC 2, ISO 27001…) — оставлено как официально заявленное соответствие, формально спорно. userScale=1M-10M опирается на заявление о 1,3 млн пользователей.",
+    "appStoreRating": 4.47,
+    "googlePlayRating": null,
+    "ratingsCount": 3822,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "MiCA (лицензия CASP)",
+      "регистрация провайдера криптоуслуг в Банке Испании"
+    ],
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "InbestMe",
+    "slug": "inbestme",
+    "website": "https://www.inbestme.com",
+    "category": "investments",
+    "descriptionShort": "InbestMe — испанский робо-эдвайзер (агентство ценностей под надзором CNMV № 272) с приложением для инвестирования «на автопилоте». Формирует персонализированные портфели индексных фондов и ETF по анкете риск-профиля, включая ESG-портфели и пенсионные планы. Выделяется низкими комиссиями и пионерской ролью в ESG-инвестировании в Испании.",
+    "descriptionLong": "После онлайн-анкеты риск-профиля InbestMe формирует и ребалансирует автоматизированные портфели (до 16 фондов), включая индексные, облигационные, ESG и целевые портфели (Cartera Objetivo), а также пенсионные планы (совместно с управляющей GVC Gaesco). Приложение показывает состав портфеля по классам активов и его рост; работает в облаке через аккаунт, платформы — iOS, Android и веб. Компания InbestMe Europe, A.V., S.A. зарегистрирована в CNMV 24.02.2017. Кастодиан — Interactive Brokers.\nКомиссии: управление 0,12–0,25 % в целевых портфелях плюс кастодия до 0,11 % (Interactive Brokers); максимальная совокупная комиссия около 0,41 %; пенсионные планы от 0,60 %. Ограничения: приложение рассчитано на испанский рынок, интерфейс в App Store — английский (Android — испанский), число оценок невелико.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссия за управление 0,12–0,25 % (по типу портфеля) + кастодия до 0,11 %; максимум около 0,41 % капитала; пенсионные планы — от 0,60 %",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "InbestMe Europe, A.V., S.A.",
+    "developerCountry": "Испания",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "6.1.0",
+    "status": "active",
+    "audience": [
+      "инвесторы",
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "portfolioAnalytics",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Interactive Brokers"
+    ],
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "english",
+      "español"
+    ],
+    "regions": [
+      "Испания",
+      "ЕС"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: yearCreated=2017 — это дата регистрации в CNMV, а не обязательно год первой версии приложения; комиссии 0,12–0,25 % + кастодия не перепроверены; мало оценок (48) — рейтинги нестабильны.",
+    "appStoreRating": 4.4,
+    "googlePlayRating": null,
+    "ratingsCount": 48,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.4+; iPadOS 16.4+"
+  },
+  {
+    "name": "buddy UniCredit",
+    "slug": "buddy-unicredit",
+    "website": "https://www.buddy.unicredit.it",
+    "category": "payments",
+    "descriptionShort": "buddy UniCredit (ранее buddybank) — цифровое банковское подразделение UniCredit с приложением для текущего счёта, карт и трейдинга. Позиционируется как «разговорный банк» с поддержкой живого чата и телефона 24/7. Подходит тем, кто хочет полностью мобильный банк от крупной итальянской группы.",
+    "descriptionLong": "Приложение buddy UniCredit открывает текущий счёт с ежемесячным каноне (есть варианты с нулевым каноне), включает дебетовую карту MyOne, платежи, сбережения и управление финансами из приложения, а также сервис buddy @you для записи к консультантам сети UniCredit. Есть ценный биржевой счёт (conto titoli) для онлайн-торговли — в промо 2026 года комиссия за сделки через интернет 0,10 %. Фирменная черта — живая (не бот) поддержка в чате и по телефону круглосуточно, 7 дней в неделю. Приложение на iOS и Android; buddybank был запущен как первый «conversational bank» Италии в начале 2018 года (проект анонсирован в феврале 2016-го), позже переименован в buddy.\nОграничения: обслуживание только в Италии; в отзывах критикуют работу клиентской поддержки; рейтинг на Android (около 3,9) заметно ниже, чем на iOS.",
+    "pricingModel": "subscription",
+    "priceDetails": "Текущий счёт с ежемесячным каноне (есть варианты с каноне 0 €); дебетовая карта MyOne включена; торговые комиссии через интернет 0,10 % (промо 16.02.2026–30.06.2026)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "UniCredit S.p.A.",
+    "developerCountry": "Италия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.76.4",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "italiano",
+      "english"
+    ],
+    "regions": [
+      "Италия"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: ребрендинг buddybank → buddy (название актуально, но не перепроверено); промо-комиссия 0,10 % (16.02.2026–30.06.2026) не подтверждена; userScale=1M-10M — косвенная оценка.",
+    "appStoreRating": 4.5,
+    "googlePlayRating": 3.89,
+    "ratingsCount": 76147,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "phone"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  },
+  {
+    "name": "Flowe",
+    "slug": "flowe",
+    "website": "https://www.flowe.com",
+    "category": "payments",
+    "descriptionShort": "Flowe — цифровое платёжное приложение итальянской Banca Mediolanum (società benefit), запущенное в июне 2020 года как конкурент Revolut и N26. Предлагало платёжный счёт, дебетовую карту, уведомления о тратах и «устойчивые» финансы. Позднее розничный сервис был свёрнут: компания продана и переориентирована на Banking-as-a-Service.",
+    "descriptionLong": "Flowe выпускала платёжный счёт (conto di pagamento) с виртуальной дебетовой картой и мобильным приложением: оплата «в один тап», push-уведомления о списаниях, биометрия для онлайн-платежей, блокировка карты и месячные лимиты расходов; была также бесплатная карта для подростков и тариф Flowe Fan с нулевым каноне. На старте (июнь 2020) сервис имел около 15 000 пользователей. Компания Flowe S.p.A. — società benefit группы Banca Mediolanum.\nСтатус: розничный «челленджер-банк» закрыт — компания несла убытки (30 млн € в 2023, 23 млн € в 2024, 8,4 млн € в 2025) и была продана словенскому Dinit примерно за 500 000 €; сайт flowe.com теперь позиционирует Flowe как провайдера Banking-as-a-Service. Мобильное приложение для частных клиентов из магазинов приложений отозвано, поэтому данные о последней версии и рейтингах отсутствуют.",
+    "pricingModel": "subscription",
+    "priceDetails": "Ежемесячный каноне за обслуживание счёта; тариф Flowe Fan — 0 € (больше недоступен новым клиентам)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Flowe S.p.A. (группа Banca Mediolanum)",
+    "developerCountry": "Италия",
+    "yearCreated": 2020,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "discontinued",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "expenseTracking"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "italiano"
+    ],
+    "regions": [
+      "Италия"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена. Веб-проверка: status=discontinued подтверждён — сервис продан словенскому Dinit, сайт flowe.com теперь позиционируется как Banking-as-a-Service, потребительское приложение отозвано; убытки 30/23/8,4 млн € (2023/2024/2025) совпадают с сообщением MarketScreener. website исправлен flowe.it → flowe.com (актуальный официальный домен). platforms оставлены ios/android как платформы, где приложение существовало; сейчас оно недоступно в сторах. Данные о версиях/рейтингах отсутствуют — null корректен.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "YAP",
+    "slug": "yap",
+    "website": "https://www.yap-app.it",
+    "category": "payments",
+    "descriptionShort": "YAP — приложение Nexi Payments с бесплатной виртуальной картой Mastercard, рассчитанное прежде всего на подростков и их родителей. Позволяет платить в магазинах и онлайн, переводить и просить деньги у друзей и семьи прямо из приложения. Родительская секция даёт контроль: отправка карманных денег и пополнение карты ребёнка.",
+    "descriptionLong": "YAP даёт бесплатную виртуальную предоплаченную карту (Mastercard/Visa) для платежей по всему миру, включая contactless со смартфона, и переводы P2P — отправлять и запрашивать деньги у друзей и родителей можно прямо из приложения. Для несовершеннолетних предусмотрена версия карты с родительским контролем: в разделе «Genitori» родители отправляют карманные деньги (paghetta) и пополняют карту ребёнка; совершеннолетние пользователи получают неограниченные P2P-переводы между держателями YAP. После активации можно заказать и физическую пластиковую карту. Приложения на iOS и Android, интерфейс на итальянском; продавец — Nexi Payments S.p.A.\nОграничения: сервис ориентирован на Италию; часть операций (например, физическая карта и некоторые снятия) тарифицируется по расценкам Nexi.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение и виртуальная карта — бесплатно; физическая карта и отдельные операции — по тарифам Nexi",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Nexi Payments S.p.A.",
+    "developerCountry": "Италия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.17.57",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "sharedAccess"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [
+      "Mastercard",
+      "Visa"
+    ],
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "italiano"
+    ],
+    "regions": [
+      "Италия"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена. Веб-проверка: сервис активен — карточка на Google Play (it.nexi.yap) доступна, справочная статья обновлялась в январе 2025, новостей о закрытии нет; сайт yap-app.it официальный (второй домен yapapp.it). Разработчик Nexi Payments S.p.A. подтверждён документами Nexi (foglio informativo). Цена: приложение и виртуальная карта бесплатны — сходится. Открытый код: закрытый (GitHub: 0 официальных репозиториев). Не перепроверено: yearCreated=2018 и ratingsCount=63443 при googlePlayRating=null.",
+    "appStoreRating": 4.77,
+    "googlePlayRating": null,
+    "ratingsCount": 63443,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 13.0+"
+  },
+  {
+    "name": "Conio",
+    "slug": "conio",
+    "website": "https://www.conio.com",
+    "category": "crypto",
+    "descriptionShort": "Conio — итальянский биткоин-кошелёк, один из первых в стране, с покупкой и продажей криптовалют за карту. Фирменная черта — запатентованная технология мультиподписи (три ключа) для защиты средств пользователей. Приложение простое и полностью итальянское по происхождению, но аудитория заметно меньше, чем у крупных бирж.",
+    "descriptionLong": "Приложение Conio сочетает криптокошелёк со встроенным маркетом для покупки и продажи Bitcoin, Ethereum и других криптовалют за банковскую карту. Средства защищены мультивизитовой (multisignature) схемой хранения — компанией запатентована технология с тремя ключами, впервые внедрённая в Италии; дополнительно доступны PIN-код и настройки безопасности в профиле. Приложения на iOS и Android; интерфейс на итальянском и английском. Компания основана в 2015 году и позиционирует себя как первый смартфонный биткоин-кошелёк Италии; продавец в App Store — Conio Inc.\nОграничения: набор активов и функций уже, чем у крупных бирж (нет выраженного трейдинга и стейкинга), число оценок в сторах невелико (около 500 в App Store), средняя оценка 3,2.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссия за сделки с карты по тарифам Conio (в отзывах называются «низкими», точные проценты не опубликованы на страницах, которые удалось проверить)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Conio Inc. / Conio S.r.l.",
+    "developerCountry": "Италия",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2026,
+    "latestVersion": "11.1.2",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "cryptoSupport"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "italiano",
+      "english"
+    ],
+    "regions": [
+      "Италия"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена. Веб-проверка: conio.com заявляет «oltre 450.000 clienti retail» — userScale исправлен 10k-100k → 100k-1M. Разработчик: продавец в сторах Conio Inc. (Сан-Франциско, США; подтверждено FAQ conio.com), операционное юрлицо Conio S.r.l. (Милан, CASP по MiCA) — developerCountry оставлен «Италия» по основному операционному офису; двойная структура, страна спорна. Открытый код: закрытый (GitHub: 0). Цена: точные проценты комиссий на проверенных страницах не опубликованы — соответствует записи. Основание 2015 в Сан-Франциско подтверждено.",
+    "appStoreRating": 3.21,
+    "googlePlayRating": null,
+    "ratingsCount": 501,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 14.0+"
+  },
+  {
+    "name": "Young Platform",
+    "slug": "young-platform",
+    "website": "https://youngplatform.com",
+    "category": "crypto",
+    "descriptionShort": "Young Platform — итальянская криптобиржа из Турина с простым приложением для покупки, продажи и конвертации Bitcoin и альткоинов за евро. Работает как регулируемый провайдер криптоуслуг (CONSOB/MiCA) и делает ставку на новичков и образование. Отдельное приложение Step учит криптовалютам с наградами в токене YNG.",
+    "descriptionLong": "Основное приложение Young Platform («Conto & Crypto» / «Compra Bitcoin») позволяет покупать, продавать и конвертировать криптоактивы за евро с низкими по заявлению биржи комиссиями, вести портфель и аналитику его динамики; есть бизнес-предложение с отчётами и графиками. Компания Young Platform S.p.A. (в сторах — Young Agency s.r.l) основана в 2018 году шестью студентами Туринского университета, регулируется в Италии как провайдер криптоуслуг (CONSOB/MiCA). Отдельная образовательная модель — приложение Young Platform Step (игры, викторины и награды в токене YNG); токен YNG также торгуется на внешних биржах. Заявлено около 7,4 млн зарегистрированных пользователей в Европе на конец 2025 года и более 8 млн в 2026-м.\nОграничения: доступность в App Store различается по странам (например, в Швейцарии основное приложение недоступно, предлагается веб-версия); комиссии зависят от уровня пользователя и объёмов торгов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Приложение бесплатно; торговые комиссии по уровням (зависят от объёма торгов и holdings токена YNG); точные проценты уровней на проверенных страницах не зафиксированы",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Young Platform S.p.A.",
+    "developerCountry": "Италия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "5.15.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы",
+      "студенты"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "cryptoSupport",
+      "investmentTracking",
+      "gamification"
+    ],
+    "cashflowForecast": null,
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "WhiteBit (торговля токеном YNG)"
+    ],
+    "dataExport": null,
+    "api": null,
+    "languages": [
+      "italiano",
+      "english",
+      "français"
+    ],
+    "regions": [
+      "Италия",
+      "ЕС"
+    ],
+    "verificationNotes": "Контролёр 02.11.2026: программная проверка по схеме пройдена; веб не перепроверялся (не в выборке). Сомнения: certifications — регуляторный статус (CONSOB/MiCA), а не сертификат безопасности по схеме; продавец в сторах Young Agency s.r.l. vs developer=Young Platform S.p.A. (расхождение описано исследователем, не перепроверено); 7,4–8 млн пользователей — заявление разработчика, не независимая метрика.",
+    "appStoreRating": 4.48,
+    "googlePlayRating": null,
+    "ratingsCount": 9091,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "MiCA (регулирование CONSOB как провайдера криптоуслуг)"
+    ],
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  }
+]

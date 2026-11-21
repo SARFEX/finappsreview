@@ -1,0 +1,136 @@
+{
+  "groups": [
+    {
+      "id": "personal-finance",
+      "label": "Личные финансы и бюджеты",
+      "description": "Планирование личного бюджета: распределение дохода по целям и категориям, контроль выполнения плана.",
+      "examples": ["YNAB", "EveryDollar", "Goodbudget", "Copilot Money"]
+    },
+    {
+      "id": "expense-trackers",
+      "label": "Трекеры расходов",
+      "description": "Быстрая фиксация повседневных трат и доходов вручную с простыми отчётами по категориям.",
+      "examples": ["Monefy", "Money Lover", "Spendee", "Wally", "1Money"]
+    },
+    {
+      "id": "aggregators",
+      "label": "Агрегаторы и чистый капитал",
+      "description": "Автоматический сбор всех банковских счетов, карт и активов в одном месте и расчёт общего чистого капитала.",
+      "examples": ["Monarch Money", "Empower", "Kubera", "Wealthica", "Utluna"]
+    },
+    {
+      "id": "investing",
+      "label": "Инвестиции и трейдинг",
+      "description": "Брокерские операции с ценными бумагами, отслеживание инвестиционных портфелей и рыночная аналитика.",
+      "examples": ["Robinhood", "Interactive Brokers", "TradingView", "Sharesight", "Morningstar"]
+    },
+    {
+      "id": "crypto",
+      "label": "Криптовалюты",
+      "description": "Покупка, хранение и отслеживание криптоактивов: биржи, кошельки и криптопортфели.",
+      "examples": ["Coinbase", "Ledger Live", "MetaMask", "CoinMarketCap", "Delta"]
+    },
+    {
+      "id": "small-business-accounting",
+      "label": "Бухгалтерия малого бизнеса",
+      "description": "Полноценный учёт малого предприятия: проводки, отчётность, сверка банковских выписок.",
+      "examples": ["QuickBooks", "Xero", "Wave", "Zoho Books", "Sage Accounting"]
+    },
+    {
+      "id": "invoicing-freelance",
+      "label": "Инвойсинг и фриланс",
+      "description": "Выставление счетов клиентам, приём оплат и ведение денег самозанятых и фрилансеров.",
+      "examples": ["FreshBooks", "Invoice Ninja", "Invoice2go", "Bonsai", "Zoho Invoice"]
+    },
+    {
+      "id": "time-tracking",
+      "label": "Тайм-трекинг и биллинг",
+      "description": "Учёт рабочего времени по проектам и задачам и превращение отработанных часов в оплачиваемые счета.",
+      "examples": ["Toggl Track", "Harvest", "Clockify", "TimeCamp", "Everhour"]
+    },
+    {
+      "id": "taxes",
+      "label": "Налоги",
+      "description": "Подготовка, расчёт и подача налоговых деклараций физических лиц и подача отчётности.",
+      "examples": ["TurboTax", "H&R Block", "TaxAct", "TaxSlayer", "FreeTaxUSA"]
+    },
+    {
+      "id": "corporate-fpa",
+      "label": "Корпоративные финансы и FP&A",
+      "description": "Бюджетирование, прогнозирование и сценарное планирование для финансовых служб компаний.",
+      "examples": ["Anaplan", "Pigment", "Planful", "Cube", "Vena"]
+    },
+    {
+      "id": "erp",
+      "label": "ERP-системы",
+      "description": "Комплексные системы управления ресурсами предприятия, объединяющие финансы, закупки, запасы и производство.",
+      "examples": ["SAP S/4HANA", "Oracle NetSuite", "Microsoft Dynamics 365", "Odoo", "Epicor"]
+    },
+    {
+      "id": "payments",
+      "label": "Платежи и переводы",
+      "description": "Переводы денег между людьми, оплата покупок и международные денежные переводы.",
+      "examples": ["PayPal", "Wise", "Venmo", "Zelle", "Remitly"]
+    },
+    {
+      "id": "digital-banking",
+      "label": "Цифровые банки",
+      "description": "Полноценный банковский счёт в мобильном приложении: карты, платежи, накопления и операции.",
+      "examples": ["Revolut", "N26", "Monzo", "Chime", "Starling Bank"]
+    },
+    {
+      "id": "loans-debt",
+      "label": "Кредиты и долги",
+      "description": "Планирование погашения кредитов, стратегии снижения долговой нагрузки и учёт займов.",
+      "examples": ["Undebt.it", "Debt Payoff Planner", "Bright Money", "ChangEd", "Qoins"]
+    },
+    {
+      "id": "credit-reports",
+      "label": "Кредитные отчёты и скоринг",
+      "description": "Проверка кредитной истории, кредитного рейтинга и мониторинг его изменений.",
+      "examples": ["Credit Karma", "Experian", "myFICO", "Credit Sesame"]
+    },
+    {
+      "id": "family-kids",
+      "label": "Семейные и детские финансы",
+      "description": "Совместные семейные бюджеты, детские карты и карманные деньги для первых финансовых навыков.",
+      "examples": ["Greenlight", "GoHenry", "FamZoo", "BusyKid", "Spriggy"]
+    },
+    {
+      "id": "spend-management",
+      "label": "Корпоративные расходы",
+      "description": "Корпоративные карты, компенсации сотрудникам и контроль бизнес-трат в реальном времени.",
+      "examples": ["Expensify", "Ramp", "Brex", "Pleo", "Soldo"]
+    },
+    {
+      "id": "subscriptions-receipts",
+      "label": "Подписки и чеки",
+      "description": "Отслеживание регулярных списаний и подписок, сканирование и оцифровка чеков.",
+      "examples": ["Rocket Money", "Bobby", "Dext", "Receipt Hog"]
+    },
+    {
+      "id": "payroll",
+      "label": "Payroll и зарплата",
+      "description": "Расчёт и выплата заработной платы, налогов и льгот сотрудникам компании.",
+      "examples": ["Gusto", "ADP", "Paychex", "Rippling", "Deel"]
+    },
+    {
+      "id": "real-estate",
+      "label": "Недвижимость",
+      "description": "Управление арендой и объектами недвижимости, учёт доходов от сдачи и расходов на содержание.",
+      "examples": ["Buildium", "AppFolio", "Landlord Studio", "RentRedi", "Stessa"]
+    },
+    {
+      "id": "niche-industries",
+      "label": "Нишевые отраслевые решения",
+      "description": "Финансовые инструменты под специфику конкретной отрасли: рестораны, стройка, салоны, медицина.",
+      "examples": ["Toast", "ServiceTitan", "Procore", "Mindbody", "Fresha"]
+    },
+    {
+      "id": "education",
+      "label": "Обучение финансовой грамотности",
+      "description": "Курсы, тренажёры и игры для изучения личных финансов и основ инвестирования.",
+      "examples": ["Zogo", "Invstr", "Finimize", "Investopedia Simulator"]
+    }
+  ]
+}

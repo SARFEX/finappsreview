@@ -1,0 +1,725 @@
+[
+  {
+    "name": "Alipay",
+    "slug": "alipay",
+    "website": "https://global.alipay.com",
+    "category": "payments",
+    "descriptionShort": "Alipay — крупнейший платёжный сервис Китая от Ant Group: мобильный кошелёк с QR-оплатами, переводами, оплатой счетов и бытовых услуг. Международная версия рассчитана на иностранных посетителей Китая и позволяет привязать карты Visa/Mastercard. По данным компании, у сервиса более миллиарда пользователей.",
+    "descriptionLong": "Приложение появилось в 2004 году как эскроу-платёж внутри Taobao и выросло в основной цифровой кошелёк Китая: оплата покупок по QR-коду, переводы, коммунальные платежи, транспорт, а также встроенные финансовые сервисы (например, фонд Yu'e Bao и оценка Sesame Credit). Работает по облачной модели через аккаунт, доступен на Android и iOS.\nДля иностранцев действует международная версия с привязкой международных карт и поддержкой разных языков; через партнёрскую сеть Alipay+ сервис работает примерно в 70 странах. Основное ограничение — полная функциональность рассчитана на материковый Китай и китайский банковский счёт; для нерезидентов доступны прежде всего платежи и переводы. Интерфейс и большая часть сервисов ориентированы на китайский рынок.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; за отдельные операции (снятие остатка на карту и т.п.) взимается комиссия по тарифам Alipay",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Ant Group",
+    "developerCountry": "Китай",
+    "yearCreated": 2004,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency",
+      "reportsAndCharts",
+      "investmentTracking",
+      "creditScore"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "Китай",
+      "глобально (международная версия, сеть Alipay+ ~70 стран)"
+    ],
+    "verificationNotes": "Схемный контроль по schema/criteria.json пройден: поля, типы, allowedValues, features в норме, противоречий нет. Факты по вебу не перепроверялись — запись вне выборки контролёра (проверялись bhim, skrill, paysera).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "WeChat Pay",
+    "slug": "wechat-pay",
+    "website": "https://pay.weixin.qq.com",
+    "category": "payments",
+    "descriptionShort": "WeChat Pay — платёжный сервис Tencent, встроенный в мессенджер WeChat: переводы, QR-оплаты и оплата счетов внутри привычного приложения. Один из двух стандартов повседневных платежей в Китае наряду с Alipay. По данным Tencent, у сервиса более 900 млн пользователей.",
+    "descriptionLong": "WeChat Pay работает на инфраструктуре Tenpay и позволяет оплачивать покупки по QR-коду, переводить деньги контактам, оплачивать счета и услуги, не выходя из WeChat. Данные живут в облачном аккаунте Tencent, приложение доступно на Android и iOS.\nПоддерживается привязка карт Visa/Mastercard для иностранных пользователей; в 2025 году TenPay Global вместе с Mastercard запустили трансграничные переводы на Weixin Pay. Основное ограничение — сервис ориентирован на материковый Китай и китайские банковские карты; полная функциональность для нерезидентов ограничена платежами.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссии за отдельные операции (вывод средств на карту) по тарифам Tenpay",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tencent (Tenpay)",
+    "developerCountry": "Китай",
+    "yearCreated": 2013,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "Китай",
+      "Гонконг (WeChat Pay HK)",
+      "глобально (платежи у китайских мерчантов для иностранцев)"
+    ],
+    "verificationNotes": "Исправлена формулировка в regions: «платежи китайских merchants» → «платежи у китайских мерчантов». Схемный контроль пройден. Факты по вебу не перепроверялись (вне выборки контролёра).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Paytm",
+    "slug": "paytm",
+    "website": "https://paytm.com",
+    "category": "payments",
+    "descriptionShort": "Paytm — индийский суперапп-кошелёк от One97 Communications: UPI-переводы, оплата счетов, пополнения, билеты и сервисы для мерчантов. Основан в 2010 году как сайт для пополнения мобильной связи. Заявлено более 333 млн зарегистрированных пользователей и свыше 30 млн мерчантов.",
+    "descriptionLong": "Paytm вырос из сайта для пополнения телефона в один из крупнейших платёжных сервисов Индии: кошелёк, мгновенные UPI-переводы напрямую с банковского счёта, оплата счетов (BBPS), транспорт и билеты, а для бизнеса — POS-устройства, Soundbox и приём платежей. Работает по облачной модели через аккаунт, доступен на Android и iOS.\nМонетизация строится на платежах мерчантов (около трети выручки) и подписках на устройства для магазинов; в 2025 году компания показала первую квартальную чистую прибыль. Основные ограничения — сервис работает только в Индии и требует индийский номер и банковский счёт для полной функциональности.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; для мерчантов — подписка на устройства (Soundbox, POS) помесячно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "One97 Communications Limited",
+    "developerCountry": "Индия",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Исправлена грамматика в descriptionLong («первую квартальную чистую прибыль»). Схемный контроль пройден. Сомнение: «первый квартал с чистой прибылью в 2025» не перепроверено — в публикациях первый прибыльный квартал (июль–сентябрь 2024, разовый эффект продажи тикет-бизнеса) фигурировал ещё в октябре 2024.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "PhonePe",
+    "slug": "phonepe",
+    "website": "https://www.phonepe.com",
+    "category": "payments",
+    "descriptionShort": "PhonePe — крупнейшее UPI-приложение Индии, принадлежащее Walmart-структурам Flipkart: переводы по номеру телефона, QR-оплаты, счета, страхование и инвестиции. Основано в 2015 году. Заявлено более 600 млн зарегистрированных пользователей и около 10 млрд UPI-транзакций за год.",
+    "descriptionLong": "PhonePe обеспечивает мгновенные переводы через UPI напрямую с банковского счёта, оплату по QR-коду и счетов, пополнения, а также дополнительные сервисы — страхование, золото, взаимные фонды и акции. Данные хранятся в облачном аккаунте, приложения — на Android и iOS.\nПо данным компании, на PhonePe приходится почти половина UPI-транзакций Индии (около 10 млрд из 21,7 млрд), в 2025 году компания подала заявку на IPO в Индии. Ограничения — сервис доступен только в Индии и требует индийский номер телефона и банковский счёт.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; UPI-переводы без комиссии",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PhonePe Private Limited",
+    "developerCountry": "Индия",
+    "yearCreated": 2015,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Схемный контроль пройден, ошибок нет. Факты по вебу не перепроверялись (вне выборки контролёра). Сомнение: «принадлежит Walmart-структурам Flipkart» — после выделения из Flipkart (2022–2023) владелец Walmart; формулировку можно уточнить.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "BHIM",
+    "slug": "bhim",
+    "website": "https://www.bhimupi.org.in",
+    "category": "payments",
+    "descriptionShort": "BHIM (Bharat Interface for Money) — государственное UPI-приложение NPCI для мгновенных переводов напрямую с банковского счёта. Запущено 30 декабря 2016 года. В марте 2025 года вышла версия BHIM 3.0 с аналитикой расходов, разделением счетов и семейным режимом.",
+    "descriptionLong": "BHIM работает поверх UPI: переводы по UPI ID, номеру телефона или QR-коду, запрос денег, оплата по QR-коду; данные привязаны к банковскому счёту пользователя, без собственного кошелька. Приложения доступны на Android и iOS, интерфейс — более чем на 12 языках (по листингу Google Play).\nВ версии 3.0 (март 2025) появились трекинг и аналитика трат, разделение расходов (Split Expense) и семейный режим. NPCI ставит целью войти в пятёрку UPI-приложений с долей около 5%; сейчас приложение заметно уступает PhonePe и Google Pay, а актуальная численность активных пользователей публично не раскрывается.",
+    "pricingModel": "free",
+    "priceDetails": "Полностью бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "NPCI BHIM Services Limited (NBSL), дочерняя компания NPCI",
+    "developerCountry": "Индия",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.0.31",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "expenseTracking",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "no",
+    "languages": [
+      "english",
+      "hindi"
+    ],
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Проверено по вебу 01.11.2026: сайт bhimupi.org.in активен; платформы Android (Play, in.org.npci.upiapp) и iOS (App Store, id1200315258) подтверждены; бесплатно в обоих сторах; openSource=false (публичного репозитория нет). Разработчик уточнён: NPCI BHIM Services Ltd. (NBSL), 100% дочка NPCI (The Hindu, 25.03.2025); продавец в сторах — NPCI. Исправлено: «11 языков» в описании → «более 12» (Play: «12+ Languages»; в анонсе 3.0 — «15+»); latestVersion «3.0» → «4.0.31» и yearLatestRelease → 2026 (App Store, релиз 29.10.2026); в поддержку добавлен phone (1800-120-1740 из ответов NPCI в Play); appStoreRating 4.48, счётчик App Store 106 811. Сомнения: число языков расходится между листингом Play («12+») и анонсом 3.0 («15+»), в languages оставлены только подтверждённые english/hindi; рейтинг и счётчик Google Play не зафиксированы (не отобразились в выгрузке).",
+    "appStoreRating": 4.48,
+    "googlePlayRating": null,
+    "ratingsCount": 106811,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "phone"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "MobiKwik",
+    "slug": "mobikwik",
+    "website": "https://www.mobikwik.com",
+    "category": "payments",
+    "descriptionShort": "MobiKwik — индийский кошелёк и платёжный сервис: UPI-переводы, оплата счетов, пополнения, инвестиции и кредитная линия ZIP. Основан в 2009 году. По данным компании, зарегистрировано более 140 млн пользователей; в 2024 году компания провела IPO.",
+    "descriptionLong": "MobiKwik начинался как сервис пополнения мобильной связи и стал финансовым супераппом: закрытый кошелёк, UPI-платежи, оплата счетов, взаимные фонды и займы. Флагманский продукт ZIP — кредитная линия (BNPL) с беспроцентным периодом и лимитами примерно от ₹1 000 до ₹60 000. В январе 2025 года MobiKwik первым среди финтехов запустил полноценный кошелёк e₹ (цифровой рупии) с видеоКYC.\nКомпания провела IPO в декабре 2024 года. Данные хранятся в облачном аккаунте, приложения — на Android и iOS. Ограничения — сервис работает только в Индии и требует индийский номер и KYC для кредитных продуктов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Кошелёк и UPI бесплатно; ZIP — кредитная линия с лимитами ₹1 000–60 000 (30 дней без процентов); комиссия по займам по тарифу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "One MobiKwik Systems Limited",
+    "developerCountry": "Индия",
+    "yearCreated": 2009,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Схемный контроль по schema/criteria.json пройден: поля, типы, allowedValues, features в норме, противоречий нет. Факты по вебу не перепроверялись — запись вне выборки контролёра.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Freecharge",
+    "slug": "freecharge",
+    "website": "https://www.freecharge.in",
+    "category": "payments",
+    "descriptionShort": "Freecharge — индийский кошелёк и UPI-приложение, принадлежащее Axis Bank: пополнения, оплата счетов, переводы, а также проверка кредитного рейтинга, цифровые депозиты и золотые займы. Основано в 2010 году, в 2017 году куплено Axis Bank у Snapdeal.",
+    "descriptionLong": "Freecharge начинался как платформа пополнения мобильной связи с купонами в качестве вознаграждения; после покупки Axis Bank (~50 млн пользователей кошелька на момент сделки) сервис развивается как платёжное приложение: кошелёк, UPI-платежи, оплата счетов, плюс финансовые сервисы — проверка кредитного рейтинга, цифровые фиксированные депозиты и займы под золото.\nДанные хранятся в облачном аккаунте, приложения — на Android и iOS. Ограничение — сервис доступен только в Индии и требует индийский номер телефона.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; кредитные и депозитные продукты — по тарифам банков-партнёров",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Freecharge Payment Technologies Pvt. Ltd. (Axis Bank)",
+    "developerCountry": "Индия",
+    "yearCreated": 2010,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "creditScore"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Схемный контроль по schema/criteria.json пройден: поля, типы, allowedValues, features в норме, противоречий нет. Факты по вебу не перепроверялись — запись вне выборки контролёра.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "CRED",
+    "slug": "cred",
+    "website": "https://cred.club",
+    "category": "payments",
+    "descriptionShort": "CRED — индийское членовское приложение для оплаты счетов по кредитным картам с наградами за своевременные платежи. Основано в 2018 году Куналом Шахом, доступ только для пользователей с хорошим кредитным рейтингом. Оценка числа активных пользователей — более 13 млн.",
+    "descriptionLong": "CRED объединяет счета по кредитным картам Visa, Mastercard, American Express и RuPay ведущих индийских банков и позволяет оплачивать их в одном месте, начисляя за своевременные платежи награды (CRED coins) с обменом на предложения брендов. В приложение встроены UPI-платежи и CRED Money — сводная панель балансов, транзакций и платежей; значительная часть пользователей CRED Money инвестирует через платформу.\nДоступ в CRED ограничен: приложение допускает только членов с хорошим кредитным рейтингом, поэтому аудитория — платёжеспособные городские пользователи Индии. Данные хранятся в облачном аккаунте, приложения — на Android и iOS; сервис работает только в Индии.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; отдельные кредитные продукты (CRED Cash) — по ставкам партнёров",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Dreamplug Technologies Private Limited",
+    "developerCountry": "Индия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers",
+      "creditScore",
+      "investmentTracking",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Индия"
+    ],
+    "verificationNotes": "Схемный контроль по schema/criteria.json пройден: поля, типы, allowedValues, features в норме, противоречий нет. Факты по вебу не перепроверялись — запись вне выборки контролёра.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Skrill",
+    "slug": "skrill",
+    "website": "https://www.skrill.com",
+    "category": "payments",
+    "descriptionShort": "Skrill — международный цифровой кошелёк компании Paysafe для онлайн-платежей и переводов, известен поддержкой ставок, гейминга и трейдинга. Основан в Лондоне в 2001 году как Moneybookers, ребрендинг в Skrill — 2013. Поддерживает десятки валют и покупку криптовалют внутри кошелька.",
+    "descriptionLong": "Skrill позволяет держать средства в мультивалютном счёте, отправлять международные переводы (банк/мобильный кошелёк в 40+ стран по среднерыночному курсу без комиссии за перевод), покупать и продавать криптовалюты, а также оплачивать сервисы у тысяч мерчантов. Для активных клиентов действует программа VIP со сниженными комиссиями (например, комиссия крипто-операций 1,50%, для VIP Gold/Diamond — 1,30%; вывод на внешний криптокошелёк — 2%). В 2025 году Skrill и Neteller добавлены как способы оплаты у брокера CMC Markets для трейдеров Азии и Ближнего Востока.\nДанные хранятся в облачном аккаунте, приложения — на Android и iOS, есть веб-версия. Ограничения: в ряде стран (включая США) функциональность урезана, комиссии за пополнение/вывод заметно выше переводов внутри системы, счёт может быть заморожен при проверке комплаенса.",
+    "pricingModel": "freemium",
+    "priceDetails": "Кошелёк бесплатен; комиссии: крипто-операции 1,50% (1,30% у VIP Gold/Diamond), вывод на внешний криптокошелёк 2%; переводы на банк/кошелёк в 40+ стран без комиссии",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Skrill Ltd (группа Paysafe)",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2001,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Проверено по вебу 01.11.2026: сайт skrill.com активен; платформы web/Android/iOS подтверждены (Play com.moneybookers.skrillpayments, App Store id718248239); приложение бесплатно; openSource=false. Разработчик: Play — Paysafe Holdings UK Limited (Лондон), App Store — Skrill Ltd; группа Paysafe. Исправлено: pricingUrl «/en/footer/fees/» отвечал HTTP 404 → заменён на https://www.skrill.com/en/siteinformation/fees/; yearLatestRelease → 2026 (Play «Updated on Aug 10, 2026», App Store 29.10.2026); userScale unknown → 1M-10M (Play: 10M+ загрузок, ~238 тыс. оценок); заполнены рейтинги (Play 4.5, App Store GB 4.52); dataMonetization «ads» — бейдж «Contains ads» в Google Play; в поддержку добавлен email (help@skrill.com). Сомнения: крипто-тарифы 1,50% (1,30% VIP Gold/Diamond) подтверждены официальной страницей тарифов, но «вывод на внешний криптокошелёк 2%» на ней не найден — региональные версии различаются (напр., Финляндия 1,75%).",
+    "appStoreRating": 4.52,
+    "googlePlayRating": 4.5,
+    "ratingsCount": 238000,
+    "dataMonetization": "ads",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat",
+      "email"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.skrill.com/en/siteinformation/fees/",
+    "minRequirements": null
+  },
+  {
+    "name": "Neteller",
+    "slug": "neteller",
+    "website": "https://www.neteller.com",
+    "category": "payments",
+    "descriptionShort": "Neteller — кошелёк Paysafe для онлайн-платежей и получения выплат без банковского счёта, доступен более чем в 200 странах и территориях. Основан в 1999 году в Канаде, сейчас входит в группу Paysafe вместе со Skrill. Поддерживает мультивалютные счета, переводы и криптовалюты.",
+    "descriptionLong": "Neteller позволяет принимать выплаты и оплачивать сервисы онлайн без банковского счёта, держать баланс в разных валютах, переводить деньги другим пользователям и покупать/продавать криптовалюты; запущен сервис вывода фиата на криптокошельки в десяти странах. Для активных клиентов действует VIP-программа (пониженные комиссии, бесплатная карта Net+, приоритетная поддержка), переводы другим пользователям и бесплатная Net+ card доступны VIP-участникам в странах ЕЭЗ.\nКомиссии заметно выше базовых кошельков (например, 2,99% за ряд операций; переводам на мобильные кошельки — от 1%, снижается для VIP). Данные хранятся в облачном аккаунте, приложения — на Android и iOS, есть веб-версия. Услуги в ЕЭЗ оказывает Paysafe Payment Solutions Limited (Литва/Великобритания), полный функционал зависит от страны.",
+    "pricingModel": "freemium",
+    "priceDetails": "Кошелёк бесплатен; комиссии: 2,99% за часть операций, переводы на мобильные кошельки 1,45% (до 1% у VIP); VIP-уровни снижают комиссии",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paysafe Group",
+    "developerCountry": "Великобритания",
+    "yearCreated": 1999,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": null,
+    "regions": [
+      "глобально (200+ стран и территорий; ЕЭЗ — Paysafe Payment Solutions Limited)"
+    ],
+    "verificationNotes": "Схемный контроль пройден, ошибок нет. Факты по вебу не перепроверялись (вне выборки контролёра). Косвенное наблюдение: iOS-версия существует, продавец в App Store — Skrill Ltd (группа Paysafe), как у Skrill.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.neteller.com/en/fees/",
+    "minRequirements": null
+  },
+  {
+    "name": "Payz",
+    "slug": "payz",
+    "website": "https://payz.com",
+    "category": "payments",
+    "descriptionShort": "Payz (ранее ecoPayz) — мультивалютный электронный кошелёк для отправки, получения и управления деньгами по всему миру. Работает под брендом с 2022 года, история восходит к EcoCard (~2000). Поддерживает более 50 валют и карты Payz Mastercard.",
+    "descriptionLong": "Payz позволяет открывать до 10 валютных счетов в рамках одного кошелька (всего поддерживается 50+ валют), переводить деньги другим пользователям, пополнять и выводить средства, оплачивать онлайн-сервисы; выпускается карта Payz Mastercard®. Оператором выступает PSI-Pay Ltd, авторизованная и регулируемая британским FCA (номер 900011) в рамках Electronic Money Regulations 2011.\nАккаунты делятся на уровни (Classic → Silver → Gold → Platinum → VIP): с ростом уровня комиссии снижаются, а лимиты растут; базовый Classic бесплатен. Кошелёк популярен среди пользователей онлайн-казино и ставок, а также у фрилансеров, получающих выплаты. Данные хранятся в облачном аккаунте, приложения — на Android и iOS, есть веб-версия; часть функций и географий ограничена комплаенсом (в ряде стран ограничены азартные транзакции).",
+    "pricingModel": "freemium",
+    "priceDetails": "Уровень Classic бесплатно; уровни Silver/Gold/Platinum/VIP — комиссии за пополнение/вывод снижаются с ростом уровня; карта Payz Mastercard — по тарифу",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PSI-Pay Ltd",
+    "developerCountry": "Великобритания",
+    "yearCreated": 2000,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемный контроль по schema/criteria.json пройден: поля, типы, allowedValues, features в норме, противоречий нет. Факты по вебу не перепроверялись — запись вне выборки контролёра.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Paysera",
+    "slug": "paysera",
+    "website": "https://www.paysera.com",
+    "category": "payments",
+    "descriptionShort": "Paysera — литовский финансовый суперапп на базе лицензии электронных денег: кошелёк, международные переводы, карта Visa и оплата покупок в Европе. Основан в Вильнюсе в 2004 году. Приложение набрало более 1 млн установок.",
+    "descriptionLong": "Paysera даёт мультивалютный счёт (30+ валют), SEPA- и SWIFT-переводы, до 30 бесплатных переводов в месяц в ЕС/ЕЭЗ, дебетовую карту Visa и сервисы приёма платежей для бизнеса. Компания — лицензированное учреждение электронных денег в Литве (ЕС); после открытия регламентом ЕС (EU 2024/886, с октября 2025) прямого доступа небанковских институтов к TARGET первой среди европейских EMI объявила о прямых платежах через систему ЕЦБ T2 (анонс — апрель 2026).\nМодель заточена под европейских пользователей: физлица, фрилансеры и малый бизнес экономят на переводах и обмене валют; есть мерчант-эквайринг и открытый API. Данные хранятся в облачном аккаунте, приложения — на Android и iOS, есть веб-версия. Ограничение — полноценная работа ориентирована на Европу; за пределами ЕС/ЕЭЗ функциональность и комиссии заметно хуже.",
+    "pricingModel": "freemium",
+    "priceDetails": "Открытие счёта бесплатно; до 30 бесплатных SEPA-переводов в месяц для физлиц (далее €0,30; с 01.01.2027 — €0,35); SWIFT от €7; переводы внутри системы бесплатно",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Paysera LT, UAB",
+    "developerCountry": "Литва",
+    "yearCreated": 2004,
+    "yearLatestRelease": 2026,
+    "latestVersion": "15.14.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english",
+      "lithuanian",
+      "latvian",
+      "estonian",
+      "russian",
+      "ukrainian",
+      "polish",
+      "arabic",
+      "albanian",
+      "kosovo albanian",
+      "bulgarian",
+      "romanian",
+      "french",
+      "spanish",
+      "georgian",
+      "turkish",
+      "german"
+    ],
+    "regions": [
+      "ЕС",
+      "ЕЭЗ",
+      "глобально (SWIFT-переводы)"
+    ],
+    "verificationNotes": "Проверено по вебу 01.11.2026: сайт paysera.com активен; платформы web/Android/iOS подтверждены (Play lt.lemonlabs.android.paysera, App Store id737308884, веб-банк bank.paysera.com); приложение бесплатно; openSource=false (на GitHub только SDK для мерчантов). Разработчик уточнён: Paysera LT, UAB (Вильнюс) — по Play и App Store. Исправлено: priceDetails «SEPA ~€0,20» → €0,30 после 30 бесплатных (официальный прайс; €0,35 с 01.01.2027); добавлен pricingUrl; yearLatestRelease → 2026 и latestVersion «15.14.0» (App Store, 12.10.2026); факт про TARGET уточнён: регламент ЕС открыл прямой доступ небанкам с октября 2025, анонс Paysera о прямых платежах через T2 — апрель 2026; заполнены languages (17 языков из листинга Play), рейтинги (Play 2.5/49,8 тыс., App Store LT 4.56), dataMonetization «no» (декларация Play «No data shared with third parties»). Сомнения: «30+ валют» в описании против «20+» в листингах сторов; userScale 1M-10M опирается на «1M+» загрузок Play.",
+    "appStoreRating": 4.56,
+    "googlePlayRating": 2.5,
+    "ratingsCount": 49800,
+    "dataMonetization": "no",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center",
+      "chat"
+    ],
+    "importFormats": null,
+    "pricingUrl": "https://www.paysera.com/v2/en/fees",
+    "minRequirements": null
+  }
+]

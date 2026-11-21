@@ -1,0 +1,711 @@
+[
+ {
+  "name": "Concreit",
+  "slug": "concreit",
+  "website": "https://www.concreit.com",
+  "category": "investments",
+  "descriptionShort": "Concreit — мобильное приложение для микрофинансирования в недвижимость: деньги инвесторов объединяются в диверсифицированный портфель первоклассных закладных и доходных объектов. Старт от $1, выплаты дивидендов еженедельно, доступны неквалифицированным инвесторам через Reg A+ предложение. Отличается простотой «как накопительный счёт» и низким порогом входа, но доходность не гарантирована, а вывод средств может задерживаться.",
+  "descriptionLong": "Приложение Concreit (оператор — Concreit Fund Management LLC, зарегистрированный в SEC инвестиционный советник) даёт розничным инвесторам США доступ к частному рынку недвижимости: стратегия Cash Flow вкладывает средства в сотни обеспеченных закладных первой очереди, а Home Shares позволяют покупать доли в отдельных арендных домах. В приложении есть автоинвестирование по расписанию, финансовые цели, программа вознаграждений (до +1% годовых к выплатам) и уведомления о новых объектах и выплатах.\n\nПредложение квалифицировано SEC по Regulation A+ Tier 2, поэтому участвовать могут и неквалифицированные инвесторы; компания заявляет более 40 000 членов и 100 000+ инвестиций. Ключевые ограничения: счета не застрахованы FDIC, запросы на вывод средств в периоды повышенного спроса могут ждать в очереди неделями, ликвидность не гарантирована. Приложение доступно на iOS и Android (на Google Play — 50K+ загрузок), интерфейс на английском.",
+  "pricingModel": "subscription",
+  "priceDetails": "Адаптивная плата за управление: $5/мес при активах до $5 000; при портфеле от $5 000 ежемесячная плата отсутствует. Минимальная сумма инвестиции — от $1. Внутренних комиссий за сделки нет.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Concreit Inc. (ранее CRE Simple, Inc.); управление фондами — Concreit Fund Management LLC",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.2.2",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "goals",
+   "investmentTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json: поля, типы, allowedValues, ключи features — ошибок нет. pricingModel=subscription условен: фактически адаптивная плата за управление ($5/мес при активах до $5 тыс.), ближайшее значение таксономии. Веб-проверка не проводилась (не в выборке 3 записей): рейтинг 4.2, счётчик 217, версия 5.2.2 и год последнего релиза не перепроверены.",
+  "appStoreRating": 4.2,
+  "googlePlayRating": null,
+  "ratingsCount": 217,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.1+ (iPhone)"
+ },
+ {
+  "name": "Lofty",
+  "slug": "lofty",
+  "website": "https://lofty.ai",
+  "category": "investments",
+  "descriptionShort": "Lofty — маркетплейс долевого владения арендной недвижимостью США: можно покупать доли домов от $50 и получать арендный доход ежедневно, когда объект сдаётся. Доли можно в любой момент выставить на продажу внутри маркетплейса — без периодов блокировки. Управление передано профессиональным управляющим, а владельцы долей голосуют по ключевым решениям по объекту.",
+  "descriptionLong": "Lofty (Lofty AI, Inc., участник Y Combinator S19) продаёт токенизированные доли американских арендных домов; токены выпущены на блокчейне (первоначально Algorand). Инвестор видит по каждому объекту финансовые показатели, отчёты и данные рынка, получает ежедневные арендные платежи и может реинвестировать их или продать доли на встроенной бирже в любой момент. Компания раскрывает публичные показатели: $100M+ инвестировано, $5.2M+ выплачено инвесторам, 40K+ инвесторов.\n\nДля владельцев недвижимости Lofty предлагает продать часть собственного капитала инвесторам с комиссией маркетплейса 3%. Ограничения: платформа не является брокером-дилером и не даёт инвестиционных рекомендаций, доходность не гарантирована, ликвидность зависит от спроса на вторичном рынке. Мобильные приложения упоминаются в обзорах, но официальные листинги в App Store/Google Play подтвердить не удалось — надёжно работает веб-версия.",
+  "pricingModel": "freemium",
+  "priceDetails": "Регистрация и просмотр бесплатны; доли от $50; комиссия маркетплейса 3% при продаже доли владельцем недвижимости (по данным страницы List Your Property); транзакционные издержки при покупке/продаже долей зависят от предложения.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lofty AI, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "investmentTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Веб-проверка 2026-11-01 (lofty.ai): оператор Lofty AI, Inc. (не брокер-дилер), доли от $50, $100M+ total invested и $5.2M+ distributed подтверждены главной страницей; 40K+ инвесторов — по данным сайта (how-it-works, через поиск); расчёты в USDC на блокчейне. Приложений Lofty.ai в сторах не найдено: одноимённые приложения — чужой CRM-продукт (ex-Chime), platforms=[web] оставлено. Не перепроверено: yearCreated 2018, комиссия 3% и «первоначально Algorand».",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер (веб-версия)"
+ },
+ {
+  "name": "RealT",
+  "slug": "realt",
+  "website": "https://realt.co",
+  "category": "investments",
+  "descriptionShort": "RealT — платформа токенизированной арендной недвижимости США: доли домов продаются в виде блокчейн-токенов от ~$50, арендная платёж выплачивается владельцам токенов еженедельно (в том числе в стейблкоине USDC). Платформа открыта инвесторам по всему миру. Отличается криптовалютной инфраструктурой и вторичным рынком, однако в 2025–2026 обзорах отмечаются проблемы с выплатами и финансовой устойчивостью.",
+  "descriptionLong": "RealT (оператор — RealToken Inc.) делит дома в США (первые объекты — в Детройте) на токены; заявлено более 700 токенизированных объектов и свыше $29 млн распределённого дохода. Владельцы токенов получают еженедельные арендные выплаты и могут продавать токены на вторичных рынках и DEX; интерфейс и сделки строятся вокруг криптокошельков (Ethereum и другие сети). Платформа заявляет 65 000+ зарегистрированных инвесторов.\n\nОграничения и риски: инвестиции в недвижимость неликвидны и не гарантируют доходность; независимые обзоры 2026 года сообщают о приостановке части выплат и ставят под вопрос финансовое состояние компании (напр., «RealT Liquidation: A Reality Check for Tokenized Real Estate»). Официального мобильного приложения для покупки в App Store нет — основной канал веб-платформа, на Google Play есть приложение RealT от RealT Platform LLC; также существуют сторонние трекеры портфеля.",
+  "pricingModel": "freemium",
+  "priceDetails": "Регистрация бесплатна; токены от ~$50; комиссии за транзакции/вывод зависят от рынка и способа выплаты (сайт предупреждает о возможных комиссиях при погашении токенов через RealT или вторичный рынок).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "RealToken Inc. / RealT Platform LLC",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "investmentTracking",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет (поля/типы/allowedValues/features). Веб-проверка не проводилась (не в выборке 3 записей): карточка Google Play «RealT», заявления о 700+ объектах и сообщения о проблемах выплат 2025–2026 (сторонние обзоры) не перепроверены — уточнить при актуализации.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер; для криптокошелька — MetaMask и аналоги"
+ },
+ {
+  "name": "RealtyMogul",
+  "slug": "realtymogul",
+  "website": "https://www.realtymogul.com",
+  "category": "investments",
+  "descriptionShort": "RealtyMogul — платформа краудфандинга коммерческой недвижимости: частные размещения, два публичных REIT (Income REIT и Growth REIT) и сделки под 1031-обмен. Минимальный порог — от $5 000, часть предложений доступна только квалифицированным инвесторам. Работает более 10 лет, заявляет 300 000+ членов и $8 млрд+ стоимости недвижимости на платформе.",
+  "descriptionLong": "RealtyMogul (с 2025 года в составе The Wideman Company; советник RM Adviser, LLC зарегистрирован в SEC) отбирает сделки по формализованному процессу due diligence: проверка спонсора, бизнес-плана, объекта и документации. Члены могут инвестировать в отдельные коммерческие объекты (мультифэмили, офис, ритейл, промышленная недвижимость), фонды и REIT, управлять портфелем через веб-кабинет с двухфакторной аутентификацией; поддерживается инвестирование через самоуправляемые IRA и 1031-обмены.\n\nОграничения: инвестиции неликвидны (типичный горизонт ~3 года), доходность не гарантирована, комиссии многозвенные и зависят от конкретного предложения. Отдельное мобильное приложение существует (RealtyMogul REIT App), но его карточки с актуальными рейтингами в сторах найти не удалось — основным каналом служит веб-сайт.",
+  "pricingModel": "freemium",
+  "priceDetails": "Регистрация бесплатна; минимум $5 000 для большинства предложений (довложения по $1 000); комиссии зависят от сделки (комиссии спонсора и платформы); для отдельных типов счетов упоминается разовая плата за открытие $1 000.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Realty Mogul, Co. / RM Investor, LLC (с ноября 2025 — часть The Wideman Company)",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "investmentTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Веб-проверка 2026-11-01: переход к The Wideman Company подтверждён независимо (CB Insights: acquisition нояб. 2025; SEC Form 1-U RealtyMogul Income REIT от 2025-12-04 упоминает Wideman как аффилированное лицо менеджера). Из audience удалён «крупный бизнес»: платформа ориентирована на физлиц-инвесторов, бизнес-тарифов нет. Не перепроверено (сайт из среды не открылся): минимум $5 000, 300 000+ членов, $8 млрд+.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер"
+ },
+ {
+  "name": "EquityMultiple",
+  "slug": "equitymultiple",
+  "website": "https://equitymultiple.com",
+  "category": "investments",
+  "descriptionShort": "EquityMultiple — платформа инвестиций в коммерческую недвижимость среднего сегмента США (апартаменты, промышленные и офисные объекты) для квалифицированных инвесторов, минимум от $5 000. Предложения включают отдельные сделки, фонды и структурированные портфели (Core-Plus, Income, Growth). Отличается профессиональным отбором сделок, но требует аккредитации и предполагает низкую ликвидность.",
+  "descriptionLong": "EquityMultiple (основана в 2015 году Чарльзом Клинтоном и Мариусом Сьюлсеном, штаб-квартира в Нью-Йорке) открывает частным квалифицированным инвесторам доступ к сделкам, обычно зарезервированным за институционалами: мультифэмили, промышленная и офисная недвижимость, отели и т.д. Инвесторы собирают портфель из сделок с разными профилями риск/доходность (текущий доход, рост капитала), отслеживают позиции, отчёты и распределения через веб-кабинет; команда платформы сопровождает активы и отчётность.\n\nЭкономика платформы: инвесторы платят небольшие годовые комиссии за управление активами (по обзорам — порядка $30–70 в год на инвестора в зависимости от доли), спонсоры — комиссию за привлечение капитала; итоговые условия различаются по сделкам. Ограничения: только аккредитованные инвесторы, инвестиции неликвидны, доходность не гарантирована. Заявленный объём сделок с 2015 года превышает $2,7 млрд (данные обзорной публикации). Мобильное приложение не подтверждено — платформа работает через веб.",
+  "pricingModel": "freemium",
+  "priceDetails": "Регистрация бесплатна; минимум $5 000; годовая комиссия за управление активами (по обзорам ~$30–70 в год на инвестора) плюс комиссии спонсора; условия различаются по предложениям.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "EquityMultiple, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "investmentTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет; категория investments соответствует продукту. Веб-проверка не проводилась (не в выборке 3 записей): годовая комиссия «~$30–70» и объём $2,7 млрд — по вторичным обзорам; перед актуализацией сверить с официальной страницей тарифов.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер; статус аккредитованного инвестора"
+ },
+ {
+  "name": "Rocket Mortgage",
+  "slug": "mr-cooper",
+  "website": "https://www.mrcooper.com",
+  "category": "personal-finance",
+  "descriptionShort": "Mr. Cooper is the app of one of the largest US mortgage servicers (formerly Nationstar) for making mortgage payments, viewing loan balance and details, and tracking FICO score and home value. After the acquisition by Rocket (October 2025), the mrcooper.com website and app have been decommissioned: customers are being migrated to Rocket Mortgage.",
+  "descriptionLong": "The Mr. Cooper mobile app let borrowers make payments and set up autopay, view the loan schedule and details, monitor their FICO score and estimated home value, and manage escrow. The Mr. Cooper brand grew out of Nationstar Mortgage (rebranded in 2017) and serviced millions of mortgages.\n\nCurrent status: after the close of Mr. Cooper's acquisition by Rocket (Rocket Mortgage), the mrcooper.com domain shows a \"sunset\" page — \"The Mr. Cooper website and app are no longer available\" — and loan servicing has moved to the Rocket account. The app has shut down, and its historical Google Play rating (about 3 stars on ~147 reviews in earlier years) does not reflect the current state. The entry is preserved in the catalog as discontinued.",
+  "pricingModel": "free",
+  "priceDetails": "The application was free; The service's income comes from servicing mortgage loans. Currently unavailable.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Mr. Cooper Group Inc. (formerly Nationstar Mortgage Holdings; from 2025 - Rocket Companies)",
+  "developerCountry": "USA",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "creditScore"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Rocket Companies acquisition closed 2025-10-01; mrcooper.com is a sunset page directing customers to Rocket.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Veterans United Home Loans",
+  "slug": "veterans-united-home-loans",
+  "website": "https://www.veteransunited.com",
+  "category": "personal-finance",
+  "descriptionShort": "Veterans United Home Loans — крупнейший в США кредитор по VA-ипотеке для военных, ветеранов и их семей, работающий во всех 50 штатах. Мобильное приложение MyVeteransUnited сопровождает весь цикл покупки жилья: проверка права на VA-кредит, предварительное одобрение, задачи по документам, загрузка фото документов и электронная подпись. Отличается высоким рейтингом (4.9 в сторах) и сильной клиентской поддержкой.",
+  "descriptionLong": "Компания основана в 2002 году в Колумбии (Миссури) и десять лет подряд является крупнейшим кредитором по VA-покупке жилья. Приложение MyVeteransUnited (разработчик — Mortgage Research Center, LLC, NMLS #1907) позволяет проверить право на VA-кредит и получить предварительное одобрение, вести список задач по сделке, загружать запрошенные документы с камеры телефона, общаться с персональной командой по кредиту (текст, почта, телефон), подписывать документы электронно и пользоваться Bill Pay Center для автоплатежей и платежей по кредиту.\n\nОграничения: функциональность ориентирована на продукты и процесс именно этого кредитора (VA и другие виды ипотеки), вне сделок Veterans United приложение бесполезно; пользователи в отзывах отмечали ранее отсутствие автоплатежа (сейчас заявлен Bill Pay Center) и объём запрашиваемых личных данных. Доступно на iOS и Android, интерфейс английский; более 100 000 установок на Google Play.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; доход — от выдачи и обслуживания ипотечных кредитов (ставки и комиссии зависят от кредита).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Mortgage Research Center, LLC (бренд Veterans United Home Loans)",
+  "developerCountry": "США",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.13.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Поиск 2026-11-01 подтвердил разработчика (Mortgage Research Center, LLC), функции (проверка права, preapproval, загрузка документов, оплата счетов и отслеживание платежей) и App Store id1622679940, согласующийся с выходом в 2022. Исправлено: категория unknown→personal-finance (ипотечный процесс; отдельной категории в таксономии нет); features очищены — manualTransactions и billReminders официально не подтверждены, для подтверждённых функций ключей в схеме нет. Рейтинги 4.9 и счётчик 4680 не перепроверены (сторы недоступны из среды).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "phone",
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.0+; Android 8.0+ (по данным Google Play)"
+ },
+ {
+  "name": "Figure",
+  "slug": "figure",
+  "website": "https://figure.com",
+  "category": "crypto",
+  "descriptionShort": "Figure — финтех-кредитор, известный быстрыми HELOC (кредитными линиями под залог дома) с полностью онлайн-процессом: одобрение в тот же день и финансирование за 5–10 дней. Мобильное приложение Figure Markets объединяет оформление HELOC с крипто-сервисами: торговля криптовалютами, кредиты под залог BTC/ETH/SOL и доходные пулы под реальные активы. Компания основана в 2018 году Майком Кегни (сооснователь SoFi) и провела IPO в сентябре 2025 года.",
+  "descriptionLong": "Figure Technologies (Charlotte, NC; NMLS кредитора — Figure Lending LLC 1717824) стала крупнейшим небанковским эмитентом HELOC в США, используя блокчейн Provenance для регистрации и секьюритизации кредитов: заявлено $11 млрд+ операций. HELOC доступен от $15 000 (по данным платформы — до $750 000), с фиксированными ставками, зависящими от кредитного профиля, и сроками выборки обычно 2–5 лет по S-1.\n\nПриложение Figure Markets: Earn & Borrow (iOS/Android) позволяет одновременно вести кредитные продукты Figure и криптопортфель: покупка/продажа основных криптовалют, залоговые кредиты под BTC/ETH/SOL с фиксированной ставкой (50%/75% LTV), доходность до 8,5% на пулы реальных активов (HELOC, автокредиты) и стейблкоин YLDS с доходностью, обеспеченной казначейскими активами. Кошелёк самокастодиальный (MPC), KYC обязателен. Ограничения: HELOC доступен не во всех штатах; отзывы отмечают высокие ставки для части заёмщиков и задержки операций; приложение должно быть бесплатным, но продукты платные.",
+  "pricingModel": "free",
+  "priceDetails": "Приложение бесплатно; HELOC от $15 000 (комиссии за оформление и ставки зависят от профиля заёмщика); залоговые криптокредиты с фиксированной ставкой при LTV 50%/75%; доходность пулов RWA до 8,5% (не гарантирована).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Figure Technologies Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2024,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.10.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "ios",
+   "android",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "cryptoSupport",
+   "investmentTracking"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Plaid"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет. Исправлено: категория unknown→crypto (приложение Figure Markets — криптотрейдинг и залоговые криптокредиты; продукт гибридный с HELOC, категория условна); удалён feature manualTransactions (ручного ввода операций нет). Веб-проверка не проводилась (не в выборке 3 записей): yearCreated 2024 (относится к приложению Figure Markets; компания основана в 2018), интеграция Plaid и рейтинг 4.5 не перепроверены.",
+  "appStoreRating": 4.5,
+  "googlePlayRating": null,
+  "ratingsCount": 246,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.6+ / iPadOS 15.6+ (по данным App Store)"
+ },
+ {
+  "name": "Point",
+  "slug": "point",
+  "website": "https://point.com",
+  "category": "investments",
+  "descriptionShort": "Point (Point Digital Finance) — пионер продукта Home Equity Investment (HEI): домовладелец получает единовременную сумму в обмен на долю в будущем изменении стоимости дома, без ежемесячных платежей и процентов. Компания основана в 2015 году в Пало-Альто и профинансировала более 30 000 домовладельцев на сумму свыше $3 млрд. Работает через веб-платформу и личный кабинет; мобильного приложения нет.",
+  "descriptionLong": "Point оценивает дом и предлагает домовладельцу кэш (как правило, часть доступного капитала) в обмен на согласованный процент от будущей стоимости при продаже, рефинансировании или выкупе по окончании срока. Нет ежемесячных платежей и процентов, решение в основном не зависит от кредитного скоринга, оценка и сделка проводятся полностью онлайн через личный кабинет; рассчёт можно смоделировать встроенным калькулятором на сайте.\n\nОграничения: при сильном росте стоимости дома доля в приросте может оказаться дороже кредита; соглашение ограничивает часть распоряжения недвижимостью; продукт доступен не во всех штатах США. Заявленный масштаб — 30 000+ домовладельцев и $3 млрд+ инвестиций; BBB A+. Отдельного приложения для iOS/Android нет — управление инвестицией через веб-портал.",
+  "pricingModel": "unknown",
+  "priceDetails": "Подписки нет: платформа выдаёт деньги и получает долю в изменении стоимости дома при расчёте (продажа, рефинансирование, выкуп) плюс комиссии за оформление/закрытие сделки; точные тарифы индивидуальны и рассчитываются калькулятором на сайте.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Point Digital Finance, Inc. (NMLS #1610752)",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет. Исправлено: категория unknown→investments (продукт — home equity investment, соинвестирование в капитал дома; ближайшая категория таксономии). Веб-проверка не проводилась (не в выборке 3 записей): 30 000+ домовладельцев, $3 млрд+, BBB A+ — по заявлениям компании.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер"
+ },
+ {
+  "name": "Unison",
+  "slug": "unison",
+  "website": "https://www.unison.com",
+  "category": "investments",
+  "descriptionShort": "Unison — пионер «соинвестирования в дом» (home ownership investment): платформа софинансирует первоначальный взнос покупателю или выдаёт капитал существующему владельцу в обмен на долю в изменении стоимости дома — без процентов, ежемесячных платежей и добавления долга. Компания основана в 2004 году в Сан-Франциско (изначально FirstREX). Управление соглашением — через веб-кабинет, мобильного приложения нет.",
+  "descriptionLong": "Unison Home Ownership Investors придумала и развивает модель соинвестирования: для покупателей Unison может покрыть до половины первоначального взноса, для домовладельцев — выкупить часть капитала; расчёт происходит при продаже, рефинансировании или выкупе доли в течение срока до 30 лет. Продукт не является кредитом: нет ежемесячных платежей и процентов, компания делит с клиентом как прирост, так и (в отдельных программах) падение стоимости. Заявленные показатели: инвестиции почти в 8 000 домов в 30 штатах и округе Колумбия, более $1 млрд активов под управлением.\n\nОграничения: соглашение накладывает обязательства при продаже/перепланировке и требует выкупа доли по рыночной оценке; при значительном росте цены дома доля Unison может стоить дороже кредита. Квалификация зависит от дохода, кредитного профиля и штата. Интерфейс и сделка — онлайн через веб-портал; приложение не выпускалось.",
+  "pricingModel": "unknown",
+  "priceDetails": "Подписки и процентов нет: Unison вносит долю во взнос/капитал дома и получает согласованную долю от изменения стоимости при расчёте; при оформлении уплачиваются стандартные расходы закрытия сделки; суммы индивидуальны (взнос софинансируется до ~50%).",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Unison Home Ownership Investors (ранее FirstREX)",
+  "developerCountry": "США",
+  "yearCreated": 2004,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет. Исправлено: категория unknown→investments (home ownership investment — соинвестирование в дом). userScale «<10k» — оценка от заявленных «почти 8 000 домов»; yearCreated 2004 — год основания FirstREX (позже ребрендинг в Unison). Веб-проверка не проводилась (не в выборке 3 записей).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер"
+ },
+ {
+  "name": "Hometap",
+  "slug": "hometap",
+  "website": "https://hometap.com",
+  "category": "investments",
+  "descriptionShort": "Hometap — бостонская финтех-платформа home equity investment: домовладелец получает $15 000–$600 000 в обмен на долю в будущей стоимости дома, без ежемесячных платежей, процентов и рефинансирования. Соглашение сроком до 10 лет закрывается продажей, рефинансированием или выкупом. К 2025 году платформа инвестировала более $2 млрд и поддержала свыше 20 000 домовладельцев.",
+  "descriptionLong": "Hometap Investments (основана в 2017 году Джеффри Глассом) позиционирует себя как альтернативу кредита: вместо долга домовладелец делится долей в изменении стоимости дома. Процесс онлайн: оценка дома (в основном без физического визита), котировка доли, оформление и расчёт; далее клиент управляет инвестицией через веб-кабинет, где также доступны образовательные материалы и калькулятор доступной суммы.\n\nОграничения: при заметном росте стоимости дома расчётная доля Hometap может превышать стоимость кредита; выкуп требуется при продаже/рефинансировании или по истечении срока; продукт доступен не во всех штатах; при оформлении взимается комиссия за организацию сделки. Мобильного приложения нет — платформа работает через веб-портал; отдельные суммы финансирования компании превышают $1 млрд.",
+  "pricingModel": "unknown",
+  "priceDetails": "Подписки и процентов нет: инвестиция $15 000–$600 000 в обмен на долю в стоимости дома; комиссия за оформление сделки (несколько процентов от суммы) и стандартные расходы закрытия; расчёт при продаже, рефинансировании или выкупе в срок до 10 лет.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Hometap Investments, LLC",
+  "developerCountry": "США",
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет. Исправлено: категория unknown→investments (home equity investment). Веб-проверка не проводилась (не в выборке 3 записей): диапазон $15 000–$600 000, $2 млрд+ и 20 000+ домовладельцев — по заявлениям компании и обзорам.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер"
+ },
+ {
+  "name": "Unlock",
+  "slug": "unlock",
+  "website": "https://unlock.com",
+  "category": "investments",
+  "descriptionShort": "Unlock (Unlock Technologies) предлагает Home Equity Agreement (HEA): домовладелец получает деньги под долю в будущей стоимости дома без кредита, процентов и ежемесячных платежей. Суммы — до $500 000, срок соглашения — 10 лет, кредитный скоринг принимается от 500. Расчёт происходит при продаже, выкупе или по окончании срока; мобильного приложения нет, всё через веб-платформу.",
+  "descriptionLong": "Unlock Technologies (основана в 2019 году, Сан-Франциско) выдаёт домовладельцам единовременные выплаты в обмен на согласованный процент от изменения стоимости дома. Требования мягче банковских: скоринг от 500, доступен для основного жилья (по ряду источников — также для вторых домов и арендных объектов); процесс включает онлайн-оценку, титул и закрытие с третьими расходами. Компания привлекла более $50 млн венчурного капитала и провела секьюритизацию HEA на $433 млн (октябрь 2025).\n\nОграничения: комиссия за организацию сделки — до 4,9% (одна из самых высоких в сегменте HEA), плюс оценочные, титульные и государственные сборы; при сильном росте стоимости дома доля Unlock при расчёте может стоить дороже кредита; продукт регулируется на уровне штатов и доступен не везде.",
+  "pricingModel": "unknown",
+  "priceDetails": "Подписки и процентов нет: выплата до $500 000 в обмен на долю в изменении стоимости дома; комиссия за организацию до 4,9% суммы сделки плюс сторонние расходы закрытия (оценка, титул, гос. сборы); расчёт в срок до 10 лет.",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Unlock Technologies, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Локальная проверка по schema/criteria.json — ошибок нет. Исправлено: категория unknown→investments (home equity agreement — соинвестирование в капитал дома). Веб-проверка не проводилась (не в выборке 3 записей): комиссия до 4,9% и секьюритизация $433 млн (окт. 2025) — по вторичным источникам.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "Современный браузер"
+ }
+]

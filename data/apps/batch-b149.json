@@ -1,0 +1,731 @@
+[
+ {
+  "name": "Crunch",
+  "slug": "crunch",
+  "website": "https://www.crunch.co.uk",
+  "category": "business-accounting",
+  "descriptionShort": "Онлайн-бухгалтерия с пакетами услуг реальных бухгалтеров для фрилансеров, подрядчиков и малого бизнеса Великобритании. Объединяет облачный учёт, выставление счетов, MTD-отчётность и неограниченные консультации сертифицированных бухгалтеров (ACCA). Работает по фиксированной ежемесячной плате с расчётом персонального пакета.",
+  "descriptionLong": "Crunch — британский сервис «онлайн-бухгалтер + софт»: веб-платформа и мобильные приложения (iOS, Android) с выставлением счетов, учётом расходов, сверкой банковских операций, CrunchPay, расчётом зарплаты, подачей VAT и Self Assessment в HMRC и поддержкой Making Tax Digital (включая MTD ITSA). Сервис принадлежит E-Crunch Ltd, работает с 2009 года и заявляет о 64 000+ клиентов среди UK-малого бизнеса. Отличается привязкой к живым бухгалтерам и фиксированной платой: тарифы Sole Trader Pro, Limited Company Pro и Limited Company Premium собираются через мгновенный расчёт цены, есть 14-дневный бесплатный пробный период. Ограничения: продукт заточен под британское налоговое законодательство (HMRC, IR35, MTD) и практически бесполезен за пределами Великобритании; полноценный функционал раскрывается в связке с платными бухгалтерскими пакетами.",
+  "pricingModel": "subscription",
+  "priceDetails": "14-дневный бесплатный период; софт-only Crunch Plus около £10+VAT/мес; Sole Trader Pro около £27+VAT/мес; пакеты для Limited Company от около £90+VAT/мес; точная цена рассчитывается мгновенным калькулятором (цены подтверждались сторонними обзорами 2025 г.)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "E-Crunch Ltd (Crunch)",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2009,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.26.10 (iOS-приложение, август 2026)",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "receiptScanning",
+   "bankReconciliation",
+   "payroll",
+   "taxFiling",
+   "taxEstimates",
+   "multiCurrency",
+   "reportsAndCharts",
+   "sharedAccess",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "Open Banking",
+   "Stripe",
+   "Xero (импорт)",
+   "QuickBooks (импорт)",
+   "FreeAgent (импорт)"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме (все поля, типы, enum, features в списке, цены с валютой) — без нарушений. По вебу в этом прогоне не перепроверялось: цены (£10+VAT…£90+VAT), рейтинг App Store 3.48 (сотые доли нетипичны для страницы App Store), FCA-авторизация AISP №911589, userScale 10k-100k (заявлено 64 000+ клиентов), integrations (Xero/QuickBooks/FreeAgent — импорт).",
+  "appStoreRating": 3.48,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "FCA-авторизация (AISP, №911589)"
+  ],
+  "supportChannels": [
+   "phone",
+   "chat",
+   "help-center",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.crunch.co.uk/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Pandle",
+  "slug": "pandle",
+  "website": "https://www.pandle.co.uk",
+  "category": "business-accounting",
+  "descriptionShort": "Облачная бухгалтерия и бухгалтерский учёт для малого бизнеса Великобритании: бесплатно без ограничений по количеству операций, с платным тарифом Pro для автоматизации. Позволяет вести банк-реконциляцию, счета, VAT (MTD), проекты и склад. Отличается простотой и живой поддержкой в чате от бухгалтеров.",
+  "descriptionLong": "Pandle — облачный букккипинг от британской Pandle Ltd (связана с онлайн-бухгалтерской фирмой The Accountancy Partnership), запущенный около 2015 года и заявляющий о 90 000+ пользователей. Бесплатный тариф навсегда включает банковские импорты, счета и котировки, отчёты, отправку VAT-деклараций по MTD, мультивалютность и мобильное приложение; Pro (£5/мес + VAT, 14 дней бесплатно) добавляет bank feeds, загрузку чеков, проекты, прогноз денежного потока, права пользователей, PayPal-фиды, трекер пробега и live-chat поддержку. Сверка с банком автоматизируется через банк-правила и Plaid (Pandle — агент Plaid Financial Ltd, FCA). Ограничения: продукт рассчитан на британский рынок (VAT/HMRC), аналитика и отчётность скромнее, чем у крупных игроков.",
+  "pricingModel": "freemium",
+  "priceDetails": "Pandle Free — бесплатно; Pandle Pro — £5/мес + VAT (14 дней бесплатно, без карты)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Pandle Ltd",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.0.120 (Pandle Mobile, январь 2026)",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "фрилансеры",
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "manualTransactions",
+   "autoCategorization",
+   "bankReconciliation",
+   "receiptScanning",
+   "reportsAndCharts",
+   "multiCurrency",
+   "cashflowProjection",
+   "sharedAccess",
+   "subscriptionTracking"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "Plaid",
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме — без машинных нарушений. По вебу не перепроверялось; сомнительно: api=yes, feature subscriptionTracking (в описании Pro на сайте не фигурирует), userScale (заявлено 90 000+ пользователей), рейтинг App Store 1.49 (сотые доли нетипичны для App Store). Цены Free / £5+VAT — от исследователя.",
+  "appStoreRating": 1.49,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Making Tax Digital (HMRC-совместимость)"
+  ],
+  "supportChannels": [
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.pandle.co.uk/plans",
+  "minRequirements": null
+ },
+ {
+  "name": "QuickFile",
+  "slug": "quickfile",
+  "website": "https://www.quickfile.co.uk",
+  "category": "business-accounting",
+  "descriptionShort": "Бесплатная облачная бухгалтерия для малого бизнеса Великобритании: счета, банк-фиды по Open Banking, VAT-отчётность по MTD и богатые отчёты. Бесплатна, пока в учётном регистре менее 1 000 проводок за 12 месяцев. Отличается открытым API и интеграциями с сотнями сервисов через Zapier.",
+  "descriptionLong": "QuickFile — облачная бухгалтерская платформа от Quick File Ltd (Великобритания, разработка началась летом 2010 года). Включает выставление счетов с онлайн-оплатой (PayPal, Stripe, GoCardless, Square, SumUp), клиентские порталы, автоматические напоминания об оплате, банк-фиды более чем к 50 британским банкам, многоэтажную отчётность, мультивалютность, чеки через мобильное приложение (iOS/Android), MTD VAT и готовность к MTD ITSA. Полностью бесплатна для малых и средних учётных записей (< 1 000 проводок в номинальном регистре за 12 месяцев); выше — платные пакеты, плюс оптовые тарифы для бухгалтеров. Есть детально документированный публичный API, 2FA и 15-минутные резервные копии. Ограничения: интерфейс и документация только на английском, фокус на UK-налоговой системе.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free — бесплатно (< 1 000 проводок/12 мес); по стороннему обзору 2026 г.: Pro — £14.99/мес, Business — £59.99/мес; отдельные оптовые пакеты для бухгалтеров",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Quick File Ltd",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2010,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.2.28 (iOS-приложение, апрель 2026)",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "manualTransactions",
+   "autoCategorization",
+   "bankReconciliation",
+   "receiptScanning",
+   "billReminders",
+   "reportsAndCharts",
+   "multiCurrency",
+   "taxFiling",
+   "clientPayments",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "Zapier",
+   "PayPal",
+   "Stripe",
+   "GoCardless",
+   "Square",
+   "SumUp",
+   "Dropbox",
+   "Companies House",
+   "HMRC"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме — без нарушений. Сомнительно: платные тарифы £14.99/£59.99 даны исследователем по стороннему обзору 2026 г., официальная страница pricing не указана (pricingUrl=null) — требует подтверждения; api=yes и dataExport=yes правдоподобны (заявлены разработчиком), но в этом прогоне не перепроверены; рейтинг 4.41 не проверялся.",
+  "appStoreRating": 4.41,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Making Tax Digital (HMRC-совместимость)"
+  ],
+  "supportChannels": [
+   "help-center",
+   "community",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Solar Accounts",
+  "slug": "solar-accounts",
+  "website": "https://www.solaraccounts.co.uk",
+  "category": "business-accounting",
+  "descriptionShort": "Простая бухгалтерия двойной записи для малого бизнеса Великобритании, исторически известная как настольная программа для PC и Mac без подписок. Сейчас распространяется по подписке с облачным или офлайн-хранением данных. Поддерживает MTD VAT, счета, импорт банковских выписок и инвойсы в иностранной валюте.",
+  "descriptionLong": "Solar Accounts — британская бухгалтерская программа для самозанятых и малого бизнеса, доступная пользователям примерно с 2008–2009 годов (документированных данных о точной дате первого релиза нет). Изначально продавалась как настольное приложение с разовой лицензией; по данным текущего сайта, продукт теперь принадлежит Springbok Solutions LLC-FZ и распространяется по ежемесячной подписке (£11/мес без VAT-регистрации, £25/мес для VAT-зарегистрированных, 30 дней бесплатно), с возможностью хранить данные локально на компьютере или в облаке. Возможности: двойная запись, счета и котировки, импорт банковских выписок с авто-классификацией, прибыль по проектам, инвойсы в иностранной валюте, MTD VAT-декларации напрямую в HMRC, несколько пользователей без доплаты и заявляемая опциональная сквозная (end-to-end) шифровка. Ограничения: нет склада и сложных функций, мобильных приложений нет, рынок — только Великобритания.",
+  "pricingModel": "subscription",
+  "priceDetails": "£11/мес (без VAT-регистрации); £25/мес (VAT-зарегистрированные); скидка 30% бухгалтерам от 8 клиентов; 30 дней бесплатно (исторически — разовая настольная лицензия)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Springbok Solutions LLC-FZ",
+  "developerCountry": "unknown",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.0.0 (Solar Accounts Online, установщик Setup-SolarAccountsOnline-5.0.0.exe на /download, ноябрь 2026)",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "manualTransactions",
+   "invoicing",
+   "bankReconciliation",
+   "autoCategorization",
+   "reportsAndCharts",
+   "multiCurrency",
+   "taxFiling",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "yes",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "HMRC"
+  ],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026, веб (solaraccounts.co.uk): владелец Springbok Solutions LLC-FZ (© 2026, активный продукт — MTD-обновления); цены 'Non-VAT-Registered Business £11 Per Month' и 'VAT-Registered Business £25 Per Month' (без VAT), 'Free 30-day trial - no credit card needed', скидка 30% бухгалтерам от 8 клиентов; FAQ: 'Solar Accounts Online runs on Windows (7 to 11) and MacOS (10.7 to 26.2)', 'Sorry no, we do not currently support mobile devices'; заявлено 'Optional End-to-End Encryption prevents even Solar Accounts staff from viewing your online data' (шифрование опционально — e2eEncryption=yes оставлен как явное заявление). Исправлено: убрана платформа 'web' (браузерная версия не подтверждена — клиент устанавливаемый, данных в облаке или локально), latestVersion=5.0.0 (установщик на /download), в supportChannels добавлен community (/forum/). Сомнительно: страна регистрации Springbok Solutions LLC-FZ (суффикс FZ похож на free zone, не подтверждено) и yearCreated (первый релиз не документирован) — оставлены null/unknown.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": [
+   "Making Tax Digital (HMRC-совместимость)"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center",
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.solaraccounts.co.uk",
+  "minRequirements": null
+ },
+ {
+  "name": "Norman",
+  "slug": "norman",
+  "website": "https://norman.finance",
+  "category": "business-accounting",
+  "descriptionShort": "AI-бухгалтер для немецких фрилансеров и малых компаний: Norman сам категоризирует операции, сверяет чеки, готовит и после подтверждения подаёт VAT-декларацию (UStVA). Показывает налоги в реальном времени и подсказывает налоговые вычеты. Молодой продукт с ИИ-агентами вместо ручного букккипинга.",
+  "descriptionLong": "Norman (norman.finance) — берлинский fintech-продукт (юрлицо Norman AI GmbH, Берлин), позиционирующий себя как «accounting and taxes on autopilot»: ИИ-агенты работают в фоне, категоризируют транзакции, сопоставляют чеки с операциями, готовят VAT-возврат (первым запущена немецкая UStVA) и подают её после одобрения пользователем; также доступны оценка налоговой нагрузки в реальном времени, напоминания о дедлайнах и ускорение выставления счетов. iOS-приложение впервые опубликовано в ноябре 2025 года, продукт активно развивается; обзорщики упоминают несколько тысяч фрилансеров и малых компаний, а сам сервис называет себя крупнейшим регистратором фрилансеров в Германии. Ограничения: очень молодой продукт, география ограничена (Германия; заявлявшееся ранее расширение на Польшу не подтверждено); публичные тарифы: Free, Klein (9 €/мес), Pro (21 €/мес) и Advisor (от 24 €/мес) — все цены без VAT при годовой оплате.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free — 0 €/мес; Klein — 9 €/мес; Pro — 21 €/мес; Advisor — от 24 €/мес (все цены без VAT, при годовой оплате — 3 месяца бесплатно); проверено на norman.finance/pricing 03.11.2026",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Norman AI GmbH",
+  "developerCountry": "Германия",
+  "yearCreated": 2025,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.3.2 (iOS-приложение, октябрь 2026)",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "aiAssistant",
+   "receiptScanning",
+   "autoCategorization",
+   "taxEstimates",
+   "taxFiling",
+   "invoicing",
+   "expenseTracking"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "deutsch"
+  ],
+  "regions": [
+   "Германия"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026, веб (norman.finance): в футере '© 2026 Norman AI GmbH', 'Berlin based', 'Made in Germany'; страница /pricing: Free 0 €, Klein 9 €, Pro 21 €, Advisor от 24 €/мес (все excl. VAT, годовая оплата, 3 месяца бесплатно), в тарифе Free заявлен 'Bank sync'; на главной — 'prepares your VAT return... files it after your approval. Live for German UStVA first'. Исправлено: юрлицо 'Norman AI Inc.' → 'Norman AI GmbH' (в т.ч. в описании), pricingModel unknown → freemium, заполнены priceDetails и pricingUrl, bankSync unknown → yes. Сомнительно: yearCreated 2025 (первый релиз iOS в ноя 2025 — не перепроверено), userScale <10k ('несколько тысяч' со слов обзорщиков), география 'Польша' не подтверждена; в навигации сайта есть раздел 'MCP' — возможен публичный API, поле api оставлено unknown до проверки.",
+  "appStoreRating": 3.88,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://norman.finance/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Papierkram",
+  "slug": "papierkram",
+  "website": "https://www.papierkram.de",
+  "category": "business-accounting",
+  "descriptionShort": "Немецкая облачная бухгалтерия «всё в одном»: счета и e-Rechnung, EÜR и UStVA, учёт времени и проектов, CRM и цифровой архив документов. Ориентирована на фрилансеров, мастерские и небольшие агентства — дизайнеров, фотографов, вебстудии. Данные хостятся в Германии с 10-летней гарантией хранения.",
+  "descriptionLong": "Papierkram.de — онлайн-бухгалтерия от odacer finanzsoftware GmbH (Висбаден, компания зарегистрирована в конце 2009 года). Объединяет создание предложений и право-совместимых E-Rechnung, учёт платежей для EÜR и UStVA (выгрузка XML для ELSTER), отчёты BWA и cashflow, учёт рабочего времени с тайм-трекером и проектами, CRM с контактами клиентов, настраиваемые шаблоны документов и цифровой архив. Есть бесплатный тариф (Free-Version) с сохранением данных до 10 лет, платные тарифы выше. Хостинг и разработка — в Германии, дата-центры сертифицированы TÜViT, заявлена GoBD-сертификация; доступны браузерная версия и мобильные приложения (iOS, Android). Ограничения: только немецкий рынок и немецкий язык, скромная автоматизация банковской сверки по сравнению с крупными конкурентами.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free-Version — бесплатно (с гарантией хранения данных 10 лет); платные тарифы с расширенными функциями (актуальные цены на сайте)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "odacer finanzsoftware GmbH",
+  "developerCountry": "Германия",
+  "yearCreated": 2009,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.1.0 (iOS-приложение, октябрь 2026)",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "manualTransactions",
+   "taxFiling",
+   "timeTracking",
+   "reportsAndCharts",
+   "offlineMode",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "unknown",
+  "integrations": [
+   "ELSTER"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "deutsch"
+  ],
+  "regions": [
+   "Германия"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме — без нарушений. По вебу не перепроверялось; сомнительно: feature offlineMode у облачного веб-продукта не подтверждён официальным источником (при проверке либо подтвердить, либо убрать), multiUser=null (нет данных), цены платных тарифов не зафиксированы (в priceDetails только Free-Version). GoBD/TÜViT/GDPR и рейтинг 3.04 — от исследователя.",
+  "appStoreRating": 3.04,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "GoBD",
+   "TÜViT (дата-центры)",
+   "GDPR/DSGVO"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Pennylane",
+  "slug": "pennylane",
+  "website": "https://www.pennylane.com",
+  "category": "business-accounting",
+  "descriptionShort": "Французская облачная платформа «финансовой ОС» для малых и средних компаний и бухгалтерских фирм: счета, учёт, казначейство, покупки и профессиональный банковский счёт в одном интерфейсе. Тесно встроена в работу экспертов-бухгалтеров, для которых бесплатна. Один из самых быстрорастущих fintech-единорогов Франции.",
+  "descriptionLong": "Pennylane основана в 2020 году в Париже Артуром Валлером и развивает единую платформу: фактурация, бухгалтерия, управление расходами и казначейством, счёт профессионала (compte pro), электронная фактура (Pennylane действует как Plateforme Agréée, PDP). Компания прошла раунды Sequoia, DST, SoftBank и в 2026 году оценивалась около $4,25 млрд; платформой пользуются сотни тысяч французских компаний (заявления варьируются от 300 000 до 800 000+). Приложения для iOS и Android выпускаются регулярно, веб-версия — основная. Тарифы для компаний начинаются примерно от 14 €/мес, для бухгалтерских фирм платформа бесплатна. Ограничения: полный функционал и смысл продукта завязаны на французский рынок и сотрудничество с экспертом-бухгалтером; для самостоятельного использования без бухгалтера возможности ограничены.",
+  "pricingModel": "subscription",
+  "priceDetails": "для компаний — от примерно 14 €/мес (тарифы Solo/Basic/Pack Expert, точные цены на сайте); для бухгалтерских фирм — бесплатно",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Pennylane",
+  "developerCountry": "Франция",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.26.0 (iOS-приложение, октябрь 2026)",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "bankReconciliation",
+   "reportsAndCharts",
+   "financialStatements",
+   "spendManagement",
+   "sharedAccess",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "français",
+   "english"
+  ],
+  "regions": [
+   "Франция"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме — без нарушений. По вебу не перепроверялось; сомнительно: оценка ~$4,25 млрд (2026), диапазон '300 000–800 000+ компаний', тарифы от ~14 €/мес. Подозрение: api=unknown, хотя у Pennylane заявлена публичная документация API (developers.pennylane.com) — при следующей проверке подтвердить и, вероятно, поставить 'yes'; integrations=[] при большом маркетплейсе стоит дополнить проверенными названиями.",
+  "appStoreRating": 4.77,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Plateforme Agréée (PDP, электронная фактура)"
+  ],
+  "supportChannels": [
+   "help-center",
+   "chat",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.pennylane.com/fr/prix",
+  "minRequirements": null
+ },
+ {
+  "name": "Tiime",
+  "slug": "tiime",
+  "website": "https://www.tiime.fr",
+  "category": "invoicing",
+  "descriptionShort": "Французский набор для предпринимателей и микропредприятий: профессиональный банковский счёт с картой Mastercard, 100% бесплатная фактурация и учёт в одном приложении. Связывает фрилансера, малую фирму и её эксперта-бухгалтера. Признанная государством платформа (PDP) для электронной фактурирования.",
+  "descriptionLong": "Tiime — тулузская fintech (запущена около 2015 года), объединяющая в приложениях «Tiime Compte Pro» и «Tiime Facturation électronique» (iOS, Android, веб) профессиональный счёт с картой Mastercard, бесплатное создание счетов и котировок, учёт доходов/расходов и совместную работу с экспертом-бухгалтером. В 2025 году фактурирование стало полностью бесплатным на фоне реформы электронной фактуры 2026 года; Tiime — признанная государством платформа (Plateforme Agréée). Заявляет о 200 000+ (2024) и до 300 000 пользователей во Франции; приложение Facturation имеет 100 000+ загрузок в Google Play. Ограничения: рынок — Франция; расширенные сервисы (например, тариф уровня Smart) платные.",
+  "pricingModel": "freemium",
+  "priceDetails": "фактурация и электронная фактура — бесплатно; профессиональный счёт — бесплатно (условия банковского счёта на сайте); платные тарифы на расширенные сервисы",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Tiime (Tiime Software)",
+  "developerCountry": "Франция",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.44.2 (Tiime Facturation, октябрь 2026)",
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "incomeTracking",
+   "expenseTracking",
+   "clientPayments",
+   "reportsAndCharts",
+   "manualTransactions",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "français"
+  ],
+  "regions": [
+   "Франция"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме — без нарушений. По вебу не перепроверялось; сомнительно: '200 000–300 000 пользователей', '100 000+ загрузок в Google Play', статус Plateforme Agréée, рейтинг 4.69; bankSync=yes правдоподобен (Compte Pro), но официальным источником не подтверждён; clientPayments в features не подтверждён.",
+  "appStoreRating": 4.69,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Plateforme Agréée (PDP, электронная фактура)"
+  ],
+  "supportChannels": [
+   "help-center",
+   "chat",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Abby",
+  "slug": "abby",
+  "website": "https://abby.fr",
+  "category": "invoicing",
+  "descriptionShort": "Французское приложение для микропредпринимателей (auto-entrepreneurs): счета, учёт, декларации URSSAF и налоги в одном месте. Базовая фактурация бесплатна, платные тарифы добавляют автоматизацию. Поддерживает электронную фактуру на признанной государством платформе к реформе 2026 года.",
+  "descriptionLong": "Abby (abby.fr) — французская fintech, основанная в 2020 году, для auto-entrepreneurs и фрилансеров: выставление счетов и котировок, учёт доходов и расходов, автоматические декларации URSSAF и налоговая отчётность, совместимость с электронной фактурой (Factur-X, e-reporting) на признанной платформе. Заявляет более 50 000 пользователей (2026). Есть бесплатная версия с базовой фактурацией и учётом для микропредпринимателей; платные тарифы по обзорам 2026 года стоят от примерно 7,20 € до 26,40 € HT/мес при годовой оплате (официально анонсируются от 9 €/мес). Мобильное приложение «Abby: Facturation électronique» доступно в App Store, веб-версия — на app.abby.fr. Ограничения: фокус на французском режиме микропредпринимательства; сложная бухгалтерия и зарплата не входят.",
+  "pricingModel": "freemium",
+  "priceDetails": "бесплатная версия (базовая фактурация и учёт); платные тарифы от примерно 9 €/мес (по обзорам 2026 г. — 7,20–26,40 € HT/мес при годовой оплате); актуальные цены на abby.fr/tarifs",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Abby (France)",
+  "developerCountry": "Франция",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.85.0 (iOS-приложение, октябрь 2026)",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "incomeTracking",
+   "taxFiling",
+   "taxEstimates",
+   "manualTransactions",
+   "clientPayments"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "français"
+  ],
+  "regions": [
+   "Франция"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: полная сверка по схеме — без нарушений. По вебу не перепроверялось; сомнительно: тарифы 7,20–26,40 € HT/мес (по обзорам 2026 г.), '50 000+ пользователей', рейтинг 4.8, статус PDP; clientPayments в features не подтверждён официальным источником.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "Plateforme Agréée (PDP, электронная фактура)"
+  ],
+  "supportChannels": [
+   "help-center",
+   "community",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://abby.fr/tarifs",
+  "minRequirements": null
+ },
+ {
+  "name": "Henrri",
+  "slug": "henrri",
+  "website": "https://henrri.com",
+  "category": "invoicing",
+  "descriptionShort": "Полностью бесплатный французский онлайн-инструмент фактурирования для микропредприятий и TPE: котировки, счета, кредит-ноты, напоминания об оплате и журнал продаж. Создан в 2016 году группой Rivalis. Базовая фактурация бесплатна навсегда, отдельные опции (например, персонализация документов) платные.",
+  "descriptionLong": "Henrri — SaaS-фактурирование, запущенное в 2016 году французской группой Rivalis: создание котировок, счетов, кредит-нот, автоматические напоминания об оплате, учёт платежей, журнал продаж и базовая бухгалтерия; заявляется около 42 бесплатных функций и статус «gratuit à vie» для базовой фактурирования. С середины 2022 года часть опций (в том числе персонализация документов) стала платной — по обзорам, платные возможности начинаются примерно от 17 €/мес. Сервис аккредитован по антифрод-требованиям статьи 88 закона о финансах 2016 года (нужно для плательщиков VAT), серверы хостятся во Франции, заявляется доступ нескольких пользователей. Работает как веб-приложение; отдельного мобильного приложения в App Store не найдено. Ограничения: узкая специализация на фактурировании, без банковской синхронизации и полноценной бухгалтерии.",
+  "pricingModel": "freemium",
+  "priceDetails": "базовая фактурация — бесплатно («gratuit à vie»); платные опции (персонализация и др.) примерно от 17 €/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Groupe Rivalis (Henrri)",
+  "developerCountry": "Франция",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "billReminders",
+   "reportsAndCharts",
+   "manualTransactions",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "français"
+  ],
+  "regions": [
+   "Франция"
+  ],
+  "verificationNotes": "Контролёр, 03.11.2026: схема — без нарушений; сайт проверен напрямую: henrri.com живой (HTTP 200 → www.henrri.com), заголовок 'le meilleur logiciel de facturation gratuit', заявлена facturation électronique — статус active оставлен. yearLatestRelease/latestVersion остаются null (данных о релизах не найдено). Сомнительно: 'Groupe Rivalis' не упоминается на главной (0 вхождений 'Rivalis' в HTML) — принадлежность требует подтверждения; '42 бесплатные функции', платные опции 'от 17 €/мес' и agrément anti-fraude не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "agrément anti-fraude (ст. 88 LF 2016)"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

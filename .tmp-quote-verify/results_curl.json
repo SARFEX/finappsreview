@@ -1,0 +1,233 @@
+[
+  {
+    "file": "manager.json",
+    "idx": 7,
+    "op": {
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/QuickBooks/comments/11t8y8g/resources_for_moving_from_qbd_to_managerio/jcjyo30/",
+      "author": "sittingatmymachine",
+      "date": "2023-03-17",
+      "quote": "Manager.io represents a radical re-thinking of the desktop accounting software user interface. So, there's a substantial learning curve for bookkeepers transitioning from QBD to MGR.",
+      "sentiment": "mixed",
+      "topic": "Радикально иной интерфейс — существенный learning curve"
+    },
+    "status": "SKIP(reddit→browser)"
+  },
+  {
+    "file": "manager.json",
+    "idx": 11,
+    "op": {
+      "platform": "forum",
+      "url": "https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software/3626/5",
+      "author": "colrodrick",
+      "date": "2015-08-27",
+      "quote": "Can't complain at the monthly price, and we've never previously experienced the level of support and (let's face it) unbridled passion that Lubos has for the product.",
+      "sentiment": "positive",
+      "topic": "Цена и поддержка в сравнении с MYOB"
+    },
+    "status": "checked",
+    "best": {
+      "variant": "chrome",
+      "http": "200",
+      "final_url": "https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software/3626/5",
+      "match": "L2 soup",
+      "author_seen": true
+    },
+    "log": [
+      "chrome: code=200 final=https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software match=L2 soup head=None tail=None author_seen=True",
+      "discourse-json: code=200 final=https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software match=L2 visible head=None tail=None author_seen=True",
+      "googlebot: code=200 final=https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software match=L2 visible head=None tail=None author_seen=True"
+    ]
+  },
+  {
+    "file": "manager.json",
+    "idx": 12,
+    "op": {
+      "platform": "forum",
+      "url": "https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software/3626/11",
+      "author": "Tut",
+      "date": "2016-08-27",
+      "quote": "Early adopters are guinea pigs. Many solutions are rolled out without adequate testing and incomplete evaluation of their effect on the existing workflows users might have in place.",
+      "sentiment": "negative",
+      "topic": "Частые обновления без достаточного тестирования"
+    },
+    "status": "checked",
+    "best": {
+      "variant": "chrome",
+      "http": "200",
+      "final_url": "https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software/3626/11",
+      "match": "L1 soup",
+      "author_seen": true
+    },
+    "log": [
+      "chrome: code=200 final=https://forum.manager.io/t/how-would-you-compare-manager-to-other-paid-accounting-software match=L1 soup head=None tail=None author_seen=True"
+    ]
+  },
+  {
+    "file": "onbalance.json",
+    "idx": 3,
+    "op": {
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1rpxurn/im_looking_for_some_tracking_functionality_zero/o9quhnb/",
+      "author": "No_Pass7712",
+      "date": "2026-03-10",
+      "quote": "Maybe check out Onbalance, predicts your account balance based on recurring bills and income. I've used it for a while now for that reason and its so nice for planning ahead. I tried Spendee and Wallet some time ago, they were okay. But no real privacy there and I really didnt like the look of their apps",
+      "sentiment": "positive",
+      "topic": "balance forecasting from recurring bills; privacy vs Spendee/Wallet — note: same astroturf-pattern account as above"
+    },
+    "status": "SKIP(reddit→browser)"
+  },
+  {
+    "file": "onbalance.json",
+    "idx": 8,
+    "op": {
+      "platform": "forum",
+      "url": "https://vas3k.club/project/30863/#comment-b2f694dd-2c27-495d-a9d1-f13a9267e62d",
+      "author": "Igor Kamyshev",
+      "date": "2026-06-01",
+      "quote": "Есть одна просьба — перестаньте меня разлогонивать, пожалуйста. Приложение просто стоит на телефоне и раз в Н дней (я хз сколько) просит залогиниться. Это очень неудобно.",
+      "sentiment": "negative",
+      "topic": "частые принудительные разлогинивания — «Это очень неудобно»; в том же комментарии пользователь хвалит приложение («Отличное приложение спасибо, очень нравится»)"
+    },
+    "status": "checked",
+    "best": {
+      "variant": "chrome",
+      "http": "200",
+      "final_url": "https://vas3k.club/project/30863/#comment-b2f694dd-2c27-495d-a9d1-f13a9267e62d",
+      "match": "L1 visible",
+      "author_seen": true
+    },
+    "log": [
+      "chrome: code=200 final=https://vas3k.club/project/30863/#comment-b2f694dd-2c27-495d-a9d1-f13a9267e62d match=L1 visible head=None tail=None author_seen=True"
+    ]
+  },
+  {
+    "file": "onbalance.json",
+    "idx": 9,
+    "op": {
+      "platform": "forum",
+      "url": "https://vas3k.club/project/30863/#comment-6af7dcfe-db7a-45c3-b894-f289a9665b25",
+      "author": "Alexey Kozlov",
+      "date": "2026-08-28",
+      "quote": "Моя основная боль - неудобно и непонятно зачем. Надо ставить приложение, тыкать и разбираться, а рядом стоит ноут и на нем google sheet. 100% финансовых трекеров проигрывали гугл шит поскольку с ними надо слишком вошкаться. Категории создавать постоянно, на мелкой клаве телефона набирать какие-то данные, постоянно что-то куда-то уезжает из области экрана.",
+      "sentiment": "negative",
+      "topic": "оценка проекта по просьбе автора («Буду рад прожарке»): трекеры проигрывают Google Sheets из-за возни на телефоне; как частник пользоваться не стал — потребность закрывают «гугл таблицами, заметками в телефоне и статистикой в приложении банка»"
+    },
+    "status": "checked",
+    "best": {
+      "variant": "chrome",
+      "http": "200",
+      "final_url": "https://vas3k.club/project/30863/#comment-6af7dcfe-db7a-45c3-b894-f289a9665b25",
+      "match": "L1 visible",
+      "author_seen": true
+    },
+    "log": [
+      "chrome: code=200 final=https://vas3k.club/project/30863/#comment-6af7dcfe-db7a-45c3-b894-f289a9665b25 match=L1 visible head=None tail=None author_seen=True"
+    ]
+  },
+  {
+    "file": "bluecoins.json",
+    "idx": 0,
+    "op": {
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/androidapps/comments/1pi6jss/why_does_bluecoins_feel_creepy_right_now/nuaoztg/",
+      "author": "bestoboy",
+      "date": "2025-12-16",
+      "quote": "The new version is terrible. The balance showed in the Transactions tab doesn't match what I see in the Balance Sheet. I have \"invisible\" transactions that add/subtract from my account balance without any records. Total braindead move to do an app overhaul during the holiday season too.",
+      "sentiment": "negative",
+      "topic": "app update (v13) broken balances and reporting"
+    },
+    "status": "SKIP(reddit→browser)"
+  },
+  {
+    "file": "bluecoins.json",
+    "idx": 4,
+    "op": {
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/ios/comments/10dffpd/need_a_different_kind_of_money_tracking_app/j4m057r/",
+      "author": "angaraja",
+      "date": "2023-01-16",
+      "quote": "I’ve tried countless number of finance apps over the years and my absolute favourite is called Bluecoins. When I switched over to iOS from Android, it was sorely missed but they recently released the iOS version. To be honest, I am in the process of setting it up on iOS right now and my experience with the app is mostly on Android but from the looks of it, the functionality and UX seems to be the same.",
+      "sentiment": "positive",
+      "topic": "overall recommendation, Android-to-iOS migration"
+    },
+    "status": "SKIP(reddit→browser)"
+  },
+  {
+    "file": "bluecoins.json",
+    "idx": 9,
+    "op": {
+      "platform": "appstore",
+      "url": "https://itunes.apple.com/us/reviews/id170533526/",
+      "author": "崩溃的iOS26用户",
+      "date": "2026-01-16",
+      "quote": "I’ve been using this app on android for 6 years, and I’ve already purchased a membership with 28,000 data entries,which I synced to Google Drive using the membership feature. When I tried to sync on iOS, I had to purchase a membership, but then I found that syncing failed, the app crashed during the process. Reopening the app resulted in all the data being gone.\nThis software hasn’t been updated in years and is no longer maintained. PLEASE DO NOT waste your money on it.",
+      "sentiment": "negative",
+      "topic": "iOS sync failure, data loss, app unmaintained"
+    },
+    "status": "checked",
+    "best": null,
+    "log": [
+      "chrome: code=200 final=https://itunes.apple.com/us/reviews/id170533526/ match=MISS head=NO tail=NO author_seen=False",
+      "googlebot: code=200 final=https://itunes.apple.com/us/reviews/id170533526/ match=MISS head=NO tail=NO author_seen=False"
+    ]
+  },
+  {
+    "file": "monarch-money.json",
+    "idx": 5,
+    "op": {
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/MonarchMoney/comments/1c30uqk/do_you_recommend_it/kzk4gyt/",
+      "author": "alexsdonkeyballs",
+      "date": "2024-04-14",
+      "quote": "If you're Canadian, I'd steer clear, at least for now.",
+      "sentiment": "negative",
+      "topic": "Поддержка канадских банков"
+    },
+    "status": "SKIP(reddit→browser)"
+  },
+  {
+    "file": "monarch-money.json",
+    "idx": 7,
+    "op": {
+      "platform": "appstore",
+      "url": "https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842",
+      "author": "Ericpsu",
+      "date": "2024-03-29",
+      "quote": "What's unacceptable is that every morning at about 4am I get a 2 factor auth text message for one of my accounts.",
+      "sentiment": "negative",
+      "topic": "Отзыв «Mint features for infinitely more money»: 2FA, цели, цена"
+    },
+    "status": "checked",
+    "best": {
+      "variant": "chrome",
+      "http": "200",
+      "final_url": "https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842",
+      "match": "L2 soup",
+      "author_seen": true
+    },
+    "log": [
+      "chrome: code=200 final=https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842 match=L2 soup head=None tail=None author_seen=True",
+      "googlebot: code=200 final=https://apps.apple.com/us/app/monarch-budget-track-money/id1459319842 match=L2 soup head=None tail=None author_seen=True"
+    ]
+  },
+  {
+    "file": "monarch-money.json",
+    "idx": 11,
+    "op": {
+      "platform": "trustpilot",
+      "url": "https://www.trustpilot.com/reviews/6974f7e5eecff91c85256db4",
+      "author": null,
+      "date": "2026-01-24",
+      "quote": "The Fidelity connection doesn't work at all and it has been problematic for more than a year.",
+      "sentiment": "negative",
+      "topic": "Отзыв «I liked Monarch when I first started…»: подключение Fidelity"
+    },
+    "status": "checked",
+    "best": null,
+    "log": [
+      "chrome: code=403 final=https://www.trustpilot.com/reviews/6974f7e5eecff91c85256db4 match=MISS head=NO tail=NO author_seen=False",
+      "googlebot: code=403 final=https://www.trustpilot.com/reviews/6974f7e5eecff91c85256db4 match=MISS head=NO tail=NO author_seen=False"
+    ]
+  }
+]

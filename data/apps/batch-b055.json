@@ -1,0 +1,462 @@
+[
+ {
+  "name": "Dinero",
+  "slug": "dinero",
+  "website": "https://dinero.dk",
+  "category": "business-accounting",
+  "descriptionShort": "Датское облачное приложение для бухгалтерии самозанятых и малых фирм: счета и e-invoicing, сканирование чеков, учёт НДС и отчётность. Развивается компанией Visma Dinero ApS (в составе норвежской Visma). Работает в вебе и в мобильных приложениях iOS и Android.",
+  "descriptionLong": "Dinero — онлайн-бухгалтерия для датских Selvstændige (самозанятых) и микробизнеса: создание и отправка счетов (включая e-фактуры и EAN/GLN), предложения и напоминания об оплате, фотографирование и бухгалтерский учёт чеков, обзор финансов бизнеса и расчёт НДС. Продукт запущен Мартином Троборгом как онлайн-бухгалтерия около 2012 года, в ноябре 2016 контрольный пакет выкуплен концерном Visma; по данным на 2025 год у Dinero свыше 110 000 пользователей, из которых около 36 000 платят. Тарификация построена по пакетам Starter (бесплатно/дёшево) и Pro (все функции и интеграции), цена Pro зависит от оборота компании. Ограничение: продукт ориентирован на датский рынок и датские налоговые правила; интерфейс — датский.",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter — бесплатно/низкая цена; Pro — платная подписка, цена зависит от оборота компании (сотни DKK/мес); точные тарифы на dinero.dk/priser",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Visma Dinero ApS",
+  "developerCountry": "Дания",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "expenseTracking",
+   "manualTransactions",
+   "receiptScanning",
+   "reportsAndCharts",
+   "taxEstimates",
+   "financialStatements",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "dansk"
+  ],
+  "regions": [
+   "Дания"
+  ],
+  "verificationNotes": "Схема проверена валидатором (поля, типы, allowedValues, features, валюты в ценах) — ошибок нет; в описании убран англицизм («majority выкуплена»). Веб-проверка не проводилась: тарифы на dinero.dk/priser, год запуска 2012 и «110 000 пользователей» не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center",
+   "chat"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://dinero.dk/priser",
+  "minRequirements": null
+ },
+ {
+  "name": "Stride",
+  "slug": "stride",
+  "website": "https://www.stridehealth.com",
+  "category": "taxes",
+  "descriptionShort": "Американское мобильное приложение для гиг-работников: автоматический трекер пробега, журнал расходов и вычетов с IRS-ставкой за милю. Через платформу Stride Health можно также подобрать медицинскую страховку. Базовые налоговые функции бесплатны, есть премиум-уровень дешевле $10/мес.",
+  "descriptionLong": "Stride Tax (ныне Stride: Mileage & Tax Tracker) от Stride Health — приложение для самозанятых водителей и курьеров Uber, Lyft, DoorDash и других платформ: автоматическая запись поездок по GPS, расчёт вычетов по стандартной ставке IRS (70¢/миля в 2025 году), учёт расходов с импортом операций из подключённых банков и карт, налоговые отчёты; компания заявляет среднюю экономию $710/год на налогах. Stride основана в 2013 году в Сан-Франциско, сайт запущен в марте 2014-го; компания сообщает о ~4,2–4,6 млн обслуженных независимых работников и партнёрстве со 100+ гиг-платформами. Базовый трекер бесплатен (компания ранее заявляла «всегда бесплатно»), в App Store упоминаются премиум-функции менее $10/мес. Брокеридж по страховке бесплатен для пользователя — Stride получает комиссии от страховщиков.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатно; премиум $9,99/мес или $99,99/год (по сторонним обзорам 2026 года; в App Store заявлено «менее $10/мес»)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Stride Health, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": "26.10.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "expenseTracking",
+   "manualTransactions",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Веб-проверка 2026-11-01: App Store — продавец Stride Health, Inc., актуальная версия 26.10.1 (обновление 23 окт; в записи была 26.9.2, исправлено); премиум $9,99/мес и $99,99/год — по стороннему обзору 2026 г., в самой карточке — «менее $10/мес»; bankSync=no был ошибкой, импорт расходов из банков/карт подтверждён описанием приложения — исправлено на yes. Сомнительно: yearCreated=2014 — это год запуска сайта компании, первый публичный релиз мобильного приложения мог выйти позже, точных данных нет.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center",
+   "email"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Pie Tax",
+  "slug": "pie-tax",
+  "website": "https://www.pie.tax",
+  "category": "taxes",
+  "descriptionShort": "Британское приложение Self Assessment: живой расчёт текущей налоговой задолженности, учёт доходов и чеков и подача декларации напрямую в HMRC с телефона. Базовая DIY-подача бесплатна, полный сервис «We Do It For You» стоит £149 за налоговый год. Подходит самозанятым и арендодателям, работает только с налоговой системой Великобритании.",
+  "descriptionLong": "Pie Tax («The Self Assessment app») позволяет британским налогоплательщикам рассчитывать налог в реальном времени на основе публикаций HMRC, вести бухгалтерию и чеки, запрашивать налоговые возвраты и отправлять Self Assessment напрямую в HMRC; приложение анонсирует готовность к Making Tax Digital (MTD) для квартальной подачи. Самостоятельная (DIY) подача ранее была по подписке, теперь бесплатна; экспертная услуга We Do It For You стоит £149 за налоговый год. Приложение запущено примерно в 2023 году (App Store ID конца 2022 года), достигло 100 000 загрузок к февралю 2026-го; в апреле 2025 компания привлекла инвестиции с планами развития ИИ. Ограничения: только UK-налоги (Self Assessment), без полноценной двойной бухгалтерии.",
+  "pricingModel": "freemium",
+  "priceDetails": "DIY-подача Self Assessment — бесплатно; We Do It For You — £149 за налоговый год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Pie",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2023,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "incomeTracking",
+   "expenseTracking",
+   "receiptScanning",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Великобритания"
+  ],
+  "verificationNotes": "Схема проверена валидатором — ошибок нет. Веб-проверка не проводилась: цена £149, год запуска 2023 и «100 000 загрузок к февралю 2026» не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Declarando",
+  "slug": "declarando",
+  "website": "https://declarando.es",
+  "category": "taxes",
+  "descriptionShort": "Испанская онлайн-гестория для автономос: выставление счетов, учёт первички, подготовка и подача налоговых моделей (IRPF, IVA и др.) с сопровождением налоговых консультантов. Работает как веб-платформа по подписке. С 2022 года входит в группу Visma.",
+  "descriptionLong": "Declarando — онлайн-гестория (асесория) для испанских автономос, работающая с 2016 года: на платформе можно вести учёт фактур и расходов, готовить квартальные и годовые декларации (модель 100 IRPF, 180, 190, IVA и т.д.) и получать консультации юристов-налоговиков; особенно адаптирована к цифровым видам деятельности (e-commerce, инфопродукты). В апреле 2022 года норвежский концерн Visma приобрёл контрольную долю компании. Модель — подписка с уровнями сопровождения: по сторонним обзорам (Rankia, 2026) планы стоят примерно от 25 €/мес до 70 €/мес; есть ограниченный бесплатный план и бесплатная регистрация автономо. Продукт привязан к испанской налоговой системе и на другие рынки не ориентирован.",
+  "pricingModel": "subscription",
+  "priceDetails": "Ограниченный бесплатный план; платные планы примерно 25–70 €/мес в зависимости от уровня сопровождения (declarando.es/precios)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Declarando (группа Visma)",
+  "developerCountry": "Испания",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "invoicing",
+   "expenseTracking",
+   "financialStatements",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "español"
+  ],
+  "regions": [
+   "Испания"
+  ],
+  "verificationNotes": "Схема проверена валидатором — ошибок нет. Веб-проверка не проводилась; цены 25–70 €/мес взяты из стороннего обзора (Rankia, 2026), а не с официальной страницы declarando.es/precios.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "phone"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://declarando.es/precios",
+  "minRequirements": null
+ },
+ {
+  "name": "TaxDown",
+  "slug": "taxdown",
+  "website": "https://taxdown.es",
+  "category": "taxes",
+  "descriptionShort": "Испанское приложение для подачи декларации о доходах (renta): алгоритм ищет вычеты, эксперты проверяют декларацию, есть поддержка автономос с квартальными налогами. Работает по годовой подписке, доступна в Испании и Мексике. Активно развивает ИИ для обработки налоговых данных.",
+  "descriptionLong": "TaxDown, основанная в 2019 году в Испании, анализирует фискальную и личную ситуацию пользователя алгоритмом и помогает сэкономить на декларации renta: планы для частных лиц PRO (от 35 €), LIVE (от 45 €) и FULL (от 65 €) включают подготовку декларации и ревизию экспертами; отдельные годовые планы для автономос (PRO от 49 €/год) покрывают IVA квартальный и годовой (390), pagos fraccionados (130) и retenciones (111). В штате заявлено более 300 налоговых консультантов, доступных по чату, почте и телефону. Компания работает в Испании и Мексике; в 2023 году привлекла 5,8 млн €, к 2025 году сообщала о более чем 750 млн € управляемых деклараций, а в октябре 2025 года была отмечена OpenAI за применение ИИ. Ограничение: только испанская (и мексиканская) налоговая система.",
+  "pricingModel": "subscription",
+  "priceDetails": "Частные лица: PRO от 35 €, LIVE от 45 €, FULL от 65 € за кампанию; автономос: PRO от 49 €/год",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TaxDown",
+  "developerCountry": "Испания",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "español"
+  ],
+  "regions": [
+   "Испания",
+   "Мексика"
+  ],
+  "verificationNotes": "Схема проверена валидатором — ошибок нет. Веб-проверка не проводилась; сомнительно: в platforms только web и ios — наличие Android-приложения не проверено, актуальность тарифов (PRO от 35 €) не перепроверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "phone"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://taxdown.es/precios",
+  "minRequirements": null
+ },
+ {
+  "name": "TripLog",
+  "slug": "triplog-2",
+  "website": "https://www.triplogmileage.com",
+  "category": "taxes",
+  "descriptionShort": "Трекер пробега с автоматической GPS-записью поездок и IRS-совместимыми отчётами для налоговых вычетов и возмещения расходов сотрудникам. Есть бесплатный план без лимита поездок, платные тарифы для частных лиц и команд, а также Bluetooth-логгер TripLog Drive. Доступен на iOS, Android и в веб-панели.",
+  "descriptionLong": "TripLog от BizLog Technology (компания основана в 2011 году) — GPS-трекер пробега и расходов: автоматическое определение поездок, ставка IRS (70¢/миля в 2025), интеграция с Google Maps, разделение/объединение поездок, отчёты для налогов и возмещений сотрудникам; для компаний есть панель управления автопарком и пересчёт пробега. Планы: бесплатный TripLog Basic «forever» с безлимитным автотрекингом (редкость среди конкурентов), индивидуальный платный ~$59,99/год, командные тарифы (~$18/польз./мес по некоторым источникам, точная цена — по запросу в sales), плюс аппаратный Bluetooth-логгер TripLog Drive (~$79,99). Рейтинг 4,4 в Google Play и 4,5 в App Store (~4,8 тыс. оценок iOS). Ограничение: узкая специализация на пробеге и расходах, без бюджетов и инвестиций.",
+  "pricingModel": "freemium",
+  "priceDetails": "Basic — бесплатно; индивидуальный Pro ~$59,99/год (~$4,99/мес); командные планы ~$18/польз./мес (по запросу); TripLog Drive ~$79,99",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "BizLog Technology, LLC",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "expenseTracking",
+   "manualTransactions",
+   "taxEstimates",
+   "expenseReports",
+   "reportsAndCharts",
+   "spendManagement"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Google Maps"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "глобально"
+  ],
+  "verificationNotes": "Схема проверена валидатором — ошибок нет. Веб-проверка частично: triplog.net/pricing — действующая официальная страница, тарифы совпадают (Basic бесплатно, Premium $4,99/мес = $59,99/год, TripLog Drive $79,99); командный тариф ~$18/польз./мес и рейтинги 4,4/4,5 не перепроверялись.",
+  "appStoreRating": 4.5,
+  "googlePlayRating": 4.4,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.triplog.net/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Quaderno",
+  "slug": "quaderno",
+  "website": "https://quaderno.io",
+  "category": "taxes",
+  "descriptionShort": "Облачная налоговая автоматизация для онлайн-бизнеса: расчёт sales tax/VAT/GST при оформлении заказа, автоматические счета, отчёты и поддержка подачи деклараций в 40+ странах. Подключается к Stripe, PayPal, WooCommerce, Shopify и другим платформам, есть REST API. Тарифы от ~$29/мес.",
+  "descriptionLong": "Quaderno (основана в 2014 году Карлосом Эрнандесом, штаб-квартира в Лас-Пальмасе-де-Гран-Канария, Испания) автоматизирует трансграничную налоговую совместимость для SaaS, e-commerce и продавцов цифровых товаров: расчёт правильного налога на чекауте в зависимости от локации клиента, автоматические соответствующие региональным правилам счета и receipts, отчёты для аудита и автоматизация подачи US sales tax, EU VAT OSS и VAT/GST-деклараций в 40+ странах; отслеживание порогов регистрации (thresholds). Есть Tax API с песочницей для разработчиков. Тарифы стартуют от ~$29/мес с ценообразованием по числу транзакций. Ограничение: это не бухгалтерия и не личные финансы — только налоговая автоматизация продаж; конкурирует с Stripe Tax и Avalara.",
+  "pricingModel": "subscription",
+  "priceDetails": "от ~$29/мес; тарифы масштабируются по числу транзакций",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Quaderno",
+  "developerCountry": "Испания",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxEstimates",
+   "taxFiling",
+   "invoicing",
+   "multiCurrency",
+   "reportsAndCharts",
+   "clientPayments"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Stripe",
+   "PayPal",
+   "WooCommerce",
+   "Shopify"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english",
+   "español"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схема проверена валидатором — ошибок нет. Веб-проверка не проводилась: стартовая цена ~$29/мес, год основания 2014 и HQ Лас-Пальмас не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://quaderno.io/pricing",
+  "minRequirements": null
+ }
+]

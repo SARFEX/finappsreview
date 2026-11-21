@@ -1,0 +1,619 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import logosManifest from '../../data/logos.json';
+import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
+import { SITE } from '../../data/site-config';
+import apps from '../../data/apps.json';
+import { getTops, getTopSources, getComparePairs, getCompareGroups, matchesCriteria, renderRich } from '../../data/curated';
+
+type AppRecord = (typeof apps)[number];
+
+export function getStaticPaths() {
+  const findApp = (slug: string) => apps.find((a) => a.slug === slug);
+  return getTops().map((top) => {
+    // В топы не попадают снятые с выпуска приложения (status='discontinued').
+    const matched = apps
+      .filter((app) => app.status !== 'discontinued')
+      .filter((app) => matchesCriteria(app, top.criteria));
+    const order = Array.isArray(top.order)
+      ? top.order.filter((slug, i, arr) => arr.indexOf(slug) === i)
+      : null;
+    let list = matched;
+    if (order) {
+      // Единый список: весь редакционный order (пик Top 3 гарантированно первые
+      // три позиции — их сверяет apply-tops-content), затем подошедшие по
+      // критериям, не вошедшие в order, — в конец без ранга.
+      const ordered = order.map((slug) => findApp(slug)).filter(Boolean) as AppRecord[];
+      const rest = matched.filter((a) => !order.includes(a.slug));
+      list = [...ordered, ...rest];
+    }
+    return {
+      params: { slug: top.slug },
+      props: { top, list, order },
+    };
+  });
+}
+
+const { top, list, order } = Astro.props;
+const logoManifest = logosManifest.has;
+const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
+const tops = getTops();
+const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
+const topSources = getTopSources(top.slug);
+
+// Редакционный срез (order) и «хвост» — подошедшие по критериям приложения вне
+// редакционного порядка. Срез — основное содержимое страницы; хвост сворачивается
+// в блок «Full catalog match» в конце (анти-размытие длинных списков).
+const cut = order ? list.filter((a) => order.includes(a.slug)) : list;
+const tail = order ? list.filter((a) => !order.includes(a.slug)) : [];
+
+// --- Пары группы (кластер топ↔пары): все пары этого топа из
+// data-site/compare-groups.json, у которых есть влитая страница сравнения в
+// data-site/compare-pairs.json. Ссылки ведут на реальные URL страниц пар
+// (aSlug-bSlug могут быть не отсортированы — берём слаги из compare-pairs).
+const appBySlug = new Map(apps.map((a) => [a.slug, a]));
+const pairPageByKey = new Map(
+  getComparePairs().map((p) => [[p.aSlug, p.bSlug].sort().join('|'), p] as const),
+);
+const group = getCompareGroups().find((g) => g.top === top.slug);
+const groupPairs = (group?.pairs ?? [])
+  .map((p) => pairPageByKey.get([p.a, p.b].sort().join('|')))
+  .filter((p) => Boolean(p))
+  .map((p) => {
+    const pair = p!;
+    return {
+      href: `/compare/${pair.aSlug}-vs-${pair.bSlug}/`,
+      a: appBySlug.get(pair.aSlug),
+      b: appBySlug.get(pair.bSlug),
+    };
+  })
+  .filter((p) => Boolean(p.a) && Boolean(p.b));
+
+const criteriaLines: string[] = [];
+if (Array.isArray(top.criteria.features) && top.criteria.features.length > 0) {
+  criteriaLines.push(
+    `Required features: ${top.criteria.features.map((f) => FEATURE_LABELS[f] ?? f).join(', ')}.`,
+  );
+}
+if (top.criteria.pricingModel) {
+  criteriaLines.push(
+    `Pricing model: ${PRICING_MODEL_LABELS[top.criteria.pricingModel] ?? top.criteria.pricingModel}.`,
+  );
+}
+if (top.criteria.category) {
+  criteriaLines.push(`Catalog category: ${CATEGORY_LABELS[top.criteria.category] ?? top.criteria.category}.`);
+}
+
+// Признак, удовлетворяющее ли приложение формальным критериям (для пометок в списке).
+const matchedFeaturesOf = (app: (typeof apps)[number]) =>
+  (Array.isArray(top.criteria.features) ? top.criteria.features : []).filter(
+    (f) => Array.isArray(app.features) && app.features.includes(f),
+  );
+
+// --- Свежесть (YMYL): видимая дата сверки + dateModified/datePublished в JSON-LD ---
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const fmtDate = (iso: string) => {
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${MONTHS[m - 1]} ${d}, ${y}`;
+};
+const webPageJsonLd =
+  top.lastUpdated || top.datePublished
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: top.title,
+        description: top.description,
+        url: new URL(`/top/${top.slug}/`, Astro.site).href,
+        '@id': new URL(`/top/${top.slug}/`, Astro.site).href,
+        inLanguage: 'en',
+        publisher: { '@type': 'Organization', name: SITE.name },
+        ...(top.datePublished ? { datePublished: top.datePublished } : {}),
+        ...(top.lastUpdated ? { dateModified: top.lastUpdated } : {}),
+      }
+    : null;
+
+const itemListJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: top.title,
+  description: top.description,
+  // ItemList описывает редакционный срез (пронумерованный порядок), не хвост.
+  numberOfItems: cut.length,
+  itemListElement: cut.map((app, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: app.name,
+    url: new URL(`/app/${app.slug}/`, Astro.site).href,
+  })),
+};
+
+// Редакционные подборки вне формального списка упразднены: единый список
+// = весь order (пик Top 3 — первые три позиции) + подошедшие по критериям.
+
+// FAQPage JSON-LD — только если у топа задан faq. Ссылки из ответов переводим
+// в абсолютные HTML-якоря (schema.org допускает HTML в тексте ответа).
+const mdLinksToAbsolute = (text: string) =>
+  text.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (_m, label: string, href: string) => `<a href="${new URL(href, Astro.site).href}">${label}</a>`);
+const faqJsonLd =
+  Array.isArray(top.faq) && top.faq.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: top.faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: mdLinksToAbsolute(item.a) },
+        })),
+      }
+    : null;
+
+// --- Сводная таблица «At a glance»: платформы, модель цены, хранение, критериальные фичи ---
+const STORAGE_LABELS: Record<string, string> = {
+  local: 'Local on the device',
+  both: 'Local + optional sync',
+  cloud: 'Cloud',
+};
+// Сводная таблица строится по редакционному срезу; порядок строк — редакционный (order).
+const tableRows = cut.map((app, i) => ({
+  app,
+  rank: order ? i + 1 : null,
+}));
+
+const sourcesByHost = new Map<string, number>();
+for (const u of topSources) {
+  try {
+    const h = new URL(u).hostname.replace(/^www\./, '');
+    sourcesByHost.set(h, (sourcesByHost.get(h) ?? 0) + 1);
+  } catch { /* некорректный URL — покажем как есть */ }
+}
+const sourceItems = topSources.map((u) => {
+  try {
+    const parsed = new URL(u);
+    let label = parsed.hostname.replace(/^www\./, '');
+    // Одинаковые хосты различаем путем, чтобы список не выглядел задвоенным.
+    if ((sourcesByHost.get(label) ?? 0) > 1 && parsed.pathname.replace(/\/$/, '')) {
+      label += parsed.pathname.replace(/\/$/, '');
+    }
+    return { href: u, label };
+  } catch {
+    return { href: u, label: u };
+  }
+});
+---
+<BaseLayout
+  title={`${top.title} | ${SITE.name}`}
+  description={top.description}
+  ogImage={`/og/${top.slug}.png`}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Tops', href: '/top/' },
+    { name: top.title, href: `/top/${top.slug}/` },
+  ]}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(itemListJsonLd)} />
+    {webPageJsonLd && <script type="application/ld+json" set:html={JSON.stringify(webPageJsonLd)} />}
+    {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
+  </Fragment>
+
+  <article>
+    <h1>{top.title}</h1>
+    {/* Свежесть + редакционный байлайн (YMYL): привязаны к сверке из пакета контента. */}
+    {top.lastUpdated && (
+      <p class="byline">
+        Last updated: <time datetime={top.lastUpdated}>{fmtDate(top.lastUpdated)}</time>
+        {' · '}Reviewed by the {SITE.name} editorial team
+      </p>
+    )}
+    {/* Лид: intro, если задан; description при этом остаётся в meta. */}
+    <p class="lead">{top.intro ? <Fragment set:html={renderRich(top.intro)} /> : top.description}</p>
+
+    {tableRows.length > 0 && (
+      <div class="section">
+        <h2>At a glance</h2>
+        <p class="muted">
+          Quick comparison of every ranked app on this page: platforms, pricing model, where the data lives and
+          which criterion features each app covers.
+        </p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>App</th>
+                <th>Platforms</th>
+                <th>Pricing</th>
+                <th>Data storage</th>
+                <th>Criterion features</th>
+              </tr>
+            </thead>
+            <tbody>
+              {tableRows.map(({ app, rank, tag }) => (
+                <tr>
+                  <td>
+                    {rank && <span class="table-rank">{rank}. </span>}
+                    <a href={`/app/${app.slug}/`}>{app.name}</a>
+                    {tag && <span class="chip">{tag}</span>}
+                  </td>
+                  <td>{(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(', ') || '—'}</td>
+                  <td>{app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}</td>
+                  <td>{app.dataStorage ? (STORAGE_LABELS[app.dataStorage] ?? app.dataStorage) : '—'}</td>
+                  <td>{matchedFeaturesOf(app).map((f) => FEATURE_LABELS[f] ?? f).join(', ') || '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    )}
+
+    <div class="section">
+      <h2>Inclusion criteria</h2>
+      {criteriaLines.length > 0 ? (
+        <>
+          <p class="muted">
+            The list includes catalog apps that satisfy all of the following conditions at once:
+          </p>
+          <ul>
+            {criteriaLines.map((line) => <li>{line}</li>)}
+          </ul>
+        </>
+      ) : (
+        <p class="muted">This list was compiled manually by the editorial team; there are no formal criteria.</p>
+      )}
+      {top.why && (
+        <p>
+          <strong>Why this top.</strong> <Fragment set:html={renderRich(top.why)} />
+        </p>
+      )}
+      <p class="muted">
+        How curated lists like this one are compiled: <a href="/about/#how-curated-lists-are-built">catalog methodology</a>.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Apps ({cut.length})</h2>
+      <p class="muted">
+        {order
+          ? 'Ranked by the editors — every entry carries its own reasoning. Apps that match the criteria but sit outside the editorial order are collapsed into the block at the end of the page.'
+          : 'This is a selection by formal criteria, not an editorial ranking: apps are listed in catalog order, without ranks.'}
+      </p>
+      {cut.length > 0 ? (
+        <ol class="top-list">
+          {cut.map((app, i) => {
+            const matchedFeatures = matchedFeaturesOf(app);
+            const top3Pick = Array.isArray(top.top3) ? top.top3.find((p) => p.slug === app.slug) : undefined;
+            const detail = (topAppsByKey.get(app.slug) ?? undefined) as
+              | { whyHere: string; strengths: string[]; lacked: string }
+              | undefined;
+            // Развёрнутая карточка: гарантированно у первых трёх позиций (top3),
+            // у остальных — если редактор заполнил detail в top.apps.
+            const expanded = i < 3 && top3Pick ? top3Pick : detail;
+            // Бейдж «Why #N» — у любой редакционной позиции с карточкой (не только у топ-3).
+            const whyBadge = order && expanded ? `Why #${i + 1}` : null;
+            return (
+              <li class="card app-card top-item">
+                {order && <span class="rank">{i + 1}</span>}
+                <div class="top-item-head">
+                  {logoFor(app.slug) && <img class="top-logo" src={logoFor(app.slug)} alt="" width="30" height="30" loading="lazy" />}
+                  <h3 class="name"><a href={`/app/${app.slug}/`}>{app.name}</a></h3>
+                  {whyBadge && <span class="chip accent">{whyBadge}</span>}
+                  {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+                  {app.openSource === true && <span class="chip accent">Open-source</span>}
+                </div>
+                <span class="desc">{app.descriptionShort}</span>
+                {matchedFeatures.length > 0 && (
+                  <div class="tag-list">
+                    {matchedFeatures.map((f) => (
+                      <span class="chip">{FEATURE_LABELS[f] ?? f}</span>
+                    ))}
+                  </div>
+                )}
+                {expanded && (
+                  <div class="app-detail">
+                    <p set:html={renderRich(expanded.whyHere)} />
+                    {expanded.strengths && expanded.strengths.length > 0 && (
+                      <div class="pick-strengths">
+                        <p class="pick-label">Strengths</p>
+                        <ul>
+                          {expanded.strengths.map((s: string) => (
+                            <li>{s}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                    <p class="pick-lacked">
+                      <strong>What it lacks:</strong> {expanded.lacked}
+                    </p>
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      ) : (
+        <p class="muted">No catalog apps currently match these criteria.</p>
+      )}
+      {tail.length > 0 && (
+        <details class="tail-details">
+          <summary>
+            Full catalog match: {tail.length} more {tail.length === 1 ? 'app' : 'apps'} that{' '}
+            {tail.length === 1 ? 'meets' : 'meet'} the criteria
+          </summary>
+          <p class="muted">
+            These apps satisfy the inclusion criteria above but sit outside the editorial order; they are listed
+            for completeness, without ranks or editorial cards.
+          </p>
+          <ul class="tail-list">
+            {tail.map((app) => (
+              <li>
+                <a href={`/app/${app.slug}/`}>{app.name}</a>
+                <span class="tail-desc">{app.descriptionShort}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
+
+    {groupPairs.length > 0 && (
+      <div class="section">
+        <h2>Head-to-head comparisons</h2>
+        <p class="muted">
+          Every pair of apps in this list has a dedicated comparison page: pricing, platforms, key
+          differences and who each option fits.
+        </p>
+        <ul class="pair-list">
+          {groupPairs.map(({ href, a, b }) => (
+            <li>
+              <a href={href}>{a!.name} vs {b!.name}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {top.faq && top.faq.length > 0 && (
+      <div class="section">
+        <h2>FAQ</h2>
+        <div class="faq-list">
+          {top.faq.map((item) => (
+            <div class="card faq-item">
+              <h3>{item.q}</h3>
+              <p set:html={renderRich(item.a)} />
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {top.relatedTops && top.relatedTops.length > 0 && (
+      <div class="section">
+        <h2>Related tops</h2>
+        <ul class="related-list">
+          {top.relatedTops.map((rt) => {
+            const t = tops.find((x) => x.slug === rt.slug);
+            if (!t) return null;
+            return (
+              <li>
+                <a href={`/top/${t.slug}/`}>{t.title}</a>
+                {rt.note && <span class="muted"> — {rt.note}</span>}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    )}
+
+    {topSources.length > 0 && (
+      <div class="section">
+        <h2>Sources</h2>
+        <p class="muted">
+          Prices, features and platform claims on this page were verified against these official listings and
+          documentation pages.
+        </p>
+        <ul class="sources-list">
+          {sourceItems.map(({ href, label }) => (
+            <li>
+              <a href={href} rel="noopener">{label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+  </article>
+
+  <style>
+    .byline {
+      margin: -4px 0 14px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .top-list {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .top-item {
+      position: relative;
+      padding-left: 58px;
+    }
+    .top-item .rank {
+      position: absolute;
+      left: 20px;
+      top: 20px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+    .top-item-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .top-item-head .name {
+      font-weight: 600;
+      font-size: 16px;
+      margin: 0;
+    }
+    @media (max-width: 640px) {
+      .top-item {
+        padding-left: 48px;
+      }
+      .top-item .rank {
+        left: 14px;
+      }
+    }
+
+    /* Top 3 picks */
+    .pick-card .pick-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 8px;
+    }
+    .pick-card .pick-head .chip {
+      margin: 0;
+    }
+    .pick-card .pick-title {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.35;
+    }
+    .pick-card .pick-label {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pick-card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .pick-card li {
+      margin: 2px 0;
+      font-size: 14px;
+    }
+    .pick-card .pick-lacked {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .pick-card > p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Развернутый блок позиции 4+ внутри списка */
+    .app-detail {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .app-detail .pick-strengths .pick-label {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .app-detail ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .app-detail li {
+      margin: 2px 0;
+      font-size: 14px;
+    }
+    .app-detail .pick-lacked {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    /* Свернутый блок «полного соответствия каталогу» (хвост за пределами order) */
+    .tail-details {
+      margin-top: 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+    }
+    .tail-details summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tail-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+    }
+    .tail-list .tail-desc {
+      display: block;
+      color: var(--muted);
+    }
+
+    /* Сводная таблица */
+    .table-scroll {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+    .table-scroll table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .table-scroll th,
+    .table-scroll td {
+      text-align: left;
+      vertical-align: top;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .table-scroll th {
+      color: var(--muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .table-rank {
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    /* Редакционные карточки вне критериев */
+    .editorial-extras {
+      margin-top: 18px;
+    }
+    .editorial-extras .editorial-note {
+      margin: 0 0 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .faq-item h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .faq-item p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Related tops и источники */
+    .related-list,
+    .sources-list,
+    .pair-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 14px;
+    }
+  </style>
+</BaseLayout>

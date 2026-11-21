@@ -1,0 +1,839 @@
+[
+ {
+  "name": "Invoice Ninja",
+  "slug": "invoice-ninja",
+  "website": "https://invoiceninja.com",
+  "category": "invoicing",
+  "descriptionShort": "An open invoicing platform for freelancers and small businesses: invoices, estimates, recurring billing, and time and expense tracking. It is available as a hosted cloud service and as a self-hosted version, standing out for its open code and flexible deployment.",
+  "descriptionLong": "Invoice Ninja is a platform for invoicing and quotes with online payment acceptance, recurring invoices, tasks and time tracking, and client portals. It is built on Laravel; the code is publicly available on GitHub (source-available, with v5 distributed under the Elastic License 2.0), and the product can be hosted on your own server for free or used as a hosted service. It offers a web interface, native apps for macOS, Windows, Linux, iOS and Android, a REST API and integrations with payment gateways (Stripe, PayPal, Square, GoCardless and others). The developer claims more than 200,000 companies use the platform.\nLimitations: this is primarily invoicing, not full accounting — automatic bank transaction imports (Yodlee/GoCardless) are available only on the cloud Enterprise tier and not in the self-hosted version; the code is distributed under the source-available Elastic License 2.0 rather than an OSI-approved open-source license. It suits freelancers, agencies and small teams that need control over their data.",
+  "pricingModel": "open-core",
+  "priceDetails": "Self-hosted for free; cloud: Free $0 (up to 5 clients, unlimited accounts); Ninja Pro $14/month ($140/year); Enterprise $18–$300/month depending on the number of users (1–100); Premium Business from $280/year (on request)",
+  "openSource": true,
+  "license": "Elastic License 2.0",
+  "sourceUrl": "https://github.com/invoiceninja/invoiceninja",
+  "developer": "Invoice Ninja",
+  "developerCountry": null,
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v5.13.52",
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "manualTransactions",
+   "expenseTracking",
+   "timeTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": [
+   "Stripe",
+   "PayPal",
+   "Square",
+   "GoCardless",
+   "Yodlee",
+   "Zapier",
+   "QuickBooks"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": [
+   "SOC 2",
+   "PCI DSS"
+  ],
+  "supportChannels": [
+   "email",
+   "help-center",
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://invoiceninja.com/pricing-plans",
+  "minRequirements": null
+ },
+ {
+  "name": "Bonsai",
+  "slug": "bonsai",
+  "website": "https://www.hellobonsai.com",
+  "category": "invoicing",
+  "descriptionShort": "Bonsai is an all-in-one suite for freelancers and small studios: contracts with e-signature, proposals, invoices, payment acceptance, time and expense tracking, and CRM. Its distinguishing feature is covering the entire client workflow in one service.",
+  "descriptionLong": "Bonsai (Hello Bonsai) is a cloud platform for freelance business management based in San Francisco; the developer is Bonsai Technologies Inc., owned by Zoom. Key modules: contract templates and e-signature, estimates and proposals, invoicing and online payments (Bonsai Payments, with Stripe as the payment-processing partner; fees vary by payment method), time and expense tracking, a CRM pipeline, forms and scheduling. It offers a web version, mobile apps and a macOS app; pricing is per user, with higher tiers for teams.\nLimitations: online payment fees are charged on top of the subscription; the focus is the English-speaking market and US mechanics (taxes, contracts under US law). It suits freelancers and service agencies; it is not intended for product-based businesses or full accounting.",
+  "pricingModel": "subscription",
+  "priceDetails": "Basic $15/user/month ($9 if billed annually); Essentials $25/user/month ($19); Premium $39/user/month ($29); Elite $59/user/month ($49, minimum 3 users); commission for online payments depends on the payment method",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bonsai Technologies Inc. (owned by Zoom)",
+  "developerCountry": "USA",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web",
+   "macos",
+   "ios",
+   "android"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": [
+   "Stripe",
+   "PayPal",
+   "QuickBooks",
+   "Xero",
+   "Zapier",
+   "Calendly",
+   "Slack"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally",
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.hellobonsai.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Invoice2go",
+  "slug": "invoice2go",
+  "website": "https://invoice.2go.com",
+  "category": "invoicing",
+  "descriptionShort": "A mobile invoicing and estimate generator for micro-businesses, with templates, recurring invoices and payment reminders. Owned by BILL. Its strengths are working straight from a smartphone and getting paid via a payment link.",
+  "descriptionLong": "Invoice2go is an app for creating invoices and estimates and taking online payments (cards, bank transfers and ACH 'powered by BILL'), with recurring invoices, automatic reminders and basic expense tracking. It was founded in Australia in 2002 by Chris Strode and acquired by Bill.com (BILL) in 2021 for roughly $625 million. Available on iOS, Android and the web.\nLimitations: functionality is limited to invoicing and simple expense tracking, with no full bookkeeping; a card acceptance fee (about 2.9-3.5%) is charged on top of the subscription. Best for micro-businesses and solo operators who need to bill quickly from a phone.",
+  "pricingModel": "freemium",
+  "priceDetails": "Some regions offer a free plan; Starter from $5.99/month; Professional ~$9.99/month; Premium ~$15–22/month (annual payment is cheaper); commission for cards ~2.9–3.5%",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Invoice2go (BILL company)",
+  "developerCountry": "USA",
+  "yearCreated": 2002,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "manualTransactions",
+   "expenseTracking",
+   "billReminders",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "Stripe",
+   "PayPal",
+   "BILL"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://invoice.2go.com/mobile-invoicing-app/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "HoneyBook",
+  "slug": "honeybook",
+  "website": "https://www.honeybook.com",
+  "category": "invoicing",
+  "descriptionShort": "A clientflow platform for creative freelancers and studios: CRM, proposals, contracts, invoices, a client portal and workflow automation. Stands out by pulling the entire client lifecycle into a single flow.",
+  "descriptionLong": "HoneyBook is a cloud clientflow platform for wedding and event professionals, designers, photographers and other service freelancers. It bundles a CRM with projects, intake/brief forms, proposals and e-signature contracts, invoices and online payments (with a processing fee), a client portal, meeting scheduling and automations; AI tools were added in 2025-2026. Mobile apps are available, and team features come with the higher tiers.\nLimitations: positioning and currency are geared to the US market; payment processing carries a fee on top of the subscription; it is not full bookkeeping or expense accounting. Founded in 2013 in Tel Aviv, headquartered in San Francisco.",
+  "pricingModel": "free-trial",
+  "priceDetails": "7 days free; Starter $36/month ($29/month if paid annually); Essentials $59/mo ($49/mo); Premium $129/month ($109/month); plus commission for online payments",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "HoneyBook",
+  "developerCountry": "USA",
+  "yearCreated": 2013,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Stripe",
+   "Zapier"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.honeybook.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Indy (France)",
+  "slug": "indy",
+  "website": "https://www.indy.fr",
+  "category": "business-accounting",
+  "descriptionShort": "A French automated bookkeeping app for sole traders and micro-businesses: invoicing, bank account connections and tax filings, including télétransmission of tax returns to the authorities. Founded in 2016 (as Georges.tech), headquartered in Lyon.",
+  "descriptionLong": "Indy (formerly Georges.tech, rebranded in 2021) is a cloud 'bookkeeping without an accountant' service for French auto-entrepreneurs, micro-businesses and companies. The app connects to bank accounts, automatically categorizes transactions, generates invoices and real-time KPIs, prepares tax filings (including the liasse fiscale with electronic télétransmission) and offers delegation to a partner accountant for companies. Mobile apps are available; the company reports over 650,000 users and raised €35 million in 2021.\nLimitations: built entirely around French tax law and works only for French business structures; the interface is in French. Suited to freelancers and micro-businesses in France; not applicable outside France.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free formula for auto-entrepreneurs (management, auto accounting, accounts); paid from ~12–15 € HT/month; for micro-entreprise/EI ~20 €/month, for companies from ~50 €/month",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Indy (formerly Georges.tech)",
+  "developerCountry": "France",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "incomeTracking",
+   "expenseTracking",
+   "bankReconciliation",
+   "autoCategorization",
+   "taxEstimates",
+   "taxFiling",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "français"
+  ],
+  "regions": [
+   "France"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Hurdlr",
+  "slug": "hurdlr",
+  "website": "https://www.hurdlr.com",
+  "category": "expense-management",
+  "descriptionShort": "A finance tracker for the self-employed and gig workers: automatic mileage, expense and income tracking with real-time quarterly tax estimates. Stands out through its Uber and bank integrations and its focus on tax deductions.",
+  "descriptionLong": "Hurdlr is a mobile app for the self-employed, freelancers, drivers and real estate agents: it tracks mileage and expenses automatically via GPS, syncs with banks and services like Uber, recognizes receipts with AI-powered categorization, and calculates tax deductions and quarterly estimated taxes in real time under IRS rules. There is a free tier and a Premium subscription, plus a separate higher-priced tier for LLC owners and real estate income. Founded in Washington, DC, USA.\nLimitations: a mobile product without a full web version or bookkeeping; the tax mechanics are designed for the US and Canada. Suited to gig workers and the self-employed who care about deductions and setting aside tax reserves.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (manual tracking); Premium ~$9.99/month or ~$99/year (auto tracking, tax estimates); increased rate for LLC/lessors ~$16.67/month",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Hurdlr",
+  "developerCountry": "USA",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "receiptScanning",
+   "autoCategorization",
+   "taxEstimates",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Uber"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "Canada"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Square Invoices",
+  "slug": "square-invoices",
+  "website": "https://squareup.com/us/en/invoicing",
+  "category": "invoicing",
+  "descriptionShort": "A standalone invoicing and estimates app from the Square ecosystem (Block): invoices, recurring invoices, reminders and card payments. Notable for a free base tier where you only pay transaction fees.",
+  "descriptionLong": "Square Invoices is a mobile and web app for invoicing and estimates with payment status tracking, automatic reminders, recurring invoices and online payments through Square's payment infrastructure. Launched in 2019; the core functionality is free, with the developer earning from transaction fees (online cards ~2.9% + $0.30, manually keyed-in cards 3.5% + 15¢, ACH 1%). The paid Square Invoices Plus plan ($49/month in the US) adds payment schedules and custom templates.\nLimitations: no multi-currency support; functionality is limited to invoicing with no bookkeeping; full availability depends on Square's presence in the country. Launched in the US, Canada, the UK, Australia and Japan.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (commission ~2.9% + $0.30 for online card payment, ACH 1%, card entry 3.5% + 15¢); Square Invoices Plus $49/month (US)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Block, Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "freelancers"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "billReminders",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "Square"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA",
+   "Canada",
+   "United Kingdom",
+   "Australia",
+   "Japan"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.7,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "PCI DSS"
+  ],
+  "supportChannels": [
+   "phone",
+   "chat",
+   "email",
+   "help-center",
+   "community",
+   "social-media"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://squareup.com/us/en/invoicing",
+  "minRequirements": null
+ },
+ {
+  "name": "Invoiced",
+  "slug": "invoiced",
+  "website": "https://invoiced.com",
+  "category": "invoicing",
+  "descriptionShort": "Invoiced A/R Cloud is an accounts receivable automation platform: automated invoicing, recurring billing, payment-chasing reminders and AI-powered cash application. Aimed at mid-size and large businesses.",
+  "descriptionLong": "Invoiced (Austin, Texas; founded by Jared King in 2013) builds A/R Cloud, an automation for the invoice-to-payment cycle for B2B companies: invoice generation and delivery, recurring billing, a customer payment portal, automatic reminders ('smart chasing'), AI cash application (matching incoming payments to invoices) and integrations with ERPs such as Microsoft Dynamics 365. A public REST API is available, with multi-currency support. Per the company, it has processed over $40 billion in receivables and serves around 20,000 customers.\nLimitations: pricing is not published (by request only); this is a corporate service rather than a freelancer tool, and pricing documentation is limited. Suited to finance teams at mid-size and large companies.",
+  "pricingModel": "subscription",
+  "priceDetails": "Prices are not published - they are calculated upon request (contact sales), depending on the volume of accounts and modules",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Invoiced, Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 2013,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "medium business",
+   "big business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "billReminders",
+   "multiCurrency",
+   "reportsAndCharts",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "Microsoft Dynamics 365",
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Hiveage",
+  "slug": "hiveage",
+  "website": "https://www.hiveage.com",
+  "category": "invoicing",
+  "descriptionShort": "Simple online invoicing for freelancers and small teams: invoices, estimates, recurring billing, and time and expense tracking. An evolution of the CurdBee service, rebranded in 2014; developed by Vesess (Sri Lanka).",
+  "descriptionLong": "Hiveage is a cloud invoicing service from Vesess (Colombo, Sri Lanka; the company was founded in 2004), created in place of CurdBee after the 2014 rebrand. It covers invoices and estimates, recurring auto-billing, taxes/discounts/shipping at line-item and subtotal level, time and expense tracking, financial reports, online payments through payment gateways (PayPal, Stripe and others), team access, and management of bills you owe. The company claims around 75,000 small businesses in over 150 countries.\nLimitations: a small product without full bookkeeping or automatic bank transaction imports, and development pace is modest. Suited to freelancers and small teams that need straightforward billing.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0 (up to 5 clients, unlimited accounts and estimates); Basic $19/month ($16/month if paid annually); Pro $29/mo ($25/mo); Plus $49/month ($42/month); 14 days Pro plan free",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Vesess",
+  "developerCountry": "Sri Lanka",
+  "yearCreated": 2014,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.hiveage.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "InvoiceBerry",
+  "slug": "invoiceberry",
+  "website": "https://www.invoiceberry.com",
+  "category": "invoicing",
+  "descriptionShort": "A compact online invoicing service for micro-businesses, sole traders and freelancers: invoice templates, recurring invoices, expense tracking and payment-provider integrations. Founded in London in 2010.",
+  "descriptionLong": "InvoiceBerry is a small cloud service from founder Uwe Dreissigacker (London, UK, 2010). It lets you create professional invoices from templates, set up recurring invoices, manage clients, track expenses and accept online payments through integrated providers; access starts with a 14-day trial that requires no card. Third-party profiles put the service at around 100,000 customers, and the company has grown without outside funding.\nLimitations: web only, with no mobile apps and no accounting; there is no permanent free plan, only the 14-day trial. Suited to micro-businesses with simple billing needs.",
+  "pricingModel": "free-trial",
+  "priceDetails": "14 days free (trial period, no card); Solo $15/month (up to 35 clients, 2 users); Pro $30/month (unlimited clients, 5 users); Ultra $45/month (unlimited, 25 users, billing via SMS)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "InvoiceBerry",
+  "developerCountry": "United Kingdom",
+  "yearCreated": 2010,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "manualTransactions",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Stripe"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.invoiceberry.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "ZipBooks",
+  "slug": "zipbooks",
+  "website": "https://zipbooks.com",
+  "category": "business-accounting",
+  "descriptionShort": "Cloud bookkeeping with strong invoicing for small business: double-entry accounting, invoices and estimates, bank connections, time tracking and business health reports. Notable for a free tier with unlimited invoices and smart categorization.",
+  "descriptionLong": "ZipBooks (American Fork, Utah; the company was founded in 2015) is a cloud bookkeeping product for small business: double-entry accounting, unlimited invoices and recurring billing, card payments (2.9% + $0.30), bank connections (manual on the free tier), time tracking, receipt photos, smart categorization and 'business health' reports. The tier ladder runs from a free Starter plan through Smarter at $15/month and Sophisticated at $35/month, plus Accountant for accounting firms; mobile apps are available.\nLimitations: oriented to the US market (USD, US mechanics), with no multi-currency support claimed; advanced features like auto-reconciliation and analytics sit on the paid tiers. Suited to small businesses and accountants who want a lightweight QuickBooks alternative.",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter free (unlimited accounts); Smarter $15/month; Sophisticated $35/month; Accountant - upon request; card acceptance 2.9% + $0.30",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ZipBooks",
+  "developerCountry": "USA",
+  "yearCreated": 2015,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "small business",
+   "accountants",
+   "freelancers"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "expenseTracking",
+   "timeTracking",
+   "autoCategorization",
+   "bankReconciliation",
+   "financialStatements",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "yes",
+  "integrations": [
+   "Stripe",
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://zipbooks.com/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "Blinksale",
+  "slug": "blinksale",
+  "website": "https://www.blinksale.com",
+  "category": "invoicing",
+  "descriptionShort": "A web-invoicing veteran (launched in 2005 by the studio Firewheel Design): simple invoices and estimates with history, reminders and payment by card, PayPal or cryptocurrency (Coinbase). Built for individuals, freelancers and consultants.",
+  "descriptionLong": "Blinksale is one of the earliest web invoicing services, created by the studio Firewheel Design (launched around 2005; company profiles also list 2005 as the founding year). It handles simple invoices and estimates: each invoice keeps a history, with comments, payment reminders and recurring billing; payments can be taken by card, via PayPal or in cryptocurrency (Coinbase), and multiple currencies are supported. The model is 'one simple price': a single $19/month plan ($15.83/month billed annually) with unlimited clients and invoices; there is no permanent free plan, but a 14-day trial is available.\nLimitations: a minimalist feature set with no bookkeeping or expense tracking; after several resales the developer is a small team, and there are no public user counts. Suited to freelancers and consultants who need simple billing.",
+  "pricingModel": "free-trial",
+  "priceDetails": "14 days free (trial period); flat rate $19/month or $15.83/month if paid annually; unlimited clients and accounts; no permanent free plan",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Blinksale",
+  "developerCountry": "USA",
+  "yearCreated": 2005,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "billReminders",
+   "cryptoSupport",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Coinbase"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.blinksale.com/pricing",
+  "minRequirements": null
+ }
+]

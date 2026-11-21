@@ -1,0 +1,804 @@
+[
+  {
+    "name": "SubLess",
+    "slug": "subless",
+    "website": "https://subless.me/",
+    "category": "personal-finance",
+    "descriptionShort": "SubLess — менеджер подписок для iPhone: показывает все регулярные списания, даты продлений и напоминает перед списанием. Включает AI-импорт из банковских выписок и скриншотов Apple, трекер экономии и календарь платежей. Позиционируется как инструмент против забытых подписок.",
+    "descriptionLong": "Приложение собирает подписки вручную, из скриншотов подписок Apple или PDF-выписок банка: AI-сканер распознаёт регулярные списания, суммы и циклы, причём документы, по заявлению разработчика, обрабатываются в реальном времени и не сохраняются. Есть дашборд недельных, месячных и годовых трат с графиками, напоминания о продлениях и окончании пробных периодов, календарь платежей и трекер экономии после отмены подписок. Поддерживаются любые валюты с курсами и 12 языков интерфейса.\nДанные хранятся локально на устройстве и синхронизируются через iCloud пользователя; серверы разработчика их не хранят. Доступна только платформа iOS. Бесплатный тариф ограничен пятью подписками, Premium снимает лимит, открывает AI-импорт и расширенную аналитику. Приложение вышло в апреле 2026 года и пока имеет мало пользовательских оценок.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (до 5 подписок, ручное добавление); Premium Monthly $2.99/мес; Premium Yearly $9.99/год; Premium Lifetime $24.99 разово",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Mehmet Celik",
+    "developerCountry": null,
+    "yearCreated": 2026,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.0.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "expenseTracking",
+      "aiAssistant",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "türkçe",
+      "deutsch",
+      "français",
+      "español",
+      "italiano",
+      "português",
+      "nederlands",
+      "日本語",
+      "한국어",
+      "中文",
+      "русский"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена (поля, типы, enum'ы, features, platforms валидны). Веб-проверка не проводилась (выбраны другие записи). Сомнительно: рейтинг 5.0 при 2 оценках — нерепрезентативен; детали AI-импорта и 12 языков не перепроверены.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 2,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [
+      "PDF",
+      "изображения (скриншоты подписок Apple)"
+    ],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.0+"
+  },
+  {
+    "name": "SubWatch",
+    "slug": "subwatch",
+    "website": "https://subwatch-app.com/",
+    "category": "personal-finance",
+    "descriptionShort": "SubWatch — бесплатный трекер подписок для iPhone без привязки банка и регистрации: подписки добавляются вручную, приложение показывает единую месячную сумму трат и напоминает о продлениях. Акцент на приватности и локальном хранении данных.",
+    "descriptionLong": "SubWatch сводит подписки с разными циклами (неделя/месяц/год) к одной месячной цифре, показывает годовой итог и предстоящие даты продлений, а режим сравнения позволяет заранее увидеть, как изменятся траты при отмене или даунгрейде сервиса. Напоминания — локальные уведомления iOS с настраиваемым упреждением; иконки сервисов подтягиваются из локального каталога, при слабом совпадении — через Clearbit (без передачи цен и дат).\nДанные хранятся на устройстве и по умолчанию резервируются в iCloud пользователя, без аккаунта SubWatch и серверов разработчика; заявлено отсутствие рекламных SDK и аналитики. Доступен экспорт и импорт CSV. Только iOS; приложение полностью бесплатное, ссылок на банки и почту нет. Продукт молодой (март 2026) и почти не имеет оценок.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно (в текущей версии нет платных функций)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Alexander Booth",
+    "developerCountry": null,
+    "yearCreated": 2026,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.0.1",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "expenseTracking"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Clearbit"
+    ],
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-проверка не проводилась. Сомнительно: рейтинг 5.0 при 2 оценках; заявление об отсутствии рекламных SDK и аналитики не перепроверено по политике конфиденциальности.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 2,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  },
+  {
+    "name": "SubManager",
+    "slug": "submanager",
+    "website": "https://submanager.ardasen.com/",
+    "category": "personal-finance",
+    "descriptionShort": "SubManager — менеджер подписок от независимого разработчика Arda Sen: подписки и регулярные платежи собираются в одном списке с суммами, датами и заметками. Данные хранятся локально на устройстве, приложение работает без обязательного аккаунта.",
+    "descriptionLong": "Приложение позволяет заносить подписки с названием, назначением, суммой, датой списания и валютой, помечать категории, архивировать неиспользуемые подписки и возвращаться к ним позже; заявлены уведомления о предстоящих списаниях и сводка по финансовым обязательствам. Независимые обзоры отмечали поддержку произвольных циклов выставления счетов и iCloud-синхронизацию между устройствами Apple.\nПо политике конфиденциальности данные хранятся на устройстве пользователя, однако приложение включает сторонние сервисы, в том числе рекламный SDK AdMob. Доступно только на iOS; последняя версия в App Store датирована июлем 2023 года, с тех пор обновлений не было. Модель обозначена разработчиком как freemium, конкретные цены не публикуются.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатно; Freemium со встроенными покупками (цены не публикуются)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Arda Sen",
+    "developerCountry": null,
+    "yearCreated": 2023,
+    "yearLatestRelease": 2023,
+    "latestVersion": "1.01",
+    "status": "discontinued",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "manualTransactions",
+      "multiCurrency",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "AdMob"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. status=discontinued согласован: последний релиз 07.2023, более двух лет без обновлений на 11.2026. deviceSync оставлен unknown — iCloud-синхронизация упоминается только в сторонних обзорах, официального подтверждения нет; монетизация ads согласована с AdMob в integrations.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 1,
+    "dataMonetization": "ads",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "ReScribe",
+    "slug": "rescribe",
+    "website": "https://rescribe.io/",
+    "category": "personal-finance",
+    "descriptionShort": "ReScribe — менеджер подписок, который сам находит регулярные списания: через подключение банковского счёта, личный почтовый ящик для чеков или AI-распознавание фото. Показывает суммарную стоимость подписок и напоминает перед каждым списанием.",
+    "descriptionLong": "Подписку можно добавить из каталога более чем 2300 сервисов с шагами отмены, ввести голосом или сфотографировать чек — AI-помощник создаёт запись с ценой и датой следующего платежа. При подключении банка приложение само выявляет регулярные списания среди транзакций; отдельный личный адрес на @rsmail.ai принимает письма-подтверждения и чеки, из которых извлекаются подписки. Суммарные траты считаются по каждому способу оплаты, годовые планы усредняются по месяцам, другие валюты конвертируются.\nДоступно на iOS, Android и через веб (web.rescribe.io); работает по аккаунту, банковские подключения пока доступны для банков США и Канады. Само приложение не отменяет подписки — оно подсказывает шаги отмены из каталога. В App Store и Google Play приложение бесплатное для скачивания, публичных тарифов разработчик не публикует.",
+    "pricingModel": "unknown",
+    "priceDetails": "Приложение бесплатное для скачивания; платные тарифы не публикуются",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Rescribe, Inc.",
+    "developerCountry": null,
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "7.1.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "ipados",
+      "android",
+      "web"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "aiAssistant",
+      "autoCategorization",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "yes",
+    "integrations": [
+      "Банковские подключения (прямые, ограничены странами)",
+      "rsmail.ai (личный почтовый ящик для чеков)"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic",
+      "deutsch",
+      "español",
+      "français",
+      "עברית",
+      "italiano",
+      "português",
+      "русский",
+      "中文"
+    ],
+    "regions": [
+      "глобально (банковские подключения — США и Канада)"
+    ],
+    "verificationNotes": "Веб-проверка (11.2026): сайт rescribe.io — ReScribe, Inc., iOS/Android/web, каталог 2300+ сервисов, банковские подключения для США и Канады, «No ads, ever»; iTunes Search API — seller Rescribe, Inc., releaseDate 2020-04-24 (подтверждает yearCreated 2020), версия 7.1.0 от 2026-10-10, рейтинг 4.11 при 9 оценках, min iOS 16.4 — всё совпало. Исправлено: regions уточнены (США и Канада), добавлен ipados (универсальное приложение iPad). Сомнительно: платные тарифы не найдены (pricingModel остаётся unknown); rsmail.ai и голосовой ввод не перепроверены; googlePlayRating не проверялся.",
+    "appStoreRating": 4.11,
+    "googlePlayRating": null,
+    "ratingsCount": 9,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 16.4+"
+  },
+  {
+    "name": "ManageSubs",
+    "slug": "managesubs",
+    "website": "https://managesubs.app/",
+    "category": "personal-finance",
+    "descriptionShort": "ManageSubs — трекер подписок и напоминаний о продлениях для iPhone и Android без подключения банка: подписки добавляются вручную, приложение показывает ежемесячную сумму трат и предупреждает о списаниях. Акцент на приватности и локальном хранении.",
+    "descriptionLong": "Приложение собирает все регулярные платежи в одном дашборде с итогами за месяц, отправляет уведомления до списания и помогает находить забытые подписки; заявлены настраиваемые интервалы списаний и виджеты на главный экран. Записи хранятся на устройстве, опционально синхронизируются через iCloud на iPhone или резервируются в собственный аккаунт Google на Android — серверов разработчика нет.\nБесплатная версия ограничена пятью активными подписками и одним импортом; ManageSubs Pro снимает лимиты и открывает виджеты (цена Pro публично не указана). Сайт и приложение локализованы на 9 языков. Продукт молодой (январь 2026) и пока не имеет публичных оценок в сторе США.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (до 5 активных подписок, один импорт); ManageSubs Pro — платно, цена не публикуется",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Vladimirs Matusevics",
+    "developerCountry": null,
+    "yearCreated": 2026,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "expenseTracking",
+      "reportsAndCharts",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "deutsch",
+      "español",
+      "français",
+      "italiano",
+      "日本語",
+      "한국어",
+      "nederlands",
+      "português (Brasil)"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-проверка не проводилась. Сомнительно: minRequirements iOS 26.0+ (правдоподобно для 2026, но не перепроверено); цена ManageSubs Pro не публикуется — проверяемо только в сторе.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 26.0+"
+  },
+  {
+    "name": "Subsee",
+    "slug": "subsee",
+    "website": "https://subsee.app/",
+    "category": "personal-finance",
+    "descriptionShort": "Subsee — приватный трекер подписок для экосистемы Apple (iPhone, iPad, Mac): собирает регулярные платежи, пробные периоды и контракты, показывает суммы за месяц и год и напоминает о продлениях. Без подключения банка и логинов.",
+    "descriptionLong": "Приложение ведёт список подписок с ценой и датой следующего списания, считает итог за текущий и следующий месяц, суммарные траты за 12 месяцев и поддерживает любые валюты; заявлены виджеты и уведомления о продлениях. Разработчик подчёркивает приватность: банковские логины не требуются. Сайт заявляет 15 языков интерфейса, рейтинг 4.4 и более пяти лет в App Store.\nДоступно бесплатно со встроенными покупками (Unlimited Subscriptions $8.99 разово; Premium-пакеты $2.99–$19.99; Premium-подписка с пробным периодом $0.99); Android значится в планах, но не выпущен. Данные синхронизируются через iCloud пользователя — подтверждается release notes приложения («Fixed iCloud Sync for iPads»); отдельный экспорт данных не заявлен. Разработчик — Tabee Networking Limited.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатно; встроенные покупки: Unlimited Subscriptions $8.99 разово; Premium-пакеты $2.99–$19.99; Premium-подписка с пробным периодом $0.99",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Tabee Networking Limited",
+    "developerCountry": "Гонконг",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "3.1.16.261010",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "ipados",
+      "macos"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic",
+      "français",
+      "deutsch",
+      "magyar",
+      "italiano",
+      "日本語",
+      "polski",
+      "português",
+      "русский",
+      "中文",
+      "español",
+      "türkçe",
+      "українська",
+      "tiếng việt"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка (11.2026): сайт subsee.app и страница App Store US. Исправлено: добавлен ipados («Designed for iPad», iPadOS 14+); languages приведены к официальному списку сайта (15 языков, включая arabic и vietnamese вместо ελληνικά/suomi); deviceSync unknown→yes и dataStorage unknown→local (release notes: «Fixed iCloud Sync for iPads»); priceDetails дополнены реальными IAP; latestVersion уточнена по стору (3.1.16.261010); из описания убран Apple Watch (не подтверждён). Совпало: seller Tabee Networking Limited, releaseDate 2020-03-07 (yearCreated 2020), рейтинг 4.42/117, 5+ лет в сторе. Сомнительно: multiCurrency официально не заявлена (косвенно — отзыв про выбор валюты), оставлена; страна разработчика (Гонконг) не перепроверена.",
+    "appStoreRating": 4.42,
+    "googlePlayRating": null,
+    "ratingsCount": 117,
+    "dataMonetization": "unknown",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS/iPadOS 14.0+; macOS 11.0+ (Mac с Apple Silicon)"
+  },
+  {
+    "name": "Subtrack",
+    "slug": "subtrack",
+    "website": "https://subtrack.app/",
+    "category": "personal-finance",
+    "descriptionShort": "Subtrack — приватный трекер подписок для iPhone, iPad и Mac от независимого разработчика: список из 300+ готовых сервисов, напоминания о сроках, iCloud-синхронизация и вопросы к Siri о предстоящих платежах. Без регистрации и сбора персональных данных.",
+    "descriptionLong": "Подписка добавляется из предустановленного каталога более чем 300 сервисов или вручную, с тегами, сортировкой drag-and-drop и детальной аналитикой по каждой подписке. Встроенный конвертер пересчитывает суммы в иностранных валютах в основную; есть виджеты, светлая и тёмная темы, защита Face ID/Touch ID и код-паролем, а также экспорт списка в CSV из настроек. Siri Shortcuts позволяют спросить о платежах на неделю или месяц.\nДанные синхронизируются через iCloud пользователя без логина в приложение; разработчик заявляет, что не собирает персональные данные. Покупка единая на все устройства Apple: Subtrack Pro ($8.99 разово, семейная $14.99) плюс добровольные «чаевые» разработчику. Доступно на iOS и macOS.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатно; Subtrack Pro $8.99 разово (For Family $14.99); чаевые $0.99–$6.99",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Mohit Nandwani",
+    "developerCountry": null,
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.10.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "userScale": "10k-100k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-проверка не проводилась. Сомнительно: userScale 10k-100k при 192 оценках в сторе США — верхняя граница не подтверждена источником.",
+    "appStoreRating": 4.52,
+    "googlePlayRating": null,
+    "ratingsCount": 192,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.0+"
+  },
+  {
+    "name": "Outlayr",
+    "slug": "outlayr",
+    "website": "https://tryoutlayr.com/",
+    "category": "personal-finance",
+    "descriptionShort": "Outlayr — открытый трекер расходов, бюджетов и подписок: покупка записывается одним предложением, голосом или сканом чека, а подписки и зарплаты вносятся автоматически в назначенный день. Работает офлайн, синхронизация и аккаунт — опциональны.",
+    "descriptionLong": "Основной сценарий — быстрый ввод: предложение текстом, голосовое распознавание или фото чека, из которого подтягиваются продавец, сумма и дата. Есть бюджеты по категориям или на месяц с переносом остатка и проекцией «куда придёшь к концу месяца», цели накоплений, счета и переводы, 165 валют с курсом на день покупки, виджеты, блокировка Face ID и напоминание перед списанием по подписке. Книга расходов живёт на телефоне; вход, синхронизация и серверные функции (на Convex) необязательны.\nКод открыт (GPL-3.0, репозиторий danestves/outlayr), приложение на Expo/React Native доступно в App Store и Google Play. Интерфейс — на английском, испанском, португальском и французском. Импорт и экспорт — CSV. Продукт вышел 29 октября 2026 года и имеет единичные оценки (1 оценка в сторе США на 03.11.2026); Pro-тариф стоит заметно дороже типичных трекеров подписок.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free plan (без рекламы); Pro Monthly $7.99/мес; Pro Annual $49.99/год; Pro Lifetime $129.99 разово",
+    "openSource": true,
+    "license": "GPL-3.0",
+    "sourceUrl": "https://github.com/danestves/outlayr",
+    "developer": "danestves LLC",
+    "developerCountry": null,
+    "yearCreated": 2026,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.8.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "expenseTracking",
+      "manualTransactions",
+      "receiptScanning",
+      "budgeting",
+      "goals",
+      "subscriptionTracking",
+      "billReminders",
+      "incomeTracking",
+      "multiCurrency",
+      "reportsAndCharts",
+      "offlineMode"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "español",
+      "português",
+      "français"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Веб-проверка (11.2026): tryoutlayr.com — «made by danestves LLC», iPhone (iOS 18+) и Android, Free $0 (20 захватов/30 дней), Pro $7.99/мес, $49.99/год, lifetime $129.99, 165 валют, импорт банковских CSV — всё совпало с записью; GitHub danestves/outlayr существует, лицензия GPL-3.0 (backend — AGPL-3.0), «Local-first, built with Expo and Convex»; iTunes Search API — releaseDate 2026-10-29 (подтверждает год выпуска), версия 1.8.0 от 2026-11-01, min iOS 18.0. Исправлено: dataMonetization unknown→no («без рекламы», «Your data is never sold»), appStoreRating 5.0 и ratingsCount 1 (появилась первая оценка). Сомнительно: в поле license указана только GPL-3.0, серверный код — AGPL-3.0.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 1,
+    "dataMonetization": "no",
+    "dataStorage": "both",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [
+      "CSV"
+    ],
+    "pricingUrl": "https://tryoutlayr.com/#pricing",
+    "minRequirements": "iOS 18.0+"
+  },
+  {
+    "name": "Subsmind",
+    "slug": "subsmind",
+    "website": "https://subsmind.app/",
+    "category": "personal-finance",
+    "descriptionShort": "Subsmind — трекер подписок для iPhone без аккаунтов, рекламы и трекинга: показывает регулярные платежи, месячные и годовые итоги и напоминает перед продлением. Данные хранятся локально на устройстве.",
+    "descriptionLong": "Базовая версия позволяет вести подписки и регулярные счета, видеть итоги за месяц и год, получать напоминания перед списанием и разбивку по категориям, провайдерам и частоте. Платный Pro добавляет ввод естественным языком, пользовательские списки с расширенными фильтрами, экспорт CSV, локальные резервные копии с возможностью импорта, Siri Shortcuts и расширенную аналитику в сводке.\nВсё хранится приватно на устройстве; облачной синхронизации между устройствами не заявлено. Только iOS. Подписка Pro стоит $3.99 в месяц или $24.99 в год. Приложение вышло в июле 2025 года; публичных оценок и данных о масштабе пока нет.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free (базовый учёт); Pro Monthly $3.99/мес; Pro Annual $24.99/год",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Agisilaos Tsaraboulidis",
+    "developerCountry": null,
+    "yearCreated": 2025,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.3",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "reportsAndCharts",
+      "offlineMode"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "yes",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-проверка не проводилась. Сомнительно: minRequirements iOS 26.0+ при выпуске в июле 2025 — вероятно, требование поднято обновлением 2.3; не перепроверено.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 26.0+"
+  },
+  {
+    "name": "Winnowed",
+    "slug": "winnowed",
+    "website": "https://winnowed.app/",
+    "category": "personal-finance",
+    "descriptionShort": "Winnowed — трекер подписок, построенный вокруг квартального «ритуала пересмотра»: приложение проводит по подпискам карточка за карточкой, и для каждой нужно решить — оставить, отложить или отменить. Ставка делается не на напоминания, а на осознанное регулярное решение.",
+    "descriptionLong": "Подписки добавляются вручную или сканированием банковской выписки (на устройствах с Apple Intelligence распознавание идёт локально). Каждая карточка показывает месячную, годовую и пятилетнюю стоимость; «Winnowed Number» — годовая сумма по подпискам, которые вы оставили осознанно. Каждое решение и изменение цены сохраняется в истории, из которой формируется PDF-отчёт; есть виджет с годовым итогом, Siri и Shortcuts, версия для iPad.\nДанные синхронизируются только через собственный iCloud пользователя: серверов, аккаунтов и трекинга у разработчика нет. Это разовая покупка за $4.99 без подписки. Приложение сделано одним человеком (Kurt Klein, KSQ Studios LLC, Бервин, Пенсильвания, США) и вышло в мае 2026 года.",
+    "pricingModel": "onetime",
+    "priceDetails": "$4.99 разовая покупка, без подписки",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "KSQ Studios LLC",
+    "developerCountry": "США",
+    "yearCreated": 2026,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.2",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "manualTransactions",
+      "billReminders",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "partly",
+    "api": "no",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Исправлено: dataExport yes→partly — по описанию подтверждён только экспорт PDF-отчёта из истории решений, полного экспорта данных не заявлено (по критерию схемы экспорт только отчётов = partly). Схемная проверка пройдена; веб-проверка не проводилась. Сомнительно: minRequirements iOS 27.0+ при выпуске в мае 2026 — вероятно, требование текущей версии 2.2, не перепроверено.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 1,
+    "dataMonetization": "no",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 27.0+"
+  },
+  {
+    "name": "Subwise",
+    "slug": "subwise",
+    "website": "https://getsubwise.app/",
+    "category": "personal-finance",
+    "descriptionShort": "Subwise — трекер подписок, который показывает все регулярные платежи в одном дашборде, предупреждает перед продлением и помогает найти и отменить забытые подписки. Поддерживает более 130 популярных сервисов и несколько валют.",
+    "descriptionLong": "Подписки добавляются из каталога более чем 130 сервисов или вручную; свайпом можно быстро пометить подписку активной или отменённой. Приложение переключается между месячным и годовым видом, строит графики трат по категориям, показывает самые дорогие подписки и поддерживает учёт в нескольких валютах. Уведомления перед списанием настраиваются на 1 день, 3 дня или неделю.\nВ App Store доступна разовая покупка Subwise Pro Lifetime ($14.99); детали бесплатного тарифа и облачного хранения разработчик публично не раскрывает. Только iOS (iPhone). Продукт вышел в феврале 2025 года и имеет единичные оценки.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free; Subwise Pro Lifetime $14.99 разово",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Alejandro Hernandez",
+    "developerCountry": null,
+    "yearCreated": 2025,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.0.1",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "multiCurrency",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "unknown",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-проверка не проводилась. Сомнительно: рейтинг 5.0 при 5 оценках; детали бесплатного тарифа и хранения разработчик не раскрывает — deviceSync/dataStorage корректно unknown.",
+    "appStoreRating": 5.0,
+    "googlePlayRating": null,
+    "ratingsCount": 5,
+    "dataMonetization": "unknown",
+    "dataStorage": "unknown",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 18.2+"
+  },
+  {
+    "name": "Postpone",
+    "slug": "postpone",
+    "website": "https://postpwn.com/",
+    "category": "personal-finance",
+    "descriptionShort": "Postpwn (в App Store — Postpone) — трекер подписок, который напоминает о предстоящем продлении и позволяет «отложить» решение: не отменять сразу, а сознательно пересмотреть подписку позже. Работает без банковских логинов и чтения почты.",
+    "descriptionLong": "Приложение показывает все предстоящие списания, считает месячный run rate и годовые проекции трат, даёт разбивку по категориям и предлагает более дешёвые альтернативы и бандлы для уже оплаченных сервисов; каталог включает 100+ брендов с тарифами и ценами. Подписки добавляются вручную — приложение не подключается к банкам и не отменяет списания автоматически.\nДанные хранятся локально на устройстве, аккаунт не нужен; напоминания — локальные уведомления. Приложение бесплатное и поддерживается рекламой: по политике конфиденциальности рекламные партнёры получают рекламный идентификатор устройства, IP и данные о взаимодействии с рекламой. Доступно на iOS и Android; вышло в мае 2026 года, публичных оценок пока нет.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно, поддерживается рекламой (платных тарифов не заявлено)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "MatchedCV, LLC",
+    "developerCountry": null,
+    "yearCreated": 2026,
+    "yearLatestRelease": 2026,
+    "latestVersion": "1.05",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "<10k",
+    "features": [
+      "subscriptionTracking",
+      "billReminders",
+      "manualTransactions",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "no",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "глобально"
+    ],
+    "verificationNotes": "Схемная проверка пройдена. Веб-проверка не проводилась. Сомнительно: имя в App Store — Postpone, сайт — postpwn.com (расхождение отражено в описании); developerCountry не определён; model free+ads согласована с dataMonetization=ads.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "ads",
+    "dataStorage": "local",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+"
+  }
+]

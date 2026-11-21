@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en-AU" prefix="og: https://ogp.me/ns#"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"> <script>document.documentElement.classList.add('js');window.SOLE_V2_START="https:\/\/soleapp.com.au\/sme\/start\/";</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sole App Pty Ltd","url":"https://soleapp.com.au/","logo":"https://soleapp.com.au/wp-content/uploads/2025/08/Sole-logo-colour-symbol.svg","description":"Sole App Pty Ltd is an Australian accounting software company with two products: Sole for Small Business and Sole Practice Manager. Both are built for Australian tax and compliance requirements, hosted in Australia and supported by an Australian team.","areaServed":"AU"}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Sole product is for me?","acceptedAnswer":{"@type":"Answer","text":"Sole for Small Business is for sole traders and small businesses managing their own finances. Sole Practice Manager is for the accounting and bookkeeping firms that support them."}},{"@type":"Question","name":"Where is my data held?","acceptedAnswer":{"@type":"Answer","text":"In AWS Sydney. Sole is Australian made, Australian hosted and supported by an Australian team."}},{"@type":"Question","name":"Can my accountant or bookkeeper see my books?","acceptedAnswer":{"@type":"Answer","text":"Yes. Accountant and bookkeeper access is built in to Sole for Small Business."}},{"@type":"Question","name":"Is Sole built for Australian tax and compliance?","acceptedAnswer":{"@type":"Answer","text":"Yes. Sole is built for Australian tax and compliance, not adapted from an overseas product. General information only, not tax advice."}},{"@type":"Question","name":"Where do I log in?","acceptedAnswer":{"@type":"Answer","text":"Sole for Small Business users log in at webapp.getsole.ai. Sole Practice Manager users log in at prac.getsole.ai."}}]}</script> <style id="sole-nav-fouc">@media (max-width:1200px){.bricks-is-frontend .dwc-nav-wrapper:not(.show-nav .dwc-nav-wrapper){display:none}}</style> <script id="sole-acquisition-tracking">(function () {
+  try {
+    var COOKIE_DOMAIN = ".soleapp.com.au";
+    var OWN_HOSTS     = ["soleapp.com.au","www.soleapp.com.au","webapp.soleapp.com.au"];
+
+    var UTM_KEYS   = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+    var CLICK_KEYS = ['gclid','gbraid','wbraid','fbclid','rdt_cid','msclkid'];
+
+    var ANON_DAYS = 730, FT_DAYS = 365, LT_DAYS = 90;
+
+    function getCookie(name) {
+      var m = document.cookie.match('(^|;)\\s*' + name + '\\s*=\\s*([^;]+)');
+      return m ? m.pop() : null;
+    }
+
+    function setCookie(name, value, days) {
+      var exp = new Date();
+      exp.setTime(exp.getTime() + (days * 86400000));
+      document.cookie = name + '=' + value +
+        ';expires=' + exp.toUTCString() +
+        ';path=/;domain=' + COOKIE_DOMAIN +
+        ';SameSite=Lax' +
+        (location.protocol === 'https:' ? ';Secure' : '');
+    }
+
+    function uuid() {
+      if (window.crypto && typeof window.crypto.randomUUID === 'function') {
+        return window.crypto.randomUUID();
+      }
+      return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+        var r = Math.random() * 16 | 0;
+        var v = (c === 'x') ? r : ((r & 0x3) | 0x8);
+        return v.toString(16);
+      });
+    }
+
+    var params = new URLSearchParams(window.location.search);
+    var data = {};
+
+    UTM_KEYS.forEach(function (k) { data[k] = params.get(k) || null; });
+    CLICK_KEYS.forEach(function (k) { data[k] = params.get(k) || null; });
+
+    // Referrer only counts if it came from outside our own domains.
+    var referrerHostname = null;
+    var externalReferrer = null;
+    if (document.referrer) {
+      try {
+        var host = new URL(document.referrer).hostname;
+        if (OWN_HOSTS.indexOf(host) === -1) {
+          externalReferrer = document.referrer;
+          referrerHostname = host;
+        }
+      } catch (e) {}
+    }
+
+    data.referrer     = externalReferrer;
+    data.landing_path = window.location.pathname || null;
+    data.captured_at  = new Date().toISOString();
+
+    // GA4 client ID. The '=' immediately after _ga stops the _ga_XXXX session
+    // cookie matching, and the final test rejects anything that is not the
+    // numeric client-ID format. No valid ID found means it stays null.
+    data.ga_client_id = null;
+    var gaMatch = document.cookie.match(/(?:^|;\s*)_ga=([^;]+)/);
+    if (gaMatch) {
+      var gaParts = gaMatch[1].split('.');
+      if (gaParts.length >= 4) {
+        var clientId = gaParts.slice(-2).join('.');
+        if (/^\d+\.\d+$/.test(clientId)) {
+          data.ga_client_id = clientId;
+        }
+      }
+    }
+
+    // Visitor ID — written once on the first visit, never overwritten.
+    if (!getCookie('sole_anon_id')) {
+      setCookie('sole_anon_id', uuid(), ANON_DAYS);
+    }
+
+    var hasUtm     = UTM_KEYS.some(function (k) { return data[k]; });
+    var hasClickId = CLICK_KEYS.some(function (k) { return data[k]; });
+
+    // Readable source and medium. Never blank when a cookie is written.
+    var SEARCH_HOSTS = /(^|\.)(google|bing|yahoo|duckduckgo|ecosia|baidu|yandex|brave)\./i;
+    var fromSearch   = referrerHostname ? SEARCH_HOSTS.test(referrerHostname) : false;
+
+    if (data.utm_source)                               { data.source = data.utm_source; }
+    else if (data.gclid || data.gbraid || data.wbraid) { data.source = 'google-ads'; }
+    else if (data.fbclid)                              { data.source = 'facebook-ads'; }
+    else if (data.msclkid)                             { data.source = 'microsoft-ads'; }
+    else if (data.rdt_cid)                             { data.source = 'reddit-ads'; }
+    else if (referrerHostname)                         { data.source = referrerHostname; }
+    else                                               { data.source = 'direct'; }
+
+    if (data.utm_medium)       { data.medium = data.utm_medium; }
+    else if (hasClickId)       { data.medium = 'cpc'; }
+    else if (fromSearch)       { data.medium = 'organic'; }
+    else if (referrerHostname) { data.medium = 'referral'; }
+    else                       { data.medium = 'direct'; }
+
+    // Internal clicks and direct returns must not qualify — if they do,
+    // every visitor eventually looks like "direct" and the data is useless.
+    if (!hasUtm && !hasClickId && !externalReferrer) {
+      return;
+    }
+
+    var payload = encodeURIComponent(JSON.stringify(data));
+
+    // First touch — only if it does not already exist.
+    if (!getCookie('sole_ft')) {
+      setCookie('sole_ft', payload, FT_DAYS);
+    }
+
+    // Last touch — overwritten on every qualifying visit.
+    setCookie('sole_lt', payload, LT_DAYS);
+
+  } catch (e) {}
+})();</script> <title>Sole | Accounting for Australian businesses and the firms that support them</title><link rel="preload" href="https://soleapp.com.au/wp-content/uploads/2025/08/plus-jakarta-sans-500-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://soleapp.com.au/wp-content/uploads/2025/08/plus-jakarta-sans-400-normal.woff2" as="font" type="font/woff2" crossorigin><meta name="description" content="Sole is an end-to-end accounting platform for small businesses and for the accounting and bookkeeping firms that work with them. Choose Sole for Small Business or Sole Practice Manager."/><meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/><link rel="canonical" href="https://soleapp.com.au/" /><meta property="og:locale" content="en_US" /><meta property="og:type" content="website" /><meta property="og:title" content="Sole | Accounting for Australian businesses and the firms that support them" /><meta property="og:description" content="Sole is an end-to-end accounting platform for small businesses and for the accounting and bookkeeping firms that work with them. Choose Sole for Small Business or Sole Practice Manager." /><meta property="og:url" content="https://soleapp.com.au/" /><meta property="og:site_name" content="Sole Accounting App" /><meta property="og:updated_time" content="2026-07-14T16:44:19+10:00" /><meta property="og:image" content="https://soleapp.com.au/wp-content/uploads/2026/07/Dashboard-1280x1280.webp" /><meta property="og:image:secure_url" content="https://soleapp.com.au/wp-content/uploads/2026/07/Dashboard-1280x1280.webp" /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="1280" /><meta property="og:image:alt" content="Home" /><meta property="og:image:type" content="image/webp" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Sole | Accounting For Australian Businesses And The Firms That Support Them" /><meta name="twitter:description" content="Sole is an end-to-end accounting platform for small businesses and for the accounting and bookkeeping firms that work with them. Choose Sole for Small Business or Sole Practice Manager." /><meta name="twitter:image" content="https://soleapp.com.au/wp-content/uploads/2026/07/Dashboard-1280x1280.webp" /><meta name="twitter:label1" content="Written by" /><meta name="twitter:data1" content="Maya" /><meta name="twitter:label2" content="Time to read" /><meta name="twitter:data2" content="Less than a minute" /> <script type="application/ld+json" class="rank-math-schema-pro">{"@context":"https://schema.org","@graph":[{"@type":"Place","@id":"https://soleapp.com.au/#place","address":{"@type":"PostalAddress","streetAddress":"45 Kauri St","addressLocality":"Carindale","addressRegion":"Queensland","postalCode":"4152","addressCountry":"Australia"}},{"@type":["FinancialService","Organization"],"@id":"https://soleapp.com.au/#organization","name":"Sole Accounting App","url":"https://soleapp.com.au","sameAs":["https://www.facebook.com/sole.accounting/"],"email":"support@soleapp.com.au","address":{"@type":"PostalAddress","streetAddress":"45 Kauri St","addressLocality":"Carindale","addressRegion":"Queensland","postalCode":"4152","addressCountry":"Australia"},"logo":{"@type":"ImageObject","@id":"https://soleapp.com.au/#logo","url":"https://soleapp.com.au/wp-content/uploads/2023/01/cropped-sole-site-icon-512.webp","contentUrl":"https://soleapp.com.au/wp-content/uploads/2023/01/cropped-sole-site-icon-512.webp","caption":"Sole Accounting App","inLanguage":"en-AU","width":"512","height":"512"},"openingHours":["Mo,Tu,We,Th,Fr 09:00-17:00"],"description":"Sole is the Australian accounting software designed specifically for Australian sole traders, freelancers, small business and the self-employed.","legalName":"Sole App Pty Ltd","location":{"@id":"https://soleapp.com.au/#place"},"image":{"@id":"https://soleapp.com.au/#logo"}},{"@type":"WebSite","@id":"https://soleapp.com.au/#website","url":"https://soleapp.com.au","name":"Sole Accounting App","publisher":{"@id":"https://soleapp.com.au/#organization"},"inLanguage":"en-AU","potentialAction":{"@type":"SearchAction","target":"https://soleapp.com.au/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"ImageObject","@id":"https://soleapp.com.au/wp-content/uploads/2026/07/Dashboard-scaled.webp","url":"https://soleapp.com.au/wp-content/uploads/2026/07/Dashboard-scaled.webp","width":"2560","height":"2560","inLanguage":"en-AU"},{"@type":"WebPage","@id":"https://soleapp.com.au/#webpage","url":"https://soleapp.com.au/","name":"Sole | Accounting For Australian Businesses And The Firms That Support Them","datePublished":"2026-01-18T19:48:28+10:00","dateModified":"2026-07-14T16:44:19+10:00","about":{"@id":"https://soleapp.com.au/#organization"},"isPartOf":{"@id":"https://soleapp.com.au/#website"},"primaryImageOfPage":{"@id":"https://soleapp.com.au/wp-content/uploads/2026/07/Dashboard-scaled.webp"},"inLanguage":"en-AU"}]}</script> <meta name="google-site-verification" content="zXrgnBmTmk1iT6OCv82l_sOONF2KsbwescJx4s3TCr8" /><link rel='dns-prefetch' href='//widgets.leadconnectorhq.com' /><link rel="preload" href="https://soleapp.com.au/wp-content/uploads/2025/08/plus-jakarta-sans-800-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://soleapp.com.au/wp-content/uploads/2025/08/plus-jakarta-sans-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://soleapp.com.au/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fsoleapp.com.au%2F" /><link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://soleapp.com.au/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fsoleapp.com.au%2F&#038;format=xml" /><style id="wp-img-auto-sizes-contain-inline-css">img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */</style><style id="global-styles-inline-css">:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--transparent: #000000;--wp--preset--color--spm-emerald: #059669;--wp--preset--color--spm-emerald-d-1: #059669;--wp--preset--color--spm-emerald-l-1: #d1fae5;--wp--preset--color--spm-emerald-l-2: #ecfdf5;--wp--preset--color--spm-brand: #4a3fbe;--wp--preset--color--spm-brand-l-1: #dde0ff;--wp--preset--color--spm-brand-l-2: #eef0ff;--wp--preset--color--spm-brand-d-1: #3c33a4;--wp--preset--color--spm-violet: #7c3aed;--wp--preset--color--spm-violet-l-1: #ede9fe;--wp--preset--color--spm-violet-l-2: #f5f3ff;--wp--preset--color--spm-violet-d-1: #6d28d9;--wp--preset--color--spm-orange: #ea580c;--wp--preset--color--spm-orange-l-1: #ffefdb;--wp--preset--color--spm-orange-l-2: #fff7ed;--wp--preset--color--spm-orange-d-1: #c2410c;--wp--preset--color--spm-amber: #d97706;--wp--preset--color--spm-amber-l-1: #fef3c7;--wp--preset--color--spm-amber-l-2: #fffbeb;--wp--preset--color--spm-amber-d-1: #b45309;--wp--preset--color--spm-sky: #0284c7;--wp--preset--color--spm-sky-l-1: #e0f2fe;--wp--preset--color--spm-sky-l-2: #f0f9ff;--wp--preset--color--spm-sky-d-1: #0369a1;--wp--preset--color--spm-rose: #f43f5e;--wp--preset--color--spm-rose-l-1: #ffe4e6;--wp--preset--color--spm-rose-l-2: #fff1f2;--wp--preset--color--spm-rose-d-1: #be123c;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 10

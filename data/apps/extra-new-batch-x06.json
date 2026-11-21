@@ -1,0 +1,702 @@
+[
+ {
+  "name": "ExpenseSumo",
+  "slug": "expensesumo",
+  "website": "https://expensesumo.com",
+  "category": "personal-finance",
+  "descriptionShort": "ExpenseSumo — браузерный трекер расходов с упором на приватность: без подключения банков, без автокатегоризации и без установки приложения. Операции вводятся вручную; поддерживаются несколько счетов, бюджеты, мультивалютность и учёт долгов между людьми (IOU).",
+  "descriptionLong": "ExpenseSumo позиционируется как минималистичный учёт личных финансов «в браузере»: никаких банковских подключений и трекеров, единственные данные, которые хранит сервис, — то, что пользователь ввёл сам. Доступны несколько счетов (наличные, кредитки, кредиты, ипотеки, долги перед знакомыми — IOU как полноценный тип операции), месячные бюджеты со статусами («on track», «overspent» и т.п.), повторяющиеся операции с индикацией просрочки, мультивалютность с редактируемыми курсами и расчёт чистого капитала. Аудитория — самостоятельные бюджетеры, экспаты и удалёнщики, фрилансеры. Работает по подписке (Pro) с бессрочным тарифом Founding Member; есть бесплатный план с ограничением в 2 счёта и 90 дней истории. Ограничения: нет автоматической загрузки транзакций из банков, нет нативных приложений (PWA), история разработки короткая, часть деталей (языки, экспорт) публично не описана.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0 (2 счёта, 90 дней истории); Pro $4.58/мес (списывается $54.99/год), 14 дней бесплатно; Founding Member $79 разово за первые 100 мест, далее $109",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Worko Dev",
+  "developerCountry": "Пакистан",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v1.5.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "billReminders",
+   "multiCurrency",
+   "netWorth"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "social-media"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://expensesumo.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Cash Flow Calendar",
+  "slug": "cashflow-calendar",
+  "website": "https://cashflowcalendar.app",
+  "category": "budgeting",
+  "descriptionShort": "Cash Flow Calendar — бюджетный календарь для людей с нерегулярным доходом: доходы и счета размещаются на конкретных датах, а баланс проецируется вперёд по дням. Показывает «тесные» и отрицательные дни заранее: по истории релизов, прогноз строится на 30, 60 или 90 дней вперёд. Работает как веб-приложение и мобильные приложения, с опциональным подключением банков США через Plaid или полностью ручным вводом.",
+  "descriptionLong": "Приложение строится вокруг дневного календаря: на каждом дне месяца видны баланс, доходы и расходы, повторяющиеся события поддерживаются с недельной, двухнедельной, месячной и квартальной периодичностью. Бюджеты по категориям учитывают ещё не оплаченные счета; отчёты включают приход/расход помесячно за полгода, разбивку по категориям за 90 дней и годовые регулярные обязательства. Ключевая возможность — прогноз баланса и предупреждения о «просадках» на 30, 60 или 90 дней вперёд. Банки подключаются опционально (только счета США через Plaid), иначе данные вводятся вручную; заявлены несколько календарей и ориентация на домохозяйства с общим бюджетом, но отдельных функций совместного доступа к одним и тем же данным не подтверждено. Ценообразование — по подписке, без бесплатного плана (14-дневный пробный период). Ограничение: банковская синхронизация работает только для США, в Google Play у приложения совсем мало установок.",
+  "pricingModel": "subscription",
+  "priceDetails": "$12/мес или $108/год (~$9/мес); 14-дневный бесплатный пробный период без карты; в App Store те же подписки оформляются как IAP: Cash Flow Calendar $12.00/мес и Cash Flow Calendar Yearly $107.99/год (в европейском сторе €14.00/мес и €119.99/год)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Insivika LLC",
+  "developerCountry": "США",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.20.0",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android",
+   "macos"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "billReminders",
+   "subscriptionTracking",
+   "reportsAndCharts",
+   "cashflowProjection"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Plaid"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр, 2026-11-04. Проверено: сайт cashflowcalendar.app (главная, /pricing, FAQ, политика конфиденциальности), App Store US и FR, Google Play-листинг через поиск, история домена в веб-архиве. Подтверждены: разработчик Insivika LLC, цены $12/мес и $108/год, триал 14 дней, Plaid (только США), платформы web/iOS/Android. Исправлено по фактическим данным: рейтинг 5.0 при 4 оценках (было 2.5; при таком числе оценок значение волатильно), версия 1.20.0 (была 1.2.3), требования iOS 15.1+/iPadOS 15.1+/macOS 12.0+ M1 (были завышены), добавлена macos (совместимость M1, помечена Apple как «not verified»), язык только english (français не подтверждён), IAP «Cashflow Connect $3.99/Cashflow Pro $4.99» в сторе отсутствуют — заменены на фактические $12.00/$107.99, сняты непотверждённые цели/sharedAccess/CSV-импорт/облачные бэкапы, multiUser=no, прогноз 30/60/90 дней (история версий), yearCreated 2021 → null (первая архивная копия сайта — 28.02.2024, карточка App Store не ранее 2025; страницу Google Play из этой среды открыть не удалось), dataMonetization=no → data-sharing: политика подтверждает передачу данных (hashed email, IP, события) в Google Ads, Meta Pixel и Reddit Pixel для маркетинговых измерений, хотя продажи данных нет. Сомнение: в App Store приложение называется «Cash Flow Calendar & Budget».",
+  "appStoreRating": 5,
+  "googlePlayRating": null,
+  "ratingsCount": 4,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://cashflowcalendar.app/pricing",
+  "minRequirements": "iOS 15.1+; iPadOS 15.1+; macOS 12.0+ (Apple M1); visionOS 1.0+"
+ },
+ {
+  "name": "Balance Pro",
+  "slug": "balance-pro",
+  "website": "https://www.balancepro.app",
+  "category": "personal-finance",
+  "descriptionShort": "Balance Pro — приложение для бюджета и личных финансов от инди-разработчика Джордана Кеннеди (Нэшвилл, США), построенное вокруг виртуальной чековой книжки-регистра. Умеет вести счета, бюджеты, цели, счета к оплате и подписки; платные тарифы добавляют ИИ-функции, а старший тариф Ultra — синхронизацию с более чем 12 000 банков.",
+  "descriptionLong": "Основной сценарий — учёт операций в формате классического чекового регистра: хронологический порядок, редактирование дат, номера чеков. Помимо этого есть месячные бюджеты по категориям (сбрасываются 1-го числа), цели накоплений, напоминания о платежах, учёт подписок, отчёты о чистом капитале, движении денег и доходах/расходах. Тариф Ultra добавляет подключение банков (более 12 000 учреждений) с автокатегоризацией, ИИ-сканирование чеков с распознаванием продавца и суммы (заявлена пригодность для налоговой отчётности IRS и CRA) и ИИ-чат-бота по вопросам бюджета и долгов. Доступно на iOS, Android и в вебе с синхронизацией в реальном времени между устройствами; экспорт данных в CSV. Для фрилансеров есть отдельные материалы (страница «For Freelancers», чек-лист налоговых вычетов). Продукт закрытый, монетизируется подпиской; бесплатная версия содержит рекламу. Первый выпуск — 2020 год (карточка в App Store открыта 23.11.2020); самая старая доступная запись истории версий — 6.0.6 от 23.05.2024.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (с рекламой); Premium $47.99/год (или $4.99/мес); Ultra $99.99/год (или $12.99/мес) — банковские подключения, автокатегоризация, сканирование чеков",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Balanced Software LLC (Jordan Kennedy)",
+  "developerCountry": "США",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": "7.2.2",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "ios",
+   "ipados",
+   "android",
+   "web",
+   "macos"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "receiptScanning",
+   "billReminders",
+   "subscriptionTracking",
+   "goals",
+   "netWorth",
+   "autoCategorization",
+   "reportsAndCharts",
+   "aiAssistant",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "Канада",
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр, 2026-11-04. Проверено: сайт balancepro.app (главная и /pricing), страница App Store US, данные Google Play из листинга в поиске. Подтверждены: Jordan Kennedy / Balanced Software LLC (Нэшвилл, США; копирайт в карточке App Store), рейтинг 4.1 при 251 оценке, версия 7.2.2 (обновление 06.10.2026), тарифы Premium $47.99/год ($4.99/мес) и Ultra $99.99/год ($12.99/мес), 12 000+ банков (только Ultra), OCR-сканер чеков (заявлена пригодность для IRS/CRA), ИИ-чат, реклама в бесплатной версии («Remove Ads»), CSV-экспорт, веб-версия и Android. Исправлено: yearCreated 2020 (карточка App Store открыта 23.11.2020), userScale 10k-100k (Google Play «10K+», сайт заявляет «10,000+ users»; было <10k), googlePlayRating 3.8 (страница Play из этой среды напрямую не открылась, значение взято из листинга; 174 отзыва на Play — в ratingsCount оставлено число оценок App Store), добавлен feature multiCurrency (входит во все планы), уточнено описание (банк-синхронизация только в Ultra), заполнена pricingUrl. Сомнение: у страницы /pricing canonical указывает на balancepro.money — возможен недавний перенос домена; юрлицо Balanced Software LLC по реестрам не проверялось.",
+  "appStoreRating": 4.1,
+  "googlePlayRating": 3.8,
+  "ratingsCount": 251,
+  "dataMonetization": "ads",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://www.balancepro.app/pricing",
+  "minRequirements": "iOS 15.0+; iPadOS 15+; macOS 12+ (Apple M1); visionOS 1.0+"
+ },
+ {
+  "name": "Paisa",
+  "slug": "paisa",
+  "website": "https://paisa.fyi",
+  "category": "personal-finance",
+  "descriptionShort": "Paisa — self-hosted менеджер личных финансов с веб-интерфейсом, построенный поверх ledger-файлов двойной записи. Данные остаются у пользователя в виде простых текстовых файлов, а приложение даёт дашборды, бюджеты, отслеживание цен активов и налоговые отчёты.",
+  "descriptionLong": "Paisa читает journal-файлы Ledger CLI (поддерживаются также beancount и hledger-варианты сборок) и показывает их через веб-интерфейс: баланс счетов, бюджеты по настраиваемым категориям, календарь повторяющихся платежей (аренда, EMIs, счета по кредиткам), планирование целей, включая пенсионное. Реализовано отслеживание цен взаимных фондов, NPS и акций, ручная переоценка активов (недвижимость, автомобили), аналитика портфеля и налоговые инструменты (capital gains, tax harvesting, Schedule AL — с уклоном в индийскую специфику). «Sheets» — живой калькулятор, связанный с данными ledger. Импорт из CSV, Excel и PDF через настраиваемые шаблоны; сами данные — обычные текстовые файлы, удобные для версионирования. Приложение распространяется бесплатно под AGPL-3.0, ставится через Docker или из исходников, заявлено, что оно «никогда не собирает и не отправляет данные ни на какой сервер». Ограничения: требуется самостоятельная установка и понимание ledger-формата; банковской автосинхронизации нет.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source (self-hosted)",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/ananthakumaran/paisa",
+  "developer": "Ananthakumaran (ananthakumaran)",
+  "developerCountry": null,
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v0.7.8",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "goals",
+   "retirementPlanning",
+   "investmentTracking",
+   "portfolioAnalytics",
+   "taxEstimates",
+   "multiCurrency",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Индия",
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV",
+   "Excel",
+   "PDF"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Kresus",
+  "slug": "kresus",
+  "website": "https://kresus.org",
+  "category": "personal-finance",
+  "descriptionShort": "Kresus — свободный self-hosted менеджер личных финансов, который ежедневно автоматически забирает транзакции из банков через модули Woob. Позволяет категоризировать операции, строить графики, задавать бюджеты и получать email-уведомления о движении денег.",
+  "descriptionLong": "Kresus устанавливается на собственный сервер (npm, Docker, YunoHost, ArchLinux или сборка из исходников) и собирает все банковские счета в одном интерфейсе. Новые транзакции загружаются автоматически каждый день средствами свободного проекта Woob (основной рынок — французские банки), также доступен ручной ввод. Операции можно переклассифицировать своими ярлыками, раскладывать по категориям, искать сложными фильтрами по периоду, категории, сумме и дате; есть графики расходов/доходов по категориям и периодам и email-оповещения о суммах транзакций и остатках. Банковские credentials и данные остаются у пользователя — приложение принципиально self-hosted. Лицензия AGPL-3.0, разработка ведётся сообществом волонтёров. Ограничения: автоматическая синхронизация ограничена банками, поддержанными Woob; интерфейс прежде всего франкоязычный/англиоязычный; год первого релиза публично не зафиксирован (v0.7.0 анонсирована в январе 2016).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source (self-hosted)",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/kresusapp/kresus",
+  "developer": "Сообщество Kresus (основатель Benjamin Bouvier)",
+  "developerCountry": "Франция",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": "0.26.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "autoCategorization",
+   "reportsAndCharts",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Woob"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "français",
+   "english"
+  ],
+  "regions": [
+   "Франция"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Budget Zen",
+  "slug": "budget-zen",
+  "website": "https://budgetzen.net",
+  "category": "budgeting",
+  "descriptionShort": "Budget Zen is a simple budgeting and expense app with end-to-end encryption: data on the server is visible only to the user. It offers a subscription-based cloud version and self-hosting. Development ended in February 2025 and the repository has been archived.",
+  "descriptionLong": "The functionality is deliberately minimal: you add budgets and expenses and see how much you've spent and how much is left, with no income setup or complicated settings. Automation includes auto-categorizing budgets based on past spending, automatically copying budgets to the next month, and recurring expenses. Currencies supported are USD, EUR, GBP, JPY, and INR; data import and export are in JSON. The cloud version was offered by subscription (€4/month or €40/year) with a 30-day trial requiring no card; the source code is open (AGPL-3.0), and the app is a PWA that runs in the browser on any device, plus an Android wrapper. The key feature is end-to-end encryption: even the developer cannot see the data. On February 27, 2025 the project was declared unmaintained and the repository archived; users were pointed to self-hosting or a fork, so today it only makes sense to use it in self-hosted mode.",
+  "pricingModel": "subscription",
+  "priceDetails": "€4/month or €40/year; 30 days free; free self-hosted option",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/BrunoBernardino/budgetzen-web",
+  "developer": "Bruno Bernardino",
+  "developerCountry": null,
+  "yearCreated": 2020,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "discontinued",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "manualTransactions",
+   "autoCategorization",
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "yes",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "Developer statement: 'Budget Zen is no longer maintained' (GitHub, 2025-02).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [
+   "JSON"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "MyFin Budget",
+  "slug": "myfin-budget",
+  "website": "https://myfinbudget.com",
+  "category": "budgeting",
+  "descriptionShort": "MyFin Budget — открытая (GPL-3.0) веб-платформа для ведения бюджета, учёта доходов и расходов и прогноза финансового будущего, с клиентом для Android. Работает как в облачном демо-режиме, так и на собственной инфраструктуре пользователя.",
+  "descriptionLong": "Проект afaneca состоит из трёх частей: React-фронтенд (myfinbudget.com), backend-API (myfin-api) и Android-приложение (myfin-android), которые должны быть согласованы по версиям. Бюджетирование выполнено в стиле португальского приложения Boonzi: месячные бюджеты, счета, категории, сущности, сплит-операции, импорт транзакций вручную или пакетно (CSV, буфер обмена, банковские выписки) и автокатегоризация по правилам. Есть статистика с эволюцией патримония, прогноз финансового будущего, инвестиционная аналитика (бета), цели, тёмная/светлая темы и мультиязычный интерфейс. Данные хранятся на собственном сервере пользователя (Docker-развёртывание), что делает продукт приватным, но требует самостоятельной настройки API и БД; банковская автосинхронизация не предусмотрена — только импорт файлов. В Google Play у Android-клиента свыше 1000 установок.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source (self-hosted); поддержка проекта через Ko-fi",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "sourceUrl": "https://github.com/afaneca/myfin",
+  "developer": "afaneca",
+  "developerCountry": "Португалия",
+  "yearCreated": 2019,
+  "yearLatestRelease": 2026,
+  "latestVersion": "10.7.1",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web",
+   "android"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "autoCategorization",
+   "goals",
+   "investmentTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cashflowProjection",
+   "offlineMode"
+  ],
+  "cashflowForecast": "yes",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english",
+   "português"
+  ],
+  "regions": [
+   "Португалия",
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "KMyMoney",
+  "slug": "kmymoney",
+  "website": "https://kmymoney.org",
+  "category": "personal-finance",
+  "descriptionShort": "KMyMoney — свободный настольный менеджер личных финансов сообщества KDE с двойной записью, созданный для нетехнических пользователей и повторяющий возможности коммерческих программ вроде Microsoft Money и Quicken. Работает на Windows, macOS и Linux.",
+  "descriptionLong": "Приложение ведёт счета разных типов, категории доходов и расходов, плательщиков и получателей, теги и инвестиции, опираясь на принципы двойной записи для корректности данных. Поддерживаются импорт/экспорт QIF и CSV (через плагины), прямая загрузка выписок OFX и HBCI (после версии 5.0.7 — с поддержкой онлайн-банкинга по PSD2), сверка с банковскими выписками, запланированные повторяющиеся операции, печать чеков и получение котировок для инвестиций. Распространяется бесплатно под GPL как часть KDE; интерфейс переведён на многие языки. Это офлайн-настольное приложение: данные хранятся локально, облачной синхронизации и мобильной версии нет, поэтому оно подходит тем, кто хочет полный контроль и ручной/полуавтоматический учёт, и не подходит тем, кому нужны мобильный ввод и облако. История проекта длинная: первые предрелизы 0.2 выходили в августе 2000 года, актуальная линейка 5.2.x.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source",
+  "openSource": true,
+  "license": "GPL",
+  "sourceUrl": "https://invent.kde.org/office/kmymoney",
+  "developer": "KDE community (KDE e.V.)",
+  "developerCountry": "Германия",
+  "yearCreated": 2000,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.2.2",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "инвесторы"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "investmentTracking",
+   "netWorth",
+   "multiCurrency",
+   "reportsAndCharts",
+   "bankReconciliation",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "OFX DirectConnect",
+   "HBCI"
+  ],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [
+   "QIF",
+   "OFX",
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Skrooge",
+  "slug": "skrooge",
+  "website": "https://skrooge.org",
+  "category": "personal-finance",
+  "descriptionShort": "Skrooge — свободный менеджер личных финансов на базе KDE для ввода, отслеживания и анализа расходов и доходов. Настольное приложение под Linux, BSD, Solaris и macOS с интерфейсом, переведённым на десятки языков.",
+  "descriptionLong": "Skrooge позволяет записывать операции, раскладывать их по категориям и строить отчёты и графики; проект входит в KDE Extragear и разрабатывается на KDE Frameworks (основной разработчик — Stéphane Mankowski). Это офлайн-настольная программа: данные хранятся локально, без облака и мобильных клиентов, что обеспечивает приватность, но ограничивает сценарии (нет автозагрузки транзакций из банков и синхронизации между устройствами). Версии нумеруются по схеме «год.месяц» (например, 26.8.0 от 10 августа 2026), что отражает регулярный выпуск. Лицензия GPLv3; интерфейс переведён более чем на 20 языков, включая русский, украинский, французский, немецкий и китайский. Проект запущен в марте 2008 года (руководство датируется 2007-м).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source",
+  "openSource": true,
+  "license": "GPLv3",
+  "sourceUrl": "https://invent.kde.org/office/skrooge",
+  "developer": "KDE community (Stéphane Mankowski)",
+  "developerCountry": "Франция",
+  "yearCreated": 2008,
+  "yearLatestRelease": 2026,
+  "latestVersion": "26.8.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "linux",
+   "macos"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "multiCurrency",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "no",
+  "languages": [
+   "english",
+   "français",
+   "deutsch",
+   "русский",
+   "español",
+   "italiano",
+   "中文",
+   "українська",
+   "türkçe"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр, 2026-11-04. Точечная веб-проверка: версия 26.8.0 подтверждена тегом V26.8.0 от 10.08.2026 в репозитории invent.kde.org/office/skrooge (схема YY.MM верна; страница apps.kde.org на момент проверки отставала и показывала 25.4.0). Остальные факты (KDE, GPLv3, платформы, языки) вебом не перепроверялись. Исправлено: «turkish» приведено к «türkçe» для единообразия с остальными нативными названиями. Сомнение: в описании упоминаются BSD/Solaris, но в platforms их нельзя записать (нет в allowedValues схемы); дата первого релиза «март 2008» не проверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "hledger",
+  "slug": "hledger",
+  "website": "https://hledger.org",
+  "category": "personal-finance",
+  "descriptionShort": "hledger — свободное кроссплатформенное программное обеспечение plain-text учёта на языке Haskell: операции ведутся в читаемом текстовом журнале двойной записи, а отчёты строятся командной строкой, терминальным или веб-интерфейсом. Проект развивается с 2007 года под GPLv3+.",
+  "descriptionLong": "hledger считает деньги, инвестиции, криптовалюты и даже время (timeclock/timedot): источником истины служит простой текстовый журнал в формате Ledger, редактируемый любым редактором. Доступны несколько интерфейсов: CLI с интерактивной командой add, терминальный hledger ui и веб-интерфейс hledger web с JSON API (есть read-only демо на demo.hledger.org). Отчёты — балансы, отчёты о прибылях и убытках, регистры счетов — выводятся в CSV, JSON, HTML, SQL, SVG и форматах beancount/ledger; строгая проверка данных выполняется командой hledger check --strict. Импорт банковских выписок возможен через import с файлами правил (в первую очередь CSV); внешние сервисы не используются, всё работает локально. Официальные binaries собираются для GNU/Linux, macOS (Intel и ARM) и Windows; распространяется также через brew, choco/scoop/winget. Проект бесплатен под GNU GPL v3 или новее, развивается Simon Michael и сообществом с 2007 года; в 2026 году начата работа над серией 2.x (актуальная стабильная ветка — 1.52.x, публикуются пре-релизы 1.99.x). Есть частичный прогноз: периодические правила в журнале при флаге --forecast генерируют будущие операции, которые попадают в отчёты (полноценного планирования нет). Ограничения: нет автосинхронизации с банками, мобильных приложений и облачной синхронизации — это инструмент для тех, кто готов вести файлы вручную.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source",
+  "openSource": true,
+  "license": "GPL-3.0-or-later",
+  "sourceUrl": "https://github.com/simonmichael/hledger",
+  "developer": "Simon Michael и сообщество",
+  "developerCountry": null,
+  "yearCreated": 2007,
+  "yearLatestRelease": 2026,
+  "latestVersion": "1.99.6",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры",
+   "студенты"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "investmentTracking",
+   "cryptoSupport",
+   "timeTracking",
+   "multiCurrency",
+   "reportsAndCharts",
+   "cashflowProjection",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "no",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контролёр, 2026-11-04. Точечная веб-проверка: версия 1.99.6 подтверждена как последний пре-релиз в GitHub releases (помечен «2.0 preview 6»; стабильный «Latest» — 1.52.4, совпадает с описанием). Флаг --forecast подтверждён официальной документацией hledger.org (MANUAL, budgeting-and-forecasting): периодические правила генерируют будущие операции для отчётов, поэтому cashflowForecast изменён с no на partly и добавлен feature cashflowProjection. Остальные факты вебом не перепроверялись. Сомнение: latestVersion указывает на пре-релиз — при выходе 2.0 значение устареет; minRequirements «Windows 7+» не проверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "Windows 7+ (64-bit), GNU/Linux x64, macOS (Intel/ARM)"
+ }
+]

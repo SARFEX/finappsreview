@@ -1,0 +1,745 @@
+[
+  {
+    "name": "Flip",
+    "slug": "flip",
+    "website": "https://flip.id",
+    "category": "payments",
+    "descriptionShort": "Индонезийское приложение денежных переводов: бесплатные переводы между 100+ банками Индонезии, оплата счетов, пополнение электронных кошельков и покупка телефонного кредита. Через модуль Flip Globe отправляет переводы за границу в 60+ стран от 20 000 IDR.",
+    "descriptionLong": "Flip (разработчик PT Fliptech Lentera Inspirasi Pertiwi, Депок, Индонезия; основана в 2015 году, лицензия Bank Indonesia — 2016) начинал как сервис дешёвых межбанковских переводов, а сейчас объединяет переводы без комиссии в 100+ банков (BCA, BRI, Mandiri, BNI и др.), оплату счетов PLN/PDAM/BPJS, пополнение кошельков GoPay, OVO, ShopeePay, DANA, покупку eSIM и кэшбэк-платформу Flip Deals (до 60% кэшбэка у Shopee, TikTok Shop, Traveloka и др.). Международные переводы Flip Globe работают в 60+ стран с курсом и комиссией, видимыми до отправки (от 20 000 IDR); с февраля 2025 года международные платежи работают на инфраструктуре Wise Platform. Также в приложении: оплата по QRIS, покупка и продажа золота от 5 000 IDR и реферальный сервис займов Flip Pinjam (до 100 млн IDR через лицензированных партнёров под надзором OJK) — по описанию в App Store.\nПриложение закрытое и бесплатное, доступно на Android и iOS; монетизируется комиссиями за международные переводы и партнёрскими услугами, без подписки. Ориентировано на физлиц Индонезии; работа возможна только с индонезийскими банками и в рупиях.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатно: переводы между 100+ банками Индонезии без комиссии; Flip Globe (за границу) от 20 000 IDR за перевод; eSIM от 20 000 IDR; кэшбэк до 60% в Flip Deals",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PT Fliptech Lentera Inspirasi Pertiwi",
+    "developerCountry": "Индонезия",
+    "yearCreated": 2016,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.30.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Wise Platform"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "indonesian"
+    ],
+    "regions": [
+      "Индонезия"
+    ],
+    "verificationNotes": "Контроль 02.11.2026: проверены сайт flip.id, карточка App Store (витрина ID) и iTunes Lookup API. Подтверждены: разработчик PT Fliptech Lentera Inspirasi Pertiwi, переводы без комиссии в 100+ банков, 13+ млн пользователей (заявление на сайте), Flip Globe от 20 000 IDR, eSIM от 20 000 IDR, кэшбэк Flip Deals до 60%, рейтинг 4.84 и ~147 тыс. оценок (App Store ID), версия 4.30.0 (21.10.2026), iOS 15.1+. Исправлено: yearCreated 2019→2016 (компания основана в 2015-м, сервис и приложение запущены ~2016-м — индонезийская Википедия, Antara News; 2019 — только выход iOS-версии), regions (убрана формулировка «переводы в 60+ стран» — направление, а не регион), supportChannels (+телефон колл-центра 021-50928829), descriptionLong (грамматика + QRIS/золото/Flip Pinjam по описанию стора). Сомнительно: ratingsCount 709 000 отнесён к Google Play, но страница GP из среды недоступна — не проверен; интеграция Wise Platform (февраль 2025) не перепроверена; закрытость кода — по отсутствию публичных репозиториев и упоминаний.",
+    "appStoreRating": 4.84,
+    "googlePlayRating": 4.4,
+    "ratingsCount": 709000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "chat",
+      "phone",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+ (iPhone/iPad)"
+  },
+  {
+    "name": "Viettel Money",
+    "slug": "viettel-money",
+    "website": "https://viettelmoney.vn",
+    "category": "payments",
+    "descriptionShort": "Финансовое приложение вьетнамского телеком-гиганта Viettel (ранее ViettelPay): переводы по номеру телефона, оплата счетов и платежи торговцам, интеграция с 25+ банками. Работает в том числе в сельской местности через сеть точек Viettel.",
+    "descriptionLong": "Viettel Money — мобильный кошелёк и сервис Mobile Money от Viettel Corporation (Ханой, Вьетнам), запущенный в 2014 году под названием ViettelPay и позднее ребрендированный. Регистрация — по вьетнамскому номеру телефона Viettel; сервис поддерживает переводы и получение средств, оплату счетов и покупок у мерчантов, сбережения и микрозаймы. По заявлениям компании, к апрелю 2025 года у сервиса было почти 30 млн пользователей — лидерство по числу пользователей среди вьетнамских e-wallets, с сильным присутствием в сельских и удалённых районах (свыше 200 000 транзакционных точек по стране).\nПриложение закрытое и бесплатное, доступно на Android и iOS; комиссии взимаются за отдельные операции по тарифам Viettel. Ограничение: полноценно работает только во Вьетнаме и привязано к местной инфраструктуре Viettel.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; комиссии за отдельные операции (переводы, вывод наличных, займы) по тарифам Viettel Money",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Viettel Corporation (Viettel Digital Financial Services)",
+    "developerCountry": "Вьетнам",
+    "yearCreated": 2014,
+    "yearLatestRelease": 2026,
+    "latestVersion": "8.8.63",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "vietnamese",
+      "english"
+    ],
+    "regions": [
+      "Вьетнам"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Исправлена опечатка «По заявлением». Сомнительно: googlePlayRating=null при заполненном ratingsCount 557 990 — источник счётчика не ясен (по схеме счётчик берут прежде всего из Google Play, где рейтинг при этом не указан); «почти 30 млн пользователей», версия 8.8.63 и интеграция «25+ банков» не перепроверялись.",
+    "appStoreRating": 4.72,
+    "googlePlayRating": null,
+    "ratingsCount": 557990,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "YouTrip",
+    "slug": "youtrip",
+    "website": "https://www.you.co/sg",
+    "category": "payments",
+    "descriptionShort": "Сингапурский мультивалютный кошелёк с привязанной картой Mastercard для оплаты в 150+ валютах и странах без комиссий за конвертацию. Заточен под путешественников: оплата за границей, снятие наличных и обмен валют внутри приложения. Работает для резидентов Сингапура, Таиланда и Австралии.",
+    "descriptionLong": "YouTrip (разработчик You Technologies Group Singapore Pte Ltd; компания основана в 2016 году, приложение выпущено в 2018-м) — кошелёк с мультивалютной картой, регулируемый MAS. Пользователь пополняет счёт в сингапурских долларах, расплачивается картой за границей в 150+ валютах по оптовому курсу без наценки (FCY-комиссия waived для первых S$5 000 в месяц) и обменивает валюты внутри приложения. Основные платные операции: снятие наличных в банкоматах за рубежом — S$400/мес бесплатно для Сингапура (THB 50 000 для Таиланда, A$1 500 для Австралии), далее комиссия 2%.\nПриложение закрытое и бесплатное (средний рейтинг ~4.8 в App Store Сингапура), доступно на Android и iOS. Оценка масштаба: по независимым обзорам 2026 года от 2 до 4 млн пользователей. Ограничение: сервис для резидентов Сингапура, Таиланда и Австралии (в Таиланде карта выпускается совместно с Kasikornbank, в Австралии действует лицензия AFSL 558059); запуск в Малайзии анонсирован, идёт лист ожидания.",
+    "pricingModel": "free",
+    "priceDetails": "Без платы за выпуск и обслуживание карты; 0% комиссия за конвертацию (по официальному сайту); ATM-снятия: S$400/мес бесплатно для Сингапура, далее 2% (Таиланд: THB 50 000/мес; Австралия: A$1 500/мес)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "You Technologies Group Singapore Pte Ltd",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.70.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "malay",
+      "thai"
+    ],
+    "regions": [
+      "Сингапур",
+      "Таиланд",
+      "Австралия"
+    ],
+    "verificationNotes": "Контроль 02.11.2026: проверены сайт you.co/sg, выгрузка you.co/my (waitlist) и App Store (страница витрины SG + iTunes Lookup API). Подтверждены: разработчик You Technologies Group (Singapore) Pte Ltd, запуск 2018, языки english/malay/thai (langs API: EN,MS,TH), рейтинг 4.78 и 55 060 оценок (SG, обновлено с 55 025), версия 4.70.0 (31.10.2026), iOS 13.0+, «millions of users». Исправлено: regions и описания — сервис теперь работает в Сингапуре, Таиланде и Австралии (в записи было «только для резидентов Сингапура»); ATM-тариф устарел — теперь 2% сверх бесплатного лимита вместо S$5 за снятие; убрано не подтверждаемое текущим сайтом уточнение про 0,8-1% свыше S$5 000/мес. Сомнительно: актуальные T&C по FX-комиссии свыше лимита не проверялись (на сайте маркетинговое «zero FX fees»); оценка «2-4 млн пользователей по обзорам 2026» не перепроверена; закрытость кода — по отсутствию публичных репозиториев.",
+    "appStoreRating": 4.78,
+    "googlePlayRating": null,
+    "ratingsCount": 55060,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 13.0+"
+  },
+  {
+    "name": "Bayad",
+    "slug": "bayad",
+    "website": "https://www.bayad.com",
+    "category": "payments",
+    "descriptionShort": "Филиппинский сервис оплаты счетов: приложение-кошелёк, онлайн-портал Bayad Online и офлайн-сеть Bayad Center по всей стране. Позволяет платить за ЖКУ, телеком, кредитные карты, пополнять мобильный счёт и отправлять переводы.",
+    "descriptionLong": "Bayad (CIS Bayad Center, Inc., Пасиг, Филиппины) — пионер рынка аутсорсингового приёма платежей на Филиппинах: офлайн-сеть Bayad Center работает с 2006 года, мобильное приложение выпущено в 2021 году. Приложение позиционируется как «all-in-one pera transaction app»: регистрация кошелька, пополнение, оплата 1 000+ видов счетов (электричество Meralco, вода, телеком, кредитные карты), покупка e-load и переводы (remittance); есть также веб-портал Bayad Online с оплатой картой и публикацией платежей в реальном времени. Компания партнёрирует с финтехами (например, Tala) для расширения услуг.\nПриложение закрытое и бесплатное, доступно на Android, iOS и Huawei AppGallery; за часть платежей может взиматься сервисный сбор. Ориентировано на физлиц Филиппин; рейтинг в App Store невысокий (~2.4 на 507 оценок).",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; за отдельные платежи может взиматься сервисный сбор биллера/агента",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "CIS Bayad Center, Inc.",
+    "developerCountry": "Филиппины",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.3.0",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Филиппины"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: рейтинг App Store 2.42/507 и версия 2.3.0 не перепроверены; упомянутая в описании Huawei AppGallery не отражена в platforms (в схеме нет такого значения); статус active подтверждается косвенно (yearLatestRelease 2026) без обращения к стору.",
+    "appStoreRating": 2.42,
+    "googlePlayRating": null,
+    "ratingsCount": 507,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "PayMongo",
+    "slug": "paymongo",
+    "website": "https://www.paymongo.com",
+    "category": "payments",
+    "descriptionShort": "Филиппинская платёжная платформа для малого бизнеса: платёжные ссылки, чекаут-страницы, приём карт, e-кошельков и QR Ph без сайта и без абонплаты. Интеграция через дашборд и API.",
+    "descriptionLong": "PayMongo (основана в 2018 году филиппинскими предпринимателями) — лицензированный платёжный провайдер для MSME на Филиппинах. Бизнес принимает карты, кошельки GCash/Maya/GrabPay и QR Ph через платёжные ссылки, чекаут-страницы и API — без собственного сайта и без setup- или ежемесячных сборов на стартовом плане (платный тариф ~349 PHP/мес добавляет расширенные возможности); комиссия берётся только с успешных транзакций. У сервиса есть веб-дашборд и открытый API (developers-документация).\nПродукт закрытый, платформы — веб (мобильного приложения у основного сервиса нет). Аудитория — малый бизнес и фрилансеры Филиппин; ограничение — работа только с филиппинскими способами оплаты и песо.",
+    "pricingModel": "freemium",
+    "priceDetails": "Free план $0/мес; платный тариф ~349 PHP/мес; комиссии за транзакции: карты ~3,1-3,5% + ~13-15 PHP, e-кошельки ~1,7-2,5%, QR Ph ~1,34-1,5% (без учёта НДС 12%)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PayMongo",
+    "developerCountry": "Филиппины",
+    "yearCreated": 2018,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "фрилансеры"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments",
+      "invoicing"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": null,
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [
+      "GCash",
+      "Maya",
+      "GrabPay"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Филиппины"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: платный тариф ~349 PHP/мес и смешение валют в priceDetails («$0/мес» у филиппинского продукта) не перепроверены по paymongo.com/pricing; классификация freemium при чисто транзакционной модели спорна; feature invoicing не подтверждена источником в этой сессии; закрытость кода — по отсутствию публичных репозиториев и упоминаний.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://www.paymongo.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "Xendit",
+    "slug": "xendit",
+    "website": "https://www.xendit.co",
+    "category": "payments",
+    "descriptionShort": "Платёжная инфраструктура для Юго-Восточной Азии: один аккаунт и API для приёма карт, e-кошельков, QR-платежей и виртуальных счетов, а также массовые выплаты. Основные рынки — Индонезия и Филиппины.",
+    "descriptionLong": "Xendit (основана в 2014 году, штаб-квартира в Джакарте; статус «единорога») — платёжный шлюз для бизнесов: приём платежей по 100+ методам (карты, e-кошельки, QRIS/QRPh, виртуальные счета, розничные точки) и автоматизированные выплаты в 450+ банков и кошельков через API и дашборд. Компания заявляет обработку $47+ млрд платежей, аптайм 99,999% и работу на рынках Индонезии, Филиппин, Малайзии, Вьетнама и Таиланда (филиппинский рынок открыт в декабре 2020 года).\nПродукт закрытый, платформы — веб (мобильного потребительского приложения нет; есть только внутренние приложения для мерчантов). Монетизация — комиссия за транзакции и выплаты без абонплаты. Аудитория — бизнесы всех размеров от стартапов до корпораций; точное число мерчантов не раскрывается.",
+    "pricingModel": "freemium",
+    "priceDetails": "Без setup- и ежемесячных сборов, оплата за транзакции: карты ~3,2% + 10 PHP (Филиппины), QRPh 1,34%; выплаты $1 за локальную, $5 за трансграничную",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Xendit",
+    "developerCountry": "Индонезия",
+    "yearCreated": 2014,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": null,
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [
+      "Shopify"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english",
+      "indonesian"
+    ],
+    "regions": [
+      "Индонезия",
+      "Филиппины",
+      "Малайзия",
+      "Вьетнам",
+      "Таиланд"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: комиссии «~3,2% + 10 PHP» и выплаты $1/$5 не перепроверены; классификация freemium (нет фиксированных тарифов, только per-transaction) спорна; pricingUrl не заполнен, хотя у Xendit есть публичная страница цен; закрытость кода — по отсутствию публичных репозиториев и упоминаний.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Midtrans",
+    "slug": "midtrans",
+    "website": "https://midtrans.com/en",
+    "category": "payments",
+    "descriptionShort": "Индонезийский платёжный шлюз в составе GoTo Financial: 25+ способов оплаты, включая карты, GoPay, QRIS и виртуальные счета. Подключается через API, плагины и готовые инструменты вроде Midtrans Invoicing.",
+    "descriptionLong": "Midtrans (основана в 2012 году, Джакарта; с 2021 года входит в GoTo Financial — финблок Gojek/Tokopedia) — платёжный шлюз для индонезийских бизнесов: приём платежей по 25+ методам, включая кредитные карты, e-кошельки (GoPay, ShopeePay), QRIS, виртуальные счета и розничные выплаты. По заявлениям компании, сервисом воспользовались свыше 1 млн онлайн-бизнесов — от микробизнеса до enterprise. Продуктовая линейка включает Payment Gateway, Midtrans Invoicing (выставление счетов с ссылкой на оплату), Payment Link и Static QRIS.\nПродукт закрытый, платформы — веб и API-интеграции (мобильного приложения нет). Setup бесплатный, оплата — за успешные транзакции. Аудитория — бизнесы в Индонезии; работа только с индонезийскими платёжными методами и рупиями.",
+    "pricingModel": "freemium",
+    "priceDetails": "Setup бесплатно, комиссия за успешные транзакции: карты 2,9% + 2 000 IDR; виртуальные счета/банковский перевод 4 000 IDR; QRIS 0,7%; GoPay/ShopeePay 0,7% (кроме QRIS/GoPay — без учёта НДС)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Midtrans (GoTo Financial)",
+    "developerCountry": "Индонезия",
+    "yearCreated": 2012,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "малый бизнес",
+      "средний бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "clientPayments",
+      "invoicing"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": null,
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [
+      "GoPay",
+      "QRIS",
+      "ShopeePay"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "english",
+      "indonesian"
+    ],
+    "regions": [
+      "Индонезия"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: невнятная скобка в priceDetails «(кроме QRIS/GoPay — без учёта НДС)» и комиссия GoPay/ShopeePay 0,7% не перепроверены по midtrans.com/pricing; классификация freemia спорна; «свыше 1 млн онлайн-бизнесов» — заявление компании без независимой проверки; закрытость кода — по отсутствию публичных репозиториев и упоминаний.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://midtrans.com/pricing",
+    "minRequirements": null
+  },
+  {
+    "name": "StashAway",
+    "slug": "stashaway",
+    "website": "https://www.stashaway.sg",
+    "category": "investments",
+    "descriptionShort": "Сингапурский робо-эдвайзер с лицензией MAS: диверсифицированные портфели из глобальных ETF без минимальной суммы вложений. Поддерживает инвестирование пенсионных денег SRS, а также сберегательные цели; есть DIY-портфели из отобранных платформой ETF (ETF Explorer).",
+    "descriptionLong": "StashAway (Asia Wealth Platform Pte Ltd; основана в Сингапуре в 2016 году, платформа запущена в 2017-м) — один из первых робо-эдвайзеров ЮВА. Портфели собираются из глобальных недорогих ETF по цели и профилю риска; комиссия — от 0,8% до 0,2% годовых от активов в зависимости от суммы, минимум для старта отсутствует. Доступно инвестирование пенсионных денег SRS (инвестирование CPF-накоплений платформа не предлагала); есть DIY-режим ETF Explorer (70+ отобранных ETF, $1 за ордер, без ежемесячной комиссии) и денежные портфели Simple/Simple Plus (0,15%/0,2% годовых). Работает в Сингапуре, Малайзии, Таиланде, Гонконге и ОАЭ — лицензии MAS, SC Malaysia, DFSA (Дубай), SEC Таиланда и SFC Hong Kong.\nПлатформа закрытая, доступна на Android, iOS и веб; деньги инвесторов находятся у лицензированных кастодианов. Подходит долгосрочным частным инвесторам; не подходит тем, кто хочет торговать отдельными акциями — в отличие от брокеров, отдельными акциями торговать нельзя — доступ только к ETF и готовым портфелям.",
+    "pricingModel": "subscription",
+    "priceDetails": "Инвест-портфели 0,8%→0,2% годовых от AUM (уровнями по сумме); Simple 0,15% / Simple Plus 0,2% годовых; ETF Explorer $1 за ордер (+0,09% для SGX-ETF), без ежемесячной платы; минимум для старта отсутствует",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Asia Wealth Platform Pte Ltd (StashAway)",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "22.1148.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "investmentTracking",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Сингапур",
+      "Малайзия",
+      "Таиланд",
+      "Гонконг",
+      "ОАЭ"
+    ],
+    "verificationNotes": "Контроль 02.11.2026: проверены сайт stashaway.sg со страницей /pricing и App Store (страница витрины SG + iTunes Lookup API). Подтверждены: Asia Wealth Platform Pte Ltd, лицензия MAS CMS100604, комиссия 0,8%→0,2% годовых уровнями, Simple 0,15%/Simple Plus 0,2%, ETF Explorer $1/ордер +0,09% SGX без ежемесячной платы, минимум отсутствует, рынки Сингапур/Малайзия/Таиланд/Гонконг/ОАЭ, SRS без CPF, iOS 15.5+, рейтинг 4.3 и 997 оценок (совпало с записью), версия 22.1148.0 (28.10.2026, совпало). Исправлено: убран CPF (платформа его не предлагала — сайт CPF не упоминает, обзор GrowBeanSprout 01.2025), убраны непроверяемые заявления об AUM S$20+ млрд и «прибыльности с 2026», добавлен DIY ETF Explorer (прежняя формулировка «выбор за робо-эдвайзером» устарела), regions расширены, supportChannels (+телефон, +чат WhatsApp/Messenger), minRequirements. Сомнительно: pricingModel «subscription» — фактически плата в % от AUM годовых, точного значения в схеме нет; заявленный в старой записи «100% возврат trailer-комиссий» удалён как не подтверждённый в этой сессии; userScale 100k-1M не перепроверен; закрытость кода — по отсутствию публичных репозиториев и упоминаний.",
+    "appStoreRating": 4.3,
+    "googlePlayRating": null,
+    "ratingsCount": 997,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "chat",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.5+"
+  },
+  {
+    "name": "Syfe",
+    "slug": "syfe",
+    "website": "https://www.syfe.com",
+    "category": "investments",
+    "descriptionShort": "Сингапурская инвестиционная платформа «всё в одном»: готовые портфели ETF (Core, Income+, REIT+, Thematic), брокерские сделки с акциями и ETF Сингапура, США и Гонконга, а также денежные счета Cash+. Работает под лицензией MAS.",
+    "descriptionLong": "Syfe (разработчик Svava Pte Ltd; компания основана в 2017 году Дхрувом Аророй, платформа запущена в июле 2019-го) — MAS-лицензированная платформа с тремя продуктовыми линиями: управляемые портфели (Core Equity100, Core Balanced, Income+, REIT+ и др.), брокеридж (акции и ETF Сингапура, США, Гонконга, с акциями за $0 комиссии по акциям США на промо) и денежный менеджмент Cash+ на основе фондов денежного рынка. Компания заявляет 400 000+ пользователей и S$20+ млрд активов под управлением (к 2025-2026 годам).\nПлатформа закрытая, доступна на Android, iOS и веб; работает в Сингапуре, Гонконге и Австралии. Единая комиссия за управляемые портфели — 0,35%-0,65% годовых в зависимости от суммы. Подходит как пассивным инвесторам, так и активным трейдерам; ограничение — основные рынки ЮВА, инвесторам из других регионов недоступна.",
+    "pricingModel": "subscription",
+    "priceDetails": "Управляемые портфели 0,35%-0,65% годовых от активов; брокеридж — комиссии за сделки ($0 на акции США в промо-периодах); Cash+ — без платы за управление",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Svava Pte Ltd (Syfe)",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "17.8.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Сингапур",
+      "Гонконг",
+      "Австралия"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: pricingModel «subscription» — фактически комиссия 0,35-0,65% годовых от AUM, точного значения в схеме нет; «400 000+ пользователей» и «S$20+ млрд AUM» не перепроверены; версия 17.8.0 и год последнего релиза не перепроверены.",
+    "appStoreRating": 4.46,
+    "googlePlayRating": null,
+    "ratingsCount": 728,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Endowus",
+    "slug": "endowus",
+    "website": "https://endowus.com",
+    "category": "investments",
+    "descriptionShort": "Сингапурский цифровой инвест-адвайзер, первым открывший инвестирование пенсионных денег CPF и SRS в фонды с низкими комиссиями. Портфели из ETF и юнит-трастов с полным возвратом ретро-комиссий клиенту.",
+    "descriptionLong": "Endowus (Endowus Technologies Pte. Ltd.; основана в Сингапуре в 2017 году) — первый в Сингапуре цифровой адвайзер для инвестирования денег CPF (обязательной пенсионной программы), SRS и свободных средств. Отличие — доступ к фондам с низкими комиссиями без наценок и стопроцентный возврат trailer-комиссий клиенту: для CPF/SRS портфелей фиксированные 0,40% годовых, для денежных портфелей — примерно 0,15%-0,60% в зависимости от суммы. Есть Fund Smart (юнит-трасты и отдельные фонды) и готовые портфели.\nПлатформа закрытая, доступна на Android, iOS и веб; AUM — миллиарды сингапурских долларов, точная численность клиентов не раскрывается. Подходит долгосрочным инвесторам в Сингапуре, особенно тем, кто хочет инвестировать пенсионные накопления; недоступна инвесторам из других стран.",
+    "pricingModel": "subscription",
+    "priceDetails": "CPF/SRS портфели 0,40% годовых (фикс.); денежные портфели ~0,15%-0,60% годовых по уровням AUM; trailer-комиссии возвращаются клиенту полностью",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Endowus Technologies Pte. Ltd.",
+    "developerCountry": "Сингапур",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.23.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "Сингапур"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: yearCreated 2017 — это год основания компании; платформа могла запуститься позже (2018-2019), не перепроверено; тарифы «0,40% CPF/SRS, ~0,15-0,60% денежные» и рейтинг 4.74/2160 не перепроверены; закрытость кода — по отсутствию публичных репозиториев и упоминаний.",
+    "appStoreRating": 4.74,
+    "googlePlayRating": null,
+    "ratingsCount": 2160,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Ajaib",
+    "slug": "ajaib",
+    "website": "https://ajaib.co.id",
+    "category": "investments",
+    "descriptionShort": "Индонезийское приложение «всё в одном» для розничного инвестора: акции Индонезии и США, паевые фонды, облигации, криптоактивы и ETF на золото и серебро. Счёт открывается онлайн за ~5 минут, порог входа минимальный.",
+    "descriptionLong": "Ajaib (основана в 2019 году; в сторе продавец — Ajaib Technologies Corporation, операции ведут лицензированные PT Ajaib Sekuritas Asia, PT Takjub Teknologi Indonesia, PT Kagum Teknologi Indonesia и PT Ajaib Futures Asia под надзором OJK и Bappebti) — мобильная платформа для индонезийских розничных инвесторов. В одном приложении: торги акциями IDX (с графиками TradingView, стаканом, stop-loss/take-profit и собственным движком Jeus), 600+ американских акций от $1 с покупкой за рупии, паевые фонды и облигации с рекомендациями (режим Ajaib Lite), криптоактивы (включая BTC), ETF на золото и серебро, e-IPO без комиссии; для активных трейдеров есть режим Ajaib Pro.\nПриложение закрытое и бесплатное, доступно на Android и iOS; монетизируется комиссиями за сделки. 10M+ загрузок в Google Play (~164 тыс. оценок, рейтинг 4.0), статус «единорога». Подходит начинающим и активным частным инвесторам Индонезии; для институциональных клиентов не предназначено.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; нулевая комиссия на e-IPO; акции США от $1; комиссии за сделки — по тарифам брокера",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Ajaib Technologies Corporation",
+    "developerCountry": "Индонезия",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.109.1",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "investmentTracking",
+      "cryptoSupport"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "indonesian",
+      "english"
+    ],
+    "regions": [
+      "Индонезия"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: userScale >10M основан на 10M+ загрузок Google Play — загрузки не равны числу пользователей; рейтинг GP 4.0/164 000 и версия 2.109.1 не перепроверены; перечисленные юрлица-операторы (PT Ajaib Sekuritas Asia и др.) не перепроверены.",
+    "appStoreRating": 4.2,
+    "googlePlayRating": 4,
+    "ratingsCount": 164000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Bibit",
+    "slug": "bibit",
+    "website": "https://bibit.id",
+    "category": "investments",
+    "descriptionShort": "Индонезийское приложение для инвестиций в паевые фонды, гособлигации (SBN) и облигации с бесплатным робо-эдвайзером. Создано командой Stockbit и рассчитано на начинающих инвесторов с вложениями от 10 000 IDR.",
+    "descriptionLong": "Bibit (PT Bibit Tumbuh Bersama; запущено в 2019 году командой социальной инвест-платформы Stockbit) — приложение для инвестирования в индонезийские паевые фонды (reksa dana), государственные ценные бумаги (SBN) и облигации. Робо-эдвайзер подбирает портфель под риск-профиль и цель, минимальный чек — 10 000 IDR, что сделало Bibit одним из крупнейших приложений паевых фондов страны: к концу 2024 года платформа заявляла о 1,17 млн+ инвесторов; в 2022 году привлекла $80+ млн от GIC.\nПриложение закрытое и бесплатное (комиссия берётся управляющими фондами, робо-эдвайзер без платы), доступно на Android и iOS с интерфейсом на индонезийском и английском. Подходит начинающим и пассивным инвесторам Индонезии; торговля отдельными акциями и криптовалютами здесь не предусмотрена — для этого у команды есть Stockbit.",
+    "pricingModel": "free",
+    "priceDetails": "Приложение бесплатно; инвестиции от 10 000 IDR; комиссии за управление — по тарифам паевых фондов; робо-эдвайзер без платы",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "PT Bibit Tumbuh Bersama",
+    "developerCountry": "Индонезия",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "4.71.2",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "indonesian",
+      "english"
+    ],
+    "regions": [
+      "Индонезия"
+    ],
+    "verificationNotes": "Схема проверена 02.11.2026 (поля, типы, enum, features — в норме); веб не проверялся. Сомнительно: «1,17 млн+ инвесторов к концу 2024» и userScale 1M-10M не перепроверены; googlePlayRating=null при заполненном рейтинге App Store — счётчик оценок (80 146) вероятно тоже из App Store, источник не ясен; версия 4.71.2 не перепроверена.",
+    "appStoreRating": 4.85,
+    "googlePlayRating": null,
+    "ratingsCount": 80146,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  }
+]

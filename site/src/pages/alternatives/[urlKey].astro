@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import logosManifest from '../../data/logos.json';
+import { SITE } from '../../data/site-config';
+import apps from '../../data/apps.json';
+import { getAlternatives, renderRich } from '../../data/curated';
+
+export function getStaticPaths() {
+  // Файла data-site/alternatives.json нет или он пуст — getAlternatives()
+  // вернёт пустой массив, и детальные страницы не генерируются.
+  return getAlternatives().map((page) => ({
+    params: { urlKey: page.urlKey },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const logoManifest = logosManifest.has;
+const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
+const pageHref = `/alternatives/${page.urlKey}/`;
+
+// Имя альтернативы берём из каталога. Позиции без карточки в каталоге не
+// показываем: ссылка /app/<slug>/ вела бы на несуществующую страницу.
+const appBySlug = new Map(apps.map((a) => [a.slug, a]));
+const alternatives = (Array.isArray(page.alternatives) ? page.alternatives : [])
+  .map((alt) => {
+    const app = appBySlug.get(alt.slug);
+    return app ? { ...alt, name: app.name } : null;
+  })
+  .filter((alt) => alt !== null);
+
+// Цель, у которой есть карточка в каталоге, — ссылка на её полный обзор
+// (перелинковка в стиле страницы сравнения). У снятых с выпуска целей
+// targetSlug = null — строка не выводится.
+const targetApp = page.targetSlug ? appBySlug.get(page.targetSlug) : undefined;
+
+// ItemList — только позиции с карточками (машиночитаемый список не должен
+// расходиться с видимым).
+const itemListJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: page.title,
+  description: page.description,
+  numberOfItems: alternatives.length,
+  itemListElement: alternatives.map((alt, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: alt.name,
+    url: new URL(`/app/${alt.slug}/`, Astro.site).href,
+  })),
+};
+
+// FAQPage JSON-LD: ссылки из ответов переводим в абсолютные (как в top/[slug].astro).
+const mdLinksToAbsolute = (text: string) =>
+  text.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (_m, label: string, href: string) => `<a href="${new URL(href, Astro.site).href}">${label}</a>`);
+const faq = Array.isArray(page.faq) ? page.faq : [];
+const faqJsonLd =
+  faq.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: mdLinksToAbsolute(item.a) },
+        })),
+      }
+    : null;
+---
+<BaseLayout
+  title={`${page.title} | ${SITE.name}`}
+  description={page.description}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Alternatives', href: '/alternatives/' },
+    { name: page.targetName, href: pageHref },
+  ]}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(itemListJsonLd)} />
+    {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
+  </Fragment>
+
+  <article>
+    <h1>{page.targetName} alternatives</h1>
+    {page.intro && <p class="lead"><Fragment set:html={renderRich(page.intro)} /></p>}
+    {targetApp && (
+      <p class="muted">
+        See the full review: <a href={`/app/${targetApp.slug}/`}>{targetApp.name}</a>.
+      </p>
+    )}
+
+    <div class="section">
+      <h2>Alternatives ({alternatives.length})</h2>
+      {alternatives.length > 0 ? (
+        <div class="grid">
+          {alternatives.map((alt) => (
+            <div class="card app-card">
+              <span class="name-row">
+                {logoFor(alt.slug) && <img class="top-logo" src={logoFor(alt.slug)} alt="" width="30" height="30" loading="lazy" />}
+                <span class="name"><a href={`/app/${alt.slug}/`}>{alt.name}</a></span>
+              </span>
+              <span class="desc">{alt.blurb}</span>
+              {alt.bestFor && (
+                <span class="tag-list">
+                  <span class="chip">Best for: {alt.bestFor}</span>
+                </span>
+              )}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p class="muted">No alternatives are listed here yet.</p>
+      )}
+    </div>
+
+    {faq.length > 0 && (
+      <div class="section">
+        <h2>FAQ</h2>
+        <div class="faq-list">
+          {faq.map((item) => (
+            <div class="card faq-item">
+              <h3>{item.q}</h3>
+              <p set:html={renderRich(item.a)} />
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+
+  <p class="muted disclaimer">
+    This alternatives list was compiled by the {SITE.name} editorial team from public data; the order of
+    alternatives expresses no preference and is not a ranking. See the <a href="/about/">about the project</a> section for the methodology.
+    Data is collected from public sources and may become outdated;
+    verify prices and terms on official websites.
+  </p>
+
+  <style>
+    .app-card .name a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .app-card .name a:hover {
+      text-decoration: underline;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .faq-item h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .faq-item p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Muted-disclaimer, как на страницах сравнений */
+    .disclaimer {
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      margin-top: 40px;
+    }
+  </style>
+</BaseLayout>

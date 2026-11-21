@@ -1,0 +1,44 @@
+{
+ "frappe-books|manager": [
+  {
+   "q": "Is Frappe Books really free while Manager charges for the cloud?",
+   "a": "Both start free: Frappe Books has no paid plans at all, and Manager's desktop and self-hosted Server editions are free with no time, usage or ad limits. Manager charges for exactly one thing — its hosted cloud edition, a single flat-rate monthly plan with unlimited users and businesses."
+  },
+  {
+   "q": "Which one works offline?",
+   "a": "Both. Frappe Books runs entirely on a local database with no cloud sync, and Manager's desktop and Server editions are offline programs too — only the optional cloud edition needs a connection."
+  },
+  {
+   "q": "Can Manager replace Frappe Books for a freelancer?",
+   "a": "It can, at a cost: Manager adds payroll, expense tracking and a web app that Frappe Books lacks, but its server code is only source-available under FSL-1.1-Apache-2.0, while Frappe Books is genuinely open source. A freelancer who just invoices and reads standard reports loses little by staying."
+  }
+ ],
+ "gnucash|tallyprime": [
+  {
+   "q": "Do I have to pay for GnuCash or TallyPrime?",
+   "a": "GnuCash never charges — it is free software with no paid tier. TallyPrime is a paid product: Silver and Gold are one-time perpetual licenses quoted in rupees plus 18% GST, and the TSS support plan renews annually from the second year."
+  },
+  {
+   "q": "Can TallyPrime run on anything besides Windows?",
+   "a": "No — TallyPrime installs on Windows only. GnuCash is the cross-platform option: Windows, macOS and Linux builds plus an Android companion app."
+  },
+  {
+   "q": "Which is better for a small business outside India?",
+   "a": "GnuCash, in most cases: it keeps multi-currency books with budgets and investment tracking, free, in any country. TallyPrime is purpose-built around Indian statutory work — GST, e-invoicing — so abroad its compliance tooling mostly sits idle while the license still needs paying."
+  }
+ ],
+ "frappe-books|tallyprime": [
+  {
+   "q": "Is TallyPrime more expensive than Frappe Books?",
+   "a": "In every scenario: Frappe Books is free open source with no paid tier, while TallyPrime needs a one-time Silver or Gold license plus GST and an annual TSS renewal from the second year onward."
+  },
+  {
+   "q": "Do these two apps work offline?",
+   "a": "Yes — both install locally. Frappe Books keeps its books in a local database on Windows, macOS or Linux; TallyPrime is a local Windows installation. Day-to-day entries never require a connection."
+  },
+  {
+   "q": "Who is each app for?",
+   "a": "Frappe Books fits freelancers and small firms whose accounting is invoicing, quotations, payments, inventory and standard reports. TallyPrime fits Indian businesses that want statutory compliance — GST, e-invoicing, payroll — inside one paid, Windows-only system."
+  }
+ ]
+}

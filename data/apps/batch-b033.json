@@ -1,0 +1,777 @@
+[
+ {
+  "name": "ADempiere",
+  "slug": "adempiere",
+  "website": "https://www.adempiere.io",
+  "category": "business-accounting",
+  "descriptionShort": "ADempiere — свободная ERP/CRM-система на Java, отделившаяся от Compiere в 2006 году усилиями сообщества. Охватывает финансовый учёт (главная книга, дебиторка/кредиторка), закупки, продажи, склад и производство. Подходит малому и среднему бизнесу, который хочет самостоятельно размещать и дорабатывать систему.",
+  "descriptionLong": "ADempiere — полнофункциональная открытая бизнес-система класса ERP/CRM/MFG: главная книга, счета и платежи, закупки, продажи, управление запасами, производство и POS. Проект создан в сентябре 2006 года как форк Compiere после разногласий сообщества с руководством Compiere; код распространяется по GPLv2 и развивается добровольческим сообществом при участии компаний-интеграторов. Система построена на собственной архитектуре «словаря данных» (Application Dictionary), позволяющей расширять модель данных без изменения кода.\nДоступны веб-интерфейс (ZK) и Java-клиент, работает поверх PostgreSQL и Oracle; данные размещаются на собственном сервере пользователя. Последний стабильный релиз 3.9.4 (2022) с патчем 3.9.4.001 (декабрь 2023); разработка в репозитории продолжается, но многие пользователи перешли на родственный форк iDempiere, который развивается активнее. Поддержка осуществляется через сообщество и партнёров.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (GPLv2); поддержка и внедрение — через сообщество и партнёров-интеграторов",
+  "openSource": true,
+  "license": "GPL-2.0",
+  "sourceUrl": "https://github.com/adempiere/adempiere",
+  "developer": "ADempiere community",
+  "developerCountry": null,
+  "yearCreated": 2006,
+  "yearLatestRelease": 2023,
+  "latestVersion": "3.9.4.001",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation",
+   "payroll"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026) по GitHub: последний релиз 3.9.4.001 от 20.12.2023 (latestVersion/yearLatestRelease подтверждены), лицензия репозитория GPL-2.0, коммиты актуальны (push 31.10.2026) — status=active обоснован, хотя публичных релизов нет с декабря 2023. Сомнения: minRequirements «Java 11» и feature «payroll» не проверены; релизов нет ~3 года — перепроверить при актуализации.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "Java 11 (для ветки 3.9.x); PostgreSQL или Oracle"
+ },
+ {
+  "name": "Compiere",
+  "slug": "compiere",
+  "website": "https://www.compiere.com",
+  "category": "business-accounting",
+  "descriptionShort": "Compiere — одна из первых открытых ERP/CRM-систем, выпущенная в 1999 году и ставшая родоначальником целого семейства форков (ADempiere, iDempiere, Openbravo, metasfresh). Сейчас продукт принадлежит компании Aptean и позиционируется для дистрибуции, розницы, услуг и производства. Есть бесплатная Community-редакция и платные редакции с поддержкой.",
+  "descriptionLong": "Compiere была создана Йоргом Янке в 1999 году как открытая ERP+CRM для малого и среднего бизнеса: финансовый учёт, управление заказами, дистрибуция, производство и учёт персонала с расчётом зарплаты. Система построена на Java и ориентирована на размещение у провайдера или на собственных серверах; долгое время обновлялась по квартальному циклу.\nПосле приобретения компанией Aptean продукт продаётся как Aptean Compiere: бесплатная Community Edition для самостоятельного использования, а Standard и Enterprise-редакции включают техподдержку, обновления и инструменты миграции. Публичные цены не публикуются — «по запросу»; актуальные номера публичных релизов (последний из найденных — 3.8.19) не индексируются, поэтому свежесть публичного кода оценить сложно.",
+  "pricingModel": "open-core",
+  "priceDetails": "Community Edition бесплатно; Standard и Enterprise — по запросу (Aptean)",
+  "openSource": true,
+  "license": "GPL-2.0 (Community Edition)",
+  "sourceUrl": "https://sourceforge.net/projects/compiere/",
+  "developer": "Aptean (Compiere, Inc.)",
+  "developerCountry": "США",
+  "yearCreated": 1999,
+  "yearLatestRelease": null,
+  "latestVersion": "3.8.19",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation",
+   "payroll"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): compiere.com жив и ведёт на «Aptean Compiere ERP» (фокус — дискретное производство, финансы/дистрибуция/продажи/сервис) — status=active и разработчик Aptean подтверждены. Сомнения: latestVersion «3.8.19» не подтверждена (SourceForge устарел, публичные релизы не индексируются), yearLatestRelease оставлен null; исторические даты (1999, 2006) и условия Community Edition не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Openbravo",
+  "slug": "openbravo",
+  "website": "https://www.openbravo.com",
+  "category": "business-accounting",
+  "descriptionShort": "Openbravo — открытая модульная ERP-платформа из Испании с сильным фокусом на розничную торговлю и omnichannel-продажи: веб- и мобильный POS, акции и промо, управление запасами. Классические модули ERP (финансы, закупки) для новых клиентов сняты с продажи, компания развивает коммерческие решения для ритейла в составе Orisha Commerce.",
+  "descriptionLong": "Openbravo основана в 2005 году в Памплоне (Испания) на кодовой базе Compiere и выросла в одну из самых известных открытых веб-ERP. Основная линия продукта — Openbravo Business Suite 3.0 с квартальными релизами (последняя публично известная — 25Q3.1, ноябрь 2025); ядро распространяется по Openbravo Public License (на базе MPL), коммерческие модули — по платным лицензиям.\nВладелец — группа Orisha Commerce (DL Software); с 1 ноября 2022 года классические модули ERP сняты с продажи, а с 31 января 2024 объявлены End-of-Life для части клиентов — фокус смещён на Openbravo Commerce Suite / Retail (POS, омниканальность, инвентаризация) с облаком или on-premise развёртыванием. Цены не публикуются, поставка через партнёров; оценки сторонних каталогов (от ~$6 667) не являются официальными. Домен openbravo.com сейчас перенаправляет на страницу Openbravo в составе Orisha Commerce (orisha.com/en/commerce), а wiki проекта закрыт партнёрским логином.",
+  "pricingModel": "open-core",
+  "priceDetails": "Редакция под Openbravo Public License бесплатно; коммерческие решения Retail/Commerce — по запросу",
+  "openSource": true,
+  "license": "Openbravo Public License Version 1.1 (на базе MPL 1.1)",
+  "sourceUrl": "https://github.com/openbravo/openbravo",
+  "developer": "Openbravo B.V. / Orisha Commerce",
+  "developerCountry": "Испания",
+  "yearCreated": 2005,
+  "yearLatestRelease": 2025,
+  "latestVersion": "3.0.253103 (25Q3.1)",
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation",
+   "payroll"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "SAP"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): лицензия по тексту OBPL — Version 1.1 на базе MPL 1.1 (в записи было ошибочно «2.0», исправлено); вхождение в Orisha Commerce и ритейл-позиционирование — по orisha.com/en/commerce; openbravo.com действительно редиректит на orisha.com. Сомнения: latestVersion «25Q3.1» и yearLatestRelease=2025 публично непроверяемы (wiki закрыт логином Orisha, публичный GitHub не обновляется с 01.2025); снятие классических ERP-модулей с продажи и интеграция «SAP» не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Etendo",
+  "slug": "etendo",
+  "website": "https://etendo.software",
+  "category": "business-accounting",
+  "descriptionShort": "Etendo — «компонуемая» ERP с открытым кодом, созданная в 2021 году бывшими инженерами Openbravo как продолжение классического Openbravo ERP после снятия его с поддержки. Код публично доступен на GitHub, но новые компоненты FUTIT распространяются по ограниченной Etendo License 1.0, унаследованный код Openbravo — по OBPL 1.1; часть функциональности продаётся по коммерческой лицензии. Ориентирована на дистрибуцию, услуги и компании, мигрирующие с Openbravo.",
+  "descriptionLong": "Etendo развивается компанией FUTIT SERVICES, S.L. (Доностия-Сан-Себастьян, Страна Басков, Испания) на базе кода Openbravo: модульное ядро, маркетплейс расширений, наборы модулей для розницы и дистрибуции. Релизы нумеруются по году и линии (25.4.x, 26.2.x, 26.3.0); ядро etendo_core получило релиз 26.3.0 в октябре 2026. Код публично доступен на GitHub, но лицензирование смешанное: новые компоненты FUTIT — под ограничительной Etendo License 1.0 (использование для внутренних целей, без права распространения без письменного согласия), унаследованные компоненты Openbravo — под Openbravo Public License 1.1 (на базе MPL 1.1), плюс платные модули по коммерческой лицензии — модель открытого ядра с оговорками.\nСистема веб-ориентированная (Java/PostgreSQL), размещается в облаке поставщика или на собственных серверах. Публичного прайса нет: цены на подписку, облачный хостинг и коммерческие модули предоставляются по запросу. Продукту несколько лет, компания и сообщество небольшие — зрелость экосистемы пока уступает Openbravo в его лучшие годы.",
+  "pricingModel": "open-core",
+  "priceDetails": "Открытое ядро бесплатно; коммерческие модули, подписка и хостинг — по запросу",
+  "openSource": true,
+  "license": "Etendo License 1.0 (новые компоненты, ограничительная) + Openbravo Public License 1.1 (унаследованные компоненты, на базе MPL 1.1)",
+  "sourceUrl": "https://github.com/etendosoftware/etendo_core",
+  "developer": "Etendo Software (FUTIT SERVICES, S.L.)",
+  "developerCountry": "Испания",
+  "yearCreated": 2021,
+  "yearLatestRelease": 2026,
+  "latestVersion": "26.3.0",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): релизы etendo_core на GitHub — 26.3.0 (30.10.2026), 26.2.15 (23.10.2026) — latestVersion и yearLatestRelease подтверждены; лицензирование по LICENSE.md и legal/ репозитория: Etendo License 1.0 (ограничительная: внутреннее использование, запрещено распространение без согласия FUTIT) + Openbravo Public License 1.1 (на базе MPL 1.1); юрлицо FUTIT SERVICES, S.L., Доностия-Сан-Себастьян, Испания. Исправлено: лицензия, нумерация релизов («год.месяц» — неверно), формулировка про «открытую лицензию» ядра. Сомнения: yearCreated=2021 не подтверждён первоисточником; openSource=true оставлен, т.к. репозиторий публичен, но лицензия новых компонентов не open-source — учитывать при использовании записи.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "community",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "xTuple",
+  "slug": "xtuple",
+  "website": "https://www.xtuple.com",
+  "category": "business-accounting",
+  "descriptionShort": "xTuple — ERP-система для малых и средних производителей и дистрибьюторов на базе PostgreSQL и Qt, изначально известная открытой редакцией PostBooks под лицензией CPAL. Сейчас сайты xtuple.com и xtuple.org перенаправляют на страницу продукта у CAI Software, который продаёт xTuple как облачную ERP; официальный репозиторий кода на GitHub удалён, разработка ведётся в закрытых репозиториях. Открытая редакция PostBooks больше активно не продвигается.",
+  "descriptionLong": "xTuple (ранее OpenMFG) развивает ERP+CRM с 2000-х: бухгалтерия, продажи, закупки, производство, запасы и CRM. Бесплатная редакция PostBooks под OSI-одобренной лицензией CPAL работала на PostgreSQL и была ограничена 4 пользователями; коммерческие редакции (Manufacturing, Distribution, Enterprise) строились поверх того же ядра с SaaS-тарифами порядка $100+/мес и on-premise-лицензиями (~$2 100).\nПоследний стабильный релиз классической линейки по открытым источникам — 4.11.3 (апрель 2018); после приобретения CAI Software продукт продвигается как облачная xTuple ERP (включая аналитический модуль xTuple Analytics), а открытая версия перестала быть витриной: официальный репозиторий github.com/xtuple/xtuple удалён (404 на 01.11.2026), GitHub-страница xTuple сообщает, что код ведётся в основном в приватных репозиториях, а дистрибутивы доступны клиентам и партнёрам в разделе «Commercial Downloads». Публичных цен на сайте CAI нет — по запросу. Это вариант для производственных компаний, но открытая самостоятельная установка сегодня фактически недоступна.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены по запросу (CAI Software, облачная поставка); по данным исторических каталогов: SaaS от ~$100/мес, on-premise ~$2 100 разово (не проверено)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "xTuple / CAI Software",
+  "developerCountry": "США",
+  "yearCreated": 2000,
+  "yearLatestRelease": 2018,
+  "latestVersion": "4.11.3",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): xtuple.com и xtuple.org редиректят на caisoft.com/product/xtuple-erp — продукт активно продаётся (status=active оставлен за коммерческую линейку), публичных цен нет («по запросу» подтверждено); репозиторий github.com/xtuple/xtuple удалён (404), xtuple.github.io заявляет «в основном приватные репозитории» и «Commercial Downloads» → openSource изменён на false, license/sourceUrl обнулены (историческая CPAL/PostBooks сохранена в описании). Сомнения: yearCreated=2000 не подтверждён; 4.11.3 (2018) — последняя публично известная версия, текущие версии CAI не публикует (yearLatestRelease оставлен 2018); pricingModel=subscription выведен из облачной модели поставки и истории SaaS-тарифов, точный контракт не подтверждён.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "PostgreSQL; клиент на Qt (Windows/macOS/Linux)"
+ },
+ {
+  "name": "metasfresh",
+  "slug": "metasfresh",
+  "website": "https://metasfresh.com",
+  "category": "business-accounting",
+  "descriptionShort": "metasfresh — открытая ERP немецкой компании metas GmbH, выросшая из кода ADempiere в 2015 году. Специализируется на пищевой промышленности, дистрибуции и оптовой торговле: партионный учёт, FEFO, рецептуры. Код под GPLv2, монетизация — через внедрение, облачный хостинг и поддержку.",
+  "descriptionLong": "metasfresh публикует код с 6 октября 2015 года как активно развиваемый форк ADempiere с современным адаптивным веб-интерфейсом. Система покрывает финансовый учёт, закупки, продажи, склад и производство; отраслевые функции (партионный учёт, FEFO, управление рецептурами) включены в стандарт без доплат. Целевой рынок — немецкий и европейский Mittelstand.\nКод распространяется под GPLv2 без лицензионных сборов за пользователей; коммерческая модель — внедрение (пакеты от Start-up до L, цены по запросу), плата за пользователей от €79/мес при годовой оплате или от €99/мес при месячной, облачный хостинг в дата-центрах Германии от €249–299/мес. Последний публичный релиз ядра — 5.175 (июнь 2023), после чего теги-релизы в GitHub перестали публиковаться, хотя работа в репозитории продолжается и продукт активно продвигается — свежесть открытой сборки стоит проверять перед внедрением.",
+  "pricingModel": "open-core",
+  "priceDetails": "Сообщество бесплатно (GPLv2); пользователи от €79/мес (годовая оплата) или от €99/мес; облачный хостинг от €249–299/мес; внедрение — по запросу",
+  "openSource": true,
+  "license": "GPL-2.0",
+  "sourceUrl": "https://github.com/metasfresh/metasfresh",
+  "developer": "metas GmbH",
+  "developerCountry": "Германия",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2023,
+  "latestVersion": "5.175",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "Германия",
+   "Европа"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): metasfresh.com/en/pricing — пользователи от €79/мес (годовая оплата) или €99/мес, хостинг в ЦОД Германии €249–299/мес, внедрение по запросу, разработчик metas GmbH, фокус DACH — priceDetails/regions/audience совпадают; GitHub — последний публичный релиз 5.175 от 27.06.2023 (latestVersion/yearLatestRelease подтверждены). Сомнения: после июня 2023 публичных тегов нет при активном продвижении продукта (© 2025 на сайте) — status=active оставлен за коммерческий продукт, свежесть открытой сборки сомнительна (отмечено и в описании).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": "https://metasfresh.com/en/pricing/",
+  "minRequirements": null
+ },
+ {
+  "name": "webERP",
+  "slug": "weberp",
+  "website": "https://www.weberp.org",
+  "category": "business-accounting",
+  "descriptionShort": "webERP — классическая открытая веб-ERP на PHP для малого бизнеса: главная книга, закупки, продажи, запасы и производство. Проект основан бухгалтером из Новой Зеландии Филом Дентри и более 20 лет развивается сообществом под GPLv2. Интерфейс функциональный, но визуально устаревший; официальной платной поддержки нет.",
+  "descriptionLong": "webERP начинался как свободная веб-система бухгалтерии и бизнес-учёта; по данным официального сайта, Дентри опубликовал код под GPL в 2004 году (начало разработки — 2003), позднее развитие возглавил Тим Скофилд. Система целиком размещается на собственном сервере (PHP + MySQL/MariaDB), покрывает главную книгу, дебиторку/кредиторку, платежи, запасы, закупки, производство и расчёт налогов.\nПроект полностью бесплатен; текущий релиз — v5.0.1 (опубликован 01.01.2026), требующий PHP 8 (ветка 4.16 работала на PHP 7); в марте 2026 года в develop-ветку проекта добавлен новый модуль прогнозирования, в стабильный релиз он пока не попал. Интеграции и банковская автосинхронизация не заявлены — обмен с банками ручной. Система подходит небольшим компаниям и энтузиастам, готовым администрировать сервер самостоятельно; коммерческой поддержки нет, всё сообщество — форумы.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (GPLv2)",
+  "openSource": true,
+  "license": "GPL-2.0",
+  "sourceUrl": "https://github.com/webERPorg/weberp",
+  "developer": "webERP community (основатель Phil Daintree)",
+  "developerCountry": null,
+  "yearCreated": 2004,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.0.1",
+  "status": "active",
+  "audience": [
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026) по weberp.org: v5.0.1 выпущен 01.01.2026, GPLv2, проект начат Филом Дентри, ведёт Тим Скофилд, «в развитии более 20 лет» — latestVersion и yearLatestRelease подтверждены; в GitHub-репозитории релизы не публикуются (только код). Сомнения: api=unknown оставлен (публичный API не заявлен); модуль прогнозирования добавлен в develop-ветку 19.03.2026 и не входит в стабильный релиз — cashflowForecast оставлен «no»; yearCreated=2004 и структура платформ не перепроверялись глубже.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "PHP 8; MySQL/MariaDB"
+ },
+ {
+  "name": "FrontAccounting",
+  "slug": "frontaccounting",
+  "website": "https://frontaccounting.com",
+  "category": "business-accounting",
+  "descriptionShort": "FrontAccounting — лёгкая открытая веб-система бухгалтерии и учёта запасов на PHP для малого бизнеса, развиваемая с 2005 года Джо Хантом и сообществом. Покрывает главную книгу, дебиторку/кредиторку, счета, банковские счета со сверкой выписок и склад. Распространяется бесплатно под GPLv2 через SourceForge.",
+  "descriptionLong": "FrontAccounting возник в 2005 году, когда Джо Хант продолжил разработку существующего кода под новым названием (на SourceForge проект с 2007 года). Это компактная двойная бухгалтерия: главная книга, счета и платежи, банковские счета с функцией сверки выписок, заказы, запасы и налоги; интерфейс простой и многоязычный.\nСистема самостоятельного размещения на PHP/MySQL, данные остаются на сервере пользователя; релизы выходят медленно, но стабильно — 2.4.18 (март 2024) добавила совместимость с PHP 8, текущая стабильная версия 2.4.20 (апрель 2026). Проект бесплатен и живёт усилиями добровольных разработчиков; подходит малому бизнесу и нишевым внедрениям, но по масштабу функций и автоматизации уступает современным ERP.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (GPLv2)",
+  "openSource": true,
+  "license": "GPL-2.0",
+  "sourceUrl": "https://sourceforge.net/projects/frontaccounting/",
+  "developer": "FrontAccounting community (основатель Joe Hunt)",
+  "developerCountry": "Исландия",
+  "yearCreated": 2005,
+  "yearLatestRelease": 2026,
+  "latestVersion": "2.4.20",
+  "status": "active",
+  "audience": [
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "no",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): SourceForge (официальный канал дистрибуции) — frontaccounting-2.4.20 от 28.04.2026 — latestVersion и yearLatestRelease подтверждены. Сомнения: developerCountry «Исландия» (Joe Hunt) не подтверждена первоисточником; api=no, cashflowForecast=no и состав features взяты из описания проекта, по документации не сверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "PHP 8 (с версии 2.4.18); MySQL"
+ },
+ {
+  "name": "Blueseer",
+  "slug": "blueseer",
+  "website": "https://www.blueseer.com",
+  "category": "business-accounting",
+  "descriptionShort": "Blueseer — бесплатная открытая ERP и EDI-система на Java для малого и среднего производства и перевозок. Включает бухгалтерию, запасы, продажи, кадры и встроенный EDI-инструментарий с поддержкой AS2. Распространяется под лицензией MIT, проект ведёт один разработчик — Майкл Фейст.",
+  "descriptionLong": "Blueseer создан Майклом Фейстом (первый релиз 2017 года) с целью сделать «первую по-настоящему бесплатную ERP»: настольное Java-приложение с базой MySQL, без платы за лицензии или пользователей. Функционально — бухгалтерия и финансы, управление запасами, продажи и клиенты, кадры, а главное отличие — нативный модуль EDI (маппинг и коммуникации, включая AS2) без отдельной платы, что ценно для поставщиков крупных розничных сетей.\nКод открыт под MIT на GitHub; начиная с версии 5 установщик для Windows несёт встроенный OpenJDK 17. Текущая стабильная версия — 8.0 (июнь 2026), разработка активна. Система развивается одним человеком и небольшим сообществом, интерфейс настольный клиент-серверный, веб-интерфейса и мобильных клиентов нет — это стоит учитывать при выборе.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (MIT), включая модуль EDI",
+  "openSource": true,
+  "license": "MIT",
+  "sourceUrl": "https://github.com/blueseerERP/blueseer",
+  "developer": "Michael Feist (blueseerERP)",
+  "developerCountry": null,
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "8.0",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "windows",
+   "linux",
+   "macos"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "no",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "no",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): GitHub blueseerERP/blueseer — v8.0 опубликован 02.06.2026 (v7.0 — 05.08.2024) — latestVersion и yearLatestRelease подтверждены. Сомнения: yearCreated=2017 и «первый релиз 2017» не подтверждены первоисточником; платформы windows/linux/macos (настольный Java-клиент) и feature-набор по сайту не сверялись; developerCountry не указан — оставить null до выяснения.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "Java (OpenJDK 17 входит в установщик Windows с версии 5); MySQL"
+ },
+ {
+  "name": "ERP5",
+  "slug": "erp5",
+  "website": "https://www.erp5.com",
+  "category": "business-accounting",
+  "descriptionShort": "ERP5 — открытая ERP французской компании Nexedi, созданная в 2001 году на Python/Zope с унифицированной документ-ориентированной бизнес-моделью. Применяется в промышленности и госсекторе, включая крупные внедрения. Развивается непрерывно, без классических номерных релизов.",
+  "descriptionLong": "ERP5 была начата Nexedi в 2001 году (первое внедрение отмечено наградой «Best ERP project» в 2004). Архитектура строится вокруг единой бизнес-модели документов, которая единообразно описывает производство, торговлю, финансы, CRM и управление знаниями; код открыт под GPL, стек — Python/Zope поверх MySQL с собственным каталогом-индексом.\nСистема позиционируется для промышленности и госсектора, включая крупные организации; развёртывается на собственных серверах или в облаке через инфраструктуру SlapOS самой Nexedi. Классических версионных релизов нет — разработка непрерывная (репозиторий Nexedi/erp5 активно обновляется, коммиты за 2026 год). Продукт сложен в освоении и внедрении и требует специализированных интеграторов, поэтому выбор скорее для крупных организаций, чем для малого бизнеса.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно (GPL); внедрение и поддержка — через Nexedi и партнёров",
+  "openSource": true,
+  "license": "GPL (GNU GPL)",
+  "sourceUrl": "https://github.com/Nexedi/erp5",
+  "developer": "Nexedi",
+  "developerCountry": "Франция",
+  "yearCreated": 2001,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): репозиторий Nexedi/erp5 активно обновляется (pushed 30.10.2026, не архивирован) — status=active и «коммиты за 2026 год» подтверждены; latestVersion=null (непрерывная разработка без номерных релизов) — оставлено. Сомнения: лицензия «GPL (GNU GPL)» заявлена по материалам проекта — файла LICENSE в корне репозитория не найдено (404), версию GPL уточнить; yearCreated=2001 и «Best ERP project 2004» не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "local",
+  "certifications": null,
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Axelor",
+  "slug": "axelor",
+  "website": "https://www.axelor.com",
+  "category": "business-accounting",
+  "descriptionShort": "Axelor — французская открытая ERP/CRM на базе low-code платформы для малого и среднего бизнеса. Открытая версия Axelor Open Suite распространяется под AGPLv3, коммерческая подписка добавляет поддержку и хостинг. Отличается встроенной студией low-code для доработки без глубокого программирования.",
+  "descriptionLong": "Компания Axelor основана во Франции в 2005 году как ИТ-компания и с 2014 года выпускает собственную ERP: продажи, CRM, закупки, склад, производство, бухгалтерия, кадры и проектное управление на единой low-code платформе со студией приложений. Продукт позиционируется как открытая альтернатива Odoo для МСБ и объединяет десятки приложений в одном интерфейсе.\nОткрытая версия Axelor Open Suite бесплатна для самостоятельного размещения под AGPLv3 (при SaaS-использовании модификаций нужно открывать код); коммерческая версия с поддержкой и облачными опциями стоит по данным обзорных каталогов от ~€35 за пользователя в месяц. Релизы выходят регулярно: актуальная ветка v9.2.0 (октябрь 2026). Компания одобрена как платформа электронного выставления счетов (PAs) во Франции — сильная сторона для французского рынка; за его пределами экосистема партнёров скромнее.",
+  "pricingModel": "open-core",
+  "priceDetails": "Open Suite community бесплатно (AGPLv3); Enterprise-подписка от ~€35/польз./мес (по данным каталогов, у вендора — по запросу)",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "sourceUrl": "https://github.com/axelor/axelor-open-suite",
+  "developer": "Axelor",
+  "developerCountry": "Франция",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": "9.2.0",
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Проверено (01.11.2026): GitHub axelor/axelor-open-suite — v9.2.0 опубликован 30.10.2026 — latestVersion и yearLatestRelease подтверждены. Сомнения: цена «от ~€35/польз./мес» взята из обзорных каталогов (в записи помечена как неофициальная — оставить до проверки у вендора); AGPL-3.0, yearCreated=2014 и одобрение как PAs во Франции не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [
+   "CSV",
+   "Excel"
+  ],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Flectra",
+  "slug": "flectra",
+  "website": "https://flectrahq.com",
+  "category": "business-accounting",
+  "descriptionShort": "Flectra is an open-source ERP/CRM created in 2017–2018 as a fork of Odoo 11 Community in response to Odoo's tightening licensing policy. It includes CRM, accounting, warehouse, manufacturing, HR and a website builder. It is distributed free, with paid cloud plans available; development has slowed amid a lawsuit with Odoo.",
+  "descriptionLong": "Flectra split off from Odoo 11 Community in late 2017 – early 2018 and is developed on Python/PostgreSQL as a free alternative: CRM, sales, accounting, inventory, manufacturing, HR, a website builder and e-commerce. Many Odoo modules work in Flectra nearly unchanged, which simplifies migration; the core is distributed under LGPL-3.0, and the current version is 3.0 with a refreshed interface (documentation at doc.flectrahq.com).\nMonetization comes from paid cloud hosting (per catalogs, Starter about $4–5/user/month, Professional about $7–14/user/month, Cloud Free for up to 5 users) and paid support for self-hosting. Note: Odoo is pursuing a copyright lawsuit against Flectra's creators (not independently verified), and the project publishes no public releases; meanwhile activity in its main GitLab repository was observed as recently as July 2026 — weigh the project's risks and the existence of live forks before choosing it.",
+  "pricingModel": "open-core",
+  "priceDetails": "Community free (LGPL-3.0); cloud plans: Cloud Free up to 5 users, Starter ~$4–5/user/month, Professional ~$7–14/user/month; Enterprise - on request",
+  "openSource": true,
+  "license": "LGPL-3.0",
+  "sourceUrl": "https://github.com/flectra-hq/flectra",
+  "developer": "Flectra HQ",
+  "developerCountry": null,
+  "yearCreated": 2017,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.0",
+  "status": "active",
+  "audience": [
+   "small business",
+   "medium business",
+   "freelancers"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "financialStatements",
+   "reportsAndCharts",
+   "manualTransactions",
+   "multiCurrency",
+   "invoicing",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": null,
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": "flectra.com is dead; the product lives at flectrahq.com, GitHub active (2026-05).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "community"
+  ],
+  "importFormats": [
+   "CSV",
+   "Excel"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "Python; PostgreSQL; Linux (image for Ubuntu 24.04 LTS available in the clouds)"
+ }
+]

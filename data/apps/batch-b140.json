@@ -1,0 +1,661 @@
+[
+ {
+  "name": "SARS Mobile eFiling",
+  "slug": "sars-efiling-app",
+  "website": "https://www.sars.gov.za",
+  "category": "taxes",
+  "descriptionShort": "The official mobile app of the South African Revenue Service (SARS) for filing tax returns from a smartphone. It lets individuals view, complete and submit the annual personal income tax return (ITR12), save drafts on the device and use a built-in tax calculator. It is free and intended for South African taxpayers.",
+  "descriptionLong": "SARS Mobile eFiling is the mobile companion to the South African Revenue Service's eFiling portal. The app lets individual taxpayers view, complete, save on the device and submit the annual ITR12 income tax return, and includes a tax calculator. The first version was released in September 2012 on iOS and Android. SARS services through eFiling are free and also cover individuals, trusts, companies and tax practitioners (returns and payments are mostly handled through the web eFiling portal).\nLimitations: the app is built only for the South African tax system and covers primarily basic ITR12 returns; full eFiling functionality is available through the web portal. Users in reviews have noted slow server performance during peak filing seasons.",
+  "pricingModel": "free",
+  "priceDetails": "Free (SARS government service)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "South African Revenue Service (SARS)",
+  "developerCountry": "South Africa",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2025,
+  "latestVersion": "2.0.112",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "taxFiling",
+   "taxEstimates"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "unknown",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "SARS eFiling"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "South Africa"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": "Android 5.0+; iOS 10+"
+ },
+ {
+  "name": "TaxTim",
+  "slug": "taxtim",
+  "website": "https://www.taxtim.com",
+  "category": "taxes",
+  "descriptionShort": "A South African digital tax assistant that conversationally walks users through completing a tax return and files it directly to SARS eFiling. Founded in 2011, it supports returns for individuals, freelancers, companies and trusts. It runs on a freemium model: simple salary returns are free, complex ones cost a one-off fee.",
+  "descriptionLong": "TaxTim (founded in 2011, per the developer) is an online service that replaces SARS's confusing forms with a conversational interface: the user answers simple questions, and TaxTim completes the return, suggests deductions and files the finished result directly to SARS eFiling, pulling IRP5 data and certificates from the user's eFiling profile. According to the website, more than 500,000 South African taxpayers have used the service; the project received backing from Google as a South African fintech, and in September 2025 a controlling stake was acquired by a consortium led by Twofold Capital (with Octoco participating).\nPricing is freemium: registration and getting started are free, and full filing uses paid per-return packages: ITR12 from R249, IRP6 from R550, ITR14 from R699; through partners (FNB eBucks, Ucount, Old Mutual, Capitec and others), filing can be free or discounted. Limitation: the service covers only the South African tax system.",
+  "pricingModel": "freemium",
+  "priceDetails": "Registration is free; paid filing packages per declaration: ITR12 from R249, IRP6 from R550, ITR14 from R699 (South African rand); through partners, submission can be free or at a discount",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Human Robot Pty Ltd (TaxTim brand)",
+  "developerCountry": "South Africa",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "freelancers",
+   "small business"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "taxFiling",
+   "taxEstimates",
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "SARS eFiling"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "South Africa"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": "https://www.taxtim.com/za/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Zywa - money app for students",
+  "slug": "zywa",
+  "website": "https://www.zywa.co",
+  "category": "payments",
+  "descriptionShort": "Zywa is a fintech neobank for 13-21 year olds in the Middle East (launched in the UAE, developer: Zywa Payments DMCC, Dubai). The app lets teens spend, receive and manage money with a prepaid Mastercard/UnionPay card, with gamification and parental oversight: teen and parent share one app. Core features are claimed to come with no monthly fees.",
+  "descriptionLong": "Zywa is a \"neobank for Gen Z\" in the Middle East: the company was founded in 2021, raised $1 million pre-seed in February 2022 backed by Y Combinator, $3 million seed in August 2022, and in 2023 partnered with Mastercard for its cards; it is a resident of the Hub71 ecosystem (Abu Dhabi). The app combines payments and transfers with gamified money-habit building; teen and parent share one app, and both must complete KYC for full access; the company claims CBUAE regulatory compliance, PCI DSS certification and card operation on the Mastercard and UnionPay networks.\nThe monetization model is no monthly fees for basic operations (revenue is expected from interchange and future premium services); card fees are not published. Limitations and status as of 02.11.2026: the zywa.co website does not open (the domain does not resolve), no iOS version was found on the App Store (UAE, US, Egypt storefronts), while the Google Play listing is live under the name \"Zywa - money app for students\"; the last-update date and user count are not published. Availability in Egypt is supported only by 2022 expansion plans.",
+  "pricingModel": "free",
+  "priceDetails": "Basic features without monthly fees; individual card fees have not been published",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Zywa Payments DMCC",
+  "developerCountry": "UAE",
+  "yearCreated": 2021,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "unknown",
+  "audience": [
+   "individual",
+   "students"
+  ],
+  "platforms": [
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "p2pTransfers",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "Mastercard",
+   "UnionPay"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "UAE",
+   "Egypt"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "PCI DSS"
+  ],
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "SberBank Online",
+  "slug": "sberbank-onlayn",
+  "website": "https://www.sberbank.ru",
+  "category": "payments",
+  "descriptionShort": "Sberbank's mobile banking app is Russia's largest banking app: payments and transfers, cards, deposits, loans, savings goals, and services from the Sber ecosystem. The app is free and available in Russia on Android (via RuStore and the bank's website) and as a web version. Due to sanctions, it has been unavailable on Google Play and the App Store since 2022, but it is actively developed — as of October 2026 the current version is 17.14.0.",
+  "descriptionLong": "Sberbank Online is Sberbank's main customer service channel: transfers and payments, managing cards, accounts, deposits, and loans, savings goals, plus integration with the Sber ecosystem (SberPay, Sber ID, and more). According to RuStore, the app has a 4.8 rating with 4.5 million ratings and over 90 million downloads; independent research in 2025 put it at more than 2.2 million ratings on Android.\nSince May 2022, the app has been unavailable on Google Play due to sanctions; installation goes through RuStore and the bank's official website, and the iOS version has also been removed from the App Store.\nFeatures and limitations: the app works only with Sberbank products, and its full geography is Russia. It cannot be installed from foreign app stores, which complicates installation on iOS and outside Russia.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PJSC Sberbank",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "17.14.0",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "goals",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "SberPay",
+   "Sber ID"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": 4500000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "VTB Online",
+  "slug": "vtb-onlayn",
+  "website": "https://www.vtb.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile banking app of Bank VTB (PJSC) for individuals: payments and transfers, cards, deposits, loans, and investment products. The app is free; due to sanctions it is unavailable on Google Play and the App Store, and is distributed via RuStore (4.7 rating, 3.7 million ratings, 40 million+ downloads) and as an APK from the bank's website. The current version as of October 2026 is 20.19.0.3.",
+  "descriptionLong": "VTB Online is the main digital channel of VTB's retail bank: transfers and payments, opening and managing cards, deposits, and loans, and access to investment products. The app is regularly recognized in Russian mobile banking rankings (for example, Markswebb's leader among web apps).\nOn Android it is installed via RuStore or an APK from the official website; the app was removed from Google Play in 2022, and the iOS version is likewise unavailable on the App Store.\nLimitations: full functionality assumes VTB products and use within Russia; installing on devices without RuStore requires manually downloading the APK.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "VTB Bank (PJSC)",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "20.19.0.3",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "investmentTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": 3700000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Alfa-Bank",
+  "slug": "alfa-bank",
+  "website": "https://www.alfabank.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile app of Alfa-Bank (JSC), Russia's largest private bank: cards and accounts, transfers, deposits, cashback, and subscription management. Free; unavailable on Google Play and the App Store due to sanctions, and distributed via RuStore (4.7 rating, 232 thousand ratings, 30 million+ downloads). The current version as of October 2026 is 12.62.05.",
+  "descriptionLong": "The Alfa-Bank app covers all of the bank's core retail services: opening accounts and cards, transfers and bill payments, deposits, cashback programs, and subscriptions. The bank was among the first in Russia to return a full-featured app to RuStore; the app disappeared from Google Play and the App Store because of sanctions (in 2023 the bank briefly published an app on the App Store under a different name, which was later removed).\nLimitations: the app works with Alfa-Bank products and targets the Russian market. On Android it can be installed via RuStore or an APK from the official website; it is not available on iOS.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC Alfa-Bank",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "12.62.05",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "subscriptionTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": 232300,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Gazprombank",
+  "slug": "gazprombank",
+  "website": "https://www.gazprombank.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile app of Bank GPB (JSC), Gazprombank: accounts, payments and transfers, deposits, and investments. Free; after US sanctions in December 2024 the app was removed from Google Play, and installation goes through RuStore (4.6 rating, 246.9 thousand ratings, 10 million+ downloads) and the bank's website. The current version as of September 2026 is 6.5.2.",
+  "descriptionLong": "The Gazprombank app is the retail mobile bank of one of Russia's three largest banks: managing accounts and cards, payments and transfers, deposits, and investment services. In December 2024, after the bank was added to the sanctions list, the app disappeared from Google Play; the bank recommended installing it via RuStore and the official website. The iOS version is also unavailable on the App Store.\nLimitations: full functionality works only with Gazprombank products and within Russia; installing outside RuStore requires manually downloading the installer.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bank GPB (JSC)",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "6.5.2",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "investmentTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": 246900,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Raiffeisen Online Russia",
+  "slug": "rayffayzen-onlayn",
+  "website": "https://www.raiffeisen.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile app of Raiffeisenbank (JSC) for retail customers: cards (including a free cashback card), payments and transfers, and currency exchange. Unlike most Russian banks, the app remains available on the App Store (foreign storefronts) and Google Play, as well as on RuStore (4.5 rating, over 1 million downloads). The current version as of October 2026 is 6.70.143.",
+  "descriptionLong": "Raiffeisen Online Bank Russia is Raiffeisenbank's retail app: managing accounts and cards, secure payments and transfers, currency exchange, and opening new products; a free cashback card with no service fees is available through the app. Business customers have a separate app, Raiffeisen Business.\nOn RuStore the app has a 4.5 rating and more than 1 million downloads; it also remains on Google Play and the App Store (foreign storefronts such as the US; iOS 16.0+ required), though it is not in the Russian App Store section.\nLimitations: the bank has restricted many operations for non-residents and operates only in Russia; the range of new retail products has been substantially reduced since 2022.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app); cashback card - with free service",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "JSC Raiffeisenbank",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "6.70.143",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "multiCurrency",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": "iOS 16.0+"
+ },
+ {
+  "name": "Sovcombank Online",
+  "slug": "sovkombank",
+  "website": "https://sovcombank.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile banking app of Sovcombank (PJSC) for individuals: cards, deposits, loans, payments and transfers, and a cashback loyalty program (including the Halva installment card). The app is free; due to sanctions it is unavailable on Google Play and the App Store, and is distributed via RuStore, AppGallery, and the bank's website.",
+  "descriptionLong": "The main Sovcombank Online app is a 'bank in your smartphone': transfers and payments, managing cards, deposits, and loans, loan repayment, opening accounts for sole proprietors and LLCs, plus an online chat and the 8 800 hotline.\nThe bank's separate Halva — Sovcombank app (the installment card) consistently ranks in the top 3 Russian banking apps according to Markswebb (2022–2024), with downloads exceeding 3 million (April 2025); precise public metrics for the main app alone could not be found in open sources.\nLimitations: the app works with Sovcombank products in the Russian market. On Android, installation is possible via RuStore/AppGallery or an APK from the official website; the app is unavailable on Google Play and the App Store due to sanctions.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PJSC \"Sovcombank\"",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual",
+   "small business"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat",
+   "phone"
+  ],
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "MTS Money",
+  "slug": "mts-bank",
+  "website": "https://mtsbank.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile app of MTS Bank (PJSC), listed on RuStore as 'MTS Money': cards, payments and transfers, deposits, and loans, with integration into the MTS ecosystem (the operator's telecom and services). The app is free; due to sanctions it is unavailable on Google Play and the App Store, while on RuStore it has a 4.8 rating, 299 thousand ratings, and 5 million+ downloads. The current version as of October 2026 is 3.57.0.",
+  "descriptionLong": "MTS Money is the retail app of the MTS ecosystem's bank: managing cards and accounts, transfers and payments, deposits and loans, plus services tied to the operator (mobile service and ecosystem bonuses).\nThe app was previously called 'MTS Bank'/'MTS Bank 2.0'; the current RuStore listing is 'MTS Money'. Businesses have a separate app, MTS Bank Business. The app was removed from Google Play and the App Store after sanctions were imposed on the bank.\nLimitations: it works only with MTS Bank products within Russia. On Android, installation goes through RuStore and the official website; the app is unavailable on iOS.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PJSC \"MTS Bank\"",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.57.0",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "MTS"
+  ],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": 299000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Post Bank Online",
+  "slug": "pochta-bank",
+  "website": "https://www.pochtabank.ru",
+  "category": "payments",
+  "descriptionShort": "The mobile banking app of Pochta Bank (PJSC): cards and accounts, payments and transfers, and applying for loans and deposits online. The app is free and aimed at a mass audience, including customers of Russian Post branches. On Android it is distributed via RuStore and a QR code from the bank's website (Google Play has many unofficial fakes); an iOS version is released, but exact current store metrics have not been published.",
+  "descriptionLong": "Pochta Bank Online is the app of Pochta Bank: managing cards and accounts, transfers and payments, depositing cash, applying for loans and deposits online without visiting a branch, and sign-in via Face ID and biometrics; the web version of the internet bank mirrors the app's functionality.\nAn already-installed app keeps working and updates through Russian channels (RuStore and others), since Google Play restricts updates; for iOS, a current version of 3.32.0 is mentioned. According to developers' résumés, the Android version surpassed 7 million downloads on RuStore.\nAn important limitation and risk: on Google Play, unofficial apps by third-party developers are distributed under Pochta Bank-related names ('Banki online: Pochta kredit' and similar) that do not provide access to your account. The official installation sources are the bank's website and RuStore.",
+  "pricingModel": "free",
+  "priceDetails": "Free (bank app)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "PJSC \"Post Bank\"",
+  "developerCountry": "Russia",
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "android",
+   "ios",
+   "web"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "p2pTransfers",
+   "expenseTracking",
+   "manualTransactions"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "Russian"
+  ],
+  "regions": [
+   "Russia"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

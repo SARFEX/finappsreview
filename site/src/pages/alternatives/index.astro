@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site-config';
+import { getAlternatives } from '../../data/curated';
+
+// Файла data-site/alternatives.json нет или он пуст — getAlternatives() вернёт
+// пустой массив, и вместо списка показывается заглушка «coming soon».
+const pages = getAlternatives();
+
+const description =
+  pages.length > 0
+    ? `${pages.length} editorial "X alternatives" guides: vetted alternatives to popular finance apps and services, with who each option suits best.`
+    : 'Editorial "X alternatives" guides to finance apps are in the works. Meanwhile, browse the catalog, tops, and comparisons.';
+---
+<BaseLayout
+  title={`Finance App Alternatives | ${SITE.name}`}
+  description={description}
+  breadcrumbs={[
+    { name: 'Catalog', href: '/' },
+    { name: 'Alternatives', href: '/alternatives/' },
+  ]}
+>
+  <h1>Finance App Alternatives</h1>
+  {pages.length === 0 ? (
+    <p class="lead">
+      Editorial "X alternatives" guides — alternatives to popular finance apps and services — are coming
+      soon. Meanwhile, browse the <a href="/">catalog</a>, <a href="/top/">tops</a>, and{' '}
+      <a href="/compare/">comparisons</a>.
+    </p>
+  ) : (
+    <>
+      <p class="lead">
+        {pages.length} editorial "X alternatives" guides: vetted alternatives to popular finance products,
+        with who each option suits best.
+      </p>
+      <div class="grid">
+        {pages.map((p) => (
+          <a class="card app-card" href={`/alternatives/${p.urlKey}/`}>
+            <span class="name">{p.targetName}</span>
+            <span class="desc">{p.title}</span>
+            <span class="count">Alternatives: {(Array.isArray(p.alternatives) ? p.alternatives : []).length}</span>
+          </a>
+        ))}
+      </div>
+    </>
+  )}
+</BaseLayout>
+
+<style>
+  .app-card .count {
+    color: var(--accent-2);
+    font-size: 13px;
+  }
+</style>

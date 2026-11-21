@@ -1,0 +1,733 @@
+[
+  {
+    "slug": "nowpay",
+    "name": "NowPay",
+    "website": "https://nowpay.com",
+    "category": "payments",
+    "descriptionShort": "NowPay — египетский сервис финансового благополучия сотрудников, который позволяет получать заработанную зарплату до дня выплаты и погашать её в рассрочку. Работает через работодателей (B2B2C) и включает инструменты управления зарплатой и расходами. Выходит на рынок Саудовской Аравии через СП NowAccess.",
+    "descriptionLong": "NowPay (Гиза, Египет) создан в 2019 году и ориентирован на корпоративных сотрудников: приложение даёт доступ к заработанным, но ещё не выплаченным деньгам в любой момент месяца (earned wage access), а также предлагает управление платежами и рассрочку. Сервис подключается работодателями, поэтому пользователи — наёмные сотрудники компаний-партнёров.\n\nКомпания привлекла около $31 млн, включая seed $2,1 млн (2020, Foundation Ventures и Endure Capital) и $20 млн на совместное предприятие с Tas'heel для запуска в Саудовской Аравии (2026). По заявлениям компании через сервис проходят сотни тысяч сотрудников в MENA. Платформы — iOS и Android; компания позиционирует себя как «Financial Wellness»-платформу. Данные о комиссиях для сотрудников публично не раскрыты.",
+    "pricingModel": "unknown",
+    "priceDetails": null,
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "NowPay, Inc.",
+    "developerCountry": "Egypt",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "2.21.15",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "100k-1M",
+    "features": null,
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Египет",
+      "Саудовская Аравия"
+    ],
+    "appStoreRating": 3.74,
+    "googlePlayRating": null,
+    "ratingsCount": 159,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.6+",
+    "verificationNotes": "Веб-проверка 2026-11-02: сайт из записи nowpay.co недоступен — исправлен на nowpay.com (Apple указывает nowpay.cash, он 301-редиректит на nowpay.com; заголовок «NowPay - Financial Wellness»). Продавец в App Store — NowPay, Inc.; iOS-приложение v2.21.15 (2026-10-27), рейтинг 3.74 и 159 оценок (витрина Египта); Google Play из сети проверки недоступен. Запуск в КСА (СП NowAccess с Tas'heel, $20 млн, январь 2026) подтверждён прессой — регион дополнен. userScale и deviceSync — по заявлениям компании, независимо не подтверждены."
+  },
+  {
+    "slug": "sarwa",
+    "name": "Sarwa",
+    "website": "https://www.sarwa.co",
+    "category": "investments",
+    "descriptionShort": "Sarwa — платформа инвестиций и управления деньгами из ОАЭ для начинающих инвесторов: автоматические портфели (Sarwa Invest), самостоятельная торговля акциями, ETF, опционами и крипто (Sarwa Trade) и сберегательный счёт (Sarwa Save). Регулируется FSRA (ADGM). В 2026 году активы клиентов превысили $1 млрд.",
+    "descriptionLong": "Sarwa основана в декабре 2017 (Марк Шахван, Джад Сайег, Надин Мезхер), публичный запуск — февраль 2018; регулируемая компания Sarwa Digital Wealth (Capital) Limited лицензирована ADGM (февраль 2020). Продукты: Sarwa Invest — робо-портфели с ребалансировкой и реинвестированием дивидендов, есть совместные (семейные) счета; Sarwa Trade — самостоятельная торговля US-акциями, ETF, опционами и криптовалютой; Sarwa Save — сбережения; для состоятельных клиентов есть Sarwa Private Wealth.\n\nЦены: Invest — $7/мес или 0,4–0,85% годовых (минимум счёта $500); Trade — $1 за сделку или 0,25% суммы; Save — 0,5% годовых. Пополнение с местного AED-счёта бесплатно. Доступ через мобильные приложения iOS/Android и веб. Ограничение: минимум $500, ориентация на рынок ОАЭ и GCC.",
+    "pricingModel": "freemium",
+    "priceDetails": "Invest $7/мес или 0,4–0,85% годовых; Trade $1/сделка или 0,25%; Save 0,5% годовых; минимум счёта $500",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Sarwa Digital Wealth (Capital) Limited",
+    "developerCountry": "United Arab Emirates",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "cryptoSupport",
+      "sharedAccess",
+      "reportsAndCharts"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "FSRA (ADGM)"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": "https://www.sarwa.co/en/pricing",
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка в этот прогон не проводилась. pricingModel freemium условен: фактически комиссии от активов и за сделку (ближайшее значение по схеме). «Активы клиентов > $1 млрд (2026)» и yearLatestRelease 2026 — из данных исследователя, не перепроверено; рейтинги сторов не проверены."
+  },
+  {
+    "slug": "abyan-capital",
+    "name": "Abyan Capital",
+    "website": "https://abyancapital.sa",
+    "category": "investments",
+    "descriptionShort": "Abyan Capital — саудовский шариатский робо-эдвайзер: автоматические инвестиции (Abyan Invest), сбережения (Abyan Save) и корпоративные депозиты (Abyan Business), плюс трейдинг саудовскими и американскими акциями. Лицензия CMA (2022). В 2024 привлёк $18 млн Series A от STV.",
+    "descriptionLong": "Abyan Capital (Эр-Рияд, Саудовская Аравия) предлагает полностью автоматизированные шариатски-совместимые сбережения и инвестиции: около 10 портфелей из суккука, недвижимости, саудовских и глобальных акций; бизнес-продукт Abyan Business — с низкими минимумами и 0% комиссий. С октября 2025 доступен самостоятельный выход на рынки США через партнёрство с Alpaca.\n\nМодель оплаты — годовая комиссия за управление (по данным TechCrunch ~1% годовых, списывается ежемесячно, с пониженными ставками: портфели свыше 200 000 SAR — на 40% дешевле, свыше 500 000 SAR, уровень «Private», — на 60% дешевле). Источники называют разные минимумы входа (от 1 000 SAR до 100 000 SAR) — точные тарифы стоит проверять в приложении. Приложение доступно на iOS и Android. Ограничения: только Саудовская Аравия, только шариатские инструменты.",
+    "pricingModel": "subscription",
+    "priceDetails": "Комиссия за управление ~1% годовых; скидки 40%/60% для портфелей 200k/500k+ SAR; Abyan Business — 0%",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Abyan Capital",
+    "developerCountry": "Saudi Arabia",
+    "yearCreated": 2022,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "unknown",
+    "integrations": [
+      "Alpaca"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Саудовская Аравия"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "CMA (Saudi Arabia)"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка не проводилась. pricingModel subscription условен: фактически комиссия за управление ~1% годовых от активов. Минимум входа остаётся неподтверждённым (источники расходятся, см. descriptionLong); рейтинги сторов не проверены."
+  },
+  {
+    "slug": "stashaway-mena",
+    "name": "StashAway MENA",
+    "website": "https://www.stashaway.ae",
+    "category": "investments",
+    "descriptionShort": "StashAway MENA — версия международного сингапурского робо-эдвайзера StashAway для инвесторов ОАЭ, с лицензией DFSA (DIFC). Предлагает автоматические и тематические портфели, cash-продукт StashAway Simple и Private Wealth для крупных сумм.",
+    "descriptionLong": "StashAway основана в 2016 в Сингапуре (запуск 2017, лицензия MAS); в ОАЭ работает через StashAway Management (DIFC) Limited под надзором DFSA как Digital Investment Manager. Продукты: управляемые портфели (включая тематические — технологии, здравоохранение и др.), StashAway Simple — низкорисковые денежные вложения, и StashAway Reserve/Private Wealth — доступ к советнику и частным рынкам.\n\nКомиссия за управление — 0,2–0,8% годовых от активов, без минимума депозита; Reserve/Private Wealth — от $20 000–100 000. Доступ через сайт и мобильные приложения iOS/Android. Ограничения: обслуживание инвесторов ОАЭ/GCC, нет самостоятельного трейдинга отдельными акциями.",
+    "pricingModel": "subscription",
+    "priceDetails": "Комиссия 0,2–0,8% годовых от AUM; без минимума депозита; Private Wealth от $20 000–100 000",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "StashAway Management (DIFC) Limited",
+    "developerCountry": "United Arab Emirates",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "DFSA (DIFC)"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка не проводилась. pricingModel subscription условен: фактически комиссия 0,2–0,8% годовых от AUM. Название «StashAway MENA» — рабочее для версии ОАЭ (сайт stashaway.ae); рейтинги сторов не проверены."
+  },
+  {
+    "slug": "wahed",
+    "name": "Wahed",
+    "website": "https://www.wahed.com",
+    "category": "investments",
+    "descriptionShort": "Wahed — халяльный (шариатски-совместимый) робо-эдвайзер, основанный в США в 2017. Автоматические портфели из акций, суккука и золота, пенсионные счета (IRA), фонд недвижимости и Everyday Shariah. Более 450 000 инвесторов и $2 млрд+ активов.",
+    "descriptionLong": "Wahed Invest LLC — зарегистрированный в SEC (США) инвестиционный советник; брокерский партнёр — Apex Clearing. Сервис работает на рынках США, Великобритании, ОАЭ, Малайзии, Нигерии и глобально. Продукты: Robo Investing (портфели, одобренные шариатским советом), Retirement (Traditional/Roth IRA, 401(k) rollovers без рибы), Real Estate Fund, Everyday Shariah Account, а также халяльные ETF (HLAL, UMMA, KWIN).\n\nМинимум — $100. Комиссия: США — 0,49% годовых (0,29% свыше $250k), Великобритания — 0,99% (0,49% свыше £249k). Платформы — iOS, Android и веб. Ограничения: только шариатские активы, без самостоятельного трейдинга.",
+    "pricingModel": "subscription",
+    "priceDetails": "0,49% годовых (США, до $250k; далее 0,29%); 0,99% годовых (Великобритания, до £249k); минимум $100",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Wahed Invest LLC",
+    "developerCountry": "United States",
+    "yearCreated": 2017,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "investmentTracking",
+      "retirementPlanning"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Apex Clearing"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English"
+    ],
+    "regions": [
+      "США",
+      "Великобритания",
+      "ОАЭ",
+      "Малайзия",
+      "Нигерия"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SEC-registered investment adviser (US)",
+      "Custody: Apex Clearing (FINRA/SIPC)"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка не проводилась. pricingModel subscription условен: фактически комиссия от AUM (0,49% США / 0,99% Великобритания). «450 000+ инвесторов, $2 млрд+ активов» и комиссии — из данных исследователя, не перепроверено; рейтинги сторов не проверены."
+  },
+  {
+    "slug": "thndr",
+    "name": "Thndr",
+    "website": "https://thndr.app",
+    "category": "investments",
+    "descriptionShort": "Thndr — египетское приложение для инвестиций в акции, взаимные фонды и золото с нулевой комиссией и без минимального депозита. Позиционируется как инвестиционное приложение №1 в Египте, лицензировано FRA. Более 4 млн пользователей, более 3 млн загрузок.",
+    "descriptionLong": "Thndr основана в 2020 (Ахмад Хаммуда и др.); лицензирована Управлением финансового регулирования Египта (FRA) через Thndr Securities Brokerage, есть лицензированная сущность и за пределами Египта (Thndr Financial). Аккаунт открывается в тот же день без визита в отделение; пополнение через банковский перевод, Instapay, Vodafone Cash или карту.\n\nВ приложении есть обучающая платформа, симулятор инвестирования (100k виртуальной валюты), персональный стартовый план Alpha и продвинутый режим ThndrX (по платной подписке Thndr Trader). Приложения для iOS, Android и Huawei AppGallery, регистрация также на сайте. Последняя версия на момент проверки — 12.87.0 (обновление октябрь 2026). Привлечено $15,7 млн (2025) для экспансии в MENA.",
+    "pricingModel": "freemium",
+    "priceDetails": "Торговля без комиссии; платная подписка Thndr Trader для режима ThndrX",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Axis Markets B.V.",
+    "developerCountry": "Egypt",
+    "yearCreated": 2020,
+    "yearLatestRelease": 2026,
+    "latestVersion": "12.87.0",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "студенты"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Instapay",
+      "Vodafone Cash"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "regions": [
+      "Египет"
+    ],
+    "appStoreRating": 4.34,
+    "googlePlayRating": null,
+    "ratingsCount": 6135,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "FRA (Egypt)"
+    ],
+    "supportChannels": [
+      "chat",
+      "social-media"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS/iPadOS 15.5 и новее (веб-регистрация без установки)",
+    "verificationNotes": "Веб-проверка 2026-11-02 (iTunes lookup): продавец Axis Markets B.V. подтверждён; v12.87.0 от 2026-10-29; minOS 15.5 и сайт thndr.app совпадают с записью. Рейтинг и число оценок переведены на витрину главного рынка (Египет): 4.34 / 6135 (в записи были цифры витрины США: 4.1 / 327 — оставлено в примечании). Google Play из сети проверки недоступен, googlePlayRating не проверен. «Более 4 млн пользователей» — из данных исследователя; пресса подтверждает 3+ млн загрузок."
+  },
+  {
+    "slug": "bokra",
+    "name": "Bokra",
+    "website": "https://www.bokra.com",
+    "category": "investments",
+    "descriptionShort": "Bokra — египетская шариатски-совместимая платформа целевых сбережений и инвестиций в реальные активы (недвижимость, золото, сукук). Основана в 2023 в Каире Аяманом Эль-Сави; привлекла $4,6 млн pre-seed и выпустила сукук на $58,9 млн.",
+    "descriptionLong": "Bokra (Bokra Holding, Каир) позиционируется как первая в MENA шариатски-совместимая цифровая платформа сбережений: пользователи ставят финансовые цели и инвестируют в диверсифицированные портфели реальных активов для розничных и SME-клиентов. В 2024 вышел фонд золотых сбережений Al-Shakmagia Fund; в сентябре 2025 — обновлённая версия приложения; платформа выпустила шариатский сукук (EGP 3 млрд) и подала заявку на регистрацию как цифровая платформа недвижимости в FRA.\n\nДоступ через приложения iOS, Android и Huawei, а также сайт bokra.com. Сервис ориентирован на средний класс Египта; данные о тарифах публично не раскрыты. Примечание: домен bokra.net из исходного плана принадлежит одноимённому новостному порталу; официальный сайт финтех-платформы — bokra.com.",
+    "pricingModel": "unknown",
+    "priceDetails": null,
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bokra Holding",
+    "developerCountry": "Egypt",
+    "yearCreated": 2023,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "goals"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": null,
+    "regions": [
+      "Египет"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка не проводилась. Сайт bokra.com, сукук EGP 3 млрд и статус заявки в FRA — из данных исследователя. Huawei AppGallery упомянута в описании, но в схеме нет такого значения platforms. Цены не публикуются — pricingModel unknown."
+  },
+  {
+    "slug": "baraka",
+    "name": "baraka",
+    "website": "https://getbaraka.com",
+    "category": "investments",
+    "descriptionShort": "baraka — приложение из ОАЭ (DIFC, лицензия DFSA) для инвестирования в 10 000+ активов: американские и местные акции GCC, ETF, опционы и физическое золото, с дробными акциями от $1 и шариатским фильтром. Запуск — 2021.",
+    "descriptionLong": "Baraka Financial Limited зарегистрирована в DIFC и регулируется DFSA (лицензия Category 3C с розничным одобрением и исламским окном); материнская компания — Baraka Technology Holding (ADGM). Стартап из Y Combinator; запуск приложения — август 2021 после одобрения DFSA.\n\nФункции: торговля US-акциями и ETF (дробные от $1), акции DFM/ADX в AED, опционы, физическое золото, Auto-Invest, план реинвестирования дивидендов, ИИ-помощник baraka AI, новости и аналитика, шариатский скринер. Нулевая комиссия на сделки с акциями США и ОАЭ, без комиссий за управление; монетизация через подписку. Приложения для iOS и Android, регистрация на сайте. Ограничения: обслуживание инвесторов ОАЭ и части стран GCC.",
+    "pricingModel": "freemium",
+    "priceDetails": "$0 комиссия на акции США и ОАЭ; без комиссий за управление; платная подписка",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Baraka Financial Limited",
+    "developerCountry": "United Arab Emirates",
+    "yearCreated": 2021,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "DFSA (DIFC), Category 3C"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка не проводилась. Название «baraka» со строчной — как пишет разработчик. features aiAssistant (baraka AI) и модель монетизации через подписку — из данных исследователя, не перепроверено; рейтинги сторов не проверены."
+  },
+  {
+    "slug": "derayah",
+    "name": "Derayah",
+    "website": "https://www.derayah.com",
+    "category": "investments",
+    "descriptionShort": "Derayah — крупнейший независимый саудовский брокер (основан в 2009, Эр-Рияд, лицензия CMA): торговля акциями, облигациями, ETF и фондами на 46 биржах в 18 странах, включая нулевую комиссию на рынки Саудовской Аравии и США. Более 620 000 клиентских счетов.",
+    "descriptionLong": "Derayah Financial управляет первым в стране «супермаркетом» взаимных фондов и в 2025 стал первым IPO года на Tadawul (4084). Приложение Derayah — Trade & Invest даёт доступ к рынкам Саудовской Аравии, GCC и США/глобальным: акции, облигации, ETF, фонды, маржинальная торговля и финансирование; без минимального депозита, с нулевой комиссией на саудовские и американские акции на весь срок обслуживания (Zero Commission for life — официальный FAQ web.derayah.com).\n\nДоступ через приложения iOS/Android и веб-платформу. Ориентирован на инвесторов Саудовской Аравии; интерфейс на арабском и английском. Ограничения: полноценная функциональность требует резидентства КСА.",
+    "pricingModel": "freemium",
+    "priceDetails": "$0 комиссия на акции КСА и США (Zero Commission for life — официальный FAQ); сделки в GCC и глобально — по тарифной сетке",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Derayah Financial",
+    "developerCountry": "Saudi Arabia",
+    "yearCreated": 2009,
+    "yearLatestRelease": 2025,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "regions": [
+      "Саудовская Аравия"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "CMA (Saudi Arabia), лицензия 37144-08"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Веб-проверка 2026-11-02: официальный FAQ web.derayah.com подтверждает нулевую комиссию на рынки КСА и США и отсутствие минимального остатка; из описания и priceDetails удалена противоречащая цифра «~$0,0199/акция (мин. $1,99)» из стороннего обзора. Комиссии GCC/глобально и рейтинги сторов не перепроверены."
+  },
+  {
+    "slug": "bamboo",
+    "name": "Bamboo",
+    "website": "https://investbamboo.com",
+    "category": "investments",
+    "descriptionShort": "Bamboo — нигерийское приложение для инвестиций в акции США и Нигерии, ETF, казначейские векселя и долларовые сбережения с суммы от $10. Основано в 2019 (запуск в 2020); регулируется SEC Нигерии, US-сделки проходят через DriveWealth. Более 2,3 млн пользователей.",
+    "descriptionLong": "Bamboo Systems Technology Limited — цифровой суб-брокер, зарегистрированный в SEC Нигерии; торговля US-ценными бумагами (включая дробные) обеспечивается через Lambeth Capital и DriveWealth LLC (FINRA/SIPC, защита SIPC до $500 000). Продукты: US Stocks & ETFs, акции NGX (Нигерия), недвижимость, Fixed Return (стабильные долларовые доходности), Treasury Bills, Naira Savings; по данным сайта обработано сделок на $600+ млн.\n\nДоступ через приложения iOS и Android, аккаунт создаётся на сайте; офисы в Лагосе, Абудже и Сан-Франциско; сервис доступен в Нигерии и Гане. Привлечено ~$50 млн, включая Series A $15–17 млн (2022, Greycroft). Широко цитируемая комиссия на US-сделки — ~1,5%; валютные конверсии и вывод — платные.",
+    "pricingModel": "freemium",
+    "priceDetails": "Комиссия ~1,5% на сделки с US-акциями; старт от $10; платные конвертация валюты и вывод средств",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bamboo Systems Technology Limited",
+    "developerCountry": "Nigeria",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [
+      "DriveWealth"
+    ],
+    "dataExport": "unknown",
+    "api": "yes",
+    "languages": [
+      "English"
+    ],
+    "regions": [
+      "Нигерия",
+      "Гана"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SEC Nigeria (digital sub-broker)",
+      "US-хранилище: DriveWealth (FINRA/SIPC)"
+    ],
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; полная веб-перепроверка не проводилась. api=yes опирается на сторонний каталог apis.io («B2B API provider», доступ для финтех-партнёров по договорённости); публичного dev-портала на сайте не найдено — значение оставлено с этой оговоркой. userScale 1M-10M — по заявлению компании («2,3 млн пользователей»), независимо не подтверждено."
+  },
+  {
+    "slug": "trove",
+    "name": "Trove",
+    "website": "https://www.troveapp.co",
+    "category": "investments",
+    "descriptionShort": "Trove — пионер микроинвестиций в Нигерии: дробные акции США, Китая и Нигерии, облигации и ETF от малых сумм (от ₦1 000), каталог 13 000+ бумаг. Работает с 2019, одобрен SEC Нигерии, поддерживает кастодиальные счета для детей.",
+    "descriptionLong": "Trove (Trove Technologies, Лагос) позволяет нигерийцам инвестировать малые суммы в иностранные и местные ценные бумаги без зарубежного счёта; среди ранних инвесторов — Ventures Platform (2019) и локальные ангельские сети (2020). Компания заявляет одобрение SEC Нигерии и акцент на безопасности (PIN, контрольные вопросы), а также предлагает кастодиальные счета, чтобы родители открывали инвестиционные счета детям.\n\nКрупное обновление Trove 3.0 улучшило интерфейс и функции. Приложения для iOS и Android; материалы — на сайте. Актуальные тарифы, точное число пользователей и дату последнего релиза надёжно подтвердить не удалось, поэтому статус указан как unknown.",
+    "pricingModel": "unknown",
+    "priceDetails": null,
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Trove Technologies",
+    "developerCountry": "Nigeria",
+    "yearCreated": 2019,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "unknown",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": null,
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English"
+    ],
+    "regions": [
+      "Нигерия"
+    ],
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SEC Nigeria (одобрение)"
+    ],
+    "supportChannels": null,
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": null,
+    "verificationNotes": "Схемная проверка 2026-11-02; веб-перепроверка не проводилась. Исследователь сам пометил статус, версию и дату релиза как неизвестные — оставлено как есть. При следующей актуализации проверить сторы: работа приложения в 2026 не подтверждена."
+  },
+  {
+    "slug": "hisa",
+    "name": "Hisa",
+    "website": "https://hisa.co",
+    "category": "investments",
+    "descriptionShort": "Hisa — африканская инвестиционная платформа, в которую в 2026 ребрендировался нигерийский брокер Chaka — первый цифровой брокер с лицензией SEC Нигерии. Акции и ETF США, Кении и Нигерии от $1, дробные акции, криптовалюты и сырьевые товары, ИИ-помощник Atlas.",
+    "descriptionLong": "Chaka основана в январе 2019 (Тосин Осиводу, Олаолу Аджосе) и в июне 2021 получила первую в Нигерии цифровую лицензию sub-broker от SEC; в 2026 бренд стал Hisa для экспансии по Африке, включая Кению, с новым приложением. Доступны 4 000–6 000+ US-акций и ETF, нигерийские и кенийские акции, дробные покупки от $1, торговля после закрытия рынка (after-hours), автоматическое инвестирование (по сообщениям о запуске), ИИ-ассистент Atlas, скринеры акций, новостная лента и процент на долларовый остаток; платформа также предлагает криптовалюты и сырьевые товары.\n\nКомиссия — фиксированные 1% за сделку на всех рынках и активах (официальный FAQ), старт от $1. US-бумаги исполняются через Alpaca Securities LLC (FINRA/SIPC), нигерийские — через Chaka Technologies Limited (суб-брокер с лицензией SEC Нигерии), кенийские — через RiseVest East Africa Limited и Faida Investment Bank (CMA Кении). Приложения для iOS и Android. Точное число пользователей публично не раскрывается.",
+    "pricingModel": "freemium",
+    "priceDetails": "1% комиссия за сделку на всех рынках и активах (фиксированная, официальный FAQ); старт от $1",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Rise Vest Technologies Limited (бренд Hisa, ранее Chaka)",
+    "developerCountry": "Nigeria",
+    "yearCreated": 2019,
+    "yearLatestRelease": 2026,
+    "latestVersion": "v2.0.9",
+    "status": "active",
+    "audience": [
+      "физлица",
+      "инвесторы"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "investmentTracking",
+      "cryptoSupport",
+      "aiAssistant"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "unknown",
+    "integrations": [
+      "Alpaca"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "English"
+    ],
+    "regions": [
+      "Нигерия",
+      "Кения"
+    ],
+    "appStoreRating": 4.28,
+    "googlePlayRating": null,
+    "ratingsCount": 43,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": [
+      "SEC Nigeria (digital sub-broker)"
+    ],
+    "supportChannels": [
+      "email",
+      "social-media"
+    ],
+    "importFormats": null,
+    "pricingUrl": null,
+    "minRequirements": "iOS 15.1+",
+    "verificationNotes": "Веб-проверка 2026-11-02: ребрендинг Chaka→Hisa (июнь 2026) подтверждён прессой (Vanguard); сайт hisa.co официальный (совпадает с sellerUrl в App Store); FAQ подтверждает 1% за сделку на всех рынках и старт от $1. Продавец в App Store — Rise Vest Technologies Limited (поле developer уточнено); добавлены крипто- и ИИ-функции, Alpaca и email поддержки по официальному сайту. iOS-приложение v2.0.9 (2026-09-16), рейтинг 4.28 и 43 оценки (витрина Нигерии); Google Play недоступен из сети проверки. «4 000–6 000+ US-акций» и автоинвестирование — из сообщений о запуске, на текущем сайте не найдены. Из priceDetails удалено устаревшее упоминание промо с нулевой комиссией (текущий FAQ — фиксированные 1% на всех сделках). FAQ упоминает «web», но ссылки на веб-платформу нет — platforms оставлены ios/android."
+  }
+]

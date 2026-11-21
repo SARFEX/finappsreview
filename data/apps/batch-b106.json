@@ -1,0 +1,704 @@
+[
+ {
+  "name": "Homewise",
+  "slug": "homewise",
+  "website": "https://thinkhomewise.com",
+  "category": "unknown",
+  "descriptionShort": "Канадский цифровой ипотечный брокер: подбирает ипотеку более чем из 30 банков и кредиторов Канады и оформляет заявку онлайн за несколько минут. Работает только в интересах заёмщика, а не банков. Сервис бесплатен для клиента — комиссию платит кредитор.",
+  "descriptionLong": "Homewise (thinkhomewise.com) — торонтская fintech-платформа, основанная в 2018 году Джесси Абрамсом и Карлосом Медейросом. Клиент проходит онлайн-заявку с предварительным одобрением (pre-approval) без жёсткой кредитной проверки, а команда лицензированных ипотечных специалистов с помощью собственной технологии сравнивает предложения более 30 банков, кредиторов и кредитных союзов Канады; компания заявляет об экономии свыше 10 000 CAD в среднем на сделке. Homewise также лицензирована как агентство недвижимости в Онтарио (Homewise Real Estate) и ведёт обучающий видеопроект Homewise Mortgage Academy.\nРаботает через веб-сайт и недавно выпущенное приложение Homewise AI в App Store («финансовая операционная система для домовладельцев»); монетизация — комиссия от кредиторов, для заёмщика сервис бесплатен. Ограничение — только канадский рынок и только ипотека/сделки с жильём; в Google Play собственного приложения нет (одноимённые приложения там принадлежат другим компаниям).",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для заёмщика; комиссию платит банк/кредитор",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Homewise (Homewise Solutions Inc.)",
+  "developerCountry": "Канада",
+  "yearCreated": 2018,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Канада"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме — замечаний нет (все поля на месте, enums корректны, противоречий нет). Фактология (основание 2018, модель «бесплатно для заёмщика», приложение Homewise AI в App Store, 30+ кредиторов) по вебу не перепроверялась. Категория financial-planning условна: в таксономии каталога нет ипотечной категории.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "uno Home Loans",
+  "slug": "uno-home-loans",
+  "website": "https://unohomeloans.com.au",
+  "category": "unknown",
+  "descriptionShort": "Австралийский онлайн-брокер ипотеки, запущенный в 2016 году при участии инвестиции Westpac. Бесплатно подбирает и оформляет домашние кредиты через цифровую платформу и команду экспертов. Отличается собственными инструментами мониторинга кредита (LoanScore) на основе open banking.",
+  "descriptionLong": "uno Home Loans (unohomeloans.com.au) — сиднейский цифровой ипотечный брокер, основанный предпринимателем Винсентом Тёрнером и запущенный в 2016 году; в сентябре 2016-го Westpac инвестировал 16,5 млн AUD за долю в компании. Платформа «охотится» за лучшими предложениями по домашним кредитам и сопровождает клиента с поддержкой команды кредитных экспертов; сервис для заёмщика бесплатен — брокер получает комиссию от кредитора. Компания позиционирует себя как «№1 онлайн-брокер ипотеки в Австралии» и с 2022 года работает по обновлённой модели классического брокера.\nВ октябре 2026 года uno перестроила инструмент LoanScore на основе консентного open banking (через провайдера Fiskil): кредит клиента мониторится непрерывно, а не разовой проверкой. Доступность — веб-платформа, включая личный кабинет app.unohomeloans.com.au; отдельных мобильных приложений в App Store/Google Play по состоянию на ноябрь 2026 года не найдено (в 2018 году пресса упоминала мобильные приложения, сейчас в магазинах они не значатся); ограничение — только австралийский рынок ипотеки.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для заёмщика; комиссию платит кредитор",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "uno Home Loans (Planwise AU Pty Ltd)",
+  "developerCountry": "Австралия",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "Fiskil"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Австралия"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): перепроверено по вебу. Подтверждено: юрлицо Planwise AU Pty Ltd (trading as uno Home Loans, ABN 81 609 882 804); инвестиция Westpac 16,5 млн AUD (сент. 2016, Finextra/AFR); перезапуск LoanScore на консентном open banking через Fiskil (окт. 2026, The Broker Times). Исправлено: platforms — ios/ipados убраны, приложение uno в App Store (AU) не найдено поиском по iTunes API, в Google Play не проверялось. Сомнение: сайт unohomeloans.com.au напрямую не открывался (таймаут), status=active опирается на прессу окт. 2026; упоминание о поглощении/продаже активов uno не проверялось.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "phone",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Huspy",
+  "slug": "huspy",
+  "website": "https://huspy.com",
+  "category": "unknown",
+  "descriptionShort": "Проптех-платформа покупки жилья с ипотечным сервисом: онлайн pre-approval, сравнение ставок банков и сопровождение сделки. Работает в ОАЭ, Испании, Саудовской Аравии и Италии. Для покупателей сервис бесплатен, комиссию платят банки.",
+  "descriptionLong": "Huspy (huspy.com) — платформа покупки и финансирования жилья, основанная в 2020 году в Дубае Джадом Антуном и Халидом Ашмави. Покупатель получает онлайн-предварительное одобрение ипотеки, сравнение ставок по широкой сети банков ОАЭ, калькулятор доступности и сопровождение сделки экспертами; компания заявляет о более чем 13 500 покупателей жилья в ОАЭ. В апреле 2025-го компания заявляла о запуске первой в GCC ипотечной платформы с AI (сравнение ставок в реальном времени, инсайты по ставкам), в 2025–2026 годах компания привлекла раунд B на 59 млн USD и инвестицию 86 млн USD (AED 315 млн) в Италию с приобретением кредитного посредника Integra Finance; работает в 15 городах четырёх стран.\nДоступно как веб-платформа; мобильные приложения (Huspy Mortgages на iOS/Android и Huspy for Advisors) ориентированы на агентов по недвижимости и брокеров — подача и отслеживание ипотечных кейсов клиентов, покупатели в основном работают через сайт. Монетизация — комиссия банков и партнёров, для покупателя сервис бесплатен. Ограничения — рынки Ближнего Востока и Южной Европы, основной фокус — ипотека и сделки с недвижимостью.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно для покупателей жилья; комиссии платят банки-партнёры",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Huspy (HUSPY MORTGAGE BROKER FZCO)",
+  "developerCountry": "ОАЭ",
+  "yearCreated": 2020,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "ОАЭ",
+   "Саудовская Аравия",
+   "Испания",
+   "Италия"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): перепроверено по iTunes API и вебу. Приложение Huspy Mortgages (iOS id1550965254: 4.83, 242 оценки, iOS 15.1+, обновл. сент. 2026) — для агентов по недвижимости («Huspy for Agents»), а не для покупателей: описание исправлено, appStoreRating 4.83 и minRequirements добавлены, yearLatestRelease 2026. Developer дополнен юрлицом-продавцом HUSPY MORTGAGE BROKER FZCO. Google Play 3.8/159 оценок подтверждён (страница разработчика Huspy в Play, AppBrain; пакет com.huspyagent — тоже агентское приложение). Раунд B $59 млн (июль 2025) и выход в Италию ($86 млн / AED 315 млн, Integra Finance) подтверждены (PR Newswire, Gulf News). Сомнение: рейтинги сторов относятся к агентским приложениям; userScale 10k-100k — оценка исследователя, не перепроверена.",
+  "appStoreRating": 4.83,
+  "googlePlayRating": 3.8,
+  "ratingsCount": 159,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "phone",
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 15.1+ (App Store, приложение Huspy Mortgages)"
+ },
+ {
+  "name": "Ohmyhome",
+  "slug": "ohmyhome",
+  "website": "https://ohmyhome.com",
+  "category": "unknown",
+  "descriptionShort": "Сингапурская платформа сделок с жильём: продажа, покупка, аренда, ипотечное консультирование и оценка имущества — в одном приложении. Основана в 2016 году сёстрами Рондой и Рэйс Вонг, в 2023-м вышла на Nasdaq (OMH). В 2026 году компания продала основной брокерский бизнес и заявила о смене фокуса.",
+  "descriptionLong": "Ohmyhome (ohmyhome.com) — сингапурская propTech-платформа «всё для сделки с жильём»: фиксированная комиссия за продажу, подбор покупателей и продавцов, ипотечное рефинансирование и консультирование, AI-оценка жилья (HomerAI), услуги оформления и ремонта (Simple App). С момента запуска в 2016 году платформа провела транзакции по более чем 14 500 объектам; в марте 2023 года Ohmyhome Ltd первой среди женских основательниц-проптех из Сингапура вышла на Nasdaq (тикер OMH), собрав около 14,6 млн USD.\nСущественное ограничение: по сообщениям середины 2026 года из-за убытков компания продала весь брокерский бизнес Sterling Oat за символический 1 USD и заявила о повороте к digital-маркетингу, поэтому дальнейшая судьба исходного сервиса и приложения неясна. Приложение доступно в App Store; платформа заявляет о 3000+ пятизвёздочных отзывах и 18 000+ клиентах на своём сайте.",
+  "pricingModel": "freemium",
+  "priceDetails": "Бесплатные инструменты и листинги; фиксированная комиссия за сделки и платные сопутствующие услуги (размер и валюта комиссии не подтверждены)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ohmyhome Ltd",
+  "developerCountry": "Сингапур",
+  "yearCreated": 2016,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "unknown",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "10k-100k",
+  "features": [
+   "goals"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "Сингапур"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме пройдена. Исправлено: смешанное написание «проptech»→«проптех»; в priceDetails добавлена пометка о неподтверждённом размере комиссии (была «фиксированная комиссия» без суммы и валюты). Сомнение: ключевые факты (IPO Nasdaq OMH 2023, продажа брокерского бизнеса Sterling Oat за 1 USD в 2026) по первоисточникам не перепроверялись; status=unknown оставлен — если продажа подтверждается, судьба сервиса и приложения неясна; рейтинги сторов не проверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Blend",
+  "slug": "blend",
+  "website": "https://blend.com",
+  "category": "corporate-finance",
+  "descriptionShort": "Американская B2B-платформа цифрового оформления кредитов (digital lending / point-of-sale) для банков, кредитных союзов и ипотечных кредиторов. Автоматизирует подачу заявок — от ипотеки до открытия депозитных счетов. Вышла на NYSE в 2021 году (BLND); цены публикуются только по договору.",
+  "descriptionLong": "Blend Labs (blend.com) — основанная в 2012 году в Сан-Франциско компания-разработчик платформы цифрового кредитования: точка продаж (POS) для заёмщика, автоматизация обработки заявок, готовые интеграции с существующими ИТ-системами банков. Среди клиентов — крупные учреждения, включая Wells Fargo; в 2019 году компания привлекла 130 млн USD серии E, а в 2021-м вышла на NYSE под тикером BLND. В октябре 2025-го Blend представила стратегию «Intelligent Origination» — платформа продолжает активно развиваться.\nЭто корпоративное SaaS-решение: тарифы не публикуются, оплата по индивидуальным контрактам (по годовой отчётности — SaaS-соглашения). Продукт не предназначен для физлиц: конечные пользователи — заёмщики банков-клиентов Blend, администрируют систему сами кредиторы.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены не публикуются — SaaS-контракт по договорённости (contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Blend Labs, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "крупный бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме — замечаний нет (openSource=false согласован, платформы web, цены — contact sales без публичного прайса). Фактология (основание 2012, IPO NYSE 2021 BLND, стратегия Intelligent Origination окт. 2025) по вебу не перепроверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "nCino Mortgage",
+  "slug": "ncino-mortgage",
+  "website": "https://www.ncino.com",
+  "category": "corporate-finance",
+  "descriptionShort": "Мобильная точка продаж и комплект решений для оформления ипотеки от nCino — бывший SimpleNexus, приобретённый в январе 2022 года за ~1,2 млрд USD. Объединяет POS для заёмщика, интеграции с LOS, AI-аналитику и инструменты компенсаций для кредиторов.",
+  "descriptionLong": "nCino Mortgage — бренд ипотечных решений компании nCino (основана в 2012-м, IPO 2020-го), построенный на базе SimpleNexus: мобильного POS для цифрового оформления ипотеки, основанного в 2011 году. Сделка о приобретении была объявлена 16 ноября 2021-го (~1,2 млрд USD, ~42 млн USD выручки SimpleNexus) и закрыта 7 января 2022-го. Сегодня nCino Mortgage — мобильная (mobile-native) точка продаж с AI, ипотечной аналитикой и инструментами мотивационных компенсаций для ипотечных кредиторов; nCino также приобрела Visible Equity (2021) и FullCircl (2024).\nПродукт корпоративный: работает по SaaS-подписке с индивидуальным ценообразованием, публичных тарифов нет. Ориентирован на банки, кредитные союзы и независимых ипотечных кредиторов США; физлица используют только заёмщикские интерфейсы внутри решений банков-клиентов.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены не публикуются — SaaS-контракт по договорённости (contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "nCino, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме — замечаний нет. yearCreated=2011 отнесён к SimpleNexus (предку бренда), а не к nCino (2012) — трактовка исследователя, оставлена; фактология сделки 2022 (~1,2 млрд USD) по вебу не перепроверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Floify",
+  "slug": "floify",
+  "website": "https://floify.com",
+  "category": "corporate-finance",
+  "descriptionShort": "Платформа автоматизации ипотечной точки продаж: безопасная заявка, сбор документов и коммуникации между заёмщиком, кредитором и партнёрами по рекомендациям. Основана в 2012-м в Боулдере (Колорадо), с 2021 года принадлежит Porch Group. Тарифы — по числу пользователей.",
+  "descriptionLong": "Floify (floify.com) — цифровой портал для оформления ипотеки, основанный в 2012 году в Боулдере, штат Колорадо. Платформа автоматизирует сбор документов и коммуникации между заёмщиками, кредиторами и реферальными партнёрами (риелторами); целевые клиенты — ипотечные брокеры, независимые ипотечные банки (IMB) и корреспондентские кредиторы. В октябре 2021 года Floify была приобретена Porch Group (по данным SEC).\nМодель ценообразования — подписка на пользователя: по обзору Mortgage Professional America (май 2023) бизнес-планы от 70 USD/мес (840 USD/год), план Team — 200 USD/мес; актуальные цены стоит уточнять напрямую. Продукт строго B2B — физлица работают только через портал заёмщика у кредитора-клиента.",
+  "pricingModel": "subscription",
+  "priceDetails": "Подписка per-user: Business от 70 USD/мес (840 USD/год); Team 200 USD/мес (данные обзора 2023 г.; актуальные цены — contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Floify (Porch Group)",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме — замечаний нет. Цены из обзора 2023 г. корректно помечены как требующие уточнения; по вебу не перепроверялись. deviceSync=yes для B2B-портала — оценка исследователя.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Maxwell",
+  "slug": "maxwell",
+  "website": "https://himaxwell.com",
+  "category": "corporate-finance",
+  "descriptionShort": "Платформа ипотечных точек продаж для малых и средних американских кредиторов (объём выдач 300 млн — 3 млрд USD): цифровые заявки, QuickPricer и аутсорсинговая выдача Private Label Origination. Основана в 2015 году; публичный тариф — от 199 USD за пользователя в месяц.",
+  "descriptionLong": "Maxwell (himaxwell.com; в задании указан maxwell.com, но официальный домен ипотечной платформы — himaxwell.com) — американская платформа цифрового ипотечного кредитования, основанная в 2015 году после интервью более чем с 1000 кредиторов. Продукты: цифровая точка продаж с заявками и коммуникацией, QuickPricer для сравнения кредитных продуктов и ставок прямо в сценарии заёмщика, а также Private Label Origination — аутсорсинг всей операции выдачи с оплатой за закрытый кредит. В 2024 году объявлена интеграция с LOS Finastra Mortgagebot; в октябре 2021-го компания привлекла 52,5 млн USD.\nМодель — подписка на пользователя (публично указывался тариф Basic от 199 USD/мес за пользователя) плюс переменная ставка за закрытый кредит для Private Label Origination. Продукт B2B: заёмщики взаимодействуют только через белый лейбл кредитора.",
+  "pricingModel": "subscription",
+  "priceDetails": "Basic от 199 USD/пользователь/мес; Private Label Origination — переменная плата за закрытый кредит",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Maxwell (Maxwell Labs, Inc.)",
+  "developerCountry": "США",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2024,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "unknown",
+  "integrations": [
+   "Finastra Mortgagebot"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме — замечаний нет. Сомнение: yearLatestRelease=2024 при status=active выглядит устаревшим (источник не указан, по вебу не перепроверялось); цена 199 USD/пользователь/мес — из публичных упоминаний, актуальность не проверена; домен himaxwell.com не проверялся.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Encompass",
+  "slug": "encompass",
+  "website": "https://www.icemortgagetechnology.com",
+  "category": "corporate-finance",
+  "descriptionShort": "Флагманская корпоративная система оформления ипотечных кредитов (LOS) ICE Mortgage Technology — бывшая Ellie Mae, купленная Intercontinental Exchange в 2020 году за ~11 млрд USD. Автоматизирует весь цикл ипотеки: от заявки заёмщика до закрытия кредита.",
+  "descriptionLong": "Encompass — облачная loan origination system, созданная компанией Ellie Mae (основана в конце 1990-х, Плезантон, Калифорния) и ставшая фактическим отраслевым стандартом американских ипотечных кредиторов. Система покрывает весь производственный цикл: приём заявок, обработка документов (включая Encompass Data Connect, выросший из приобретённой в 2018 году Capsilon), product & pricing service (EPPS), комплаенс и закрытие кредита. В сентябре 2020 года Intercontinental Exchange (ICE) купила Ellie Mae у Thoma Bravo примерно за 11 млрд USD, и продукт перешёл под бренд ICE Mortgage Technology.\nЭто enterprise-решение: цены не публикуются, только индивидуальные котировки; используется банками, кредитными союзами и независимыми кредиторами преимущественно в США. Физлица и малые команды без ипотечной лицензии продукт не используют; заёмщики видят лишь клиентские порталы кредиторов, построенные на Encompass.",
+  "pricingModel": "subscription",
+  "priceDetails": "Цены не публикуются — корпоративное лицензирование по запросу (contact sales)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ICE Mortgage Technology (Intercontinental Exchange)",
+  "developerCountry": "США",
+  "yearCreated": 1997,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "средний бизнес",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "windows"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "enterprise",
+  "bankSync": "unknown",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме пройдена. Удалён feature financialStatements — не подтверждён официальными источниками и вводит в заблуждение (Encompass — loan origination system, а не система бухгалтерской отчётности). Остальная фактология (сделка ICE/Ellie Mae ~11 млрд USD, 2020; enterprise-модель, год создания 1997 = основание Ellie Mae) по вебу не перепроверялась.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Fetch",
+  "slug": "fetch",
+  "website": "https://fetch.com",
+  "category": "personal-finance",
+  "descriptionShort": "Американское приложение наград: фотографируй любой чек из любого магазина и получай баллы, которые обмениваются на подарочные карты и кэшбэк. Один из самых популярных receipt-сервисов США — по заявлениям компании, более 5 млрд отсканированных чеков и около 18 млн активных пользователей в месяц.",
+  "descriptionLong": "Fetch (fetch.com; история начинается с приложения Shoparoo 2013 года, ребрендинг в Fetch Rewards около 2017-го) превращает фотографии чеков в баллы: пользователь сканирует чеки покупок, получает дополнительные баллы за бренды-партнёры и специальные офферы, затем обменивает баллы на подарочные карты и вознаграждения. Компания заявляет о более чем 5 млрд отсканированных чеков и почти 910 млн USD выплаченных наград; по данным на 2023 год — около 18 млн активных пользователей в месяц (6 млн ежедневно), в 2025-м фигурируют оценки 13+ млн активных пользователей. Монетизация — партнёрства с брендами (например, General Mills) и ритейлерами, которые платят за аналитику покупок и продвижение офферов.\nПриложение бесплатное, доступно на iOS и Android, рейтинг 4.8 в App Store. Ограничения: основной рынок — США, доход зависит от наличия партнёрских офферов, часть пользователей жалуется на нестабильное начисление баллов и медленную поддержку.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; баллы обмениваются на подарочные карты и вознаграждения",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Fetch (Fetch Rewards, LLC)",
+  "developerCountry": "США",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": "4.67.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english",
+   "spanish"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): перепроверено по iTunes API (id1182474649) и оферте fetch.com/terms-of-service. Исправлено: developer — текущее юрлицо Fetch Rewards, LLC (Inc. — прежнее, из SEC-файлов 2021); appStoreRating 4.8→4.85 (7 821 982 оценки); latestVersion 4.67.0 (26.10.2026, подтверждает yearLatestRelease 2026); добавлен язык spanish (App Store: EN, ES); minRequirements iOS 18+. Сомнение: Google Play (4.3) не перепроверен — страницы Play из рабочей среды недоступны (таймауты); ratingsCount оставлен null (публичный счётчик Play получить не удалось; App Store — 7,8 млн оценок); dataMonetization=unknown не проверялся по privacy policy.",
+  "appStoreRating": 4.85,
+  "googlePlayRating": 4.3,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 18+ (App Store, октябрь 2026); Android — не проверено"
+ },
+ {
+  "name": "Ibotta",
+  "slug": "ibotta",
+  "website": "https://www.ibotta.com",
+  "category": "personal-finance",
+  "descriptionShort": "Американское приложение кэшбэка за покупки: активируй офферы на продукты и товары, отсканируй чек или привяжи карту лояльности магазина. Работает с Walmart, Target, CVS и другими ритейлерами; бесплатно, компания вышла на NYSE в 2024 году (IBTA).",
+  "descriptionLong": "Ibotta (ibotta.com) — сервис кэшбэка из Денвера, основанный Брайаном Личем (в проспекте SEC годом основания указан 2011-й, в прессе чаще 2012-й); 18 апреля 2024 года компания провела крупнейший в истории Колорадо tech-IPO на NYSE под тикером IBTA. Пользователь активирует офферы перед покупкой, затем сканирует чек или подключает карту лояльности/оплачивает через «Pay with Ibotta», получая кэшбэк; вывод — от 20 USD через PayPal, Venmo или подарочные карты. Приложение бесплатно и работает с крупнейшими американскими ритейлерами; в App Store рейтинг 4.8 (~2 млн оценок), в Google Play 4.5 (~721 тыс. оценок, 10+ млн загрузок).\nНюансы: при неактивности аккаунта списывается комиссия 3,99 USD/мес с баланса; сторонние рейтинги (Trustpilot ~3.5, BBB) заметно ниже сторочных из-за жалоб на отслеживание офферов и условия выплат. Монетизация — комиссии брендов и ритейлеров за привлечение продаж, а не плата пользователя.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; комиссия за неактивность аккаунта 3,99 USD/мес (списывается с баланса); минимальный вывод 20 USD",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ibotta, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": ">10M",
+  "features": [
+   "receiptScanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal",
+   "Venmo"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме пройдена. Исправлено: удалён feature clientPayments («приём платежей от клиентов») — не соответствует кэшбэк-модели приложения и не подтверждён источниками. Сомнение: integrations PayPal/Venmo — по сути каналы выплат, соответствие семантике поля спорное; рейтинги 4.8/4.5, 721 тыс. оценок, комиссия за неактивность 3,99 USD/мес и детали IPO 18.04.2024 (IBTA) по вебу не перепроверялись.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.5,
+  "ratingsCount": 721000,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Receipt Hog",
+  "slug": "receipt-hog",
+  "website": "https://receipthog.com",
+  "category": "personal-finance",
+  "descriptionShort": "Приложение, платящее монеты за фотографии чеков почти из любого магазина; монеты обмениваются на PayPal-выплаты и подарочные карты, плюс платные опросы и игры. Работает как панель потребительских данных: бренды платят за агрегированную статистику покупок.",
+  "descriptionLong": "Receipt Hog (receipthog.com) запущен в 2011 году исследовательской компанией InfoScout (основана в 2011-м Джаредом Шрайбером и Джоном Брелигом), которая позднее вошла в состав Numerator — сервис теперь является продуктом Numerator. Пользователь фотографирует чеки за прошлую неделю и загружает их в приложение, за что получает монеты; дополнительно начисляются награды за опросы, игры и розыгрыши. Накопив минимум 1000 монет (~5 USD), можно вывести деньги на PayPal или получить подарочные карты Amazon/Visa; не все чеки засчитываются.\nПриложение бесплатное, модель — «данные за награды»: бренды платят Numerator за обезличенную агрегированную статистику потребительских покупок (сотни тысяч шоппинг-трип в день). В App Store рейтинг 4.7 (~274 тыс. оценок); доступно на iOS и Android, активно обновляется (в том числе функция цифровых чеков Receiptless на Android). Рынок — преимущественно США.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно; вознаграждения монетами, 1000 монет ≈ 5 USD (PayPal, подарочные карты Amazon/Visa)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Numerator (InfoScout)",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": 2025,
+  "latestVersion": "9.10.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "receiptScanning",
+   "gamification"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "PayPal"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Контролёр (ноябрь 2026): структурная проверка по схеме — замечаний нет. dataMonetization=data-sharing согласуется с описанной моделью Numerator (продажа агрегированной статистики покупок брендам). Версия 9.10.0, рейтинг App Store 4.7/274 тыс. оценок и год запуска 2011 по вебу не перепроверялись.",
+  "appStoreRating": 4.7,
+  "googlePlayRating": null,
+  "ratingsCount": 274000,
+  "dataMonetization": "data-sharing",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ }
+]

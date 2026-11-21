@@ -1,0 +1,711 @@
+[
+  {
+    "name": "Enpara.com",
+    "slug": "enpara-com",
+    "website": "https://www.enpara.com",
+    "category": "payments",
+    "descriptionShort": "Enpara.com — цифровой банк QNB в Турции, работающий полностью онлайн без отделений. Предоставляет бесплатные переводы EFT/FAST/Havale, бесплатные карты и мультивалютные счета через мобильное приложение Enpara Bank Cep Şube. Ориентирован на розничных клиентов, для которых важны нулевые комиссии за повседневные операции.",
+    "descriptionLong": "Enpara.com запущен 5 октября 2012 года как первый полностью цифровой банк Турции и входит в группу QNB (QNB Finansbank); в 2025–2026 годах бренд трансформируется в Enpara Bank A.Ş. Через приложение открывается счёт, выпускается бесплатная карта, ведутся мультивалютные счета (включая SWIFT-переводы в валюте), оплачиваются счета. Ключевое преимущество — отсутствие комиссий за основные операции: EFT, FAST, Havale и переводы по «Kolay Adres» бесплатны. Данные хранятся в облачном аккаунте банка. Ограничения: работа только с турецким рынком (в 2025 году прошла обязательная смена IBAN, сопровождавшаяся сбоями в FAST-переводах), интерфейс ориентирован на турецких пользователей. Рейтинги и число оценок в сторах на дату заполнения не проверены (страницы Google Play недоступны из окружения).",
+    "pricingModel": "free",
+    "priceDetails": "Переводы EFT/FAST/Havale и выпуск карты — бесплатно; SWIFT и отдельные операции — по тарифам банка",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "QNB (Enpara Bank A.Ş.)",
+    "developerCountry": "Турция",
+    "yearCreated": 2012,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "türkçe"
+    ],
+    "regions": [
+      "Турция"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме (scripts/qc_b016_check.js) — поля, типы, allowedValues, features, slug/URL — ок; противоречий (openSource/platforms/валюта) нет. Веб-проверка не проводилась. Сомнения: yearLatestRelease=2026 без источника в записи; рейтинги и счётчик оценок null (исследователь отметил недоступность сторов).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Wio",
+    "slug": "wio",
+    "website": "https://www.wio.io",
+    "category": "payments",
+    "descriptionShort": "Wio — цифровой банк из ОАЭ (Абу-Даби), запущенный в сентябре 2022 года как «платформенный банк». Предлагает персональные счета с мультивалютностью и кэшбэком (Wio Personal) и бизнес-счета по подписке (Wio Business). Продукт ориентирован на резидентов ОАЭ — от физлиц до малого и среднего бизнеса.",
+    "descriptionLong": "Wio Bank P.J.S.C официально запущен 13 сентября 2022 года при поддержке ADQ; уже в первый полный год банк сообщил о прибыльности, а за три года собрал активы около AED 61 млрд. Wio Personal — бесплатный счёт с виртуальными и физическими картами, мультивалютными счетами, нулевой FX-комиссией, кэшбэком до 2% и сберегательными продуктами с повышенной ставкой; доступен и веб-клиент (Wio for Web). Wio Business — платформа для фрилансеров и компаний с тарифами Grow (~99 AED/мес) и Boost (~249 AED/мес). Данные синхронизируются через облачный аккаунт банка. Ограничения: полноценная работа в основном для резидентов ОАЭ; пользователи отмечают условия и ограничения по сберегательным ставкам и переменчивость тарифов.",
+    "pricingModel": "freemium",
+    "priceDetails": "Wio Personal — бесплатно; Wio Business: Grow ~99 AED/мес, Boost ~249 AED/мес",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Wio Bank P.J.S.C",
+    "developerCountry": "ОАЭ",
+    "yearCreated": 2022,
+    "yearLatestRelease": 2026,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "фрилансеры",
+      "малый бизнес",
+      "средний бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency",
+      "goals",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Сомнения: appStoreRating=4.8 не перепроверена; цены тарифов Grow/Boost указаны как приблизительные («~99/~249 AED»), точные цифры не подтверждены.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Liv.",
+    "slug": "liv",
+    "website": "https://www.liv.me",
+    "category": "payments",
+    "descriptionShort": "Liv. — цифровой банк Emirates NBD в ОАЭ, запущенный 2 февраля 2017 года как первый digital-only банк страны. Счёт открывается в приложении по номеру телефона и Emirates ID; доступны карты, цели-копилки Goal Accounts и депозиты. Приложение Liv X позиционируется как «lifestyle banking» для молодой аудитории.",
+    "descriptionLong": "Liv. от Emirates NBD нацелен на millennials: открытие счёта за минуты, мультивалютные карты (AED, USD, GBP, EUR, CAD и другие), переводы, программы привилегий и Goal Accounts под 4% годовых. К 2022 году банк сообщил о более чем 370 000 клиентов (~8% банковской аудитории ОАЭ), 80% новых аккаунтов приходилось на реферальную программу; в 2023 году продукт был обновлён, а приложение переработано в Liv X. Данные хранятся в облаке Emirates NBD и синхронизируются между устройствами; поддержка — через WhatsApp и голосовой канал. Ограничения: работает в основном для резидентов ОАЭ; рейтинг в App Store заметно варьируется по странам (4.4–5.0 в разных сторах).",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатный счёт и карта; Goal Accounts под 4% годовых",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Emirates NBD Bank P.J.S.C",
+    "developerCountry": "ОАЭ",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "100k-1M",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency",
+      "goals"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Сомнения: appStoreRating оставлен null при упомянутом в описании разбросе 4.4–5.0 по сторам — решение корректно, но численность 370 тыс. клиентов (2022) могла устареть.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat",
+      "phone"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Mashreq Neo",
+    "slug": "mashreq-neo",
+    "website": "https://www.mashreqneo.com",
+    "category": "payments",
+    "descriptionShort": "Mashreq Neo — онлайн-банк Mashreq Bank (старейшего частного банка ОАЭ), запущенный в октябре 2017 года как первый full-service digital-only банк страны. Счёт открывается онлайн без минимального остатка; доступны текущие, сберегательные, детские и мультивалютные счета. Ориентирован на резидентов ОАЭ и Египта.",
+    "descriptionLong": "Mashreq NEO предлагает открытие счёта за несколько минут (с 2021 года — сканированием Emirates ID), нулевые FX-комиссии на счёте NEO, бесплатные переводы в ряд стран, сберегательные счета (включая noon Savings) без минимального остатка и уровень NEO PLUS (при зарплате от AED 10 000 или остатке от AED 50 000) с повышенными ставками; есть исламские варианты (Al Islami NEO). Данные хранятся в облачном аккаунте банка. Важное ограничение: отдельное приложение Mashreq Neo выведено из эксплуатации — клиентов перевели на объединённое приложение Mashreq UAE (Digital Banking), где NEO существует как продуктовая линейка; актуальные рейтинги относятся к приложению Mashreq UAE (~4.7 в сторах).",
+    "pricingModel": "free",
+    "priceDetails": "Открытие счёта бесплатно, без минимального остатка; NEO PLUS — при зарплате от 10 000 AED или остатке от 50 000 AED",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Mashreq Bank (Mashreqbank PSC)",
+    "developerCountry": "ОАЭ",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "discontinued",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers",
+      "multiCurrency",
+      "goals"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "ОАЭ",
+      "Египет"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме (scripts/qc_b016_check.js: поля, типы, allowedValues, features, форматы slug/URL — ок). Исправлено противоречие: status=active при собственном описании вывода приложения из эксплуатации; веб-проверка подтвердила слияние в приложение Mashreq UAE в январе 2024 (thebrandberries.com, 10.01.2024), бренд NEO сохраняется как линейка. yearLatestRelease/latestVersion не определены; рейтинги и тарифы NEO PLUS по вебу не перепроверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Zand",
+    "slug": "zand",
+    "website": "https://www.zand.ae",
+    "category": "payments",
+    "descriptionShort": "Zand — полностью цифровой банк ОАЭ с банковской лицензией Центробанка ОАЭ (получена в июле 2022 года), обслуживающий и розничных, и корпоративных клиентов. Розничное приложение предлагает счета, карты и инструменты управления личными финансами. Позиционируется как первый в регионе AI-ориентированный цифровой банк.",
+    "descriptionLong": "Zand основан в 2018 году в Дубае (как venture под Eradah Capital) и стал первым независимым цифровым банком ОАЭ с лицензией на розничный и корпоративный бизнес; первые клиенты подключены после получения полной лицензии в июле 2022 года, бизнес-платформа Yuze запущена в 2022 году. Розничное приложение включает счета, карты, займы и инструменты личных финансов; корпоративное приложение доступно для авторизации и подтверждения операций. В 2025 году Zand получил инвестиционный рейтинг BBB+ (Stable) от Fitch и первым в ОАЭ запустил Digital Asset Custody для корпоративных и институциональных клиентов. Данные хранятся в облаке банка; для розничных клиентов за пределами ОАЭ сервис недоступен. Цены и тарифы на дату заполнения публично не подтверждены.",
+    "pricingModel": "unknown",
+    "priceDetails": null,
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Zand Bank PJSC",
+    "developerCountry": "ОАЭ",
+    "yearCreated": 2022,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "малый бизнес",
+      "крупный бизнес"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "unknown",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": null,
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic"
+    ],
+    "regions": [
+      "ОАЭ"
+    ],
+    "verificationNotes": "Контролёр: веб-проверка 2026-11-01. Разработчик подтверждён (ZAND BANK P.J.S.C. в Google Play, адрес Emaar Square, Дубай), домен zand.ae совпадает с контактами (@zand.ae), приложения есть в App Store (Zand Corporate id1641236382, Zand Wealth, Zand Business) и Google Play (ae.zand.corpapp) — android/ios подтверждены. Запуск банка в июле 2022 подтверждён карточкой App Store; yearCreated=2022 оставлено. openSource=false, тарифы на сайте не публикуются — unknown оставлено. Сомнения: главная zand.ae извне отдаёт заглушку «Zand is coming» (вероятно, гео-зависимый контент или устаревший кэш); лицензия выдана 30.06.2022 (в записи «июль 2022» — по пресс-релизам); розничный фокус сместился в сторону wealth/corporate (персональное приложение сейчас «Zand Wealth»).",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "ila Bank",
+    "slug": "ila-bank",
+    "website": "https://www.ilabank.com",
+    "category": "payments",
+    "descriptionShort": "ila Bank — мобильный digital-only банк Bank ABC в Бахрейне, запущенный 24 ноября 2019 года как первый mobile-only банк региона. Счёт, карты и вклады открываются полностью из приложения по одному документу и селфи. Ориентирован на розничных клиентов Бахрейна (позднее расширился, в т.ч. на Иорданию).",
+    "descriptionLong": "ila Bank работает на базе Bank ABC, ведущего международного банка MENA: открытие счёта требует только ID и селфи, внутри приложения доступны счёт, карты (включая Mastercard), сбережения и вклады, а бахрейнская команда поддержки отвечает круглосуточно. Банк отмечен наградами: «Fastest-Growing Digital Bank in MENA Central – 2023» по версии Mastercard и «Best Consumer Digital Bank in Bahrain» (Euromoney Awards for Excellence 2025). Рейтинги приложения заявлены на уровне 4.5/5 в App Store и 4.6/5 в Google Play. Данные хранятся в облачном аккаунте банка. Ограничения: полноценное обслуживание — для резидентов рынков присутствия (Бахрейн и соседние страны).",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатный счёт и карты",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Bank ABC (Arab Banking Corporation)",
+    "developerCountry": "Бахрейн",
+    "yearCreated": 2019,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "unknown",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "arabic",
+      "english"
+    ],
+    "regions": [
+      "Бахрейн",
+      "MENA"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Сомнения: рейтинги 4.5 (App Store) и 4.6 (Google Play) взяты из описания и не перепроверены по сторам.",
+    "appStoreRating": 4.5,
+    "googlePlayRating": 4.6,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "chat"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "STC Bank",
+    "slug": "stc-pay",
+    "website": "https://stcpay.com.sa",
+    "category": "payments",
+    "descriptionShort": "stc pay — саудовский цифровой кошелёк, запущенный в конце 2018 года компанией stc Group и позднее преобразованный в STC Bank с полной цифровой банковской лицензией SAMA. Обеспечивает платежи, переводы в ~200 стран (партнёрство с Western Union), оплату счетов и карту. Приложение переименовано в STC Bank.",
+    "descriptionLong": "stc pay стартовал в 2018 году как цифровой кошелёк с международными переводами через Western Union; в ноябре 2020 года Western Union вложил $200 млн при оценке $1.3 млрд, а число пользователей достигло 4.5 млн — крупнейший мобильный кошелёк Ближнего Востока на тот момент; позже заявлялось о более чем 8 млн зарегистрированных пользователей. Продукт получил полную цифровую банковскую лицензию от Saudi Central Bank (SAMA) и работает как STC Bank (приложение sa.com.stcbank). Возможности: переводы, платежи, разделение счетов, снятие без карты, международные переводы; в App Store (саудовский стор) рейтинг 4.8 при ~487 тыс. оценок (на 11.2025–2026; в US-сторе ~4.7 и ~45 тыс.). Ограничения: работает только на рынке Саудовской Аравии; пользователи отмечают сложный UX и проблемы поддержки; точные комиссии за переводы — по тарифам банка.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатный кошелёк/счёт; комиссии за международные переводы — по тарифам банка",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "STC Bank Closed Joint Stock Company (в App Store провайдер — Saudi Digital Payments Company)",
+    "developerCountry": "Саудовская Аравия",
+    "yearCreated": 2018,
+    "yearLatestRelease": 2025,
+    "latestVersion": "1.1.71",
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [
+      "Western Union",
+      "Visa"
+    ],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english",
+      "arabic",
+      "filipino",
+      "hindi"
+    ],
+    "regions": [
+      "Саудовская Аравия"
+    ],
+    "verificationNotes": "Контролёр: веб-проверка 2026-11-01. Карточка App Store (apps.apple.com/sa/app/stc-bank/id6458546150): имя «STC Bank», провайдер Saudi Digital Payments Company, рейтинг 4.8/487K оценок (SA-стор; ранее в записи 4.7/45K из US-стора — исправлено), языки EN/AR/Filipino/Hindi, iOS 14.0+, версия 1.1.71 (последняя датированная — 14/12/2025). Google Play: package sa.com.stcbank — android подтверждён. Переименование stc pay -> STC Bank и лицензия SAMA подтверждены поиском; openSource=false, модели монетизации не заявлены. Сомнения: страница App Store могла быть кэшем (даты релизов декабря 2025); счётчик оценок зависит от стора; сайт stcpay.com.sa напрямую не открылся (таймаут), домен не перепроверен.",
+    "appStoreRating": 4.8,
+    "googlePlayRating": null,
+    "ratingsCount": 487000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": null,
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": "iOS 14.0+"
+  },
+  {
+    "name": "Chime",
+    "slug": "chime",
+    "website": "https://www.chime.com",
+    "category": "payments",
+    "descriptionShort": "Chime — крупнейший необанк США, запустивший сервис в 2014 году (основан в 2012–2013). Предлагает бесплатный счёт с картой Chime Debit, ранний доступ к зарплате (Direct Deposit), автоматические сбережения и карту Credit Builder для построения кредитной истории. Работает без ежемесячных комиссий и минимальных остатков.",
+    "descriptionLong": "Chime (основатели Chris Britt и Ryan King) начал обслуживание в 2014 году и вырос до ~7 млн членов к началу 2024 года и ~8.7 млн активных членов к 2025 году (~25 млн регистраций за всё время); в 2025 году компания провела IPO. Основные продукты: чековый счёт с ранним прямым депозитом, автоматические сбережения (округления и переводы), карта Chime Credit Builder для построения кредитной истории, сервис SpotMe (овердрафт без штрафов) и MyPay (аванс до зарплаты). Счета открываются через партнёрские банки (FDIC-страхование через банки-партнёры); модель — бесплатный базовый сервис с опциональными чаевыми/платными ускорениями. Данные синхронизируются через облачный аккаунт. Ограничения: полный функционал — только для резидентов США с американским адресом.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатный счёт и карта, без ежемесячных комиссий и минимального остатка; SpotMe — опциональные чаевые; ускоренный доступ к авансу MyPay — платная опция",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Chime Financial, Inc.",
+    "developerCountry": "США",
+    "yearCreated": 2014,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "goals",
+      "p2pTransfers",
+      "expenseTracking"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Ключевые факты (запуск 2014, IPO 2025, ~8.7 млн активных членов) соответствуют общеизвестным данным; userScale=1M-10M согласован с 8.7 млн.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Varo Bank",
+    "slug": "varo-bank",
+    "website": "https://www.varomoney.com",
+    "category": "payments",
+    "descriptionShort": "Varo Bank — первый в США необанк с полной национальной банковской лицензией (OCC одобрила её 31 июля 2020 года, банк открылся 1 августа 2020). Приложение Varo появилось ещё в июне 2017 года как Varo Money в партнёрстве с The Bancorp Bank. Предлагает счёт, сбережения с высоким APY и авансы до зарплаты.",
+    "descriptionLong": "Varo Money запустил приложение в июне 2017 года (дебетовая карта, прямой депозит, оплата счетов через The Bancorp Bank); 1 августа 2020 года начал работу Varo Bank, N.A. — первый американский consumer-fintech с собственной full-service национальной лицензией, что позволило страховать вклады FDIC напрямую. Продукты: Varo Bank Account, Varo Savings с повышенной APY-ставкой, Varo Believe (карта для построения кредита), авансы до зарплаты (Varo Advance). К середине 2021 года — почти 3 млн членов (с ~1 млн годом ранее); компания известна и крупными убытками (~$875 млн с момента получения лицензии). Данные хранятся в облачном аккаунте банка. Ограничения: только для резидентов США; часть функций (повышенная ставка, крупные авансы) доступна при выполнении условий по активности.",
+    "pricingModel": "free",
+    "priceDetails": "Бесплатный счёт и сбережения; Varo Advance/Believe — по тарифам банка (точные цены на дату заполнения не проверены)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Varo Bank, N.A.",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "goals",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Сомнения: цены Varo Advance/Believe помечены исследователем как непроверенные; userScale=1M-10M опирается на ~3 млн членов (2021) — цифра могла измениться.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Current",
+    "slug": "current",
+    "website": "https://current.com",
+    "category": "payments",
+    "descriptionShort": "Current — американский необанк (fintech-компания основана в 2015 году Стюартом Соппом), первый продукт — подростковая дебетовая карта — вышел в мае 2017 года. Сейчас это счёт для повседневных трат: ранний директ-депозит, овердрафт без штрафов, сберегательные «поды» и подростковые аккаунты.",
+    "descriptionLong": "Current начинался в 2017 году с подростковой дебетовой карты под родительским контролем, в 2019 году запустил полноценный личный счёт с картой и бесплатными сниманиями в сети 55 000+ банкоматов, позже добавил Build Card (кредитостроитель) и early paycheck. Компания сообщала о 4+ млн членов к 2021 году и 6+ млн пользователей позже; рейтинги приложения — 4.8 в App Store (~197 тыс. оценок) и 4.4 в Google Play (~180 тыс. оценок). Счета открываются через банки-партнёры (FDIC-страхование); модель — бесплатный базовый план плюс платная премиум-подписка. Данные синхронизируются через облачный аккаунт. Ограничения: только для резидентов США; точные цены премиум-подписки на дату заполнения публично не подтверждены.",
+    "pricingModel": "freemium",
+    "priceDetails": "Бесплатный базовый план; платная премиум-подписка (точные цены на дату заполнения не подтверждены)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Current (Current Finance, LLC)",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица",
+      "пары и семьи"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "goals",
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "shared",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Сомнения: рейтинги 4.8/4.4 и счётчики оценок (197 тыс./180 тыс.) не перепроверены по сторам; цена премиум-подписки не подтверждена (помечено исследователем).",
+    "appStoreRating": 4.8,
+    "googlePlayRating": 4.4,
+    "ratingsCount": 180000,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Dave",
+    "slug": "dave",
+    "website": "https://dave.com",
+    "category": "payments",
+    "descriptionShort": "Dave — американский необанк, основанный в 2017 году Джейсоном Уилком и известный прежде всего сервисом ExtraCash — авансами до $500 без процентов и проверки кредита. Также предлагает счёт и карту без минимального остатка и овердрафт-комиссий, инструменты построения кредита и поиска подработки. К июню 2021 года — 10 млн клиентов, позже заявлялось о 14+ млн членов.",
+    "descriptionLong": "Dave стартовал в 2017 году как приложение против банковских овердрафт-штрафов; в июне 2021 года объявил о 10 млн клиентов и выходе на биржу (SPAC-слияние, 2022). Ключевой продукт ExtraCash даёт авансы $25–$500 (обычно одобрение за ~5 минут, без кредитной проверки, процентов и штрафов за просрочку; опциональные чаевые и плата за мгновенную доставку); также есть банковский счёт и карта Dave (банковские услуги — через банк-партнёр, страхование FDIC), Side Hustle (поиск подработки) и инструменты построения кредита. Компания публична (NASDAQ: DAVE); в рекламе фигурируют 14+ млн членов. Ограничения: только США; доступные суммы ExtraCash индивидуальны и не гарантированы; базовая подписка Dave стоит $1/мес.",
+    "pricingModel": "freemium",
+    "priceDetails": "Подписка Dave $1/мес; ExtraCash $25–$500 (опциональные чаевые; плата за мгновенный перевод); без процентов и штрафов за просрочку",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Dave Inc. (Dave Operating LLC)",
+    "developerCountry": "США",
+    "yearCreated": 2017,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": "1M-10M",
+    "features": [
+      "p2pTransfers"
+    ],
+    "cashflowForecast": "no",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр: проверка по схеме — ок, противоречий нет. Веб-проверка не проводилась. Сомнения: googlePlayRating=4.8 не перепроверена; подписка $1/мес соответствует давним данным Dave, актуальность не проверена.",
+    "appStoreRating": null,
+    "googlePlayRating": 4.8,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": null,
+    "minRequirements": null
+  },
+  {
+    "name": "Albert",
+    "slug": "albert",
+    "website": "https://albert.com",
+    "category": "payments",
+    "descriptionShort": "Albert — американский «финансовый ассистент-необанк», запущенный в 2016 году: объединяет бюджетирование, сбережения, счёт с картой (Albert Cash) и инвестиции (Albert Invest) в одном приложении. Платная подписка Albert Genius открывает доступ к советам и расширенным функциям. Авансы до зарплаты — от $25 до $1000.",
+    "descriptionLong": "Albert стартовал в 2016 году как приложение с ИИ-помощником для бюджетирования и сбережений; в августе 2021 года запустил банковский продукт Albert Cash (карта и счёт, страхование FDIC через банк-партнёр), позже — Albert Invest и авансы до $1000 (по данным Google Play, без обязательной подписки). Платные тарифы (включая Albert Genius) стоят $19.99–$39.99/мес при 30-дневном пробном периоде и включают персональные рекомендации и расширенные инструменты; исторически использовалась модель «pay-what's-fair» от $4/мес. Данные синхронизируются через облачный аккаунт. Ограничения: только для резидентов США; меняющаяся и относительно высокая цена подписки вызывает жалобы пользователей; на официальном сайте заявлено о более чем 10 млн пользователей.",
+    "pricingModel": "freemium",
+    "priceDetails": "Платные тарифы $19.99–$39.99/мес (30 дней бесплатно); авансы $25–$1000 (без обязательной подписки)",
+    "openSource": false,
+    "license": null,
+    "sourceUrl": null,
+    "developer": "Albert Corporation",
+    "developerCountry": "США",
+    "yearCreated": 2016,
+    "yearLatestRelease": null,
+    "latestVersion": null,
+    "status": "active",
+    "audience": [
+      "физлица"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userScale": ">10M",
+    "features": [
+      "budgeting",
+      "goals",
+      "investmentTracking"
+    ],
+    "cashflowForecast": "partly",
+    "e2eEncryption": "unknown",
+    "deviceSync": "yes",
+    "multiUser": "no",
+    "bankSync": "no",
+    "integrations": [],
+    "dataExport": "unknown",
+    "api": "unknown",
+    "languages": [
+      "english"
+    ],
+    "regions": [
+      "США"
+    ],
+    "verificationNotes": "Контролёр: веб-проверка 2026-11-01 по albert.com/pricing — тарифы $19.99–$39.99/мес, пробный период 30 дней, Instant Advance $25–$1000 без обязательной подписки (подтверждено, запись была верна), banking через Stride Bank N.A. (FDIC). Исправлено: userScale unknown -> >10M (заявление сайта «10 million+»), добавлен pricingUrl, уточнены формулировки о тарифах и пользователях. Сомнения: «10 million+» — заявление разработчика без независимого подтверждения; точное разбиение тарифов (Basic/Standard/Genius) и актуальные рейтинги в сторах не проверялись.",
+    "appStoreRating": null,
+    "googlePlayRating": null,
+    "ratingsCount": null,
+    "dataMonetization": "unknown",
+    "dataStorage": "cloud",
+    "certifications": null,
+    "supportChannels": [
+      "help-center"
+    ],
+    "importFormats": [],
+    "pricingUrl": "https://albert.com/pricing",
+    "minRequirements": null
+  }
+]

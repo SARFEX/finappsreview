@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1065282227"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-1065282227');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features — SenticMoney</title>
+    <meta name="description" content="Every SenticMoney feature and which tier it is on. Free has no time limit. Standard is $39 a year.">
+    <link rel="canonical" href="https://senticmoney.com/features">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <style>
+        /* Font Awesome font-display override for better performance */
+        @font-face {
+            font-family: 'Font Awesome 6 Free';
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'Font Awesome 6 Brands';
+            font-display: swap;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #10B981;
+            --secondary-color: #059669;
+            --accent-color: #34D399;
+            --dark-bg: #064E3B;
+            --text-dark: #1F2937;
+            --text-light: #6B7280;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+        
+        /* Navigation */
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-dark);
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+
+                .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 82px;
+            left: 0;
+            right: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 999;
+            flex-direction: column;
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out;
+        }
+
+                .mobile-menu.active {
+            display: flex;
+            max-height: 660px;
+        }
+
+                .mobile-menu-logo {
+            display: none;
+        }
+
+        
+
+                .mobile-menu a {
+            font-size: 1rem;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 1rem 2rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+                .mobile-menu a:hover {
+            background: #f8f8f8;
+            color: var(--primary-color);
+            padding-left: 2.5rem;
+        }
+
+                .mobile-menu a i {
+            width: 20px;
+            text-align: center;
+            font-size: 1rem;
+            color: var(--primary-color);
+        }
+
+                .mobile-menu .close-btn {
+            display: none;
+        }
+
+        
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            color: var(--text-dark);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .hero .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+
+        /* Feature Showcase Section */
+        .feature-showcase {
+            padding: 5rem 2rem;
+        }
+
+        .feature-showcase .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 6rem;
+        }
+
+        .feature-row.reverse {
+            direction: rtl;
+        }
+
+        .feature-row.reverse > * {
+            direction: ltr;
+        }
+
+        .feature-text h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .feature-text p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .feature-text ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-text ul li {
+            padding: 0.5rem 0;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .feature-text ul li i {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .feature-screenshot {
+            position: relative;
+        }
+
+        .feature-screenshot img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-screenshot img:hover {
+            transform: scale(1.02);
+        }
+
+        .feature-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+        }
+
+        /* More Features Grid */
+        .more-features {
+            padding: 5rem 2rem;
+            background: #f9fafb;
+        }
+
+        .more-features .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .more-features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--text-dark);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+
+        .feature-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .feature-card-content {
+            padding: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            color: var(--text-dark);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: white;
+            color: var(--primary-color);
+        }
+        
+        .btn-primary:hover {
+            background: #f0f0f0;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 3rem 2rem 1rem;
+        }
+        
+        footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section a:hover {
+            color: var(--primary-color);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-caption {
+            color: white;
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            z-index: 10001;
+        }
+
+        .lightbox-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: rotate(90deg);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .feature-row {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .feature-row.reverse {
+                direction: ltr;
+            }
+
+            .feature-screenshot {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-text h2 {
+                font-size: 1.8rem;
+            }
+
+            .lightbox {
+                padding: 1rem;
+            }
+
+            .lightbox-content img {
+                max-height: 70vh;
+            }
+
+            .lightbox-close {
+                top: 0.5rem;
+                right: 0.5rem;
+                width: 45px;
+                height: 45px;
+                font-size: 1.25rem;
+            }
+
+            .lightbox-caption {
+                font-size: 1rem;
+            }
+        }
+        /* Nav CTA (canonical nav, 2026-09-12) */
+        nav .container,
+        nav .nav-container {
+            gap: 1.5rem;
+        }
+
+        .nav-links {
+            margin-left: auto;
+        }
+
+        .nav-cta {
+            display: inline-block;
+            padding: 0.6rem 1.25rem;
+            border-radius: 8px;
+            background: #064E3B;
+            color: white;
+            border: 2px solid #064E3B;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: #059669;
+            border-color: #059669;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .nav-cta {
+                display: none;
+            }
+        }
+        /* Five-link nav (2026-10-02): Live Demo added; the links need about 850px, so the nav hands over to the menu below 900px */
+        .nav-links a {
+            white-space: nowrap;
+        }
+
+        @media (max-width: 900px) {
+            nav .nav-links,
+            nav .nav-cta {
+                display: none;
+            }
+
+            nav .hamburger {
+                display: flex;
+            }
+        }
+        /* Logo lockup (2026-09-12) */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+            text-decoration: none;
+        }
+
+        .logo img {
+            width: 44px;
+            height: 44px;
+        }
+
+        .logo-lockup {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .logo-name {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #064E3B;
+            white-space: nowrap;
+        }
+
+        .logo-tagline {
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: #6B7280;
+            white-space: nowrap;
+            letter-spacing: 0.01em;
+        }
+
+        @media (max-width: 600px) {
+            .logo-tagline {
+                display: none;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .logo-name {
+                font-size: 1.05rem;
+            }
+
+            .logo img {
+                width: 36px;
+                height: 36px;
+            }
+        }
+        /* Footer columns (2026-09-12): five on one row at desktop, auto-fit below 900px */
+        .footer-content {
+            grid-template-columns: repeat(5, 1fr);
+        }
+
+        @media (max-width: 900px) {
+            .footer-content {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+        }
+    </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SenticMoney",
+  "url": "https://senticmoney.com",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Windows 10, Windows 11, macOS (Apple Silicon)",
+  "description": "Complete feature overview of SenticMoney — privacy-first personal finance app with AI budgeting, receipt scanning, bank imports, cash flow planning, and financial health scoring.",
+  "featureList": [
+    "SenticMoney Genie AI coach: knows every screen, answers from your data, replies in the language you ask in, 50 questions a day (Standard)",
+    "Inline Genie suggestions: proposes a category fix in chat with one-click confirm and 10-second undo (Standard)",
+    "5 budgeting methods: zero-based, envelope, 50/30/20, pay-yourself-first, Runway",
+    "Bank statement import: one free import (CSV, Excel, OFX, QFX); unlimited imports and PDF on Standard; columns matched automatically",
+    "Receipt, bill and invoice scanning with line items, up to 100 a month (Standard)",
+    "Split transactions across budgets, including by receipt line item (Standard)",
+    "Phone receipt capture through an encrypted relay that holds each capture until your desktop collects it (Standard)",
+    "Whole app on your phone or tablet over your home network, no cloud",
+    "Runway cash flow: Living Money, $/Day, payday-to-payday planning (Standard)",
+    "Financial Health Score 0-100 from savings rate, debt-to-income, emergency fund and expense ratio",
+    "Bills with Private Information field that is never sent to the AI",
+    "Reports: income statement free; balance sheet, cash flow, tax summary, Sankey chart and Excel export on Standard",
+    "Several user profiles on one install; in-app backup and restore, optionally password-encrypted",
+    "Local data storage in SQLite: no cloud account, no Plaid, no bank login",
+    "Linked transfers: Link the two sides of a transfer, such as a card payment seen in both your bank and card files, and the app suggests likely pairs after each import",
+    "Sort by any column: Sort any transaction list by description, category, type or account",
+    "Dashboard links: Budget cards and bill names on the Dashboard open the matching page",
+    "Text and email receipts: Text and email receipts from any store are now read by the AI, like photos and PDFs, and a switch keeps every receipt on your computer if you prefer (Standard)",
+    "One confirm window: One confirm window for every permanent action, with no browser pop-ups"
+  ]
+}
+</script>
+</head>
+<body>
+    <nav aria-label="Main navigation">
+        <div class="container">
+            <a href="/" class="logo" aria-label="SenticMoney home">
+                <img src="/images/sentic-mark.webp" alt="" width="44" height="44">
+                <span class="logo-lockup">
+                    <span class="logo-name">SenticMoney</span>
+                    <span class="logo-tagline">Wealth navigated.</span>
+                </span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="/features">Features</a></li>
+                <li><a href="/pricing">Pricing</a></li>
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/support">Support</a></li>
+                <li><a href="https://sentic-web-demo.onrender.com" target="_blank" rel="noopener">Live Demo</a></li>
+            </ul>
+            <a href="/download" class="btn btn-primary nav-cta">Download Free</a>
+            <button type="button" class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="/features" onclick="toggleMenu()"><i class="fas fa-star"></i> Features</a>
+        <a href="/pricing" onclick="toggleMenu()"><i class="fas fa-tags"></i> Pricing</a>
+        <a href="/blog" onclick="toggleMenu()"><i class="fas fa-newspaper"></i> Blog</a>
+        <a href="/support" onclick="toggleMenu()"><i class="fas fa-life-ring"></i> Support</a>
+        <a href="https://sentic-web-demo.onrender.com" target="_blank" rel="noopener" onclick="toggleMenu()"><i class="fas fa-play-circle"></i> Live Demo</a>
+        <a href="/download" onclick="toggleMenu()"><i class="fas fa-download"></i> Download Free</a>
+    </nav>
+
+    <main>
+    <section class="hero">
+        <div class="container">
+            <h1>Everything in the app, and which tier it is on.</h1>
+            <p>Free has no time limit. Standard is $39 a year. Anything badged Standard needs the paid tier. Everything else is Free.</p>
+        </div>
+    </section>
+
+    <section class="feature-showcase">
+        <div class="container">
+
+            <div class="feature-row">
+                <div class="feature-text">
+                    <h2><i class="fas fa-robot"></i> The Genie <span style="background: var(--primary-color); color: white; font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; margin-left: 6px;">Standard</span></h2>
+                    <p>The Genie is the AI coach built into every screen. It knows the app the way the developer does, and it knows your numbers.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Ask "Walk me through setting up Runway" and it names the page, the button and the field, in order.</li>
+                        <li><i class="fas fa-check-circle"></i> Ask "How does this month compare to last?" and it answers from your own data.</li>
+                        <li><i class="fas fa-check-circle"></i> Ask in your own language. It answers in that language, including the steps. The app's screens and buttons stay in English.</li>
+                        <li><i class="fas fa-check-circle"></i> It spots a transaction in the wrong category and offers the fix in chat. One click to confirm. Ten seconds to undo.</li>
+                        <li><i class="fas fa-check-circle"></i> Talk instead of type, in English. Attach a CSV, PDF or image to a question.</li>
+                        <li><i class="fas fa-check-circle"></i> When it names a page or a transaction, that is a live link.</li>
+                        <li><i class="fas fa-check-circle"></i> Up to 50 questions a day.</li>
+                    </ul>
+                </div>
+                <div class="feature-screenshot">
+                    <span class="feature-badge">AI Powered</span>
+                    <img src="images/screenshots/AI_dashboard_1.webp" alt="The Genie AI coach" loading="lazy">
+                </div>
+            </div>
+
+            <div class="feature-row reverse">
+                <div class="feature-text">
+                    <h2><i class="fas fa-chart-pie"></i> Budget your way</h2>
+                    <p>Zero-based, envelope, 50/30/20, pay-yourself-first, or Runway. Switch methods or mix them. The app does not lock you into one.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Unlimited budgets: monthly, quarterly or yearly</li>
+                        <li><i class="fas fa-check-circle"></i> Carry Forward: unused budget rolls into the next period</li>
+                        <li><i class="fas fa-check-circle"></i> Progress bars on every budget</li>
+                        <li><i class="fas fa-check-circle"></i> Overspending alerts</li>
+                    </ul>
+                </div>
+                <div class="feature-screenshot">
+                    <img src="images/screenshots/budget.webp" alt="Budget tracking" loading="lazy">
+                </div>
+            </div

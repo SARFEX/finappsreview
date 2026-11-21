@@ -1,0 +1,148 @@
+{
+ "wallos": {
+  "name": "Wallos",
+  "slug": "wallos",
+  "website": "https://wallosapp.com",
+  "category": "personal-finance",
+  "descriptionShort": "Wallos — open-source трекер подписок и регулярных расходов для самостоятельного размещения (self-hosted). Показывает предстоящие списания, статистику трат и календарь платежей, шлёт уведомления о списаниях. Подходит домашним пользователям, готовым разворачивать приложения на своём сервере через Docker.",
+  "descriptionLong": "Wallos — веб-приложение на PHP 8.3 и SQLite (лицензия GPL-3.0), разворачиваемое через Docker или на собственном сервере. Ведёт список подписок с категориями и датами списаний, считает статистику, показывает календарь, поддерживает мультивалютность с курсами через Fixer API, поиск логотипов, несколько тем, домашних членов семьи и PWA-интерфейс для мобильных. Уведомления отправляются по email, Telegram, Discord, Pushover, Gotify и webhook'ам; есть TOTP-двухфакторная аутентификация, OIDC/OAuth-вход, REST API (api.wallosapp.com) и AI-рекомендации через ChatGPT, Gemini или локальный Ollama.\nПроект активно развивается (релизы v5.10.x в октябре 2026), сообщество в Discord. Ограничения: нет автоматической синхронизации с банками — подписки вносятся вручную; приложение требует самостоятельного хостинга и обновления.",
+  "pricingModel": "free",
+  "priceDetails": "Бесплатно, open source (self-hosted)",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "sourceUrl": "https://github.com/ellite/Wallos",
+  "developer": "ellite",
+  "developerCountry": "unknown",
+  "yearCreated": 2023,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.10.3",
+  "status": "active",
+  "audience": [
+   "физлица",
+   "пары и семьи"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "subscriptionTracking",
+   "expenseTracking",
+   "manualTransactions",
+   "billReminders",
+   "budgeting",
+   "multiCurrency",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "no",
+  "integrations": [
+   "Fixer",
+   "Telegram",
+   "Discord",
+   "Pushover",
+   "Gotify",
+   "ChatGPT",
+   "Gemini",
+   "Ollama"
+  ],
+  "dataExport": "yes",
+  "api": "yes",
+  "languages": [
+   "english",
+   "deutsch",
+   "français",
+   "español",
+   "italiano"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Перепроверено по GitHub (репозиторий ellite/Wallos, ноя 2026): лицензия GPLv3 подтверждена, релиз v5.10.3 от 31.10.2026, Docker/PHP 8.3, Fixer, уведомления и публичный API — совпадают с записью; feature budgeting подтверждён строками локали en.php. Названия языков приведены к единому стилю; в репозитории фактически около 29 локалей (включая русский), оставлены 5 заявленных основных. yearCreated=2023 и dataMonetization=no не перепроверялись.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "local",
+  "certifications": [],
+  "supportChannels": [
+   "community"
+  ],
+  "importFormats": [
+   "CSV"
+  ],
+  "pricingUrl": null,
+  "minRequirements": "PHP 8.3 (curl, dom, gd, intl, openssl, sqlite3, zip, mbstring), NGINX/Apache; либо Docker"
+ },
+ "bobby": {
+  "name": "Bobby",
+  "slug": "bobby",
+  "website": "https://bobbyapp.co/",
+  "category": "personal-finance",
+  "descriptionShort": "Bobby — минималистичный трекер подписок для iPhone, помогающий учитывать регулярные списания и напоминать о ближайших. Все данные вводятся вручную и хранятся локально или в iCloud, без подключения к банкам. Бесплатен, полный функционал открывается разовой покупкой Pro — без подписки.",
+  "descriptionLong": "Bobby от нидерландской студии Yummygum — приложение учёта подписок и фиксированных расходов: пользователь вручную добавляет подписки, выбирает периодичность и валюту, а приложение считает суммарные траты за месяц/год и присылает уведомления о предстоящих списаниях. Поддерживаются виджеты, темы, iCloud-синхронизация; данные остаются на устройстве или в личном iCloud, подключение банковских счетов не требуется — это делает приложение приватным, но исключает автодетект подписок. Доступно только на iOS (первый релиз в App Store — март 2016); Pro-функции (безлимит подписок, синхронизация, виджеты) открываются единоразовой покупкой, что разработчик подчёркивает как отличие от конкурентов с подписками.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free (ограниченное число подписок); Pro — разовая покупка (~$2.99–$7.99 в зависимости от платформы и региона)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Yummygum",
+  "developerCountry": "Нидерланды",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2025,
+  "latestVersion": "3.10.4",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "subscriptionTracking",
+   "billReminders",
+   "multiCurrency",
+   "reportsAndCharts",
+   "offlineMode"
+  ],
+  "cashflowForecast": "partly",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "dutch",
+   "english",
+   "french",
+   "german",
+   "italian",
+   "polish",
+   "portuguese",
+   "russian",
+   "spanish"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Контроль 2026-11-03: App Store через iTunes API — Bobby (com.yummygum.Billy), версия 3.10.4 от 2025-12-09 (совпадает с записью), первый релиз 2016-03-30, рейтинг 4.746→4.75, 8029 оценок (США, внесено в ratingsCount — приложение только в App Store), 9 языков из карточки стора (перечислены), продавец Yummygum. Сомнительно: minRequirements «iOS 14+» и цена разовой покупки Pro не перепроверены; оценка dataMonetization «no» взята из данных исследователя.",
+  "appStoreRating": 4.75,
+  "googlePlayRating": null,
+  "ratingsCount": 8029,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": "iOS 14+"
+ }
+}

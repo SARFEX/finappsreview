@@ -1,0 +1,746 @@
+[
+ {
+  "name": "Cobra Trading",
+  "slug": "cobra-trading",
+  "website": "https://cobratrading.com",
+  "category": "trading",
+  "descriptionShort": "Cobra Trading — американский брокер прямого рыночного доступа для дейтрейдеров, торгующий акциями, опционами, фьючерсами и криптовалютами. Доступ к рынку осуществляется через профессиональные платформы DAS Trader Pro и Sterling Trader Pro. Известен низкой поштучной комиссией, короткими локейтами для шорта и отсутствием минимальной комиссии за сделку.",
+  "descriptionLong": "Cobra Trading, Inc. — брокер-дилер, зарегистрированный в SEC и FINRA (по данным компании, работает с 2004 года, офис в Плано, Техас). Предназначен для активных дейтрейдеров: предоставляет прямой доступ к рынку через платформы DAS Trader Pro и Sterling Trader Pro, продвинутую маршрутизацию ордеров, платный сервис локейтов для коротких продаж и мобильный доступ через приложения DAS. Комиссии за акции тарифицируются поштучно и снижаются с ростом месячного объёма. Минимальный депозит — $10 000 (снижен с прежних $30 000).\nОграничения: платформы платные (~$25/мес для непрофессионалов, ~$79/мес для профессионалов; отменяется при обороте от 200 000 шейров в месяц), плюс сборы ECN и регуляторные комиссии; продукт ориентирован только на опытных активных трейдеров в США, собственное мобильное приложение у брокера отсутствует — мобильный доступ даётся через приложения DAS Trader. Известны штрафы FINRA за надзор за соцсетями и AML (2025).",
+  "pricingModel": "subscription",
+  "priceDetails": "Акции: от ~$0.004/шейр со снижением до ~$0.0015/шейр при больших месячных объёмах, без минимальной комиссии за сделку + сборы ECN; фьючерсы ~$0.80/контракт; платформа DAS/Sterling ~$25/мес (непрофессионалы) или ~$79/мес (профессионалы), отменяется при 200k+ шейров/мес; минимальный депозит $10 000",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cobra Trading, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2004,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "windows",
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "multiCurrency"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "DAS Trader Pro",
+   "Sterling Trader Pro",
+   "TradingView"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: обязательные поля, типы и enum корректны, противоречий нет. Веб-проверка не проводилась. Сомнительно: features=[multiCurrency] ничем не подтверждён (позиционирование — торговля США акциями/опционами/фьючерсами/крипто, без явной мультивалютности); platforms включает web — наличие веб-платформы не подтверждено; pricingModel=subscription условен: основные расходы клиента — комиссии за сделки и плата за платформу, а не подписка; штрафы FINRA (2025) не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://cobratrading.com/low-cost-online-trading-platform",
+  "minRequirements": null
+ },
+ {
+  "name": "CenterPoint Securities",
+  "slug": "centerpoint-securities",
+  "website": "https://centerpointsecurities.com",
+  "category": "trading",
+  "descriptionShort": "CenterPoint Securities — американский брокер для активных дейтрейдеров, работающий с 2012 года и с 2020-го принадлежащий Clear Street. Предлагает платформу CenterPoint Pro (CPro) и Sterling Trader Pro с продвинутой маршрутизацией ордеров и большим инвентарём для шорта. Основной продукт — торговля акциями и опционами с поштучной комиссией.",
+  "descriptionLong": "CenterPoint Securities (с 2024 года ребрендинг «CenterPoint by Clear Street») — брокер-дилер, созданный «трейдерами для трейдеров» (по данным компании, с 2012 года), исторически работавший через Precision Securities. Специализируется на дейтрейдинге: прямой рыночный доступ, продвинутая маршрутизация ордеров, прямые рыночные фиды данных, сервис коротких локейтов и профессиональная платформа CenterPoint Pro (CPro) с мобильным приложением; также доступна Sterling Trader Pro. В 2023 году открыл активный трейдинг для клиентов в Канаде.\nОграничения: продукт ориентирован исключительно на активных и профессиональных трейдеров — платформа CPro стоит $120/мес (бесплатно от 250 000 шейров или 1 000 опционных контрактов в месяц), Sterling Trader Pro дороже; собственного простого мобильного приложения для массового розничного пользователя нет.",
+  "pricingModel": "subscription",
+  "priceDetails": "Акции: ~$0.003/шейр (до 500k шейров/мес) со снижением до ~$0.001/шейр при 10M+ шейров/мес; опционы $0.50/контракт (снижается до $0.20); платформа CPro $120/мес (бесплатно при 250k+ шейров или 1k+ контрактов/мес); Sterling Trader Pro ~$250/мес",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "CenterPoint Securities (принадлежит Clear Street LLC)",
+  "developerCountry": "США",
+  "yearCreated": 2012,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "windows",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Sterling Trader Pro"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны. Веб-проверка не проводилась: ребрендинг 2024 (CenterPoint by Clear Street), тарифы CPro $120/мес и выход на Канаду (2023) не перепроверены. pricingModel=subscription условен: основные расходы — комиссии и плата за платформу.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://centerpointsecurities.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "SpeedTrader",
+  "slug": "speedtrader",
+  "website": "https://speedtrader.com",
+  "category": "trading",
+  "descriptionShort": "SpeedTrader — американский брокер прямого рыночного доступа для активных и дневных трейдеров, работающий с конца 1990-х. Предлагает более 25 вариантов маршрутизации ордеров и платформы DAS Trader Pro и Sterling Trader Pro. Торгует акциями и опционами с расширенными торговыми часами с 4:00 до 20:00 ET.",
+  "descriptionLong": "SpeedTrader, Inc. (ранее Stock USA Execution Services, затем Mint Global Markets) — брокер-дилер, член FINRA и SIPC, офис в Katonah, штат Нью-Йорк. Заточен под активный дейтрейдинг: прямой рыночный доступ, более 25 маршрутов ордеров с разными сборами, платформы DAS Trader Pro и Sterling Trader Pro, торговля во внерыночные часы с 4:00 до 20:00 ET. Минимальный депозит — $2 500 для клиентов из США ($30 000 для нерезидентов).\nОграничения: платформы платные (~$25–100+/мес в зависимости от платформы), маржинальные требования жёсткие для дешёвых акций (например, 100% начальная маржа для акций до $2.00), продукт не подходит начинающим и пассивным инвесторам.",
+  "pricingModel": "subscription",
+  "priceDetails": "Акции: от ~$4.49 за сделку или поштучно (per-share тариф для активных трейдеров); платформы DAS/Sterling ~$25–100+/мес; минимальный депозит $2 500 (США) / $30 000 (другие страны); маршрутизация ордеров с переменными сборами",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "SpeedTrader, Inc.",
+  "developerCountry": "США",
+  "yearCreated": 1999,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "windows",
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "DAS Trader Pro",
+   "Sterling Trader Pro"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны. Веб-проверка не проводилась: история бренда (Stock USA Execution Services → Mint Global Markets) и тарифы не перепроверены. Замечание: pricingUrl указывает на главную сайта, а не на отдельную страницу тарифов; страница тарифов не искалась, поле оставлено как есть.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://speedtrader.com",
+  "minRequirements": null
+ },
+ {
+  "name": "TradeZero",
+  "slug": "tradezero",
+  "website": "https://tradezero.co",
+  "category": "trading",
+  "descriptionShort": "TradeZero — брокер, основанный в 2015 году выходцами из Бруклина, с нулевой комиссией на лимитные ордера по акциям дороже $1 и расширенными торговыми часами (премаркет с 7:00 ET). Клиентам доступны платформы ZeroFree (веб), ZeroWeb, ZeroPro (десктоп) и мобильное приложение ZeroMobile. Работает в США через TradeZero America и международно через структуру на Багамах.",
+  "descriptionLong": "TradeZero (бренд TradeZero America для клиентов из США; основатели — Дэниел Пипитоне, Джон Мускателла и Джованни Феррара, 2015 год) создан «активными трейдерами для активных трейдеров». Нулевая комиссия действует на лимитные ордера по акциям дороже $1, которые исполняются не мгновенно (на международной платформе — ордера от 200 шейров); остальные ордеры тарифицируются $0.005/шейр, минимум $0.99 (флэт $0.99 для ордеров до 200 шейров); для «пенни-стоков» дешевле $1 — 0.5% от суммы сделки (мин. $0.99, макс. $7.95). Флагманская десктоп-платформа ZeroPro включает продвинутую графику, хоткеи, правку ордеров прямо на графике и локейты для шорта; есть веб-платформы и мобильное приложение ZeroMobile, а также приложение TZ1 с графиками TradingView. Минимальный депозит — от $500. В августе 2026 года eToro объявила о сделке по покупке TradeZero за сумму до $231 млн (деньги плюс до 2,5 млн акций eToro); закрытие ожидается в первом полугодии 2027 года.\nОграничения: лимит 10 000 шейров на ордер по умолчанию, мобильное приложение оценено пользователями низко (≈2.6★ Google Play, 2.7★ App Store), регуляторные сборы (SEC/TAF) сохраняются.",
+  "pricingModel": "freemium",
+  "priceDetails": "Международная платформа (tradezero.co/pricing): ZeroFree и ZeroMobile — бесплатно; ZeroWeb (L2) $59/мес; ZeroPro $79/мес (отменяются при объёме 80/100 тыс. шейров в месяц); лимитные ордера без мгновенного исполнения по акциям дороже $1 — $0 (от 200 шейров); прочие ордеры $0.005/шейр, мин. $0.99 (флэт $0.99 до 200 шейров); опционы $0.99 база + $0.79/контракт. США (TradeZero America): ZeroPro $59/мес (по сторонним обзорам); для активации торговли нужен баланс $500, минимума для открытия счёта нет",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "TradeZero America (TradeZero Holding Corp.)",
+  "developerCountry": "США (международная брокерская структура — Багамы)",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": "3.4.18",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "windows",
+   "web",
+   "android",
+   "ios",
+   "ipados"
+  ],
+  "userScale": "10k-100k",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "TradingView"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "международные рынки (TradeZero International)"
+  ],
+  "verificationNotes": "Веб-проверка 03.11.2026: tradezero.co подтверждён как официальный сайт (ссылка из карточки Google Play); тарифы взяты с tradezero.co/pricing; сделка eToro подтверждена (анонс 11.08.2026, до $231 млн, закрытие ожидается в H1 2027). Исправлены: тарифы (ZeroPro $79/мес и ZeroWeb $59/мес на международной платформе), platforms (+ipados), userScale (50K+ загрузок в GP), supportChannels (+чат, 24x7), dataMonetization=no (декларация GP: данные третьим лицам не передаются), pricingUrl, год/версия последнего релиза (GP обновление 25.09.2026; iOS 3.4.18). Не подтверждено: прайс США (tradezero.com отдаёт 403): ZeroPro $59/мес и 0.5% для пенни-стоков — из сторонних обзоров; GP-рейтинг 2.6 и ratingsCount 500 не проверены (рейтинг GP в HTML витрины не отдаётся); основание в 2015 году не перепроверено; адрес разработчика — Бруклин, NY (карточка GP).",
+  "appStoreRating": 2.7,
+  "googlePlayRating": 2.6,
+  "ratingsCount": 500,
+  "dataMonetization": "no",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://tradezero.co/pricing",
+  "minRequirements": "iOS/iPadOS 15.0+ (мобильное приложение ZeroMobile)"
+ },
+ {
+  "name": "Lightspeed Financial",
+  "slug": "lightspeed-financial",
+  "website": "https://lightspeed.com",
+  "category": "trading",
+  "descriptionShort": "Lightspeed Financial Services Group — американский брокер «для профессиональных трейдеров» с корнями в профессиональном подразделении E*TRADE (выкуплен у E*TRADE в 2006 году). Флагманская платформа Lightspeed Trader обеспечивает сверхбыструю маршрутизацию ордеров и прямой доступ к рынку. Доступны также Sterling Trader Pro, Livevol X и веб/мобильные платформы.",
+  "descriptionLong": "Lightspeed Financial (бизнес ведёт историю с 1990-х; в 2006 году выкуплен у E*TRADE и перезапущен как Lightspeed) обслуживает активных и профессиональных трейдеров, институциональных клиентов и проп-фирмы: акции, опционы и фьючерсы. Основная платформа — десктопный Lightspeed Trader с глубокой настройкой маршрутизации ордеров и низкими задержками; дополнительно предлагаются Sterling Trader Pro, Livevol X, веб- и мобильные приложения. Минимальный депозит — от $10 000.\nОграничения: для низкоактивных счетов действует минимальная месячная комиссия ~$100 (если комиссий за торговлю меньше) и платные подписки на рыночные данные (~$21/мес и выше), поэтому продукт не подходит пассивным инвесторам и новичкам.",
+  "pricingModel": "subscription",
+  "priceDetails": "Акции: $4.50/сделка или $0.0045/шейр (мин. $1), для очень активных трейдеров от $2.50/сделки или $0.0010/шейр; опционы ~$0.60/контракт; рыночные данные от ~$21/мес; минимальная месячная комиссия ~$100 для малоактивных счетов; минимальный депозит от $10 000",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lightspeed Financial Services Group LLC",
+  "developerCountry": "США",
+  "yearCreated": 1999,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "windows",
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Sterling Trader Pro",
+   "Livevol X",
+   "TradingView"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны. Веб-проверка не проводилась: тарифы, минимальная комиссия ~$100/мес и googlePlayRating=1.3 не перепроверены (карточка GP не открывалась). yearCreated=1999 оставлен по описанной истории (корни в профессиональном подразделении E*TRADE, выкуп в 2006).",
+  "appStoreRating": null,
+  "googlePlayRating": 1.3,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://lightspeed.com/pricing-fees",
+  "minRequirements": null
+ },
+ {
+  "name": "Lime Trading",
+  "slug": "lime-trading",
+  "website": "https://lime.co",
+  "category": "trading",
+  "descriptionShort": "Lime Trading Corp. (бывшая Lime Brokerage, основана в 2000 году выходцами из хедж-фонда) — агентский брокер из Нью-Йорка для активных и алгоритмических трейдеров. Исполнение только по агентской модели, без конфликта интересов принципала. Предоставляет REST, FIX и C++ API для программной торговли.",
+  "descriptionLong": "Lime Trading — независимый агентский (agency-only) брокер-дилер, член FINRA и SIPC, со штаб-квартирой в Нью-Йорке (450 7th Avenue). Компания выросла из технологической инфраструктуры хедж-фонда и исторически обслуживает институциональных клиентов; в 2022 году её аффилированная розничная платформа Score Priority была ребрендирована в Lime Financial. Трейдерам доступны акции, ETF и опционы через веб/мобильную платформу Lime Trader и через API (REST для розничных клиентов, FIX и C++ — для профессиональной низколатентной торговли).\nОграничения: продукт ориентирован на опытных и программных трейдеров, комиссия $0.005/шейр с минимумом $0.50 за тикет делает мелкие сделки относительно дорогими; собственного массового «простого» приложения для начинающих нет.",
+  "pricingModel": "unknown",
+  "priceDetails": "Акции: $0.005/шейр, минимум $0.50 за тикет + регуляторные сборы; тариф Lime Trader Plus: $0.005/шейр с включёнными биржевыми сборами или +$0.0005/шейр; актуальный прайс — lime.co/pricing",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Lime Trading Corp.",
+  "developerCountry": "США",
+  "yearCreated": 2000,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны; api=yes согласуется с заявленными REST/FIX/C++ API в описании. pricingModel=unknown оставлен намеренно: оплата по комиссиям не входит в enum схемы, хотя priceDetails заполнены. Веб-проверка не проводилась: тариф $0.005/шейр (мин. $0.50) и ребрендинг Score Priority → Lime Financial (2022) не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://lime.co/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "DAS Trader",
+  "slug": "das-trader",
+  "website": "https://dastrader.com",
+  "category": "trading",
+  "descriptionShort": "DAS Trader Pro — профессиональная десктопная торговая платформа компании DAS | Inc. (основана в 2007 году, Карен Джентиле и Цзюнь Лю) для скальпинга и дейтрейдинга. Отличается настраиваемыми хоткеями, монтажным окном ордеров, Level II данными и прямым доступом к рынку через брокеров-партнёров. Есть веб-версия (iDASTrader) и мобильные приложения.",
+  "descriptionLong": "DAS | Inc. (Картерет, Нью-Джерси) разрабатывает линейку решений прямого доступа: DAS Trader Pro (десктоп), браузерные iDASTrader / Active Web Trader (с ~2013 года), мобильные приложения, бэк-офис и инструменты риск-менеджмента (с 2011 года), а также FIX/API-подключение. Сама DAS не является брокером — платформа предоставляется через брокеров-партнёров (Cobra Trading, CenterPoint, SpeedTrader и другие) или по прямой подписке. Ключевые сильные стороны — скорость исполнения, гибкие хоткеи для управления позицией, кастомизируемые колонки и графики.\nОграничения: платформа платная (по подписке, итоговая цена зависит от брокера и пакетов котировок), интерфейс сложен для новичков, а мобильные приложения оценены пользователями неоднозначно (iOS iDAStrader ~4.4/5, Android DASTrader ~2.0/5).",
+  "pricingModel": "subscription",
+  "priceDetails": "Подписка на платформу: итоговая цена зависит от брокера-партнёра и пакетов данных; у брокеров-партнёров ~$25–125/мес для непрофессионалов, прямые пакеты Level 1 от ~$65/мес; через часть брокеров плата отменяется при объёмах торговли",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "DAS | Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2007,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "windows",
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "международные рынки (через брокеров-партнёров)"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны. Веб-проверка не проводилась: оценки сторов (iOS ~4.4 / GP ~2.0), счётчик 240 оценок, год основания 2007 и годовые вехи (веб с ~2013, риск-менеджмент с 2011) не перепроверены.",
+  "appStoreRating": 4.4,
+  "googlePlayRating": 2,
+  "ratingsCount": 240,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://dastrader.com",
+  "minRequirements": null
+ },
+ {
+  "name": "Sterling Trader Pro",
+  "slug": "sterling-trader-pro",
+  "website": "https://sterlingtradingtech.com",
+  "category": "trading",
+  "descriptionShort": "Sterling Trader Pro — профессиональная Level II платформа компании Sterling Trading Tech (Чикаго, основана в 2001 году) для торговли акциями, опционами и фьючерсами. Брокер-нейтральный продукт: доступ предоставляется через брокеров-партнёров и используется проп-фирмами и брокерами-дилерами. Сильные стороны — глубина рынка Level II, хоткеи, продвинутая графика и мультирыночная торговля.",
+  "descriptionLong": "Sterling Trading Tech (STT) — брокер-нейтральный поставщик торговых технологий для глобальных рынков акций, опционов и фьючерсов; флагман Sterling Trader Pro широко используется проп-трейдинговыми фирмами и брокерами-дилерами, в том числе через интеграцию с Interactive Brokers (2017). Платформа включает полный Level II, настраиваемые хоткеи и горячие кнопки, продвинутую графику со студиями, опционы и корзинную торговлю, международные рынки; есть дополнение Sterling Trader Web. Продукт активно развивается (например, выпуск версии 11.0).\nОграничения: платформа не продаётся напрямую трейдерам — лицензируется через вводящих брокеров (типичная цена ~$225–250/мес в зависимости от брокера), работает на Windows, и по сложности ориентирована на профессионалов, а не на новичков.",
+  "pricingModel": "subscription",
+  "priceDetails": "Прямой продажи нет: лицензируется через брокеров-партнёров; типичные тарифы у брокеров ~$225–250/мес плюс подписки на рыночные данные; у некоторых брокеров отменяется при объёмах торговли",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Sterling Trading Tech",
+  "developerCountry": "США",
+  "yearCreated": 2001,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "крупный бизнес"
+  ],
+  "platforms": [
+   "windows",
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "Interactive Brokers"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "международные рынки (через брокеров-партнёров)"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны. Веб-проверка не проводилась. Сомнительно: platforms=[windows, web] — наличие Sterling Trader Web подтверждается только текстом описания; интеграция с Interactive Brokers (2017) и выпуск версии 11.0 не перепроверены; priceDetails основаны на ценах у брокеров-партнёров (сами не проверены).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://sterlingtradingtech.com",
+  "minRequirements": null
+ },
+ {
+  "name": "ThinkTrader",
+  "slug": "thinktrader",
+  "website": "https://www.thinktrader.com",
+  "category": "trading",
+  "descriptionShort": "ThinkTrader — собственная мультирыночная платформа группы ThinkMarkets для торговли форекс, CFD, акциями и индексами, выросшая из приложения Trade Interceptor. Доступна на iOS, Android, в браузере и на десктопе, с ИИ-помощником, графикой и сканером. Сама платформа бесплатна — доход брокер получает со спредов и комиссий.",
+  "descriptionLong": "ThinkTrader — ребрендинг мобильной платформы Trade Interceptor (пакет приложения на Android сохранил имя com.riflexo.tradeinterceptormobile); в 2017 году Trade Interceptor получил живую торговлю через ThinkMarkets и позднее был переименован. Платформа позволяет торговать форексом, CFD, акциями и индексами с мобильных устройств, из браузера и с десктопа; включает интеграцию ИИ-ассистента ChelseaAI (проверка цен, позиций и ордеров), графики TradingView, бэктестинг на исторических данных (Traders' Gym) и сканеры. ThinkMarkets заявляет о клиентах в более чем 165 странах; TechRadar отмечал платформу как «Best Trading App for Analysis» (2024, повторно в 2026). В ноябре 2026 года мобильное приложение переименовано в ThinkMarkets (в App Store — «ThinkMarkets: Trading App», версия 12.0.0).\nОграничения: торговля ведётся через счета ThinkMarkets со спредами (премиальный счёт ThinkZero с сырыми спредами и комиссией $7/лот доступен только на MetaTrader 4/5), возможна плата за неактивность после 6 месяцев; CFD-торговля недоступна в ряде юрисдикций (например, в США).",
+  "pricingModel": "free",
+  "priceDetails": "Платформа бесплатна (без подписки); доход — спреды (счета Standard и ThinkTrader, минимальный депозит ~$10–50) и комиссия $7/лот на счёте ThinkZero (депозит от $100, только MT4/MT5)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "ThinkMarkets",
+  "developerCountry": "Великобритания и Австралия (двойная штаб-квартира ThinkMarkets)",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "12.0.0",
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "windows",
+   "android",
+   "ios",
+   "ipados"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "aiAssistant"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [
+   "TradingView"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально (кроме США и других юрисдикций с запретом CFD)"
+  ],
+  "verificationNotes": "Веб-проверка 03.11.2026: страница thinkmarkets.com/en/thinktrader и карточка App Store (id329476057). Подтверждено: приложение переименовано в ThinkMarkets («ThinkTrader is now ThinkMarkets», v12.0.0, ноя 2026); ИИ-функция ChelseaAI; веб-версия с июня 2022; графики TradingView и бэктестинг Traders' Gym; платформа бесплатна. Заполнено developerCountry (двойная штаб-квартира Мельбурн/Лондон, основание 2010 как ThinkForex). Исправлены: latestVersion 7.0.5.9→12.0.0, yearLatestRelease 2026, minRequirements (+iOS 15.0+), ratingsCount 797. Сомнительно: заявление «500 000+ трейдеров» на актуальном сайте и в App Store не найдено — убрано из описания, userScale 100k-1M оставлен без перепроверки; Windows-десктоп ставится через ThinkPortal (официальный раздел Platforms), отдельный установщик не проверен; yearCreated=null: год первого релиза Trade Interceptor не установлен; цена ThinkZero $7/лот и Android 7.0+ не перепроверены.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.5,
+  "ratingsCount": 797,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "chat",
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.thinktrader.com",
+  "minRequirements": "iOS 15.0+ (App Store); Android 7.0+ (мобильное приложение)"
+ },
+ {
+  "name": "Betterment",
+  "slug": "betterment",
+  "website": "https://www.betterment.com",
+  "category": "investments",
+  "descriptionShort": "Betterment — один из крупнейших робо-эдвайзеров США: автоматически формирует и ребалансирует ETF-портфель под цели клиента. Есть два плана — Digital (0.25% годовых) и Premium с доступом к консультантам CFP (0.65% на первый $1 млн). Также предлагает высокодоходный кэш-аккаунт, пенсионные счета и крипто-портфели.",
+  "descriptionLong": "Betterment (основана в 2010 году; к концу 2025 года — более $65 млрд под управлением и более 1 млн клиентов) — автоматический инвестиционный сервис для физлиц: клиент задаёт цель (пенсия, накопление, общий портфель), сервис подбирает диверсифицированный ETF-портфель, автоматически ребалансирует его и применяет налоговую оптимизацию (tax-loss harvesting, Tax Impact Preview). Есть планы Digital и Premium с консультантами CFP, IRA/401(k)-переносы, Cash Reserve с процентом, Checking и крипто-портфели. В 2025 году Betterment купил робо-эдвайзер Ellevest и перевёл его розничных клиентов на свою платформу.\nОграничения: нет самостоятельного выбора отдельных акций (только готовые портфели), для Premium-консультаций взимается повышенная комиссия, сервис доступен только резидентам США. Приложения: ~4.8★ App Store (~78 тыс. оценок), ~4.7★ Google Play (~19.6 тыс. оценок, 1 млн+ установок).",
+  "pricingModel": "subscription",
+  "priceDetails": "Betterment Digital: 0.25% годовых от активов (или $4–5/мес для небольших балансов без регулярных пополнений); Betterment Premium: 0.25% + 0.40% за доступ к CFP = 0.65% годовых на первые $1 млн; Cash Reserve и Checking — без комиссии за аккаунт",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Betterment LLC (Betterment Financial LLC)",
+  "developerCountry": "США",
+  "yearCreated": 2010,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "goals",
+   "investmentTracking",
+   "reportsAndCharts",
+   "retirementPlanning",
+   "taxEstimates",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Проверена структурно по схеме: поля, типы и enum корректны. Покупка розничного (автоматического) бизнеса Ellevest подтверждена веб-поиском (анонс февраль 2025, перевод счетов ~17.04.2025) — совпадает с записью. Не перепроверено напрямую (сайт отдаёт 403): тарифы 0.25%/0.65%, оценки сторов, $65+ млрд AUM, покупка Ellevest и Crypto portfolios.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.7,
+  "ratingsCount": 97700,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.betterment.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Wealthfront",
+  "slug": "wealthfront",
+  "website": "https://www.wealthfront.com",
+  "category": "investments",
+  "descriptionShort": "Wealthfront — американский робо-эдвайзер с автоматическими диверсифицированными портфелями и комиссией 0.25% годовых. Сильные стороны — агрессивная налоговая оптимизация (tax-loss harvesting) и Cash Account с высоким APY (~3.55%). Приложения для iOS и Android имеют высокие оценки пользователей.",
+  "descriptionLong": "Wealthfront (запущен в 2011 году) — автоматический инвестиционный сервис для физлиц: пополнение, автопортфель из ETF, автоматическая ребалансировка и налоговый сбор убытков; в планах «Wealthfront Portfolio» совокупные комиссии составляют 0.39–0.45% с учётом базовых 0.25%. Сервис включает Cash Account с APY ~3.55% (депозиты распределяются по банкам-партнёрам со страховкой FDIC), бесплатные переводы внутри сети ATM, пенсионные продукты и доступ к крипто-индексным трастам. По данным витрины Google Play — 500 000+ установок; сервис традиционно ставят в один ряд с Betterment как одного из лидеров по соотношению цена/функции. В декабре 2025 года Wealthfront провёл IPO (тикер WLTH; привлек ~$485 млн при оценке ~$2 млрд), по данным на IPO — около 1,3 млн клиентов и ~$88 млрд активов на платформе.\nОграничения: нет выбора отдельных акций и человеческих консультантов, часть функций (прогноз Path, агрегация счетов) завязана на связку банковских счетов; доступен только резидентам США.",
+  "pricingModel": "subscription",
+  "priceDetails": "Консультационная комиссия 0.25% годовых (списывается ежемесячно), без комиссий за аккаунты и сделки; планы Wealthfront Portfolio — суммарно 0.39–0.45% годовых; Cash Account — 3.55% APY на дату проверки",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Wealthfront Corporation (Wealthfront Brokerage LLC)",
+  "developerCountry": "США",
+  "yearCreated": 2011,
+  "yearLatestRelease": null,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "1M-10M",
+  "features": [
+   "goals",
+   "investmentTracking",
+   "reportsAndCharts",
+   "retirementPlanning",
+   "taxEstimates",
+   "cryptoSupport"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Веб-проверка 03.11.2026: комиссия 0.25% подтверждена (FINRA CRS, обзоры); Cash Account APY 3.55% — по обзору на октябрь 2026 (на сайте не проверялся, сайт отдаёт 403); по S-1/отчётности на IPO — ~1,3 млн клиентов (декабрь 2025), 1,4+ млн к середине 2026, IPO 11.12.2025 (WLTH, ~$485 млн, оценка ~$2 млрд). Исправлен userScale: 100k-1M → 1M-10M (был занижен относительно данных S-1 и заявления компании о 1M+ клиентах). Сомнительно: googlePlayRating 4.9 и ratingsCount 30900 не перепроверены; формулировка о планах «Wealthfront Portfolio» (0.39–0.45%) не перепроверена.",
+  "appStoreRating": 4.8,
+  "googlePlayRating": 4.9,
+  "ratingsCount": 30900,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.wealthfront.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Ellevest",
+  "slug": "ellevest",
+  "website": "https://www.ellevest.com",
+  "category": "investments",
+  "descriptionShort": "Ellevest is an investing service founded in 2014 by Sallie Krawcheck \"by women, for women,\" with goal-based planning that accounts for gender gaps in pay and longevity. In February 2025 the retail robo-adviser was sold to Betterment, and in April 2025 automated investing was discontinued. The company now operates only in Private Wealth for high-net-worth clients (from $500K–$1M, fees from 1.25% per year).",
+  "descriptionLong": "Ellevest (Sallie Krawcheck, 2014; product launched in 2016) started as a subscription robo-adviser ($12/month or $129/year, later) with no-minimum ETF portfolios built for women: goals that factored in pay gaps, career breaks, and longer life expectancy, plus Private Wealth at $3,600/year. In February 2025, Betterment announced the acquisition of Ellevest's automated investing business; accounts of clients who did not opt out of the transition were moved to Betterment on April 17, 2025, and the Ellevest mobile app was discontinued (last version 5.00.0, dated 02/25/2025). Ellevest now focuses exclusively on private wealth management for women with portfolios of $500K–$1M+, starting at 1.25% of assets per year; the company claims more than $2 billion under management.\nLimitations: the retail app no longer exists (browser access is not supported for the discontinued service), and the mass-market product is closed; the service suits only high-net-worth clients in the US.",
+  "pricingModel": "subscription",
+  "priceDetails": "Private Wealth Management: from 1.25% of assets per year for clients with $500 thousand – $1 million+; retail plans ($12/month or $129/year) discontinued in April 2025 along with robo-advisor",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Ellevest, Inc.",
+  "developerCountry": "USA",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": "5.00.0",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "goals",
+   "investmentTracking",
+   "retirementPlanning"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "no",
+  "integrations": [],
+  "dataExport": "unknown",
+  "api": "no",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "USA"
+  ],
+  "verificationNotes": "Verified 2026: advisory/planning operating; automated investing was discontinued 2025-04 (accounts moved to Betterment).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [],
+  "supportChannels": [
+   "email",
+   "phone",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.ellevest.com",
+  "minRequirements": null
+ }
+]

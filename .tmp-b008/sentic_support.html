@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1065282227"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-1065282227');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <title>Support - SenticMoney</title>
+    <meta name="description" content="Answers on installing SenticMoney, where your data is kept, what is sent when you use the AI, imports, limits, and refunds.">
+    <link rel="canonical" href="https://senticmoney.com/support">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <style>
+        /* Font Awesome font-display override for better performance */
+        @font-face {
+            font-family: 'Font Awesome 6 Free';
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'Font Awesome 6 Brands';
+            font-display: swap;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary-color: #10B981;
+            --secondary-color: #059669;
+            --text-dark: #1F2937;
+            --text-light: #6B7280;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+        
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 10px;
+            background: none;
+            border: none;
+        }
+        
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-dark);
+            margin: 3px 0;
+            transition: 0.3s;
+            border-radius: 2px;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 6px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -6px);
+        }
+        
+                .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 82px;
+            left: 0;
+            right: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 999;
+            flex-direction: column;
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out;
+        }
+
+                .mobile-menu.active {
+            display: flex;
+            max-height: 660px;
+        }
+
+                .mobile-menu-logo {
+            display: none;
+        }
+
+        
+
+                .mobile-menu a {
+            font-size: 1rem;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 1rem 2rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+                .mobile-menu a:hover {
+            background: #f8f8f8;
+            color: var(--primary-color);
+            padding-left: 2.5rem;
+        }
+
+                .mobile-menu a i {
+            width: 20px;
+            text-align: center;
+            font-size: 1rem;
+            color: var(--primary-color);
+        }
+
+                .mobile-menu .close-btn {
+            display: none;
+        }
+
+        
+
+        .hero {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            color: var(--text-dark);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+        .support-section {
+            padding: 5rem 2rem;
+            background: #f9fafb;
+        }
+        .support-section .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .faq-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        .faq-item p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        .faq-item a {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        .contact-section {
+            padding: 3rem 2rem;
+            background: white;
+            text-align: center;
+        }
+        .contact-section .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        .contact-section p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+        .contact-email {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .contact-email:hover {
+            text-decoration: underline;
+        }
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 3rem 2rem 1rem;
+        }
+        footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        .footer-section ul {
+            list-style: none;
+        }
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        .footer-section a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer-section a:hover {
+            color: var(--primary-color);
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1.1rem; }
+    
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        .nav-links { display: none; }
+            .hamburger { display: flex; }
+        }
+        /* Nav CTA (canonical nav, 2026-09-12) */
+        nav .container,
+        nav .nav-container {
+            gap: 1.5rem;
+        }
+
+        .nav-links {
+            margin-left: auto;
+        }
+
+        .nav-cta {
+            display: inline-block;
+            padding: 0.6rem 1.25rem;
+            border-radius: 8px;
+            background: #064E3B;
+            color: white;
+            border: 2px solid #064E3B;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: #059669;
+            border-color: #059669;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .nav-cta {
+                display: none;
+            }
+        }
+        /* Five-link nav (2026-10-02): Live Demo added; the links need about 850px, so the nav hands over to the menu below 900px */
+        .nav-links a {
+            white-space: nowrap;
+        }
+
+        @media (max-width: 900px) {
+            nav .nav-links,
+            nav .nav-cta {
+                display: none;
+            }
+
+            nav .hamburger {
+                display: flex;
+            }
+        }
+        /* Logo lockup (2026-09-12) */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+            text-decoration: none;
+        }
+
+        .logo img {
+            width: 44px;
+            height: 44px;
+        }
+
+        .logo-lockup {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .logo-name {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #064E3B;
+            white-space: nowrap;
+        }
+
+        .logo-tagline {
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: #6B7280;
+            white-space: nowrap;
+            letter-spacing: 0.01em;
+        }
+
+        @media (max-width: 600px) {
+            .logo-tagline {
+                display: none;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .logo-name {
+                font-size: 1.05rem;
+            }
+
+            .logo img {
+                width: 36px;
+                height: 36px;
+            }
+        }
+        /* Footer columns (2026-09-12): five on one row at desktop, auto-fit below 900px */
+        .footer-content {
+            grid-template-columns: repeat(5, 1fr);
+        }
+
+        @media (max-width: 900px) {
+            .footer-content {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+        }
+    </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I install SenticMoney?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Download the installer from the Download page. On Windows, run the .exe and follow the wizard. On Mac, open the .dmg and drag SenticMoney to Applications. When you start it, SenticMoney opens in your browser. That is normal — the app runs on your own computer and uses the browser as its window."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is my data kept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In one SQLite database file on your computer. On Windows it is in your AppData folder; on Mac it is in your Application Support folder. You can back it up from Manage then Backups, and set a second backup location. Restoring takes a safety copy of the current file first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is sent when I use the AI, and what is not?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your database stays on your computer. It is never uploaded. When you ask the Genie a question, a snapshot of your finances goes to our proxy and then to the AI (Google Gemini, or a backup when Gemini is down) to answer that one question: totals, budgets and bills, plus a limited set of recent, large and tagged transactions, or ones from dates you chose. Never your whole database. It is processed and discarded. When you ask the AI to read an import's format, the first ten rows of that file go to our proxy, then are discarded. When you scan a receipt or a statement page, that image goes to our proxy to be read, then is discarded. Free or Standard, the rule is the same: your financial data leaves your computer only when you use an AI feature or phone capture. See the privacy policy for the full detail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an internet connection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free works offline; only the optional AI import reading needs internet. Standard needs internet only for the AI features and phone capture: the Genie, receipt scanning, reading PDF statements, and capturing receipts on your phone. Everything else — budgets, imports of CSV, Excel, OFX and QFX files, category rules, reports, Runway — works with no connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I import my bank statements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Download a statement from your bank and drop it in. Nothing connects to your bank and nothing asks for your login. Go to Transactions, then Import Statement. The Free tier includes one import: CSV, Excel, OFX or QFX. Standard adds unlimited imports and PDF statements. Columns are matched automatically for most banks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the SenticMoney Genie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The AI coach built into Standard, powered by Google Gemini. Ask about your own numbers, or ask how to do something and it names the page, the button and the field. It knows which page you are on. No API key is needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What language can I ask it in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whichever one you type in. Ask in Spanish, French or German and it answers in that language, including the step-by-step instructions. The app's own screens and buttons stay in English."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there limits on the Standard tier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two. The Genie answers up to 50 questions a day. Receipt scanning reads up to 100 receipts a month. Nothing else is metered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, over your own home network. Switch on Home network access in your Profile, then scan the code shown there and the whole app opens on your phone or tablet. Nothing syncs and nothing is stored anywhere but your computer, except phone captures waiting on the relay until your desktop collects them, and, while a phone is paired, your account names so the phone can list them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to a receipt I snap on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Standard, every receipt you capture on your phone, at home or away, waits on our relay over an encrypted connection until your desktop collects it. Then it is deleted. Open the app, or tap Sync Mobile, to pull it in. Items still needing your review are highlighted in the inbox."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it on more than one computer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your licence activates on one computer, Windows or Mac. Once it is running, anyone on your home network can reach it from any device with a browser. Set an App Lock password first — anyone on your Wi-Fi who opens the app is otherwise signed in as you. If you replace your computer, contact support to move the licence."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my data secure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your database stays on your computer and is never uploaded. When you use the AI features, only what that request needs is sent, never your whole database, and nothing sent to the AI is stored on our servers. Bills and transactions have a Private Information field for details like an account number; that field is held back from the AI entirely and is never included in anything sent. It is stored as plain text in your database file, so do not keep passwords there. On a shared computer, optional App Lock can password-protect the running app. Encryption of the data file itself is planned for a future release."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I upgrade from Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Click your username in the top-left menu, next to the logo, and choose License. Click View Upgrade Options, choose Standard, and pay. The features unlock straight away and your existing data is untouched."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the refund policy, and what happens if I stop paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is a 30-day money-back guarantee. Email us within 30 days and we will refund you. See our Refund Policy. If you do not renew, your licence runs to the end of its year and the app then returns to the Free tier and keeps working. Your data is on your computer either way, so nothing is lost or locked."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+    <nav aria-label="Main navigation">
+        <div class="container">
+            <a href="/" class="logo" aria-label="SenticMoney home">
+                <img src="/images/sentic-mark.webp" alt="" width="44" height="44">
+                <span class="logo-lockup">
+                    <span class="logo-name">SenticMoney</span>
+                    <span class="logo-tagline">Wealth navigated.</span>
+                </span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="/features">Features</a></li>
+                <li><a href="/pricing">Pricing</a></li>
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/support">Support</a></li>
+                <li><a href="https://sentic-web-demo.onrender.com" target="_blank" rel="noopener">Live Demo</a></li>
+            </ul>
+            <a href="/download" class="btn btn-primary nav-cta">Download Free</a>
+            <button type="button" class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="/features" onclick="toggleMenu()"><i class="fas fa-star"></i> Features</a>
+        <a href="/pricing" onclick="toggleMenu()"><i class="fas fa-tags"></i> Pricing</a>
+        <a href="/blog" onclick="toggleMenu()"><i class="fas fa-newspaper"></i> Blog</a>
+        <a href="/support" onclick="toggleMenu()"><i class="fas fa-life-ring"></i> Support</a>
+        <a href="https://sentic-web-demo.onrender.com" target="_blank" rel="noopener" onclick="toggleMenu()"><i class="fas fa-play-circle"></i> Live Demo</a>
+        <a href="/download" onclick="toggleMenu()"><i class="fas fa-download"></i> Download Free</a>
+    </nav>
+
+    <main>
+    <section class="hero">
+        <div class="container">
+            <h1>How Can We Help?</h1>
+            <p>Find answers to common questions or get in touch with our support team.</p>
+        </div>
+    </section>
+
+    <section class="support-section">
+        <div class="container">
+            <div class="faq-item">
+                <h3>How do I install SenticMoney?</h3>
+                <p>Download the installer from the <a href="/download">Download page</a>. On Windows, run the .exe and follow the wizard. On Mac, open the .dmg and drag SenticMoney to Applications. When you start it, SenticMoney opens in your browser. That is normal — the app runs on your own computer and uses the browser as its window.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Where is my data kept?</h3>
+                <p>In one SQLite database file on your computer. On Windows it is in your AppData folder; on Mac it is in your Application Support folder. You can back it up from Manage then Backups, and set a second backup location. Restoring takes a safety copy of the current file first.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What is sent when I use the AI, and what is not?</h3>
+                <p>Your database stays on your computer. It is never uploaded.</p>
+                <p>When you ask the Genie a question, a snapshot of your finances goes to our proxy and then to the AI (Google Gemini, or a backup when Gemini is down) to answer that one question: totals, budgets and bills, plus a limited set of recent, large and tagged transactions, or ones from dates you chose. Never your whole database. It is processed and discarded.</p>
+                <p>When you ask the AI to read an import's format, the first ten rows of that file go to our proxy, then are discarded.</p>
+                <p>When you scan a receipt or a statement page, that image goes to our proxy to be read, then is discarded.</p>
+                <p>Free or Standard, the rule is the same: your financial data leaves your computer only when you use an AI feature or phone capture. See the <a href="/privacy">privacy policy</a> for the full detail.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Do I need an internet connection?</h3>
+                <p>Free works offline; only the optional AI import reading needs internet. Standard needs internet only for the AI features and phone capture: the Genie, receipt scanning, reading PDF statements, and capturing receipts on your phone. Everything else — budgets, imports of CSV, Excel, OFX and QFX files, category rules, reports, Runway — works with no connection.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I import my bank statements?</h3>
+                <p>Download a statement from your bank and drop it in. Nothing connects to your bank and nothing asks for your login. Go to Transactions, then Import Statement. The Free tier includes one import: CSV, Excel, OFX or QFX. Standard adds unlimited imports and PDF statements. Columns are matched automatically for most banks.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What is the SenticMoney Genie?</h3>
+                <p>The AI coach built into Standard, powered by Google Gemini. Ask about your own numbers, or ask how to do something and it names the page, the button and the field. It knows which page you are on. No API key is needed.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What language can I ask it in?</h3>
+                <p>Whichever one you type in. Ask in Spanish, French or German and it answers in that language, including the step-by-step instructions. The app's own screens and buttons stay in English.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Are there limits on the Standard tier?</h3>
+                <p>Two. The Genie answers up to 50 questions a day. Receipt scanning reads up to 100 receipts a month. Nothing else is metered.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I use it on my phone?</h3>
+                <p>Yes, over your own home network. Switch on Home network access in your Profile, then scan the code shown there and the whole app opens on your phone or tablet. Nothing syncs and nothing is stored anywhere but your computer, except phone captures waiting on the relay until your desktop collects them, and, while a phone is paired, your account names so the phone can list them.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What happens to a receipt I snap on my phone?</h3>
+                <p>On Standard, every receipt you capture on your phone, at home or away, waits on our relay over an encrypted connection until you

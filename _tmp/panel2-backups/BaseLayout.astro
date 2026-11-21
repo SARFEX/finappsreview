@@ -1,0 +1,86 @@
+---
+import '../styles/global.css';
+import { SITE } from '../data/site-config';
+
+interface Props {
+  title: string;
+  description?: string;
+  breadcrumbs?: { name: string; href: string }[];
+  // 'website' по умолчанию; статьи передают 'article' (см. articles/[...slug].astro).
+  ogType?: string;
+}
+const { title, description, breadcrumbs, ogType } = Astro.props;
+
+// Meta description режем по границе слова: жёсткий slice(0, 300) обрывал текст
+// посередине слова (у части карточек descriptionShort длиннее 300 символов).
+const cutDescription = (d?: string) =>
+  d && d.length > 300 ? `${d.slice(0, 300).replace(/\s+\S*$/, '')}…` : d;
+const metaDescription = cutDescription(description);
+
+// canonical от Astro.site — единый формат со слешем на конце (build.format = directory).
+// Синтаксис Astro: new URL(путь, Astro.site).href в href атрибуте <link>.
+const canonicalPath = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const canonical = new URL(canonicalPath, Astro.site).href;
+
+const breadcrumbJsonLd =
+  breadcrumbs && breadcrumbs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((b, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: b.name,
+          item: new URL(b.href, Astro.site).href,
+        })),
+      }
+    : null;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={metaDescription} />}
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={metaDescription} />}
+    <meta property="og:type" content={ogType ?? 'website'} />
+    <meta property="og:url" content={canonical} />
+    {breadcrumbJsonLd && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />}
+    <slot name="head" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="inner">
+        <a class="logo" href="/">{SITE.name.slice(0, 3)}<span>{SITE.name.slice(3)}</span></a>
+        <nav>
+          <a href="/">Home</a>
+          <a href="/compare/">Comparisons</a>
+          <a href="/top/">Tops</a>
+          <a href="/articles/">Articles</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      {breadcrumbs && breadcrumbs.length > 0 && (
+        <nav class="breadcrumbs" aria-label="Breadcrumbs">
+          {breadcrumbs.slice(0, -1).map((b) => (
+            <><a href={b.href}>{b.name}</a>{' → '}</>
+          ))}
+          <span aria-current="page">{breadcrumbs[breadcrumbs.length - 1].name}</span>
+        </nav>
+      )}
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>
+        {SITE.name} — an independent catalog of finance apps. Data is collected from public sources; check
+        prices on official websites before purchasing. The order of participants in comparisons and lists is not a ranking.
+        <a href="/about/">About the project and methodology</a>.
+      </p>
+    </footer>
+  </body>
+</html>

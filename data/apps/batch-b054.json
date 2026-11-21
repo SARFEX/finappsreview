@@ -1,0 +1,703 @@
+[
+ {
+  "name": "Proposify",
+  "slug": "proposify",
+  "website": "https://www.proposify.com",
+  "category": "invoicing",
+  "descriptionShort": "Облачный конструктор коммерческих предложений с шаблонами, встроенной электронной подписью и приёмом оплаты прямо в документе. Ориентирован на агентства и отделы продаж, которым нужен контроль над содержанием и аналитика просмотров. Отличается библиотекой переиспользуемых блоков и интерактивными таблицами цен.",
+  "descriptionLong": "Proposify — SaaS-платформа для создания, отправки и отслеживания коммерческих предложений, смет и контрактов. Клиент видит брендированный документ по защищённой ссылке, может выбрать варианты в интерактивной таблице цен, подписать встроенной юридически значимой e-подписью и оплатить заказ. В состав входят библиотека контента, конструктор шаблонов, аналитика вовлечённости (просмотры и время чтения), а также ИИ-функции и MCP-сервер для подключения к инструментам вроде Claude. На старших тарифах есть роли и права доступа, согласование документов, API, SSO (Okta, Azure), рабочие пространства и премиум-интеграции (Salesforce, Aspire). Есть интеграции с CRM и платёжными сервисами, Zapier; платежи обрабатываются через Stripe.\nРаботает только в браузере как облачный сервис, интерфейс документа для получателей переводится на 15 языков. Компания заявляет соответствие SOC 2 Type 2 и GDPR. Ограничения: нет бесплатного тарифа (только 14-дневный пробный период), тарификация за пользователя относительно высокая, а отправка документов на младших тарифах ограничена месячной квотой с доплатой за превышение. Численность пользователей публично не раскрывается.",
+  "pricingModel": "subscription",
+  "priceDetails": "Build $39/пользователь/мес при годовой оплате ($49 помесячно); Grow $65/пользователь/мес; Scale — платформа $12 800/год, включая 10 пользователей (доп. $780/пользователь/год); 14-дневный бесплатный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Proposify Inc.",
+  "developerCountry": "Канада",
+  "yearCreated": 2013,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "reportsAndCharts",
+   "aiAssistant",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "Zapier",
+   "Salesforce",
+   "Aspire",
+   "Stripe",
+   "Okta",
+   "Azure AD"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная проверка валидатором (scripts/validate_batch.py): типы/enum в норме. Из languages удалена заметка вместо названия языка (15 языков документов упомянуты в descriptionLong). Из certifications убран «PCI DSS (обработка платежей через Stripe)» — это сертификация платёжного провайдера, а не заявленная сертификация Proposify. Веб-проверка цен/сайта не проводилась (не входит в выборку 3 записей); SOC 2 Type 2 и GDPR оставлены по данным исследователя без независимой проверки. Категория invoicing условна — в таксономии нет раздела для proposal-софта.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": [
+   "SOC 2 Type 2",
+   "GDPR"
+  ],
+  "supportChannels": [
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.proposify.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Qwilr",
+  "slug": "qwilr",
+  "website": "https://www.qwilr.com",
+  "category": "invoicing",
+  "descriptionShort": "Qwilr превращает коммерческие предложения в интерактивные веб-страницы, где клиент может сразу согласиться, подписать и оплатить через встроенный Qwilr Pay. Заточен под отделы продаж B2B-компаний. Главные отличия — форматы «страница вместо PDF» и оплата прямо в документе.",
+  "descriptionLong": "Qwilr (Qwilr Pty Ltd, Сидней, Австралия) — облачный сервис, в котором предложения, цитаты и онбординг-документы создаются как интерактивные веб-страницы. Ключевые блоки: quote blocks с гибким ценообразованием (разовые и регулярные платежи), accept blocks, встроенная электронная подпись и приём платежей Qwilr Pay (комиссия 0,09% на Starter, 0% на старших тарифах). Есть аналитика просмотров, экспорт в PDF, API для автоматической генерации документов (квоты бесплатных документов по тарифам, далее оплата за документ), интеграции с HubSpot, Salesforce, Dynamics 365, Zoho, Pipedrive, Zapier, Slack, QuickBooks, Stripe; на старших тарифах — ИИ-функции (Smart Proposal Engine, AI Prefill), условный контент и права доступа для команд.\nРаботает только в браузере; цены в USD (для Австралии и Новой Зеландии — в AUD). Ограничения: нет бесплатного тарифа (14-дневный триал), старшие тарифы доступны только при годовой оплате и с минимумом пользователей (Growth — от 5, Scale — от 10). Контент интерфейса — на английском; точная численность пользователей не раскрывается (на G2 около 940 отзывов).",
+  "pricingModel": "subscription",
+  "priceDetails": "Starter $35/пользователь/мес при годовой оплате ($49 помесячно); Growth $55/пользователь/мес (от 5 пользователей, годовая оплата); Scale $75/пользователь/мес (от 10 пользователей, годовая оплата); 14-дневный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Qwilr Pty Ltd",
+  "developerCountry": "Австралия",
+  "yearCreated": 2014,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "reportsAndCharts",
+   "aiAssistant",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "HubSpot",
+   "Salesforce",
+   "Microsoft Dynamics 365",
+   "Zoho",
+   "Pipedrive",
+   "Zapier",
+   "Slack",
+   "QuickBooks",
+   "Stripe"
+  ],
+  "dataExport": "partly",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная проверка валидатором: без ошибок. Веб-проверка не проводилась (не входит в выборку 3 записей): цены, комиссии Qwilr Pay и список интеграций не перепроверены; dataExport=partly и certifications=null — без независимого подтверждения. Категория invoicing условна — продукт для коммерческих предложений, в таксономии нет отдельного раздела.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.qwilr.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Better Proposals",
+  "slug": "better-proposals",
+  "website": "https://betterproposals.io",
+  "category": "invoicing",
+  "descriptionShort": "Веб-сервис для создания, отправки и отслеживания предложений, смет и контрактов с электронной подписью и онлайн-оплатой. Позиционируется как бюджетная альтернатива Proposify и PandaDoc для малых команд и фрилансеров. Сильная сторона — аналитика просмотра документов по невысокой цене.",
+  "descriptionLong": "Better Proposals — британский облачный генератор деловых документов: шаблоны предложений, котировок и контрактов, интерактивные таблицы цен (количества, процентные наценки), электронная подпись, трекинг открытий и времени просмотра, интеграции с CRM и автоматизации через Zapier; по позиционированию поддерживается приём онлайн-оплаты по документу. Разработчики подчёркивают «человеческую» поддержку без чат-ботов.\nРаботает в браузере по подписке с 14-дневным пробным периодом; заметно дешевле ряда конкурентов. Ограничения: веб-платформа без десктоп- и мобильных приложений, детали тарифов и числа пользователей публично раскрываются не полностью (актуальные цены рекомендуется сверять на сайте).",
+  "pricingModel": "subscription",
+  "priceDetails": "Starter $19/мес; Premium $29/мес ($23/мес при годовой оплате); Enterprise $49/мес ($39/мес при годовой оплате); 14-дневный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Better Proposals",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "clientPayments",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": [
+   "Zapier"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная правка: multiUser='unknown' недопустимо (allowedValues: no/shared/teams/enterprise) — заменено на null, т.к. состав тарифов по пользователям не проверен. Остальное по валидатору в норме. Веб-проверка не проводилась (не входит в выборку 3 записей): цены, сайт, год основания 2016 не перепроверены. Категория invoicing условна — продукт для коммерческих предложений.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://betterproposals.io/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Cone",
+  "slug": "cone",
+  "website": "https://www.getcone.io",
+  "category": "invoicing",
+  "descriptionShort": "Инструмент предложений, писем-обязательств (engagement letters), выставления счетов и приёма оплат для фрилансеров, бухгалтерских фирм и малых команд. Позиционируется как современная недорогая альтернатива Dubsado и GoProposal. Выделяется очень низким ценником и выбором ценовых пакетов клиентом прямо в предложении.",
+  "descriptionLong": "Cone — британский стартап из Y Combinator (S22) с облачной платформой для клиентовской работы: настраиваемые шаблоны предложений, электронная подпись, engagement letters, встроенные выставление счетов и приём платежей, а также интерактивный выбор клиентом одного из нескольких ценовых пакетов внутри документа. Заявлен бесплатный пробный период 14 дней без карты; для команд от 20 человек — кастомные цены.\nРаботает в браузере как SaaS. Платформа молодая: публичных данных о числе пользователей, мобильных приложениях и подробных интеграциях немного; собственно финансовые функции ограничены выставлением счетов и оплатами, полноценный учёт и бюджетирование не заявлены.",
+  "pricingModel": "subscription",
+  "priceDetails": "Essentials от ~$8/пользователь/мес; неограниченные предложения и клиенты на платных тарифах; кастомные цены для команд 20+; 14-дневный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Cone",
+  "developerCountry": "Великобритания",
+  "yearCreated": 2022,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "бухгалтеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная проверка валидатором: без ошибок (integrations/api/dataExport = null означает «нет данных»). Веб-проверка не проводилась (не входит в выборку 3 записей): цены «от ~$8», YC S22, год основания 2022 не перепроверены. Категория invoicing частично условна — продукт для предложений/engagement letters со счетами и оплатами.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.getcone.io/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Nymble",
+  "slug": "nymble",
+  "website": "https://nymble.io",
+  "category": "invoicing",
+  "descriptionShort": "Облачная платформа управления агентством: CRM, контракты, проекты, учёт времени, выставление счетов и выплаты исполнителям в одном сервисе. Позиционируется как «финансовая операционная система» для малых и средних агентств. Выделяется ИИ-ассистентом «Ask Nymble» и ценообразованием без гейтинга функций по тарифам.",
+  "descriptionLong": "Nymble (nymble.io, продукт Nymble IO) объединяет в браузерном приложении app.nymble.io: CRM с пайплайном и импортом из HubSpot, контракты (fixed-price, T&M, retainer) с безлимитными e-подписями и метриками освоения бюджета (EV, PV, AC, SPI, CPI), тайм-трекинг с табелями и одобрениями, биллинг и инвойсинг по нескольким статусам — включая счёта клиентам и выплаты подрядчикам, которые сами логируют время и выставляют инвойсы. Есть ИИ-ассистент «Ask Nymble», движок автоматизации на шаблонах Liquid и настраиваемые дашборды отчётности.\nЦены — за пользователя в месяц, все функции доступны на обоих тарифах; есть 14-дневный триал без карты; ИИ-кредиты сверх месячной квоты оплачиваются отдельно. Интеграции: HubSpot, Slack, RescueTime, плюс REST API. Заявлено более 500 активных агентств и 50 000+ проектов. Ограничения: только веб, без десктоп- и мобильных приложений; интерфейс — английский; год основания и страна компании публично не подтверждены.",
+  "pricingModel": "subscription",
+  "priceDetails": "Core $29/пользователь/мес ($19 при годовой оплате); Pro $49/пользователь/мес ($32 при годовой оплате); 14-дневный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Nymble IO",
+  "developerCountry": "unknown",
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "малый бизнес",
+   "средний бизнес",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "invoicing",
+   "timeTracking",
+   "reportsAndCharts",
+   "aiAssistant",
+   "spendManagement"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": [
+   "HubSpot",
+   "Slack",
+   "RescueTime"
+  ],
+  "dataExport": "unknown",
+  "api": "yes",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Перепроверено по официальному сайту nymble.io (прочитан 2026-11-01): сайт работает; тарифы Core $29/мес ($19 при годовой) и Pro $49/мес ($32 при годовой), 14-дневный триал без карты — полностью совпадает с priceDetails; интеграции HubSpot/Slack/RescueTime и REST API подтверждены; заявления «500+ активных агентств» и «50k+ проектов» присутствуют на сайте (userScale <10k согласуется — оценочно). Страна и год основания на сайте не раскрыты — developerCountry=unknown и yearCreated=null оставлены. Сомнение: независимых источников, кроме сайта разработчика, не проверялось.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://nymble.io/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Wethos",
+  "slug": "wethos",
+  "website": "https://wethos.co",
+  "category": "invoicing",
+  "descriptionShort": "Платформа для фрилансеров и небольших студий: скоуп-документы, контракты, предложения и автоматические инвойсы с расписаниями платежей. Отличается ИИ-рекомендациями по ценообразованию проектов на основе данных. Есть бесплатный тариф и командный план для совместной работы.",
+  "descriptionLong": "Wethos (Нью-Йорк, США) — облачный сервис для фриланс-коллективов и креативных студий. Ключевые возможности: библиотека шаблонов скоупов, услуг и контрактов, «интеллектуальные рекомендации по ценообразованию» на основе данных о проектах, продвинутый инвойсинг (сбор депозитов в один клик, расписания платежей, гибкие способы оплаты), аналитика прибыльности и совместная работа команды — общий пайплайн, командная библиотека шаблонов, управление доступами. Компания заявляет более 100 000 фрилансеров и малых студий.\nРаботает в браузере как SaaS; на бесплатном тарифе Starter — 1 активный проект и базовый инвойсинг, платные планы снимают ограничения. Интеграции на страницах тарифов подробно не раскрыты; полноценный бухгалтерский учёт и банковская синхронизация не заявлены.",
+  "pricingModel": "freemium",
+  "priceDetails": "Starter $0; Professional $15/мес ($12/мес при годовой оплате); Team $48/мес при годовой оплате (3 места, доп. админ $8/мес)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Wethos",
+  "developerCountry": "США",
+  "yearCreated": 2016,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "100k-1M",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная проверка валидатором: без ошибок. Веб-проверка не проводилась (не входит в выборку 3 записей): цены, Нью-Йорк/США, год 2016 не перепроверены; userScale=100k-1M опирается на маркетинговое заявление «100 000+ фрилансеров» и независимо не подтверждён.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.wethos.co/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Táve",
+  "slug": "tave",
+  "website": "https://tave.com",
+  "category": "invoicing",
+  "descriptionShort": "Студийная CRM для профессиональной фотографии: заказы, пайплайн лидов, контракты, опросники, счета и расписания платежей. Заметная старейшая платформа своего сегмента. В мае 2025 года приобретена VSCO и в августе 2025 перезапущена под названием VSCO Workspace.",
+  "descriptionLong": "Táve — американская облачная система управления студией (Атланта, США, работает примерно с 2006 года), которую профессиональные фотографы используют для ведения клиента от первого письма до оплаты: контакты и пайплайн, автоматизированные воркфлоу и задачи, контракты с e-подписью, опросники, публичные страницы бронирования, счета и платежи по расписанию. С 2019 года принадлежала ShootProof, в мае 2025 года её приобрела VSCO, и с августа 2025 продукт развивается как VSCO Workspace (vsco.co/workspace).\nЭто SaaS для браузера; исторические тарифы — около $24,99/мес (или $21,99/мес при годовой оплате) и долгосрочные предоплаты. Актуальные цены и брендинг теперь определяются VSCO; отдельные мобильные приложения Táve в продаже не подтверждены. Продукт узкоспециализирован: полноценного финансового учёта и бюджетирования нет.",
+  "pricingModel": "subscription",
+  "priceDetails": "Исторически: ~$24,99/мес или ~$21,99/мес при годовой оплате (есть долгосрочные предоплаты от $12,99/мес); после перехода под VSCO актуальные цены публикуются на vsco.co/workspace",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "VSCO",
+  "developerCountry": "США",
+  "yearCreated": 2006,
+  "yearLatestRelease": 2025,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": null,
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "глобально"
+  ],
+  "verificationNotes": "Схемные правки: slug tve→tave (транслитерация официального названия; «tave» в каталоге не занят — проверено grep по data/apps); multiUser='unknown' недопустимо схемой → null (число пользователей по тарифам не проверено); developer уточнён до VSCO (история владения Táve/ShootProof — в descriptionLong). Веб-проверка не проводилась (не входит в выборку 3 записей): покупка VSCO (05.2025) и перезапуск как VSCO Workspace (08.2025) остались по данным исследователя; yearLatestRelease 2025 согласуется с перезапуском. Категория invoicing условна — студийная CRM.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Studio Ninja",
+  "slug": "studio-ninja",
+  "website": "https://www.studioninja.co",
+  "category": "invoicing",
+  "descriptionShort": "Простая в освоении облачная CRM для фотографов: запросы, бронирование, контракты, счета и оплаты с автоматизацией рутины. Основана свадебным фотографом, который не нашёл удобный инструмент для себя. В декабре 2023 года куплена фотософт-компанией ImageQuix.",
+  "descriptionLong": "Studio Ninja (Мельборн, Австралия, с 2015 года; основатели Chris Garbacz и Yuan Wang) — студийная CRM «для фотографов от фотографов»: адресная книга и управление лидами, онлайн-бронирование, автоматизированные воркфлоу, быстрые повторные цитаты, контракты, инвойсинг, анкеты и статистика. Компания называет себя «самой дружелюбной» студийной системой и подчёркивает простоту освоения и многоязычность; в 2023 году продукт вошёл в состав ImageQuix, сохранив бренд и Melbourne-команду.\nТарификация — годовая подписка с уровнями по числу пользователей и активных заказов (Starter, Pro, Master); есть бесплатный пробный период. Только браузерный SaaS; финансовых функций помимо счетов и оплат нет, банковской синхронизации не заявлено.",
+  "pricingModel": "subscription",
+  "priceDetails": "Starter $16/мес ($160/год, 1 пользователь, 5 активных заказов); Pro $27/мес ($270/год, 3 пользователя, безлимит заказов, автоматизация); Master $40/мес ($400/год); бесплатный пробный период",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Studio Ninja (ImageQuix)",
+  "developerCountry": "Австралия",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная правка: из languages удалена заметка вместо названия языка (многоязычность заявлена в описании, список не раскрыт). Остальное по валидатору в норме. Веб-проверка не проводилась (не входит в выборку 3 записей): цены, год 2015 и покупка ImageQuix (12.2023) не перепроверены.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.studioninja.co/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "Sprout Studio",
+  "slug": "sprout-studio",
+  "website": "https://www.sproutstudio.com",
+  "category": "invoicing",
+  "descriptionShort": "Студийная CRM «сделано фотографами для фотографов»: бронирование, контракты, счета и оплаты плюс клиентские фотогалереи и email-маркетинг в одной системе. Отличается высокой настраиваемостью и комбинацией CRM с галереями. Есть пробный период 30 дней и телефонная поддержка.",
+  "descriptionLong": "Sprout Studio (Sprout Studio Inc., основана фотографом Bryan Caporicci около 2015 года) — облачная студийная платформа, объединяющая CRM-воркфлоу (лиды, бронирование, подписание контрактов, оплата), клиентские галереи для отбора, продажи и доставки фото, встроенный email-маркетинг и автоматизации. Поддерживает несколько тарифов по числу активных съёмок и объёму хранилища, а также многопользовательские планы для студий с добавлением фотографов.\nРаботает в браузере, есть 30-дневный пробный период без карты; поддержка — email и телефон. Сторонние обзоры 2025 года дают цены от $19/мес (Lite при годовой оплате) до $69/мес (Unlimited) и выше для студийных планов; официальная страница тарифов при проверке не отдала цены напрямую, поэтому точные актуальные цифры стоит сверять на сайте. Полноценного финансового учёта и бюджетирования нет — это инструмент клиентской работы студии.",
+  "pricingModel": "subscription",
+  "priceDetails": "Lite ~$24/мес ($19/мес при годовой); Basic ~$46/мес ($36 при годовой); Unlimited ~$69/мес (~$55 при годовой); студийные планы дороже, доп. фотографы ~$30–40/мес; 30-дневный триал",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Sprout Studio Inc.",
+  "developerCountry": "unknown",
+  "yearCreated": 2015,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "<10k",
+  "features": [
+   "invoicing",
+   "clientPayments",
+   "sharedAccess"
+  ],
+  "cashflowForecast": "no",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
+  "bankSync": "no",
+  "integrations": null,
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "глобально"
+  ],
+  "verificationNotes": "Схемная проверка валидатором: без ошибок. Веб-проверка не проводилась (не входит в выборку 3 записей): цены в записи помечены как данные сторонних обзоров 2025 г. (официальная страница цен исследователем не прочитана) — оставлены с «~»; userScale=<10k без источника; developerCountry=unknown — страна не установлена.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "phone"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.sproutstudio.com/pricing",
+  "minRequirements": null
+ },
+ {
+  "name": "QuickBooks Solopreneur",
+  "slug": "quickbooks-solopreneur",
+  "website": "https://quickbooks.intuit.com/solopreneur/",
+  "category": "business-accounting",
+  "descriptionShort": "Отдельный тариф QuickBooks от Intuit для самозанятых и владельцев бизнеса в единственном лице: доходы и расходы, разделение личных и деловых операций, пробег и оценка квартальных налогов. Запущен в начале 2024 года как преемник QuickBooks Self-Employed. Работает на платформе QuickBooks Online, но ограничен одним пользователем.",
+  "descriptionLong": "QuickBooks Solopreneur (Intuit Inc., США; запуск — февраль 2024) — упрощённый онлайн-бухгалтерский план для фрилансеров и самозанятых США (налогоплательщиков Schedule C): одинарная запись доходов и расходов, автоматическое разделение бизнес- и личных трат, трекинг пробега, выставление инвойсов с приёмом оплат и, главное, автоматическая оценка квартальных авансовых налоговых платежей. Построен на инфраструктуре QuickBooks Online с банковскими подключениями и мобильными приложениями экосистемы QuickBooks.\nОграничения: ровно один пользователь, нет полноценного двойного учёта, расчёта зарплаты и многопользовательских функций; нацелен на рынок США с его налоговой моделью. Новым подпискам старый QuickBooks Self-Employed больше не продаётся, Intuit ведёт миграцию на Solopreneur. Точная численность пользователей именно этого тарифа не раскрывается.",
+  "pricingModel": "freemium",
+  "priceDetails": "Free $0/мес (1 пользователь; 2 инвойса/мес, 5 поездок пробега/мес, 1 контрактор); Lite $20/мес (промо $10/мес первые 3 месяца); годовая оплата со скидкой ~10% (точная годовая сумма на странице не раскрыта); на странице также показан апгрейд на QuickBooks Simple Start $38/мес (промо $19/мес)",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Intuit Inc.",
+  "developerCountry": "США",
+  "yearCreated": 2024,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "физлица",
+   "фрилансеры"
+  ],
+  "platforms": [
+   "web",
+   "android",
+   "ios"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "taxEstimates",
+   "invoicing",
+   "reportsAndCharts"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "no",
+  "bankSync": "yes",
+  "integrations": [
+   "QuickBooks Online"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США"
+  ],
+  "verificationNotes": "Перепроверено по официальной странице quickbooks.intuit.com/solopreneur (прочитана 2026-11-01): сейчас тарифы Free $0/мес (2 инвойса/мес, 5 поездок пробега/мес) и Lite $20/мес (промо $10/мес первые 3 мес) — pricingModel изменён subscription→freemium, priceDetails переписан; прежняя цена «$215/год» на странице не показана (только скидка ~10% при годовой оплате) — убрана. Мобильные приложения официально подтверждены (бейджи App Store и Google Play, «Mobile app» в составе Lite) — platforms дополнены android/ios. «1 пользователь» подтверждено. Запуск в начале 2024 как преемник Self-Employed и автоматическая оценка квартальных налогов — по данным исследователя; на живой странице квартальные оценки явно не показаны (есть Expert Assisted Tax от TurboTax), осталось без перепроверки.",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "help-center",
+   "chat"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://quickbooks.intuit.com/solopreneur/",
+  "minRequirements": null
+ },
+ {
+  "name": "Bench",
+  "slug": "bench",
+  "website": "https://www.bench.co",
+  "category": "business-accounting",
+  "descriptionShort": "Онлайн-бухгалтерия «под ключ» для фрилансеров и малого бизнеса США и Канады: клиент работает в платформе Bench, а книги ведёт выделенный бухгалтер. Резко закрылась в декабре 2024 года и в январе 2025 возобновила работу в составе Employer.com. Отличается гибридом софта и человеческого сервиса, а не классическим самообслуживанием.",
+  "descriptionLong": "Bench Accounting (основан в 2012 году как 10sheet Inc., с 2013-го — Bench, Ванкувер, Канада) предоставляет полную бухгалтерию как сервис: клиент подключает банковские счета и карты, софт собирает и классифицирует транзакции, а выделенная команда бухгалтеров ведёт книгу, готовит ежемесячные финансовые отчёты и годовые пакеты для налогов, с опциями налоговой поддержки и консультаций. 27 декабря 2024 года компания внезапно прекратила работу, оставив клиентов без доступа; 30 декабря её приобрела калифорнийская Employer.com, и в январе 2025 года сервис возобновился под брендом bench.co как компания Employer.com — появились также планы на базе QuickBooks (онбординг ~$1200 плюс почасовая ставка).\nФормат «человек + софт» подходит малому бизнесу, который не хочет вести учёт сам; ограничения — зависимость от сервиса (что подтвердил инцидент 2024 года), ориентация на рынок США/Канады и относительно высокая цена. Численность клиентов после перезапуска публично не раскрыта; часть пользователей отмечала в сообществах замедление сервиса после смены владельца.",
+  "pricingModel": "subscription",
+  "priceDetails": "Bookkeeping от ~$59/мес при годовой оплате ($69/мес помесячно); тарифы с налоговой поддержкой ~от $300–599/мес (по объёму бизнеса); QuickBooks-план: онбординг ~$1200 + от $55/час",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": null,
+  "developer": "Bench Accounting (Employer.com)",
+  "developerCountry": "Канада",
+  "yearCreated": 2012,
+  "yearLatestRelease": 2026,
+  "latestVersion": null,
+  "status": "active",
+  "audience": [
+   "фрилансеры",
+   "малый бизнес",
+   "средний бизнес"
+  ],
+  "platforms": [
+   "web"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "expenseTracking",
+   "incomeTracking",
+   "financialStatements",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "no",
+  "deviceSync": "yes",
+  "multiUser": "shared",
+  "bankSync": "yes",
+  "integrations": [
+   "QuickBooks"
+  ],
+  "dataExport": "unknown",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "США",
+   "Канада"
+  ],
+  "verificationNotes": "Схемная проверка валидатором: без ошибок. Сомнение: multiUser=shared — разграничение прав у Bench не проверено; закрытие 27.12.2024, покупка Employer.com (30.12.2024) и перезапуск (01.2025) описаны по данным исследователя и независимо не перепроверены; статус active на 2026 г. и цены не подтверждены свежими источниками (запись не вошла в выборку веб-проверки).",
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "unknown",
+  "dataStorage": "cloud",
+  "certifications": null,
+  "supportChannels": [
+   "email",
+   "chat",
+   "help-center"
+  ],
+  "importFormats": [],
+  "pricingUrl": "https://www.bench.co/pricing",
+  "minRequirements": null
+ }
+]
