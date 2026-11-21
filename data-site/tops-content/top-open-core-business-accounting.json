@@ -1,0 +1,245 @@
+{
+ "slug": "top-open-core-business-accounting",
+ "title": "Best Open-Source Accounting Software 2026",
+ "description": "ERPNext, Akaunting and Bigcapital lead free self-hosted business accounting: open-source, double-entry cores on your own server, no licence fees (November 2026).",
+ "intro": "ERPNext, Akaunting and Bigcapital are the best open-source accounting apps to self-host free in 2026 — each ships a genuinely free double-entry core (GPL-3.0, BSL and AGPL-3.0 respectively) while vendors earn on hosting and paid editions. ERPNext doubles as a full ERP with payroll and multi-currency books, Akaunting is the lean small-business pick with every on-premise price published, and Bigcapital is positioned by its own developers as a free self-hosted QuickBooks alternative. Community ERP editions and payroll tools follow; every price was collected from vendor pages and repositories in November 2026.",
+ "order": [
+  "erpnext",
+  "akaunting",
+  "bigcapital",
+  "turbocash",
+  "metasfresh",
+  "axelor",
+  "compiere",
+  "etendo",
+  "openbravo",
+  "flectra",
+  "orangehrm",
+  "timetrex",
+  "icehrm",
+  "horilla"
+ ],
+ "top3": [
+  {
+   "slug": "erpnext",
+   "whyHere": "ERPNext earns the top spot because it is the only entry here that covers a whole accounting department for free: double-entry ledgers, budgets, payroll, multi-currency books, bank reconciliation, expense claims and timesheets are all documented in the official manuals, and the software stays free under GPL-3.0. Release v16.54.0 on 6 November 2026 confirms active development, and monetization sits in hosting — Frappe Cloud bills by compute resources, not users, with the concrete rates in the strengths below.",
+   "strengths": [
+    "The entire accounting stack — financial statements, budgets, invoicing, expense claims, timesheets, bank reconciliation, multi-currency books and client payments — ships inside the free GPL-3.0 core rather than as paid add-ons.",
+    "One codebase for every screen: native mobile apps were retired in December 2021 in favour of the responsive browser interface, so there is no second product drifting out of date.",
+    "Hosting economics are published and usage-based — Frappe Cloud's 'pay only for what you use, and not per user' model prices shared sites at $5/month and dedicated servers from $20/month (November 2026)."
+   ],
+   "lacked": "An ERP is inherently heavy rather than a lightweight ledger: plan for a technical setup or a partner during implementation, and phones get the web interface only — there is no native app."
+  },
+  {
+   "slug": "akaunting",
+   "whyHere": "Akaunting is the specialist pick for small businesses that want bookkeeping without an ERP: invoices, expenses, income, transactions and double-entry reports — balance sheet, general ledger, trial balance — in one lean web app, with every paid price published openly. The free Standard edition runs under a Business Source Licence, each release converts to GPLv3 four years after publication, and momentum continues: 3.3.1 shipped on 11 November 2026 and the repository has passed 10k GitHub stars.",
+   "strengths": [
+    "A complete public price list for the on-premise editions: Premium $72/year, Elite $168/year, Ultimate $684/year, plus lifetime licences at $756, $1,764 and $7,224 — no 'contact sales' gating.",
+    "Paid modules keep the core lean: the Budgets app costs $60/year self-hosted and requires Double Entry, so you extend only the functions you switch on.",
+    "The whole app runs in a browser tab against your own server (PHP 8.2+), and a REST API covers integrations."
+   ],
+   "lacked": "The free Standard edition is not unlimited — it stops at two users (one user plus an accountant), one company and 1,000 invoices — budgeting and payroll arrive as paid App Store modules, and there are no native mobile or desktop clients, only the web interface."
+  },
+  {
+   "slug": "bigcapital",
+   "whyHere": "Bigcapital is the zero-licence-cost entry, officially positioned by its own developers as a free self-hosted QuickBooks alternative: free double-entry bookkeeping whose toolset spans invoicing, bills, payments, expenses, inventory and a chart of accounts, all under AGPL-3.0. One Docker command stands the stack up, v0.25.45 was released on 23 October 2026 and the repository kept receiving pushes through 12 November 2026 — and its managed cloud is still announced as 'coming soon', so every feature currently runs on your own infrastructure.",
+   "strengths": [
+    "Reporting matches what a bookkeeper needs day to day — the general ledger, trial balance, balance sheet, profit & loss statement and cash flow view — and official documentation also covers bank reconciliation, inventory and multi-currency handling.",
+    "Runs entirely on your own infrastructure at zero licence cost under AGPL-3.0, with a headless API available for integrations.",
+    "Development stays active: repository pushes continue through 12 November 2026, three weeks after the v0.25.45 release, so track updates as they land."
+   ],
+   "lacked": "There is no managed option to hand operations to yet: Bigcapital's hosted service remains at the 'coming soon' stage without a price list, the early-adopter plan is discontinued per the official blog, and updates and backups stay with you."
+  }
+ ],
+ "apps": [
+  {
+   "slug": "erpnext",
+   "whyHere": "ERPNext earns the top spot because it is the only entry here that covers a whole accounting department for free: double-entry ledgers, budgets, payroll, multi-currency books, bank reconciliation, expense claims and timesheets are all documented in the official manuals, and the software stays free under GPL-3.0. Release v16.54.0 on 6 November 2026 confirms active development, and monetization sits in hosting — Frappe Cloud bills by compute resources, not users, with the concrete rates in the strengths below.",
+   "strengths": [
+    "The entire accounting stack — financial statements, budgets, invoicing, expense claims, timesheets, bank reconciliation, multi-currency books and client payments — ships inside the free GPL-3.0 core rather than as paid add-ons.",
+    "One codebase for every screen: native mobile apps were retired in December 2021 in favour of the responsive browser interface, so there is no second product drifting out of date.",
+    "Hosting economics are published and usage-based — Frappe Cloud's 'pay only for what you use, and not per user' model prices shared sites at $5/month and dedicated servers from $20/month (November 2026)."
+   ],
+   "lacked": "An ERP is inherently heavy rather than a lightweight ledger: plan for a technical setup or a partner during implementation, and phones get the web interface only — there is no native app."
+  },
+  {
+   "slug": "akaunting",
+   "whyHere": "Akaunting is the specialist pick for small businesses that want bookkeeping without an ERP: invoices, expenses, income, transactions and double-entry reports — balance sheet, general ledger, trial balance — in one lean web app, with every paid price published openly. The free Standard edition runs under a Business Source Licence, each release converts to GPLv3 four years after publication, and momentum continues: 3.3.1 shipped on 11 November 2026 and the repository has passed 10k GitHub stars.",
+   "strengths": [
+    "A complete public price list for the on-premise editions: Premium $72/year, Elite $168/year, Ultimate $684/year, plus lifetime licences at $756, $1,764 and $7,224 — no 'contact sales' gating.",
+    "Paid modules keep the core lean: the Budgets app costs $60/year self-hosted and requires Double Entry, so you extend only the functions you switch on.",
+    "The whole app runs in a browser tab against your own server (PHP 8.2+), and a REST API covers integrations."
+   ],
+   "lacked": "The free Standard edition is not unlimited — it stops at two users (one user plus an accountant), one company and 1,000 invoices — budgeting and payroll arrive as paid App Store modules, and there are no native mobile or desktop clients, only the web interface."
+  },
+  {
+   "slug": "bigcapital",
+   "whyHere": "Bigcapital is the zero-licence-cost entry, officially positioned by its own developers as a free self-hosted QuickBooks alternative: free double-entry bookkeeping whose toolset spans invoicing, bills, payments, expenses, inventory and a chart of accounts, all under AGPL-3.0. One Docker command stands the stack up, v0.25.45 was released on 23 October 2026 and the repository kept receiving pushes through 12 November 2026 — and its managed cloud is still announced as 'coming soon', so every feature currently runs on your own infrastructure.",
+   "strengths": [
+    "Reporting matches what a bookkeeper needs day to day — the general ledger, trial balance, balance sheet, profit & loss statement and cash flow view — and official documentation also covers bank reconciliation, inventory and multi-currency handling.",
+    "Runs entirely on your own infrastructure at zero licence cost under AGPL-3.0, with a headless API available for integrations.",
+    "Development stays active: repository pushes continue through 12 November 2026, three weeks after the v0.25.45 release, so track updates as they land."
+   ],
+   "lacked": "There is no managed option to hand operations to yet: Bigcapital's hosted service remains at the 'coming soon' stage without a price list, the early-adopter plan is discontinued per the official blog, and updates and backups stay with you."
+  },
+  {
+   "slug": "turbocash",
+   "whyHere": "TurboCASH holds fourth place as the list's only program that runs free on a single machine: books live on the Windows desktop with no server involved. The GPL core carries the whole cycle — ledger, invoicing, multi-currency accounts and financial statements — while paid plans sell support, multi-user licensing and cloud delivery of the same program rather than extra features.",
+   "strengths": [
+    "Complete double-entry cycle offline on Windows — ledger, invoicing, multi-currency accounts and financial statements in the free core",
+    "Paid plans sell support and delivery, not features: the supported multi-user version runs about $200/year, with a single-user 'Business Class' plan at $60/year",
+    "Developed continuously since the mid-1980s, with the interface translated into 25 languages"
+   ],
+   "lacked": "Windows software with no macOS, Linux or mobile build and no browser/SaaS edition — but the vendor sells paid cloud delivery of the same Windows program: from $49/month for remote-desktop hosting or $98–147/month on Azure VMs ($500–1,500/year), marketed as running 'on your Desktop and on Amazon Web Services, Microsoft Azure or any Windows Cloud Delivery'."
+  },
+  {
+   "slug": "metasfresh",
+   "whyHere": "metasfresh orients its open core at food production and wholesale — batch tracking, FEFO handling and recipe management in the GPLv2 code — while the community edition still produces financial statements, tax estimates and bank reconciliation. The commercial layer is service rather than software: per-user fees from €79/month on annual billing (€99 monthly) and managed cloud hosting from €249 per month.",
+   "strengths": [
+    "Food-and-wholesale specialization — batch tracking, FEFO and recipe management — sits in the open code, not a paid add-on",
+    "The free community edition keeps the full accounting set: statements, tax estimates, bank reconciliation, multi-currency books",
+    "Managed hosting and support exist if you want the vendor to operate it (cloud hosting from €249–299/month)"
+   ],
+   "lacked": "The catalog dates the latest release to 2023, and an ERP of this breadth means a heavier implementation than the small-business leaders above."
+  },
+  {
+   "slug": "axelor",
+   "whyHere": "Axelor pairs a full accounting module — financial statements, invoicing, tax estimates, bank reconciliation — with a low-code studio that lets firms reshape screens and workflows without deep programming. The AGPLv3 Open Suite community edition self-hosts free; the enterprise subscription, quoted from about €35 per user monthly in public catalogues, adds support and hosting.",
+   "strengths": [
+    "Low-code studio ships in the open core: customize forms and workflows without a developer team",
+    "Complete accounting set in the free edition — statements, invoicing, tax estimates, bank reconciliation, multi-currency",
+    "Actively released — the catalog dates the latest release to 2026"
+   ],
+   "lacked": "Per-user enterprise pricing from about €35/month erodes the open-core economics at scale, and the vendor quotes exact enterprise prices only on request."
+  },
+  {
+   "slug": "compiere",
+   "whyHere": "Compiere is one of the first open-source ERP/CRM systems — released in 1999 and the progenitor of a fork family: ADempiere, iDempiere, Openbravo and metasfresh. Its free Community Edition still runs full double-entry books with payroll and multi-currency support. Under Aptean, the paid Standard and Enterprise editions are quote-only, so the free edition is the realistic entry.",
+   "strengths": [
+    "Full ERP accounting with payroll and multi-currency books in the free Community Edition",
+    "Runs beyond the browser: Windows, macOS and Linux builds exist alongside the web client",
+    "A mature codebase with an entire family of forks behind it"
+   ],
+   "lacked": "Paid editions are quote-only with no published prices, and the interface still shows the age of a codebase first released in 1999."
+  },
+  {
+   "slug": "etendo",
+   "whyHere": "Etendo continues the classic Openbravo ERP under a team of its former engineers: the inherited code stays open and the accounting module keeps financial statements, invoicing, tax estimates and bank reconciliation, with catalog releases running through 2026. Its composable structure means you install the bundles you need — but check each component's licence, since new modules ship under the more restrictive Etendo License 1.0.",
+   "strengths": [
+    "Actively maintained successor to classic Openbravo, with releases continuing through 2026",
+    "Complete free accounting core — statements, invoicing, tax estimates, bank reconciliation, multi-currency books",
+    "Modular bundles let a firm install only the components it needs"
+   ],
+   "lacked": "Licensing is split between OBPL 1.1 for inherited code and the restrictive Etendo License 1.0 for new components; commercial modules, subscriptions and hosting are all quote-only."
+  },
+  {
+   "slug": "openbravo",
+   "whyHere": "Openbravo makes the list on the strength of a free self-hostable edition under the Openbravo Public License whose accounting core — statements, invoicing, tax estimates, bank reconciliation, payroll — is intact. The direction is retail-first, though: classic ERP modules have been withdrawn from sale for new customers as the vendor builds commercial commerce solutions under Orisha.",
+   "strengths": [
+    "Free self-hostable edition under the Openbravo Public License with the accounting core intact",
+    "Retail focus: web and mobile point-of-sale, promotions and inventory management in the same platform",
+    "An open, modular web platform developed commercially within Orisha Commerce"
+   ],
+   "lacked": "New customers can no longer buy the classic ERP modules, so the free edition fits existing-style deployments better than a fresh finance-first rollout; the latest catalog release dates to 2025."
+  },
+  {
+   "slug": "flectra",
+   "whyHere": "Flectra forked Odoo 11 Community precisely to keep an open ERP/CRM: the LGPL-3.0 community edition bundles accounting with CRM, warehouse, manufacturing and HR, and a free cloud tier runs up to five users. Paid cloud plans start around $4–5 per user monthly — though development has slowed amid the lawsuit with Odoo.",
+   "strengths": [
+    "Broad ERP-plus-CRM scope in the free LGPL-3.0 community edition",
+    "Free cloud tier for teams of up to five users, with paid plans from about $4–5 per user/month",
+    "Odoo-style interface eases migration from Odoo Community"
+   ],
+   "lacked": "Legal friction with Odoo hangs over the project, release activity has slowed, and the codebase inherits the older Odoo 11 foundation."
+  },
+  {
+   "slug": "orangehrm",
+   "whyHere": "OrangeHRM opens the HR tail of this list in 11th place: a free open-source Community edition covering time and timesheets, plus native Android and iOS apps — the first entry on this list to ship native mobile apps. Payroll and expense reports touch the accounting stack, but the system keeps no double-entry books, which is why it sits below every ledger above.",
+   "strengths": [
+    "Free Community edition with time, timesheet and attendance tracking",
+    "Native Android and iOS apps alongside the web interface",
+    "Payroll modules ship in the paid editions, with expense reports and time tracking among the platform's features"
+   ],
+   "lacked": "No bookkeeping at all — no general ledger or financial statements — and the paid editions are quote-only."
+  },
+  {
+   "slug": "timetrex",
+   "whyHere": "TimeTrex takes 12th of 14 — second of the list's four HR entries (OrangeHRM, TimeTrex, IceHrm, Horilla), ahead of IceHrm and Horilla but behind every double-entry ledger above. The suite covers time and attendance, scheduling, payroll and invoicing in one package, with Android and iOS apps. It books no double-entry ledger, and nothing on its price list is public — editions are quoted on request under annual contracts, so budgeting means talking to sales.",
+   "strengths": [
+    "One suite for time, attendance, scheduling and payroll, with expense tracking and invoicing touches",
+    "Android and iOS apps alongside the web client",
+    "Current release activity, with the latest catalog entry in 2026"
+   ],
+   "lacked": "No published prices — editions are quoted under annual contracts — no double-entry books, and no free edition is advertised on the vendor's own site."
+  },
+  {
+   "slug": "icehrm",
+   "whyHere": "IceHrm publishes its prices: the open-source edition is free to self-host, the Pro licence is a one-time payment in the $1,799–2,499 range, and the cloud starts around $10–12 per month plus roughly $1.10 per employee. Payroll itself sits in the paid editions — the free tier handles personnel records, leave and attendance.",
+   "strengths": [
+    "Free self-hosted open-source edition with a published upgrade ladder instead of quote-only sales",
+    "Cloud plans from about $10–12/month plus roughly $1.10 per employee/month, with a 14-day trial",
+    "Android and iOS apps ship next to the web client"
+   ],
+   "lacked": "Payroll is locked to the paid editions, and expense reports feed no books — there is no double-entry ledger behind them."
+  },
+  {
+   "slug": "horilla",
+   "whyHere": "Horilla is a Django-based open-source HRMS whose payroll, attendance and leave modules ship free for self-hosting, with an optional cloud from $7 per user monthly. Releases stay active through 2026, and the whole system is open source rather than a capped community edition.",
+   "strengths": [
+    "Fully open-source HRMS — payroll, attendance, leave and recruiting in the free self-hosted core",
+    "Managed cloud from $7 per user/month if self-hosting is too much operations",
+    "Active release cadence with catalog entries through 2026"
+   ],
+   "lacked": "Web only — no desktop or native mobile client — and, like every HR entry here, it produces no financial statements."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is there an alternative to QuickBooks?",
+   "a": "Yes — Bigcapital is positioned by its own developers as a free self-hosted QuickBooks alternative: double-entry bookkeeping with invoicing, bills, payments, expenses, inventory and a chart of accounts, all at zero licence cost under AGPL-3.0. ERPNext and Akaunting answer the same need from different angles — ERPNext as a full ERP whose free core spans financial statements, budgets, payroll and multi-currency books, Akaunting as a lean invoicing-and-expense web app for small businesses. In all three, the bookkeeping itself never requires a licence fee."
+  },
+  {
+   "q": "Is there a self-hosted accounting app for freelancers?",
+   "a": "Yes. Bigcapital carries no licence fee and stands up with one Docker command on your own infrastructure, covering the freelancer basics — invoicing, bills, payments, expenses and a chart of accounts. Akaunting is the leaner option: invoices, expenses and double-entry reports in a single browser app, whose free edition caps use at two users, one company and 1,000 invoices — limits that describe solo work rather than a large firm. Both keep your books on your own server instead of a vendor's cloud."
+  },
+  {
+   "q": "What's better: Akaunting, Frappe Books, or GnuCash?",
+   "a": "Of the three, only Akaunting appears in this ranking — Frappe Books and GnuCash are not on the list. Akaunting is the specialist small-business option here: invoices, expenses, income and transactions in one lean web app, plus double-entry reports (balance sheet, general ledger, trial balance), with every paid price published openly. Its limits are stated just as plainly — the free edition stops at two users, one company and 1,000 invoices, and budgeting and payroll arrive as paid App Store modules — so weigh those caps against your books before choosing."
+  },
+  {
+   "q": "Is Akaunting still free and open source, or has it gone paid?",
+   "a": "It still ships a free self-hosted Standard edition, but under a Business Source Licence rather than a conventional open-source licence — each release converts to GPLv3 four years after publication. The free edition is capped at two users, one company and 1,000 invoices, and the vendor earns on published plans (Premium $72/year, Elite $168/year, Ultimate $684/year) plus App Store modules such as Budgets at $60/year. So it has not gone paid — the paid tiers sit on top of a free core."
+  },
+  {
+   "q": "Is Akaunting worth self-hosting, or is it a dead end?",
+   "a": "Not a dead end — momentum is current: version 3.3.1 shipped on 11 November 2026 and the repository has passed 10,000 GitHub stars. You get invoices, expenses and double-entry reports in an app that runs entirely in a browser tab against your own server (PHP 8.2+), with a REST API for integrations. In exchange you accept the free edition's two-user, one-company and 1,000-invoice caps, and budgeting and payroll only as paid modules. Inside those caps it is this ranking's dedicated small-business pick."
+  }
+ ],
+ "why": "The case for open-core accounting is control without licence fees: the ten ledger entries in this list run real double-entry books on a business's own infrastructure for free, while vendor revenue attaches to hosting, support, commercial editions or optional modules instead of the core ledger.",
+ "pricingModel": "open-core",
+ "sources": [
+  "https://frappe.io/erpnext/pricing",
+  "https://frappe.io/erpnext",
+  "https://github.com/frappe/erpnext",
+  "https://akaunting.com/plans",
+  "https://akaunting.com/plans-on-premise",
+  "https://github.com/akaunting/akaunting",
+  "https://bigcapital.app",
+  "https://bigcapital.app/blog/early-adopter-plan",
+  "https://docs.bigcapital.app",
+  "https://github.com/BigCapitalHQ/bigcapital",
+  "https://www.turbocash.net",
+  "https://www.turbocash.net/pages/TCBuy.html",
+  "https://www.turbocash.net/pages/languages.html",
+  "https://metasfresh.com",
+  "https://www.axelor.com",
+  "https://www.compiere.com",
+  "https://etendo.software",
+  "https://www.openbravo.com",
+  "https://flectrahq.com",
+  "https://www.orangehrm.com",
+  "https://www.timetrex.com",
+  "https://icehrm.com",
+  "https://www.horilla.com"
+ ]
+}

@@ -158,6 +158,22 @@ const tableRows = cut.map((app, i) => ({
   app,
   rank: order ? i + 1 : null,
 }));
+// Подиум сводного блока — первые три редакционные позиции (топ-3 из order).
+const top3Rows = tableRows.filter((r) => r.rank !== null && r.rank <= 3);
+// Сравнение вынесено в функцию: оператор «<» внутри JSX-выражений шаблона
+// ломает парсер Astro (CompilerError про Fragment shorthand).
+const isTop3Row = (rank: number | null) => rank !== null && rank <= 3;
+
+// Заголовок сводного блока: ключевая фраза топа + «at a Glance» — H2 несёт главный
+// запрос страницы (SEO), год и подзаголовок после двоеточия убираем.
+const glanceHeading = (() => {
+  const base = (top.title.split(':')[0] ?? top.title)
+    .replace(/\b20\d{2}\b/g, '')
+    .replace(/\bin\b\s*$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return `${base} at a Glance`;
+})();
 
 const sourcesByHost = new Map<string, number>();
 for (const u of topSources) {
@@ -205,16 +221,45 @@ const sourceItems = topSources.map((u) => {
         {' · '}Reviewed by the {SITE.name} editorial team
       </p>
     )}
-    {/* Лид: intro, если задан; description при этом остаётся в meta. */}
-    <p class="lead">{top.intro ? <Fragment set:html={renderRich(top.intro)} /> : top.description}</p>
+    {/* Лид: intro, если задан; description при этом остаётся в meta.
+        Intro может быть многабзацным (\n в data-site) — рендерим блоки отдельными <p>. */}
+    {top.intro
+      ? top.intro
+          .split('\n')
+          .map((s) => s.trim())
+          .filter(Boolean)
+          .map((para) => <p class="lead" set:html={renderRich(para)} />)
+      : <p class="lead">{top.description}</p>}
 
     {tableRows.length > 0 && (
       <div class="section">
-        <h2>At a glance</h2>
+        <h2>{glanceHeading}</h2>
         <p class="muted">
-          Quick comparison of every ranked app on this page: platforms, pricing model, where the data lives and
-          which criterion features each app covers.
+          Ranked picks side by side: platforms, pricing model, where the data lives and the criterion
+          features each app covers. The editorial top three first.
         </p>
+        {top3Rows.length > 0 && (
+          <div class="glance-grid">
+            {top3Rows.map(({ app, rank }) => {
+              const logo = logoFor(app.slug);
+              return (
+                <div class="glance-card">
+                  <span class="glance-rank">{rank}</span>
+                  {logo && <img class="glance-logo" src={logo} alt="" width="40" height="40" loading="lazy" />}
+                  <div class="glance-body">
+                    <a class="glance-name" href={`/app/${app.slug}/`}>{app.name}</a>
+                    <span class="glance-meta">
+                      {(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(' · ') || '—'}
+                    </span>
+                    <span class="glance-price">
+                      {app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
         <div class="table-scroll">
           <table>
             <thead>
@@ -227,19 +272,25 @@ const sourceItems = topSources.map((u) => {
               </tr>
             </thead>
             <tbody>
-              {tableRows.map(({ app, rank, tag }) => (
-                <tr>
-                  <td>
-                    {rank && <span class="table-rank">{rank}. </span>}
-                    <a href={`/app/${app.slug}/`}>{app.name}</a>
-                    {tag && <span class="chip">{tag}</span>}
-                  </td>
-                  <td>{(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(', ') || '—'}</td>
-                  <td>{app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}</td>
-                  <td>{app.dataStorage ? (STORAGE_LABELS[app.dataStorage] ?? app.dataStorage) : '—'}</td>
-                  <td>{matchedFeaturesOf(app).map((f) => FEATURE_LABELS[f] ?? f).join(', ') || '—'}</td>
-                </tr>
-              ))}
+              {tableRows.map(({ app, rank }) => {
+                const logo = logoFor(app.slug);
+                const isTop3 = isTop3Row(rank);
+                return (
+                  <tr class={isTop3 ? 'glance-top' : undefined}>
+                    <td>
+                      <span class="table-app">
+                        {logo && <img class="table-logo" src={logo} alt="" width="22" height="22" loading="lazy" />}
+                        {rank !== null && <span class="table-rank">{rank}. </span>}
+                        <a href={`/app/${app.slug}/`}>{app.name}</a>
+                      </span>
+                    </td>
+                    <td>{(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(', ') || '—'}</td>
+                    <td>{app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}</td>
+                    <td>{app.dataStorage ? (STORAGE_LABELS[app.dataStorage] ?? app.dataStorage) : '—'}</td>
+                    <td>{matchedFeaturesOf(app).map((f) => FEATURE_LABELS[f] ?? f).join(', ') || '—'}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>
@@ -451,7 +502,7 @@ const sourceItems = topSources.map((u) => {
     .top-item-head {
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
+      align-items: center;
       gap: 8px;
     }
     .top-item-head .name {
@@ -579,6 +630,70 @@ const sourceItems = topSources.map((u) => {
     .table-rank {
       font-weight: 700;
       color: var(--accent-2);
+    }
+
+    /* Подиум топ-3 в сводном блоке */
+    .glance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 18px 0 4px;
+    }
+    .glance-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow-card);
+    }
+    .glance-card:first-child { border-color: var(--accent-line); }
+    .glance-rank {
+      position: absolute;
+      top: -10px;
+      left: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 7px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--surface);
+      font-size: 12.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .glance-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      object-fit: contain;
+      padding: 3px;
+      flex: 0 0 auto;
+    }
+    .glance-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .glance-name { font-weight: 700; font-size: 15px; color: var(--text); }
+    .glance-meta { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+    .glance-price { font-size: 13px; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+
+    /* Топ-3 строки сводной таблицы + логотип в первой колонке */
+    .table-scroll tr.glance-top td { background: var(--accent-soft); }
+    .table-app { display: inline-flex; align-items: center; gap: 7px; }
+    .table-logo {
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      object-fit: contain;
+      flex: 0 0 auto;
     }
 
     /* Редакционные карточки вне критериев */
