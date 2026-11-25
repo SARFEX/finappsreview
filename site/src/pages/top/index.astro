@@ -1,17 +1,163 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE } from '../../data/site-config';
-import apps from '../../data/apps.json';
-import { getTops, matchesCriteria } from '../../data/curated';
+import { getTops } from '../../data/curated';
 
-const tops = getTops().map((top) => ({
-  ...top,
-  count: apps.filter((app) => matchesCriteria(app, top.criteria)).length,
-}));
+const topCards = {
+  'top-offline-business-accounting': {
+    title: 'Offline Business Accounting',
+    blurb:
+      'Business ledgers that keep the accounting file local, with manual entry and multi-currency support. Unlike the open-source accounting list, the gate is offline business use, not the licence model.',
+  },
+  'top-free-offline-finance-trackers': {
+    title: 'Free Offline Finance Trackers',
+    blurb:
+      'Personal expense trackers that work without internet or a bank login and cost nothing. Stricter than the freemium offline budget list: the free tier has to do the core tracking.',
+  },
+  'top-offline-budget-trackers-freemium': {
+    title: 'Offline Budget Trackers',
+    blurb:
+      'Freemium personal budgets with multi-currency accounts and no bank connection. Compared with the fully free tracker list, paid tiers are allowed, so free-tier limits matter.',
+  },
+  'top-net-worth-investment-trackers': {
+    title: 'Net Worth Trackers',
+    blurb:
+      'Subscription trackers for assets minus liabilities, including investments. Broader than investment tracking: the focus is the whole balance sheet, not investment returns alone.',
+  },
+  'top-crypto-tax-services': {
+    title: 'Crypto Tax Software',
+    blurb:
+      'Freemium tools that turn exchange and wallet history into crypto tax reports. Narrower than general tax filing: cost basis, DeFi and NFT records, and report accuracy decide the rank.',
+  },
+  'top-gamified-finance-apps': {
+    title: 'Gamified Finance Apps',
+    blurb:
+      'Personal-finance apps that use rewards, quests or playful feedback to build money habits. The ranking checks whether the game mechanics support real tracking instead of replacing it.',
+  },
+  'top-debt-payoff-apps-freemium': {
+    title: 'Debt Payoff Apps',
+    blurb:
+      'Freemium planners that combine a payoff path with everyday budgeting. Unlike a standalone debt calculator, extra payments have to survive the monthly budget.',
+  },
+  'top-free-budgeting-with-goals': {
+    title: 'Free Budgeting Apps with Goals',
+    blurb:
+      'Free personal budgets where savings goals are part of the core product. Stricter than the general budgeting list: a free tier that locks goals behind payment does not fit.',
+  },
+  'top-expense-report-scanners': {
+    title: 'Receipt Scanner Apps',
+    blurb:
+      'Subscription tools that capture receipts and turn them into expense reports. Narrower than spend management: the job starts at the receipt and ends with structured expense data.',
+  },
+  'top-corporate-spend-management': {
+    title: 'Corporate Spend Management',
+    blurb:
+      'Company spend control: cards, limits, approvals and accounting sync. Broader than receipt scanning, which only covers capture and reports.',
+  },
+  'top-hardware-wallets-staking': {
+    title: 'Hardware Wallets for Staking',
+    blurb:
+      'One-time-purchase hardware wallets that keep keys offline while supporting staking. The differentiator is staking coverage and safe signing, not trading features.',
+  },
+  'top-free-trading-portfolio-analytics': {
+    title: 'Free Trading Platforms with Analytics',
+    blurb:
+      'Free trading platforms judged on portfolio analytics plus execution reliability. Unlike investment trackers, these are places to trade, so outages and failed stops matter.',
+  },
+  'top-open-core-business-accounting': {
+    title: 'Open-Source Accounting Software',
+    blurb:
+      'Open-core business accounting with a real double-entry core and self-hosting options. Compared with offline business accounting, the gate is licence and control, not offline mode alone.',
+  },
+  'top-subscription-trackers-offline': {
+    title: 'Offline Subscription Trackers',
+    blurb:
+      'Freemium trackers for recurring charges that store renewals on-device. Unlike bill reminders, the focus is seeing all subscriptions, not only being warned before payment.',
+  },
+  'top-freelance-invoicing-time-tracking': {
+    title: 'Freelance Invoicing Apps',
+    blurb:
+      'Freemium tools that turn tracked hours into invoices clients can pay online. All three steps must live in one product: time tracking, invoicing and client payments.',
+  },
+  'top-best-budgeting-apps': {
+    title: 'Budgeting Apps',
+    blurb:
+      'The general budgeting ranking: income plans, expense tracking and savings goals. Use the narrower lists when price, offline mode, goals or shared access is the deciding constraint.',
+  },
+  'top-best-corporate-finance-tools': {
+    title: 'Corporate Finance Tools',
+    blurb:
+      'Subscription ERP and FP&A suites for statements, budgets, reconciliation, tax estimates and forecasts. Heavier than spend management, which focuses on employee spending control.',
+  },
+  'top-best-investment-tracking-apps': {
+    title: 'Investment Tracking Apps',
+    blurb:
+      'Freemium portfolio trackers and analytics for holdings across accounts. Narrower than net-worth tracking: performance and allocation matter more than total assets minus debts.',
+  },
+  'top-best-payment-apps': {
+    title: 'Payment Apps',
+    blurb:
+      'Freemium payment and transfer apps judged on reliability, fees and currency coverage. Frozen funds, sudden closures or broken transfers remove an entry regardless of score.',
+  },
+  'top-best-tax-filing-apps': {
+    title: 'Tax Filing Apps',
+    blurb:
+      'Freemium tools for preparing and e-filing personal income tax returns. Broader than crypto tax software, but wrong figures, upsells and dead support are fatal.',
+  },
+  'top-best-multiuser-finance-apps': {
+    title: 'Budgeting Apps for Couples and Teams',
+    blurb:
+      'Shared-access budgets for households, couples and small teams. Unlike the general budgeting list, sharing has to be confirmed by users, not just claimed.',
+  },
+  'top-best-cashflow-forecast-apps': {
+    title: 'Cash Flow Forecasting Apps',
+    blurb:
+      'Subscription forecasting for companies and FP&A teams, with reports and charts. The personal cash-flow list covers household planning instead of business scenarios.',
+  },
+  'top-best-bill-reminder-apps': {
+    title: 'Bill Reminder Apps',
+    blurb:
+      'Apps whose main job is warning before a bill is charged. Unlike subscription trackers, success means the reminder arrives on time, without duplicates.',
+  },
+  'top-best-ai-finance-assistants': {
+    title: 'AI Finance Assistants',
+    blurb:
+      'Freemium personal-finance assistants judged on whether the AI gives useful, safe help. Chat novelty is not enough; wrong advice and broken sync pull entries down.',
+  },
+  'top-best-retirement-planning-apps': {
+    title: 'Retirement Planning Apps',
+    blurb:
+      'Long-horizon planning tools with realistic projections, Monte Carlo analysis and tax modelling. Account wrappers with a retirement label rank below real planning engines.',
+  },
+  'top-best-credit-score-apps': {
+    title: 'Credit Score Apps',
+    blurb:
+      'Free apps for checking, monitoring or improving a credit score. Fresh data and honest cancellation matter more than a long feature list.',
+  },
+  'top-best-personal-cashflow-apps': {
+    title: 'Personal Cash Flow Forecast Apps',
+    blurb:
+      'Household cash-flow forecasts from recurring income and bills. Compared with the corporate forecasting list, this is personal planning, including offline and bank-synced options.',
+  },
+};
+
+const tops = getTops().map((top) => {
+  const card = topCards[top.slug] ?? {
+    title: 'Finance App List',
+    blurb:
+      'A focused shortlist filtered by required features, pricing model and category. Open the list for the ranking criteria and trade-offs.',
+  };
+  return {
+    ...top,
+    displayTitle: card.title,
+    blurb: card.blurb,
+    rankedCount: Array.isArray(top.order) ? top.order.length : 0,
+  };
+});
 ---
 <BaseLayout
   title={`Finance App Tops | ${SITE.name}`}
-  description={`Editorially curated finance app lists: ${tops.length} tops, selected by features, pricing model, and category.`}
+  description={`Editorially curated finance app lists: ${tops.length} tops, each scoped by job, pricing model and category.`}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
     { name: 'Tops', href: '/top/' },
@@ -19,31 +165,23 @@ const tops = getTops().map((top) => ({
 >
   <h1>Finance App Tops</h1>
   <p class="lead">
-    {tops.length} curated lists: apps are filtered from the entire catalog
-    by required features, pricing model, and category.
+    {tops.length} curated lists. Each card explains the scope of the list and
+    how it differs from nearby lists; open a list for the ranking and
+    trade-offs.
   </p>
   <div class="grid">
     {tops.map((t) => (
       <a class="card app-card" href={`/top/${t.slug}/`}>
-        <span class="name">{t.title}</span>
-        <span class="desc">{t.description}</span>
-        <span class="why">{t.why}</span>
-        <span class="count">Apps: {t.count}</span>
+        <span class="name">{t.displayTitle}</span>
+        <span class="desc">{t.blurb}</span>
+        <span class="meta">Ranked entries: {t.rankedCount}</span>
       </a>
     ))}
   </div>
 </BaseLayout>
 
 <style>
-  .app-card .why {
-    color: var(--muted);
-    font-size: 13px;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  .app-card .count {
+  .app-card .meta {
     color: var(--accent-2);
     font-size: 13px;
   }
