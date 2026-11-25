@@ -277,6 +277,25 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
   border-radius: 12px;
   background: var(--surface-2);
 }
+/* мобильная карусель скриншотов: горизонтальный скролл со снапом, без JS */
+@media (max-width: 800px) {
+  .screenshot-gallery {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .screenshot-gallery::-webkit-scrollbar { display: none; }
+  .screenshot-gallery .shot {
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+    width: auto;
+    height: auto;
+    max-width: 85%;
+    max-height: 460px;
+  }
+}
 .card .thumb { width: 22px; height: 22px; border-radius: 5px; border: 1px solid var(--border); object-fit: contain; background: var(--surface); flex: 0 0 auto; }
 .app-card .name-row { display: flex; align-items: center; gap: 8px; }
 .compare-logo { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); object-fit: contain; padding: 2px; vertical-align: middle; margin-right: 8px; }
