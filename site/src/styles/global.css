@@ -98,6 +98,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   color: var(--text);
 }
 .logo span { color: var(--accent); }
+.logo:hover { text-decoration: none; }
 .site-header nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
 .site-header nav a { color: var(--muted); font-size: 14px; }
 .site-header nav a:hover { color: var(--text); text-decoration: none; }
@@ -117,7 +118,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   transition: color .15s, border-color .15s;
 }
 .nav-toggle:hover { color: var(--accent); border-color: var(--accent-line); }
-.nav-toggle:active { transform: translateY(1px); }
 .nav-toggle svg { width: 17px; height: 17px; }
 .nav-toggle .ico-x { display: none; }
 .site-header.nav-open .nav-toggle .ico-burger { display: none; }
@@ -163,7 +163,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .theme-toggle .ico-sun { display: none; }
 html[data-theme="dark"] .theme-toggle .ico-moon { display: none; }
 html[data-theme="dark"] .theme-toggle .ico-sun { display: block; }
-.theme-toggle:active { transform: translateY(1px); }
 
 main {
   max-width: var(--maxw);
@@ -221,9 +220,10 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
   border-radius: var(--radius);
   padding: 16px 18px;
   box-shadow: var(--shadow-card);
-  transition: transform .18s cubic-bezier(.2,.8,.2,1), box-shadow .18s, border-color .18s;
+  transition: box-shadow .18s, border-color .18s;
 }
-.card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+/* hover без движения по Y и без подчёркивания блока: только тень и рамка */
+.card:hover { box-shadow: var(--shadow-lift); text-decoration: none; }
 
 .grid {
   display: grid;
