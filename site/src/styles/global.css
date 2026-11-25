@@ -220,10 +220,10 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
   border-radius: var(--radius);
   padding: 16px 18px;
   box-shadow: var(--shadow-card);
-  transition: box-shadow .18s, border-color .18s;
+  transition: border-color .18s;
 }
-/* hover без движения по Y и без подчёркивания блока: только тень и рамка */
-.card:hover { box-shadow: var(--shadow-lift); text-decoration: none; }
+/* hover без движения и тени-подъёма, без подчёркивания блока: только рамка */
+.card:hover { border-color: var(--accent-line); text-decoration: none; }
 
 .grid {
   display: grid;
