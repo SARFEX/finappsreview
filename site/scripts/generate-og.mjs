@@ -69,7 +69,7 @@ function svgFor(top) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
   <rect width="${W}" height="${H}" fill="#0F172A"/>
   <rect x="0" y="0" width="${W}" height="10" fill="#38BDF8"/>
-  <text x="${MARGIN}" y="120" font-family="${FONT}" font-size="40" font-weight="700" fill="#38BDF8">FinAppReview</text>
+  <text x="${MARGIN}" y="120" font-family="${FONT}" font-size="40" font-weight="700" fill="#38BDF8">FinAppsReview</text>
   <text x="${MARGIN}" y="172" font-family="${FONT}" font-size="26" fill="#94A3B8">Top · offline and online finance apps</text>
   <text x="${MARGIN}" y="${titleY}" font-family="${FONT}" font-size="${size}" font-weight="700" fill="#F8FAFC">${lineTsps}</text>
   <rect x="${MARGIN}" y="${titleY + titleBlockH + 18}" width="120" height="6" fill="#38BDF8"/>
