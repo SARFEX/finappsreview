@@ -37,7 +37,10 @@ const legacyArticleSlugs = {
 export default defineConfig({
   site: siteUrl,
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  // Стили инлайнятся в HTML: внешний CSS-бандл имеет стабильный URL, и
+  // Cloudflare отдавал устаревший файл после деплоя (hover-фикс не доходил
+  // до посетителей). Inline CSS обновляется вместе с HTML.
+  build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [sitemap()],
   redirects: Object.fromEntries(
     Object.entries(legacyArticleSlugs).map(([from, to]) => [
