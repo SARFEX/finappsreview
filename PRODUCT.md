@@ -1,7 +1,7 @@
-# PRODUCT.md — FinAppReview
+# PRODUCT.md — FinAppsReview
 
 ## Продукт
-FinAppReview (finapps.review) — независимый SEO-каталог финансовых приложений:
+FinAppsReview (finapps.review) — независимый SEO-каталог финансовых приложений:
 2212 карточек, 198 сравнений «X vs Y», 27 топов (12 категорийных + фичевые + тематические),
 12 страниц альтернатив, 12 статей. Пользователь — англоязычный поиск: «best budgeting apps», «X vs Y», «X alternatives».
 
