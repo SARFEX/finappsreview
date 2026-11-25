@@ -27,9 +27,10 @@ const total = apps.length;
     <div class="section">
       <h2>Data</h2>
       <p>
-        App cards are compiled manually from public sources: developer websites, app stores,
+        App cards are compiled from public sources: developer websites, app stores,
         documentation, and public pricing pages. Every card follows a single standard
-        (pricing, platforms, features, bank sync, security). Data goes stale: prices and terms
+        (pricing, platforms, features, bank sync, security). Catalog data passes automated
+        quality checks, and comparison and list texts pass uniqueness checks. Data goes stale: prices and terms
         can change, so verify them on official websites before purchasing. We link official websites
         explicitly and mark those links as nofollow.
       </p>
@@ -50,10 +51,19 @@ const total = apps.length;
     <div class="section">
       <h2 id="how-curated-lists-are-built">How curated lists are built</h2>
       <p>
-        Curated lists are a catalog filter by formal criteria (required features, pricing model,
-        category) listed on each list's page. The list of apps that pass the filter is shown
-        in catalog order; no "ranking position" numbering is used. If the editorial team arranges the order manually,
-        this is stated directly on the list page.
+        A curated list starts as a catalog filter by formal criteria (required features, pricing model,
+        category), listed on the list's page. The apps that pass the filter are then ranked by the editors
+        with a 0–100 score: fit for the list's purpose (40 points), platform coverage (10), pricing and
+        accessibility (15), user experience (20), project liveness (10), and privacy and data ownership (5).
+      </p>
+      <p>
+        The user-experience factor comes from an audit of real user reviews: an app whose advertised
+        features fail in real use is demoted, and one with systemic failures — data loss, a broken core
+        feature, a dead product — is excluded from the list. A red flag counts only when at least two
+        independent reports support it. Roundups from other sites are used only to discover candidates
+        and never enter the score. The top entries of each list are fact-checked against official websites.
+        Ranked lists show position numbers and a top-three summary; apps that match the criteria but sit
+        outside the editorial order are listed at the end of the page without ranks.
       </p>
     </div>
 
