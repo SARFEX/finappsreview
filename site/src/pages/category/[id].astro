@@ -105,8 +105,9 @@ const priceOf = (app: (typeof apps)[number]) =>
         <span class="name-row">
           {logoFor(app.slug) && <img class="thumb" src={logoFor(app.slug)} alt="" width="22" height="22" loading="lazy" />}
           <span class="name">
-          {app.name}
-          {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+            {app.name}
+            {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+          </span>
         </span>
         <span class="desc">{app.descriptionShort}</span>
         <span class="meta-row">
