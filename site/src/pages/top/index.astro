@@ -141,10 +141,9 @@ const topCards = {
   },
 };
 
-const cleanTitle = (title) => title.split(':')[0].trim();
 const tops = getTops().map((top) => {
   const card = topCards[top.slug] ?? {
-    title: cleanTitle(top.title),
+    title: 'Finance App List',
     blurb:
       'A focused shortlist filtered by required features, pricing model and category. Open the list for the ranking criteria and trade-offs.',
   };
@@ -152,7 +151,7 @@ const tops = getTops().map((top) => {
     ...top,
     displayTitle: card.title,
     blurb: card.blurb,
-    rankedCount: top.order.length,
+    rankedCount: Array.isArray(top.order) ? top.order.length : 0,
   };
 });
 ---
