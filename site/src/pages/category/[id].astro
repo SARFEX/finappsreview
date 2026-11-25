@@ -42,16 +42,25 @@ const relatedTops = getTops()
   .filter(({ inCategory }) => inCategory >= 2)
   .sort((a, b) => b.inCategory - a.inCategory || a.top.slug.localeCompare(b.top.slug));
 
-// A–Z-группировка: Map «первая буква → приложения».
-const groups = new Map<string, typeof list>();
-for (const app of list) {
-  const letter = (app.name[0] ?? '#').toUpperCase();
-  if (!/[A-Z]/.test(letter)) continue;
-  if (!groups.has(letter)) groups.set(letter, []);
-  groups.get(letter)!.push(app);
-}
-const others = list.filter((a) => !/[A-Z]/.test((a.name[0] ?? '').toUpperCase()));
-const letters = [...groups.keys()];
+// Фильтры строятся по данным категории: чипсы только для значений,
+// которые реально встречаются, со счётчиками. Unknown в ценообразовании
+// не показываем — такие приложения видны при «All pricing».
+const PRICING_ORDER = ['free', 'freemium', 'subscription', 'onetime', 'free-trial', 'open-core'];
+const pricingChips = PRICING_ORDER
+  .map((v) => ({ v, label: PRICING_MODEL_LABELS[v] ?? v, n: list.filter((a) => a.pricingModel === v).length }))
+  .filter(({ n }) => n > 0);
+const PLATFORM_GROUPS = [
+  { key: 'web', label: 'Web', match: ['web'] },
+  { key: 'ios', label: 'iOS', match: ['ios', 'ipados'] },
+  { key: 'android', label: 'Android', match: ['android'] },
+  { key: 'desktop', label: 'Desktop', match: ['windows', 'macos', 'linux'] },
+];
+const platformChips = PLATFORM_GROUPS
+  .map((g) => ({ ...g, n: list.filter((a) => (a.platforms ?? []).some((p) => g.match.includes(p))).length }))
+  .filter(({ n }) => n > 0);
+const osCount = list.filter((a) => a.openSource === true).length;
+const platformTokens = (app: (typeof apps)[number]) =>
+  PLATFORM_GROUPS.filter((g) => (app.platforms ?? []).some((p) => g.match.includes(p))).map((g) => g.key).join(' ');
 const platformsOf = (app: (typeof apps)[number]) =>
   (Array.isArray(app.platforms) ? app.platforms : []).map((p) => PLATFORM_LABELS[p] ?? p).slice(0, 3);
 const priceOf = (app: (typeof apps)[number]) =>
@@ -68,22 +77,21 @@ const priceOf = (app: (typeof apps)[number]) =>
   <h1>{label}</h1>
   <p class="lead">{list.length} apps in the “{label}” category. Click an app for a full 42-criterion review.</p>
 
-  {/* Фильтр: ценообразование и open-source — vanilla JS, данные в data-атрибутах карточек. */}
+  {/* Фильтры: ценообразование, платформа и open-source — vanilla JS, данные в data-атрибутах карточек. */}
   <div class="filters" role="group" aria-label="Filter apps">
-    <button class="fchip on" data-f="pricing" data-v="all" type="button">All pricing</button>
-    <button class="fchip" data-f="pricing" data-v="free" type="button">Free</button>
-    <button class="fchip" data-f="pricing" data-v="freemium" type="button">Freemium</button>
-    <button class="fchip" data-f="pricing" data-v="subscription" type="button">Subscription</button>
-    <button class="fchip" data-f="pricing" data-v="onetime" type="button">One-time</button>
-    <button class="fchip" data-f="os" data-v="1" type="button">Open-source only</button>
+    <button class="fchip on" data-f="pricing" data-v="all" type="button">All pricing · {list.length}</button>
+    {pricingChips.map(({ v, label, n }) => (
+      <button class="fchip" data-f="pricing" data-v={v} type="button">{label} · {n}</button>
+    ))}
+    <button class="fchip on" data-f="platform" data-v="all" type="button">All platforms</button>
+    {platformChips.map(({ key, label, n }) => (
+      <button class="fchip" data-f="platform" data-v={key} type="button">{label} · {n}</button>
+    ))}
+    {osCount > 0 && (
+      <button class="fchip" data-f="os" data-v="1" type="button">Open-source only · {osCount}</button>
+    )}
+    <span class="shown-count" id="shownCount">{list.length} shown</span>
   </div>
-
-  {letters.length > 1 && (
-    <nav class="letter-nav" aria-label="Alphabetical index">
-      {letters.map((l) => <a href={`#letter-${l}`}>{l}</a>)}
-      {others.length > 0 && <a href="#letter-0-9">#</a>}
-    </nav>
-  )}
 
   <div class="grid" id="appGrid">
     {list.map((app) => (
@@ -91,13 +99,15 @@ const priceOf = (app: (typeof apps)[number]) =>
         class="card app-card"
         href={`/app/${app.slug}/`}
         data-pricing={app.pricingModel ?? ''}
+        data-platforms={platformTokens(app)}
         data-os={app.openSource === true ? '1' : '0'}
       >
         <span class="name-row">
           {logoFor(app.slug) && <img class="thumb" src={logoFor(app.slug)} alt="" width="22" height="22" loading="lazy" />}
           <span class="name">
-          {app.name}
-          {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+            {app.name}
+            {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+          </span>
         </span>
         <span class="desc">{app.descriptionShort}</span>
         <span class="meta-row">
@@ -108,19 +118,6 @@ const priceOf = (app: (typeof apps)[number]) =>
       </a>
     ))}
   </div>
-  {others.length > 0 && (
-    <div class="section">
-      <h2 id="letter-0-9">#</h2>
-      <div class="grid">
-        {others.map((app) => (
-          <a class="card app-card" href={`/app/${app.slug}/`}>
-            <span class="name">{app.name}</span>
-            <span class="desc">{app.descriptionShort}</span>
-          </a>
-        ))}
-      </div>
-    </div>
-  )}
   {relatedTops.length > 0 && (
     <div class="section">
       <h2>Related tops</h2>
@@ -147,34 +144,28 @@ const priceOf = (app: (typeof apps)[number]) =>
 
   <script>
     (function () {
-      var state = { pricing: 'all', os: false };
+      var state = { pricing: 'all', platform: 'all', os: false };
       var cards = document.querySelectorAll('#appGrid .app-card');
+      var shown = document.getElementById('shownCount');
       function apply() {
+        var n = 0;
         cards.forEach(function (c) {
-          var el = c;
-          var okPricing = state.pricing === 'all' || el.dataset.pricing === state.pricing;
-          var okOs = !state.os || el.dataset.os === '1';
-          el.style.display = okPricing && okOs ? '' : 'none';
+          var okPricing = state.pricing === 'all' || c.dataset.pricing === state.pricing;
+          var okPlatform = state.platform === 'all' || (c.dataset.platforms || '').split(' ').indexOf(state.platform) !== -1;
+          var okOs = !state.os || c.dataset.os === '1';
+          var ok = okPricing && okPlatform && okOs;
+          c.style.display = ok ? '' : 'none';
+          if (ok) n++;
         });
-        document.querySelectorAll('.letter-nav a').forEach(function (a) {
-          var letter = a.getAttribute('href').replace('#letter-', '');
-          var section = document.getElementById('letter-' + letter);
-          if (!section) return;
-          var any = section.querySelectorAll('.app-card:not([style*="none"])').length > 0
-            || (letter === '0-9' && othersVisible());
-          a.style.display = any ? '' : 'none';
-        });
-        function othersVisible() {
-          return document.querySelectorAll('#letter-0-9 .app-card:not([style*="none"])').length > 0;
-        }
+        if (shown) shown.textContent = n + ' shown';
       }
       document.querySelectorAll('.fchip').forEach(function (b) {
         b.addEventListener('click', function () {
           var f = b.dataset.f;
           if (f === 'os') { state.os = !state.os; b.classList.toggle('on', state.os); }
           else {
-            state.pricing = b.dataset.v;
-            document.querySelectorAll('.fchip[data-f="pricing"]').forEach(function (x) { x.classList.toggle('on', x === b); });
+            state[f] = b.dataset.v;
+            document.querySelectorAll('.fchip[data-f="' + f + '"]').forEach(function (x) { x.classList.toggle('on', x === b); });
           }
           apply();
         });
@@ -212,29 +203,28 @@ const priceOf = (app: (typeof apps)[number]) =>
     background: var(--accent-soft);
     font-weight: 600;
   }
-  .letter-nav {
-    position: sticky;
-    top: 60px;
-    z-index: 5;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2px;
-    padding: 8px 10px;
-    margin: 0 0 16px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-  }
-  .letter-nav a {
-    min-width: 26px;
-    text-align: center;
-    padding: 2px 4px;
+  .shown-count {
+    align-self: center;
     font-size: 12.5px;
-    font-weight: 600;
     color: var(--muted);
-    border-radius: 4px;
+    font-variant-numeric: tabular-nums;
   }
-  .letter-nav a:hover { color: var(--accent); background: var(--accent-soft); text-decoration: none; }
   .meta-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
   .meta-row .chip { font-size: 10.5px; padding: 2px 7px; }
+
+  /* мобильный список приложений: компактные строки вместо крупных блоков */
+  @media (max-width: 800px) {
+    .filters { gap: 6px; margin-bottom: 12px; }
+    .fchip { font-size: 12px; padding: 5px 10px; }
+    #appGrid { grid-template-columns: 1fr; gap: 8px; }
+    #appGrid .app-card { padding: 12px 14px; gap: 5px; }
+    #appGrid .thumb { width: 34px; height: 34px; border-radius: 8px; }
+    #appGrid .name { font-size: 15px; }
+    #appGrid .desc {
+      font-size: 13px;
+      line-height: 1.45;
+      -webkit-line-clamp: 2;
+    }
+    #appGrid .meta-row { margin-top: 2px; }
+  }
 </style>
