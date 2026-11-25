@@ -1,4 +1,4 @@
-# DESIGN.md — FinAppReview (finapps.review) · «Soft Systems» (направление 04 + lime)
+# DESIGN.md — FinAppsReview (finapps.review) · «Soft Systems» (направление 04 + lime)
 
 Мир: тихая система на почти-белом, 1px границы, мягкая тень на карточках,
 один кислотно-оливковый акцент lime. Строгий минимализм 2026–2027.
@@ -32,7 +32,7 @@ Inter (400/500/600/700/800). H1 30-46px -0.03em · lead 17px · body 15px/1.6 ·
 
 ## Голос
 Спокойный, фактический, приватностный. Без превосходных степеней без фактов.
-Имя каталога — FinAppReview. Имя продукта владельца — строчное «onbalance»,
+Имя каталога — FinAppsReview. Имя продукта владельца — строчное «onbalance»,
 терминология бренда: cash-flow planner, organizations, end-to-end encrypted sync.
 
 ## Тёмная тема
