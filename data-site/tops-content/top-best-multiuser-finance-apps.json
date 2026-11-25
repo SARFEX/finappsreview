@@ -7,14 +7,14 @@
  "order": [
   "actual-budget",
   "monee",
+  "onbalance",
   "tricount",
   "settle-up",
   "splid",
   "homebudget",
   "ynab",
   "monarch-money",
-  "suishouji",
-  "onbalance"
+  "suishouji"
  ],
  "top3": [
   {
@@ -39,14 +39,14 @@
    "lacked": "There is no bank sync — everything is entered by hand — the catalog snapshot counts only about 2,500 ratings against the vendor's claimed 500,000+ downloads, and shared-budget sync on older iOS 16 devices broke until an OS update fixed it."
   },
   {
-   "slug": "tricount",
-   "whyHere": "Tricount takes third place as the splitter for couples who keep separate accounts: shared expenses with automatic minimization of who-owes-whom transfers, free with no ads, and participants do not even need to install the app. The audit confirms scale and reliability — EUR 16.4B split in 2024, with the official site now claiming more than 20 million users — and the minimal-settlement logic praised, including converts from Splitwise, for a UX score of 14/20. It stays third rather than higher on trust: the audit documents user reports that an account becomes necessary beyond 2 groups, which the homepage's no-limits and no-signup promises do not acknowledge.",
+   "slug": "onbalance",
+   "whyHere": "Third place on the v3 factor sum (86.5/100): the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links: several people can use one ledger while end-to-end encryption is preserved for every member, which is exactly the combination this ranking rewards. The UX audit scores it 11/20 — users praise the simple, fast interface and the balance forecasting from recurring bills, while the missing web interface, non-CSV export and scarce independent praise keep it below the two leaders.",
    "strengths": [
-    "Free splitting with no ads, per the homepage's own \"Free. No ads. No limits.\" tagline; 20M+ users claimed on the official site and EUR 16.4B split in 2024 per the audit",
-    "Participants don't need to install the app — a couple can share one count by link, with multi-currency and offline support",
-    "Minimal-transfer settlement logic praised by users, including converts from Splitwise; 4.8 on the App Store and 4.9 on Google Play across roughly 280,000 ratings"
+    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+    "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
+    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
    ],
-   "lacked": "The homepage still promises \"Free. No ads. No limits.\" and trying without signing up, but the audit collected user reports that an account is required beyond 2 groups; the bunq partnership is promoted on the homepage and the bank reserves the right to change terms, and the app settles past spending rather than planning a joint budget."
+   "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
   }
  ],
  "apps": [
@@ -72,8 +72,18 @@
    "lacked": "Everything is entered by hand — there is no bank sync — the catalog's rating base (about 2,500) is thin next to the vendor's claimed 500,000+ downloads, and shared-budget sync on older iOS 16 devices broke until an OS update fixed it."
   },
   {
+   "slug": "onbalance",
+   "whyHere": "Third place on the v3 factor sum (86.5/100): the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links: several people can use one ledger while end-to-end encryption is preserved for every member, which is exactly the combination this ranking rewards. The UX audit scores it 11/20 — users praise the simple, fast interface and the balance forecasting from recurring bills, while the missing web interface, non-CSV export and scarce independent praise keep it below the two leaders.",
+   "strengths": [
+    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+    "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
+    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+   ],
+   "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+  },
+  {
    "slug": "tricount",
-   "whyHere": "Third place and the first splitter: shared group expenses with automatic minimization of mutual transfers, free with no ads, and participants can join without installing anything — a fit for couples who keep separate accounts and just need to settle common costs. The audit confirms quality and scale (minimal-settlement logic praised, Splitwise converts, EUR 16.4B split in 2024) for a UX score of 14/20, and the official site claims 20M+ users with 4.8/4.9 store verdicts across roughly 280,000 ratings. The bunq partnership keeps it out of the top two on trust: audit-documented user reports of an account wall beyond 2 groups sit in direct tension with the homepage's no-limits promise.",
+   "whyHere": "Fourth place and the first splitter: shared group expenses with automatic minimization of mutual transfers, free with no ads, and participants can join without installing anything — a fit for couples who keep separate accounts and just need to settle common costs. The audit confirms quality and scale (minimal-settlement logic praised, Splitwise converts, EUR 16.4B split in 2024) for a UX score of 14/20, and the official site claims 20M+ users with 4.8/4.9 store verdicts across roughly 280,000 ratings. The bunq partnership keeps it out of the top two on trust: audit-documented user reports of an account wall beyond 2 groups sit in direct tension with the homepage's no-limits promise.",
    "strengths": [
     "Free, no-ads splitting at scale: 20M+ users per the official site and EUR 16.4B split in 2024 per the audit",
     "Participants don't need to install the app; multi-currency, offline mode and reports on board",
@@ -83,7 +93,7 @@
   },
   {
    "slug": "settle-up",
-   "whyHere": "Fourth place: a who-owes-whom shared expense tracker for couples, roommates and events, where expenses sync between group members and the app suggests who should pay next. The audit found no documented failures — recurring payments are handled properly, offline mode and unlimited transactions are praised, and it is a frequent Splitwise-escape recommendation in Reddit threads — for a UX score of 13/20 and 4.8 ratings across ~50,800 store reviews. It sits below the top three on the price factor (freemium: the free tier is ad-gated and Premium is a subscription) and on platform coverage (Android, iOS and web only).",
+   "whyHere": "Fifth place: a who-owes-whom shared expense tracker for couples, roommates and events, where expenses sync between group members and the app suggests who should pay next. The audit found no documented failures — recurring payments are handled properly, offline mode and unlimited transactions are praised, and it is a frequent Splitwise-escape recommendation in Reddit threads — for a UX score of 13/20 and 4.8 ratings across ~50,800 store reviews. It sits below the top three on the price factor (freemium: the free tier is ad-gated and Premium is a subscription) and on platform coverage (Android, iOS and web only).",
    "strengths": [
     "Recurring shared expenses done properly, with offline mode and unlimited transactions praised by users",
     "A frequent Splitwise-escape recommendation in Reddit threads; 4.8 ratings across ~50,800 store reviews",
@@ -93,7 +103,7 @@
   },
   {
    "slug": "splid",
-   "whyHere": "Fifth place and the offline-first splitter: groups work with no account and no internet, and an offline group syncs to partners later — the audit praises exactly that flow for trips and shared living, with live shared entry working well. The free version covers the core with a limited number of active groups, and Splid Plus removes the caps for a one-time $3.99 rather than a subscription, which keeps the price factor respectable. It ranks behind Settle Up on platform coverage (iOS and Android only) and minor friction: a mandatory payer field annoys users and the free tier's group caps are the unlock's whole reason.",
+   "whyHere": "Sixth place and the offline-first splitter: groups work with no account and no internet, and an offline group syncs to partners later — the audit praises exactly that flow for trips and shared living, with live shared entry working well. The free version covers the core with a limited number of active groups, and Splid Plus removes the caps for a one-time $3.99 rather than a subscription, which keeps the price factor respectable. It ranks behind Settle Up on platform coverage (iOS and Android only) and minor friction: a mandatory payer field annoys users and the free tier's group caps are the unlock's whole reason.",
    "strengths": [
     "Fully offline groups with no account required — an offline group syncs to partners later; praised by the audit for trips and shared living",
     "Fair pricing: Splid Plus is a one-time $3.99 that removes the free tier's group caps, not a subscription",
@@ -103,7 +113,7 @@
   },
   {
    "slug": "homebudget",
-   "whyHere": "Sixth place and the one-time-purchase household tracker: expenses, income, bills and category budgets with Family Sync exchanging data between partners' devices automatically, sold as \"HomeBudget with Sync\" at $4.99 per platform with a free Lite version. The audit confirms the workflow — \"best budget app\" per long-term users, instant cross-device sync between partners when it works — but also its weakest point: sync issues are the most common complaint despite the branding, which costs it places in a ranking where sharing is the criterion. It still outscores the subscription picks on price (a one-time $4.99, no subscription) and platforms (five, including Windows and Mac).",
+   "whyHere": "Seventh place and the one-time-purchase household tracker: expenses, income, bills and category budgets with Family Sync exchanging data between partners' devices automatically, sold as \"HomeBudget with Sync\" at $4.99 per platform with a free Lite version. The audit confirms the workflow — \"best budget app\" per long-term users, instant cross-device sync between partners when it works — but also its weakest point: sync issues are the most common complaint despite the branding, which costs it places in a ranking where sharing is the criterion. It still outscores the subscription picks on price (a one-time $4.99, no subscription) and platforms (five, including Windows and Mac).",
    "strengths": [
     "One-time $4.99 per platform with no subscription (a free Lite version exists), covering expenses, income, bill reminders and category budgets",
     "Family Sync exchanges data between partners' devices automatically — instant partner-to-partner sync confirmed when it works",
@@ -113,7 +123,7 @@
   },
   {
    "slug": "ynab",
-   "whyHere": "Seventh place and the multi-seat subscription pick: YNAB Together shares one subscription with up to six people, each with their own login, so a couple pays once — the audit confirms it works and couples don't pay twice. The method is the product: four-rule zero-based budgeting taught in the vendor's own guides, with real outcomes documented ($70k of debt paid off in three years, users loyal since 2014, support called fabulous) for a UX score of 14/20. It ranks below the free and one-time picks on price — $14.99/month or $109/year with no free plan — plus the audit's red flag of repeated price hikes ($50 in 2016 to $109 in 2025) and a learning curve that churns even tech-savvy newcomers.",
+   "whyHere": "Eighth place and the multi-seat subscription pick: YNAB Together shares one subscription with up to six people, each with their own login, so a couple pays once — the audit confirms it works and couples don't pay twice. The method is the product: four-rule zero-based budgeting taught in the vendor's own guides, with real outcomes documented ($70k of debt paid off in three years, users loyal since 2014, support called fabulous) for a UX score of 14/20. It ranks below the free and one-time picks on price — $14.99/month or $109/year with no free plan — plus the audit's red flag of repeated price hikes ($50 in 2016 to $109 in 2025) and a learning curve that churns even tech-savvy newcomers.",
    "strengths": [
     "YNAB Together: one subscription covers up to 6 people, each with their own login — audit-confirmed; couples don't pay twice",
     "The taught four-rule zero-based method with real results: users report $70k of debt paid off in 3 years and loyalty since 2014",
@@ -123,7 +133,7 @@
   },
   {
    "slug": "monarch-money",
-   "whyHere": "Eighth place and the full-household pick: budgets, goals, a net worth timeline, investment and crypto tracking, with unlimited partner or household members added at no extra cost — the audit confirms partner access works and couples praise it, and its 4.89 App Store verdict across more than 116,000 ratings is the largest rating base in this ranking. It ranks eighth because the audit documents fragile bank connections (constant reconnects, nightly 2FA texts, one connection dead for over a year), red flags on cost ($100–200/year is the top recurring complaint) and export lock-in — moving data out is described as a horrendous task — and couple-specific tooling such as split-transaction management is thin.",
+   "whyHere": "Ninth place and the full-household pick: budgets, goals, a net worth timeline, investment and crypto tracking, with unlimited partner or household members added at no extra cost — the audit confirms partner access works and couples praise it, and its 4.89 App Store verdict across more than 116,000 ratings is the largest rating base in this ranking. It ranks ninth because the audit documents fragile bank connections (constant reconnects, nightly 2FA texts, one connection dead for over a year), red flags on cost ($100–200/year is the top recurring complaint) and export lock-in — moving data out is described as a horrendous task — and couple-specific tooling such as split-transaction management is thin.",
    "strengths": [
     "Unlimited partner/household members at no extra cost — audit-confirmed and praised by couples",
     "The broadest tracking set here: budgets, goals, net worth timeline, investment and crypto tracking, bills and subscription monitoring",
@@ -133,23 +143,13 @@
   },
   {
    "slug": "suishouji",
-   "whyHere": "Ninth place and the collaborative family-ledger platform: hundreds of book templates, budgeting, spending analysis and multi-person collaborative bookkeeping that the audit confirms is central to its appeal, backed by a 4.9 App Store verdict across 670,000 ratings. It ranks ninth because the audit's red flags are about money handling: opaque monetization with free features moved into paid membership without notice (2019–2025), ledger export paywalled after an update, ads pushed into the app, and a 2020 collective complaint over a linked wealth product that failed to pay out. It stays in the ranking on confirmed collaborative ledgers and a massive satisfied base; it is a Chinese-market platform priced in yuan.",
+   "whyHere": "Tenth place and the collaborative family-ledger platform: hundreds of book templates, budgeting, spending analysis and multi-person collaborative bookkeeping that the audit confirms is central to its appeal, backed by a 4.9 App Store verdict across 670,000 ratings. It ranks tenth because the audit's red flags are about money handling: opaque monetization with free features moved into paid membership without notice (2019–2025), ledger export paywalled after an update, ads pushed into the app, and a 2020 collective complaint over a linked wealth product that failed to pay out. It stays in the ranking on confirmed collaborative ledgers and a massive satisfied base; it is a Chinese-market platform priced in yuan.",
    "strengths": [
     "Collaborative multi-person family bookkeeping — ledgers shared and maintained by several people, confirmed as central to its appeal",
     "Hundreds of ledger templates plus budgeting, goals, auto-categorization and spending reports",
     "4.9 on the App Store across ~670,000 ratings, with 10M+ users claimed"
    ],
    "lacked": "Monetization is opaque: free features moved into paid membership without notice, export became members-only, ads were pushed into the app, paid templates billed without warning, and a 2020 collective complaint concerns a linked wealth product that failed to pay out."
-  },
-  {
-   "slug": "onbalance",
-   "whyHere": "Tenth place and the ranking's cautionary pick: a free offline cash-flow planner with on-device end-to-end encryption, no bank connections and no external integrations by design, balance forecasting from recurring bills, and a simple interface praised in RU/KZ App Store reviews. Its official site does advertise collaboration — a \"Manage money with friends\" section promising confidential cooperation with business partners and teammates — so the catalog's sharedAccess flag has a documented basis. But the audit scores it 7/20 because real-user evidence of a working invite flow is absent: a reviewer asks for partner invites for a family budget, no multiuser flow is confirmed in the wild, and three of four Reddit praise quotes show astroturf-like patterns. Treat it as a solo offline tracker with a sharing claim to verify yourself, not a proven couples app.",
-   "strengths": [
-    "The official site advertises \"Manage money with friends\" — confidential collaboration with business partners and teammates — giving the sharedAccess flag a documented vendor basis",
-    "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
-   ],
-   "lacked": "The collaboration pitch targets business partners and teammates, not couples, and the audit found no user-confirmed invite flow — a reviewer explicitly asks for partner invites for a family budget; there is no bank sync, no web interface, no CSV export and no store ratings yet, and independent praise is scarce (astroturf-like patterns in Reddit quotes)."
   }
  ],
  "faq": [
@@ -171,7 +171,7 @@
   },
   {
    "q": "What if an app claims shared access but reviews say otherwise?",
-   "a": "Check the 'lacked' notes. onbalance is this ranking's cautionary example: its official site advertises \"Manage money with friends\" collaboration with business partners and teammates, but the audit found no user-confirmed invite flow — a reviewer explicitly asks for partner invites for a family budget — so it is ranked last with the gap spelled out rather than presented as a confirmed feature. The same audit excluded apps outright — Wallet by BudgetBakers (paid bank sync users call unusable) and Beem and PiggyVest (frozen funds and held withdrawals) do not appear here at all."
+   "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored and moved up. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
   }
  ],
  "criteriaFeatures": [
