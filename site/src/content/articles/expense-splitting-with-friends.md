@@ -5,7 +5,7 @@ date: "2026-11-07"
 keywords: ["splitting expenses with friends","shared expense app","splitwise alternatives","travel expenses","shared trip budget"]
 ---
 
-A personal tracker fails when five sit at one table and one picks up the bill: "how much did I spend" becomes "who owes whom how much." Our 2,298-app database has [a dedicated category — expense-management](/category/expense-management/), group settlements. Six decision points follow.
+A personal tracker fails when five sit at one table and one picks up the bill: "how much did I spend" becomes "who owes whom how much." Our 2,212-app database has [a dedicated category — expense-management](/category/expense-management/), group settlements. Six decision points follow.
 
 ## Start with the scenario
 

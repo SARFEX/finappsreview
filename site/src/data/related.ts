@@ -13,7 +13,7 @@ export interface AppCardLite {
 // Группировка кандидатов по категории кэшируется по ссылке массива кандидатов:
 // на страницу передаётся один и тот же импортированный apps.json, поэтому
 // группировка делается один раз за сборку, а не полный проход по всем
-// приложениям на каждую из 2298 карточек.
+// приложениям на каждую из 2212 карточек.
 const categoryGroupsCache = new WeakMap<AppCardLite[], Map<string, AppCardLite[]>>();
 
 function categoryGroups(candidates: AppCardLite[]): Map<string, AppCardLite[]> {

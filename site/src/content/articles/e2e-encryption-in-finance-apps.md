@@ -5,12 +5,12 @@ date: "2026-11-07"
 keywords: ["end-to-end encryption","e2e encryption app","financial data encryption","zero knowledge","finance privacy"]
 ---
 
-"We encrypt your data" is almost free: HTTPS is encryption too, even if your spending history sits in plain text on a server. Of our 2,298 finance apps, 49 mention "encryption" in descriptions; 16 claim explicit end-to-end encryption — under one percent. "There is encryption" is marketing; "only you hold the key" is architecture.
+"We encrypt your data" is almost free: HTTPS is encryption too, even if your spending history sits in plain text on a server. Of our 2,212 finance apps, 31 mention "encryption" in descriptions; 16 claim explicit end-to-end encryption — under one percent. "There is encryption" is marketing; "only you hold the key" is architecture.
 
 ## Three levels of protection
 
 - **TLS (in transit).** Data is encrypted only in transit — that stops interception on public Wi-Fi, but both ends stay plain text.
-- **Server-side encryption (at rest).** The database is encrypted on disk — safe from a stolen drive, but the key belongs to the service, often automatically. A hacked account, an insider, or a government request makes it readable. 1,863 of the 2,298 catalog apps store data in the developer's cloud — most work this way.
+- **Server-side encryption (at rest).** The database is encrypted on disk — safe from a stolen drive, but the key belongs to the service, often automatically. A hacked account, an insider, or a government request makes it readable. 1,797 of the 2,212 catalog apps store data in the developer's cloud — most work this way.
 - **End-to-end (E2EE).** The key is generated on your device and never leaves it; the server gets only ciphertext. A breach yields bytes, not your spending history.
 
 AES-256 is used at all three levels. The only question separating marketing from privacy: **who holds the key**. Without it, "256-bit encryption" describes an algorithm, not an access model.
@@ -37,7 +37,7 @@ An independent audit is worth three details: the firm's name, the date, the full
 
 ## Local storage: no data, nothing to leak
 
-201 of the 2,298 apps are marked local: the database lives on the device, and there is physically nothing for a server to decrypt or leak. The extreme form of privacy isn't "encrypted data" but "no data":
+193 of the 2,212 apps are marked local: the database lives on the device, and there is physically nothing for a server to decrypt or leak. The extreme form of privacy isn't "encrypted data" but "no data":
 
 - **[Vento](/app/vento/)** keeps all records in SQLite on the phone, with no bank connections and no ads;
 - **[Subtle](/app/subtle/)** stores data on the device and syncs through the user's own encrypted iCloud — a cloud exists in the scheme, but not the developer's;
