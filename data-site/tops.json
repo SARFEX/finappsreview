@@ -8,13 +8,12 @@
    "features": [
     "offlineMode",
     "manualTransactions",
-    "multiCurrency",
-    "invoicing"
+    "multiCurrency"
    ],
    "category": "business-accounting"
   },
-  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the four formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026), Solar Accounts (offline use is login- and subscription-gated) and onbalance (a personal-scale tracker without invoicing or financial statements) were removed outright.",
-  "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with four required features: offline mode, manual transactions, multi-currency accounts and invoicing — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and confirmed user experience decides the podium.",
+  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance closes the ranking: it passes the formal gate, but with no invoicing, financial statements or reports it is a cash-flow tracker for micro-businesses rather than a full ledger, and its entry says so plainly.",
+  "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with three required features: offline mode, manual transactions and multi-currency accounts — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and confirmed user experience decides the podium.",
   "order": [
    "gnucash",
    "manager",
@@ -23,7 +22,8 @@
    "turbocash",
    "blueseer",
    "busy",
-   "accountedge"
+   "accountedge",
+   "onbalance"
   ],
   "top3": [
    {
@@ -60,19 +60,19 @@
   "faq": [
    {
     "q": "Are there any offline, local, non-subscription bookkeeping options?",
-    "a": "Yes — most of this ranking is free or bought once. GnuCash, Blueseer and TurboCASH are free open source, and Manager is free on the desktop with no time or usage limits (only the optional cloud edition costs a flat $59/month). The paid exceptions split two ways: TallyPrime, POHODA and BUSY are one-time licenses (TallyPrime Silver at ₹22,500 + GST, POHODA from 2,980 Kč per workstation, BUSY Basic from about ₹7,200), while AccountEdge is a subscription."
+    "a": "Yes — most of this ranking is free or bought once. GnuCash, Blueseer and TurboCASH are free open source, Manager is free on the desktop with no time or usage limits (only the optional cloud edition costs a flat $59/month), and onbalance is a free phone app with no ads or in-app purchases. The paid exceptions split two ways: TallyPrime, POHODA and BUSY are one-time licenses (TallyPrime Silver at ₹22,500 + GST, POHODA from 2,980 Kč per workstation, BUSY Basic from about ₹7,200), while AccountEdge is a subscription."
    },
    {
     "q": "What is non-cloud-based accounting software?",
-    "a": "It is accounting software that runs on your own computer and keeps the books in local files or a local database, so no step of the workflow depends on a vendor's server. That is the gate behind this ranking: offline mode, manual transactions, multi-currency accounts and invoicing. GnuCash, Manager, Blueseer and POHODA keep data locally on the desktop, TallyPrime installs locally on Windows."
+    "a": "It is accounting software that runs on your own computer and keeps the books in local files or a local database, so no step of the workflow depends on a vendor's server. That is the gate behind this ranking: offline mode, manual transactions and multi-currency accounts. GnuCash, Manager, Blueseer and POHODA keep data locally on the desktop, TallyPrime installs locally on Windows, and onbalance keeps its ledger on the phone under end-to-end encryption."
    },
    {
     "q": "Will these apps work with no internet connection?",
-    "a": "Yes. GnuCash, Manager, Blueseer and POHODA work from local files or databases on Windows, macOS and Linux, and TallyPrime works from a local Windows install. Apps that need a vendor cloud for the ledger do not hold a rank on this page."
+    "a": "Yes. GnuCash, Manager, Blueseer and POHODA work from local files or databases on Windows, macOS and Linux, TallyPrime works from a local Windows install, and onbalance records on the phone with no network at all. Apps that need a vendor cloud for the ledger do not hold a rank on this page."
    },
    {
     "q": "Do offline accounting apps connect to banks?",
-    "a": "Mostly not, and by design: manual entry is a selection criterion on this page, so statements arrive as files you import rather than automatic feeds. The audit's most common complaint is exactly this gap — GnuCash's bank sync fails for many users who end up downloading statements by hand, and the desktop ledgers here work without any bank connection. If automatic bank feeds are non-negotiable for you, this is not your shortlist."
+    "a": "Mostly not, and by design: manual entry is a selection criterion on this page, so statements arrive as files you import rather than automatic feeds. The audit's most common complaint is exactly this gap — GnuCash's bank sync fails for many users who end up downloading statements by hand, and onbalance works without any bank connection by design. If automatic bank feeds are non-negotiable for you, this is not your shortlist."
    },
    {
     "q": "QuickBooks Desktop vs online: which is best for your business?",
@@ -159,6 +159,16 @@
      "Data export supported; optional Connect/Hosted for remote access"
     ],
     "lacked": "Subscription pricing ($20-50 a month) against free desktop rivals; No store ratings in the catalog and no end-to-end encryption claim."
+   },
+   {
+    "slug": "onbalance",
+    "whyHere": "Ninth place and the mobile pick: a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. It sits last because its accounting depth is the thinnest here: there is no invoicing, no financial statements and no reports module, so it serves micro-businesses and solopreneurs who track cash flow rather than keep full books; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
+    "strengths": [
+     "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
+     "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
+     "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
+    ],
+    "lacked": "No invoicing, financial statements or reports — a cash-flow tracker, not a full ledger; forced re-logins undermine the offline claim, and export is not the CSV users expect."
    }
   ],
   "relatedTops": [
@@ -3816,10 +3826,10 @@
    "monee",
    "ynab",
    "monarch-money",
+   "onbalance",
    "tricount",
    "settle-up",
-   "splid",
-   "onbalance"
+   "splid"
   ],
   "top3": [
    {
@@ -3873,7 +3883,7 @@
    },
    {
     "q": "What if an app claims shared access but reviews say otherwise?",
-    "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored; it now sits eighth, below the proven household budgets and splitters, because its independent evidence base is thinner than theirs. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
+    "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored; it now sits fifth, below the four proven household budgets, because its independent evidence base is thinner than theirs. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -3921,8 +3931,18 @@
     "lacked": "There is no free plan ($14.99/month or $99.99/year after a 7-day trial, Plus only at $199.99/year), bank connections break regularly enough to exhaust users, leaving is hard because export is a horrendous task, and split-transaction management between partners is thin."
    },
    {
+    "slug": "onbalance",
+    "whyHere": "Fifth place: the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links: several people can use one ledger while end-to-end encryption is preserved for every member. It sits below the four proven household budgets because the evidence base is thinner: the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes — so the sharing is confirmed, but not yet proven at the leaders' scale.",
+    "strengths": [
+     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
+     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+    ],
+    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+   },
+   {
     "slug": "tricount",
-    "whyHere": "Fifth place and the first splitter: shared group expenses with automatic minimization of mutual transfers, free with no ads, and participants can join without installing anything — a fit for couples who keep separate accounts and just need to settle common costs. The audit confirms quality and scale (minimal-settlement logic praised, Splitwise converts, EUR 16.4B split in 2024) for a UX score of 14/20, and the official site claims 20M+ users with 4.8/4.9 store verdicts across roughly 280,000 ratings. The bunq partnership keeps it below the household budgets on trust: audit-documented user reports of an account wall beyond 2 groups sit in direct tension with the homepage's no-limits promise.",
+    "whyHere": "Sixth place and the first splitter: shared group expenses with automatic minimization of mutual transfers, free with no ads, and participants can join without installing anything — a fit for couples who keep separate accounts and just need to settle common costs. The audit confirms quality and scale (minimal-settlement logic praised, Splitwise converts, EUR 16.4B split in 2024) for a UX score of 14/20, and the official site claims 20M+ users with 4.8/4.9 store verdicts across roughly 280,000 ratings. The bunq partnership keeps it below the household budgets on trust: audit-documented user reports of an account wall beyond 2 groups sit in direct tension with the homepage's no-limits promise.",
     "strengths": [
      "Free, no-ads splitting at scale: 20M+ users per the official site and EUR 16.4B split in 2024 per the audit",
      "Participants don't need to install the app; multi-currency, offline mode and reports on board",
@@ -3932,7 +3952,7 @@
    },
    {
     "slug": "settle-up",
-    "whyHere": "Sixth place: a who-owes-whom shared expense tracker for couples, roommates and events, where expenses sync between group members and the app suggests who should pay next. The audit found no documented failures — recurring payments are handled properly, offline mode and unlimited transactions are praised, and it is a frequent Splitwise-escape recommendation in Reddit threads — for a UX score of 13/20 and 4.8 ratings across ~50,800 store reviews. It sits below the top three on the price factor (freemium: the free tier is ad-gated and Premium is a subscription) and on platform coverage (Android, iOS and web only).",
+    "whyHere": "Seventh place: a who-owes-whom shared expense tracker for couples, roommates and events, where expenses sync between group members and the app suggests who should pay next. The audit found no documented failures — recurring payments are handled properly, offline mode and unlimited transactions are praised, and it is a frequent Splitwise-escape recommendation in Reddit threads — for a UX score of 13/20 and 4.8 ratings across ~50,800 store reviews. It sits below the top three on the price factor (freemium: the free tier is ad-gated and Premium is a subscription) and on platform coverage (Android, iOS and web only).",
     "strengths": [
      "Recurring shared expenses done properly, with offline mode and unlimited transactions praised by users",
      "A frequent Splitwise-escape recommendation in Reddit threads; 4.8 ratings across ~50,800 store reviews",
@@ -3942,23 +3962,13 @@
    },
    {
     "slug": "splid",
-    "whyHere": "Seventh place and the offline-first splitter: groups work with no account and no internet, and an offline group syncs to partners later — the audit praises exactly that flow for trips and shared living, with live shared entry working well. The free version covers the core with a limited number of active groups, and Splid Plus removes the caps for a one-time $3.99 rather than a subscription, which keeps the price factor respectable. It ranks behind Settle Up on platform coverage (iOS and Android only) and minor friction: a mandatory payer field annoys users and the free tier's group caps are the unlock's whole reason.",
+    "whyHere": "Eighth place and the offline-first splitter: groups work with no account and no internet, and an offline group syncs to partners later — the audit praises exactly that flow for trips and shared living, with live shared entry working well. The free version covers the core with a limited number of active groups, and Splid Plus removes the caps for a one-time $3.99 rather than a subscription, which keeps the price factor respectable. It ranks behind Settle Up on platform coverage (iOS and Android only) and minor friction: a mandatory payer field annoys users and the free tier's group caps are the unlock's whole reason.",
     "strengths": [
      "Fully offline groups with no account required — an offline group syncs to partners later; praised by the audit for trips and shared living",
      "Fair pricing: Splid Plus is a one-time $3.99 that removes the free tier's group caps, not a subscription",
      "4.9 on the App Store, with multi-currency support and live shared entry confirmed working"
     ],
     "lacked": "A mandatory payer field annoys users, the free tier caps active groups, and there is no web or desktop version — iOS and Android only."
-   },
-   {
-    "slug": "onbalance",
-    "whyHere": "Eighth place: the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links: several people can use one ledger while end-to-end encryption is preserved for every member. It sits below the proven household budgets and splitters because the evidence base is thinner: the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes — so the sharing is confirmed, but not yet proven at the leaders' scale.",
-    "strengths": [
-     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
-     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
-    ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
    }
   ],
   "relatedTops": [
@@ -4895,13 +4905,13 @@
     "cashflowProjection"
    ]
   },
-  "why": "This top takes the consumer side of the catalog's cashflowProjection flag — 143 eligible apps — and re-ranks it on the v3 methodology: the factor sum decides the order, the real-user UX audit replaces the baseline UX score, documented failures subtract points and verified red flags cost places. PocketSmith leads on forecasting depth, Foreseenly follows as the free Apple-native forecaster, and hledger's zero-cost plain-text forecast takes third; onbalance — free, offline-first, end-to-end encrypted, with the highest UX score in this top (16/20) — sits fourth on thinner independent evidence. The mid-table favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails (45–90-day withdrawals, bank connections that break), ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
+  "why": "This top takes the consumer side of the catalog's cashflowProjection flag — 143 eligible apps — and re-ranks it on the v3 methodology: the factor sum decides the order, the real-user UX audit replaces the baseline UX score, documented failures subtract points and verified red flags cost places. onbalance leads as the strongest audited pick — free, offline-first, end-to-end encrypted, with the highest UX score in this top (16/20) — PocketSmith follows on forecasting depth, Foreseenly is third as the free Apple-native forecaster, and hledger's zero-cost plain-text forecast takes fourth. The mid-table favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails (45–90-day withdrawals, bank connections that break), ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
   "intro": "A personal cash flow forecast answers the question a budget rarely does: not where the money went, but whether your balance survives the coming weeks — paydays, rent, bills and the gaps between them. The apps in this ranking draw exactly that picture: a dated projection of your future balance, built from income, recurring bills and plans you enter by hand or sync from banks and brokers.\n\nEvery candidate carries the catalog's cashflowProjection feature and is rescored 0–100 on the v3 methodology: purpose fit worth up to 40 points, plus platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the catalog's baseline UX score. Documented failure patterns subtract points, verified red flags cost places, and outside roundups do not influence the order.",
   "order": [
+   "onbalance",
    "pocketsmith",
    "foreseenly",
    "hledger",
-   "onbalance",
    "calendarbudget",
    "zenmoney",
    "fingrom",
@@ -4910,6 +4920,17 @@
    "moneywiz"
   ],
   "top3": [
+   {
+    "slug": "onbalance",
+    "whyHere": "onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design keeps the whole forecast on the device under end-to-end encryption. Its independent evidence base is thinner than the established forecasters below it, which the lacked notes state plainly. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+    "strengths": [
+     "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
+     "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
+     "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+     "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
+    ],
+    "lacked": "Long-term users report forced re-logins every few days; there is no bank synchronization by design and no web interface or API — iOS, iPadOS and Android only, with no store ratings yet, so independent evidence is thinner than the established forecasters'."
+   },
    {
     "slug": "pocketsmith",
     "whyHere": "PocketSmith is the longest-horizon forecaster here: daily account balances projected up to 60 years ahead on a transactions calendar. Users in the audit call the forecasting vital and rely on it daily for years, and automatic bank import across Australia, New Zealand, the UK, Canada, the US and global accounts is the reason they pay. It ships a real free tier — manual import, two accounts, 12 budgets and a six-month forecast — with paid tiers from $9.99/month billed annually, plus a public API and an MCP server for AI assistants.",
@@ -4929,23 +4950,12 @@
      "App Store rating of 4.7 across 171 ratings; runs on iPhone, iPad, Mac and Apple Watch, with a 2026 release"
     ],
     "lacked": "Apple-only — no Android or web version — and everything is entered by hand, so the forecast depends on manual upkeep."
-   },
-   {
-    "slug": "hledger",
-    "whyHere": "hledger takes third on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
-    "strengths": [
-     "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-     "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-     "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-     "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-    ],
-    "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
    }
   ],
   "faq": [
    {
     "q": "What is the best free cash flow forecast app for personal finance?",
-    "a": "Foreseenly is completely free with full functionality on Apple devices, and onbalance is completely free — no ads, no in-app purchases — with an offline balance forecast from recurring bills and income that earned the highest UX score in the audit (16/20). hledger is free too: an open-source plain-text forecaster whose --forecast option projects transactions as far ahead as you define them (six months by default). Fingrom adds a free, ad-less forecast across Windows, macOS, Linux, web, Android and iOS."
+    "a": "onbalance leads this top and is completely free — no ads, no in-app purchases — with an offline balance forecast from recurring bills and income that earned the highest UX score in the audit (16/20). Foreseenly is also completely free with full functionality on Apple devices. hledger is free too: an open-source plain-text forecaster whose --forecast option projects transactions as far ahead as you define them (six months by default). Fingrom adds a free, ad-less forecast across Windows, macOS, Linux, web, Android and iOS."
    },
    {
     "q": "Which app projects personal cash flow the furthest ahead?",
@@ -4966,6 +4976,17 @@
   ],
   "apps": [
    {
+    "slug": "onbalance",
+    "whyHere": "onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design keeps the whole forecast on the device under end-to-end encryption. Its independent evidence base is thinner than the established forecasters below it, which the lacked notes state plainly. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+    "strengths": [
+     "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
+     "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
+     "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+     "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
+    ],
+    "lacked": "Long-term users report forced re-logins every few days; there is no bank synchronization by design and no web interface or API — iOS, iPadOS and Android only, with no store ratings yet, so independent evidence is thinner than the established forecasters'."
+   },
+   {
     "slug": "pocketsmith",
     "whyHere": "PocketSmith is the longest-horizon forecaster here: daily account balances projected up to 60 years ahead on a transactions calendar. Users in the audit call the forecasting vital and rely on it daily for years, and automatic bank import across Australia, New Zealand, the UK, Canada, the US and global accounts is the reason they pay. It ships a real free tier — manual import, two accounts, 12 budgets and a six-month forecast — with paid tiers from $9.99/month billed annually, plus a public API and an MCP server for AI assistants.",
     "strengths": [
@@ -4987,7 +5008,7 @@
    },
    {
     "slug": "hledger",
-    "whyHere": "hledger takes third on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
+    "whyHere": "hledger takes fourth on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
     "strengths": [
      "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
      "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
@@ -4995,17 +5016,6 @@
      "Enthusiast community around plain-text accounting keeps it current (2026 release)"
     ],
     "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-   },
-   {
-    "slug": "onbalance",
-    "whyHere": "onbalance sits fourth: its 16/20 UX score is the highest in this top, but its independent evidence base is thinner than the three forecasters above it. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
-    "strengths": [
-     "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
-     "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-     "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
-     "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
-    ],
-    "lacked": "Long-term users report forced re-logins every few days, and there is no web interface or API — iOS, iPadOS and Android only, with no store ratings yet."
    },
    {
     "slug": "calendarbudget",
