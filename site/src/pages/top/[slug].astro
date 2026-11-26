@@ -158,29 +158,34 @@ const tableRows = cut.map((app, i) => ({
   app,
   rank: order ? i + 1 : null,
 }));
-// Подиум сводного блока — первые три редакционные позиции (топ-3 из order).
-const top3Rows = tableRows.filter((r) => r.rank !== null && r.rank <= 3);
 // Сравнение вынесено в функцию: оператор «<» внутри JSX-выражений шаблона
 // ломает парсер Astro (CompilerError про Fragment shorthand).
 const isTop3Row = (rank: number | null) => rank !== null && rank <= 3;
 
-// Заголовок сводного блока: ключевая фраза топа + «at a Glance» — H2 несёт главный
-// запрос страницы (SEO), год и подзаголовок после двоеточия убираем.
-const glanceHeading = (() => {
-  const base = (top.title.split(':')[0] ?? top.title)
-    .replace(/\b20\d{2}\b/g, '')
-    .replace(/\bin\b\s*$/i, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-  return `${base} at a Glance`;
-})();
-
-// Пилот прозрачной таблицы скоринга: критерии v3 показаны как оценки /10,
-// итог сохраняет исходные веса методики (0–100), бонусные сигналы вынесены
-// отдельно и не меняют редакционный порядок.
-const isScorePilot = top.slug === 'top-offline-business-accounting';
-const scoreHeading =
-  'Offline Business Accounting Apps Ranked by Local Storage, Manual Entry and Multi-Currency Support';
+// Единая структура всех топ-страниц: GEO-заголовок из названия топа и его
+// критериев, answer-first лид с подиумом, прозрачная таблица скоринга.
+const scoreBase = (top.title.split(':')[0] ?? top.title)
+  .replace(/\b20\d{2}\b/g, '')
+  .replace(/\bin\b\s*$/i, '')
+  .replace(/\s+/g, ' ')
+  .trim();
+const criteriaLabels = (Array.isArray(top.criteria.features) ? top.criteria.features : []).map(
+  (f: string) => FEATURE_LABELS[f] ?? f,
+);
+const criteriaPhrase =
+  criteriaLabels.length > 0
+    ? criteriaLabels
+        .map((label, i) =>
+          i === criteriaLabels.length - 1 && criteriaLabels.length > 1 ? `and ${label}` : label,
+        )
+        .join(criteriaLabels.length > 2 ? ', ' : ' ')
+    : 'Platforms, Price, User Experience and Privacy';
+const scoreHeading = `${scoreBase} Ranked by ${criteriaPhrase}`;
+const podiumNames = tableRows.slice(0, 3).map((r) => r.app.name);
+const scoreLead =
+  podiumNames.length === 3
+    ? `${podiumNames[0]} leads this ranking, with ${podiumNames[1]} and ${podiumNames[2]} behind it. Apps are scored on platforms, price, real-user experience and privacy against this top’s criteria: ${criteriaLabels.length > 0 ? criteriaLabels.map((l) => l.toLowerCase()).join(', ') : 'the formal criteria below'}.`
+    : 'Apps are scored on platforms, price, real-user experience and privacy.';
 const uxScores = getTopUxScores(top.slug);
 const PRICE_SCORE: Record<string, number> = {
   free: 15,
@@ -323,54 +328,16 @@ function isExternalHttp(href: string): boolean {
 
     {tableRows.length > 0 && (
       <div class="section">
-        <h2>{isScorePilot ? scoreHeading : glanceHeading}</h2>
-        {isScorePilot ? (
-          <>
-            <p class="lead">
-              GnuCash leads this offline business accounting ranking, with Frappe Books and onbalance tied
-              behind it: all three keep books local or on-device and support manual entry and multi-currency
-              work.
-            </p>
-            <p class="muted">
-              Each criterion is shown on a 0–10 scale. Every ranked app covers all of this top’s required
-              features — offline mode, manual transactions and multi-currency support — so the total keeps
-              the methodology weights for the shown criteria: platforms 10, price 15, real-user UX audit 20
-              and privacy 5. Bonus points are shown separately for extra signals such as
-              open source, local storage, end-to-end encryption, shared access and data export; click a Bonus
-              score to see which signals earned it. Bonus points explain added value without changing the
-              editorial rank.
-            </p>
-          </>
-        ) : (
-          <p class="muted">
-            Ranked picks side by side: platforms, pricing model, where the data lives and the criterion
-            features each app covers. The editorial top three first.
-          </p>
-        )}
-        {top3Rows.length > 0 && (
-          <div class="glance-grid">
-            {top3Rows.map(({ app, rank }) => {
-              const logo = logoFor(app.slug);
-              return (
-                <div class="glance-card">
-                  <span class="glance-rank">{rank}</span>
-                  {logo && <img class="glance-logo" src={logo} alt="" width="40" height="40" loading="lazy" />}
-                  <div class="glance-body">
-                    <a class="glance-name" href={`/app/${app.slug}/`}>{app.name}</a>
-                    <span class="glance-meta">
-                      {(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(' · ') || '—'}
-                    </span>
-                    <span class="glance-price">
-                      {app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}
-                    </span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        )}
-        {isScorePilot ? (
-          <div class="table-scroll">
+        <h2>{scoreHeading}</h2>
+        <p class="lead">{scoreLead}</p>
+        <p class="muted">
+          Each criterion is shown on a 0–10 scale. The total keeps the methodology weights for the shown
+          criteria: platforms 10, price 15, real-user UX audit 20 and privacy 5. Bonus points are shown
+          separately for extra signals such as open source, local storage, end-to-end encryption, shared
+          access and data export; click a Bonus score to see which signals earned it. Bonus points explain
+          added value without changing the editorial rank.
+        </p>
+        <div class="table-scroll">
             <table class="score-table">
               <thead>
                 <tr>
@@ -421,42 +388,6 @@ function isExternalHttp(href: string): boolean {
               </tbody>
             </table>
           </div>
-        ) : (
-          <div class="table-scroll">
-            <table>
-              <thead>
-                <tr>
-                  <th>App</th>
-                  <th>Platforms</th>
-                  <th>Pricing</th>
-                  <th>Data storage</th>
-                  <th>Criterion features</th>
-                </tr>
-              </thead>
-              <tbody>
-                {tableRows.map(({ app, rank }) => {
-                  const logo = logoFor(app.slug);
-                  const isTop3 = isTop3Row(rank);
-                  return (
-                    <tr class={isTop3 ? 'glance-top' : undefined}>
-                      <td>
-                        <span class="table-app">
-                          {logo && <img class="table-logo" src={logo} alt="" width="22" height="22" loading="lazy" />}
-                          {rank !== null && <span class="table-rank">{rank}. </span>}
-                          <a href={`/app/${app.slug}/`}>{app.name}</a>
-                        </span>
-                      </td>
-                      <td>{(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(', ') || '—'}</td>
-                      <td>{app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}</td>
-                      <td>{app.dataStorage ? (STORAGE_LABELS[app.dataStorage] ?? app.dataStorage) : '—'}</td>
-                      <td>{matchedFeaturesOf(app).map((f) => FEATURE_LABELS[f] ?? f).join(', ') || '—'}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        )}
       </div>
     )}
 
