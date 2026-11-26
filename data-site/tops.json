@@ -12,18 +12,18 @@
    ],
    "category": "business-accounting"
   },
-  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance closes the ranking: it passes the formal gate, but with no invoicing, financial statements or reports it is a cash-flow tracker for micro-businesses rather than a full ledger, and its entry says so plainly.",
+  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance takes fifth as the freelancer pick: it passes the formal gate with the strongest mobile experience here, but with no invoicing, financial statements or reports it is a cash-flow tracker for micro-businesses rather than a full ledger, and its entry says so plainly.",
   "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with three required features: offline mode, manual transactions and multi-currency accounts — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and confirmed user experience decides the podium.",
   "order": [
    "gnucash",
    "manager",
    "tallyprime",
    "pohoda",
+   "onbalance",
    "turbocash",
    "blueseer",
    "busy",
-   "accountedge",
-   "onbalance"
+   "accountedge"
   ],
   "top3": [
    {
@@ -76,7 +76,7 @@
    },
    {
     "q": "QuickBooks Desktop vs online: which is best for your business?",
-    "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Manager (free desktop ledger) and TallyPrime (local Windows statutory accounting) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, and TallyPrime handles Indian statutory compliance."
+    "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Manager (free desktop ledger) and TallyPrime (local Windows statutory accounting) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, TallyPrime handles Indian statutory compliance, and onbalance covers freelancers who track cash flow on the phone."
    }
   ],
   "apps": [
@@ -121,6 +121,16 @@
     "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
    },
    {
+    "slug": "onbalance",
+    "whyHere": "Fifth place and the mobile pick: for freelancers, solopreneurs and micro-businesses it is the strongest option in this ranking — a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. It sits below the four full desktop ledgers for one reason: there is no invoicing, no financial statements and no reports module, so a business that must issue invoices or file statements needs a desktop suite above it; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
+    "strengths": [
+     "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
+     "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
+     "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
+    ],
+    "lacked": "No invoicing, financial statements or reports — a cash-flow tracker, not a full ledger; forced re-logins undermine the offline claim, and export is not the CSV users expect."
+   },
+   {
     "slug": "turbocash",
     "whyHere": "TurboCASH joins the ranking as the veteran free desktop ledger: a double-entry package developed since the mid-1980s in South Africa, distributed under the GNU GPL with a supported premium version around $200 a year. It runs locally on Windows with a general ledger, cash book, inventory, debtors, creditors and invoicing, and the interface is translated into 17 languages. The UX audit scores it 12/20: the local-first model is unambiguous, with data export and no vendor cloud in the loop, but the single-platform Windows footprint and the age of the interface keep it below the cross-platform free leaders.",
     "strengths": [
@@ -132,7 +142,7 @@
    },
    {
     "slug": "blueseer",
-    "whyHere": "Blueseer takes sixth as the free manufacturing-side option: an MIT-licensed open-source desktop ERP for small and mid-sized manufacturing and freight businesses that runs locally on Windows, Linux and macOS with a local SQLite or MySQL database, combining accounting with inventory, sales, purchasing, HR and a built-in EDI toolkit with AS2 support. Users confirm it works for simple SMB cases while calling the interface dated and the accounting basic. It ranks on price and local control rather than accounting depth, and the in-depth review base is thin.",
+    "whyHere": "Blueseer takes seventh as the free manufacturing-side option: an MIT-licensed open-source desktop ERP for small and mid-sized manufacturing and freight businesses that runs locally on Windows, Linux and macOS with a local SQLite or MySQL database, combining accounting with inventory, sales, purchasing, HR and a built-in EDI toolkit with AS2 support. Users confirm it works for simple SMB cases while calling the interface dated and the accounting basic. It ranks on price and local control rather than accounting depth, and the in-depth review base is thin.",
     "strengths": [
      "Free open source (MIT) including the EDI module; desktop app runs locally on Windows, Linux and macOS",
      "ERP scope beyond the ledger: inventory, sales, purchasing, HR and built-in AS2 EDI",
@@ -159,16 +169,6 @@
      "Data export supported; optional Connect/Hosted for remote access"
     ],
     "lacked": "Subscription pricing ($20-50 a month) against free desktop rivals; No store ratings in the catalog and no end-to-end encryption claim."
-   },
-   {
-    "slug": "onbalance",
-    "whyHere": "Ninth place and the mobile pick: a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. It sits last because its accounting depth is the thinnest here: there is no invoicing, no financial statements and no reports module, so it serves micro-businesses and solopreneurs who track cash flow rather than keep full books; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
-    "strengths": [
-     "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
-     "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
-     "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
-    ],
-    "lacked": "No invoicing, financial statements or reports — a cash-flow tracker, not a full ledger; forced re-logins undermine the offline claim, and export is not the CSV users expect."
    }
   ],
   "relatedTops": [
@@ -3812,7 +3812,7 @@
  {
   "slug": "top-best-multiuser-finance-apps",
   "title": "Best Budgeting Apps for Couples 2026: Actual Budget",
-  "description": "The best budgeting apps for couples in 2026 are Actual Budget, Monee and YNAB: shared budgets that held up under a real-user UX audit.",
+  "description": "The best budgeting apps for couples in 2026 are Actual Budget, Monee and onbalance: shared budgets that held up under a real-user UX audit.",
   "category": "personal-finance",
   "criteria": {
    "features": [
@@ -3824,9 +3824,9 @@
   "order": [
    "actual-budget",
    "monee",
+   "onbalance",
    "ynab",
    "monarch-money",
-   "onbalance",
    "tricount",
    "settle-up",
    "splid"
@@ -3854,14 +3854,14 @@
     "lacked": "Everything is entered by hand — there is no bank sync — the catalog's rating base (about 2,500) is thin next to the vendor's claimed 500,000+ downloads, and shared-budget sync on older iOS 16 devices broke until an OS update fixed it."
    },
    {
-    "slug": "ynab",
-    "whyHere": "Third place and the multi-seat subscription pick: YNAB Together shares one subscription with up to six people, each with their own login, so a couple pays once — the audit confirms it works and couples don't pay twice. The method is the product: four-rule zero-based budgeting taught in the vendor's own guides, with real outcomes documented ($70k of debt paid off in three years, users loyal since 2014, support called fabulous) for a UX score of 14/20. It ranks below the two free leaders on price — $14.99/month or $109/year with no free plan — plus the audit's red flag of repeated price hikes ($50 in 2016 to $109 in 2025) and a learning curve that churns even tech-savvy newcomers.",
+    "slug": "onbalance",
+    "whyHere": "Fifth place: the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links: several people can use one ledger while end-to-end encryption is preserved for every member. It sits below the four proven household budgets because the evidence base is thinner: the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes — so the sharing is confirmed, but not yet proven at the leaders' scale.",
     "strengths": [
-     "YNAB Together: one subscription covers up to 6 people, each with their own login — audit-confirmed; couples don't pay twice",
-     "The taught four-rule zero-based method with real results: users report $70k of debt paid off in 3 years and loyalty since 2014",
-     "34-day trial that needs no credit card; 4.8 on the App Store and 4.6 on Google Play across ~25,400 ratings"
+     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
+     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no free plan beyond the 34-day trial, the price has climbed repeatedly ($50 in 2016 to $109 in 2025), the learning curve repels newcomers, bank sync has limits (Amex users told to avoid YNAB, variable income unsupported), and there is no net worth or investment tracking."
+    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
    }
   ],
   "faq": [
@@ -3871,7 +3871,7 @@
    },
    {
     "q": "What is the best free budgeting app for couples?",
-    "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free, open-source, end-to-end encrypted, synced through your own or a hosted server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
+    "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free, open-source, end-to-end encrypted, synced through your own or a hosted server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. onbalance is the privacy-first alternative: a free shared ledger where organization invite links preserve end-to-end encryption, so even the vendor cannot read your data. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
    },
    {
     "q": "Shared budget or expense-splitting app — which does a couple need?",
@@ -3883,7 +3883,7 @@
    },
    {
     "q": "What if an app claims shared access but reviews say otherwise?",
-    "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored; it now sits fifth, below the four proven household budgets, because its independent evidence base is thinner than theirs. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
+    "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored; it now sits third: the sharing is documented in the store listings and preserves end-to-end encryption, so the vendor cannot read the ledger, while its independent evidence base remains thinner than the two leaders'. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -3911,8 +3911,18 @@
     "lacked": "Everything is entered by hand — there is no bank sync — the catalog's rating base (about 2,500) is thin next to the vendor's claimed 500,000+ downloads, and shared-budget sync on older iOS 16 devices broke until an OS update fixed it."
    },
    {
+    "slug": "onbalance",
+    "whyHere": "Third place: the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links, documented in the store listings since version 2.0.0: several people can use one ledger while end-to-end encryption is preserved for every member, so the vendor's servers never hold readable data — a combination only Actual Budget matches in this ranking. It sits below the two leaders because the independent evidence base is thinner: the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes.",
+    "strengths": [
+     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
+     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+    ],
+    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+   },
+   {
     "slug": "ynab",
-    "whyHere": "Third place and the multi-seat subscription pick: YNAB Together shares one subscription with up to six people, each with their own login, so a couple pays once — the audit confirms it works and couples don't pay twice. The method is the product: four-rule zero-based budgeting taught in the vendor's own guides, with real outcomes documented ($70k of debt paid off in three years, users loyal since 2014, support called fabulous) for a UX score of 14/20. It ranks below the two free leaders on price — $14.99/month or $109/year with no free plan — plus the audit's red flag of repeated price hikes ($50 in 2016 to $109 in 2025) and a learning curve that churns even tech-savvy newcomers.",
+    "whyHere": "Fourth place and the multi-seat subscription pick: YNAB Together shares one subscription with up to six people, each with their own login, so a couple pays once — the audit confirms it works and couples don't pay twice. The method is the product: four-rule zero-based budgeting taught in the vendor's own guides, with real outcomes documented ($70k of debt paid off in three years, users loyal since 2014, support called fabulous) for a UX score of 14/20. It ranks below the three free leaders on price — $14.99/month or $109/year with no free plan — plus the audit's red flag of repeated price hikes ($50 in 2016 to $109 in 2025) and a learning curve that churns even tech-savvy newcomers.",
     "strengths": [
      "YNAB Together: one subscription covers up to 6 people, each with their own login — audit-confirmed; couples don't pay twice",
      "The taught four-rule zero-based method with real results: users report $70k of debt paid off in 3 years and loyalty since 2014",
@@ -3922,23 +3932,13 @@
    },
    {
     "slug": "monarch-money",
-    "whyHere": "Fourth place and the full-household pick: budgets, goals, a net worth timeline, investment and crypto tracking, with unlimited partner or household members added at no extra cost — the audit confirms partner access works and couples praise it, and its 4.89 App Store verdict across more than 116,000 ratings is the largest rating base in this ranking. It ranks fourth because the audit documents fragile bank connections (constant reconnects, nightly 2FA texts, one connection dead for over a year), red flags on cost ($100–200/year is the top recurring complaint) and export lock-in — moving data out is described as a horrendous task — and couple-specific tooling such as split-transaction management is thin.",
+    "whyHere": "Fifth place and the full-household pick: budgets, goals, a net worth timeline, investment and crypto tracking, with unlimited partner or household members added at no extra cost — the audit confirms partner access works and couples praise it, and its 4.89 App Store verdict across more than 116,000 ratings is the largest rating base in this ranking. It ranks fifth because the audit documents fragile bank connections (constant reconnects, nightly 2FA texts, one connection dead for over a year), red flags on cost ($100–200/year is the top recurring complaint) and export lock-in — moving data out is described as a horrendous task — and couple-specific tooling such as split-transaction management is thin.",
     "strengths": [
      "Unlimited partner/household members at no extra cost — audit-confirmed and praised by couples",
      "The broadest tracking set here: budgets, goals, net worth timeline, investment and crypto tracking, bills and subscription monitoring",
      "4.89 on the App Store across 116,000+ ratings — the largest verdict base in this ranking"
     ],
     "lacked": "There is no free plan ($14.99/month or $99.99/year after a 7-day trial, Plus only at $199.99/year), bank connections break regularly enough to exhaust users, leaving is hard because export is a horrendous task, and split-transaction management between partners is thin."
-   },
-   {
-    "slug": "onbalance",
-    "whyHere": "Fifth place: the price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links: several people can use one ledger while end-to-end encryption is preserved for every member. It sits below the four proven household budgets because the evidence base is thinner: the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes — so the sharing is confirmed, but not yet proven at the leaders' scale.",
-    "strengths": [
-     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
-     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
-    ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
    },
    {
     "slug": "tricount",

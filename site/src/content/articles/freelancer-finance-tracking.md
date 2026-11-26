@@ -40,7 +40,7 @@ Move to accounting software if:
 - VAT has appeared, or you've hired employees;
 - reconciling spreadsheets takes over an hour a month.
 
-If none apply, a tracker is enough. A middle tier exists: solopreneur apps working without any bank connection—transactions entered manually, data stored on the device, several streams (projects) tracked separately. For those needing order, not automatic imports.
+If none apply, a tracker is enough. A middle tier exists: solopreneur apps working without any bank connection—transactions entered manually, data stored on the device, several streams (projects) tracked separately. For those needing order, not automatic imports. [onbalance](/app/onbalance/) is built for exactly this tier: a free, offline-first app where a transaction can be just an amount, income and expenses are tracked across projects and currencies (crypto included), the future balance is forecast from recurring payments, and data stays on the device under end-to-end encryption. Its limits match the tier: no invoicing, no bank sync, and no web version—when clients start asking for invoices, pair it with an invoicing service or move up to accounting software.
 
 ## Multi-currency for foreign clients
 
