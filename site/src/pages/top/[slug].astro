@@ -234,16 +234,12 @@ const bonusSignals = (app: AppRecord) => {
   return { points, labels: signals.map((s) => s.label) };
 };
 const scoreFor = (app: AppRecord) => {
-  const required = Array.isArray(top.criteria.features) ? top.criteria.features : [];
-  const matched = required.filter((f) => Array.isArray(app.features) && app.features.includes(f));
-  const purpose = required.length === 0 ? 20 : Math.round((matched.length / required.length) * 40);
   const platforms = platformScore(app.platforms);
   const price = PRICE_SCORE[app.pricingModel ?? 'unknown'] ?? 0;
   const ux = uxScores[app.slug] ?? uxBaseScore(app);
   const privacy = privacyScore(app);
-  const total = purpose + platforms + price + ux + privacy;
+  const total = platforms + price + ux + privacy;
   return {
-    purpose: purpose / 4,
     platforms,
     price: price / 1.5,
     ux: ux / 2,
@@ -336,10 +332,10 @@ function isExternalHttp(href: string): boolean {
               work.
             </p>
             <p class="muted">
-              Each criterion is shown on a 0–10 scale. Criteria fit is the share of this top’s required
-              features an app covers: offline mode, manual transactions and multi-currency support. The total
-              keeps the methodology weights for the shown criteria: criteria fit 40, platforms 10, price 15,
-              real-user UX audit 20 and privacy 5. Bonus points are shown separately for extra signals such as
+              Each criterion is shown on a 0–10 scale. Every ranked app covers all of this top’s required
+              features — offline mode, manual transactions and multi-currency support — so the total keeps
+              the methodology weights for the shown criteria: platforms 10, price 15, real-user UX audit 20
+              and privacy 5. Bonus points are shown separately for extra signals such as
               open source, local storage, end-to-end encryption, shared access and data export; click a Bonus
               score to see which signals earned it. Bonus points explain added value without changing the
               editorial rank.
@@ -379,7 +375,6 @@ function isExternalHttp(href: string): boolean {
               <thead>
                 <tr>
                   <th>App</th>
-                  <th>Criteria fit</th>
                   <th>Platforms</th>
                   <th>Price</th>
                   <th>UX audit</th>
@@ -401,7 +396,6 @@ function isExternalHttp(href: string): boolean {
                           <a href={`/app/${app.slug}/`}>{app.name}</a>
                         </span>
                       </td>
-                      <td>{fmtScore(score.purpose)}</td>
                       <td>{fmtScore(score.platforms)}</td>
                       <td>{fmtScore(score.price)}</td>
                       <td>{fmtScore(score.ux)}</td>
