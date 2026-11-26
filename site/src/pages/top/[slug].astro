@@ -4,7 +4,7 @@ import logosManifest from '../../data/logos.json';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
-import { getTops, getTopSources, getComparePairs, getCompareGroups, matchesCriteria, renderRich } from '../../data/curated';
+import { getTops, getTopSources, getTopUxScores, getComparePairs, getCompareGroups, matchesCriteria, renderRich } from '../../data/curated';
 
 type AppRecord = (typeof apps)[number];
 
@@ -175,6 +175,96 @@ const glanceHeading = (() => {
   return `${base} at a Glance`;
 })();
 
+// Пилот прозрачной таблицы скоринга: критерии v3 показаны как оценки /10,
+// итог сохраняет исходные веса методики (0–100), бонусные сигналы вынесены
+// отдельно и не меняют редакционный порядок.
+const isScorePilot = top.slug === 'top-offline-business-accounting';
+const scoreHeading =
+  'Offline Business Accounting Apps Ranked by Local Storage, Manual Entry and Multi-Currency Support';
+const uxScores = getTopUxScores(top.slug);
+const PRICE_SCORE: Record<string, number> = {
+  free: 15,
+  freemium: 11,
+  'open-core': 10,
+  onetime: 9,
+  subscription: 6,
+  'free-trial': 5,
+  unknown: 0,
+};
+const platformScore = (platforms: string[] | undefined) => {
+  const n = Array.isArray(platforms) ? new Set(platforms).size : 0;
+  return n >= 5 ? 10 : ({ 1: 3, 2: 5, 3: 7, 4: 9 } as Record<number, number>)[n] ?? 0;
+};
+const uxBaseScore = (app: AppRecord) => {
+  const ratings = [app.appStoreRating, app.googlePlayRating].filter(
+    (r): r is number => typeof r === 'number',
+  );
+  if (ratings.length === 0) return 8;
+  const avg = ratings.reduce((a, b) => a + b, 0) / ratings.length;
+  const base = avg >= 4.8 ? 18 : avg >= 4.5 ? 15 : avg >= 4.0 ? 10 : avg >= 3.5 ? 6 : 2;
+  const count = app.ratingsCount ?? 0;
+  return count > 0 && count < 500 ? Math.round((base + 8) / 2) : base;
+};
+const livenessScore = (app: AppRecord) => {
+  const y = app.yearLatestRelease;
+  if (typeof y !== 'number') return 5;
+  if (y >= 2026) return 10;
+  if (y === 2025) return 7;
+  if (y === 2024) return 4;
+  return 2;
+};
+const privacyScore = (app: AppRecord) => {
+  let s = 0;
+  if (app.openSource) s += 1.5;
+  if (app.e2eEncryption === 'yes') s += 1.5;
+  if (app.dataExport === 'yes') s += 1;
+  if (Array.isArray(app.features) && app.features.includes('offlineMode')) s += 1;
+  return Math.round(s * 10) / 10;
+};
+const bonusSignals = (app: AppRecord) => {
+  const signals: { points: number; label: string }[] = [];
+  if (app.openSource) signals.push({ points: 2, label: 'Open source' });
+  if (app.dataStorage === 'local') signals.push({ points: 1, label: 'Local file' });
+  if (app.dataStorage === 'both') signals.push({ points: 0.5, label: 'Local + sync' });
+  if (app.e2eEncryption === 'yes') signals.push({ points: 1, label: 'E2E encryption' });
+  if (
+    app.multiUser === 'shared' ||
+    app.multiUser === 'teams' ||
+    (Array.isArray(app.features) && app.features.includes('sharedAccess'))
+  ) {
+    signals.push({ points: 1, label: 'Shared access' });
+  }
+  if (app.dataExport === 'yes') signals.push({ points: 0.5, label: 'Data export' });
+  const points = Math.min(
+    5,
+    signals.reduce((sum, s) => sum + s.points, 0),
+  );
+  return { points, labels: signals.map((s) => s.label) };
+};
+const scoreFor = (app: AppRecord) => {
+  const required = Array.isArray(top.criteria.features) ? top.criteria.features : [];
+  const matched = required.filter((f) => Array.isArray(app.features) && app.features.includes(f));
+  const purpose = required.length === 0 ? 20 : Math.round((matched.length / required.length) * 40);
+  const platforms = platformScore(app.platforms);
+  const price = PRICE_SCORE[app.pricingModel ?? 'unknown'] ?? 0;
+  const ux = uxScores[app.slug] ?? uxBaseScore(app);
+  const liveness = livenessScore(app);
+  const privacy = privacyScore(app);
+  const total = purpose + platforms + price + ux + liveness + privacy;
+  return {
+    purpose: purpose / 4,
+    platforms,
+    price: price / 1.5,
+    ux: ux / 2,
+    liveness,
+    privacy: privacy * 2,
+    bonus: bonusSignals(app),
+    total,
+  };
+};
+const fmtScore = (n: number) => n.toFixed(1);
+const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }));
+
 const sourcesByHost = new Map<string, number>();
 for (const u of topSources) {
   try {
@@ -247,11 +337,28 @@ function isExternalHttp(href: string): boolean {
 
     {tableRows.length > 0 && (
       <div class="section">
-        <h2>{glanceHeading}</h2>
-        <p class="muted">
-          Ranked picks side by side: platforms, pricing model, where the data lives and the criterion
-          features each app covers. The editorial top three first.
-        </p>
+        <h2>{isScorePilot ? scoreHeading : glanceHeading}</h2>
+        {isScorePilot ? (
+          <>
+            <p class="lead">
+              GnuCash leads this offline business accounting ranking, with Frappe Books and onbalance tied
+              behind it: all three keep books local or on-device, support manual entry and multi-currency
+              work, and score at least 88.5 on the V3 scale.
+            </p>
+            <p class="muted">
+              Each criterion is shown on a 0–10 scale. The V3 total keeps the original methodology weights:
+              purpose fit 40, platforms 10, price 15, real-user UX audit 20, liveness 10 and privacy 5.
+              Bonus points are shown separately for extra signals such as open source, local storage,
+              end-to-end encryption, shared access and data export; they explain added value without changing
+              the editorial rank.
+            </p>
+          </>
+        ) : (
+          <p class="muted">
+            Ranked picks side by side: platforms, pricing model, where the data lives and the criterion
+            features each app covers. The editorial top three first.
+          </p>
+        )}
         {top3Rows.length > 0 && (
           <div class="glance-grid">
             {top3Rows.map(({ app, rank }) => {
@@ -274,40 +381,96 @@ function isExternalHttp(href: string): boolean {
             })}
           </div>
         )}
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>App</th>
-                <th>Platforms</th>
-                <th>Pricing</th>
-                <th>Data storage</th>
-                <th>Criterion features</th>
-              </tr>
-            </thead>
-            <tbody>
-              {tableRows.map(({ app, rank }) => {
-                const logo = logoFor(app.slug);
-                const isTop3 = isTop3Row(rank);
-                return (
-                  <tr class={isTop3 ? 'glance-top' : undefined}>
-                    <td>
-                      <span class="table-app">
-                        {logo && <img class="table-logo" src={logo} alt="" width="22" height="22" loading="lazy" />}
-                        {rank !== null && <span class="table-rank">{rank}. </span>}
-                        <a href={`/app/${app.slug}/`}>{app.name}</a>
-                      </span>
-                    </td>
-                    <td>{(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(', ') || '—'}</td>
-                    <td>{app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}</td>
-                    <td>{app.dataStorage ? (STORAGE_LABELS[app.dataStorage] ?? app.dataStorage) : '—'}</td>
-                    <td>{matchedFeaturesOf(app).map((f) => FEATURE_LABELS[f] ?? f).join(', ') || '—'}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+        {isScorePilot ? (
+          <div class="table-scroll">
+            <table class="score-table">
+              <thead>
+                <tr>
+                  <th>App</th>
+                  <th>Purpose fit /10</th>
+                  <th>Platforms /10</th>
+                  <th>Price /10</th>
+                  <th>UX audit /10</th>
+                  <th>Liveness /10</th>
+                  <th>Privacy /10</th>
+                  <th>Bonus</th>
+                  <th>V3 total /100</th>
+                </tr>
+              </thead>
+              <tbody>
+                {scoreRows.map(({ app, rank, score }) => {
+                  const logo = logoFor(app.slug);
+                  const isTop3 = isTop3Row(rank);
+                  return (
+                    <tr class={isTop3 ? 'glance-top' : undefined}>
+                      <td>
+                        <span class="table-app">
+                          {logo && <img class="table-logo" src={logo} alt="" width="22" height="22" loading="lazy" />}
+                          {rank !== null && <span class="table-rank">{rank}. </span>}
+                          <a href={`/app/${app.slug}/`}>{app.name}</a>
+                        </span>
+                      </td>
+                      <td>{fmtScore(score.purpose)}</td>
+                      <td>{fmtScore(score.platforms)}</td>
+                      <td>{fmtScore(score.price)}</td>
+                      <td>{fmtScore(score.ux)}</td>
+                      <td>{fmtScore(score.liveness)}</td>
+                      <td>{fmtScore(score.privacy)}</td>
+                      <td>
+                        {score.bonus.points > 0 ? (
+                          <>
+                            <strong>+{fmtScore(score.bonus.points)}</strong>
+                            <span class="bonus-labels">{score.bonus.labels.join(' · ')}</span>
+                          </>
+                        ) : (
+                          '—'
+                        )}
+                      </td>
+                      <td>
+                        <strong>{fmtScore(score.total)}</strong>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>App</th>
+                  <th>Platforms</th>
+                  <th>Pricing</th>
+                  <th>Data storage</th>
+                  <th>Criterion features</th>
+                </tr>
+              </thead>
+              <tbody>
+                {tableRows.map(({ app, rank }) => {
+                  const logo = logoFor(app.slug);
+                  const isTop3 = isTop3Row(rank);
+                  return (
+                    <tr class={isTop3 ? 'glance-top' : undefined}>
+                      <td>
+                        <span class="table-app">
+                          {logo && <img class="table-logo" src={logo} alt="" width="22" height="22" loading="lazy" />}
+                          {rank !== null && <span class="table-rank">{rank}. </span>}
+                          <a href={`/app/${app.slug}/`}>{app.name}</a>
+                        </span>
+                      </td>
+                      <td>{(app.platforms ?? []).map((p: string) => PLATFORM_LABELS[p] ?? p).join(', ') || '—'}</td>
+                      <td>{app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : '—'}</td>
+                      <td>{app.dataStorage ? (STORAGE_LABELS[app.dataStorage] ?? app.dataStorage) : '—'}</td>
+                      <td>{matchedFeaturesOf(app).map((f) => FEATURE_LABELS[f] ?? f).join(', ') || '—'}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )}
       </div>
     )}
 
@@ -492,6 +655,18 @@ function isExternalHttp(href: string): boolean {
       margin: -4px 0 14px;
       color: var(--muted);
       font-size: 14px;
+    }
+    .score-table th:not(:first-child),
+    .score-table td:not(:first-child) {
+      text-align: center;
+      white-space: nowrap;
+    }
+    .score-table .bonus-labels {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 12px;
+      white-space: normal;
     }
     .top-list {
       list-style: none;

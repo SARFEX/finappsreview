@@ -112,6 +112,23 @@ export function getTops(): TopEntry[] {
   return readDataSiteJson<TopEntry[]>('tops.json');
 }
 
+// UX-скоры v3-аудита по slug приложения. Файла может не быть у старых топов —
+// тогда вызывающий код откатывается к базовому UX по рейтингам.
+export function getTopUxScores(slug: string): Record<string, number> {
+  try {
+    const data = readDataSiteJson<{ apps?: { slug: string; uxScore?: number }[] }>(
+      `tops-v3-ux/${slug}.json`,
+    );
+    const scores: Record<string, number> = {};
+    for (const app of data.apps ?? []) {
+      if (typeof app.uxScore === 'number') scores[app.slug] = app.uxScore;
+    }
+    return scores;
+  } catch {
+    return {};
+  }
+}
+
 // Источники топа (официальные страницы, по которым сверялись цены и факты).
 // Пишутся tools/apply-tops-content.mjs в data-site/tops-sources/<slug>.json.
 export function getTopSources(slug: string): string[] {
