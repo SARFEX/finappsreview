@@ -9,11 +9,9 @@
   "hledger",
   "fingrom",
   "foreseenly",
-  "dealcheck",
   "pocketsmith",
   "myfin-budget",
   "zenmoney",
-  "snowball-analytics",
   "plans-theapp",
   "copilot-money",
   "calendarbudget",
@@ -98,16 +96,6 @@
    "lacked": "Apple-only — no Android or web version — and everything is entered by hand, so the forecast depends on manual upkeep."
   },
   {
-   "slug": "dealcheck",
-   "whyHere": "DealCheck is the investment-side entry: it projects cash flow for rental deals, BRRRR, flips and wholesale alongside ROI and rental-yield analysis, claiming more than 350,000 investor users and holding a 4.8 App Store rating across about 1,700 ratings. It runs on web, iOS and Android with a 2026 release, works without bank connections, and the free Starter tier covers up to 15 properties. The audit credits its popularity and fair price, but penalizes the forecast plumbing: comps sometimes include properties that never sold, and the default 10% expense assumption skews cash flow estimates.",
-   "strengths": [
-    "Most popular US property analysis tool, with fair pricing praised by a large user base",
-    "Cash flow, ROI and rental-yield projections for rentals, BRRRR, flips and wholesale deals on web, iOS and Android",
-    "Free Starter tier (up to 15 properties); no bank connections required"
-   ],
-   "lacked": "Comps sometimes include properties that never actually sold and the default 10% expense assumption misleads cash flow estimates — verify both before trusting the numbers; it is a deal analyzer, not a household balance forecaster."
-  },
-  {
    "slug": "pocketsmith",
    "whyHere": "PocketSmith is the longest-horizon forecaster here: daily account balances projected up to 60 years ahead on a transactions calendar. Users in the audit call the forecasting vital and rely on it daily for years, and automatic bank import across Australia, New Zealand, the UK, Canada, the US and global accounts is the reason they pay. It ships a real free tier — manual import, two accounts, 12 budgets and a six-month forecast — with paid tiers from $9.99/month billed annually, plus a public API and an MCP server for AI assistants.",
    "strengths": [
@@ -136,16 +124,6 @@
     "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
    ],
    "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, and pricing is quoted in rubles and varies by platform and region."
-  },
-  {
-   "slug": "snowball-analytics",
-   "whyHere": "Snowball Analytics forecasts investment income: broker account connections, dividend projections, real returns (TWR/MWR) and rebalancing tools on web, iOS and Android, with 4.8 ratings on both stores across about 7,100 ratings. Paid users confirm the multi-portfolio dividend projections are cleaner than spreadsheets. The audit's failure line hits the same sync the forecast runs on: brokerage connections are called buggy and unreliable, with a data-security warning thread.",
-   "strengths": [
-    "Dividend income forecasting and real returns (TWR/MWR) across multiple portfolios; paid users call it cleaner than spreadsheets",
-    "4.8 rating on both the App Store and Google Play, across about 7,100 ratings",
-    "Broker account connections and rebalancing tools on web, iOS and Android"
-   ],
-   "lacked": "Brokerage connections and syncing are called buggy and unreliable, with a data-security warning thread — verify connections before trusting the forecast; it is an investment tracker, not a household cash flow planner."
   },
   {
    "slug": "plans-theapp",
@@ -209,7 +187,7 @@
   },
   {
    "q": "Can I forecast cash flow without connecting my bank account?",
-   "a": "Yes. onbalance and Foreseenly run entirely on manual entry — Foreseenly needs no bank connections and is free with full functionality on Apple devices — and hledger, Fingrom and MyFin Budget keep your data in local or self-hosted files. DealCheck needs no bank links either, and PocketSmith's free tier works on manual import."
+   "a": "Yes. onbalance and Foreseenly run entirely on manual entry — Foreseenly needs no bank connections and is free with full functionality on Apple devices — and hledger, Fingrom and MyFin Budget keep your data in local or self-hosted files. PocketSmith's free tier works on manual import."
   },
   {
    "q": "Which bank-synced app is the most reliable for forecasting?",
@@ -217,7 +195,7 @@
   },
   {
    "q": "How safe is my financial data in these apps?",
-   "a": "onbalance encrypts records on the device with end-to-end encryption and works offline, so the ledger never has to leave your phone; hledger and Fingrom keep data in local or self-hosted files you control. Bank-synced picks — Monarch Money, Copilot Money, Zenmoney, Snowball Analytics — trade some of that privacy for automation, and the audit flags a data-security warning thread around Snowball's broker connections."
+   "a": "onbalance encrypts records on the device with end-to-end encryption and works offline, so the ledger never has to leave your phone; hledger and Fingrom keep data in local or self-hosted files you control. Bank-synced picks — Monarch Money, Copilot Money and Zenmoney — trade some of that privacy for automation."
   }
  ],
  "criteriaFeatures": [

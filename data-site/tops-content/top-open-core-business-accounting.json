@@ -12,11 +12,7 @@
   "turbocash",
   "bigcapital",
   "etendo",
-  "odoo",
-  "invoiceshelf",
-  "invoice-ninja",
-  "orangehrm",
-  "horilla"
+  "odoo"
  ],
  "top3": [
   {
@@ -132,46 +128,6 @@
     "A large partner network exists if you later outgrow the free edition and move to Enterprise."
    ],
    "lacked": "The free Community edition is hobbled by design — accounting localization and key workflows sit behind Enterprise — configuration is called \"a nightmare\", and Community users get no official support."
-  },
-  {
-   "slug": "invoiceshelf",
-   "whyHere": "InvoiceShelf is the genuinely open-source way to keep the Crater lineage alive: a community fork of the abandoned Crater project that self-hosts invoicing, expenses and client management free, with no paid tier and no caps. The UX audit scores it 11/20 and finds it functional but trailing Invoice Ninja in client portals, payment gateways and auto-billing, with real user reviews still scarce. Reddit threads recommend the Crater fork as \"very similar to Akaunting\" for self-hosters who want plain invoicing.",
-   "strengths": [
-    "Genuinely open-source and free: self-hosted invoicing, expenses and client management with no paid tier and no caps.",
-    "Actively maintained community fork that keeps the abandoned Crater project alive.",
-    "Recommended on Reddit as \"very similar to Akaunting\" for self-hosters who want plain invoicing without licence caveats."
-   ],
-   "lacked": "It trails Invoice Ninja in client portals, payment gateways and auto-billing, and independent user reviews remain scarce."
-  },
-  {
-   "slug": "invoice-ninja",
-   "whyHere": "Invoice Ninja is the mature invoicing engine of the list — a free Freshbooks-like self-hosted app with no per-user fees that some self-hosters run for years, and the feature bar (client portal, payment gateways, recurring invoices, auto-billing) the fork above is measured against. The UX audit still scores it 12/20, but with eroding goodwill: v5 uses the Elastic License v2 (self-hosting free but not open source), removing branding requires a paid white-label licence whose price was raised without notice in 2026, email sending breaks for some setups, and the v5 migration pushed a seven-year user away.",
-   "strengths": [
-    "Free self-hosted invoicing with no per-user fees — some self-hosters stay on it for years.",
-    "Mature feature set: client portal, recurring invoices, payment gateways and auto-billing.",
-    "A regular in \"QuickBooks alternatives\" comparisons for the invoicing niche, with development active through 2026."
-   ],
-   "lacked": "v5 switched to the Elastic License v2 — self-hosting stays free but it is no longer open source — the white-label licence that removes branding was repriced in 2026 without notice, and email sending breaks for some users."
-  },
-  {
-   "slug": "orangehrm",
-   "whyHere": "OrangeHRM opens the HR tail of this list: a free open-source Community edition covering time, timesheets and attendance, native Android and iOS apps — the first entries here to ship real mobile clients — and payroll plus expense reports in the paid editions. The UX audit scores it 12/20: deployment is easy and its open-source status is an \"easy sell\" for admins, but the free edition is gated (advanced reporting, projects, time and travel are paid), the UI is aging, and support is \"uncaring, slow to respond\". It keeps no double-entry books, which is why it sits below every ledger above.",
-   "strengths": [
-    "Free Community edition with time, timesheet and attendance tracking that self-hosts easily.",
-    "Native Android and iOS apps alongside the web client.",
-    "Payroll and expense reports reach toward accounting in the paid editions, with a claimed base in the millions of employees."
-   ],
-   "lacked": "There is no bookkeeping at all — no general ledger or financial statements — the free edition gates advanced features behind paid tiers, and the UI is aging with slow support."
-  },
-  {
-   "slug": "horilla",
-   "whyHere": "Horilla closes the ranking as the youngest entry: a Django-based HRMS whose payroll, attendance, leave and recruiting modules ship fully open source for self-hosting — not a capped community edition — with an optional cloud from $7 per user monthly and releases through 2026. The UX audit scores it 11/20 on thin evidence: it is recommended in r/selfhosted threads as a free HRMS for 40–50 person teams, but real user reviews are scarce and the track record is unproven. Like every HR entry here it produces no financial statements.",
-   "strengths": [
-    "Fully open-source HRMS — payroll, attendance, leave and recruiting in the free self-hosted core.",
-    "Optional managed cloud from $7 per user/month if self-hosting is too much operations.",
-    "Recommended in r/selfhosted threads as a free HRMS for 40–50 person teams."
-   ],
-   "lacked": "Web only with no native mobile client, real user reviews are scarce, and it keeps no double-entry books or financial statements."
   }
  ],
  "faq": [
