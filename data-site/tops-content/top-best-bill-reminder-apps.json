@@ -1,32 +1,34 @@
 {
  "slug": "top-best-bill-reminder-apps",
- "title": "Best Bill Reminder Apps 2026: Chronicle, Wallos, Billiant",
- "description": "The best bill reminder apps in 2026, re-ranked by the v3 method and a real-user UX audit: Chronicle, Wallos and Billiant lead on reminders that arrive.",
+ "title": "Best Bill Reminder Apps 2026: Billiant, Wallos, Chronicle",
+ "description": "The best bill reminder apps in 2026, ranked by Total with purpose fit and liveness shown: Billiant, Wallos and Chronicle lead on reminders that arrive.",
  "intro": "A bill reminder app has one job: warn you before a due date lands — rent, utilities, subscriptions, loans, credit cards — so the charge never becomes a late fee or a dinged credit score. The right choice depends on how much of the work you want automated: some apps read bills straight out of your email inbox or linked bank accounts, others expect you to enter every bill by hand and simply refuse to let you forget it, and one entry here runs on your own server entirely.\n\nScoring adds six v3 factors. Here the reminder function is the heart of purpose fit — bill and recurring-payment alerts decide as many as 40 points — and device support, honest pricing, active maintenance and privacy complete the base. A fifth of every score is decided by a UX audit of real user reviews, checking whether alerts actually arrive, what else works, and what does not, including hazards such as warnings that never fire or surprise charges.\n\nThe 0–100 result, with the audited UX figure standing in for the base estimate, fixes the order; documented failures subtract, and apps whose alerts or account access fail outright are left unranked. Payment-demand breakdowns for subscribers, renewal prices that jump and closures nobody explains all count against an entry and appear in its 'lacked' note, so you can see both sides before installing anything. Other sites' roundup articles were used only to find candidates, never to score them.",
- "why": "This top covers apps whose job is telling you a bill is due before the charge hits, drawn from the catalog's billReminders pool and ranked by the v3 factor sum with the real-user UX score replacing the base estimate. Apps with systemic failures documented in the audit are excluded outright — Wallet's paid bank sync 'genuinely unusable' with bill reminders missing or duplicated on iOS, Bluevine's sudden business-account closures, MODO's checkout-time QR failures — and red flags such as Simplifi's renewal price jump demote entries and surface in their 'lacked' notes. Bobby was removed outright: its reminders repeatedly failed to arrive, including for paying users — the exact failure this page exists to avoid. Unverified candidates keep their base UX estimate but rank below apps whose reminder behavior real users actually confirmed, and external roundups were consulted for candidates only, never scored.",
+ "why": "This top covers apps whose job is telling you a bill is due before the charge hits, drawn from the catalog's billReminders pool and ranked by the v3 Total with the real-user UX score replacing the base estimate. Apps with systemic failures documented in the audit are excluded outright — Wallet's paid bank sync 'genuinely unusable' with bill reminders missing or duplicated on iOS, Bluevine's sudden business-account closures, MODO's checkout-time QR failures — and other red flags are reflected in UX scores and surface in 'lacked' notes. Bobby was removed outright: its reminders repeatedly failed to arrive, including for paying users — the exact failure this page exists to avoid. Every ranked entry carries a UX audit; SubFind and SubWatch were left out because reminder reliability is unproven in independent evidence, and external roundups were consulted for candidates only, never scored.",
  "order": [
-  "chronicle",
-  "wallos",
   "billiant",
+  "wallos",
+  "chronicle",
+  "kebo",
+  "subtle",
+  "outflow",
+  "homebudget",
+  "subo",
+  "money-flow",
+  "monarch-money",
   "timelybills",
   "quicken-simplifi",
-  "kebo",
-  "monarch-money",
-  "homebudget",
-  "money-flow",
-  "outflow",
   "rocket-money"
  ],
  "top3": [
   {
-   "slug": "chronicle",
-   "whyHere": "Chronicle takes first place as a confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
+   "slug": "billiant",
+   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
    "strengths": [
-    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
-    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
-    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
+    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
+    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
+    "Clean interface showing what is owed and when; spending visualization included"
    ],
-   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
+   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
   },
   {
    "slug": "wallos",
@@ -39,26 +41,26 @@
    "lacked": "It requires a server (Docker, or PHP 8.3 with the required extensions behind NGINX/Apache) and self-applied updates — no native mobile app, no bank sync, and no store ratings to fall back on."
   },
   {
-   "slug": "billiant",
-   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
+   "slug": "chronicle",
+   "whyHere": "Chronicle is a confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
    "strengths": [
-    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
-    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
-    "Clean interface showing what is owed and when; spending visualization included"
+    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
+    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
+    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
    ],
-   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
+   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
   }
  ],
  "apps": [
   {
-   "slug": "chronicle",
-   "whyHere": "Chronicle takes first place as a confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
+   "slug": "billiant",
+   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
    "strengths": [
-    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
-    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
-    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
+    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
+    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
+    "Clean interface showing what is owed and when; spending visualization included"
    ],
-   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
+   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
   },
   {
    "slug": "wallos",
@@ -71,14 +73,82 @@
    "lacked": "It requires a server (Docker, or PHP 8.3 with the required extensions behind NGINX/Apache) and self-applied updates — no native mobile app, no bank sync, and no store ratings to fall back on."
   },
   {
-   "slug": "billiant",
-   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
+   "slug": "chronicle",
+   "whyHere": "Chronicle is a confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
    "strengths": [
-    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
-    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
-    "Clean interface showing what is owed and when; spending visualization included"
+    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
+    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
+    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
    ],
-   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
+   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
+  },
+  {
+   "slug": "kebo",
+   "whyHere": "Kebo has the cleanest audit record among the freemium picks (13/20 with zero documented failures or red flags): store reviewers call the free version genuinely useful without heavy restrictions, and reminder notifications get credit for keeping daily expense logging on track. It is built for Latin America — all accounts (cash, cards, bank) in one register, budgets with real-time progress, and KeboWise AI explaining your spending — on Android and iOS, with Kebo Plus at €3.99/month or €34.99/year (Spanish App Store reference prices) after 7 free days. The app is open source and early, which is both the appeal and the risk.",
+   "strengths": [
+    "Free tier confirmed genuinely usable without heavy restrictions — the audit found no failure patterns",
+    "Reminder notifications credited with keeping daily expense logging on track",
+    "Budgets with real-time progress plus AI spending explanations (KeboWise AI); open source"
+   ],
+   "lacked": "It is Android and iOS only with a Latin-American focus (interface in Spanish, English or Portuguese), Kebo Plus pricing is regional (€3.99/month or €34.99/year on the Spanish App Store), and bank sync support is unconfirmed."
+  },
+  {
+   "slug": "subtle",
+   "whyHere": "A private subscription tracker with a renewal calendar and local reminders 1, 3 and 7 days ahead, on-device screenshot OCR and data kept on the device plus encrypted iCloud.",
+   "strengths": [
+    "Local reminders with configurable lead times, confirmed by the vendor's support pages",
+    "On-device scanning with nothing uploaded"
+   ],
+   "lacked": "UX audit 10/20: evidence is thin, and the homepage's no-tracking wording sits awkwardly against disclosed anonymous analytics."
+  },
+  {
+   "slug": "outflow",
+   "whyHere": "Outflow is the privacy-first pick with a clean audit (12/20, no failures, no red flags): no bank login, no account, everything computed on-device, with on-device AI finding subscriptions in statements and reminders covering bills and renewals. It runs on iPhone, iPad, Mac and Apple Watch, tracks up to 5 subscriptions free, and unlocks Pro with a one-time $4.99 — no subscription. An independent reviewer's verdict — 'can't think of a better option', visually appealing and easy — is the strongest feedback it has, but user feedback overall is too sparse to confirm long-term reliability.",
+   "strengths": [
+    "No bank login, no account, on-device processing: subscription and bill data stays private",
+    "One-time $4.99 Pro upgrade after a free tier of 5 subscriptions — no subscription pricing",
+    "Independent review praise — 'can't think of a better option', visually appealing and easy — plus Apple Watch support"
+   ],
+   "lacked": "User feedback is too sparse to confirm reliability, the free tier caps at 5 subscriptions, and it is locked to the Apple ecosystem."
+  },
+  {
+   "slug": "homebudget",
+   "whyHere": "HomeBudget is the long-running household option (11/20 audited UX): long-term users call it the 'best budget app' for a simple-but-powerful bill workflow — expenses, income, bills to pay and account balances with category budgets — at a one-time $4.99 per platform (HomeBudget with Sync on iOS, iPadOS, Android, macOS and Windows) with a free Lite version and no subscription. Its differentiator is Family Sync, automatic data exchange between partners' devices, which is instant when it works. The audit's most common complaint, ironically, is that sync fails often enough to undercut the 'with Sync' branding, and each platform is sold separately, so couples end up buying multiple times.",
+   "strengths": [
+    "One-time $4.99 per platform with a free Lite version — no subscription — across iOS, iPadOS, Android, macOS and Windows",
+    "Complete household bill workflow: expenses, income, bills to pay, balances and category budgets",
+    "Family Sync keeps partners' devices on the same numbers — instant when it works, per long-term users"
+   ],
+   "lacked": "Sync failures are the most common complaint despite the 'with Sync' branding, and per-platform pricing means a couple tracking shared bills pays several times over."
+  },
+  {
+   "slug": "subo",
+   "whyHere": "A focused reminder app: alerts before renewals, charges, trial endings and annual renewals on a timeline and month calendar, with no bank connection.",
+   "strengths": [
+    "Reminders are the core feature and early reviews support dependable alerts",
+    "Paid options never auto-renew"
+   ],
+   "lacked": "Apple-only with iOS 26 required, free version stops at six subscriptions, and all entries are manual."
+  },
+  {
+   "slug": "money-flow",
+   "whyHere": "Money Flow combines a Total of 80 with positive but thin evidence: 4.7 on the App Store across roughly 7,700 ratings for a minimalist iPhone, iPad and Mac tracker with fast transaction entry, flexible budgets and scheduled payments. Bills ride on the scheduled-payment workflow plus bill reminders, with 170+ currencies and a built-in converter, cross-device sync, shared access and offline mode. The audit found no independent user opinions on reminders or sync specifically, so its UX score remains the base estimate rather than an audited one.",
+   "strengths": [
+    "4.7 App Store rating across roughly 7,700 ratings for the minimalist iOS/iPadOS/macOS experience",
+    "Scheduled payments plus bill reminders, flexible budgets, and 170+ currencies with a built-in converter",
+    "Cross-device sync, shared access and offline mode"
+   ],
+   "lacked": "No independent user opinions on reminders or sync were found, PRO pricing depends on region (one-time and subscription options coexist), and there is no Android or web version."
+  },
+  {
+   "slug": "monarch-money",
+   "whyHere": "Monarch Money wraps bill reminders in the fullest financial picture here (12/20 audited UX): upcoming payments sit on a calendar color-coded by category, with alerts you can schedule ahead of each due date, alongside budgets, goals, net worth, investment tracking and shared access — and the audit confirms real savings, one user having found unused charges and recovered $500 in three months. Mint migrants call it 'everything Mint should have been' and stay. But the audit documents bank connections that break constantly (reconnects, nightly 2FA texts, Fidelity dead for over a year) and bills that integrate poorly with the monthly budget, while red flags note export lock-in — moving data out is 'a horrendous task' — and price as the top complaint: $14.99/month or $99.99/year for Core, $199.99/year for Plus, after a 7-day trial.",
+   "strengths": [
+    "Bill reminders on a calendar of upcoming payments, with alerts settable ahead of each due date, inside the widest toolkit in the ranking",
+    "Confirmed real savings: users report finding unused charges and refunds — $500 in one three-month example",
+    "Best-regarded Mint replacement; 4.89 on the App Store across 116,321 ratings"
+   ],
+   "lacked": "Bank connections break constantly (nightly 2FA prompts, Fidelity dead for a year), bill and debt-payoff tracking sits awkwardly with the budget, exporting your data is 'a horrendous task', and $99.99–$199.99/year after a 7-day trial is the audit's top complaint."
   },
   {
    "slug": "timelybills",
@@ -99,56 +169,6 @@
     "13/20 audited UX: 'not flashy but super solid' per Mint-era migrants"
    ],
    "lacked": "Connections to some banks break and stay broken (Vanguard, TIAA unresolved for 6+ months; Canadian banks not working as advertised), a connection reset wiped most of one user's history, and renewal jumps about 50% after the promo year with refunds bounced between Google and Quicken."
-  },
-  {
-   "slug": "kebo",
-   "whyHere": "Kebo has the cleanest audit record among the freemium picks (13/20 with zero documented failures or red flags): store reviewers call the free version genuinely useful without heavy restrictions, and reminder notifications get credit for keeping daily expense logging on track. It is built for Latin America — all accounts (cash, cards, bank) in one register, budgets with real-time progress, and KeboWise AI explaining your spending — on Android and iOS, with Kebo Plus at €3.99/month or €34.99/year (Spanish App Store reference prices) after 7 free days. The app is open source and early, which is both the appeal and the risk.",
-   "strengths": [
-    "Free tier confirmed genuinely usable without heavy restrictions — the audit found no failure patterns",
-    "Reminder notifications credited with keeping daily expense logging on track",
-    "Budgets with real-time progress plus AI spending explanations (KeboWise AI); open source"
-   ],
-   "lacked": "It is Android and iOS only with a Latin-American focus (interface in Spanish, English or Portuguese), Kebo Plus pricing is regional (€3.99/month or €34.99/year on the Spanish App Store), and bank sync support is unconfirmed."
-  },
-  {
-   "slug": "monarch-money",
-   "whyHere": "Monarch Money wraps bill reminders in the fullest financial picture here (12/20 audited UX): upcoming payments sit on a calendar color-coded by category, with alerts you can schedule ahead of each due date, alongside budgets, goals, net worth, investment tracking and shared access — and the audit confirms real savings, one user having found unused charges and recovered $500 in three months. Mint migrants call it 'everything Mint should have been' and stay. But the audit documents bank connections that break constantly (reconnects, nightly 2FA texts, Fidelity dead for over a year) and bills that integrate poorly with the monthly budget, while red flags note export lock-in — moving data out is 'a horrendous task' — and price as the top complaint: $14.99/month or $99.99/year for Core, $199.99/year for Plus, after a 7-day trial.",
-   "strengths": [
-    "Bill reminders on a calendar of upcoming payments, with alerts settable ahead of each due date, inside the widest toolkit in the ranking",
-    "Confirmed real savings: users report finding unused charges and refunds — $500 in one three-month example",
-    "Best-regarded Mint replacement; 4.89 on the App Store across 116,321 ratings"
-   ],
-   "lacked": "Bank connections break constantly (nightly 2FA prompts, Fidelity dead for a year), bill and debt-payoff tracking sits awkwardly with the budget, exporting your data is 'a horrendous task', and $99.99–$199.99/year after a 7-day trial is the audit's top complaint."
-  },
-  {
-   "slug": "homebudget",
-   "whyHere": "HomeBudget is the long-running household option (11/20 audited UX): long-term users call it the 'best budget app' for a simple-but-powerful bill workflow — expenses, income, bills to pay and account balances with category budgets — at a one-time $4.99 per platform (HomeBudget with Sync on iOS, iPadOS, Android, macOS and Windows) with a free Lite version and no subscription. Its differentiator is Family Sync, automatic data exchange between partners' devices, which is instant when it works. The audit's most common complaint, ironically, is that sync fails often enough to undercut the 'with Sync' branding, and each platform is sold separately, so couples end up buying multiple times.",
-   "strengths": [
-    "One-time $4.99 per platform with a free Lite version — no subscription — across iOS, iPadOS, Android, macOS and Windows",
-    "Complete household bill workflow: expenses, income, bills to pay, balances and category budgets",
-    "Family Sync keeps partners' devices on the same numbers — instant when it works, per long-term users"
-   ],
-   "lacked": "Sync failures are the most common complaint despite the 'with Sync' branding, and per-platform pricing means a couple tracking shared bills pays several times over."
-  },
-  {
-   "slug": "money-flow",
-   "whyHere": "Money Flow combines a strong factor sum (85) with positive but thin evidence: 4.7 on the App Store across roughly 7,700 ratings for a minimalist iPhone, iPad and Mac tracker with fast transaction entry, flexible budgets and scheduled payments. Bills ride on the scheduled-payment workflow plus bill reminders, with 170+ currencies and a built-in converter, cross-device sync, shared access and offline mode. The audit found no independent user opinions on reminders or sync specifically, so its UX score remains the base estimate rather than an audited one.",
-   "strengths": [
-    "4.7 App Store rating across roughly 7,700 ratings for the minimalist iOS/iPadOS/macOS experience",
-    "Scheduled payments plus bill reminders, flexible budgets, and 170+ currencies with a built-in converter",
-    "Cross-device sync, shared access and offline mode"
-   ],
-   "lacked": "No independent user opinions on reminders or sync were found, PRO pricing depends on region (one-time and subscription options coexist), and there is no Android or web version."
-  },
-  {
-   "slug": "outflow",
-   "whyHere": "Outflow is the privacy-first pick with a clean audit (12/20, no failures, no red flags): no bank login, no account, everything computed on-device, with on-device AI finding subscriptions in statements and reminders covering bills and renewals. It runs on iPhone, iPad, Mac and Apple Watch, tracks up to 5 subscriptions free, and unlocks Pro with a one-time $4.99 — no subscription. An independent reviewer's verdict — 'can't think of a better option', visually appealing and easy — is the strongest feedback it has, but user feedback overall is too sparse to confirm long-term reliability.",
-   "strengths": [
-    "No bank login, no account, on-device processing: subscription and bill data stays private",
-    "One-time $4.99 Pro upgrade after a free tier of 5 subscriptions — no subscription pricing",
-    "Independent review praise — 'can't think of a better option', visually appealing and easy — plus Apple Watch support"
-   ],
-   "lacked": "User feedback is too sparse to confirm reliability, the free tier caps at 5 subscriptions, and it is locked to the Apple ecosystem."
   },
   {
    "slug": "rocket-money",

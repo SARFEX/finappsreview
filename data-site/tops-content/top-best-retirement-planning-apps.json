@@ -1,20 +1,24 @@
 {
  "slug": "top-best-retirement-planning-apps",
- "title": "Best Retirement Planning Apps 2026: Fidelity, ProjectionLab",
- "description": "The best retirement planning apps of 2026, ranked by the v3 method and a real-user UX audit: Fidelity, ProjectionLab and Boldin lead the ranking.",
- "intro": "Planning for retirement is a projection problem decades deep, and most finance apps stop at the account view. This ranking exists to separate tools that actually model the decades ahead — realistic projections, Monte Carlo simulation, tax-aware planning — from apps that merely wrap a brokerage or pension account in a retirement label. The candidates come from the catalog's retirement-planning tag and span US brokers, European robo-advisers, dedicated DIY planners, regional pension apps and self-hosted tools.\n\nEvery candidate is scored 0–100 under the v3 method: purpose fit up to 40 points (realistic projections, Monte Carlo, tax modeling), platform coverage 10, price 15, live-development status 10 and privacy 5, plus a 0–20 UX factor drawn from a real-user audit that replaces the store-rating baseline. Confirmed UX failures subtract points, red flags such as unreachable support or misleading pricing push an app down the order, and a systemic breakdown — money debited while assets never arrive — excludes an app outright. External best-of lists supplied candidates only, never scores.",
- "why": "This revision re-ranks the pool under the v3 factor sum and differentiates the purpose factor (0–40) per the method's own definition — realistic projections, Monte Carlo and tax modeling — which the incoming pool had scored uniformly at maximum, so dedicated planning engines now outrank apps whose retirement feature is an account wrapper. The 0–20 UX factor comes from the real-user audit and replaces the store baseline, with confirmed failures subtracted and red flags lowering placement: Paytm Money is excluded outright for a systemic failure (money debited while funds arrive weeks late and support stays unreachable), while Empower's advisory funnel, Boldin's scare-based free tier, Fintual's roughly 1.3% fund fees behind a 'free' label and Wealthfront's overly rosy Retirement Path all cost their apps places. Portfolio Charts is the only candidate with a spotless audit (16/20 UX, no failures, no red flags), and Fidelity leads on the strength of its free planner despite the 2025 redesign that buried the retirement score gauge.",
+ "title": "Best Retirement Planning Apps 2026: Fidelity, Empower, Vanguard",
+ "description": "The best retirement planning apps of 2026, ranked by Total: Fidelity, Empower and Vanguard lead on purpose fit, platforms, price, UX audit and liveness.",
+ "intro": "Planning for retirement is a projection problem decades deep, and most finance apps stop at the account view. This ranking exists to separate tools that actually model the decades ahead — realistic projections, Monte Carlo simulation, tax-aware planning — from apps that merely wrap a brokerage or pension account in a retirement label. The candidates come from the catalog's retirement-planning tag and span US brokers, European robo-advisers, dedicated DIY planners, regional pension apps and self-hosted tools.\n\nEvery candidate is scored 0–100 under the v3 method: purpose fit up to 40 points (realistic projections, Monte Carlo, tax modeling), platform coverage 10, price 15, live-development status 10 and privacy 5, plus a 0–20 UX factor drawn from a real-user audit that replaces the store-rating baseline. Confirmed UX failures and red flags such as unreachable support or misleading pricing are reflected in the UX audit score, and a systemic breakdown — money debited while assets never arrive — excludes an app outright. External best-of lists supplied candidates only, never scores.",
+ "why": "This revision re-ranks the pool under the v3 Total and differentiates the purpose factor (0–40) per the method's own definition — realistic projections, Monte Carlo and tax modeling — which the incoming pool had scored uniformly at maximum, so dedicated planning engines now outrank apps whose retirement feature is an account wrapper. The 0–20 UX factor comes from the real-user audit and replaces the store baseline, with confirmed failures and red flags reflected in the UX audit score: Paytm Money is excluded outright for a systemic failure (money debited while funds arrive weeks late and support stays unreachable), while Empower's advisory funnel, Boldin's scare-based free tier, Fintual's roughly 1.3% fund fees behind a 'free' label and Wealthfront's overly rosy Retirement Path are all reflected in their UX scores. Portfolio Charts is the only candidate with a spotless audit (16/20 UX, no failures, no red flags), and Fidelity leads on the strength of its free planner despite the 2025 redesign that buried the retirement score gauge.",
  "order": [
   "fidelity-investments",
-  "projectionlab",
-  "boldin",
-  "portfolio-charts",
   "empower-personal-dashboard",
-  "portfolio-visualizer",
-  "wealthfront",
+  "vanguard",
+  "versa",
+  "true-wealth",
+  "fintual",
   "inbestme",
+  "portfolio-charts",
+  "projectionlab",
+  "wealthfront",
+  "betterment",
   "moneybox",
-  "vanguard"
+  "boldin",
+  "portfolio-visualizer"
  ],
  "top3": [
   {
@@ -28,24 +32,24 @@
    "lacked": "The 2025 redesign buried the retirement score gauge and very conservative defaults swing projections between extremes, so plan around the new layout rather than the old one."
   },
   {
-   "slug": "projectionlab",
-   "whyHere": "ProjectionLab is the flexibility benchmark of this top and the FIRE community's favorite DIY tool: it models 'nearly any scenario' with life events, historical strategies, Monte Carlo and taxes decades ahead, lets you adjust every input and look under the hood, and ships constant updates with an active Discord — retirement planning and Monte Carlo are included in the free Basic plan. The formula still holds it below the free anchors: web-only, Premium at $129 a year, hours of setup locked behind an upgrade prompt, and a red flag — the lifetime license jumped from about $400 to $1,200, which even fans call nuts.",
+   "slug": "empower-personal-dashboard",
+   "whyHere": "Empower Personal Dashboard stands out because its free core is real and audit-confirmed: net worth, budgets, cash flow, portfolio analysis and a what-if retirement planner run at no charge on web, iOS and Android — 'about as good as you get for free'. The caveat is the funnel: the free tracker doubles as lead generation for Empower's wealth management (Personal Strategy from $100,000 invested, Private Client from $1,000,000 — per the vendor's site), users report consultant calls and 'fee, fee, fee' complaints, and two red flags — support tickets that 'go nowhere' and bank sync broken for months at some institutions — cost it places against cleaner apps.",
    "strengths": [
-    "Best-in-class scenario flexibility: life events, historical strategies, Monte Carlo and taxes, with fully transparent, adjustable inputs",
-    "Retirement planning and Monte Carlo free in the Basic plan; Premium $129/year, Pro $549/year for advisors, free trials on paid tiers",
-    "Actively developed with an active Discord; called the best planning tool for non-professionals"
+    "Genuinely free retirement planner with what-if scenarios and spending goals next to net worth, budgets and portfolio analysis (vendor pages verified)",
+    "Runs free on web, iOS and Android; the advisory revenue model is disclosed, with Personal Strategy from $100,000 invested",
+    "User-confirmed value: 'about as good as you get for free' for investment analytics and retirement planning"
    ],
-   "lacked": "Hours of data entry get locked behind an upgrade prompt, the lifetime price jumped to about $1,200, and there is no bank syncing or mobile app."
+   "lacked": "The free dashboard is a lead-generation funnel into paid advisory — expect consultant outreach — and dead support tickets plus months-long bank-sync breakage are the audit's biggest red flags."
   },
   {
-   "slug": "boldin",
-   "whyHere": "Boldin (formerly NewRetirement) is the most-discussed dedicated retirement planner in the Reddit threads this top draws on, and the paid product justifies the talk: users credit its tax insights and Roth conversion strategy with retiring years earlier, plan events tie to specific months and years, and PlannerPlus at $168 a year reads as cheap against a $3,200 advisor session. It loses places for the funnel and the storefront: the free Planner understates default returns (near 3% real) to scare users into paying, and an impostor app in the App Store locks paid users out because Boldin has no official mobile app.",
+   "slug": "vanguard",
+   "whyHere": "Vanguard's app wraps some of the lowest-cost retirement funds in the industry (from about 0.03% in expenses) with $0-commission online trading, free account management and the Digital Advisor robo at roughly 0.15% a year, and loyal users stay for the funds. The app itself is the documented problem: the retirement interface is 'absolutely awful', automatic retirement contributions can't be adjusted in-app, login and setup take multiple support calls, and complaints reportedly just get logged — users who can choose say they prefer Fidelity or Schwab.",
    "strengths": [
-    "Purpose-built planning depth: 100+ inputs, Monte Carlo, Lifetime Tax Planning and the Roth Conversion Explorer",
-    "Paid users credit concrete outcomes: 'retiring years earlier' through tax and Roth strategy",
-    "PlannerPlus $168/year (~$14/month billed annually) after a 14-day trial; advisor sessions a flat $3,200"
+    "Low-cost retirement vehicles: index funds from ~0.03% expense ratios, $0 online commissions, Digital Advisor at ~0.15%/yr",
+    "Full account management for IRAs and workplace plans on web, iOS and Android",
+    "Long-term user loyalty for the funds, confirmed despite app complaints"
    ],
-   "lacked": "The free tier is a scare-based funnel with understated returns and black-box math, the product is web-only with no official mobile app, and an impostor App Store app traps paid users."
+   "lacked": "The retirement interface and login are actively painful, automatic contributions can't be managed in-app, and support complaints reportedly go unanswered."
   }
  ],
  "apps": [
@@ -60,38 +64,8 @@
    "lacked": "The 2025 redesign buried the retirement score gauge and very conservative defaults swing projections between extremes, so plan around the new layout rather than the old one."
   },
   {
-   "slug": "projectionlab",
-   "whyHere": "ProjectionLab is the flexibility benchmark of this top and the FIRE community's favorite DIY tool: it models 'nearly any scenario' with life events, historical strategies, Monte Carlo and taxes decades ahead, lets you adjust every input and look under the hood, and ships constant updates with an active Discord — retirement planning and Monte Carlo are included in the free Basic plan. The formula still holds it below the free anchors: web-only, Premium at $129 a year, hours of setup locked behind an upgrade prompt, and a red flag — the lifetime license jumped from about $400 to $1,200, which even fans call nuts.",
-   "strengths": [
-    "Best-in-class scenario flexibility: life events, historical strategies, Monte Carlo and taxes, with fully transparent, adjustable inputs",
-    "Retirement planning and Monte Carlo free in the Basic plan; Premium $129/year, Pro $549/year for advisors, free trials on paid tiers",
-    "Actively developed with an active Discord; called the best planning tool for non-professionals"
-   ],
-   "lacked": "Hours of data entry get locked behind an upgrade prompt, the lifetime price jumped to about $1,200, and there is no bank syncing or mobile app."
-  },
-  {
-   "slug": "boldin",
-   "whyHere": "Boldin (formerly NewRetirement) is the most-discussed dedicated retirement planner in the Reddit threads this top draws on, and the paid product justifies the talk: users credit its tax insights and Roth conversion strategy with retiring years earlier, plan events tie to specific months and years, and PlannerPlus at $168 a year reads as cheap against a $3,200 advisor session. It loses places for the funnel and the storefront: the free Planner understates default returns (near 3% real) to scare users into paying, and an impostor app in the App Store locks paid users out because Boldin has no official mobile app.",
-   "strengths": [
-    "Purpose-built planning depth: 100+ inputs, Monte Carlo, Lifetime Tax Planning and the Roth Conversion Explorer",
-    "Paid users credit concrete outcomes: 'retiring years earlier' through tax and Roth strategy",
-    "PlannerPlus $168/year (~$14/month billed annually) after a 14-day trial; advisor sessions a flat $3,200"
-   ],
-   "lacked": "The free tier is a scare-based funnel with understated returns and black-box math, the product is web-only with no official mobile app, and an impostor App Store app traps paid users."
-  },
-  {
-   "slug": "portfolio-charts",
-   "whyHere": "Portfolio Charts is the best confirmed free tool in this top and the only one whose audit found zero failures and zero red flags — a 16/20 UX score, the highest recorded here. The independent site backtests 71 assets back to 1970 (vendor-verified) and publishes returns, drawdowns, safe withdrawal rates and retirement spending analysis, with 12 home countries carrying local currency and inflation data. It runs completely free with no ads, affiliate links or data harvesting, web only.",
-   "strengths": [
-    "Highest UX score in this top (16/20): respected backtests and safe-withdrawal research with no user complaints found",
-    "Backtests span 71 assets back to 1970 across 12 home countries with local currency and inflation — vendor-verified",
-    "Completely free with no ads, affiliate links or data harvesting"
-   ],
-   "lacked": "It backtests historical strategies rather than modeling your own finances — there is no personal plan, no account syncing and no mobile app."
-  },
-  {
    "slug": "empower-personal-dashboard",
-   "whyHere": "Empower Personal Dashboard sits fifth because its free core is real and audit-confirmed: net worth, budgets, cash flow, portfolio analysis and a what-if retirement planner run at no charge on web, iOS and Android — 'about as good as you get for free'. The caveat is the funnel: the free tracker doubles as lead generation for Empower's wealth management (Personal Strategy from $100,000 invested, Private Client from $1,000,000 — per the vendor's site), users report consultant calls and 'fee, fee, fee' complaints, and two red flags — support tickets that 'go nowhere' and bank sync broken for months at some institutions — cost it places against cleaner apps.",
+   "whyHere": "Empower Personal Dashboard stands out because its free core is real and audit-confirmed: net worth, budgets, cash flow, portfolio analysis and a what-if retirement planner run at no charge on web, iOS and Android — 'about as good as you get for free'. The caveat is the funnel: the free tracker doubles as lead generation for Empower's wealth management (Personal Strategy from $100,000 invested, Private Client from $1,000,000 — per the vendor's site), users report consultant calls and 'fee, fee, fee' complaints, and two red flags — support tickets that 'go nowhere' and bank sync broken for months at some institutions — cost it places against cleaner apps.",
    "strengths": [
     "Genuinely free retirement planner with what-if scenarios and spending goals next to net worth, budgets and portfolio analysis (vendor pages verified)",
     "Runs free on web, iOS and Android; the advisory revenue model is disclosed, with Personal Strategy from $100,000 invested",
@@ -100,24 +74,41 @@
    "lacked": "The free dashboard is a lead-generation funnel into paid advisory — expect consultant outreach — and dead support tickets plus months-long bank-sync breakage are the audit's biggest red flags."
   },
   {
-   "slug": "portfolio-visualizer",
-   "whyHere": "Portfolio Visualizer is the quantitative suite for portfolio-level retirement research: backtesting of funds, ETFs and stocks, Fama-French-style factor regression, Monte Carlo simulation, optimization and tactical allocation. Auditors confirm the free tier still covers basic backtests and that subscriptions don't auto-renew, but the 2024 paywall gated formerly free backtests and data downloads, leaving the free tier 'less useful' and pushing users toward alternatives.",
+   "slug": "vanguard",
+   "whyHere": "Vanguard's app wraps some of the lowest-cost retirement funds in the industry (from about 0.03% in expenses) with $0-commission online trading, free account management and the Digital Advisor robo at roughly 0.15% a year, and loyal users stay for the funds. The app itself is the documented problem: the retirement interface is 'absolutely awful', automatic retirement contributions can't be adjusted in-app, login and setup take multiple support calls, and complaints reportedly just get logged — users who can choose say they prefer Fidelity or Schwab.",
    "strengths": [
-    "Backtesting, factor regression, Monte Carlo, optimization and tactical allocation in one web suite",
-    "Free tier still covers basic backtests; subscriptions don't auto-renew",
-    "Serves both self-directed investors and advisors"
+    "Low-cost retirement vehicles: index funds from ~0.03% expense ratios, $0 online commissions, Digital Advisor at ~0.15%/yr",
+    "Full account management for IRAs and workplace plans on web, iOS and Android",
+    "Long-term user loyalty for the funds, confirmed despite app complaints"
    ],
-   "lacked": "The 2024 paywall cut formerly free backtests and data downloads, the free tier caps history at about 10 years, and longer studies push you to paid plans around $30 a month."
+   "lacked": "The retirement interface and login are actively painful, automatic contributions can't be managed in-app, and support complaints reportedly go unanswered."
   },
   {
-   "slug": "wealthfront",
-   "whyHere": "Wealthfront pairs a well-liked robo — 0.25% a year, praised tax-loss harvesting, 4.8 and 4.9 store ratings from 30k+ users, allocation customization — with Retirement Path, a goals-and-projection engine covering retirement. Two structural minuses cap it at the bottom of this top: the 0.25% advisory fee counts against price, and auditors found Path's projections 'overly rosy' — one user's own math said $2M at 55 where Path showed $4.1M — which strikes at the purpose factor for a planning tool.",
+   "slug": "versa",
+   "whyHere": "A Malaysian Private Retirement Scheme under Securities Commission supervision, with AHAM-managed funds, RM10 entry and no lock-in or sales charges.",
    "strengths": [
-    "Well-liked robo: 0.25%/yr fee, praised tax-loss harvesting and allocation customization",
-    "Strong store ratings (4.8 iOS, 4.9 Android) with users staying 8+ years",
-    "Retirement Path adds goals and projection tooling on top of the portfolio"
+    "Regulated PRS with a 2026 tax-relief campaign",
+    "Easy deposits and withdrawals praised in 2026 reviews"
    ],
-   "lacked": "Retirement Path projections skew optimistic — a user's own math came in at half of Path's figure — and support replies take days, which erodes trust in the numbers."
+   "lacked": "Slow cash-in and cash-out with unclear status is a repeated complaint; predefined funds limit customisation."
+  },
+  {
+   "slug": "true-wealth",
+   "whyHere": "A FINMA-licensed Swiss robo-advisor with pillar 3a retirement accounts, automatic ETF portfolios by risk profile and transparent low costs.",
+   "strengths": [
+    "4.9 App Store / 4.7 Google Play in Swiss stores",
+    "Over CHF 3 billion managed, operating since 2014"
+   ],
+   "lacked": "Swiss-only evidence base, biometric login failures, and daily rather than real-time prices."
+  },
+  {
+   "slug": "fintual",
+   "whyHere": "A CMF-regulated Chilean robo-advisor with APV voluntary pension savings and fund selection by risk profile, confirmed live by a November 2026 comparison.",
+   "strengths": [
+    "Transparent set-and-forget APV with 0.49%/year fee",
+    "UX audit 13/20 with no red flags"
+   ],
+   "lacked": "Regular funds cost about 1.19%/year despite free-app marketing, and evidence is Chile-specific."
   },
   {
    "slug": "inbestme",
@@ -130,6 +121,45 @@
    "lacked": "Robo fees still beat DIY ETF investing on cost, and there is no deep planning layer — the 'planning' is a managed portfolio, not projections or Monte Carlo."
   },
   {
+   "slug": "portfolio-charts",
+   "whyHere": "Portfolio Charts is the best confirmed free tool in this top and the only one whose audit found zero failures and zero red flags — a 16/20 UX score, the highest recorded here. The independent site backtests 71 assets back to 1970 (vendor-verified) and publishes returns, drawdowns, safe withdrawal rates and retirement spending analysis, with 12 home countries carrying local currency and inflation data. It runs completely free with no ads, affiliate links or data harvesting, web only.",
+   "strengths": [
+    "Highest UX score in this top (16/20): respected backtests and safe-withdrawal research with no user complaints found",
+    "Backtests span 71 assets back to 1970 across 12 home countries with local currency and inflation — vendor-verified",
+    "Completely free with no ads, affiliate links or data harvesting"
+   ],
+   "lacked": "It backtests historical strategies rather than modeling your own finances — there is no personal plan, no account syncing and no mobile app."
+  },
+  {
+   "slug": "projectionlab",
+   "whyHere": "ProjectionLab is the flexibility benchmark of this top and the FIRE community's favorite DIY tool: it models 'nearly any scenario' with life events, historical strategies, Monte Carlo and taxes decades ahead, lets you adjust every input and look under the hood, and ships constant updates with an active Discord — retirement planning and Monte Carlo are included in the free Basic plan. The formula still holds it below the free anchors: web-only, Premium at $129 a year, hours of setup locked behind an upgrade prompt, and a red flag — the lifetime license jumped from about $400 to $1,200, which even fans call nuts.",
+   "strengths": [
+    "Best-in-class scenario flexibility: life events, historical strategies, Monte Carlo and taxes, with fully transparent, adjustable inputs",
+    "Retirement planning and Monte Carlo free in the Basic plan; Premium $129/year, Pro $549/year for advisors, free trials on paid tiers",
+    "Actively developed with an active Discord; called the best planning tool for non-professionals"
+   ],
+   "lacked": "Hours of data entry get locked behind an upgrade prompt, the lifetime price jumped to about $1,200, and there is no bank syncing or mobile app."
+  },
+  {
+   "slug": "wealthfront",
+   "whyHere": "Wealthfront pairs a well-liked robo — 0.25% a year, praised tax-loss harvesting, 4.8 and 4.9 store ratings from 30k+ users, allocation customization — with Retirement Path, a goals-and-projection engine covering retirement. Two structural minuses cap it at the bottom of this top: the 0.25% advisory fee counts against price, and auditors found Path's projections 'overly rosy' — one user's own math said $2M at 55 where Path showed $4.1M — which strikes at the purpose factor for a planning tool.",
+   "strengths": [
+    "Well-liked robo: 0.25%/yr fee, praised tax-loss harvesting and allocation customization",
+    "Strong store ratings (4.8 iOS, 4.9 Android) with users staying 8+ years",
+    "Retirement Path adds goals and projection tooling on top of the portfolio"
+   ],
+   "lacked": "Retirement Path projections skew optimistic — a user's own math came in at half of Path's figure — and support replies take days, which erodes trust in the numbers."
+  },
+  {
+   "slug": "betterment",
+   "whyHere": "A goal-based robo-advisor with IRA and 401(k) rollovers, automatic rebalancing and free tax-loss harvesting, rated 5.0 by NerdWallet.",
+   "strengths": [
+    "Goal-based automation praised at scale (4.8 across ~66K App Store ratings)",
+    "SEC-registered adviser with about $69.5B in regulatory assets"
+   ],
+   "lacked": "Withdrawal delays, account holds and hard-to-reach support are repeated multi-source complaints."
+  },
+  {
    "slug": "moneybox",
    "whyHere": "Moneybox is the painless pension starter confirmed by UK users: round-ups, a Stocks & Shares ISA, a Lifetime ISA and a personal pension in one beginner-friendly app, rated 4.5 on Google Play with 71k+ five-star reviews, starting from £1 a month. It drops below the planners because the pension lacks drawdown — users migrate to PensionBee at retirement — and fees run higher than competitors, so it covers the accumulation stage only.",
    "strengths": [
@@ -140,20 +170,30 @@
    "lacked": "The personal pension has no drawdown option, so at retirement users move to PensionBee, and fees run higher than DIY competitors."
   },
   {
-   "slug": "vanguard",
-   "whyHere": "Vanguard's app wraps some of the lowest-cost retirement funds in the industry (from about 0.03% in expenses) with $0-commission online trading, free account management and the Digital Advisor robo at roughly 0.15% a year, and loyal users stay for the funds. The app itself is the documented problem: the retirement interface is 'absolutely awful', automatic retirement contributions can't be adjusted in-app, login and setup take multiple support calls, and complaints reportedly just get logged — users who can choose say they prefer Fidelity or Schwab.",
+   "slug": "boldin",
+   "whyHere": "Boldin (formerly NewRetirement) is the most-discussed dedicated retirement planner in the Reddit threads this top draws on, and the paid product justifies the talk: users credit its tax insights and Roth conversion strategy with retiring years earlier, plan events tie to specific months and years, and PlannerPlus at $168 a year reads as cheap against a $3,200 advisor session. It loses places for the funnel and the storefront: the free Planner understates default returns (near 3% real) to scare users into paying, and an impostor app in the App Store locks paid users out because Boldin has no official mobile app.",
    "strengths": [
-    "Low-cost retirement vehicles: index funds from ~0.03% expense ratios, $0 online commissions, Digital Advisor at ~0.15%/yr",
-    "Full account management for IRAs and workplace plans on web, iOS and Android",
-    "Long-term user loyalty for the funds, confirmed despite app complaints"
+    "Purpose-built planning depth: 100+ inputs, Monte Carlo, Lifetime Tax Planning and the Roth Conversion Explorer",
+    "Paid users credit concrete outcomes: 'retiring years earlier' through tax and Roth strategy",
+    "PlannerPlus $168/year (~$14/month billed annually) after a 14-day trial; advisor sessions a flat $3,200"
    ],
-   "lacked": "The retirement interface and login are actively painful, automatic contributions can't be managed in-app, and support complaints reportedly go unanswered."
+   "lacked": "The free tier is a scare-based funnel with understated returns and black-box math, the product is web-only with no official mobile app, and an impostor App Store app traps paid users."
+  },
+  {
+   "slug": "portfolio-visualizer",
+   "whyHere": "Portfolio Visualizer is the quantitative suite for portfolio-level retirement research: backtesting of funds, ETFs and stocks, Fama-French-style factor regression, Monte Carlo simulation, optimization and tactical allocation. Auditors confirm the free tier still covers basic backtests and that subscriptions don't auto-renew, but the 2024 paywall gated formerly free backtests and data downloads, leaving the free tier 'less useful' and pushing users toward alternatives.",
+   "strengths": [
+    "Backtesting, factor regression, Monte Carlo, optimization and tactical allocation in one web suite",
+    "Free tier still covers basic backtests; subscriptions don't auto-renew",
+    "Serves both self-directed investors and advisors"
+   ],
+   "lacked": "The 2024 paywall cut formerly free backtests and data downloads, the free tier caps history at about 10 years, and longer studies push you to paid plans around $30 a month."
   }
  ],
  "faq": [
   {
    "q": "What is the best retirement planning app in 2026?",
-   "a": "Fidelity Investments leads this ranking: full IRA and 401(k) management, $0-commission online trading and a free planner in the Planning & Guidance Center, backed by a 4.8 App Store rating across roughly 3.4M ratings — despite a 2025 redesign that buried the retirement score gauge. ProjectionLab follows as the flexible DIY planner with Monte Carlo and adjustable inputs, and Boldin is third for its tax-aware planning depth with its free what-if retirement planner."
+   "a": "Fidelity Investments leads this ranking: full IRA and 401(k) management, $0-commission online trading and a free planner in the Planning & Guidance Center, backed by a 4.8 App Store rating across roughly 3.4M ratings — despite a 2025 redesign that buried the retirement score gauge. Empower Personal Dashboard follows as the free dashboard pick, and Vanguard is third for low-cost retirement accounts and planning tools. ProjectionLab and Boldin remain deeper DIY planning engines lower in the order on price and platform factors."
   },
   {
    "q": "Which retirement planning apps are actually free?",
@@ -208,5 +248,9 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-11-27",
+ "criteriaDepthFeatures": [
+  "investmentTracking",
+  "reportsAndCharts"
+ ]
 }

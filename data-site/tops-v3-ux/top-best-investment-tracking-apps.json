@@ -1,331 +1,384 @@
 {
- "slug": "top-best-investment-tracking-apps",
- "apps": [
-  {
-   "slug": "dealcheck",
-   "uxScore": 15,
-   "confirmed": [
-    "Most popular US property deal-analysis tool (~500k users); cash flow/ROI analysis in minutes",
-    "Trustpilot 4/5 (~49 reviews); widely recommended in REI communities"
-   ],
-   "uxFailures": [
-    "Some users find analysis workflow slow and cumbersome vs spreadsheets",
-    "Property data mostly US-based; weak for international properties"
-   ],
-   "redFlags": [],
-   "verdict": "Solid, popular US real-estate deal analyzer; complaints are minor - US-centric data and cumbersome inputs."
-  },
-  {
-   "slug": "stockanalysis-com",
-   "uxScore": 16,
-   "confirmed": [
-    "Free stock/fund data praised: 'so much better than Yahoo, Google' (Reddit)",
-    "Data reliable with automated quality checks; 150k+ tickers coverage"
-   ],
-   "uxFailures": [
-    "Portfolio tracker basic: no tax-lot tracking, risk analytics or deep attribution",
-    "Some users report metrics occasionally stale or not updated"
-   ],
-   "redFlags": [],
-   "verdict": "Excellent free stock data and screener; portfolio tracking is basic, premium optional."
-  },
-  {
-   "slug": "snowball-analytics",
-   "uxScore": 11,
-   "confirmed": [
-    "Called one of the most complete trackers for dividend investors (2026 review)"
-   ],
-   "uxFailures": [
-    "Broker sync unreliable: JPMorgan portfolios fail, duplicate dividends after import",
-    "Future dividend forecasts computed from bad data; no forward dividend estimates",
-    "Imported positions cannot be manually corrected or fixed"
-   ],
-   "redFlags": [
-    "Multiple independent reports of broken broker sync and wrong dividend math (r/Snowball_Analytics)"
-   ],
-   "verdict": "Strong dividend analytics on paper; users report broken broker syncs and wrong dividend math."
-  },
-  {
-   "slug": "snowball-income",
-   "uxScore": 11,
-   "confirmed": [
-    "Store ratings 4.9 with thousands of reviews; service actively developed through 2025"
-   ],
-   "uxFailures": [
-    "Users dispute return-calculation methodology: portfolio and asset returns 'calculated wrong'",
-    "Periodic broker-sync failures; limited free tariff",
-    "Security questions raised about stored broker keys"
-   ],
-   "redFlags": [
-    "Return-method errors reported by several users; critical third-party review cites constant failures"
-   ],
-   "verdict": "Popular Russian portfolio tracker with high store ratings, but return math and sync accuracy are disputed."
-  },
-  {
-   "slug": "stock-unlock",
-   "uxScore": 14,
-   "confirmed": [
-    "Clean interface and portfolio tools praised in independent reviews",
-    "Dividend and analysis tools seen as good value"
-   ],
-   "uxFailures": [
-    "Free tier caps tracked stocks (~10), called unusable for larger portfolios"
-   ],
-   "redFlags": [],
-   "verdict": "Well-reviewed analysis/dividend newcomer; free tier too limiting for bigger portfolios."
-  },
-  {
-   "slug": "simply-wall-st",
-   "uxScore": 13,
-   "confirmed": [
-    "Snowflake visuals and layout praised as easy to read; portfolio analytics improving"
-   ],
-   "uxFailures": [
-    "Snowflake scores oversimplify and misclassify portfolio growth profiles",
-    "DCF fair values diverge wildly from market prices (est $50 vs $10 price)",
-    "Free plan limited to 5 company reports per month"
-   ],
-   "redFlags": [],
-   "verdict": "Pleasant screening visuals; valuation outputs and snowflake scores deserve skepticism."
-  },
-  {
-   "slug": "xtb",
-   "uxScore": 14,
-   "confirmed": [
-    "0% commission stocks/ETFs and fee-free withdrawals confirmed in reviews",
-    "Mobile app praised: 'best of any broker we tested'"
-   ],
-   "uxFailures": [
-    "Users flag missing 2FA on accounts vs competitors",
-    "Minimum 50 GBP per withdrawal; smaller amounts restricted",
-    "Support inconsistent; many report poor service"
-   ],
-   "redFlags": [
-    "No-2FA security concern raised independently; support quality widely inconsistent"
-   ],
-   "verdict": "Cheap broker with a great app; missing 2FA and uneven support worry users."
-  },
-  {
-   "slug": "delta",
-   "uxScore": 12,
-   "confirmed": [
-    "API-connected exchanges/brokers make tracking near-effortless with Pro",
-    "Broad multi-asset coverage; decade-long users have not switched"
-   ],
-   "uxFailures": [
-    "Free accounts hard-capped at 10 assets; old manually entered history locked behind Pro",
-    "Flat PRO price despite many unsupported exchanges and brokers",
-    "Manual data for dozens of assets 'held hostage' behind paywall"
-   ],
-   "redFlags": [
-    "2026: free tier cut to 10 assets, previously free data locked without warning (multiple reviews)"
-   ],
-   "verdict": "Great multi-asset tracker, but the 2026 free-tier lock of old data broke long-time users' trust."
-  },
-  {
-   "slug": "empower-personal-dashboard",
-   "uxScore": 11,
-   "confirmed": [
-    "Best free net-worth/allocation dashboard across all accounts; fast mobile app",
-    "About as good as free aggregation gets post-Mint, per Reddit"
-   ],
-   "uxFailures": [
-    "Bank sync unreliable: accounts stop updating, transactions stuck pending or vanish",
-    "Some banks (Citi, Amazon, Navia) never sync; support tickets go nowhere",
-    "Weak budgeting; product tilts toward paid wealth-management upsell"
-   ],
-   "redFlags": [
-    "Chronic sync breakage and near-absent support reported across years (Reddit and Trustpilot)"
-   ],
-   "verdict": "Free net-worth view worth having, but broken sync and upsell make precise tracking unreliable."
-  },
-  {
-   "slug": "kubera",
-   "uxScore": 14,
-   "confirmed": [
-    "Broad asset coverage incl. crypto, real estate, private notes; refresh works reliably",
-    "Estate planning tools; valued for multi-country portfolios"
-   ],
-   "uxFailures": [
-    "No transaction import at all ('zero')",
-    "250 USD/year with no mobile app in 2026 - dealbreaker for some",
-    "Weak bank coverage outside US, esp. Canada vs Wealthica"
-   ],
-   "redFlags": [],
-   "verdict": "Reliable paid net-worth tracker for multi-country assets; no transactions and no mobile app."
-  },
-  {
-   "slug": "morningstar",
-   "uxScore": 12,
-   "confirmed": [
-    "Full stock/fund reports genuinely used before buying; 'paid for itself' avoiding bad buys",
-    "Fund analyst reports called surprisingly accurate"
-   ],
-   "uxFailures": [
-    "Paid app aggregation broken: blank screens, 2/3 of investments fail to aggregate",
-    "35 USD/month seen as unjustified for passive index investors",
-    "Stock ratings considered weak vs fund research"
-   ],
-   "redFlags": [
-    "Paid subscription shipped with non-working portfolio aggregation (Google Play reviews)"
-   ],
-   "verdict": "Research worth it for active investors; portfolio tools broken and price steep for passive holders."
-  },
-  {
-   "slug": "sharesight",
-   "uxScore": 13,
-   "confirmed": [
-    "Tax reporting (capital gains summaries) trusted for years and handed to accountants",
-    "Free 10-holding plan genuinely useful; support responsive same-day"
-   ],
-   "uxFailures": [
-    "Mobile app numbers don't match website; share prices update slowly",
-    "IBKR import skips buys, counts only sells, halts at 1000 trades",
-    "Yearly fee charged after downgrade to free; refund handling 'terrible'"
-   ],
-   "redFlags": [
-    "IBKR import skips buys leaving negative balances, stops at 1000 trades (Reddit+Trustpilot)"
-   ],
-   "verdict": "Web tax reporting stays strong; buggy imports, weaker mobile app and billing friction sting users."
-  },
-  {
-   "slug": "yahoo-finance",
-   "uxScore": 10,
-   "confirmed": [
-    "Still the free default quote/news reference for millions; iOS app rated decent by some users"
-   ],
-   "uxFailures": [
-    "Portfolios slow to load; site 'unbelievably slow' with timeouts (2025)",
-    "Ad bloat blamed for degradation; users say managers ignore UX",
-    "Quotes delayed; website called bloated while app slightly better"
-   ],
-   "redFlags": [
-    "2025 Reddit threads across communities report severe performance degradation of portfolio tracking"
-   ],
-   "verdict": "Free standard reference, but 2025 users describe slow, ad-bloated portfolio tracking and are switching."
-  },
-  {
-   "slug": "crypto-pro",
-   "uxScore": 13,
-   "confirmed": [
-    "Privacy-focused, ad-free crypto tracker praised on iOS since 2015; clean UI",
-    "46k+ App Store ratings around 4.7"
-   ],
-   "uxFailures": [
-    "Newly listed coins sometimes missing from the app",
-    "Exchange API/connection sync issues acknowledged by the team",
-    "Alert reliability seen as weaker than rivals (Blockfolio/Delta)"
-   ],
-   "redFlags": [],
-   "verdict": "Solid privacy-first crypto tracker; sync and new-listing hiccups annoy some users."
-  },
-  {
-   "slug": "smallcase",
-   "uxScore": 10,
-   "confirmed": [
-    "Convenient themed baskets integrated with Indian brokers like Zerodha"
-   ],
-   "uxFailures": [
-    "Rebalances execute as market orders only - users lose money to slippage",
-    "Curated smallcase returns criticized as inflated: survivorship bias, cherry-picked CAGR",
-    "Extra fees vs plain mutual funds; hidden charges questioned"
-   ],
-   "redFlags": [
-    "Multiple independent threads accuse smallcase of misleading/manipulated return figures"
-   ],
-   "verdict": "Handy basket investing, but market-order rebalances and disputed return math undermine trust."
-  },
-  {
-   "slug": "stockbit",
-   "uxScore": 16,
-   "confirmed": [
-    "Called best stock app in Indonesia: 'nothing comes even remotely close'",
-    "Licensed OJK broker; 0.15%/0.25% fees and no minimum deposit confirmed"
-   ],
-   "uxFailures": [
-    "Some new users feel 'arbitrarily restricted' during onboarding",
-    "App performance quality is the main satisfaction driver per research"
-   ],
-   "redFlags": [],
-   "verdict": "Well-liked local broker/community app; complaints are minor onboarding and support frictions."
-  },
-  {
-   "slug": "divtracker",
-   "uxScore": 12,
-   "confirmed": [
-    "Simple dividend tracking across multiple brokerages liked by r/dividends users",
-    "Pro price seen fair by many; 4.6 App Store from ~3.8k ratings"
-   ],
-   "uxFailures": [
-    "Broker sync lags up to 24h and often fails (third-party data provider blamed)",
-    "Paid Pro user reports device-to-device sync not matching brokerage data"
-   ],
-   "redFlags": [],
-   "verdict": "Handy dividend tracker, but sync lag and device-sync bugs frustrate paying users."
-  },
-  {
-   "slug": "fundrise",
-   "uxScore": 10,
-   "confirmed": [
-    "Easy passive real-estate exposure; some users withdrew successfully with tiny prorated fees"
-   ],
-   "uxFailures": [
-    "Redemption queue: Nov 2025 request not due until Jan 2027 ('over-subscribed')",
-    "1% early redemption fee under 5 years; exit costs surprise users",
-    "Flagship ~4%/yr over 5 years vs 14.4% S&P; users call returns disappointing"
-   ],
-   "redFlags": [
-    "Stalled redemptions reported on Reddit and BBB complaints in 2025-2026",
-    "$250k SEC fine (2023) over disclosure; money can be locked during stress"
-   ],
-   "verdict": "Smooth while investing, but redemption queues and weak relative returns dominate 2025-2026 feedback."
-  },
-  {
-   "slug": "investing-com",
-   "uxScore": 11,
-   "confirmed": [
-    "Free tier is a go-to for quotes, news and calendars worldwide",
-    "Some find InvestingPro 'amazing value' for stock research"
-   ],
-   "uxFailures": [
-    "Unexpected annual auto-renewal charges reported without clear consent",
-    "Fiddly cancellation flow; refunds pushed through Google Play",
-    "Pro data delayed ~15 minutes; cheaper tier too limited"
-   ],
-   "redFlags": [
-    "Auto-renewal-without-consent charges and hard cancellations reported independently (Trustpilot+reviews)"
-   ],
-   "verdict": "Indispensable free market site, but InvestingPro billing practices draw real user anger."
-  },
-  {
-   "slug": "trading-212",
-   "uxScore": 16,
-   "confirmed": [
-    "'Awesome, been using it for years'; cash interest tracks ECB/BoE and is paid to users",
-    "Free, smooth withdrawals confirmed by most; Trustpilot ~4 from 108k reviews"
-   ],
-   "uxFailures": [
-    "AML source-of-funds questions can delay withdrawals",
-    "PFOF on Invest account and gamification UX make some call it 'shady'"
-   ],
-   "redFlags": [],
-   "verdict": "Fee-free broker users genuinely trust; only AML checks and PFOF concerns nag."
-  },
-  {
-   "slug": "seeking-alpha",
-   "uxScore": 12,
-   "confirmed": [
-    "Quant Ratings and screeners valued by individual stock pickers",
-    "Portfolio tool praised by some paying users"
-   ],
-   "uxFailures": [
-    "Reddit skews skeptical: article quality declining, contributors paywalled",
-    "Aggressive upselling (Alpha Picks on top of $299/yr Premium)",
-    "Free tier heavily limited; long-time users cancel"
-   ],
-   "redFlags": [],
-   "verdict": "Useful quant tools for stock pickers; price, upsell and declining article quality fuel skepticism."
-  }
- ],
- "gaps": []
+  "slug": "top-best-investment-tracking-apps",
+  "apps": [
+    {
+      "slug": "dealcheck",
+      "uxScore": 15,
+      "confirmed": [
+        "Most popular US property deal-analysis tool (~500k users); cash flow/ROI analysis in minutes",
+        "Trustpilot 4/5 (~49 reviews); widely recommended in REI communities"
+      ],
+      "uxFailures": [
+        "Some users find analysis workflow slow and cumbersome vs spreadsheets",
+        "Property data mostly US-based; weak for international properties"
+      ],
+      "redFlags": [],
+      "verdict": "Solid, popular US real-estate deal analyzer; complaints are minor - US-centric data and cumbersome inputs."
+    },
+    {
+      "slug": "stockanalysis-com",
+      "uxScore": 16,
+      "confirmed": [
+        "Free stock/fund data praised: 'so much better than Yahoo, Google' (Reddit)",
+        "Data reliable with automated quality checks; 150k+ tickers coverage"
+      ],
+      "uxFailures": [
+        "Portfolio tracker basic: no tax-lot tracking, risk analytics or deep attribution",
+        "Some users report metrics occasionally stale or not updated"
+      ],
+      "redFlags": [],
+      "verdict": "Excellent free stock data and screener; portfolio tracking is basic, premium optional."
+    },
+    {
+      "slug": "snowball-analytics",
+      "uxScore": 11,
+      "confirmed": [
+        "Called one of the most complete trackers for dividend investors (2026 review)"
+      ],
+      "uxFailures": [
+        "Broker sync unreliable: JPMorgan portfolios fail, duplicate dividends after import",
+        "Future dividend forecasts computed from bad data; no forward dividend estimates",
+        "Imported positions cannot be manually corrected or fixed"
+      ],
+      "redFlags": [
+        "Multiple independent reports of broken broker sync and wrong dividend math (r/Snowball_Analytics)"
+      ],
+      "verdict": "Strong dividend analytics on paper; users report broken broker syncs and wrong dividend math."
+    },
+    {
+      "slug": "snowball-income",
+      "uxScore": 11,
+      "confirmed": [
+        "Store ratings 4.9 with thousands of reviews; service actively developed through 2025"
+      ],
+      "uxFailures": [
+        "Users dispute return-calculation methodology: portfolio and asset returns 'calculated wrong'",
+        "Periodic broker-sync failures; limited free tariff",
+        "Security questions raised about stored broker keys"
+      ],
+      "redFlags": [
+        "Return-method errors reported by several users; critical third-party review cites constant failures"
+      ],
+      "verdict": "Popular Russian portfolio tracker with high store ratings, but return math and sync accuracy are disputed."
+    },
+    {
+      "slug": "stock-unlock",
+      "uxScore": 14,
+      "confirmed": [
+        "Clean interface and portfolio tools praised in independent reviews",
+        "Dividend and analysis tools seen as good value"
+      ],
+      "uxFailures": [
+        "Free tier caps tracked stocks (~10), called unusable for larger portfolios"
+      ],
+      "redFlags": [],
+      "verdict": "Well-reviewed analysis/dividend newcomer; free tier too limiting for bigger portfolios."
+    },
+    {
+      "slug": "simply-wall-st",
+      "uxScore": 13,
+      "confirmed": [
+        "Snowflake visuals and layout praised as easy to read; portfolio analytics improving"
+      ],
+      "uxFailures": [
+        "Snowflake scores oversimplify and misclassify portfolio growth profiles",
+        "DCF fair values diverge wildly from market prices (est $50 vs $10 price)",
+        "Free plan limited to 5 company reports per month"
+      ],
+      "redFlags": [],
+      "verdict": "Pleasant screening visuals; valuation outputs and snowflake scores deserve skepticism."
+    },
+    {
+      "slug": "xtb",
+      "uxScore": 14,
+      "confirmed": [
+        "0% commission stocks/ETFs and fee-free withdrawals confirmed in reviews",
+        "Mobile app praised: 'best of any broker we tested'"
+      ],
+      "uxFailures": [
+        "Users flag missing 2FA on accounts vs competitors",
+        "Minimum 50 GBP per withdrawal; smaller amounts restricted",
+        "Support inconsistent; many report poor service"
+      ],
+      "redFlags": [
+        "No-2FA security concern raised independently; support quality widely inconsistent"
+      ],
+      "verdict": "Cheap broker with a great app; missing 2FA and uneven support worry users."
+    },
+    {
+      "slug": "delta",
+      "uxScore": 12,
+      "confirmed": [
+        "API-connected exchanges/brokers make tracking near-effortless with Pro",
+        "Broad multi-asset coverage; decade-long users have not switched"
+      ],
+      "uxFailures": [
+        "Free accounts hard-capped at 10 assets; old manually entered history locked behind Pro",
+        "Flat PRO price despite many unsupported exchanges and brokers",
+        "Manual data for dozens of assets 'held hostage' behind paywall"
+      ],
+      "redFlags": [
+        "2026: free tier cut to 10 assets, previously free data locked without warning (multiple reviews)"
+      ],
+      "verdict": "Great multi-asset tracker, but the 2026 free-tier lock of old data broke long-time users' trust."
+    },
+    {
+      "slug": "empower-personal-dashboard",
+      "uxScore": 11,
+      "confirmed": [
+        "Best free net-worth/allocation dashboard across all accounts; fast mobile app",
+        "About as good as free aggregation gets post-Mint, per Reddit"
+      ],
+      "uxFailures": [
+        "Bank sync unreliable: accounts stop updating, transactions stuck pending or vanish",
+        "Some banks (Citi, Amazon, Navia) never sync; support tickets go nowhere",
+        "Weak budgeting; product tilts toward paid wealth-management upsell"
+      ],
+      "redFlags": [
+        "Chronic sync breakage and near-absent support reported across years (Reddit and Trustpilot)"
+      ],
+      "verdict": "Free net-worth view worth having, but broken sync and upsell make precise tracking unreliable."
+    },
+    {
+      "slug": "kubera",
+      "uxScore": 14,
+      "confirmed": [
+        "Broad asset coverage incl. crypto, real estate, private notes; refresh works reliably",
+        "Estate planning tools; valued for multi-country portfolios"
+      ],
+      "uxFailures": [
+        "No transaction import at all ('zero')",
+        "250 USD/year with no mobile app in 2026 - dealbreaker for some",
+        "Weak bank coverage outside US, esp. Canada vs Wealthica"
+      ],
+      "redFlags": [],
+      "verdict": "Reliable paid net-worth tracker for multi-country assets; no transactions and no mobile app."
+    },
+    {
+      "slug": "morningstar",
+      "uxScore": 12,
+      "confirmed": [
+        "Full stock/fund reports genuinely used before buying; 'paid for itself' avoiding bad buys",
+        "Fund analyst reports called surprisingly accurate"
+      ],
+      "uxFailures": [
+        "Paid app aggregation broken: blank screens, 2/3 of investments fail to aggregate",
+        "35 USD/month seen as unjustified for passive index investors",
+        "Stock ratings considered weak vs fund research"
+      ],
+      "redFlags": [
+        "Paid subscription shipped with non-working portfolio aggregation (Google Play reviews)"
+      ],
+      "verdict": "Research worth it for active investors; portfolio tools broken and price steep for passive holders."
+    },
+    {
+      "slug": "sharesight",
+      "uxScore": 13,
+      "confirmed": [
+        "Tax reporting (capital gains summaries) trusted for years and handed to accountants",
+        "Free 10-holding plan genuinely useful; support responsive same-day"
+      ],
+      "uxFailures": [
+        "Mobile app numbers don't match website; share prices update slowly",
+        "IBKR import skips buys, counts only sells, halts at 1000 trades",
+        "Yearly fee charged after downgrade to free; refund handling 'terrible'"
+      ],
+      "redFlags": [
+        "IBKR import skips buys leaving negative balances, stops at 1000 trades (Reddit+Trustpilot)"
+      ],
+      "verdict": "Web tax reporting stays strong; buggy imports, weaker mobile app and billing friction sting users."
+    },
+    {
+      "slug": "yahoo-finance",
+      "uxScore": 10,
+      "confirmed": [
+        "Still the free default quote/news reference for millions; iOS app rated decent by some users"
+      ],
+      "uxFailures": [
+        "Portfolios slow to load; site 'unbelievably slow' with timeouts (2025)",
+        "Ad bloat blamed for degradation; users say managers ignore UX",
+        "Quotes delayed; website called bloated while app slightly better"
+      ],
+      "redFlags": [
+        "2025 Reddit threads across communities report severe performance degradation of portfolio tracking"
+      ],
+      "verdict": "Free standard reference, but 2025 users describe slow, ad-bloated portfolio tracking and are switching."
+    },
+    {
+      "slug": "crypto-pro",
+      "uxScore": 13,
+      "confirmed": [
+        "Privacy-focused, ad-free crypto tracker praised on iOS since 2015; clean UI",
+        "46k+ App Store ratings around 4.7"
+      ],
+      "uxFailures": [
+        "Newly listed coins sometimes missing from the app",
+        "Exchange API/connection sync issues acknowledged by the team",
+        "Alert reliability seen as weaker than rivals (Blockfolio/Delta)"
+      ],
+      "redFlags": [],
+      "verdict": "Solid privacy-first crypto tracker; sync and new-listing hiccups annoy some users."
+    },
+    {
+      "slug": "smallcase",
+      "uxScore": 10,
+      "confirmed": [
+        "Convenient themed baskets integrated with Indian brokers like Zerodha"
+      ],
+      "uxFailures": [
+        "Rebalances execute as market orders only - users lose money to slippage",
+        "Curated smallcase returns criticized as inflated: survivorship bias, cherry-picked CAGR",
+        "Extra fees vs plain mutual funds; hidden charges questioned"
+      ],
+      "redFlags": [
+        "Multiple independent threads accuse smallcase of misleading/manipulated return figures"
+      ],
+      "verdict": "Handy basket investing, but market-order rebalances and disputed return math undermine trust."
+    },
+    {
+      "slug": "stockbit",
+      "uxScore": 16,
+      "confirmed": [
+        "Called best stock app in Indonesia: 'nothing comes even remotely close'",
+        "Licensed OJK broker; 0.15%/0.25% fees and no minimum deposit confirmed"
+      ],
+      "uxFailures": [
+        "Some new users feel 'arbitrarily restricted' during onboarding",
+        "App performance quality is the main satisfaction driver per research"
+      ],
+      "redFlags": [],
+      "verdict": "Well-liked local broker/community app; complaints are minor onboarding and support frictions."
+    },
+    {
+      "slug": "divtracker",
+      "uxScore": 12,
+      "confirmed": [
+        "Simple dividend tracking across multiple brokerages liked by r/dividends users",
+        "Pro price seen fair by many; 4.6 App Store from ~3.8k ratings"
+      ],
+      "uxFailures": [
+        "Broker sync lags up to 24h and often fails (third-party data provider blamed)",
+        "Paid Pro user reports device-to-device sync not matching brokerage data"
+      ],
+      "redFlags": [],
+      "verdict": "Handy dividend tracker, but sync lag and device-sync bugs frustrate paying users."
+    },
+    {
+      "slug": "fundrise",
+      "uxScore": 10,
+      "confirmed": [
+        "Easy passive real-estate exposure; some users withdrew successfully with tiny prorated fees"
+      ],
+      "uxFailures": [
+        "Redemption queue: Nov 2025 request not due until Jan 2027 ('over-subscribed')",
+        "1% early redemption fee under 5 years; exit costs surprise users",
+        "Flagship ~4%/yr over 5 years vs 14.4% S&P; users call returns disappointing"
+      ],
+      "redFlags": [
+        "Stalled redemptions reported on Reddit and BBB complaints in 2025-2026",
+        "$250k SEC fine (2023) over disclosure; money can be locked during stress"
+      ],
+      "verdict": "Smooth while investing, but redemption queues and weak relative returns dominate 2025-2026 feedback."
+    },
+    {
+      "slug": "investing-com",
+      "uxScore": 11,
+      "confirmed": [
+        "Free tier is a go-to for quotes, news and calendars worldwide",
+        "Some find InvestingPro 'amazing value' for stock research"
+      ],
+      "uxFailures": [
+        "Unexpected annual auto-renewal charges reported without clear consent",
+        "Fiddly cancellation flow; refunds pushed through Google Play",
+        "Pro data delayed ~15 minutes; cheaper tier too limited"
+      ],
+      "redFlags": [
+        "Auto-renewal-without-consent charges and hard cancellations reported independently (Trustpilot+reviews)"
+      ],
+      "verdict": "Indispensable free market site, but InvestingPro billing practices draw real user anger."
+    },
+    {
+      "slug": "trading-212",
+      "uxScore": 16,
+      "confirmed": [
+        "'Awesome, been using it for years'; cash interest tracks ECB/BoE and is paid to users",
+        "Free, smooth withdrawals confirmed by most; Trustpilot ~4 from 108k reviews"
+      ],
+      "uxFailures": [
+        "AML source-of-funds questions can delay withdrawals",
+        "PFOF on Invest account and gamification UX make some call it 'shady'"
+      ],
+      "redFlags": [],
+      "verdict": "Fee-free broker users genuinely trust; only AML checks and PFOF concerns nag."
+    },
+    {
+      "slug": "seeking-alpha",
+      "uxScore": 12,
+      "confirmed": [
+        "Quant Ratings and screeners valued by individual stock pickers",
+        "Portfolio tool praised by some paying users"
+      ],
+      "uxFailures": [
+        "Reddit skews skeptical: article quality declining, contributors paywalled",
+        "Aggressive upselling (Alpha Picks on top of $299/yr Premium)",
+        "Free tier heavily limited; long-time users cancel"
+      ],
+      "redFlags": [],
+      "verdict": "Useful quant tools for stock pickers; price, upsell and declining article quality fuel skepticism."
+    },
+    {
+      "slug": "stock-events",
+      "uxScore": 14,
+      "confirmed": [
+        "4.8 stars on both App Store and Google Play across 14,000+ combined reviews in 2026",
+        "2026 Google Play reviews praise it as the best app found for portfolio and dividend tracking",
+        "Actively maintained: version 9.41.0 updated November 2026, updates roughly every two weeks",
+        "Developer support praised in October 2025 reviews for fixing issues within hours"
+      ],
+      "uxFailures": [
+        "Occasional inaccurate or delayed price and yield data reported in store reviews, including yield values off by a factor of 100",
+        "Importing and syncing large portfolios from brokers described as painful",
+        "A 2026 App Store review reports an update broke editing the average price; another reports account creation timing out"
+      ],
+      "redFlags": [],
+      "verdict": "Strong, well-evidenced tracker: high ratings at scale, active updates and responsive support. Data-accuracy and import complaints are recurring annoyances but not systemic failures."
+    },
+    {
+      "slug": "blossom",
+      "uxScore": 11,
+      "confirmed": [
+        "4.7 stars from about 3.1K App Store ratings and 4.7 from 3.65K Google Play reviews",
+        "Named a Top 25 App of 2025 by Apple; updates roughly every 4 days",
+        "Users praise the investor community, verified real portfolios and learning features",
+        "Support praised by several reviewers for fixing sync problems and keeping users updated"
+      ],
+      "uxFailures": [
+        "Brokerage sync unreliable for some users: Vanguard ETFs repeatedly missing, weekly re-linking required, DRIPs not accounted for",
+        "Portfolio data can lag 3-4 days; unsupported brokerages force tedious manual transaction entry",
+        "A March 2026 Google Play review reports being locked out for months after the Facebook-login change",
+        "Expansion of paywalled Pro and Pro+ tiers frustrated some users"
+      ],
+      "redFlags": [
+        "Repeated brokerage-sync and portfolio-data reliability complaints across App Store and Google Play reviews in 2026"
+      ],
+      "verdict": "Popular and well-liked social tracker, but sync reliability — the core of automatic tracking — is a repeated failure theme across both stores in 2026, which caps the score despite strong headline ratings."
+    },
+    {
+      "slug": "ziggma",
+      "uxScore": 10,
+      "confirmed": [
+        "G2 rating 4.7/5 from 18 verified reviews; reviewers praise the consolidated multi-account view and dividend analysis",
+        "Investopedia's March 2025 research named it the best budget-friendly portfolio management tool",
+        "A G2 reviewer reports support fixed a bug by the next day"
+      ],
+      "uxFailures": [
+        "Coverage limited to the US market; G2 reviewers ask for an Android app",
+        "Screener sometimes slow, with limited indexes and technical charting options",
+        "Long, information-dense pages; Investopedia notes limited support options"
+      ],
+      "redFlags": [],
+      "verdict": "Thin evidence: only 18 G2 reviews and no Trustpilot reviews as of October 2026. Available feedback is positive on ease of use and value, but the sample is too small for a confident high score."
+    }
+  ],
+  "gaps": []
 }

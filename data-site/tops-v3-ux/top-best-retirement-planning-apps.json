@@ -269,6 +269,62 @@
         "Refund ping-pong: Google and Quicken each deny and redirect the user"
       ],
       "verdict": "Recommended budget app, but retirement-account sync (Vanguard, TIAA) unreliability undermines it for this purpose."
+    },
+    {
+      "slug": "betterment",
+      "uxScore": 11,
+      "confirmed": [
+        "4.8/5 on the App Store across about 66K ratings; NerdWallet rates it 5.0 and calls it a clear leader among robo-advisors",
+        "Goal-based automation, automatic rebalancing and free tax-loss harvesting widely praised",
+        "SEC-registered adviser with about $69.5 billion in regulatory assets across 1.34 million accounts (Form ADV, July 2026)"
+      ],
+      "uxFailures": [
+        "Customer support slow and hard to escalate, with 3-7 day email response times reported",
+        "Account verification reported at 10-21 days versus a 3-5 day industry norm",
+        "$5/month fee for balances under $24,000 introduced in December 2025 hurts small accounts",
+        "A January 2026 data incident raised security concerns in customer reviews"
+      ],
+      "redFlags": [
+        "Withdrawal delays, unexpected account holds and lockouts reported across Trustpilot, BBB and CFPB complaint records",
+        "Hard-to-reach support during account-access and withdrawal problems reported on both Trustpilot and BBB"
+      ],
+      "verdict": "Excellent day-to-day product with a serious service gap: users love the app and automation, but getting money out or resolving account problems is a repeated, multi-source complaint theme, which matters for retirement money."
+    },
+    {
+      "slug": "true-wealth",
+      "uxScore": 14,
+      "confirmed": [
+        "App Store 4.9/5 from 990 ratings and Google Play 4.7/5 from 232 reviews in Swiss stores (November 2026)",
+        "Users praise the clear app, low and transparent costs, and fast support",
+        "More than 45,000 clients and over CHF 3 billion managed; FINMA-licensed and operating since 2014",
+        "Independent 2026 reviews rate its investment models and fees 4.5/5"
+      ],
+      "uxFailures": [
+        "Face ID and fingerprint login unreliable for some users, forcing repeated complex-password entry",
+        "An October 2026 update crashed on iOS 27, though it was fixed quickly",
+        "CHF 8,500 minimum for free wealth; no joint portfolios or power of attorney",
+        "Prices shown daily rather than in real time"
+      ],
+      "redFlags": [],
+      "verdict": "Strong, mature Swiss robo-advisor with high store ratings and consistently praised transparency and support. Evidence base is Swiss-only and moderate in size, and biometric login is a recurring minor failure."
+    },
+    {
+      "slug": "versa",
+      "uxScore": 11,
+      "confirmed": [
+        "Regulated by the Securities Commission Malaysia, with AHAM-managed funds and a RM30 million Series A in March 2025",
+        "2026 Google Play reviews praise easy deposits, withdrawals and daily balance checks",
+        "Low RM10 entry point, no lock-in period and no sales charges"
+      ],
+      "uxFailures": [
+        "Cash-in takes T+2 business days and first-time verification up to 5 business days, with the balance showing RM0 meanwhile",
+        "A 2025 user review reports 5 days for US-exposure Invest portfolios to be fully invested",
+        "Predefined funds rather than dynamically rebalanced robo portfolios, limiting customisation"
+      ],
+      "redFlags": [
+        "Slow cash-in and cash-out with unclear status reported in multiple August 2026 Google Play reviews"
+      ],
+      "verdict": "Simple, regulated and beginner-friendly, but slow money movement with poor status visibility is a repeated complaint theme. Store-rating evidence is thin and region-limited, so the score stays mid-range."
     }
   ],
   "gaps": [

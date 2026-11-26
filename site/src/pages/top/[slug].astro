@@ -75,6 +75,11 @@ if (Array.isArray(top.criteria.features) && top.criteria.features.length > 0) {
     `Required features: ${top.criteria.features.map((f) => FEATURE_LABELS[f] ?? f).join(', ')}.`,
   );
 }
+if (Array.isArray(top.criteria.depthFeatures) && top.criteria.depthFeatures.length > 0) {
+  criteriaLines.push(
+    `Depth features counted in purpose fit: ${top.criteria.depthFeatures.map((f: string) => FEATURE_LABELS[f] ?? f).join(', ')}.`,
+  );
+}
 if (top.criteria.pricingModel) {
   criteriaLines.push(
     `Target pricing model: ${PRICING_MODEL_LABELS[top.criteria.pricingModel] ?? top.criteria.pricingModel}.`,
@@ -180,8 +185,8 @@ const scoreHeading = `${scoreBase} Ranked by ${criteriaPhrase}`;
 const podiumNames = tableRows.slice(0, 3).map((r) => r.app.name);
 const scoreLead =
   podiumNames.length === 3
-    ? `${podiumNames[0]} leads this ranking, with ${podiumNames[1]} and ${podiumNames[2]} behind it. Apps are scored on platforms, price, real-user experience and privacy against this top’s criteria: ${criteriaLabels.length > 0 ? criteriaLabels.map((l) => l.toLowerCase()).join(', ') : 'the formal criteria below'}.`
-    : 'Apps are scored on platforms, price, real-user experience and privacy.';
+    ? `${podiumNames[0]} leads this ranking, with ${podiumNames[1]} and ${podiumNames[2]} behind it. Apps are scored on purpose fit, platforms, price, real-user experience, liveness and privacy against this top’s criteria: ${criteriaLabels.length > 0 ? criteriaLabels.map((l) => l.toLowerCase()).join(', ') : 'the formal criteria below'}.`
+    : 'Apps are scored on purpose fit, platforms, price, real-user experience, liveness and privacy.';
 const uxScores = getTopUxScores(top.slug);
 const PRICE_SCORE: Record<string, number> = {
   free: 15,
@@ -234,16 +239,37 @@ const bonusSignals = (app: AppRecord) => {
   );
   return { points, labels: signals.map((s) => s.label) };
 };
+const livenessScore = (app: AppRecord) => {
+  const y = app.yearLatestRelease;
+  if (typeof y !== 'number') return 5;
+  if (y >= 2026) return 10;
+  if (y === 2025) return 7;
+  if (y === 2024) return 4;
+  return 2;
+};
+const purposeScore = (app: AppRecord) => {
+  const feats = Array.isArray(app.features) ? app.features : [];
+  const mand = Array.isArray(top.criteria.features) ? top.criteria.features : [];
+  const depth = Array.isArray(top.criteria.depthFeatures) ? top.criteria.depthFeatures : [];
+  const mcov = mand.length === 0 ? 1 : mand.filter((f: string) => feats.includes(f)).length / mand.length;
+  if (depth.length === 0) return Math.round(40 * mcov);
+  const dcov = depth.filter((f: string) => feats.includes(f)).length / depth.length;
+  return Math.round(40 * (0.7 * mcov + 0.3 * dcov));
+};
 const scoreFor = (app: AppRecord) => {
+  const purpose = purposeScore(app);
   const platforms = platformScore(app.platforms);
   const price = PRICE_SCORE[app.pricingModel ?? 'unknown'] ?? 0;
   const ux = uxScores[app.slug] ?? uxBaseScore(app);
+  const liveness = livenessScore(app);
   const privacy = privacyScore(app);
-  const total = platforms + price + ux + privacy;
+  const total = purpose + platforms + price + ux + liveness + privacy;
   return {
+    purpose: purpose / 4,
     platforms,
     price: price / 1.5,
     ux: ux / 2,
+    liveness,
     privacy: privacy * 2,
     bonus: bonusSignals(app),
     total,
@@ -327,22 +353,23 @@ function isExternalHttp(href: string): boolean {
         <h2>{scoreHeading}</h2>
         <p class="lead">{scoreLead}</p>
         <p class="muted">
-          Each criterion is shown on a 0–10 scale. The total keeps the methodology weights for the shown
-          criteria: platforms 10, price 15, real-user UX audit 20 and privacy 5. Ranked apps first pass the
-          inclusion gates for this top: mandatory features, core fit and safe adoptability. Bonus points are
-          shown separately for extra signals such as open source, local storage, end-to-end encryption, shared
-          access and data export; click a Bonus score to see which signals earned it. Bonus points explain
-          added value without changing the editorial rank. Total adds only the shown factors; documented red
-          flags can cap a place, so Total alone does not reorder the list.
+          Each criterion is shown on a 0–10 scale. The total keeps the methodology weights: purpose fit 40,
+          platforms 10, price 15, real-user UX audit 20, liveness 10 and privacy 5. Ranked apps first pass the
+          inclusion gates for this top: mandatory features, core fit and safe adoptability. Places then follow
+          the total, highest first; equal totals are ordered by the UX audit, then purpose fit. Bonus points are shown separately for extra signals such as open source,
+          local storage, end-to-end encryption, shared access and data export; click a Bonus score to see which
+          signals earned it. Bonus points explain added value without changing the rank.
         </p>
         <div class="table-scroll">
             <table class="score-table">
               <thead>
                 <tr>
                   <th>App</th>
+                  <th>Purpose fit</th>
                   <th>Platforms</th>
                   <th>Price</th>
                   <th>UX audit</th>
+                  <th>Liveness</th>
                   <th>Privacy</th>
                   <th>Bonus</th>
                   <th>Total</th>
@@ -361,9 +388,11 @@ function isExternalHttp(href: string): boolean {
                           <a href={`/app/${app.slug}/`}>{app.name}</a>
                         </span>
                       </td>
+                      <td>{fmtScore(score.purpose)}</td>
                       <td>{fmtScore(score.platforms)}</td>
                       <td>{fmtScore(score.price)}</td>
                       <td>{fmtScore(score.ux)}</td>
+                      <td>{fmtScore(score.liveness)}</td>
                       <td>{fmtScore(score.privacy)}</td>
                       <td class="bonus-cell">
                         {score.bonus.points > 0 ? (

@@ -278,6 +278,106 @@
       ],
       "redFlags": [],
       "verdict": "Solid choice for envelope-budgeting fans avoiding bank links, hampered by dated UI and limited reporting."
+    },
+    {
+      "slug": "cashew",
+      "uxScore": 15,
+      "confirmed": [
+        "Google Play 4.83 stars from about 28,000 ratings and App Store 4.9 from about 540 ratings, with recent late-2026 reviews still strongly positive",
+        "Repeated praise in 2026 reviews for ease of use, clean interface, customizability, no ads and no mandatory sign-up",
+        "Free tier covers accounts, budgets, bills, subscriptions, charts and backups; actively updated, version 6.7.5 in October 2026"
+      ],
+      "uxFailures": [
+        "Cross-device sync is the most criticized theme in recent reviews, including Gmail sync login failures and a SQLite 'no such table: wallets' sync error in August-September 2026",
+        "CSV import described as unreliable in a 2026 review, requiring repeated attempts",
+        "Manual entry has no voice input or receipt scanning, and splitting one transaction across categories is not natively supported"
+      ],
+      "redFlags": [
+        "Google Drive/Gmail sync unreliability reported by multiple independent reviewers in late 2026, including web-app data lagging behind mobile entries"
+      ],
+      "verdict": "Strong UX evidence: large, current review base with consistently high ratings and praise for simplicity and the free tier. The one systemic weakness is sync reliability, which matters for multi-device users but does not undermine single-device manual budgeting."
+    },
+    {
+      "slug": "fingrom",
+      "uxScore": 10,
+      "confirmed": [
+        "Official store listings confirm multi-currency accounts, budget categories with monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery",
+        "Import from CSV, QIF and OFX and export to XLSX are documented in the official listing",
+        "Actively maintained open-source project: version 8.0.0 on the App Store and GitHub activity in November 2026"
+      ],
+      "uxFailures": [
+        "No meaningful independent user-review base found on the App Store, Google Play, Reddit or review sites for 2025-2026",
+        "Grouping accounts and categories via a '/' symbol in names, per the official listing, suggests a learning curve for new users"
+      ],
+      "redFlags": [],
+      "verdict": "Thin data: feature set and active maintenance are documented by official sources, but there is no independent UX evidence to rate usability, stability or support. Score reflects the absence of evidence, not observed problems."
+    },
+    {
+      "slug": "drebedengi",
+      "uxScore": 12,
+      "confirmed": [
+        "Google Play 4.61 stars from about 11,000 ratings with updates through October 2026",
+        "RuStore reviews in 2025-2026 repeatedly praise QR-code receipt entry, automatic categorization rules, sync and multi-user family use via the web account",
+        "Long-term users report years of stable paid use and effective automatic expense distribution once rules are configured"
+      ],
+      "uxFailures": [
+        "Category creation and editing require the web version; RuStore reviewers in 2025 note there is no full Android client for setup tasks",
+        "A June 2026 RuStore review reports automatic expense entry not working on Android 16, and another reports categories failing to save when an expense is stored",
+        "Design and charts are repeatedly called mediocre, and initial setup is described as non-trivial"
+      ],
+      "redFlags": [
+        "Two independent RuStore reviews on 18 June 2025 report the app failing to launch or erroring after an update"
+      ],
+      "verdict": "Solid but dated: a large loyal base values the receipt and SMS automation and family sync, while web-dependent setup, mediocre design and occasional update breakage keep it below the strongest modern budgeting apps."
+    },
+    {
+      "slug": "wallet-by-budgetbakers",
+      "uxScore": 11,
+      "confirmed": [
+        "App Store 4.6 stars from about 5,900 ratings and Google Play 4.6 from about 388,000 ratings as of late 2026",
+        "Reviewers consistently praise the user-friendly manual tracking, flexible budgets, planned payments and multi-currency support",
+        "Reddit users in 2025 report multi-year satisfaction with manual imports and the lifetime license"
+      ],
+      "uxFailures": [
+        "Bank sync is the dominant negative theme across store reviews, Reddit and Trustpilot, including dropped connections and missing transactions",
+        "The iOS app lacks sections available on Android, such as debts and goals, and top-level categories cannot be created or deleted",
+        "Budgets do not roll unused money into the next month and statistics lack a custom date range"
+      ],
+      "redFlags": [
+        "Premium bank-sync unreliability reported by many independent users, including a lifetime subscriber unable to sync iOS and web records for over a year",
+        "Slow or unresponsive support reported repeatedly on Trustpilot in 2025-2026, with response times of two to three weeks and refused refunds"
+      ],
+      "verdict": "Mixed: manual budgeting is well liked at scale, but the headline Premium bank sync and customer support draw systemic, repeated complaints, which caps the UX score despite the strong store averages."
+    },
+    {
+      "slug": "outlayr",
+      "uxScore": 10,
+      "confirmed": [
+        "Launched in late October 2026 on Product Hunt and the App Store, where it shows 5.0 stars from only 4 ratings",
+        "Official materials document sentence-based entry, voice and receipt capture, category budgets with carry-over, 165 currencies and local-first open-source storage"
+      ],
+      "uxFailures": [
+        "No independent user reviews found: Product Hunt and PeerPush listings from October-November 2026 contain only maker posts and zero user reviews",
+        "Free tier limits voice and receipt captures to 20 per 30 days, with sync across devices reserved for Pro, per the launch pricing"
+      ],
+      "redFlags": [],
+      "verdict": "Thin data: the product is weeks old with effectively no independent UX evidence. The sentence-entry concept is documented by the maker only, so usability, capture accuracy and stability remain unverified."
+    },
+    {
+      "slug": "lunch-money",
+      "uxScore": 13,
+      "confirmed": [
+        "Reddit discussions aggregated in 2025-2026 rate it around 4.0-4.3, with repeated praise for multi-currency handling across 160+ currencies and free additional collaborators",
+        "2026 reviews confirm a clean interface, transparent rules engine, split and grouped transactions, an open API and responsive support with an active Discord community",
+        "Actively developed since 2019 by Lunchbag Labs, with an official mobile companion app added in late 2025"
+      ],
+      "uxFailures": [
+        "Web-first design: the mobile app is a companion for reviewing and categorizing, while budgets, rules and configuration require the web app, and mobile sign-in uses a web-generated access token",
+        "Setup effort is repeatedly flagged; the app rewards users who tune rules and does not enforce a budgeting method",
+        "Official bank sync via Plaid covers the US, Canada and select European banks only, and there is no free tier"
+      ],
+      "redFlags": [],
+      "verdict": "Solid: consistent praise for multi-currency support, data transparency and support quality, with the main UX cost being the web-first workflow and setup effort rather than reliability problems."
     }
   ],
   "gaps": [
