@@ -11,13 +11,13 @@
   "tradestation",
   "interactive-brokers",
   "tastytrade",
-  "renta-4",
   "tradingview",
   "fusion-markets",
   "oanda",
   "koyfin",
   "webull",
-  "alor"
+  "alor",
+  "renta-4"
  ],
  "top3": [
   {
@@ -113,16 +113,6 @@
    "lacked": "Option order fills draw complaints — limits stuck at mid and missed exits — and the Desktop 2.0 redesign is widely called a confusing downgrade."
   },
   {
-   "slug": "renta-4",
-   "whyHere": "Renta 4 is the mobile app of Spain's Renta 4 Banco: stocks, ETFs, funds, fixed income and pension plans with real-time quotes (a subscription service), free to use and carrying the catalog's portfolioAnalytics tag. The audit credits its advisor-led service quality but logs repeated fee surprises — custody fees extended to money-market funds and charges on accounts without movement. Its App Store rating of 3.04 from 253 ratings is the lowest in the ranking.",
-   "strengths": [
-    "Access to Spanish stocks, ETFs, funds, fixed income and pension plans",
-    "Advisor-led service quality valued by some clients",
-    "Free app from a leading Spanish broker; Spanish-market shares from €2 per transaction"
-   ],
-   "lacked": "Custody costs 0.40% a year plus VAT, fee surprises angered existing clients, real-time quotes sit behind a subscription, and App Store 3.04 from 253 ratings is the ranking's lowest score."
-  },
-  {
    "slug": "tradingview",
    "whyHere": "TradingView is the reference free charting platform and the audit's confirmed strength there: best-in-class web charting with a huge indicator and community ecosystem, and the ranking's highest store ratings — App Store 4.84, Google Play 4.8. Its catalog card carries the portfolioAnalytics tag alongside reports and charts. What holds it back is the free tier itself: the audit documents the plan being cut to 2 indicators and 1 chart per tab, with aggressive paywall pressure.",
    "strengths": [
@@ -174,13 +164,23 @@
   },
   {
    "slug": "alor",
-   "whyHere": "Alor rounds out the order as the ranking's algorithmic-trading entry: free terminals and app since 1993, transparent commissions and responsive support confirmed by users, and the open Alor OpenAPI for custom analytics. The audit's red flags set its place last: USD withdrawals were discontinued citing correspondent-bank requirements, and the terminal lagged with orders hanging exactly during sharp market moves in October 2025.",
+   "whyHere": "Alor sits near the bottom of the order as the ranking's algorithmic-trading entry: free terminals and app since 1993, transparent commissions and responsive support confirmed by users, and the open Alor OpenAPI for custom analytics. The audit's red flags keep it second-last: USD withdrawals were discontinued citing correspondent-bank requirements, and the terminal lagged with orders hanging exactly during sharp market moves in October 2025.",
    "strengths": [
     "Open Alor OpenAPI trading API for custom and algorithmic analytics",
     "Transparent commissions and responsive support confirmed by users; free terminals and app",
     "Operating since 1993 with web, Android and iOS coverage"
    ],
    "lacked": "Red flags: USD withdrawals halted and terminal lags with hanging orders during sharp market moves (October 2025)."
+  },
+  {
+   "slug": "renta-4",
+   "whyHere": "Renta 4 is the mobile app of Spain's Renta 4 Banco: stocks, ETFs, funds, fixed income and pension plans with real-time quotes (a subscription service), free to use and carrying the catalog's portfolioAnalytics tag. The audit credits its advisor-led service quality but logs repeated fee surprises — custody fees extended to money-market funds and charges on accounts without movement. Its App Store rating of 3.04 from 253 ratings is the lowest in the ranking.",
+   "strengths": [
+    "Access to Spanish stocks, ETFs, funds, fixed income and pension plans",
+    "Advisor-led service quality valued by some clients",
+    "Free app from a leading Spanish broker; Spanish-market shares from €2 per transaction"
+   ],
+   "lacked": "Custody costs 0.40% a year plus VAT, fee surprises angered existing clients, real-time quotes sit behind a subscription, and App Store 3.04 from 253 ratings is the ranking's lowest score."
   }
  ],
  "faq": [

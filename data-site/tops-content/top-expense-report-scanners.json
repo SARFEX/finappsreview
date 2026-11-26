@@ -11,11 +11,11 @@
   "smart-receipts",
   "shoeboxed",
   "ramp",
-  "wellybox",
   "bill-dock",
   "autoentry",
   "foreceipt",
   "sparkreceipt",
+  "wellybox",
   "expensify",
   "sap-concur"
  ],
@@ -113,18 +113,8 @@
    "lacked": "Support is unreachable on fraud and billing issues — no phone, chat never loads, emails ignored — and one user's data-deletion request went unanswered."
   },
   {
-   "slug": "wellybox",
-   "whyHere": "WellyBox flips the capture workflow: instead of photographing receipts, it finds them automatically in Gmail and Office 365, collects paper ones through a WhatsApp chatbot, and users confirm it surfaces receipts they had missed, easing tax-time prep. It is recommended as a Wave companion, and the snap-and-sync workflow works as promised. The costs are duplicate clutter — 2-3 receipt emails per purchase need manual cleanup — and the absence of a mobile app for a product positioned as a receipt scanner.",
-   "strengths": [
-    "Email scanning finds receipts users missed, confirmed easing tax-time prep",
-    "Paper receipts arrive through a WhatsApp chatbot, with AI and OCR extracting the data",
-    "Recommended as a Wave companion; snap-and-sync workflow works"
-   ],
-   "lacked": "Web only — no mobile app despite the scanner positioning — and 2-3 duplicate receipt emails per purchase need manual cleanup."
-  },
-  {
    "slug": "bill-dock",
-   "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks eighth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
+   "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks seventh because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
    "strengths": [
     "Photo-to-categorized-transaction workflow with ready expense reports and no manual entry",
     "Published tiers: Starter €9.90/month (10 scans), Pro €29.90/month (unlimited); 2026 release",
@@ -161,6 +151,16 @@
     "190 currencies, bank statement reconciliation and tax reports, with 4.8 on the App Store and 4.6 on Google Play"
    ],
    "lacked": "Line-item extraction is weak per bookkeepers, 1 in 50-100 receipts fails to upload with full outages, and the single Elite plan costs $199.98/year after a 7-day trial — no free tier."
+  },
+  {
+   "slug": "wellybox",
+   "whyHere": "WellyBox flips the capture workflow: instead of photographing receipts, it finds them automatically in Gmail and Office 365, collects paper ones through a WhatsApp chatbot, and users confirm it surfaces receipts they had missed, easing tax-time prep. It is recommended as a Wave companion, and the snap-and-sync workflow works as promised. The costs are duplicate clutter — 2-3 receipt emails per purchase need manual cleanup — and the absence of a mobile app for a product positioned as a receipt scanner keeps it below the mobile-first entries.",
+   "strengths": [
+    "Email scanning finds receipts users missed, confirmed easing tax-time prep",
+    "Paper receipts arrive through a WhatsApp chatbot, with AI and OCR extracting the data",
+    "Recommended as a Wave companion; snap-and-sync workflow works"
+   ],
+   "lacked": "Web only — no mobile app despite the scanner positioning — and 2-3 duplicate receipt emails per purchase need manual cleanup."
   },
   {
    "slug": "expensify",
