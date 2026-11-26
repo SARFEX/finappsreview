@@ -147,12 +147,6 @@ const faqJsonLd =
       }
     : null;
 
-// --- Сводная таблица «At a glance»: платформы, модель цены, хранение, критериальные фичи ---
-const STORAGE_LABELS: Record<string, string> = {
-  local: 'Local on the device',
-  both: 'Local + optional sync',
-  cloud: 'Cloud',
-};
 // Сводная таблица строится по редакционному срезу; порядок строк — редакционный (order).
 const tableRows = cut.map((app, i) => ({
   app,
@@ -763,57 +757,6 @@ function isExternalHttp(href: string): boolean {
       font-weight: 700;
       color: var(--accent-2);
     }
-
-    /* Подиум топ-3 в сводном блоке */
-    .glance-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin: 18px 0 4px;
-    }
-    .glance-card {
-      position: relative;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 16px 14px;
-      box-shadow: var(--shadow-card);
-    }
-    .glance-card:first-child { border-color: var(--accent-line); }
-    .glance-rank {
-      position: absolute;
-      top: -10px;
-      left: 14px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 22px;
-      height: 22px;
-      padding: 0 7px;
-      border-radius: 999px;
-      background: var(--accent);
-      color: var(--surface);
-      font-size: 12.5px;
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
-    .glance-logo {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      object-fit: contain;
-      padding: 3px;
-      flex: 0 0 auto;
-    }
-    .glance-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-    .glance-name { font-weight: 700; font-size: 15px; color: var(--text); }
-    .glance-meta { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
-    .glance-price { font-size: 13px; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
 
     /* Топ-3 строки сводной таблицы + логотип в первой колонке */
     .table-scroll tr.glance-top td { background: var(--accent-soft); }
