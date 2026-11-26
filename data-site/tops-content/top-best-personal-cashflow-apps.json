@@ -3,87 +3,29 @@
  "title": "Best Cash Flow Forecast Apps for Personal Finance in 2026",
  "description": "Best cash flow forecast apps for personal finance in 2026, re-ranked on a 0–100 methodology with a real-user UX audit: free offline planners and bank-synced suites.",
  "intro": "A personal cash flow forecast answers the question a budget rarely does: not where the money went, but whether your balance survives the coming weeks — paydays, rent, bills and the gaps between them. The apps in this ranking draw exactly that picture: a dated projection of your future balance, built from income, recurring bills and plans you enter by hand or sync from banks and brokers.\n\nEvery candidate carries the catalog's cashflowProjection feature and is rescored 0–100 on the v3 methodology: purpose fit worth up to 40 points, plus platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the catalog's baseline UX score. Documented failure patterns subtract points, verified red flags cost places, and outside roundups do not influence the order.",
- "why": "This top takes the consumer side of the catalog's cashflowProjection flag — 143 eligible apps — and re-ranks it on the v3 methodology: the factor sum decides the order, the real-user UX audit replaces the baseline UX score, documented failures subtract points and verified red flags cost places. onbalance keeps the lead as the strongest audited pick — free, offline-first, end-to-end encrypted, with the highest UX score in this top (16/20) — and hledger ties it on the sum with a working, zero-cost plain-text forecast. The mid-table favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails (45–90-day withdrawals, bank connections that break), ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
+ "why": "This top takes the consumer side of the catalog's cashflowProjection flag — 143 eligible apps — and re-ranks it on the v3 methodology: the factor sum decides the order, the real-user UX audit replaces the baseline UX score, documented failures subtract points and verified red flags cost places. PocketSmith leads on forecasting depth, Foreseenly follows as the free Apple-native forecaster, and hledger's zero-cost plain-text forecast takes third; onbalance — free, offline-first, end-to-end encrypted, with the highest UX score in this top (16/20) — sits fourth on thinner independent evidence. The mid-table favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails (45–90-day withdrawals, bank connections that break), ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
  "order": [
-  "onbalance",
-  "hledger",
-  "fingrom",
-  "foreseenly",
   "pocketsmith",
-  "myfin-budget",
-  "zenmoney",
-  "plans-theapp",
-  "copilot-money",
+  "foreseenly",
+  "hledger",
+  "onbalance",
   "calendarbudget",
+  "zenmoney",
+  "fingrom",
+  "copilot-money",
   "monarch-money",
   "moneywiz"
  ],
  "top3": [
   {
-   "slug": "onbalance",
-   "whyHere": "onbalance holds first place on the v3 sum — and on the UX audit, where its 16/20 is the highest score in this top. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+   "slug": "pocketsmith",
+   "whyHere": "PocketSmith is the longest-horizon forecaster here: daily account balances projected up to 60 years ahead on a transactions calendar. Users in the audit call the forecasting vital and rely on it daily for years, and automatic bank import across Australia, New Zealand, the UK, Canada, the US and global accounts is the reason they pay. It ships a real free tier — manual import, two accounts, 12 budgets and a six-month forecast — with paid tiers from $9.99/month billed annually, plus a public API and an MCP server for AI assistants.",
    "strengths": [
-    "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
-    "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
-    "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
+    "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
+    "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
+    "Real free tier (manual import, 2 accounts, 12 budgets, 6-month forecast) and paid tiers from $9.99/month billed annually, plus a public API and an MCP server"
    ],
-   "lacked": "Long-term users report forced re-logins every few days, and there is no web interface or API — iOS, iPadOS and Android only, with no store ratings yet."
-  },
-  {
-   "slug": "hledger",
-   "whyHere": "hledger ties the leader on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
-   "strengths": [
-    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-   ],
-   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-  },
-  {
-   "slug": "fingrom",
-   "whyHere": "Fingrom lands third on the strongest non-UX profile in this top: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
-   "strengths": [
-    "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
-    "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
-    "Data stays local with P2P sync between devices and encryption, on a 2026 release"
-   ],
-   "lacked": "No independent user reviews exist yet — only store listings and developer materials — so there is no real-user evidence behind the forecast, and the CC BY-NC-ND license bars commercial reuse and outside modification."
-  }
- ],
- "apps": [
-  {
-   "slug": "onbalance",
-   "whyHere": "onbalance holds first place on the v3 sum — and on the UX audit, where its 16/20 is the highest score in this top. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
-   "strengths": [
-    "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
-    "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
-    "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
-   ],
-   "lacked": "Long-term users report forced re-logins every few days, and there is no web interface or API — iOS, iPadOS and Android only, with no store ratings yet."
-  },
-  {
-   "slug": "hledger",
-   "whyHere": "hledger ties the leader on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
-   "strengths": [
-    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-   ],
-   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-  },
-  {
-   "slug": "fingrom",
-   "whyHere": "Fingrom lands third on the strongest non-UX profile in this top: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
-   "strengths": [
-    "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
-    "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
-    "Data stays local with P2P sync between devices and encryption, on a 2026 release"
-   ],
-   "lacked": "No independent user reviews exist yet — only store listings and developer materials — so there is no real-user evidence behind the forecast, and the CC BY-NC-ND license bars commercial reuse and outside modification."
+   "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
   },
   {
    "slug": "foreseenly",
@@ -96,6 +38,19 @@
    "lacked": "Apple-only — no Android or web version — and everything is entered by hand, so the forecast depends on manual upkeep."
   },
   {
+   "slug": "hledger",
+   "whyHere": "hledger takes third on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
+   "strengths": [
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+   ],
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
+  }
+ ],
+ "apps": [
+  {
    "slug": "pocketsmith",
    "whyHere": "PocketSmith is the longest-horizon forecaster here: daily account balances projected up to 60 years ahead on a transactions calendar. Users in the audit call the forecasting vital and rely on it daily for years, and automatic bank import across Australia, New Zealand, the UK, Canada, the US and global accounts is the reason they pay. It ships a real free tier — manual import, two accounts, 12 budgets and a six-month forecast — with paid tiers from $9.99/month billed annually, plus a public API and an MCP server for AI assistants.",
    "strengths": [
@@ -106,14 +61,46 @@
    "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
   },
   {
-   "slug": "myfin-budget",
-   "whyHere": "MyFin Budget is the self-hosted option: a free, open-source (GPL-3.0) web platform for budgeting, income and expense tracking and forecasting your financial future, with an Android client. It runs either in a cloud demo mode or on your own infrastructure, with auto-categorization, goals, investments, multi-currency and offline mode on the feature list. No independent user reviews exist yet, so its UX score is the catalog baseline.",
+   "slug": "foreseenly",
+   "whyHere": "Foreseenly is a dedicated cash flow forecaster for Apple devices — iPhone, iPad, Mac and Apple Watch — showing your future balance day by day from income, bills and plans. Full functionality is free: the listed in-app purchases ($4.99 a month to $49.99 a year) are voluntary developer support that unlock nothing, with no ads and no bank connections. The App Store rating is 4.7 across 171 ratings, with a 2026 release; the audit found too few ratings for a meaningful user-evidence overview, so its UX score stays at the catalog baseline.",
    "strengths": [
-    "Free and open source (GPL-3.0), self-hosted or cloud demo, with no subscription",
-    "Forecasting plus budgets, auto-categorization, goals, investments and multi-currency in one platform",
-    "Web platform with an Android client and offline mode"
+    "Everything works without paying: the in-app purchases ($4.99/month to $49.99/year) are voluntary developer support that unlock no features",
+    "Day-by-day future balance built from income, bills and plans, with no bank connections required and no ads",
+    "App Store rating of 4.7 across 171 ratings; runs on iPhone, iPad, Mac and Apple Watch, with a 2026 release"
    ],
-   "lacked": "No independent user reviews found — only the project site and creator blogs — and there is no iOS app."
+   "lacked": "Apple-only — no Android or web version — and everything is entered by hand, so the forecast depends on manual upkeep."
+  },
+  {
+   "slug": "hledger",
+   "whyHere": "hledger takes third on the v3 sum: a perfect price line (free, open source under GPLv3+), broad reach across Windows, macOS, Linux and the web, and strong privacy because the ledger lives in plain-text files you control. The manual confirms the forecast works as claimed: the --forecast option generates future transactions from periodic rules, by default until six months from now, and hledger-ui and hledger-web add a terminal and a browser face to the CLI. The audit adds the catch: technical users stay, mainstream ones walk away.",
+   "strengths": [
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+   ],
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
+  },
+  {
+   "slug": "onbalance",
+   "whyHere": "onbalance sits fourth: its 16/20 UX score is the highest in this top, but its independent evidence base is thinner than the three forecasters above it. Users pick it for the simple, no-bloat interface and a balance forecast built from recurring bills and income that they rely on to plan ahead. The official site backs the fit: future balances with cashflow-gap warnings, completely free with no ads or in-app purchases on iOS, iPadOS and Android, manual entry, on-device end-to-end encryption with no external connections, multi-currency tracking across fiat and crypto, and shared access for partners and teammates. Nothing here is bank-linked — the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+   "strengths": [
+    "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
+    "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
+    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+    "Multi-currency tracking across fiat and crypto, plus shared access for partners and teammates"
+   ],
+   "lacked": "Long-term users report forced re-logins every few days, and there is no web interface or API — iOS, iPadOS and Android only, with no store ratings yet."
+  },
+  {
+   "slug": "calendarbudget",
+   "whyHere": "CalendarBudget does one job well: income and expenses sit on calendar days and the app shows your future balance day by day, so you see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year.",
+   "strengths": [
+    "Day-by-day future balance on a calendar: shows how today's purchase changes next month's balance",
+    "Confirmed easy to adopt: extremely functional, no steep learning curve",
+    "Cross-platform (browser, iOS, Android), established since 2008, with a 30-day free trial"
+   ],
+   "lacked": "The calendar shows one month at a time — users wanted the current week plus 3–4 weeks ahead — and the rating base is small (4.0 from 43 ratings) with subscription-only pricing."
   },
   {
    "slug": "zenmoney",
@@ -126,14 +113,14 @@
    "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, and pricing is quoted in rubles and varies by platform and region."
   },
   {
-   "slug": "plans-theapp",
-   "whyHere": "Plans.TheApp is the scenario planner for iOS: cash flow and net worth projections up to 30 years ahead, with up to 50 comparable what-if scenarios, loan and investment simulators, shared plans and PDF/CSV reports. Basic functions are free and Premium costs $4.99/month. Evidence is thin — the audit found no notable independent reviews and a single 5-star App Store rating — so its UX score stays at the catalog baseline.",
+   "slug": "fingrom",
+   "whyHere": "Fingrom lands seventh despite a strong non-UX profile: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
    "strengths": [
-    "Cash flow and net worth projections up to 30 years ahead, with up to 50 what-if scenario comparisons",
-    "Loan and investment simulators, shared plans and PDF/CSV reports",
-    "Basic functions free; Premium $4.99/month; 5-star App Store rating"
+    "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
+    "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
+    "Data stays local with P2P sync between devices and encryption, on a 2026 release"
    ],
-   "lacked": "No notable independent reviews and a single App Store rating to date; iOS and iPadOS only, with all inputs entered by hand."
+   "lacked": "No independent user reviews exist yet — only store listings and developer materials — so there is no real-user evidence behind the forecast, and the CC BY-NC-ND license bars commercial reuse and outside modification."
   },
   {
    "slug": "copilot-money",
@@ -144,16 +131,6 @@
     "4.8 App Store rating across 31,000 ratings"
    ],
    "lacked": "Category rules cannot be edited or deleted without contacting support and there is no transaction import, so old history cannot seed budgets and forecasts; there is no Android app."
-  },
-  {
-   "slug": "calendarbudget",
-   "whyHere": "CalendarBudget does one job well: income and expenses sit on calendar days and the app shows your future balance day by day, so you see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year.",
-   "strengths": [
-    "Day-by-day future balance on a calendar: shows how today's purchase changes next month's balance",
-    "Confirmed easy to adopt: extremely functional, no steep learning curve",
-    "Cross-platform (browser, iOS, Android), established since 2008, with a 30-day free trial"
-   ],
-   "lacked": "The calendar shows one month at a time — users wanted the current week plus 3–4 weeks ahead — and the rating base is small (4.0 from 43 ratings) with subscription-only pricing."
   },
   {
    "slug": "monarch-money",
@@ -179,15 +156,15 @@
  "faq": [
   {
    "q": "What is the best free cash flow forecast app for personal finance?",
-   "a": "onbalance leads this top and is completely free — no ads, no in-app purchases — with an offline balance forecast from recurring bills and income that earned the highest UX score in the audit (16/20). hledger is free too: an open-source plain-text forecaster whose --forecast option projects transactions as far ahead as you define them (six months by default). Fingrom adds a free, ad-less forecast across Windows, macOS, Linux, web, Android and iOS."
+   "a": "Foreseenly is completely free with full functionality on Apple devices, and onbalance is completely free — no ads, no in-app purchases — with an offline balance forecast from recurring bills and income that earned the highest UX score in the audit (16/20). hledger is free too: an open-source plain-text forecaster whose --forecast option projects transactions as far ahead as you define them (six months by default). Fingrom adds a free, ad-less forecast across Windows, macOS, Linux, web, Android and iOS."
   },
   {
    "q": "Which app projects personal cash flow the furthest ahead?",
-   "a": "PocketSmith projects daily account balances up to 60 years ahead on a transactions calendar — the longest stated horizon here; the free plan caps the forecast at six months, and the decades-long views come with paid tiers from $9.99/month billed annually. Plans.TheApp models cash flow and net worth up to 30 years ahead with up to 50 what-if scenarios, and hledger's --forecast runs periodic rules over any period you set (six months by default)."
+   "a": "PocketSmith projects daily account balances up to 60 years ahead on a transactions calendar — the longest stated horizon here; the free plan caps the forecast at six months, and the decades-long views come with paid tiers from $9.99/month billed annually. hledger's --forecast runs periodic rules over any period you set (six months by default)."
   },
   {
    "q": "Can I forecast cash flow without connecting my bank account?",
-   "a": "Yes. onbalance and Foreseenly run entirely on manual entry — Foreseenly needs no bank connections and is free with full functionality on Apple devices — and hledger, Fingrom and MyFin Budget keep your data in local or self-hosted files. PocketSmith's free tier works on manual import."
+   "a": "Yes. onbalance and Foreseenly run entirely on manual entry — Foreseenly needs no bank connections and is free with full functionality on Apple devices — and hledger and Fingrom keep your data in local or self-hosted files. PocketSmith's free tier works on manual import."
   },
   {
    "q": "Which bank-synced app is the most reliable for forecasting?",

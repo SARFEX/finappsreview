@@ -1,340 +1,350 @@
 {
-  "slug": "top-best-credit-score-apps",
-  "apps": [
-    {
-      "slug": "anyfin",
-      "uxScore": 14,
-      "confirmed": [
-        "Fast application; invoices correct every month; support quick",
-        "Trustpilot 4.7/5 across ~4,100 reviews; replies to most negative reviews within a week",
-        "App simplifies repayment and lets users pay off early at their own pace"
-      ],
-      "uxFailures": [
-        "Only useful if existing loan rates are high; credit-score feature barely discussed by users"
-      ],
-      "redFlags": [],
-      "verdict": "Well-regulated refinancer with solid reviews; thin Reddit data and minimal user evidence for its credit-score feature."
-    },
-    {
-      "slug": "bilt-rewards",
-      "uxScore": 10,
-      "confirmed": [
-        "Core rent-points value still defended by users",
-        "Store rating 4.85 across 236k ratings on a 1M+ user base"
-      ],
-      "uxFailures": [
-        "Android app broken for many users; workaround is the website",
-        "Login lockouts up to 36 days with canned 'engineering is on it' replies",
-        "Bilt 2.0 migration called a disaster; new rent payment flow described as vague"
-      ],
-      "redFlags": [
-        "70 regulator complaints filed in one month; users cite structural problems",
-        "1% foreign transaction fee charged contrary to no-fee expectations"
-      ],
-      "verdict": "Rent-points value persists, but app instability, messy 2.0 migration and rising regulator complaints make it rocky."
-    },
-    {
-      "slug": "step",
-      "uxScore": 12,
-      "confirmed": [
-        "Safe, no-fee starter account; can't overspend; parents value oversight",
-        "Some users report 700+ scores built before turning 18"
-      ],
-      "uxFailures": [
-        "Credit building largely cosmetic: issuers mostly ignore the tradeline in real decisions",
-        "Not a real credit card: can't graduate to unsecured or get limit increases",
-        "Backing bank Evolve has a mixed reputation after the Synapse meltdown"
-      ],
-      "redFlags": [],
-      "verdict": "Good teen banking app, but headline credit building may not count with real lenders; treat claims with caution."
-    },
-    {
-      "slug": "esusu",
-      "uxScore": 9,
-      "confirmed": [
-        "Free for renters via property managers; reports rent to all three bureaus",
-        "Some users see the rent tradeline appear as promised"
-      ],
-      "uxFailures": [
-        "Auto-enrolled by landlords without clear consent; new tradeline initially dropped scores",
-        "Some users see no score benefit even after three years of reporting",
-        "Opt-out slow or unclear in some cases"
-      ],
-      "redFlags": [
-        "Enrollment without tenant consent reported by multiple renters"
-      ],
-      "verdict": "Rent reporting works when lenders use rental data, but surprise enrollment and no-effect cases are common."
-    },
-    {
-      "slug": "totallymoney",
-      "uxScore": 14,
-      "confirmed": [
-        "Free live TransUnion score and report as promised; no paywall",
-        "App highly rated: 4.8/5 from ~8,700 App Store ratings",
-        "Borrowing Power score found useful for tracking credit health"
-      ],
-      "uxFailures": [
-        "Score differs from Experian or Equifax apps, confusing users about which is 'real'"
-      ],
-      "redFlags": [],
-      "verdict": "Solid free UK score app; users remember it is one bureau's number, not what lenders decide on."
-    },
-    {
-      "slug": "koho",
-      "uxScore": 10,
-      "confirmed": [
-        "Some users rebuilt credit and later got approved for real cards",
-        "CDIC-insured and considered safe as a financial product"
-      ],
-      "uxFailures": [
-        "Score dropped 50 points overnight; late payments reported even 1 day late",
-        "Credit-building fee (~$7/mo) widely called not worth it; support called poor",
-        "Aggressive upselling targeted at vulnerable users"
-      ],
-      "redFlags": [
-        "Overnight 50-point score drop from credit building cited in PSA threads",
-        "Aggressive upselling of unneeded products reported in multiple threads"
-      ],
-      "verdict": "Works for rebuilding credit for some, but reporting quirks, fees and aggressive upselling polarize Reddit."
-    },
-    {
-      "slug": "tandem-bank",
-      "uxScore": 10,
-      "confirmed": [
-        "Some users got cards in days with in-app support replies within 24h",
-        "FSCS protection confirmed; free accounts"
-      ],
-      "uxFailures": [
-        "Balances don't update properly; unaccounted amounts appear",
-        "Pending and completed transactions merged, hard to reconcile",
-        "Support slow: email delays and hard to reach by phone"
-      ],
-      "redFlags": [],
-      "verdict": "Basic but workable bank app; balance bugs and weak support dominate reviews; score feature barely discussed."
-    },
-    {
-      "slug": "flex",
-      "uxScore": 7,
-      "confirmed": [
-        "When it works, rent gets paid on time and users find it convenient"
-      ],
-      "uxFailures": [
-        "Flex withdrew money but failed to pay rent, leaving users with late fees",
-        "Payments lost with no record despite a paper trail; users call it predatory",
-        "App outages on rent days block second-half payments; 3-day notices resulted",
-        "Users report $15/mo plus fees, higher than advertised pricing"
-      ],
-      "redFlags": [
-        "Taking payment without paying rent reported across Reddit and BBB",
-        "Refunds refused even when Flex fails to process rent"
-      ],
-      "verdict": "Convenient when working, but payment failures leave users with late fees, ignored refunds and eviction risk."
-    },
-    {
-      "slug": "billbuddy",
-      "uxScore": 10,
-      "confirmed": [],
-      "uxFailures": [],
-      "redFlags": [],
-      "verdict": "No independent user reviews found; the app is new with no ratings. Credit-score feature claims are unverified."
-    },
-    {
-      "slug": "boom",
-      "uxScore": 11,
-      "confirmed": [
-        "Setup fast; rent verified from bank data in about 48 hours",
-        "Store users report visible score gains within months"
-      ],
-      "uxFailures": [
-        "Rent reported as a 'loan' with one payment made, hurting one user's profile",
-        "Opt-out described as horrendously difficult"
-      ],
-      "redFlags": [
-        "Hard opt-out plus enrollment without clear consent (Trustpilot)"
-      ],
-      "verdict": "Easy rent reporting with real gains for most, but misreporting risk and a difficult opt-out are real downsides."
-    },
-    {
-      "slug": "moneypatrol",
-      "uxScore": 9,
-      "confirmed": [
-        "Multi-aggregator account syncing praised by some users"
-      ],
-      "uxFailures": [
-        "Transactions fail to post or duplicate; app called buggy (App Store 2.8/5)",
-        "No user guide or documentation; support called awful",
-        "Advertised credit-score feature has no visible user experience; 'free' plan unclear"
-      ],
-      "redFlags": [],
-      "verdict": "Mixed budget tracker with bug and sync complaints; its advertised credit-score feature has no visible user experience."
-    },
-    {
-      "slug": "spring-financial",
-      "uxScore": 5,
-      "confirmed": [],
-      "uxFailures": [
-        "Foundation sold like a loan but is a credit-builder plan; users paid expecting cash",
-        "Foundation appears as an installment loan without disbursed money, damaging credit reports",
-        "Refunds described as nearly impossible after sign-up"
-      ],
-      "redFlags": [
-        "Misleading sales tactics alleged across multiple Reddit threads",
-        "Relentless collections; one user changed bank accounts to escape contact",
-        "Hard credit checks allegedly pulled without consent"
-      ],
-      "verdict": "Reddit heavily negative: users feel tricked into credit-builder plans they thought were loans, with damaged credit."
-    },
-    {
-      "slug": "earnin",
-      "uxScore": 12,
-      "confirmed": [
-        "Advances arrive fast; users call it a lifesaver between paychecks",
-        "Free if you do not tip; tipping is voluntary",
-        "Easy repayment and repeat borrowing within a period"
-      ],
-      "uxFailures": [
-        "Repayments pulled days before payday, overdrawing user accounts",
-        "Fee raised from $2.99 to $4.99 without warning while still asking for tips",
-        "Pay period max cut suddenly from $250 to $50 for on-time users"
-      ],
-      "redFlags": [
-        "Early debits before payday acknowledged by support without explanation (two sources)",
-        "Weak support: early-debit answers amount to 'sorry', honesty questioned"
-      ],
-      "verdict": "Useful between paychecks and free if untipped, but early debits, surprise fee hikes and arbitrary limit cuts recur."
-    },
-    {
-      "slug": "alipay",
-      "uxScore": 9,
-      "confirmed": [
-        "Payments generally work with linked Visa/Mastercard for travelers"
-      ],
-      "uxFailures": [
-        "Risk-management checks block payments for foreign users; 'terrible' experiences reported",
-        "Features locked behind Zhima Credit levels needing months of consistent use",
-        "Zhima Credit often not accepted for deposit-free rentals"
-      ],
-      "redFlags": [],
-      "verdict": "Wallet works for tourists, but its credit-score feature (Zhima) is gated, slow to build and rarely useful to foreigners."
-    },
-    {
-      "slug": "cred",
-      "uxScore": 8,
-      "confirmed": [
-        "Bill reminders and rewards useful for many long-time users"
-      ],
-      "uxFailures": [
-        "Payments sometimes fail after money left the user's account, causing late fees and CIBIL drops",
-        "Loan closure only via app; no foreclosure letters issued",
-        "Mandatory email access widely called unnecessary and invasive"
-      ],
-      "redFlags": [
-        "Payment failures damaging users' credit scores reported in multiple threads",
-        "Invasive email inbox access criticized across threads"
-      ],
-      "verdict": "Polished rewards app, but payment failures that damage CIBIL scores and invasive email access push users to quit."
-    },
-    {
-      "slug": "freecharge",
-      "uxScore": 9,
-      "confirmed": [
-        "Core UPI, recharges and bill pay work routinely for most users"
-      ],
-      "uxFailures": [
-        "Failed-transaction refunds took a month of follow-ups",
-        "Credit-score check feature has no visible user discussion"
-      ],
-      "redFlags": [],
-      "verdict": "Functional Axis-owned wallet; complaints center on slow refunds and weak support; score feature unproven by users."
-    },
-    {
-      "slug": "clearscore",
-      "uxScore": 13,
-      "confirmed": [
-        "Free score and report access works as promised, no paywall",
-        "Pre-approved offers shown without a hard search",
-        "Support follows bureau issues through to resolution"
-      ],
-      "uxFailures": [
-        "Score updates stuck at 'updates in 1 day' for days; data months stale",
-        "Shows credit card offers users are then told they are not eligible for",
-        "Website redesign called unusable; users switched apps"
-      ],
-      "redFlags": [
-        "Stale or misleading score data reported across Google Play, App Store and Reddit",
-        "Spam calls and SMS after signup (r/PersonalFinanceZA)"
-      ],
-      "verdict": "Real free score access, but stale data, ineligible offers and spam calls make it feel like an ad storefront."
-    },
-    {
-      "slug": "aura",
-      "uxScore": 12,
-      "confirmed": [
-        "Credit alerts fast, often arrive alongside bank notifications",
-        "Helps track rating and get report errors fixed",
-        "Support walks users through setup in detail"
-      ],
-      "uxFailures": [
-        "Yearly auto-renewal of a 'lifetime membership' users say they never authorized",
-        "Cancellation fights, forced account closure and partial refunds after bank dispute",
-        "Dark web monitoring missed a real breach the user learned of from Experian"
-      ],
-      "redFlags": [
-        "Unauthorized-looking renewal charges plus broken cancellation cited on Reddit and Trustpilot"
-      ],
-      "verdict": "Alerts and monitoring work well, but billing disputes, forced closures and an unpaid theft claim erode trust."
-    },
-    {
-      "slug": "meineschufa",
-      "uxScore": 11,
-      "confirmed": [
-        "App called clear and transparent; new score easier to follow",
-        "Now shows historical data and score explanations"
-      ],
-      "uxFailures": [
-        "New score model left consumers rated worse than expected; confusion reported",
-        "Current everyday SCORE only in paid packages"
-      ],
-      "redFlags": [],
-      "verdict": "Official bureau app is clearer now, but consumer groups report surprising score drops under the new model."
-    },
-    {
-      "slug": "identity-guard",
-      "uxScore": 6,
-      "confirmed": [
-        "Three-bureau monitoring works for basic tracking per mixed reviews"
-      ],
-      "uxFailures": [
-        "Cancel button errors out; must call to cancel; online requests ignored",
-        "Billed again six months after the cancelled account was deleted",
-        "Alerts described as utterly useless by users"
-      ],
-      "redFlags": [
-        "Re-billing after cancellation reported on Reddit and WalletHub",
-        "Phone-only cancellation; online cancels 'after cancel date' still billed"
-      ],
-      "verdict": "Monitoring exists but cancellation is a fight: broken web cancel, ignored requests, re-billing after cancellation."
-    },
-    {
-      "slug": "up-by-experian",
-      "uxScore": 8,
-      "confirmed": [
-        "Free FICO score and report access works as promised",
-        "Boost does add utility, phone and streaming payments to the Experian score"
-      ],
-      "uxFailures": [
-        "Boost gains reversed within 72 hours; score dropped more than it rose",
-        "Boost affects only one FICO 8 Experian score, not the scores lenders pull",
-        "Aggressive upselling of paid subscriptions throughout the free app"
-      ],
-      "redFlags": [
-        "Predatory upselling and 'scam' accusations across multiple r/CRedit threads",
-        "Boost-driven approvals disputed by lender-side users"
-      ],
-      "verdict": "Real free FICO access, but Boost gains are cosmetic and reversible, with relentless paid upselling users call predatory."
-    }
-  ],
-  "gaps": [
-    "billbuddy"
-  ]
+ "slug": "top-best-credit-score-apps",
+ "apps": [
+  {
+   "slug": "anyfin",
+   "uxScore": 14,
+   "confirmed": [
+    "Fast application; invoices correct every month; support quick",
+    "Trustpilot 4.7/5 across ~4,100 reviews; replies to most negative reviews within a week",
+    "App simplifies repayment and lets users pay off early at their own pace"
+   ],
+   "uxFailures": [
+    "Only useful if existing loan rates are high; credit-score feature barely discussed by users"
+   ],
+   "redFlags": [],
+   "verdict": "Well-regulated refinancer with solid reviews; thin Reddit data and minimal user evidence for its credit-score feature."
+  },
+  {
+   "slug": "bilt-rewards",
+   "uxScore": 10,
+   "confirmed": [
+    "Core rent-points value still defended by users",
+    "Store rating 4.85 across 236k ratings on a 1M+ user base"
+   ],
+   "uxFailures": [
+    "Android app broken for many users; workaround is the website",
+    "Login lockouts up to 36 days with canned 'engineering is on it' replies",
+    "Bilt 2.0 migration called a disaster; new rent payment flow described as vague"
+   ],
+   "redFlags": [
+    "70 regulator complaints filed in one month; users cite structural problems",
+    "1% foreign transaction fee charged contrary to no-fee expectations"
+   ],
+   "verdict": "Rent-points value persists, but app instability, messy 2.0 migration and rising regulator complaints make it rocky."
+  },
+  {
+   "slug": "step",
+   "uxScore": 12,
+   "confirmed": [
+    "Safe, no-fee starter account; can't overspend; parents value oversight",
+    "Some users report 700+ scores built before turning 18"
+   ],
+   "uxFailures": [
+    "Credit building largely cosmetic: issuers mostly ignore the tradeline in real decisions",
+    "Not a real credit card: can't graduate to unsecured or get limit increases",
+    "Backing bank Evolve has a mixed reputation after the Synapse meltdown"
+   ],
+   "redFlags": [],
+   "verdict": "Good teen banking app, but headline credit building may not count with real lenders; treat claims with caution."
+  },
+  {
+   "slug": "esusu",
+   "uxScore": 9,
+   "confirmed": [
+    "Free for renters via property managers; reports rent to all three bureaus",
+    "Some users see the rent tradeline appear as promised"
+   ],
+   "uxFailures": [
+    "Auto-enrolled by landlords without clear consent; new tradeline initially dropped scores",
+    "Some users see no score benefit even after three years of reporting",
+    "Opt-out slow or unclear in some cases"
+   ],
+   "redFlags": [
+    "Enrollment without tenant consent reported by multiple renters"
+   ],
+   "verdict": "Rent reporting works when lenders use rental data, but surprise enrollment and no-effect cases are common."
+  },
+  {
+   "slug": "totallymoney",
+   "uxScore": 14,
+   "confirmed": [
+    "Free live TransUnion score and report as promised; no paywall",
+    "App highly rated: 4.8/5 from ~8,700 App Store ratings",
+    "Borrowing Power score found useful for tracking credit health"
+   ],
+   "uxFailures": [
+    "Score differs from Experian or Equifax apps, confusing users about which is 'real'"
+   ],
+   "redFlags": [],
+   "verdict": "Solid free UK score app; users remember it is one bureau's number, not what lenders decide on."
+  },
+  {
+   "slug": "koho",
+   "uxScore": 10,
+   "confirmed": [
+    "Some users rebuilt credit and later got approved for real cards",
+    "CDIC-insured and considered safe as a financial product"
+   ],
+   "uxFailures": [
+    "Score dropped 50 points overnight; late payments reported even 1 day late",
+    "Credit-building fee (~$7/mo) widely called not worth it; support called poor",
+    "Aggressive upselling targeted at vulnerable users"
+   ],
+   "redFlags": [
+    "Overnight 50-point score drop from credit building cited in PSA threads",
+    "Aggressive upselling of unneeded products reported in multiple threads"
+   ],
+   "verdict": "Works for rebuilding credit for some, but reporting quirks, fees and aggressive upselling polarize Reddit."
+  },
+  {
+   "slug": "tandem-bank",
+   "uxScore": 10,
+   "confirmed": [
+    "Some users got cards in days with in-app support replies within 24h",
+    "FSCS protection confirmed; free accounts"
+   ],
+   "uxFailures": [
+    "Balances don't update properly; unaccounted amounts appear",
+    "Pending and completed transactions merged, hard to reconcile",
+    "Support slow: email delays and hard to reach by phone"
+   ],
+   "redFlags": [],
+   "verdict": "Basic but workable bank app; balance bugs and weak support dominate reviews; score feature barely discussed."
+  },
+  {
+   "slug": "flex",
+   "uxScore": 7,
+   "confirmed": [
+    "When it works, rent gets paid on time and users find it convenient"
+   ],
+   "uxFailures": [
+    "Flex withdrew money but failed to pay rent, leaving users with late fees",
+    "Payments lost with no record despite a paper trail; users call it predatory",
+    "App outages on rent days block second-half payments; 3-day notices resulted",
+    "Users report $15/mo plus fees, higher than advertised pricing"
+   ],
+   "redFlags": [
+    "Taking payment without paying rent reported across Reddit and BBB",
+    "Refunds refused even when Flex fails to process rent"
+   ],
+   "verdict": "Convenient when working, but payment failures leave users with late fees, ignored refunds and eviction risk."
+  },
+  {
+   "slug": "billbuddy",
+   "uxScore": 10,
+   "confirmed": [],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "No independent user reviews found; the app is new with no ratings. Credit-score feature claims are unverified."
+  },
+  {
+   "slug": "boom",
+   "uxScore": 11,
+   "confirmed": [
+    "Setup fast; rent verified from bank data in about 48 hours",
+    "Store users report visible score gains within months"
+   ],
+   "uxFailures": [
+    "Rent reported as a 'loan' with one payment made, hurting one user's profile",
+    "Opt-out described as horrendously difficult"
+   ],
+   "redFlags": [
+    "Hard opt-out plus enrollment without clear consent (Trustpilot)"
+   ],
+   "verdict": "Easy rent reporting with real gains for most, but misreporting risk and a difficult opt-out are real downsides."
+  },
+  {
+   "slug": "moneypatrol",
+   "uxScore": 9,
+   "confirmed": [
+    "Multi-aggregator account syncing praised by some users"
+   ],
+   "uxFailures": [
+    "Transactions fail to post or duplicate; app called buggy (App Store 2.8/5)",
+    "No user guide or documentation; support called awful",
+    "Advertised credit-score feature has no visible user experience; 'free' plan unclear"
+   ],
+   "redFlags": [],
+   "verdict": "Mixed budget tracker with bug and sync complaints; its advertised credit-score feature has no visible user experience."
+  },
+  {
+   "slug": "spring-financial",
+   "uxScore": 5,
+   "confirmed": [],
+   "uxFailures": [
+    "Foundation sold like a loan but is a credit-builder plan; users paid expecting cash",
+    "Foundation appears as an installment loan without disbursed money, damaging credit reports",
+    "Refunds described as nearly impossible after sign-up"
+   ],
+   "redFlags": [
+    "Misleading sales tactics alleged across multiple Reddit threads",
+    "Relentless collections; one user changed bank accounts to escape contact",
+    "Hard credit checks allegedly pulled without consent"
+   ],
+   "verdict": "Reddit heavily negative: users feel tricked into credit-builder plans they thought were loans, with damaged credit."
+  },
+  {
+   "slug": "earnin",
+   "uxScore": 12,
+   "confirmed": [
+    "Advances arrive fast; users call it a lifesaver between paychecks",
+    "Free if you do not tip; tipping is voluntary",
+    "Easy repayment and repeat borrowing within a period"
+   ],
+   "uxFailures": [
+    "Repayments pulled days before payday, overdrawing user accounts",
+    "Fee raised from $2.99 to $4.99 without warning while still asking for tips",
+    "Pay period max cut suddenly from $250 to $50 for on-time users"
+   ],
+   "redFlags": [
+    "Early debits before payday acknowledged by support without explanation (two sources)",
+    "Weak support: early-debit answers amount to 'sorry', honesty questioned"
+   ],
+   "verdict": "Useful between paychecks and free if untipped, but early debits, surprise fee hikes and arbitrary limit cuts recur."
+  },
+  {
+   "slug": "alipay",
+   "uxScore": 9,
+   "confirmed": [
+    "Payments generally work with linked Visa/Mastercard for travelers"
+   ],
+   "uxFailures": [
+    "Risk-management checks block payments for foreign users; 'terrible' experiences reported",
+    "Features locked behind Zhima Credit levels needing months of consistent use",
+    "Zhima Credit often not accepted for deposit-free rentals"
+   ],
+   "redFlags": [],
+   "verdict": "Wallet works for tourists, but its credit-score feature (Zhima) is gated, slow to build and rarely useful to foreigners."
+  },
+  {
+   "slug": "cred",
+   "uxScore": 8,
+   "confirmed": [
+    "Bill reminders and rewards useful for many long-time users"
+   ],
+   "uxFailures": [
+    "Payments sometimes fail after money left the user's account, causing late fees and CIBIL drops",
+    "Loan closure only via app; no foreclosure letters issued",
+    "Mandatory email access widely called unnecessary and invasive"
+   ],
+   "redFlags": [
+    "Payment failures damaging users' credit scores reported in multiple threads",
+    "Invasive email inbox access criticized across threads"
+   ],
+   "verdict": "Polished rewards app, but payment failures that damage CIBIL scores and invasive email access push users to quit."
+  },
+  {
+   "slug": "freecharge",
+   "uxScore": 9,
+   "confirmed": [
+    "Core UPI, recharges and bill pay work routinely for most users"
+   ],
+   "uxFailures": [
+    "Failed-transaction refunds took a month of follow-ups",
+    "Credit-score check feature has no visible user discussion"
+   ],
+   "redFlags": [],
+   "verdict": "Functional Axis-owned wallet; complaints center on slow refunds and weak support; score feature unproven by users."
+  },
+  {
+   "slug": "clearscore",
+   "uxScore": 13,
+   "confirmed": [
+    "Free score and report access works as promised, no paywall",
+    "Pre-approved offers shown without a hard search",
+    "Support follows bureau issues through to resolution"
+   ],
+   "uxFailures": [
+    "Score updates stuck at 'updates in 1 day' for days; data months stale",
+    "Shows credit card offers users are then told they are not eligible for",
+    "Website redesign called unusable; users switched apps"
+   ],
+   "redFlags": [
+    "Stale or misleading score data reported across Google Play, App Store and Reddit",
+    "Spam calls and SMS after signup (r/PersonalFinanceZA)"
+   ],
+   "verdict": "Real free score access, but stale data, ineligible offers and spam calls make it feel like an ad storefront."
+  },
+  {
+   "slug": "aura",
+   "uxScore": 12,
+   "confirmed": [
+    "Credit alerts fast, often arrive alongside bank notifications",
+    "Helps track rating and get report errors fixed",
+    "Support walks users through setup in detail"
+   ],
+   "uxFailures": [
+    "Yearly auto-renewal of a 'lifetime membership' users say they never authorized",
+    "Cancellation fights, forced account closure and partial refunds after bank dispute",
+    "Dark web monitoring missed a real breach the user learned of from Experian"
+   ],
+   "redFlags": [
+    "Unauthorized-looking renewal charges plus broken cancellation cited on Reddit and Trustpilot"
+   ],
+   "verdict": "Alerts and monitoring work well, but billing disputes, forced closures and an unpaid theft claim erode trust."
+  },
+  {
+   "slug": "meineschufa",
+   "uxScore": 11,
+   "confirmed": [
+    "App called clear and transparent; new score easier to follow",
+    "Now shows historical data and score explanations"
+   ],
+   "uxFailures": [
+    "New score model left consumers rated worse than expected; confusion reported",
+    "Current everyday SCORE only in paid packages"
+   ],
+   "redFlags": [],
+   "verdict": "Official bureau app is clearer now, but consumer groups report surprising score drops under the new model."
+  },
+  {
+   "slug": "identity-guard",
+   "uxScore": 6,
+   "confirmed": [
+    "Three-bureau monitoring works for basic tracking per mixed reviews"
+   ],
+   "uxFailures": [
+    "Cancel button errors out; must call to cancel; online requests ignored",
+    "Billed again six months after the cancelled account was deleted",
+    "Alerts described as utterly useless by users"
+   ],
+   "redFlags": [
+    "Re-billing after cancellation reported on Reddit and WalletHub",
+    "Phone-only cancellation; online cancels 'after cancel date' still billed"
+   ],
+   "verdict": "Monitoring exists but cancellation is a fight: broken web cancel, ignored requests, re-billing after cancellation."
+  },
+  {
+   "slug": "up-by-experian",
+   "uxScore": 8,
+   "confirmed": [
+    "Free FICO score and report access works as promised",
+    "Boost does add utility, phone and streaming payments to the Experian score"
+   ],
+   "uxFailures": [
+    "Boost gains reversed within 72 hours; score dropped more than it rose",
+    "Boost affects only one FICO 8 Experian score, not the scores lenders pull",
+    "Aggressive upselling of paid subscriptions throughout the free app"
+   ],
+   "redFlags": [
+    "Predatory upselling and 'scam' accusations across multiple r/CRedit threads",
+    "Boost-driven approvals disputed by lender-side users"
+   ],
+   "verdict": "Real free FICO access, but Boost gains are cosmetic and reversible, with relentless paid upselling users call predatory."
+  },
+  {
+   "slug": "moneyview",
+   "uxScore": 10,
+   "confirmed": [
+    "Free monthly CIBIL score and report verified on the vendor's own pages; 10M+ user base"
+   ],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "Free score feature verified at scale, but no independent UX audit of score accuracy yet; score sits inside a personal-loan funnel."
+  }
+ ],
+ "gaps": [
+  "billbuddy"
+ ]
 }

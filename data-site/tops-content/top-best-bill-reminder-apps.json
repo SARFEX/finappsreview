@@ -1,25 +1,33 @@
 {
  "slug": "top-best-bill-reminder-apps",
- "title": "Best Bill Reminder Apps 2026: Wallos, Chronicle, Billiant",
- "description": "The best bill reminder apps in 2026, re-ranked by the v3 method and a real-user UX audit: Wallos, Chronicle and Billiant lead on reminders that arrive.",
+ "title": "Best Bill Reminder Apps 2026: Chronicle, Wallos, Billiant",
+ "description": "The best bill reminder apps in 2026, re-ranked by the v3 method and a real-user UX audit: Chronicle, Wallos and Billiant lead on reminders that arrive.",
  "intro": "A bill reminder app has one job: warn you before a due date lands — rent, utilities, subscriptions, loans, credit cards — so the charge never becomes a late fee or a dinged credit score. The right choice depends on how much of the work you want automated: some apps read bills straight out of your email inbox or linked bank accounts, others expect you to enter every bill by hand and simply refuse to let you forget it, and one entry here runs on your own server entirely.\n\nScoring adds six v3 factors. Here the reminder function is the heart of purpose fit — bill and recurring-payment alerts decide as many as 40 points — and device support, honest pricing, active maintenance and privacy complete the base. A fifth of every score is decided by a UX audit of real user reviews, checking whether alerts actually arrive, what else works, and what does not, including hazards such as warnings that never fire or surprise charges.\n\nThe 0–100 result, with the audited UX figure standing in for the base estimate, fixes the order; documented failures subtract, and apps whose alerts or account access fail outright are left unranked. Payment-demand breakdowns for subscribers, renewal prices that jump and closures nobody explains all count against an entry and appear in its 'lacked' note, so you can see both sides before installing anything. Other sites' roundup articles were used only to find candidates, never to score them.",
- "why": "This top covers apps whose job is telling you a bill is due before the charge hits, drawn from the catalog's billReminders pool and ranked by the v3 factor sum with the real-user UX score replacing the base estimate. Apps with systemic failures documented in the audit are excluded outright — Wallet's paid bank sync 'genuinely unusable' with bill reminders missing or duplicated on iOS, Bluevine's sudden business-account closures, MODO's checkout-time QR failures — and red flags such as Bobby's undelivered reminders or Simplifi's renewal price jump demote entries and surface in their 'lacked' notes. Unverified candidates keep their base UX estimate but rank below apps whose reminder behavior real users actually confirmed, and external roundups were consulted for candidates only, never scored.",
+ "why": "This top covers apps whose job is telling you a bill is due before the charge hits, drawn from the catalog's billReminders pool and ranked by the v3 factor sum with the real-user UX score replacing the base estimate. Apps with systemic failures documented in the audit are excluded outright — Wallet's paid bank sync 'genuinely unusable' with bill reminders missing or duplicated on iOS, Bluevine's sudden business-account closures, MODO's checkout-time QR failures — and red flags such as Simplifi's renewal price jump demote entries and surface in their 'lacked' notes. Bobby was removed outright: its reminders repeatedly failed to arrive, including for paying users — the exact failure this page exists to avoid. Unverified candidates keep their base UX estimate but rank below apps whose reminder behavior real users actually confirmed, and external roundups were consulted for candidates only, never scored.",
  "order": [
-  "wallos",
   "chronicle",
+  "wallos",
   "billiant",
+  "timelybills",
+  "quicken-simplifi",
   "kebo",
-  "fingrom",
+  "monarch-money",
+  "homebudget",
   "money-flow",
   "outflow",
-  "homebudget",
-  "timelybills",
-  "monarch-money",
-  "quicken-simplifi",
-  "rocket-money",
-  "bobby"
+  "rocket-money"
  ],
  "top3": [
+  {
+   "slug": "chronicle",
+   "whyHere": "Chronicle takes first place as a confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
+   "strengths": [
+    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
+    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
+    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
+   ],
+   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
+  },
   {
    "slug": "wallos",
    "whyHere": "Wallos is the audit's co-leader (14/20 UX) and the only free, open-source option real users enthusiastically vouch for: an r/selfhosted favorite — 'easily the best subscription tracker for me' dockerized — with active development (v2.0 added multi-user support). You deploy it on your own server and get subscriptions with categories and billing dates, a payment calendar, spending statistics, and notifications by email, Telegram, Discord, Pushover, Gotify or webhooks. Multi-currency works with Fixer API rates, family members are supported, and the responsive web UI works in a phone browser — with subscription entries manual, since there is no bank sync.",
@@ -29,16 +37,6 @@
     "Multi-currency with Fixer API rates, family member support, and a responsive web UI for mobile use"
    ],
    "lacked": "It requires a server (Docker, or PHP 8.3 with the required extensions behind NGINX/Apache) and self-applied updates — no native mobile app, no bank sync, and no store ratings to fall back on."
-  },
-  {
-   "slug": "chronicle",
-   "whyHere": "Chronicle is the second confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
-   "strengths": [
-    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
-    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
-    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
-   ],
-   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
   },
   {
    "slug": "billiant",
@@ -53,6 +51,16 @@
  ],
  "apps": [
   {
+   "slug": "chronicle",
+   "whyHere": "Chronicle takes first place as a confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
+   "strengths": [
+    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
+    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
+    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
+   ],
+   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
+  },
+  {
    "slug": "wallos",
    "whyHere": "Wallos is the audit's co-leader (14/20 UX) and the only free, open-source option real users enthusiastically vouch for: an r/selfhosted favorite — 'easily the best subscription tracker for me' dockerized — with active development (v2.0 added multi-user support). You deploy it on your own server and get subscriptions with categories and billing dates, a payment calendar, spending statistics, and notifications by email, Telegram, Discord, Pushover, Gotify or webhooks. Multi-currency works with Fixer API rates, family members are supported, and the responsive web UI works in a phone browser — with subscription entries manual, since there is no bank sync.",
    "strengths": [
@@ -61,16 +69,6 @@
     "Multi-currency with Fixer API rates, family member support, and a responsive web UI for mobile use"
    ],
    "lacked": "It requires a server (Docker, or PHP 8.3 with the required extensions behind NGINX/Apache) and self-applied updates — no native mobile app, no bank sync, and no store ratings to fall back on."
-  },
-  {
-   "slug": "chronicle",
-   "whyHere": "Chronicle is the second confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
-   "strengths": [
-    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
-    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
-    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
-   ],
-   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
   },
   {
    "slug": "billiant",
@@ -83,6 +81,26 @@
    "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
   },
   {
+   "slug": "timelybills",
+   "whyHere": "TimelyBills is the most dedicated bill reminder in the ranking: an Android and iOS bill and budget manager whose stated premise is reminding you to pay bills, subscriptions, rent and loans, trusted by 1M+ users with 4.7 on Google Play across roughly 38,000 ratings and a developer who actively responds to reviews (12/20 audited UX). Smart reminders fire ahead of due dates, with personal and family budgets, goals, subscription tracking and an AI assistant around them, and the premium ladder is cheap — Basic $0.99/month, Pro $1.99/month, Pro Plus $5.99/month or $39.99/year. The audit's caveats: multi-device sync bugs are the most-cited problem among long-term users, and individual Google Play reviews report notification reliability issues — a real concern for a reminder app.",
+   "strengths": [
+    "Dedicated bill due-date alerts trusted by 1M+ users; 4.7 Google Play across ~38,000 ratings with a responsive developer",
+    "Smart reminders ahead of due dates plus personal and family budgets, goals, subscription tracking and an AI assistant",
+    "Cheap premium ladder: $0.99–$5.99/month tiers or $39.99/year"
+   ],
+   "lacked": "Multi-device sync bugs are the most-cited complaint among long-term users, and individual reviews report reminders not always arriving — the one thing a bill reminder must do."
+  },
+  {
+   "slug": "quicken-simplifi",
+   "whyHere": "Quicken Simplifi carries the best audited UX of the bank-synced entries (13/20): users since the Mint shutdown call it 'not flashy but super solid', and its spending plan forecasts upcoming bills — rated above YNAB and Monarch — with recurring bills running as grouped reminders 'so you never miss a payment' and Bill Connect keeping them updated. It syncs more than 14,000 banks and investment platforms and is the cheapest paid entry: $3.99/month for the first year when ordered directly from Quicken (offer recorded as valid through November 29, 2026, 11:59 PT), with no free plan or trial — a 30-day money-back guarantee stands in. The audit's red flag lands on renewals: the price jumps roughly 50% after the promo year, one user's refund bounced between Google and Quicken, and resetting broken connections cost another user most of their historical data.",
+   "strengths": [
+    "Recurring bills as grouped reminders fed by a spending plan that forecasts upcoming bills — rated above YNAB and Monarch",
+    "Cheapest bank-synced entry: $3.99/month for the first year (offer valid through November 29, 2026), with 14,000+ connected institutions",
+    "13/20 audited UX: 'not flashy but super solid' per Mint-era migrants"
+   ],
+   "lacked": "Connections to some banks break and stay broken (Vanguard, TIAA unresolved for 6+ months; Canadian banks not working as advertised), a connection reset wiped most of one user's history, and renewal jumps about 50% after the promo year with refunds bounced between Google and Quicken."
+  },
+  {
    "slug": "kebo",
    "whyHere": "Kebo has the cleanest audit record among the freemium picks (13/20 with zero documented failures or red flags): store reviewers call the free version genuinely useful without heavy restrictions, and reminder notifications get credit for keeping daily expense logging on track. It is built for Latin America — all accounts (cash, cards, bank) in one register, budgets with real-time progress, and KeboWise AI explaining your spending — on Android and iOS, with Kebo Plus at €3.99/month or €34.99/year (Spanish App Store reference prices) after 7 free days. The app is open source and early, which is both the appeal and the risk.",
    "strengths": [
@@ -93,14 +111,24 @@
    "lacked": "It is Android and iOS only with a Latin-American focus (interface in Spanish, English or Portuguese), Kebo Plus pricing is regional (€3.99/month or €34.99/year on the Spanish App Store), and bank sync support is unconfirmed."
   },
   {
-   "slug": "fingrom",
-   "whyHere": "Fingrom posts the highest factor sum in the pool (86.5) and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS — as a free, open-source financial app with no ads and no limits: accounts, budgets, recurring payments, goals, multi-currency, crypto support, cashflow projection and offline mode, with bill reminders among the tracked flows. What it does not have is evidence: the UX audit found no independent user feedback at all, so its 8/20 base UX estimate — the second-lowest in the pool — stands unverified. It holds a mid-table slot on facts rather than on proven everyday experience.",
+   "slug": "monarch-money",
+   "whyHere": "Monarch Money wraps bill reminders in the fullest financial picture here (12/20 audited UX): upcoming payments sit on a calendar color-coded by category, with alerts you can schedule ahead of each due date, alongside budgets, goals, net worth, investment tracking and shared access — and the audit confirms real savings, one user having found unused charges and recovered $500 in three months. Mint migrants call it 'everything Mint should have been' and stay. But the audit documents bank connections that break constantly (reconnects, nightly 2FA texts, Fidelity dead for over a year) and bills that integrate poorly with the monthly budget, while red flags note export lock-in — moving data out is 'a horrendous task' — and price as the top complaint: $14.99/month or $99.99/year for Core, $199.99/year for Plus, after a 7-day trial.",
    "strengths": [
-    "Free, open source, no ads and no limits, on six platforms: Windows, macOS, Linux, web, Android and iOS",
-    "Bill reminders plus budgeting, recurring payments, goals, multi-currency, crypto support, cashflow projection and offline mode",
-    "Strong privacy factor for a free tool (3.5/5 on the pool breakdown)"
+    "Bill reminders on a calendar of upcoming payments, with alerts settable ahead of each due date, inside the widest toolkit in the ranking",
+    "Confirmed real savings: users report finding unused charges and refunds — $500 in one three-month example",
+    "Best-regarded Mint replacement; 4.89 on the App Store across 116,321 ratings"
    ],
-   "lacked": "No independent user reviews exist — the audit could not confirm reminders, sync or everyday usability, and its base UX estimate is near the bottom of the pool."
+   "lacked": "Bank connections break constantly (nightly 2FA prompts, Fidelity dead for a year), bill and debt-payoff tracking sits awkwardly with the budget, exporting your data is 'a horrendous task', and $99.99–$199.99/year after a 7-day trial is the audit's top complaint."
+  },
+  {
+   "slug": "homebudget",
+   "whyHere": "HomeBudget is the long-running household option (11/20 audited UX): long-term users call it the 'best budget app' for a simple-but-powerful bill workflow — expenses, income, bills to pay and account balances with category budgets — at a one-time $4.99 per platform (HomeBudget with Sync on iOS, iPadOS, Android, macOS and Windows) with a free Lite version and no subscription. Its differentiator is Family Sync, automatic data exchange between partners' devices, which is instant when it works. The audit's most common complaint, ironically, is that sync fails often enough to undercut the 'with Sync' branding, and each platform is sold separately, so couples end up buying multiple times.",
+   "strengths": [
+    "One-time $4.99 per platform with a free Lite version — no subscription — across iOS, iPadOS, Android, macOS and Windows",
+    "Complete household bill workflow: expenses, income, bills to pay, balances and category budgets",
+    "Family Sync keeps partners' devices on the same numbers — instant when it works, per long-term users"
+   ],
+   "lacked": "Sync failures are the most common complaint despite the 'with Sync' branding, and per-platform pricing means a couple tracking shared bills pays several times over."
   },
   {
    "slug": "money-flow",
@@ -123,46 +151,6 @@
    "lacked": "User feedback is too sparse to confirm reliability, the free tier caps at 5 subscriptions, and it is locked to the Apple ecosystem."
   },
   {
-   "slug": "homebudget",
-   "whyHere": "HomeBudget is the long-running household option (11/20 audited UX): long-term users call it the 'best budget app' for a simple-but-powerful bill workflow — expenses, income, bills to pay and account balances with category budgets — at a one-time $4.99 per platform (HomeBudget with Sync on iOS, iPadOS, Android, macOS and Windows) with a free Lite version and no subscription. Its differentiator is Family Sync, automatic data exchange between partners' devices, which is instant when it works. The audit's most common complaint, ironically, is that sync fails often enough to undercut the 'with Sync' branding, and each platform is sold separately, so couples end up buying multiple times.",
-   "strengths": [
-    "One-time $4.99 per platform with a free Lite version — no subscription — across iOS, iPadOS, Android, macOS and Windows",
-    "Complete household bill workflow: expenses, income, bills to pay, balances and category budgets",
-    "Family Sync keeps partners' devices on the same numbers — instant when it works, per long-term users"
-   ],
-   "lacked": "Sync failures are the most common complaint despite the 'with Sync' branding, and per-platform pricing means a couple tracking shared bills pays several times over."
-  },
-  {
-   "slug": "timelybills",
-   "whyHere": "TimelyBills is the most dedicated bill reminder in the ranking: an Android and iOS bill and budget manager whose stated premise is reminding you to pay bills, subscriptions, rent and loans, trusted by 1M+ users with 4.7 on Google Play across roughly 38,000 ratings and a developer who actively responds to reviews (12/20 audited UX). Smart reminders fire ahead of due dates, with personal and family budgets, goals, subscription tracking and an AI assistant around them, and the premium ladder is cheap — Basic $0.99/month, Pro $1.99/month, Pro Plus $5.99/month or $39.99/year. The audit's caveats: multi-device sync bugs are the most-cited problem among long-term users, and individual Google Play reviews report notification reliability issues — a real concern for a reminder app.",
-   "strengths": [
-    "Dedicated bill due-date alerts trusted by 1M+ users; 4.7 Google Play across ~38,000 ratings with a responsive developer",
-    "Smart reminders ahead of due dates plus personal and family budgets, goals, subscription tracking and an AI assistant",
-    "Cheap premium ladder: $0.99–$5.99/month tiers or $39.99/year"
-   ],
-   "lacked": "Multi-device sync bugs are the most-cited complaint among long-term users, and individual reviews report reminders not always arriving — the one thing a bill reminder must do."
-  },
-  {
-   "slug": "monarch-money",
-   "whyHere": "Monarch Money wraps bill reminders in the fullest financial picture here (12/20 audited UX): upcoming payments sit on a calendar color-coded by category, with alerts you can schedule ahead of each due date, alongside budgets, goals, net worth, investment tracking and shared access — and the audit confirms real savings, one user having found unused charges and recovered $500 in three months. Mint migrants call it 'everything Mint should have been' and stay. But the audit documents bank connections that break constantly (reconnects, nightly 2FA texts, Fidelity dead for over a year) and bills that integrate poorly with the monthly budget, while red flags note export lock-in — moving data out is 'a horrendous task' — and price as the top complaint: $14.99/month or $99.99/year for Core, $199.99/year for Plus, after a 7-day trial.",
-   "strengths": [
-    "Bill reminders on a calendar of upcoming payments, with alerts settable ahead of each due date, inside the widest toolkit in the ranking",
-    "Confirmed real savings: users report finding unused charges and refunds — $500 in one three-month example",
-    "Best-regarded Mint replacement; 4.89 on the App Store across 116,321 ratings"
-   ],
-   "lacked": "Bank connections break constantly (nightly 2FA prompts, Fidelity dead for a year), bill and debt-payoff tracking sits awkwardly with the budget, exporting your data is 'a horrendous task', and $99.99–$199.99/year after a 7-day trial is the audit's top complaint."
-  },
-  {
-   "slug": "quicken-simplifi",
-   "whyHere": "Quicken Simplifi carries the best audited UX of the bank-synced entries (13/20): users since the Mint shutdown call it 'not flashy but super solid', and its spending plan forecasts upcoming bills — rated above YNAB and Monarch — with recurring bills running as grouped reminders 'so you never miss a payment' and Bill Connect keeping them updated. It syncs more than 14,000 banks and investment platforms and is the cheapest paid entry: $3.99/month for the first year when ordered directly from Quicken (offer recorded as valid through November 29, 2026, 11:59 PT), with no free plan or trial — a 30-day money-back guarantee stands in. The audit's red flag lands on renewals: the price jumps roughly 50% after the promo year, one user's refund bounced between Google and Quicken, and resetting broken connections cost another user most of their historical data.",
-   "strengths": [
-    "Recurring bills as grouped reminders fed by a spending plan that forecasts upcoming bills — rated above YNAB and Monarch",
-    "Cheapest bank-synced entry: $3.99/month for the first year (offer valid through November 29, 2026), with 14,000+ connected institutions",
-    "13/20 audited UX: 'not flashy but super solid' per Mint-era migrants"
-   ],
-   "lacked": "Connections to some banks break and stay broken (Vanguard, TIAA unresolved for 6+ months; Canadian banks not working as advertised), a connection reset wiped most of one user's history, and renewal jumps about 50% after the promo year with refunds bounced between Google and Quicken."
-  },
-  {
    "slug": "rocket-money",
    "whyHere": "Rocket Money is the only app here whose free plan officially includes bill reminders — the vendor's help center names them among the free core tools next to subscription tracking — and the audit confirms its recurring-charge detection works, with bill negotiation saving users real money on internet and other bills (11/20 audited UX). Premium is pay-what-you-want (typically $7–$14/month) with a 7-day trial, and bill negotiation became exclusive to the fixed $15/month Premium+ tier on November 2, 2026. Trust is what holds it back: the audit documents phantom subscriptions — charges shown that don't exist, sending users hunting already-cancelled bills — one-tap cancellation that is actually gated behind Premium, and persistent 'scam' distrust across Reddit threads because fees pull through the same account authorization that reads your transactions.",
    "strengths": [
@@ -171,29 +159,20 @@
     "Premium is pay-what-you-want (typically $7–$14/month) with a 7-day free trial"
    ],
    "lacked": "Phantom subscriptions waste your time, cancellation and negotiation sit behind ~$15/month tiers (Premium+ only since November 2, 2026), and persistent 'scam' distrust — fees pulled via the same authorization that reads your accounts — shadows the experience."
-  },
-  {
-   "slug": "bobby",
-   "whyHere": "Bobby closes the ranking as the beloved minimalist iPhone subscription tracker (4.75 across 8,029 App Store ratings, 12/20 audited UX): a tidy interface, manual entries stored locally or in your own iCloud, no bank connections, and cheap one-time Pro unlock packs ($0.99–$2.99 each on the US App Store) instead of a subscription. The audit's red flag is what holds it at the bottom: reminder notifications not delivered or simply stopping, reported by multiple separate users over years — including paying Pro users — while basics like iCloud sync, unlimited subscriptions and even dark mode sit behind the paywall. For a reminder app, undelivered reminders are the one failure that outweighs everything likable about it.",
-   "strengths": [
-    "Simple, tidy interface praised; no bank links — manual entries kept on-device or in personal iCloud",
-    "Pro is a cheap one-time purchase ($0.99–$2.99 per unlock pack on the US App Store), not a subscription; 4.75 across 8,029 App Store ratings"
-   ],
-   "lacked": "Reminder notifications have repeatedly failed to arrive — including for paying Pro users, per multiple reports over years — and iCloud sync, unlimited subscriptions and even dark mode are all paywalled."
   }
  ],
  "faq": [
   {
    "q": "What is the best free bill reminder app?",
-   "a": "Two answers depending on what 'free' means to you. Wallos is completely free and open source (GPL-3.0) and tops this ranking on audited UX — but you host it yourself on a server or in Docker. If you want a store app that installs and runs with zero setup, Billiant is free with no ads and no in-app purchases: it reads bills out of your email inbox and reminds you before due dates, though its user base is still small. Kebo's free tier is also confirmed genuinely usable without heavy restrictions."
+   "a": "Two answers depending on what 'free' means to you. Wallos is completely free and open source (GPL-3.0) and sits second on audited UX — but you host it yourself on a server or in Docker. If you want a store app that installs and runs with zero setup, Billiant is free with no ads and no in-app purchases: it reads bills out of your email inbox and reminds you before due dates, though its user base is still small. Kebo's free tier is also confirmed genuinely usable without heavy restrictions."
   },
   {
    "q": "Do I need to connect my bank account for bill reminders to work?",
-   "a": "No. Most of this ranking works without bank links: Chronicle, HomeBudget, Bobby and Money Flow are manual-entry trackers where you add each bill and get a warning before the due date, Wallos and Fingrom track everything you enter on your own server or device, and Billiant pulls bills from your email instead of a bank login. Bank-synced automation is the minority here — Monarch Money, Quicken Simplifi and Rocket Money — and the audit shows its trade-off: automatic detection, but connections that break and need reconnecting."
+   "a": "No. Most of this ranking works without bank links: Chronicle, HomeBudget and Money Flow are manual-entry trackers where you add each bill and get a warning before the due date, Wallos tracks everything you enter on your own server, and Billiant pulls bills from your email instead of a bank login. Bank-synced automation is the minority here — Monarch Money, Quicken Simplifi and Rocket Money — and the audit shows its trade-off: automatic detection, but connections that break and need reconnecting."
   },
   {
    "q": "Which bill reminder apps deliver notifications outside the app itself?",
-   "a": "Wallos is the most flexible: reminders go out by email, Telegram, Discord, Pushover, Gotify or webhooks — all without opening the app. Chronicle and HomeBudget send standard push notifications, though the audit notes Chronicle's macOS notifications require a manual 'Immediate Delivery' setup step first. TimelyBills sends due-date alerts to 1M+ users, but individual Google Play reviews report notification hiccups, and Bobby's reminders have repeatedly failed to arrive — including for paying users — which is why it ranks last."
+   "a": "Wallos is the most flexible: reminders go out by email, Telegram, Discord, Pushover, Gotify or webhooks — all without opening the app. Chronicle and HomeBudget send standard push notifications, though the audit notes Chronicle's macOS notifications require a manual 'Immediate Delivery' setup step first. TimelyBills sends due-date alerts to 1M+ users, but individual Google Play reviews report notification hiccups."
   },
   {
    "q": "Is a self-hosted bill tracker like Wallos hard to set up?",

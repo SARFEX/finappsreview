@@ -1,246 +1,256 @@
 {
-  "slug": "top-debt-payoff-apps-freemium",
-  "apps": [
-    {
-      "slug": "cashew",
-      "uxScore": 15,
-      "confirmed": [
-        "Premium features effectively free, payment optional - users call devs best of any app",
-        "Fast manual entry under a minute; easier than Excel spreadsheets",
-        "Flexible tracker: Google sync, browser access, spreadsheet import/export, no bank linking"
-      ],
-      "uxFailures": [
-        "Debt/lend tracking buggy: part of debt sometimes not deducted, no separate loans page",
-        "Past months' budget breakdown paywalled in Pro (~$20 lifetime), dated 2024 complaint",
-        "Goal setup confusing: adding income to a goal inflates balance, goal can go negative",
-        "App freezes on data export though export succeeds"
-      ],
-      "redFlags": [],
-      "verdict": "Users praise free premium access, fast manual entry and flexibility; debt/lend tracking unreliable, goal setup confusing, open-source trust doubted."
-    },
-    {
-      "slug": "pocketguard",
-      "uxScore": 12,
-      "confirmed": [
-        "Flexible personalization: custom categories, one-tap merchant tagging, transfer exclusion",
-        "Clear month-over-month category comparison; feature set liked even by critics"
-      ],
-      "uxFailures": [
-        "No monthly budget rollover: category trends limited to one-month snapshot",
-        "Stuck pending transactions for months skew all numbers; web login shows blank page",
-        "Sync glitch duplicates account and wipes months of categorization work"
-      ],
-      "redFlags": [
-        "Unrequested/failed-trial charges: 2026 App Store report of charge after deletion; subreddit refund thread"
-      ],
-      "verdict": "Good feature set and personalization, but bugs, weak support, sync data loss and unrequested-charge reports undermine trust in the paid tier."
-    },
-    {
-      "slug": "everydollar",
-      "uxScore": 13,
-      "confirmed": [
-        "Simple, intuitive interface keeps users consistent for years, simpler than YNAB",
-        "Paid bank sync pulls transactions in real time and builds budgeting habit"
-      ],
-      "uxFailures": [
-        "Unreliable bank sync: duplicates, disconnects, once-daily updates, no weekend sync",
-        "Linked accounts deleted after glitches; password reset needed almost every login",
-        "Past months locked from editing so late transactions land in wrong month",
-        "Premium subscribers report zero customer service; some switched to Monarch"
-      ],
-      "redFlags": [],
-      "verdict": "Split: simple interface and paid bank sync build discipline, but unreliable syncing, glitches and no support for paying users frustrate many."
-    },
-    {
-      "slug": "hunter-vault",
-      "uxScore": 14,
-      "confirmed": [
-        "RPG gamification (XP, quests) makes logging feel like a game and builds consistency",
-        "Clean UI; works locally with no signup and no bank linking"
-      ],
-      "uxFailures": [
-        "Card payment does not reduce the Raid debt tracker balance; some cannot find how to log payments",
-        "Budgets monthly-only; categories not personalized",
-        "Goal deposits deduct from bank ledger causing mismatch with real accounts",
-        "Broken home-screen widget; no overall dashboard of remaining funds"
-      ],
-      "redFlags": [
-        "Card payments not reducing tracked debt balance reported by two independent users"
-      ],
-      "verdict": "Gamification genuinely motivates consistency, but the debt tracker misses core scenarios (card payments) and the app is young with thin depth."
-    },
-    {
-      "slug": "ynab",
-      "uxScore": 15,
-      "confirmed": [
-        "Real debt payoff results: $70k student loans in 3 years, ~$39k reported by another user",
-        "Method changes money mindset; loyal users since 2014; fabulous customer service",
-        "Subscription pays for itself within a month in users' experience"
-      ],
-      "uxFailures": [
-        "Steep learning curve: users abandon setup after an hour; even tech-savvy confused",
-        "Variable income reportedly has no good handling path",
-        "No free tier at all - trial only, category mismatch for a freemium list"
-      ],
-      "redFlags": [],
-      "verdict": "Documented debt payoff wins and a loyal following, but steep learning curve, high price and no free tier weaken fit for a free-apps list."
-    },
-    {
-      "slug": "alzex-finance",
-      "uxScore": 13,
-      "confirmed": [
-        "Long-term users (up to 6 years PC-iPhone sync) call it complete and intuitive",
-        "Demo database helps beginners start home accounting"
-      ],
-      "uxFailures": [],
-      "redFlags": [],
-      "verdict": "Feedback is scarce but positive: long-term loyal users, good cross-device sync; no significant complaint threads surfaced anywhere."
-    },
-    {
-      "slug": "whizbudget",
-      "uxScore": 10,
-      "confirmed": [],
-      "uxFailures": [],
-      "redFlags": [],
-      "verdict": "Insufficient independent user feedback: only three Trustpilot reviews (4 stars), no Reddit threads found; claims unverified."
-    },
-    {
-      "slug": "fudget",
-      "uxScore": 14,
-      "confirmed": [
-        "Bare-bones simplicity loved: fast on-the-fly planning, 5-star support praise",
-        "Users returned to raise ratings after updates made app faster and smoother"
-      ],
-      "uxFailures": [
-        "Too basic for some: no categories, sync or reporting in free core, users outgrow it",
-        "A longtime user left seeking a richer alternative"
-      ],
-      "redFlags": [],
-      "verdict": "Beloved minimal planner that does exactly what it promises; users who need categories, sync or debt tools outgrow it quickly."
-    },
-    {
-      "slug": "money-manager-expense-budget",
-      "uxScore": 15,
-      "confirmed": [
-        "One of the most-recommended trackers on Reddit for offline, privacy-conscious budgeting",
-        "Generous free version with most features usable"
-      ],
-      "uxFailures": [
-        "Loud ads after every entry in free version annoy users into paying",
-        "Not intuitive at first; learning curve before it becomes a joy",
-        "Manual-entry habit fades: users quit after weeks and records get messy"
-      ],
-      "redFlags": [],
-      "verdict": "Widely recommended offline tracker with a generous free tier; loud per-entry ads and fading manual-logging habit are the main gripes."
-    },
-    {
-      "slug": "coinkeeper-2",
-      "uxScore": 14,
-      "confirmed": [
-        "Intuitive coin-drag interface called best and easiest finance app by reviewers",
-        "Free version usable for about half a year before users chose to upgrade"
-      ],
-      "uxFailures": [
-        "Recent versions unstable: random bugs in sync, currency settings and analytics"
-      ],
-      "redFlags": [],
-      "verdict": "Praised visual coin interface with a workable free tier, but stability has degraded recently with sync and analytics bugs."
-    },
-    {
-      "slug": "drebedengi",
-      "uxScore": 12,
-      "confirmed": [
-        "Family budgets kept for years; users find no real alternative",
-        "Auto expense recognition from push notifications valued"
-      ],
-      "uxFailures": [
-        "App Store user: paying while the app has not been updated for 2 years",
-        "No notification when card balance diverges from app data; slow SMS processing",
-        "Does not work in power-saving mode; limited budget and savings corrections"
-      ],
-      "redFlags": [],
-      "verdict": "Veteran family-budget tool loyalists like, but paying users complain of stagnation, flaky auto-import and no balance-mismatch alerts."
-    },
-    {
-      "slug": "suishouji",
-      "uxScore": 11,
-      "confirmed": [
-        "Professional bookkeeping with rich templates; ~96% positive reviews, 4.8 App Store",
-        "Multi-device sync and AI bookkeeping praised by long-time users"
-      ],
-      "uxFailures": [
-        "Cumbersome complexity even after redesigns; simpler rivals preferred",
-        "Reports of bookkeeping data loss in App Store reviews (Dec 2024)",
-        "Membership pricing leaves new users regretting subscription fees"
-      ],
-      "redFlags": [
-        "2020 P2P wealth products suspended redemptions; mass complaints over withheld principal",
-        "Independent data-loss reports in recent App Store reviews"
-      ],
-      "verdict": "The tracker itself is rated highly, but the company's 2020 P2P lending fallout and data-loss reports weigh heavily on trust."
-    },
-    {
-      "slug": "wallet-by-budgetbakers",
-      "uxScore": 11,
-      "confirmed": [
-        "Feature-rich with web app and lifetime license option; manual tracking experience loved"
-      ],
-      "uxFailures": [
-        "Bank sync errors, delays and lost transactions; threads dedicated to finding alternatives",
-        "Balances displayed with no corresponding transactions",
-        "Development stagnant, users question whether Premium is worth buying"
-      ],
-      "redFlags": [
-        "Paying users report bank sync broken for 2.5+ months with no fix from support",
-        "Long-time users (3+ years) report ignored bugs and unreachable support"
-      ],
-      "verdict": "Liked features and manual mode, but months-long paid sync failures and ignored support requests push users toward alternatives."
-    },
-    {
-      "slug": "kebo",
-      "uxScore": 10,
-      "confirmed": [],
-      "uxFailures": [],
-      "redFlags": [],
-      "verdict": "No organic user discussion found: only store listings and marketing; freemium and AI claims unverified by real users."
-    },
-    {
-      "slug": "andromoney",
-      "uxScore": 14,
-      "confirmed": [
-        "Recommended reliable manual tracker; user got addicted to logging all expenses",
-        "Simple and effective per Google Play reviews; support replies quickly"
-      ],
-      "uxFailures": [
-        "Budgeting depth weak versus paid rivals; best for basic expense tracking",
-        "Data transfer to a new phone problematic"
-      ],
-      "redFlags": [],
-      "verdict": "Well-liked simple manual tracker, but shallow budgeting and device-migration hiccups; fine as free expense logger, not a debt planner."
-    },
-    {
-      "slug": "money-flow",
-      "uxScore": 13,
-      "confirmed": [
-        "Long-term loyalty: 7-year user review; called one in a million, worth every cent",
-        "Flexible tag-based budgets praised; privacy stance valued (no linking, no mining)"
-      ],
-      "uxFailures": [],
-      "redFlags": [],
-      "verdict": "App Store users report years-long satisfaction with flexible tagged budgets and privacy; no complaint threads surfaced."
-    },
-    {
-      "slug": "outlayr",
-      "uxScore": 10,
-      "confirmed": [],
-      "uxFailures": [],
-      "redFlags": [],
-      "verdict": "No independent user feedback: single App Store rating, no forum threads; sentence/voice/receipt claims unverified."
-    }
-  ],
-  "gaps": [
-    "whizbudget",
-    "kebo",
-    "outlayr"
-  ]
+ "slug": "top-debt-payoff-apps-freemium",
+ "apps": [
+  {
+   "slug": "cashew",
+   "uxScore": 15,
+   "confirmed": [
+    "Premium features effectively free, payment optional - users call devs best of any app",
+    "Fast manual entry under a minute; easier than Excel spreadsheets",
+    "Flexible tracker: Google sync, browser access, spreadsheet import/export, no bank linking"
+   ],
+   "uxFailures": [
+    "Debt/lend tracking buggy: part of debt sometimes not deducted, no separate loans page",
+    "Past months' budget breakdown paywalled in Pro (~$20 lifetime), dated 2024 complaint",
+    "Goal setup confusing: adding income to a goal inflates balance, goal can go negative",
+    "App freezes on data export though export succeeds"
+   ],
+   "redFlags": [],
+   "verdict": "Users praise free premium access, fast manual entry and flexibility; debt/lend tracking unreliable, goal setup confusing, open-source trust doubted."
+  },
+  {
+   "slug": "pocketguard",
+   "uxScore": 12,
+   "confirmed": [
+    "Flexible personalization: custom categories, one-tap merchant tagging, transfer exclusion",
+    "Clear month-over-month category comparison; feature set liked even by critics"
+   ],
+   "uxFailures": [
+    "No monthly budget rollover: category trends limited to one-month snapshot",
+    "Stuck pending transactions for months skew all numbers; web login shows blank page",
+    "Sync glitch duplicates account and wipes months of categorization work"
+   ],
+   "redFlags": [
+    "Unrequested/failed-trial charges: 2026 App Store report of charge after deletion; subreddit refund thread"
+   ],
+   "verdict": "Good feature set and personalization, but bugs, weak support, sync data loss and unrequested-charge reports undermine trust in the paid tier."
+  },
+  {
+   "slug": "everydollar",
+   "uxScore": 13,
+   "confirmed": [
+    "Simple, intuitive interface keeps users consistent for years, simpler than YNAB",
+    "Paid bank sync pulls transactions in real time and builds budgeting habit"
+   ],
+   "uxFailures": [
+    "Unreliable bank sync: duplicates, disconnects, once-daily updates, no weekend sync",
+    "Linked accounts deleted after glitches; password reset needed almost every login",
+    "Past months locked from editing so late transactions land in wrong month",
+    "Premium subscribers report zero customer service; some switched to Monarch"
+   ],
+   "redFlags": [],
+   "verdict": "Split: simple interface and paid bank sync build discipline, but unreliable syncing, glitches and no support for paying users frustrate many."
+  },
+  {
+   "slug": "hunter-vault",
+   "uxScore": 14,
+   "confirmed": [
+    "RPG gamification (XP, quests) makes logging feel like a game and builds consistency",
+    "Clean UI; works locally with no signup and no bank linking"
+   ],
+   "uxFailures": [
+    "Card payment does not reduce the Raid debt tracker balance; some cannot find how to log payments",
+    "Budgets monthly-only; categories not personalized",
+    "Goal deposits deduct from bank ledger causing mismatch with real accounts",
+    "Broken home-screen widget; no overall dashboard of remaining funds"
+   ],
+   "redFlags": [
+    "Card payments not reducing tracked debt balance reported by two independent users"
+   ],
+   "verdict": "Gamification genuinely motivates consistency, but the debt tracker misses core scenarios (card payments) and the app is young with thin depth."
+  },
+  {
+   "slug": "ynab",
+   "uxScore": 15,
+   "confirmed": [
+    "Real debt payoff results: $70k student loans in 3 years, ~$39k reported by another user",
+    "Method changes money mindset; loyal users since 2014; fabulous customer service",
+    "Subscription pays for itself within a month in users' experience"
+   ],
+   "uxFailures": [
+    "Steep learning curve: users abandon setup after an hour; even tech-savvy confused",
+    "Variable income reportedly has no good handling path",
+    "No free tier at all - trial only, category mismatch for a freemium list"
+   ],
+   "redFlags": [],
+   "verdict": "Documented debt payoff wins and a loyal following, but steep learning curve, high price and no free tier weaken fit for a free-apps list."
+  },
+  {
+   "slug": "alzex-finance",
+   "uxScore": 13,
+   "confirmed": [
+    "Long-term users (up to 6 years PC-iPhone sync) call it complete and intuitive",
+    "Demo database helps beginners start home accounting"
+   ],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "Feedback is scarce but positive: long-term loyal users, good cross-device sync; no significant complaint threads surfaced anywhere."
+  },
+  {
+   "slug": "whizbudget",
+   "uxScore": 10,
+   "confirmed": [],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "Insufficient independent user feedback: only three Trustpilot reviews (4 stars), no Reddit threads found; claims unverified."
+  },
+  {
+   "slug": "fudget",
+   "uxScore": 14,
+   "confirmed": [
+    "Bare-bones simplicity loved: fast on-the-fly planning, 5-star support praise",
+    "Users returned to raise ratings after updates made app faster and smoother"
+   ],
+   "uxFailures": [
+    "Too basic for some: no categories, sync or reporting in free core, users outgrow it",
+    "A longtime user left seeking a richer alternative"
+   ],
+   "redFlags": [],
+   "verdict": "Beloved minimal planner that does exactly what it promises; users who need categories, sync or debt tools outgrow it quickly."
+  },
+  {
+   "slug": "money-manager-expense-budget",
+   "uxScore": 15,
+   "confirmed": [
+    "One of the most-recommended trackers on Reddit for offline, privacy-conscious budgeting",
+    "Generous free version with most features usable"
+   ],
+   "uxFailures": [
+    "Loud ads after every entry in free version annoy users into paying",
+    "Not intuitive at first; learning curve before it becomes a joy",
+    "Manual-entry habit fades: users quit after weeks and records get messy"
+   ],
+   "redFlags": [],
+   "verdict": "Widely recommended offline tracker with a generous free tier; loud per-entry ads and fading manual-logging habit are the main gripes."
+  },
+  {
+   "slug": "coinkeeper-2",
+   "uxScore": 14,
+   "confirmed": [
+    "Intuitive coin-drag interface called best and easiest finance app by reviewers",
+    "Free version usable for about half a year before users chose to upgrade"
+   ],
+   "uxFailures": [
+    "Recent versions unstable: random bugs in sync, currency settings and analytics"
+   ],
+   "redFlags": [],
+   "verdict": "Praised visual coin interface with a workable free tier, but stability has degraded recently with sync and analytics bugs."
+  },
+  {
+   "slug": "drebedengi",
+   "uxScore": 12,
+   "confirmed": [
+    "Family budgets kept for years; users find no real alternative",
+    "Auto expense recognition from push notifications valued"
+   ],
+   "uxFailures": [
+    "App Store user: paying while the app has not been updated for 2 years",
+    "No notification when card balance diverges from app data; slow SMS processing",
+    "Does not work in power-saving mode; limited budget and savings corrections"
+   ],
+   "redFlags": [],
+   "verdict": "Veteran family-budget tool loyalists like, but paying users complain of stagnation, flaky auto-import and no balance-mismatch alerts."
+  },
+  {
+   "slug": "suishouji",
+   "uxScore": 11,
+   "confirmed": [
+    "Professional bookkeeping with rich templates; ~96% positive reviews, 4.8 App Store",
+    "Multi-device sync and AI bookkeeping praised by long-time users"
+   ],
+   "uxFailures": [
+    "Cumbersome complexity even after redesigns; simpler rivals preferred",
+    "Reports of bookkeeping data loss in App Store reviews (Dec 2024)",
+    "Membership pricing leaves new users regretting subscription fees"
+   ],
+   "redFlags": [
+    "2020 P2P wealth products suspended redemptions; mass complaints over withheld principal",
+    "Independent data-loss reports in recent App Store reviews"
+   ],
+   "verdict": "The tracker itself is rated highly, but the company's 2020 P2P lending fallout and data-loss reports weigh heavily on trust."
+  },
+  {
+   "slug": "wallet-by-budgetbakers",
+   "uxScore": 11,
+   "confirmed": [
+    "Feature-rich with web app and lifetime license option; manual tracking experience loved"
+   ],
+   "uxFailures": [
+    "Bank sync errors, delays and lost transactions; threads dedicated to finding alternatives",
+    "Balances displayed with no corresponding transactions",
+    "Development stagnant, users question whether Premium is worth buying"
+   ],
+   "redFlags": [
+    "Paying users report bank sync broken for 2.5+ months with no fix from support",
+    "Long-time users (3+ years) report ignored bugs and unreachable support"
+   ],
+   "verdict": "Liked features and manual mode, but months-long paid sync failures and ignored support requests push users toward alternatives."
+  },
+  {
+   "slug": "kebo",
+   "uxScore": 10,
+   "confirmed": [],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "No organic user discussion found: only store listings and marketing; freemium and AI claims unverified by real users."
+  },
+  {
+   "slug": "andromoney",
+   "uxScore": 14,
+   "confirmed": [
+    "Recommended reliable manual tracker; user got addicted to logging all expenses",
+    "Simple and effective per Google Play reviews; support replies quickly"
+   ],
+   "uxFailures": [
+    "Budgeting depth weak versus paid rivals; best for basic expense tracking",
+    "Data transfer to a new phone problematic"
+   ],
+   "redFlags": [],
+   "verdict": "Well-liked simple manual tracker, but shallow budgeting and device-migration hiccups; fine as free expense logger, not a debt planner."
+  },
+  {
+   "slug": "money-flow",
+   "uxScore": 13,
+   "confirmed": [
+    "Long-term loyalty: 7-year user review; called one in a million, worth every cent",
+    "Flexible tag-based budgets praised; privacy stance valued (no linking, no mining)"
+   ],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "App Store users report years-long satisfaction with flexible tagged budgets and privacy; no complaint threads surfaced."
+  },
+  {
+   "slug": "outlayr",
+   "uxScore": 10,
+   "confirmed": [],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "No independent user feedback: single App Store rating, no forum threads; sentence/voice/receipt claims unverified."
+  },
+  {
+   "slug": "foreseenly",
+   "uxScore": 10,
+   "confirmed": [
+    "Small user base praises bill forecasting and responsive developer support in store reviews"
+   ],
+   "uxFailures": [],
+   "redFlags": [],
+   "verdict": "Loved by a small base for cash-flow forecasting; debt payoff paths are a stated feature with thin independent evidence (about 171 ratings)."
+  }
+ ],
+ "gaps": [
+  "whizbudget",
+  "kebo",
+  "outlayr"
+ ]
 }

@@ -1,21 +1,18 @@
 {
  "slug": "top-offline-business-accounting",
  "title": "Best Offline Business Accounting Apps 2026",
- "description": "GnuCash, Frappe Books and onbalance lead the offline business accounting apps of 2026: local ledgers, manual entry, no subscription — ranked by a real-user UX audit.",
- "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with three required features: offline mode, manual transactions and multi-currency accounts — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and confirmed user experience decides the podium.",
- "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here.",
+ "description": "GnuCash, Manager and TallyPrime lead the offline business accounting apps of 2026: local ledgers, manual entry, no subscription — ranked by a real-user UX audit.",
+ "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with four required features: offline mode, manual transactions, multi-currency accounts and invoicing — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and confirmed user experience decides the podium.",
+ "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026), Solar Accounts (offline use is login- and subscription-gated) and onbalance (a personal-scale tracker without invoicing or financial statements) were removed outright.",
  "order": [
   "gnucash",
-  "frappe-books",
-  "onbalance",
-  "blueseer",
   "manager",
-  "turbocash",
-  "pohoda",
-  "busy",
   "tallyprime",
-  "accountedge",
-  "solar-accounts"
+  "pohoda",
+  "turbocash",
+  "blueseer",
+  "busy",
+  "accountedge"
  ],
  "top3": [
   {
@@ -29,24 +26,24 @@
    "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
   },
   {
-   "slug": "frappe-books",
-   "whyHere": "Frappe Books takes second place as the best-liked offline-first desktop ledger in the audit: users praise an intuitive interface on a simple local database and open data formats, and it is completely free open source (AGPL-3.0) with double-entry bookkeeping, invoices and quotations, payments, inventory and the standard P&L and balance-sheet reports on Windows, macOS and Linux. The audit found no red flags — its only recorded failures are weak documentation and the absence of bank sync. It stays below GnuCash on platform reach (no mobile companion) and a smaller community.",
+   "slug": "manager",
+   "whyHere": "Manager takes second place: the audit's reliability findings keep it below GnuCash, but the free product itself is hard to argue with: bookkeepers confirm running many clients on a genuinely full-featured desktop edition — sales and purchase invoices, journal entries, payroll pages, multi-currency accounts with exchange-rate tables and the standard financial statements on Windows, macOS and Linux, with no time, usage or ad limits. The self-hosted Server edition is free as well since late 2026 (source under FSL-1.1-Apache-2.0, release 26.11.5), and the only paid path left is the optional cloud at a flat $59/month for unlimited users and businesses. What pulls it down: updates ship untested and have broken reports and workflows, the UI is non-intuitive with redundant steps and a steep learning curve, and closed source disqualifies it for some users.",
    "strengths": [
-    "Free open source (AGPL-3.0) with no subscriptions or paid plans; desktop builds for Windows, macOS and Linux",
-    "Intuitive interface on a simple local database with open data formats, per audited users; no red flags in the audit",
-    "Double-entry core with invoicing, quotations, payments, inventory and P&L/balance-sheet reports"
+    "Free desktop with no time, usage or ad limits on Windows, macOS and Linux; bookkeepers confirm running many clients on it",
+    "Full small-business cycle: invoicing, journal entries, payroll pages, multi-currency with exchange-rate tables, standard statements",
+    "Free self-hosted Server edition since late 2026 (FSL-1.1-Apache-2.0); the only paid path is cloud at a flat $59/month for unlimited users and businesses"
    ],
-   "lacked": "Documentation is weak per users, there is no bank sync, and the Electron desktop build is officially end-of-life (its repository was archived in October 2026), so staying current means the self-hosted web edition whose books live on your own server."
+   "lacked": "Updates ship untested and have broken submitted reports with no acknowledgement or diffs from the developer, and the UI demands patience with redundant steps and a steep learning curve."
   },
   {
-   "slug": "onbalance",
-   "whyHere": "onbalance takes third as the mobile pick: a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption. Audited users value the simple, fast tracking and the on-device storage, and they put the future-balance forecasting and the full data export to work at tax time. It sits below the desktop leaders because it is a personal-scale tracker rather than a full ledger, and the audit logged real gaps: forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
+   "slug": "tallyprime",
+   "whyHere": "TallyPrime stays the statutory-compliance specialist of the ranking: India's leading accounting system installs locally on Windows and works offline by design, covering double entry, GST, e-invoicing, inventory, payroll and reporting down to the balance sheet. The audit confirms structured, audit-friendly books, a huge installed base and a perpetual license sold as 'one-time payment, lifetime usage' — Silver single-user at ₹22,500 + 18% GST, Gold multi-user at ₹67,500 + 18% GST. It ranks below the free desktop leaders because it is Windows-only and priced for the Indian compliance market, with the annual TSS fee needed for updates, remote access and support.",
    "strengths": [
-    "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
-    "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
-    "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
+    "One-time perpetual license ('one-time payment, lifetime usage'): Silver ₹22,500 + GST single user, Gold ₹67,500 + GST multi-user",
+    "Runs locally on Windows with offline mode; users confirm structured, audit-friendly books and a huge installed base in India",
+    "Full Indian statutory coverage: GST, e-invoicing, inventory, payroll and reporting down to the balance sheet"
    ],
-   "lacked": "Forced re-logins undermine the offline claim, and export is not the CSV users expect."
+   "lacked": "Windows only, the annual TSS fee is required for updates, remote access and support, and multi-user Gold plus cloud or mobile hosting cost extra."
   }
  ],
  "apps": [
@@ -61,74 +58,14 @@
    "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
   },
   {
-   "slug": "frappe-books",
-   "whyHere": "Frappe Books takes second place as the best-liked offline-first desktop ledger in the audit: users praise an intuitive interface on a simple local database and open data formats, and it is completely free open source (AGPL-3.0) with double-entry bookkeeping, invoices and quotations, payments, inventory and the standard P&L and balance-sheet reports on Windows, macOS and Linux. The audit found no red flags — its only recorded failures are weak documentation and the absence of bank sync. It stays below GnuCash on platform reach (no mobile companion) and a smaller community.",
-   "strengths": [
-    "Free open source (AGPL-3.0) with no subscriptions or paid plans; desktop builds for Windows, macOS and Linux",
-    "Intuitive interface on a simple local database with open data formats, per audited users; no red flags in the audit",
-    "Double-entry core with invoicing, quotations, payments, inventory and P&L/balance-sheet reports"
-   ],
-   "lacked": "Documentation is weak per users, there is no bank sync, and the Electron desktop build is officially end-of-life (its repository was archived in October 2026), so staying current means the self-hosted web edition whose books live on your own server."
-  },
-  {
-   "slug": "onbalance",
-   "whyHere": "onbalance takes third as the mobile pick: a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption. Audited users value the simple, fast tracking and the on-device storage, and they put the future-balance forecasting and the full data export to work at tax time. It sits below the desktop leaders because it is a personal-scale tracker rather than a full ledger, and the audit logged real gaps: forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
-   "strengths": [
-    "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
-    "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
-    "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
-   ],
-   "lacked": "Forced re-logins undermine the offline claim, and export is not the CSV users expect."
-  },
-  {
-   "slug": "blueseer",
-   "whyHere": "Blueseer takes fourth as the free manufacturing-side option: an MIT-licensed open-source desktop ERP for small and mid-sized manufacturing and freight businesses that runs locally on Windows, Linux and macOS with a local SQLite or MySQL database, combining accounting with inventory, sales, purchasing, HR and a built-in EDI toolkit with AS2 support. Users confirm it works for simple SMB cases while calling the interface dated and the accounting basic. It ranks on price and local control rather than accounting depth, and the in-depth review base is thin.",
-   "strengths": [
-    "Free open source (MIT) including the EDI module; desktop app runs locally on Windows, Linux and macOS",
-    "ERP scope beyond the ledger: inventory, sales, purchasing, HR and built-in AS2 EDI",
-    "Users confirm it works for simple SMB cases"
-   ],
-   "lacked": "The accounting is basic and the interface dated, and there are too few in-depth user reviews to judge long-term reliability."
-  },
-  {
    "slug": "manager",
-   "whyHere": "Manager slips from last year's first place to fifth on the audit's reliability findings, because the free product itself is hard to argue with: bookkeepers confirm running many clients on a genuinely full-featured desktop edition — sales and purchase invoices, journal entries, payroll pages, multi-currency accounts with exchange-rate tables and the standard financial statements on Windows, macOS and Linux, with no time, usage or ad limits. The self-hosted Server edition is free as well since late 2026 (source under FSL-1.1-Apache-2.0, release 26.11.5), and the only paid path left is the optional cloud at a flat $59/month for unlimited users and businesses. What pulls it down: updates ship untested and have broken reports and workflows, the UI is non-intuitive with redundant steps and a steep learning curve, and closed source disqualifies it for some users.",
+   "whyHere": "Manager takes second place: the audit's reliability findings keep it below GnuCash, but the free product itself is hard to argue with: bookkeepers confirm running many clients on a genuinely full-featured desktop edition — sales and purchase invoices, journal entries, payroll pages, multi-currency accounts with exchange-rate tables and the standard financial statements on Windows, macOS and Linux, with no time, usage or ad limits. The self-hosted Server edition is free as well since late 2026 (source under FSL-1.1-Apache-2.0, release 26.11.5), and the only paid path left is the optional cloud at a flat $59/month for unlimited users and businesses. What pulls it down: updates ship untested and have broken reports and workflows, the UI is non-intuitive with redundant steps and a steep learning curve, and closed source disqualifies it for some users.",
    "strengths": [
     "Free desktop with no time, usage or ad limits on Windows, macOS and Linux; bookkeepers confirm running many clients on it",
     "Full small-business cycle: invoicing, journal entries, payroll pages, multi-currency with exchange-rate tables, standard statements",
     "Free self-hosted Server edition since late 2026 (FSL-1.1-Apache-2.0); the only paid path is cloud at a flat $59/month for unlimited users and businesses"
    ],
    "lacked": "Updates ship untested and have broken submitted reports with no acknowledgement or diffs from the developer, and the UI demands patience with redundant steps and a steep learning curve."
-  },
-  {
-   "slug": "turbocash",
-   "whyHere": "TurboCASH joins the ranking as the veteran free desktop ledger: a double-entry package developed since the mid-1980s in South Africa, distributed under the GNU GPL with a supported premium version around $200 a year. It runs locally on Windows with a general ledger, cash book, inventory, debtors, creditors and invoicing, and the interface is translated into 17 languages. The UX audit scores it 12/20: the local-first model is unambiguous, with data export and no vendor cloud in the loop, but the single-platform Windows footprint and the age of the interface keep it below the cross-platform free leaders.",
-   "strengths": [
-    "Free under the GNU GPL; the company file stays on the local Windows machine",
-    "Full small-business set: ledger, cash book, inventory, debtors, creditors, invoicing",
-    "Interface translated into 17 languages; data export supported"
-   ],
-   "lacked": "Windows only, so Mac and Linux businesses are out; Interface and workflow feel dated next to the modern desktop ledgers above it."
-  },
-  {
-   "slug": "pohoda",
-   "whyHere": "POHODA holds seventh as the Czech desktop suite: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection in one Windows program that runs fully offline, with multi-currency ledgers and one-time licenses per workstation (Mini from 2,980 Kč excluding VAT as of 1 September 2026). Users confirm it suits everyone from VAT non-payers to large firms and that updates are regular. The audit keeps it off the podium: support is unreachable even for VIP-contract holders, and contract and licence terms change annually mid-year.",
-   "strengths": [
-    "One program covers bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows",
-    "One-time licenses per workstation (Mini from 2,980 Kč excl. VAT as of 1 September 2026); serves everyone from VAT non-payers to large firms per users",
-    "Established install base in the Czech Republic and Slovakia with regular updates"
-   ],
-   "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
-  },
-  {
-   "slug": "busy",
-   "whyHere": "BUSY enters as the India-focused desktop option: accounting, GST billing and inventory for micro, small and medium businesses, sold through partners in Basic, Standard and Enterprise editions with an optional BUSY Online cloud tier and an Android app. The desktop editions work without the internet with data on the local machine, and the UX audit (12/20) confirms the GST and inventory workflows are repeatedly described as easy for daily operations. It sits below the free leaders because the interface reads old-fashioned in recent reviews and heavy datasets bring slowdowns, runtime errors and report mismatches, with support and refund complaints as red flags.",
-   "strengths": [
-    "GST-ready billing, inventory and multi-company accounting confirmed in 2025-2026 reviews",
-    "Desktop editions run locally without the internet; Android companion app available",
-    "One-time Basic licensing from about 7,200 INR for a single user"
-   ],
-   "lacked": "Dated, visually busy interface and limited banking integration; Heavy-data instability and repeated support/refund complaints in the audit."
   },
   {
    "slug": "tallyprime",
@@ -141,6 +78,46 @@
    "lacked": "Windows only, the annual TSS fee is required for updates, remote access and support, and multi-user Gold plus cloud or mobile hosting cost extra."
   },
   {
+   "slug": "pohoda",
+   "whyHere": "POHODA holds fourth as the Czech desktop suite: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection in one Windows program that runs fully offline, with multi-currency ledgers and one-time licenses per workstation (Mini from 2,980 Kč excluding VAT as of 1 September 2026). Users confirm it suits everyone from VAT non-payers to large firms and that updates are regular. The audit keeps it off the podium: support is unreachable even for VIP-contract holders, and contract and licence terms change annually mid-year.",
+   "strengths": [
+    "One program covers bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows",
+    "One-time licenses per workstation (Mini from 2,980 Kč excl. VAT as of 1 September 2026); serves everyone from VAT non-payers to large firms per users",
+    "Established install base in the Czech Republic and Slovakia with regular updates"
+   ],
+   "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
+  },
+  {
+   "slug": "turbocash",
+   "whyHere": "TurboCASH joins the ranking as the veteran free desktop ledger: a double-entry package developed since the mid-1980s in South Africa, distributed under the GNU GPL with a supported premium version around $200 a year. It runs locally on Windows with a general ledger, cash book, inventory, debtors, creditors and invoicing, and the interface is translated into 17 languages. The UX audit scores it 12/20: the local-first model is unambiguous, with data export and no vendor cloud in the loop, but the single-platform Windows footprint and the age of the interface keep it below the cross-platform free leaders.",
+   "strengths": [
+    "Free under the GNU GPL; the company file stays on the local Windows machine",
+    "Full small-business set: ledger, cash book, inventory, debtors, creditors, invoicing",
+    "Interface translated into 17 languages; data export supported"
+   ],
+   "lacked": "Windows only, so Mac and Linux businesses are out; Interface and workflow feel dated next to the modern desktop ledgers above it."
+  },
+  {
+   "slug": "blueseer",
+   "whyHere": "Blueseer takes sixth as the free manufacturing-side option: an MIT-licensed open-source desktop ERP for small and mid-sized manufacturing and freight businesses that runs locally on Windows, Linux and macOS with a local SQLite or MySQL database, combining accounting with inventory, sales, purchasing, HR and a built-in EDI toolkit with AS2 support. Users confirm it works for simple SMB cases while calling the interface dated and the accounting basic. It ranks on price and local control rather than accounting depth, and the in-depth review base is thin.",
+   "strengths": [
+    "Free open source (MIT) including the EDI module; desktop app runs locally on Windows, Linux and macOS",
+    "ERP scope beyond the ledger: inventory, sales, purchasing, HR and built-in AS2 EDI",
+    "Users confirm it works for simple SMB cases"
+   ],
+   "lacked": "The accounting is basic and the interface dated, and there are too few in-depth user reviews to judge long-term reliability."
+  },
+  {
+   "slug": "busy",
+   "whyHere": "BUSY enters as the India-focused desktop option: accounting, GST billing and inventory for micro, small and medium businesses, sold through partners in Basic, Standard and Enterprise editions with an optional BUSY Online cloud tier and an Android app. The desktop editions work without the internet with data on the local machine, and the UX audit (12/20) confirms the GST and inventory workflows are repeatedly described as easy for daily operations. It sits below the free leaders because the interface reads old-fashioned in recent reviews and heavy datasets bring slowdowns, runtime errors and report mismatches, with support and refund complaints as red flags.",
+   "strengths": [
+    "GST-ready billing, inventory and multi-company accounting confirmed in 2025-2026 reviews",
+    "Desktop editions run locally without the internet; Android companion app available",
+    "One-time Basic licensing from about 7,200 INR for a single user"
+   ],
+   "lacked": "Dated, visually busy interface and limited banking integration; Heavy-data instability and repeated support/refund complaints in the audit."
+  },
+  {
    "slug": "accountedge",
    "whyHere": "AccountEdge joins as the North American desktop suite: AccountEdge Pro keeps the company file on a local Mac or Windows machine and covers sales, purchases, banking, payroll, inventory and time tracking, with Connect and Hosted add-ons for access away from the office. The audit scores the experience 12/20 and the platform spread is the widest of the new entries, but the pricing model pulls it down the order: Pro runs $20 a month, the two-user Network Edition $30, and Hosted $50 per user, so a business pays subscription rates for what the free desktop leaders above deliver without a recurring bill.",
    "strengths": [
@@ -149,44 +126,35 @@
     "Data export supported; optional Connect/Hosted for remote access"
    ],
    "lacked": "Subscription pricing ($20-50 a month) against free desktop rivals; No store ratings in the catalog and no end-to-end encryption claim."
-  },
-  {
-   "slug": "solar-accounts",
-   "whyHere": "Solar Accounts closes the ranking as the UK small-business option with the most caveated offline story. It offers simple double-entry accounting with MTD VAT support, invoicing, bank statement imports and foreign-currency invoices, and the current version can store data only on the user's computer. The UX audit scores it 9/20, the lowest here: the legacy offline desktop edition is 32-bit, unmaintained and will not run on newer macOS, while the current offline mode still requires a login and an active subscription at 11 to 25 pounds a month. The books can stay local, but the offline path is fragmented in a way the entries above avoid.",
-   "strengths": [
-    "Simple double-entry accounting with MTD VAT, invoicing and foreign-currency support",
-    "Current version can keep data only on the user's own computer",
-    "Long-term users describe it as easy for small-business bookkeeping"
-   ],
-   "lacked": "Offline mode still needs a login and an active subscription; Legacy offline desktop edition is abandoned and incompatible with newer macOS."
   }
  ],
  "faq": [
   {
    "q": "Are there any offline, local, non-subscription bookkeeping options?",
-   "a": "Yes — most of this ranking is free or bought once. GnuCash, Frappe Books, Blueseer and TurboCASH are free open source, Manager is free on the desktop with no time or usage limits (only the optional cloud edition costs a flat $59/month), and onbalance is a free phone app. The paid exceptions split two ways: TallyPrime, POHODA and BUSY are one-time licenses (TallyPrime Silver at ₹22,500 + GST, POHODA from 2,980 Kč per workstation, BUSY Basic from about ₹7,200), while AccountEdge and Solar Accounts are subscriptions."
+   "a": "Yes — most of this ranking is free or bought once. GnuCash, Blueseer and TurboCASH are free open source, and Manager is free on the desktop with no time or usage limits (only the optional cloud edition costs a flat $59/month). The paid exceptions split two ways: TallyPrime, POHODA and BUSY are one-time licenses (TallyPrime Silver at ₹22,500 + GST, POHODA from 2,980 Kč per workstation, BUSY Basic from about ₹7,200), while AccountEdge is a subscription."
   },
   {
    "q": "What is non-cloud-based accounting software?",
-   "a": "It is accounting software that runs on your own computer and keeps the books in local files or a local database, so no step of the workflow depends on a vendor's server. That is the gate behind this ranking: offline mode, manual transactions and multi-currency accounts. GnuCash, Manager, Frappe Books, Blueseer and POHODA keep data locally on the desktop, TallyPrime installs locally on Windows, and onbalance keeps every transaction on the phone under end-to-end encryption."
+   "a": "It is accounting software that runs on your own computer and keeps the books in local files or a local database, so no step of the workflow depends on a vendor's server. That is the gate behind this ranking: offline mode, manual transactions and multi-currency accounts. GnuCash, Manager, Blueseer and POHODA keep data locally on the desktop, TallyPrime installs locally on Windows."
   },
   {
    "q": "Will these apps work with no internet connection?",
-   "a": "Yes. GnuCash, Manager, Frappe Books, Blueseer and POHODA work from local files or databases on Windows, macOS and Linux, TallyPrime works from a local Windows install, and onbalance records on the phone with no network at all. Apps that need a vendor cloud for the ledger do not hold a rank on this page."
+   "a": "Yes. GnuCash, Manager, Blueseer and POHODA work from local files or databases on Windows, macOS and Linux, and TallyPrime works from a local Windows install. Apps that need a vendor cloud for the ledger do not hold a rank on this page."
   },
   {
    "q": "Do offline accounting apps connect to banks?",
-   "a": "Mostly not, and by design: manual entry is a selection criterion on this page, so statements arrive as files you import rather than automatic feeds. The audit's most common complaint is exactly this gap — GnuCash's bank sync fails for many users who end up downloading statements by hand, Frappe Books has no bank sync at all, and onbalance works without any bank connection. If automatic bank feeds are non-negotiable for you, this is not your shortlist."
+   "a": "Mostly not, and by design: manual entry is a selection criterion on this page, so statements arrive as files you import rather than automatic feeds. The audit's most common complaint is exactly this gap — GnuCash's bank sync fails for many users who end up downloading statements by hand, and the desktop ledgers here work without any bank connection. If automatic bank feeds are non-negotiable for you, this is not your shortlist."
   },
   {
    "q": "QuickBooks Desktop vs online: which is best for your business?",
-   "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Frappe Books (free offline-first open-source ledger) and onbalance (free encrypted phone tracker) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, and TallyPrime handles Indian statutory compliance."
+   "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Manager (free desktop ledger) and TallyPrime (local Windows statutory accounting) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, and TallyPrime handles Indian statutory compliance."
   }
  ],
  "criteriaFeatures": [
   "offlineMode",
   "manualTransactions",
-  "multiCurrency"
+  "multiCurrency",
+  "invoicing"
  ],
  "criteriaCategory": "business-accounting",
  "sources": [

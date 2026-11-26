@@ -1,36 +1,22 @@
 {
  "slug": "top-free-budgeting-with-goals",
  "title": "Best Free Budgeting Apps with Goals in 2026",
- "description": "Fingrom, Paisa and Firefly III top the 2026 ranking of free budgeting apps with goals — v3 methodology: formal factors summed with a UX audit of real user reports.",
+ "description": "Paisa, EveryDollar and Firefly III top the 2026 ranking of free budgeting apps with goals — v3 methodology: formal factors summed with a UX audit of real user reports.",
  "intro": "A free budgeting app with goals has to keep two promises at once: cost nothing where it counts — building the budget, creating savings targets, following progress — and actually deliver the goal-tracking part instead of parking it behind a subscription. This page filters the catalog for exactly that purpose: a free pricing model, the personal-finance category, and two required features — goals and budgeting. Anything that fails the filter, whatever its marketing, is not on the list.\n\nRanking follows the catalog’s v3 method: five formal marks — fitness for free goal-based budgeting, platform reach, price, update pulse and privacy — are added up and combined with a UX audit built from real user reports, so even a polished feature grid by itself cannot keep an app ranked. Apps with failed withdrawals, broken syncs or paywalled basics are scored down or removed, and confirmed user experience — not the feature grid — decides the podium. Every claim below is tied to a catalog card, a developer page or a documented user report, and each caveat is stated as openly as each strength.",
  "why": "Free budgeting is the segment where the gap between marketing and reality is widest: 'free' tiers cap the very features the app is named for, and savings apps can fail at the exact moment your money moves. The v3 methodology answers with arithmetic — purpose fit for free budgeting with goals, platforms, price, liveness and privacy, summed with a UX audit of real user reports — and with hard exclusions: two apps with trust red flags (Step, for unexplained account closures and withheld funds; PiggyVest, for failed withdrawals) are out, and apps whose core budgeting features draw repeated bug reports rank below clean-audit tools regardless of feature count.",
  "order": [
-  "fingrom",
   "paisa",
-  "firefly-iii",
-  "zerro",
-  "budget-board",
-  "mydoh",
   "everydollar",
+  "firefly-iii",
   "goodbudget",
-  "pocketguard",
-  "rocket-money"
+  "fingrom",
+  "budget-board",
+  "zerro"
  ],
  "top3": [
   {
-   "slug": "fingrom",
-   "whyHere": "Fingrom leads the ranking on the v3 arithmetic: it is the only entry that scores full marks on platforms — one free app with published source (CC BY-NC-ND license) running on Windows, macOS and Linux desktops, the web, and Android and iOS — while matching this top's purpose on every point: budgets, savings goals, recurring payments, bill reminders and cash-flow projection, with multi-currency and crypto support, no ads and no limits. Data stays local with encrypted P2P sync between devices, which earns the best privacy score among the ranked tools. The audit found no failures and no red flags — and no independent user reviews yet either, which the ranking states openly rather than hiding.",
-   "strengths": [
-    "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS — free, with no ads and no limits",
-    "Budgets, savings goals, recurring payments, bill reminders and cash-flow projection with multi-currency and crypto support",
-    "Local data with encrypted P2P sync; best privacy score of the ranked tools",
-    "Audit: zero failures and zero red flags"
-   ],
-   "lacked": "The audit surfaced no independent user reviews at all — the score rests on developer listings — and reporting stops short of tax estimates or investment tracking."
-  },
-  {
    "slug": "paisa",
-   "whyHere": "Paisa takes second place as the strongest audited self-hosted pick: users confirm the solid double-entry ledger base and good investment tracking, and confirm it is open source and self-hosted as promised. The web app is built on plain-text ledger files, so the data stays with the user in a readable, portable format while the interface adds dashboards, budgets, goals, retirement planning, portfolio analytics, tax estimates and multi-currency support — the widest feature card of the self-hosted entries. A 2026 release keeps the formal factors high; the audit's failures — every transaction and category created by hand, imports limited by bank and country — are the price of the plain-text design.",
+   "whyHere": "Paisa takes first place as the strongest audited self-hosted pick: users confirm the solid double-entry ledger base and good investment tracking, and confirm it is open source and self-hosted as promised. The web app is built on plain-text ledger files, so the data stays with the user in a readable, portable format while the interface adds dashboards, budgets, goals, retirement planning, portfolio analytics, tax estimates and multi-currency support — the widest feature card of the self-hosted entries. A 2026 release keeps the formal factors high; the audit's failures — every transaction and category created by hand, imports limited by bank and country — are the price of the plain-text design.",
    "strengths": [
     "Confirmed by users: solid double-entry ledger base with good investment tracking",
     "Plain-text ledger files keep data fully portable and user-owned",
@@ -38,6 +24,16 @@
     "Free and open source, with a 2026 release"
    ],
    "lacked": "Every transaction and category is created by hand, and statement imports depend heavily on your bank and country."
+  },
+  {
+   "slug": "everydollar",
+   "whyHere": "EveryDollar keeps a mid-table slot as the freemium zero-based pick: the free tier runs a complete zero-based budget on manual entry, with sinking funds and goal tracking included rather than paywalled, and the audit confirms the interface is simple and intuitive — many users run it for years and find it easier than YNAB. Premium, at $17.99/month or $79.99/year, adds linked accounts, and that is where the audit bites: duplicates, disconnects, once-a-day refreshes that skip weekends, login loops forcing password resets, and linked accounts deleted. Because the product is freemium with automation sold separately, it scores below the fully free tools on purpose and price.",
+   "strengths": [
+    "Sinking funds and goal tracking ship in the free tier, not behind Premium",
+    "The free tier runs on manual entry, so no bank login is required",
+    "Interface praised as simple and intuitive; many users stay for years and find it easier than YNAB"
+   ],
+   "lacked": "The paid bank sync is notoriously flaky — duplicates, disconnects and login loops — and the free tier stays manual-only inside a freemium product."
   },
   {
    "slug": "firefly-iii",
@@ -52,19 +48,8 @@
  ],
  "apps": [
   {
-   "slug": "fingrom",
-   "whyHere": "Fingrom leads the ranking on the v3 arithmetic: it is the only entry that scores full marks on platforms — one free app with published source (CC BY-NC-ND license) running on Windows, macOS and Linux desktops, the web, and Android and iOS — while matching this top's purpose on every point: budgets, savings goals, recurring payments, bill reminders and cash-flow projection, with multi-currency and crypto support, no ads and no limits. Data stays local with encrypted P2P sync between devices, which earns the best privacy score among the ranked tools. The audit found no failures and no red flags — and no independent user reviews yet either, which the ranking states openly rather than hiding.",
-   "strengths": [
-    "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS — free, with no ads and no limits",
-    "Budgets, savings goals, recurring payments, bill reminders and cash-flow projection with multi-currency and crypto support",
-    "Local data with encrypted P2P sync; best privacy score of the ranked tools",
-    "Audit: zero failures and zero red flags"
-   ],
-   "lacked": "The audit surfaced no independent user reviews at all — the score rests on developer listings — and reporting stops short of tax estimates or investment tracking."
-  },
-  {
    "slug": "paisa",
-   "whyHere": "Paisa takes second place as the strongest audited self-hosted pick: users confirm the solid double-entry ledger base and good investment tracking, and confirm it is open source and self-hosted as promised. The web app is built on plain-text ledger files, so the data stays with the user in a readable, portable format while the interface adds dashboards, budgets, goals, retirement planning, portfolio analytics, tax estimates and multi-currency support — the widest feature card of the self-hosted entries. A 2026 release keeps the formal factors high; the audit's failures — every transaction and category created by hand, imports limited by bank and country — are the price of the plain-text design.",
+   "whyHere": "Paisa takes first place as the strongest audited self-hosted pick: users confirm the solid double-entry ledger base and good investment tracking, and confirm it is open source and self-hosted as promised. The web app is built on plain-text ledger files, so the data stays with the user in a readable, portable format while the interface adds dashboards, budgets, goals, retirement planning, portfolio analytics, tax estimates and multi-currency support — the widest feature card of the self-hosted entries. A 2026 release keeps the formal factors high; the audit's failures — every transaction and category created by hand, imports limited by bank and country — are the price of the plain-text design.",
    "strengths": [
     "Confirmed by users: solid double-entry ledger base with good investment tracking",
     "Plain-text ledger files keep data fully portable and user-owned",
@@ -72,46 +57,6 @@
     "Free and open source, with a 2026 release"
    ],
    "lacked": "Every transaction and category is created by hand, and statement imports depend heavily on your bank and country."
-  },
-  {
-   "slug": "firefly-iii",
-   "whyHere": "Firefly III is the most complete self-hosted budgeting manager of the list: free, open source, installed on your own server (typically via Docker), tracking income and expenses on double-entry principles with budgets, piggy-bank savings goals, recurring transactions, auto-categorization rules, bill reminders, multi-currency support and bank reconciliation. The audit confirms the project is actively maintained — the developer fixes bugs and takes feature requests — and users praise the powerful rules engine and REST API. The ranking discounts it for real failures in this top's core feature: some long-term users report the budgeting layer 'just doesn't work at all', a GitHub bug shows the auto-budget amount does not apply, and one year-long user calls it a maintainability nightmare.",
-   "strengths": [
-    "Actively maintained: the developer fixes bugs and takes feature requests",
-    "Powerful double-entry bookkeeping, rules engine and REST API, praised by users",
-    "Budgets, piggy-bank savings goals, recurring transactions and auto-categorization — free and self-hosted"
-   ],
-   "lacked": "The audit logged real budgeting failures — unreliable budgets for some users and an auto-budget amount that does not apply — and it runs on your own server."
-  },
-  {
-   "slug": "zerro",
-   "whyHere": "Zerro is the YNAB-style envelope planner of the list: an open-source web app that loads transactions from a ZenMoney account and layers envelope budgets, savings goals, net worth tracking and analytics on top of them, free of charge. The feature card covers this top's criteria — budgeting and goals — plus multi-currency and offline mode. It sits below Firefly III on an equal score because the audit found no independent user feedback at all, and the entire product depends on an upstream ZenMoney account it does not control.",
-   "strengths": [
-    "YNAB-style envelope budgeting with savings goals and analytics, free and open source",
-    "Multi-currency and offline mode on the feature card",
-    "Adds goals and budgets to an existing ZenMoney account at no cost"
-   ],
-   "lacked": "The audit found no independent user reviews, it is web-only, and it cannot work without a ZenMoney account."
-  },
-  {
-   "slug": "budget-board",
-   "whyHere": "Budget Board is the leanest self-hosted entry: a free, open-source web app for tracking monthly spending and progress toward financial goals, deployed via Docker, with per-category budgets, accounts, assets, recurring transactions and savings goals plus auto-categorization — the whole criteria set with nothing paywalled, because there is no paid tier at all. Reception on r/selfhosted is positive as a Mint-style alternative, but the audit found no detailed user reviews, which keeps it below the audited self-hosted managers above it.",
-   "strengths": [
-    "Free and open source, self-hosted via Docker — the user bears only server costs",
-    "Per-category budgets, savings goals, accounts, assets and recurring transactions with auto-categorization",
-    "Positive reception on r/selfhosted as a Mint-style alternative"
-   ],
-   "lacked": "The audit found no detailed user reviews, there is no mobile app on record, and it requires your own server."
-  },
-  {
-   "slug": "mydoh",
-   "whyHere": "Mydoh is the family entry: a Canadian app and smart card from Royal Bank of Canada (RBC Ventures) for kids and teens aged 6–17, where children earn allowances for tasks and learn to spend, save and budget under parental supervision. The audit confirms the free claim — the previously paid subscription was cancelled in 2024 and the app is now genuinely free as stated — and confirms safety: banking information is not stored in the app, with password verification on top. The failures are practical: the Smart Cash Card cannot be used for online shopping, and the task-approval controls are awkward and overly restrictive.",
-   "strengths": [
-    "Free since 2024, confirmed by the audit; a Royal Bank of Canada (RBC Ventures) product",
-    "Confirmed safe: banking info is not stored in the app, with password verification",
-    "Budgeting, expense tracking, goals and shared access for ages 6–17"
-   ],
-   "lacked": "The Smart Cash Card cannot be used for online shopping, task approvals are awkward and restrictive, and the catalog records no store ratings."
   },
   {
    "slug": "everydollar",
@@ -124,6 +69,16 @@
    "lacked": "The paid bank sync is notoriously flaky — duplicates, disconnects and login loops — and the free tier stays manual-only inside a freemium product."
   },
   {
+   "slug": "firefly-iii",
+   "whyHere": "Firefly III is the most complete self-hosted budgeting manager of the list: free, open source, installed on your own server (typically via Docker), tracking income and expenses on double-entry principles with budgets, piggy-bank savings goals, recurring transactions, auto-categorization rules, bill reminders, multi-currency support and bank reconciliation. The audit confirms the project is actively maintained — the developer fixes bugs and takes feature requests — and users praise the powerful rules engine and REST API. The ranking discounts it for real failures in this top's core feature: some long-term users report the budgeting layer 'just doesn't work at all', a GitHub bug shows the auto-budget amount does not apply, and one year-long user calls it a maintainability nightmare.",
+   "strengths": [
+    "Actively maintained: the developer fixes bugs and takes feature requests",
+    "Powerful double-entry bookkeeping, rules engine and REST API, praised by users",
+    "Budgets, piggy-bank savings goals, recurring transactions and auto-categorization — free and self-hosted"
+   ],
+   "lacked": "The audit logged real budgeting failures — unreliable budgets for some users and an auto-budget amount that does not apply — and it runs on your own server."
+  },
+  {
    "slug": "goodbudget",
    "whyHere": "Goodbudget remains the envelope pick for shared budgets: envelopes sync between devices, and the free plan is permanent rather than a trial — ten everyday envelopes plus ten for annual expenses and goals, a single account, two devices and a year of history — with entries typed by hand and CSV, OFX and QFX import as a shortcut. The audit confirms the envelope system with flexible fills and goal envelopes is loved, and that the free tier is workable for a full budget. The ranking discounts it for the audit's Android failures — stale balances, missing transactions and reinstalls needed to fix sync — alongside a dated interface and a 2.0 rating on Google Play.",
    "strengths": [
@@ -134,46 +89,57 @@
    "lacked": "Android sync bugs — stale balances, missing transactions, reinstalls — persist alongside a dated UI and a 2.0 Google Play rating."
   },
   {
-   "slug": "pocketguard",
-   "whyHere": "PocketGuard lands near the bottom on the audit's evidence: the safe-to-spend 'In Your Pocket' figure and the feature set — goals, subscription detection, bill alerts, auto-categorization, a debt payoff planner and net worth tracking — are genuinely good, and users praise the custom categories and merchant rules. But the failures go to the core numbers: transactions stuck pending for months skew every figure, a sync glitch can duplicate an account and wipe categorization work, and the web version opens a blank page. A red flag — multiple 1-star reviews reporting unrequested subscription charges — plus a free tier capped at two accounts in the catalog record and a single goal in third-party reviews place it below every fully free tool.",
+   "slug": "fingrom",
+   "whyHere": "Fingrom sits fifth: it is the only entry that scores full marks on platforms, but independent user evidence has not surfaced yet, which keeps it below the audited picks — one free app with published source (CC BY-NC-ND license) running on Windows, macOS and Linux desktops, the web, and Android and iOS — while matching this top's purpose on every point: budgets, savings goals, recurring payments, bill reminders and cash-flow projection, with multi-currency and crypto support, no ads and no limits. Data stays local with encrypted P2P sync between devices, which earns the best privacy score among the ranked tools. The audit found no failures and no red flags — and no independent user reviews yet either, which the ranking states openly rather than hiding.",
    "strengths": [
-    "Custom categories and merchant rules praised for personalization",
-    "Bank syncing works well on the whole, per user feedback",
-    "'In Your Pocket' safe-to-spend figure with goals, subscription detection and bill alerts"
+    "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS — free, with no ads and no limits",
+    "Budgets, savings goals, recurring payments, bill reminders and cash-flow projection with multi-currency and crypto support",
+    "Local data with encrypted P2P sync; best privacy score of the ranked tools",
+    "Audit: zero failures and zero red flags"
    ],
-   "lacked": "Pending transactions skew the numbers for months, a sync glitch can wipe categorization work, unrequested charges are reported, and free stops at two accounts and one goal."
+   "lacked": "The audit surfaced no independent user reviews at all — the score rests on developer listings — and reporting stops short of tax estimates or investment tracking."
   },
   {
-   "slug": "rocket-money",
-   "whyHere": "Rocket Money closes the list as the least trustworthy free option that still qualifies: the free tier includes spending tracking and budgeting, and the audit confirms the recurring-charge finder works well — praised even by skeptics — alongside a convenient all-in-one interface and bill negotiation that saves some users real money. The failures undercut the headline promise: the advertised subscription cancellation is paywalled behind Premium (reported around $15 a month), and the app lists subscriptions that do not exist, wasting user time. A red flag — multiple Reddit threads accusing its pricing and marketing of scam practices — makes it the final pick, not a featured one.",
+   "slug": "budget-board",
+   "whyHere": "Budget Board is the leanest self-hosted entry: a free, open-source web app for tracking monthly spending and progress toward financial goals, deployed via Docker, with per-category budgets, accounts, assets, recurring transactions and savings goals plus auto-categorization — the whole criteria set with nothing paywalled, because there is no paid tier at all. Reception on r/selfhosted is positive as a Mint-style alternative, but the audit found no detailed user reviews, which keeps it below the audited self-hosted managers above it.",
    "strengths": [
-    "Finding recurring charges works well, praised even by skeptics",
-    "Convenient all-in-one interface: budget, net worth and subscriptions together",
-    "Bill negotiation saves some users real money"
+    "Free and open source, self-hosted via Docker — the user bears only server costs",
+    "Per-category budgets, savings goals, accounts, assets and recurring transactions with auto-categorization",
+    "Positive reception on r/selfhosted as a Mint-style alternative"
    ],
-   "lacked": "The advertised subscription cancellation is paywalled behind Premium at around $15 a month, nonexistent subscriptions waste user time, and Reddit threads accuse its pricing of scam practices."
+   "lacked": "The audit found no detailed user reviews, there is no mobile app on record, and it requires your own server."
+  },
+  {
+   "slug": "zerro",
+   "whyHere": "Zerro is the YNAB-style envelope planner of the list: an open-source web app that loads transactions from a ZenMoney account and layers envelope budgets, savings goals, net worth tracking and analytics on top of them, free of charge. The feature card covers this top's criteria — budgeting and goals — plus multi-currency and offline mode. It sits below Firefly III on an equal score because the audit found no independent user feedback at all, and the entire product depends on an upstream ZenMoney account it does not control.",
+   "strengths": [
+    "YNAB-style envelope budgeting with savings goals and analytics, free and open source",
+    "Multi-currency and offline mode on the feature card",
+    "Adds goals and budgets to an existing ZenMoney account at no cost"
+   ],
+   "lacked": "The audit found no independent user reviews, it is web-only, and it cannot work without a ZenMoney account."
   }
  ],
  "faq": [
   {
    "q": "What is the best free budgeting app with goals in 2026?",
-   "a": "By the v3 sum, Fingrom leads: one free app with published source on Windows, macOS, Linux, web, Android and iOS with budgets, goals, bill reminders and no ads — with the honest caveat that independent user reviews have not surfaced yet. Paisa is the strongest audited pick for hands-on users, with a confirmed ledger core and plain-text data ownership, and Firefly III is the complete self-hosted option, with double-entry tracking, budgets and piggy-bank goals on your own server. If you prefer a familiar freemium app, EveryDollar and Goodbudget still include goal tracking on their free tiers, ranked below the fully free tools."
+   "a": "Paisa leads as the strongest audited pick: a confirmed ledger core with plain-text data ownership. EveryDollar follows as the freemium zero-based pick whose free tier runs a complete budget with sinking funds and goal tracking. Fingrom, free with published source on six platforms, sits lower because independent user reviews have not surfaced yet, and Firefly III is the complete self-hosted option, with double-entry tracking, budgets and piggy-bank goals on your own server. If you prefer a familiar freemium app, EveryDollar and Goodbudget still include goal tracking on their free tiers, ranked below the fully free tools."
   },
   {
    "q": "Which of these apps are truly free, not free trials?",
-   "a": "Several are free without a paid gate: Fingrom is free with published source (CC BY-NC-ND license), no ads and no limits; Paisa, Firefly III and Budget Board are open source and self-hosted, costing only your server. The freemium entries — EveryDollar, Goodbudget, PocketGuard and Rocket Money — have durable free tiers but reserve bank sync or headline convenience for paid plans."
+   "a": "Several are free without a paid gate: Fingrom is free with published source (CC BY-NC-ND license), no ads and no limits; Paisa, Firefly III and Budget Board are open source and self-hosted, costing only your server. The freemium entries — EveryDollar and Goodbudget — have durable free tiers but reserve bank sync or headline convenience for paid plans."
   },
   {
    "q": "Can I track savings goals on the free tiers?",
-   "a": "Yes. Goodbudget's free plan includes ten annual/goal envelopes beside the ten everyday ones; EveryDollar's free plan includes sinking funds and goal tracking; Firefly III tracks piggy-bank savings goals; Fingrom and Budget Board list goals as core features; and PocketGuard tracks a goal on free — its catalog card records a two-account cap, and third-party reviews add a single-goal cap. Rocket Money also lists goals, but the audit found its headline cancellation feature locked behind Premium."
+   "a": "Yes. Goodbudget's free plan includes ten annual/goal envelopes beside the ten everyday ones; EveryDollar's free plan includes sinking funds and goal tracking; Firefly III tracks piggy-bank savings goals; Paisa, Fingrom and Budget Board list goals as core features; and Zerro layers savings goals onto its envelope budgets. None of the ranked apps paywalls goal tracking itself — what paid tiers usually add is bank sync and convenience, not the goals."
   },
   {
    "q": "Is it safer to avoid bank connections in a free budgeting app?",
-   "a": "Manual-entry apps avoid the risk entirely: Goodbudget, EveryDollar's free tier and the self-hosted tools need no bank login. Where apps do connect accounts, the audit found real failures — EveryDollar's paid sync drops and duplicates transactions, PocketGuard leaves transactions pending for months and can wipe categorization work, and Rocket Money lists subscriptions that do not exist. If you connect accounts, check the export options first."
+   "a": "Manual-entry apps avoid the risk entirely: Goodbudget, EveryDollar's free tier and the self-hosted tools need no bank login. If you connect accounts, check the export options first."
   },
   {
-   "q": "Why did EveryDollar, PocketGuard and Goodbudget drop in this ranking?",
-   "a": "The v3 methodology scores purpose fit for free apps: fully free and open-source tools outscore freemium products on purpose and price. The UX audit then found flaky paid bank sync on EveryDollar, Android sync bugs on Goodbudget, and pending-transaction bugs plus reports of unrequested charges on PocketGuard — enough to place all three below clean-audit free tools, though none was disqualified outright."
+   "q": "Why did EveryDollar and Goodbudget drop in this ranking?",
+   "a": "The v3 methodology scores purpose fit for free apps: fully free and open-source tools outscore freemium products on purpose and price."
   }
  ],
  "criteriaFeatures": [
