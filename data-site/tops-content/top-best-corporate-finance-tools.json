@@ -1,25 +1,35 @@
 {
  "slug": "top-best-corporate-finance-tools",
- "title": "Best Corporate Finance Tools 2026: ERP Suites & FP&A",
- "description": "Workday, Jedox and Sage Intacct lead the best corporate finance tools of 2026 — v3-scored suites and FP&A platforms ranked on real-user UX audits.",
- "intro": "Corporate finance tools run the record-to-report cycle: the general ledger, payables and receivables, budgets and rolling forecasts, consolidation, and board reporting. This ranking applies one entry bar — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation — and scores every suite and platform that clears it with the catalog's v3 method: a 0–100 rating across purpose fit, platform coverage, price transparency, release liveness and privacy, plus a 0–20 UX factor built from audited real-user feedback rather than vendor marketing.\n\nThe pool is mixed by design: ERP-grade accounting suites share this page with planning-first FP&A platforms, so a buyer can see where a transactional core ends and a modelling layer begins. Pricing and feature claims for the podium were re-checked on the vendors' own pages in November 2026, and complaint patterns found in the audits — bait pricing at renewal, support that never calls back, forced bundling — move a product down or out of the ranking entirely.",
- "why": "The v3 weights set the ranking: purpose fit for corporate finance work is scored out of 40, platforms out of 10, price transparency out of 15, release liveness out of 10 and privacy out of 5; the final 20 points come from a UX factor measured in real-user audits in place of the baseline, and vendor 'best of' lists are kept out of the score. Workday Financial Management leads editorially as the ERP core with full purpose fit and the strongest audited ERP-suite UX; Jedox follows on full criteria coverage, the widest platform reach and a strong modelling engine, held from first by usability evidence despite the higher raw factor sum. SAP S/4HANA stays unranked — implementations run into the millions with consulting dwarfing license fees — and six-figure, consultant-heavy planning platforms (Anaplan) and Excel-bound planners with scaling complaints (Vena) fell below the cut.",
+ "title": "Best Corporate Finance Tools 2026: Jedox, Workday, Prophix",
+ "description": "Jedox, Workday and Prophix lead the best corporate finance tools of 2026, ranked by Total across purpose fit, platforms, price, UX audit, liveness and privacy.",
+ "intro": "Corporate finance tools run the record-to-report cycle: the general ledger, payables and receivables, budgets and rolling forecasts, consolidation, and board reporting. This ranking applies one entry bar — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation — and scores every suite and platform that clears it with the catalog's v3 method: a 0–100 rating across purpose fit, platform coverage, price transparency, release liveness and privacy, plus a 0–20 UX factor built from audited real-user feedback rather than vendor marketing.\n\nThe pool is mixed by design: ERP-grade accounting suites share this page with planning-first FP&A platforms, so a buyer can see where a transactional core ends and a modelling layer begins. Pricing and feature claims for the podium were re-checked on the vendors' own pages in November 2026, and complaint patterns found in the audits — bait pricing at renewal, support that never calls back, forced bundling — are reflected in UX scores, and systemic failures exclude a product entirely.",
+ "why": "The v3 weights set the ranking: purpose fit for corporate finance work is scored out of 40, platforms out of 10, price transparency out of 15, release liveness out of 10 and privacy out of 5; the final 20 points come from a UX factor measured in real-user audits in place of the baseline, and vendor 'best of' lists are kept out of the score. Jedox leads by Total on full criteria coverage, the widest platform reach and a strong modelling engine; Workday Financial Management follows as the ERP core with full purpose fit and the strongest audited ERP-suite UX. SAP S/4HANA stays unranked — implementations run into the millions with consulting dwarfing license fees — and six-figure, consultant-heavy planning platforms (Anaplan) and Excel-bound planners with scaling complaints (Vena) fell below the cut.",
  "order": [
-  "workday-financial-management",
   "jedox",
+  "workday-financial-management",
+  "prophix",
   "sage-intacct",
   "lucanet",
-  "microsoft-dynamics-365-finance",
-  "prophix",
+  "cch-tagetik",
   "ifs-cloud",
+  "microsoft-dynamics-365-finance",
   "onestream",
-  "oracle-fusion-cloud-erp",
-  "cch-tagetik"
+  "oracle-fusion-cloud-erp"
  ],
  "top3": [
   {
+   "slug": "jedox",
+   "whyHere": "Jedox leads by Total with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence is reflected in its UX score: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "strengths": [
+    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
+    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
+    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+   ],
+   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
+  },
+  {
    "slug": "workday-financial-management",
-   "whyHere": "Workday Financial Management takes the first place on the strongest combination of full purpose fit and audited ERP UX: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
+   "whyHere": "Workday Financial Management combines full purpose fit with the strongest audited ERP-suite UX: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
    "strengths": [
     "Full 40/40 purpose fit and the best audited UX among the ERP suites (12/20): users rate its functionality deeper than NetSuite and Great Plains, with praised month-end close automation and real-time reporting",
     "One data model for financial, operational and workforce data with real-time consolidation; the worktag-based ledger attaches every transaction to projects, grants and cost centers",
@@ -29,31 +39,30 @@
    "lacked": "Workday publishes no prices (the ~$100/user/month list estimate and $30–60 discounted range are third-party figures), auditors found no dashboard with search-only navigation and severely tedious report building, and it carries the most expensive implementations of the compared ERPs — large projects have failed."
   },
   {
-   "slug": "jedox",
-   "whyHere": "Jedox takes second place with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence keeps it from first place: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "slug": "prophix",
+   "whyHere": "Prophix One is the mid-market 'Autonomous Finance Platform': planning and budgeting, consolidation, account reconciliation, lease accounting and cash management with AI agents in development, and a current 2026 release. Auditors confirm strong automated budgeting, forecasting and reporting and responsive support for existing customers (12/20). It lands in the lower half because users report slow processing that complicates budget cycles and weak data manipulation for the price, and pricing is quote-only from tens of thousands of dollars a year.",
    "strengths": [
-    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
-    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
-    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+    "Strong automated budgeting, forecasting and reporting confirmed by auditors; responsive support for existing customers",
+    "Broad mid-market coverage: planning, consolidation, account reconciliation, lease accounting and cash management; current 2026 release",
+    "AI agents for finance in development on the Autonomous Finance Platform"
    ],
-   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
-  },
-  {
-   "slug": "sage-intacct",
-   "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What caps its place is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
-   "strengths": [
-    "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations — the accounting core users explicitly praise",
-    "Four releases a year adding AP automation and month-end close automation that auditors confirmed users value",
-    "Clears the full six-feature bar including tax estimates and bank reconciliation, with invoicing and expense reports also on the catalog card",
-    "Most concrete entry price after Dynamics: from about $400/month for the basic Financials module per catalog data"
-   ],
-   "lacked": "Support is the red flag — repeatedly called unhelpful and slow across years of threads ('nobody calls back') — while add-on modules are expensive with costs scaling by entity, user and module, the modular total typically lands at $15,000–$50,000+ per year, and the product is web-only."
+   "lacked": "Users report slow processing that complicates budget cycles and weak data manipulation for the price; pricing is quote-only (tens of thousands of USD per year)."
   }
  ],
  "apps": [
   {
+   "slug": "jedox",
+   "whyHere": "Jedox leads by Total with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence is reflected in its UX score: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "strengths": [
+    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
+    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
+    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+   ],
+   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
+  },
+  {
    "slug": "workday-financial-management",
-   "whyHere": "Workday Financial Management takes the first place on the strongest combination of full purpose fit and audited ERP UX: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
+   "whyHere": "Workday Financial Management combines full purpose fit with the strongest audited ERP-suite UX: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
    "strengths": [
     "Full 40/40 purpose fit and the best audited UX among the ERP suites (12/20): users rate its functionality deeper than NetSuite and Great Plains, with praised month-end close automation and real-time reporting",
     "One data model for financial, operational and workforce data with real-time consolidation; the worktag-based ledger attaches every transaction to projects, grants and cost centers",
@@ -63,18 +72,18 @@
    "lacked": "Workday publishes no prices (the ~$100/user/month list estimate and $30–60 discounted range are third-party figures), auditors found no dashboard with search-only navigation and severely tedious report building, and it carries the most expensive implementations of the compared ERPs — large projects have failed."
   },
   {
-   "slug": "jedox",
-   "whyHere": "Jedox takes second place with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence keeps it from first place: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "slug": "prophix",
+   "whyHere": "Prophix One is the mid-market 'Autonomous Finance Platform': planning and budgeting, consolidation, account reconciliation, lease accounting and cash management with AI agents in development, and a current 2026 release. Auditors confirm strong automated budgeting, forecasting and reporting and responsive support for existing customers (12/20). It lands in the lower half because users report slow processing that complicates budget cycles and weak data manipulation for the price, and pricing is quote-only from tens of thousands of dollars a year.",
    "strengths": [
-    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
-    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
-    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+    "Strong automated budgeting, forecasting and reporting confirmed by auditors; responsive support for existing customers",
+    "Broad mid-market coverage: planning, consolidation, account reconciliation, lease accounting and cash management; current 2026 release",
+    "AI agents for finance in development on the Autonomous Finance Platform"
    ],
-   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
+   "lacked": "Users report slow processing that complicates budget cycles and weak data manipulation for the price; pricing is quote-only (tens of thousands of USD per year)."
   },
   {
    "slug": "sage-intacct",
-   "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What caps its place is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
+   "whyHere": "Sage Intacct is ranked on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. Its red flag is reflected in the UX score: auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
    "strengths": [
     "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations — the accounting core users explicitly praise",
     "Four releases a year adding AP automation and month-end close automation that auditors confirmed users value",
@@ -85,13 +94,33 @@
   },
   {
    "slug": "lucanet",
-   "whyHere": "Lucanet is the German CFO Solution Platform — consolidation, planning and budgeting, reporting, ESG and tax reporting for mid-sized and large European companies — and the strongest confirmed UX audit in this top (14/20): implementations run fast with BARC rating project success excellent, the platform reduces manual work in consolidation, planning and reporting, and Capterra and OMR users call it good value for money. It sits fourth on criteria coverage and the strongest UX audit in this group, held back by the sum of factors: the latest recorded release is 2025, and UI and report flexibility draw the main criticism.",
+   "whyHere": "LucaNet combines full criteria coverage with the strongest UX audit in this group; its latest recorded release is 2025, and UI and report flexibility draw the main criticism. Its latest recorded release is 2025, and UI and report flexibility draw the main criticism.",
    "strengths": [
     "Top-tier audited UX (14/20): fast implementations with BARC-rated excellent project success and reduced manual consolidation work",
     "Good value for money per Capterra and OMR users; free demo available",
     "Consolidation, planning, reporting, ESG and tax in one platform; all six criteria matched including tax estimates"
    ],
    "lacked": "The UI is called less intuitive and report creation has limitations, pricing is unpublished (case studies start around €15,000/year), the latest recorded release is 2025."
+  },
+  {
+   "slug": "cch-tagetik",
+   "whyHere": "CCH Tagetik closes the ranking as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
+   "strengths": [
+    "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
+    "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
+    "GenAI assistant (Ask AI) built into analytics"
+   ],
+   "lacked": "Report creation is overly difficult (a six-year user would never implement again), implementations and upgrades require costly external consultants, the Excel add-in is glitchy, and no 2026 release is recorded."
+  },
+  {
+   "slug": "ifs-cloud",
+   "whyHere": "IFS Cloud sits in the middle of the ranking as the finance core inside a wider operational platform: ERP, service management, asset management and projects in one composable cloud system built for project-driven, manufacturing and service organizations. The finance core clears the full six-feature bar — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation — plus time tracking, and G2 reviewers call the platform flexible and adaptable and strong for asset- and service-driven operations. It keeps a top-five seat on purpose fit and release cadence (quarterly updates since the 2021 launch), not on implementation experience: auditors flagged bad implementations with partners lacking delivery depth, and a red flag that consultants were repeatedly unsure of their own system.",
+   "strengths": [
+    "ERP, service management, asset management and projects in one composable cloud platform, with a finance core that clears all six criteria features plus time tracking",
+    "G2 reviewers call it flexible and adaptable and strong for asset- and service-driven operations",
+    "Quarterly release cycle with AI features since the 2021 launch; 2026 release recorded"
+   ],
+   "lacked": "Auditors found finance depth below dedicated finance ERPs and implementation partner quality repeatedly criticized — consultants reportedly unsure of their own system — with no published pricing (third-party estimates ~$500/user/month and $25,000–500,000+ implementations) and a web-only product."
   },
   {
    "slug": "microsoft-dynamics-365-finance",
@@ -105,26 +134,6 @@
    "lacked": "End users call the UX slow and overcomplicated and describe a 'pay a fortune, then hire an army of consultants' reality, the mobile expense module fails half the time per auditors, Finance Premium costs nearly 50% above base, and no published price covers implementation."
   },
   {
-   "slug": "prophix",
-   "whyHere": "Prophix One is the mid-market 'Autonomous Finance Platform': planning and budgeting, consolidation, account reconciliation, lease accounting and cash management with AI agents in development, and a current 2026 release. Auditors confirm strong automated budgeting, forecasting and reporting and responsive support for existing customers (12/20). It lands in the lower half because users report slow processing that complicates budget cycles and weak data manipulation for the price, and pricing is quote-only from tens of thousands of dollars a year.",
-   "strengths": [
-    "Strong automated budgeting, forecasting and reporting confirmed by auditors; responsive support for existing customers",
-    "Broad mid-market coverage: planning, consolidation, account reconciliation, lease accounting and cash management; current 2026 release",
-    "AI agents for finance in development on the Autonomous Finance Platform"
-   ],
-   "lacked": "Users report slow processing that complicates budget cycles and weak data manipulation for the price; pricing is quote-only (tens of thousands of USD per year)."
-  },
-  {
-   "slug": "ifs-cloud",
-   "whyHere": "IFS Cloud sits in the middle of the ranking as the finance core inside a wider operational platform: ERP, service management, asset management and projects in one composable cloud system built for project-driven, manufacturing and service organizations. The finance core clears the full six-feature bar — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation — plus time tracking, and G2 reviewers call the platform flexible and adaptable and strong for asset- and service-driven operations. It keeps a top-five seat on purpose fit and release cadence (quarterly updates since the 2021 launch), not on implementation experience: auditors flagged bad implementations with partners lacking delivery depth, and a red flag that consultants were repeatedly unsure of their own system.",
-   "strengths": [
-    "ERP, service management, asset management and projects in one composable cloud platform, with a finance core that clears all six criteria features plus time tracking",
-    "G2 reviewers call it flexible and adaptable and strong for asset- and service-driven operations",
-    "Quarterly release cycle with AI features since the 2021 launch; 2026 release recorded"
-   ],
-   "lacked": "Auditors found finance depth below dedicated finance ERPs and implementation partner quality repeatedly criticized — consultants reportedly unsure of their own system — with no published pricing (third-party estimates ~$500/user/month and $25,000–500,000+ implementations) and a web-only product."
-  },
-  {
    "slug": "onestream",
    "whyHere": "OneStream is the unified EPM pick for large organizations: financial close, consolidation, planning, reporting and ESG in one space, with the vendor claiming 1,900+ companies and a current 2026 release. FP&A users confirm a powerful unified consolidation and close platform. The audit (11/20) mirrors the enterprise-EPM pattern: long implementations heavily dependent on consultants, a system that is not very intuitive with little learning content online, and high cost below enterprise scale — and the record carries no privacy signals (unknown encryption, closed source).",
    "strengths": [
@@ -136,23 +145,13 @@
   },
   {
    "slug": "oracle-fusion-cloud-erp",
-   "whyHere": "Oracle Fusion Cloud ERP sits in the lower half — demoted by the UX audit despite a full 40/40 purpose fit. The financial core (general ledger, receivables, payables, assets) sits with procurement, projects and risk management in one suite for large and multinational companies, and quarterly updates ship AI agents for the ledger, expenses, payables and payments (release 26B). The audit is the roughest of the top five: a two-year implementation ended with users calling it 'horrible' and reporting forced through FDI, an implementer describes daily frustration, and Oracle refused to sell SCM without its finance software — forced bundling that pushed it below Sage Intacct and IFS Cloud.",
+   "whyHere": "Oracle Fusion Cloud ERP sits in the lower half on its Total despite a full 40/40 purpose fit, with audit failures reflected in its UX score. The financial core (general ledger, receivables, payables, assets) sits with procurement, projects and risk management in one suite for large and multinational companies, and quarterly updates ship AI agents for the ledger, expenses, payables and payments (release 26B). The audit is the roughest of the top five: a two-year implementation ended with users calling it 'horrible' and reporting forced through FDI, an implementer describes daily frustration, and Oracle refused to sell SCM without its finance software — forced bundling that pushed it below Sage Intacct and IFS Cloud.",
    "strengths": [
     "Full-purpose ERP finance core — GL, receivables, payables and assets — plus procurement, projects and risk management for large and multinational organizations",
     "Quarterly updates carry AI into finance: release 26B made the Ledger, Expenses, Payables and Payments agents generally available",
     "All six criteria features matched in the catalog record; some reviewers praise the financial modules and cite effective support"
    ],
    "lacked": "The audit records forced bundling (an SCM sale refused without finance software), reporting forced through FDI, clunky mobile sign-in and timecards, and pricing gated behind a price-list PDF (~$625/user/month list for the Financials core per the catalog card, unconfirmed by Oracle)."
-  },
-  {
-   "slug": "cch-tagetik",
-   "whyHere": "CCH Tagetik closes the ranking as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
-   "strengths": [
-    "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
-    "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
-    "GenAI assistant (Ask AI) built into analytics"
-   ],
-   "lacked": "Report creation is overly difficult (a six-year user would never implement again), implementations and upgrades require costly external consultants, the Excel add-in is glitchy, and no 2026 release is recorded."
   }
  ],
  "faq": [
@@ -170,7 +169,7 @@
   },
   {
    "q": "How do you choose the right financial management tool for your business?",
-   "a": "Fix the feature bar first (financial statements, budgeting, multi-currency, cash-flow projection, tax estimates, bank reconciliation), then check what you can verify before the first vendor call: only Dynamics 365 Finance publishes per-user prices ($210, $300 for Premium), while Oracle gates its price list and Workday, Sage Intacct and IFS quote every deal. Then read real-user audits: support reputation matters (Sage Intacct's 'nobody calls back' threads demoted it), renewal terms matter (Oracle NetSuite is excluded from this ranking over 25–170% renewal hikes after bait discounts), and consultant dependence adds cost (IFS, CCH Tagetik, OneStream)."
+   "a": "Fix the feature bar first (financial statements, budgeting, multi-currency, cash-flow projection, tax estimates, bank reconciliation), then check what you can verify before the first vendor call: only Dynamics 365 Finance publishes per-user prices ($210, $300 for Premium), while Oracle gates its price list and Workday, Sage Intacct and IFS quote every deal. Then read real-user audits: support reputation matters (Sage Intacct's 'nobody calls back' threads are reflected in its UX score), renewal terms matter (Oracle NetSuite is excluded from this ranking over 25–170% renewal hikes after bait discounts), and consultant dependence adds cost (IFS, CCH Tagetik, OneStream)."
   },
   {
    "q": "Which software is most used in finance?",
@@ -206,5 +205,8 @@
   }
  ],
  "datePublished": "2026-11-11",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-11-27",
+ "criteriaDepthFeatures": [
+  "reportsAndCharts"
+ ]
 }

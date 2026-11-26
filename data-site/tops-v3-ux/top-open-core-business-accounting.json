@@ -266,6 +266,73 @@
       ],
       "redFlags": [],
       "verdict": "Community fork keeping the Crater lineage alive; functional invoicing, fewer payment features, scarce reviews."
+    },
+    {
+      "slug": "dolibarr",
+      "uxScore": 13,
+      "confirmed": [
+        "G2 rating 4.5/5 from 32 reviews, with recent 2026 reviewers praising extensive functional coverage and flexible configuration",
+        "Small-business users report managing quotes, orders, invoices, project billing and payments in one modular system",
+        "Active open-source community and frequent upgrades are repeatedly cited by long-term users"
+      ],
+      "uxFailures": [
+        "UI and reporting charts repeatedly described as outdated compared with modern SaaS products",
+        "Steep learning curve for advanced features and configuration",
+        "Integrations and API connections can require custom development; mobile support and bank-account integration are weaker areas"
+      ],
+      "redFlags": [],
+      "verdict": "Solid open-source ERP/CRM for small businesses: broad, flexible and actively maintained, held back mainly by a dated interface and integration effort rather than core reliability problems."
+    },
+    {
+      "slug": "tryton",
+      "uxScore": 10,
+      "confirmed": [
+        "Editorial reviews in 2026 confirm strict double-entry accounting with native multi-company and multi-currency support",
+        "The project remains active, with the 7.6 stable series current as of late 2025",
+        "The few available user reviews praise its flexibility and modular design"
+      ],
+      "uxFailures": [
+        "Steep learning curve; setup and configuration effectively require developer expertise",
+        "Dated user interface compared with modern web-first ERPs",
+        "Documentation gaps noted by users, and a much smaller community with fewer third-party modules than Odoo or ERPNext",
+        "Self-hosting only, with no official cloud option"
+      ],
+      "redFlags": [],
+      "verdict": "Thin direct user-review evidence: no third-party aggregate ratings and only a handful of individual reviews, so the score reflects strong accounting depth from editorial sources balanced against setup complexity and a dated UI."
+    },
+    {
+      "slug": "ledgersmb",
+      "uxScore": 10,
+      "confirmed": [
+        "Actively maintained, with the 1.13 series released in October 2025 and point releases continuing through 2026",
+        "Proper double-entry general ledger covering the full order-to-cash and procure-to-pay cycle",
+        "Consistent form and table layouts make data entry predictable once learned"
+      ],
+      "uxFailures": [
+        "Interface looks dated and is not responsive; report previews can require horizontal scrolling on smaller screens",
+        "Professional accounting vocabulary makes the learning curve steep for non-accountants",
+        "No official hosted option; deployment and maintenance require Linux and PostgreSQL skills",
+        "Weak bank feeds, payroll, mobile access and third-party integrations compared with commercial accounting tools"
+      ],
+      "redFlags": [],
+      "verdict": "Thin user-review evidence (essentially one verified review on major aggregators): a credible, auditable ledger for technically capable teams, but the dated interface and self-hosting burden keep the UX score at mixed."
+    },
+    {
+      "slug": "frontaccounting",
+      "uxScore": 11,
+      "confirmed": [
+        "SourceForge rating 4.8/5 and G2 rating 4.3/5, with users praising robust double-entry processing for invoicing, payments, sales and purchase orders",
+        "Long-term users report hosting it for customers for almost a decade as an easy accounting and resource-planning platform",
+        "Multi-currency and multi-user support with an active community forum"
+      ],
+      "uxFailures": [
+        "Interface feels outdated compared with modern accounting solutions",
+        "Steep initial learning curve and installation may require assistance",
+        "No automatic bank feeds and limited integrations with other business applications",
+        "One reviewer reports a payment-allocation validation bug and missing per-line sales-tax allocation; uncorroborated by other reviews"
+      ],
+      "redFlags": [],
+      "verdict": "Mostly satisfied long-term users and a dependable core ledger, but recent dated review evidence is thin and the interface and automation lag modern competitors."
     }
   ],
   "gaps": []

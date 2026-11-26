@@ -52,18 +52,22 @@ const total = apps.length;
       <h2 id="how-curated-lists-are-built">How curated lists are built</h2>
       <p>
         A curated list starts as a catalog filter by formal criteria (required features, pricing model,
-        category), listed on the list's page. The apps that pass the filter are then ranked by the editors
-        with a 0–100 score: fit for the list's purpose (40 points), platform coverage (10), pricing and
-        accessibility (15), user experience (20), project liveness (10), and privacy and data ownership (5).
+        category), listed on the list's page. Apps first pass inclusion gates: mandatory features, core fit
+        for the list's job, safe adoptability and no systemic UX failure. Ranked apps are then ordered by a
+        0–100 Total: fit for the list's purpose (40 points, including depth features where a list defines
+        them), platform coverage (10), pricing and accessibility (15), user experience (20), project
+        liveness (10), and privacy and data ownership (5). Places follow the Total, highest first; equal
+        totals are ordered by the UX audit, then purpose fit.
       </p>
       <p>
-        The user-experience factor comes from an audit of real user reviews: an app whose advertised
-        features fail in real use is demoted, and one with systemic failures — data loss, a broken core
-        feature, a dead product — is excluded from the list. A red flag counts only when at least two
-        independent reports support it. Roundups from other sites are used only to discover candidates
-        and never enter the score. The top entries of each list are fact-checked against official websites.
-        Ranked lists show position numbers and a top-three summary; apps that match the criteria but sit
-        outside the editorial order are listed at the end of the page without ranks.
+        The user-experience factor comes from an audit of real user reviews: documented failures and red
+        flags are reflected in the UX score and in each entry's notes, and an app with systemic failures —
+        data loss, a broken core feature, a dead product — is excluded from the list before scoring. A red
+        flag counts only when at least two independent reports support it. Roundups from other sites are
+        used only to discover candidates and never enter the score. The top entries of each list are
+        fact-checked against official websites. Ranked lists show position numbers and the score table with
+        purpose fit and liveness visible; apps that match the criteria but are not ranked are listed at the
+        end of the page without ranks.
       </p>
     </div>
 

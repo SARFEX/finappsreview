@@ -1,26 +1,27 @@
 {
  "slug": "top-free-offline-finance-trackers",
  "title": "Best Free Offline Finance Tracker Apps in 2026",
- "description": "hledger, Money Manager Ex and HomeBank lead the free offline finance trackers of 2026: manual entries, local ledgers, no bank login, audited user experience.",
- "intro": "An offline finance tracker does its work on the device you are holding: you enter the transaction yourself — a cash payment, a card charge, a move between your own accounts — and the ledger is written to local storage rather than to somebody's cloud. Nothing here depends on a bank login, an account with the vendor, or even a network connection. To make this page a real shortlist, the catalog was filtered on four hard requirements alongside the free price tag: offline mode, manual transaction entry, multi-currency accounts and expense tracking.\n\nThe ranking itself follows the catalog's v3 methodology, which adds an audit of real user reports to the formal factors (purpose, platforms, pricing, liveness, privacy). A feature list alone cannot hold a position: tools whose updates broke core functions or whose free tiers gate the basics are scored down, and confirmed day-to-day experience decides who reaches the podium.",
- "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Nine of the eleven ranked apps pass it as written; the remaining two — Money Manager Expense & Budget and AndroMoney — carry a freemium tag in the catalog, and they keep their places only because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance sits out for a formal rather than an audited reason: the catalog files it under business accounting, and it is covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
+ "description": "Hledger, Money Manager Ex and HomeBank lead the free offline finance trackers of 2026: manual entries, local ledgers, no bank login, ranked by Total.",
+ "intro": "An offline finance tracker does its work on the device you are holding: you enter the transaction yourself — a cash payment, a card charge, a move between your own accounts — and the ledger is written to local storage rather than to somebody's cloud. Nothing here depends on a bank login, an account with the vendor, or even a network connection. To make this page a real shortlist, the catalog was filtered on four hard requirements alongside the free price tag: offline mode, manual transaction entry, multi-currency accounts and expense tracking.\n\nThe ranking itself follows the catalog's v3 methodology, which adds an audit of real user reports to the formal factors (purpose, platforms, pricing, liveness, privacy). A feature list alone cannot hold a position: tools whose updates broke core functions or whose free tiers gate the basics are scored down, and places follow the Total after the inclusion gates.",
+ "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Ten of the twelve ranked apps pass it as written; Money Manager Expense & Budget and AndroMoney carry a freemium tag in the catalog and keep their places because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance is included although the catalog files it under business accounting: it meets every feature and pricing criterion, the category is a pool frame rather than a hard gate for ranked entries, and its 'lacked' note states the missing reports module plainly. It is also covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
  "order": [
   "hledger",
   "money-manager-ex",
   "homebank-2",
-  "flow",
-  "skrooge",
   "fingrom",
+  "skrooge",
   "paisa",
-  "tally",
-  "flowgraph",
+  "flow",
+  "andromoney",
+  "onbalance",
   "money-manager-expense-budget",
-  "andromoney"
+  "flowgraph",
+  "tally"
  ],
  "top3": [
   {
    "slug": "hledger",
-   "whyHere": "hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
+   "whyHere": "Hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
    "strengths": [
     "Rule-based CSV import rated extremely efficient by users (r/plaintextaccounting)",
     "Plain-text double-entry journal — diffs and versions like source code, full data ownership",
@@ -31,7 +32,7 @@
   },
   {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex lands in second place as the veteran here — version one shipped in 2006 — and users still put it forward as the free open-source answer to paid desktop trackers, calling it solid and simple for budgeting. Accounts, budgets, recurring transactions, stock tracking and net worth sit in one local, AES-encrypted file on Windows, macOS and Linux, with Android and iOS apps for logging spending away from the desk. It is completely free with no ads, and the ledger remains local unless you move it yourself.",
+   "whyHere": "Money Manager Ex is the veteran here — version one shipped in 2006 — and users still put it forward as the free open-source answer to paid desktop trackers, calling it solid and simple for budgeting. Accounts, budgets, recurring transactions, stock tracking and net worth sit in one local, AES-encrypted file on Windows, macOS and Linux, with Android and iOS apps for logging spending away from the desk. It is completely free with no ads, and the ledger remains local unless you move it yourself.",
    "strengths": [
     "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
     "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
@@ -52,7 +53,7 @@
  "apps": [
   {
    "slug": "hledger",
-   "whyHere": "hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
+   "whyHere": "Hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
    "strengths": [
     "Rule-based CSV import rated extremely efficient by users (r/plaintextaccounting)",
     "Plain-text double-entry journal — diffs and versions like source code, full data ownership",
@@ -63,7 +64,7 @@
   },
   {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex lands in second place as the veteran here — version one shipped in 2006 — and users still put it forward as the free open-source answer to paid desktop trackers, calling it solid and simple for budgeting. Accounts, budgets, recurring transactions, stock tracking and net worth sit in one local, AES-encrypted file on Windows, macOS and Linux, with Android and iOS apps for logging spending away from the desk. It is completely free with no ads, and the ledger remains local unless you move it yourself.",
+   "whyHere": "Money Manager Ex is the veteran here — version one shipped in 2006 — and users still put it forward as the free open-source answer to paid desktop trackers, calling it solid and simple for budgeting. Accounts, budgets, recurring transactions, stock tracking and net worth sit in one local, AES-encrypted file on Windows, macOS and Linux, with Android and iOS apps for logging spending away from the desk. It is completely free with no ads, and the ledger remains local unless you move it yourself.",
    "strengths": [
     "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
     "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
@@ -81,34 +82,24 @@
    "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
   },
   {
-   "slug": "flow",
-   "whyHere": "Flow takes fourth as the mobile-first open-source pick: one Flutter codebase covers Android, iOS, Linux and macOS, the app works fully offline with no trackers or analytics, and it accepts unlimited accounts and currencies, cryptocurrencies included. Users call it underrated and feature-complete — one says it solved the problems they had with Paisa — and on r/iosapps it is recommended as free with no ads and no subscriptions. It stands below the desktop podium because recording is its entire job: budgets, goals and statement import are missing.",
-   "strengths": [
-    "No ads, no subscriptions, no account; fully offline with no trackers or analytics",
-    "Unlimited accounts and currencies, cryptocurrencies included, across Android, iOS, Linux and macOS",
-    "CSV and PDF export plus device backups keep the ledger portable"
-   ],
-   "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
-  },
-  {
-   "slug": "skrooge",
-   "whyHere": "Skrooge takes fifth as the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
-   "strengths": [
-    "Free open source with budgets, reports and charts and multi-currency handling",
-    "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
-    "Interface translated into dozens of languages"
-   ],
-   "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
-  },
-  {
    "slug": "fingrom",
-   "whyHere": "Fingrom takes sixth on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
+   "whyHere": "Fingrom is ranked on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
    "strengths": [
     "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS",
     "Free, open source, no ads and no paid tier; budgets, goals, bill reminders and cash-flow projection built in",
     "Multi-currency with crypto, offline mode and manual entry; data stays local with encrypted P2P sync"
    ],
    "lacked": "No independent user reviews or store ratings exist yet to confirm the experience, and the catalog lists no bank statement import."
+  },
+  {
+   "slug": "skrooge",
+   "whyHere": "Skrooge is the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
+   "strengths": [
+    "Free open source with budgets, reports and charts and multi-currency handling",
+    "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
+    "Interface translated into dozens of languages"
+   ],
+   "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
   },
   {
    "slug": "paisa",
@@ -121,24 +112,33 @@
    "lacked": "Local web interface instead of native desktop or mobile apps; Ledger-file model asks more setup patience than tap-and-go trackers."
   },
   {
-   "slug": "tally",
-   "whyHere": "Tally takes eighth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
+   "slug": "flow",
+   "whyHere": "Flow is the mobile-first open-source pick: one Flutter codebase covers Android, iOS, Linux and macOS, the app works fully offline with no trackers or analytics, and it accepts unlimited accounts and currencies, cryptocurrencies included. Users call it underrated and feature-complete — one says it solved the problems they had with Paisa — and on r/iosapps it is recommended as free with no ads and no subscriptions. Recording is its entire job: budgets, goals and statement import are missing.",
    "strengths": [
-    "Completely free with no ads or purchases; permissive MIT license and an F-Droid listing",
-    "Offline-only Android tracking with no account; one tap per expense and per-ledger currencies",
-    "Bill reminders and simple reports included"
+    "No ads, no subscriptions, no account; fully offline with no trackers or analytics",
+    "Unlimited accounts and currencies, cryptocurrencies included, across Android, iOS, Linux and macOS",
+    "CSV and PDF export plus device backups keep the ledger portable"
    ],
-   "lacked": "Android only and deliberately minimal — no budgets or goals — and no independent user reviews have surfaced."
+   "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
   },
   {
-   "slug": "flowgraph",
-   "whyHere": "FlowGraph takes ninth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+   "slug": "andromoney",
+   "whyHere": "AndroMoney is one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
    "strengths": [
-    "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
-    "Data stored only on the device; no bank connections",
-    "Free with no in-app purchases declared; automatic conversion between the currencies an account holds"
+    "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
+    "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
+    "Offline use on Android, iOS and the web; Dropbox or Google Drive sync arrives with the paid Pro version"
    ],
-   "lacked": "iPhone only — no iPad, Android, web or desktop version — and no independent reviews or public ratings yet."
+   "lacked": "The budget feature miscalculates — budgeted amounts are pre-deducted incorrectly — and the free Android version is ad-supported."
+  },
+  {
+   "slug": "onbalance",
+   "whyHere": "A free, offline-first tracker for personal and small-business money: manual multi-currency income and expense tracking with cash-flow planning and end-to-end encrypted shared access.",
+   "strengths": [
+    "Works fully offline with manual multi-currency tracking",
+    "End-to-end encryption keeps data unreadable to the vendor"
+   ],
+   "lacked": "No reports and charts module, no bank sync or web version, and no store ratings yet."
   },
   {
    "slug": "money-manager-expense-budget",
@@ -151,14 +151,24 @@
    "lacked": "The free version plays loud intrusive ads after every entry, and recurring payments cannot be edited or discontinued once set."
   },
   {
-   "slug": "andromoney",
-   "whyHere": "AndroMoney takes eleventh as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+   "slug": "flowgraph",
+   "whyHere": "FlowGraph is the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
    "strengths": [
-    "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
-    "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
-    "Offline use on Android, iOS and the web; Dropbox or Google Drive sync arrives with the paid Pro version"
+    "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
+    "Data stored only on the device; no bank connections",
+    "Free with no in-app purchases declared; automatic conversion between the currencies an account holds"
    ],
-   "lacked": "The budget feature miscalculates — budgeted amounts are pre-deducted incorrectly — and the free Android version is ad-supported."
+   "lacked": "IPhone only — no iPad, Android, web or desktop version — and no independent reviews or public ratings yet."
+  },
+  {
+   "slug": "tally",
+   "whyHere": "Tally is the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
+   "strengths": [
+    "Completely free with no ads or purchases; permissive MIT license and an F-Droid listing",
+    "Offline-only Android tracking with no account; one tap per expense and per-ledger currencies",
+    "Bill reminders and simple reports included"
+   ],
+   "lacked": "Android only and deliberately minimal — no budgets or goals — and no independent user reviews have surfaced."
   }
  ],
  "faq": [
@@ -216,5 +226,9 @@
   }
  ],
  "datePublished": "2026-11-08",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-11-27",
+ "criteriaDepthFeatures": [
+  "reportsAndCharts",
+  "incomeTracking"
+ ]
 }

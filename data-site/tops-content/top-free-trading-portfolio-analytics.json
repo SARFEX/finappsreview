@@ -1,72 +1,21 @@
 {
  "slug": "top-free-trading-portfolio-analytics",
  "title": "Best Free Trading Platforms with Analytics 2026",
- "description": "Saxo, Moomoo and Interactive Brokers lead the 2026 ranking of free trading platforms with portfolio analytics, re-ranked by the v3 methodology and a UX audit.",
- "intro": "A free trading platform with analytics has to clear a higher bar than a free charting toy or a paid terminal trial: it must cost nothing to run, connect you to real markets, and still deliver the analytical layer — portfolio analytics, reports and charting — that trading decisions rest on. This page filters the catalog for trading apps tagged portfolioAnalytics that run without a subscription, then adds research-round participants from neighboring categories — charting services, research platforms and multi-market brokers — that serve the same purpose.\n\nRanking follows the v3 methodology: purpose fit for free trading with analytics and charts (0-40), platform coverage (0-10), price honesty (0-15), liveness (0-10) and privacy (0-5), summed with a 0-20 UX audit score built from real user reports. Audit failures subtract from the score; systemic failures — stop-losses that do not fire, withdrawal delays — remove an app from the order entirely, and red flags demote an app below clean-audit tools.",
- "why": "The UX audit reshapes a ranking that used to be awards-and-ratings arithmetic: Webull, the previous leader, is excluded outright after an October 2025 futures outage with failed stop-losses and a $5/month inactivity fee arriving in 2026; Freedom Broker and NinjaTrader are excluded for withdrawal delays and an outage with failed stops; and analytics-only tools without brokerage depth (Koyfin, Fusion Markets) no longer sit in this ranking. Saxo, Moomoo and Interactive Brokers take the podium on purpose fit, platform coverage and price, with red flags deciding the 89-point tie: Moomoo's unanswered support requests sit below Saxo's clean record, and MetaTrader 5's crash reports in volatile markets keep it fourth. Apps without an analytics capability (Investmate, ThinkTrader, FOREX.com, IG) stay out by the onbalance rule.",
+ "description": "Interactive Brokers, MetaTrader 5, Moomoo and Saxo tie at 89 in the 2026 ranking of free trading platforms with portfolio analytics, ordered by the Total tie-break.",
+ "intro": "A free trading platform with analytics has to clear a higher bar than a free charting toy or a paid terminal trial: it must cost nothing to run, connect you to real markets, and still deliver the analytical layer — portfolio analytics, reports and charting — that trading decisions rest on. This page filters the catalog for trading apps tagged portfolioAnalytics that run without a subscription, then adds research-round participants from neighboring categories — charting services, research platforms and multi-market brokers — that serve the same purpose.\n\nRanking follows the v3 methodology: purpose fit for free trading with analytics and charts (0-40), platform coverage (0-10), price honesty (0-15), liveness (0-10) and privacy (0-5), summed with a 0-20 UX audit score built from real user reports. Audit failures subtract from the score; systemic failures — stop-losses that do not fire, withdrawal delays — remove an app from the order entirely, and red flags are reflected in the UX audit score.",
+ "why": "The UX audit reshapes a ranking that used to be awards-and-ratings arithmetic: Webull, the previous leader, is excluded outright after an October 2025 futures outage with failed stop-losses and a $5/month inactivity fee arriving in 2026; Freedom Broker and NinjaTrader are excluded for withdrawal delays and an outage with failed stops; and analytics-only tools without brokerage depth (Koyfin, Fusion Markets) no longer sit in this ranking. Interactive Brokers, MetaTrader 5, Moomoo and Saxo tie at 89 points on purpose fit, platform coverage and price; inside the tie the order follows the UX audit, then purpose fit, then slug, so the four share the same Total with different tie-break positions. Apps without an analytics capability (Investmate, ThinkTrader, FOREX.com, IG) stay out by the onbalance rule.",
  "order": [
-  "saxo",
-  "moomoo",
   "interactive-brokers",
   "metatrader-5",
+  "moomoo",
+  "saxo",
   "tradestation",
   "tastytrade",
   "tradingview",
-  "oanda"
+  "oanda",
+  "itinvest"
  ],
  "top3": [
-  {
-   "slug": "saxo",
-   "whyHere": "Saxo tops the v3 arithmetic with a clean audit — the only podium app with no red flags. Long-term users praise its interface quality over Interactive Brokers, report knowledgeable support and no problems since the 2024 fee cuts, and the catalog backs the purpose match with professional-grade analytics across more than 70,000 instruments. The apps are free on web, Windows, macOS, Android and iOS, Saxo's own site promises no platform or inactivity fees and no minimum initial funding, and the App Store rates the trading app 4.47 from 3,358 ratings.",
-   "strengths": [
-    "Cleanest audit on the podium: no failures beyond fee gripes and no red flags; users praise interface quality over IBKR and knowledgeable support",
-    "Professional-grade analytics across 70,000+ instruments on five platforms (web, Windows, macOS, Android, iOS)",
-    "No platform or inactivity fees and no minimum initial funding per Saxo's site; App Store 4.47 from 3,358 ratings and an active 2026 release"
-   ],
-   "lacked": "Users still name fees the main gripe versus low-cost rivals — custody runs 0.15% down to 0.09% a year by tier, and the positioning targets affluent, active investors."
-  },
-  {
-   "slug": "moomoo",
-   "whyHere": "Moomoo ties Saxo at 89 points on purpose fit, five-platform coverage and $0 pricing, and the audit confirms what matters day to day: a stable app with no crash reports and fast, responsive support praised by many users. It carries the deepest feature set in the ranking — portfolio analytics, reports, charts, multi-currency, crypto and the catalog's aiAssistant tag — and moomoo.com's own pages headline 0% commission on stocks, ETFs, options and crypto. An unanswered-support red flag and fees that rise sharply outside the US keep it below Saxo's clean record.",
-   "strengths": [
-    "Audit confirms stability (no crash reports) and fast, responsive support; SIPC-insured US broker",
-    "$0 commissions and $0 per contract on US stocks and options for US residents, matching the site's 0% headline",
-    "Deepest catalog feature set here: portfolio analytics plus reports, charts, multi-currency, crypto and an AI assistant, across five platforms"
-   ],
-   "lacked": "Some support requests go unanswered after multiple attempts, deposits can stall four-plus days on a bank-name mismatch, and fees climb sharply for Canada and Australia."
-  },
-  {
-   "slug": "interactive-brokers",
-   "whyHere": "Interactive Brokers brings the ranking's most complete analytics package — Trader Workstation and PortfolioAnalyst at no charge — across six platforms including Linux, with access to more than 160 markets. The audit confirms execution quality around 97.5% fill price and rock-solid stability, and users trust it for long-term custody. A clunky interface, slow support and frozen prices in volatile sessions cap the UX score at 14.",
-   "strengths": [
-    "Audit-confirmed execution quality (~97.5% fill price) and rock-solid stability; users trust it for long-term custody",
-    "TWS and PortfolioAnalyst analytics free with the account, across six platforms including Linux and 160+ markets",
-    "Google Play 4.5 from 66,000 ratings; active 2026 release"
-   ],
-   "lacked": "The UI is clunky with unhelpful error messages, support is slow, and frozen prices during volatile sessions are reported."
-  }
- ],
- "apps": [
-  {
-   "slug": "saxo",
-   "whyHere": "Saxo tops the v3 arithmetic with a clean audit — the only podium app with no red flags. Long-term users praise its interface quality over Interactive Brokers, report knowledgeable support and no problems since the 2024 fee cuts, and the catalog backs the purpose match with professional-grade analytics across more than 70,000 instruments. The apps are free on web, Windows, macOS, Android and iOS, Saxo's own site promises no platform or inactivity fees and no minimum initial funding, and the App Store rates the trading app 4.47 from 3,358 ratings.",
-   "strengths": [
-    "Cleanest audit on the podium: no failures beyond fee gripes and no red flags; users praise interface quality over IBKR and knowledgeable support",
-    "Professional-grade analytics across 70,000+ instruments on five platforms (web, Windows, macOS, Android, iOS)",
-    "No platform or inactivity fees and no minimum initial funding per Saxo's site; App Store 4.47 from 3,358 ratings and an active 2026 release"
-   ],
-   "lacked": "Users still name fees the main gripe versus low-cost rivals — custody runs 0.15% down to 0.09% a year by tier, and the positioning targets affluent, active investors."
-  },
-  {
-   "slug": "moomoo",
-   "whyHere": "Moomoo ties Saxo at 89 points on purpose fit, five-platform coverage and $0 pricing, and the audit confirms what matters day to day: a stable app with no crash reports and fast, responsive support praised by many users. It carries the deepest feature set in the ranking — portfolio analytics, reports, charts, multi-currency, crypto and the catalog's aiAssistant tag — and moomoo.com's own pages headline 0% commission on stocks, ETFs, options and crypto. An unanswered-support red flag and fees that rise sharply outside the US keep it below Saxo's clean record.",
-   "strengths": [
-    "Audit confirms stability (no crash reports) and fast, responsive support; SIPC-insured US broker",
-    "$0 commissions and $0 per contract on US stocks and options for US residents, matching the site's 0% headline",
-    "Deepest catalog feature set here: portfolio analytics plus reports, charts, multi-currency, crypto and an AI assistant, across five platforms"
-   ],
-   "lacked": "Some support requests go unanswered after multiple attempts, deposits can stall four-plus days on a bank-name mismatch, and fees climb sharply for Canada and Australia."
-  },
   {
    "slug": "interactive-brokers",
    "whyHere": "Interactive Brokers brings the ranking's most complete analytics package — Trader Workstation and PortfolioAnalyst at no charge — across six platforms including Linux, with access to more than 160 markets. The audit confirms execution quality around 97.5% fill price and rock-solid stability, and users trust it for long-term custody. A clunky interface, slow support and frozen prices in volatile sessions cap the UX score at 14.",
@@ -79,7 +28,7 @@
   },
   {
    "slug": "metatrader-5",
-   "whyHere": "MetaTrader 5 is the ranking's most universal platform — six systems from Windows and Linux to the web — with the largest verified user base: Google Play 4.8 from over 1.1 million ratings. The audit confirms its core promise — multi-core tick backtesting, quality historical data and the strongest algo toolkit here via MQL5, Python integration and free Expert Advisors — and MetaQuotes' own site ships desktop builds for Windows, macOS and Linux plus mobile apps and a web terminal at no charge to traders. A red flag for terminal crashes and UI lag in volatile moments, with no vendor response, demotes it below Saxo and Moomoo despite the equal 89-point total.",
+   "whyHere": "MetaTrader 5 is in the four-way 89-point tie as the free multi-asset terminal for broker accounts. The audit confirms its core promise — multi-core tick backtesting, quality historical data and the strongest algo toolkit here via MQL5, Python integration and free Expert Advisors — and MetaQuotes' own site ships desktop builds for Windows, macOS and Linux plus mobile apps and a web terminal at no charge to traders. A red flag for terminal crashes and UI lag in volatile moments, with no vendor response, is reflected in its UX score; the 89-point tie is ordered by UX, then purpose fit.",
    "strengths": [
     "Confirmed by the audit: top-tier multi-core tick backtesting, quality historical data and MQL5/Python automation with free Expert Advisors",
     "Widest coverage in the top: six platforms including full desktop (Windows/macOS/Linux) and web; Google Play 4.8 from 1.1M+ ratings",
@@ -88,8 +37,60 @@
    "lacked": "Crashes and UI lag in volatile moments are reported repeatedly with no vendor response, manual trading lacks drag-and-drop SL/TP without an EA, and backtests diverge from live results for some strategies."
   },
   {
+   "slug": "moomoo",
+   "whyHere": "Moomoo ties Saxo at 89 points on purpose fit, five-platform coverage and $0 pricing, and the audit confirms what matters day to day: a stable app with no crash reports and fast, responsive support praised by many users. It carries the deepest feature set in the ranking — portfolio analytics, reports, charts, multi-currency, crypto and the catalog's aiAssistant tag — and moomoo.com's own pages headline 0% commission on stocks, ETFs, options and crypto. An unanswered-support red flag and fees that rise sharply outside the US keep it below Saxo's clean record.",
+   "strengths": [
+    "Audit confirms stability (no crash reports) and fast, responsive support; SIPC-insured US broker",
+    "$0 commissions and $0 per contract on US stocks and options for US residents, matching the site's 0% headline",
+    "Deepest catalog feature set here: portfolio analytics plus reports, charts, multi-currency, crypto and an AI assistant, across five platforms"
+   ],
+   "lacked": "Some support requests go unanswered after multiple attempts, deposits can stall four-plus days on a bank-name mismatch, and fees climb sharply for Canada and Australia."
+  }
+ ],
+ "apps": [
+  {
+   "slug": "interactive-brokers",
+   "whyHere": "Interactive Brokers brings the ranking's most complete analytics package — Trader Workstation and PortfolioAnalyst at no charge — across six platforms including Linux, with access to more than 160 markets. The audit confirms execution quality around 97.5% fill price and rock-solid stability, and users trust it for long-term custody. A clunky interface, slow support and frozen prices in volatile sessions cap the UX score at 14.",
+   "strengths": [
+    "Audit-confirmed execution quality (~97.5% fill price) and rock-solid stability; users trust it for long-term custody",
+    "TWS and PortfolioAnalyst analytics free with the account, across six platforms including Linux and 160+ markets",
+    "Google Play 4.5 from 66,000 ratings; active 2026 release"
+   ],
+   "lacked": "The UI is clunky with unhelpful error messages, support is slow, and frozen prices during volatile sessions are reported."
+  },
+  {
+   "slug": "metatrader-5",
+   "whyHere": "MetaTrader 5 is in the four-way 89-point tie as the free multi-asset terminal for broker accounts. The audit confirms its core promise — multi-core tick backtesting, quality historical data and the strongest algo toolkit here via MQL5, Python integration and free Expert Advisors — and MetaQuotes' own site ships desktop builds for Windows, macOS and Linux plus mobile apps and a web terminal at no charge to traders. A red flag for terminal crashes and UI lag in volatile moments, with no vendor response, is reflected in its UX score; the 89-point tie is ordered by UX, then purpose fit.",
+   "strengths": [
+    "Confirmed by the audit: top-tier multi-core tick backtesting, quality historical data and MQL5/Python automation with free Expert Advisors",
+    "Widest coverage in the top: six platforms including full desktop (Windows/macOS/Linux) and web; Google Play 4.8 from 1.1M+ ratings",
+    "Free for traders — funded by broker licenses, not user fees"
+   ],
+   "lacked": "Crashes and UI lag in volatile moments are reported repeatedly with no vendor response, manual trading lacks drag-and-drop SL/TP without an EA, and backtests diverge from live results for some strategies."
+  },
+  {
+   "slug": "moomoo",
+   "whyHere": "Moomoo ties Saxo at 89 points on purpose fit, five-platform coverage and $0 pricing, and the audit confirms what matters day to day: a stable app with no crash reports and fast, responsive support praised by many users. It carries the deepest feature set in the ranking — portfolio analytics, reports, charts, multi-currency, crypto and the catalog's aiAssistant tag — and moomoo.com's own pages headline 0% commission on stocks, ETFs, options and crypto. An unanswered-support red flag and fees that rise sharply outside the US keep it below Saxo's clean record.",
+   "strengths": [
+    "Audit confirms stability (no crash reports) and fast, responsive support; SIPC-insured US broker",
+    "$0 commissions and $0 per contract on US stocks and options for US residents, matching the site's 0% headline",
+    "Deepest catalog feature set here: portfolio analytics plus reports, charts, multi-currency, crypto and an AI assistant, across five platforms"
+   ],
+   "lacked": "Some support requests go unanswered after multiple attempts, deposits can stall four-plus days on a bank-name mismatch, and fees climb sharply for Canada and Australia."
+  },
+  {
+   "slug": "saxo",
+   "whyHere": "Saxo is in the four-way 89-point tie with a clean audit — no red flags in the audit record. Long-term users praise its interface quality over Interactive Brokers, report knowledgeable support and no problems since the 2024 fee cuts, and the catalog backs the purpose match with professional-grade analytics across more than 70,000 instruments. The apps are free on web, Windows, macOS, Android and iOS, Saxo's own site promises no platform or inactivity fees and no minimum initial funding, and the App Store rates the trading app 4.47 from 3,358 ratings.",
+   "strengths": [
+    "Cleanest audit on the podium: no failures beyond fee gripes and no red flags; users praise interface quality over IBKR and knowledgeable support",
+    "Professional-grade analytics across 70,000+ instruments on five platforms (web, Windows, macOS, Android, iOS)",
+    "No platform or inactivity fees and no minimum initial funding per Saxo's site; App Store 4.47 from 3,358 ratings and an active 2026 release"
+   ],
+   "lacked": "Users still name fees the main gripe versus low-cost rivals — custody runs 0.15% down to 0.09% a year by tier, and the positioning targets affluent, active investors."
+  },
+  {
    "slug": "tradestation",
-   "whyHere": "TradeStation pairs $0 base commissions on stocks, ETFs and options with the built-in EasyLanguage strategy-automation language, and the audit confirms the platform fundamentals: charts, layout and order entry draw praise, with fill speed and slippage rated better than peers by some users. Google Play rates the mobile app 4.3 from 7,610 ratings, and the platform spans five systems including full desktop. It misses the podium on a lower UX score (13) and payment-for-order-flow fill trade-offs rather than any red flag.",
+   "whyHere": "TradeStation pairs $0 base commissions on stocks, ETFs and options with the built-in EasyLanguage strategy-automation language, and the audit confirms the platform fundamentals: charts, layout and order entry draw praise, with fill speed and slippage rated better than peers by some users. Google Play rates the mobile app 4.3 from 7,610 ratings, and the platform spans five systems including full desktop. Its UX score is lower (13), with payment-for-order-flow fill trade-offs rather than any red flag.",
    "strengths": [
     "Audit praise for charts, layout, order entry and EasyLanguage automation; fill speed rated better than peers by some users",
     "$0 base commissions on stocks, ETFs and options; options from $0.50 per contract",
@@ -99,7 +100,7 @@
   },
   {
    "slug": "tastytrade",
-   "whyHere": "tastytrade, built by the founders of thinkorswim, is the ranking's options-and-futures specialist: options open at $1 per contract (max $10 per leg) and close at $0, futures run $1 per contract, and the platform spans five systems including desktop. The audit confirms competitive pricing for high-volume options sellers and good margin rates. A lower UX score (11) reflects poor option order fills and a divisive Desktop 2.0 redesign rather than any trust issue.",
+   "whyHere": "Tastytrade, built by the founders of thinkorswim, is the ranking's options-and-futures specialist: options open at $1 per contract (max $10 per leg) and close at $0, futures run $1 per contract, and the platform spans five systems including desktop. The audit confirms competitive pricing for high-volume options sellers and good margin rates. A lower UX score (11) reflects poor option order fills and a divisive Desktop 2.0 redesign rather than any trust issue.",
    "strengths": [
     "Audit-confirmed competitive pricing for high-volume options sellers and good margin rates",
     "$0 to close options; futures at $1 per contract; five platforms including desktop",
@@ -119,19 +120,28 @@
   },
   {
    "slug": "oanda",
-   "whyHere": "OANDA is the ranking's currency-trading pick: fast execution and transparent pricing confirmed by scalpers, strong regulation with a high trust score, and the proprietary OANDA Trade terminal plus a REST API. The App Store rates it 4.74 from 24,073 ratings. Purpose fit is narrower than the podium's — FX and CFD charting without the portfolioAnalytics tag — which places it last despite a 14/20 audit.",
+   "whyHere": "OANDA is the ranking's currency-trading pick: fast execution and transparent pricing confirmed by scalpers, strong regulation with a high trust score, and the proprietary OANDA Trade terminal plus a REST API. The App Store rates it 4.74 from 24,073 ratings. Purpose fit is narrower — FX and CFD charting without the portfolioAnalytics tag — despite a 14/20 audit.",
    "strengths": [
     "Audit-confirmed fast execution and transparent pricing; popular with scalpers",
     "Strong regulation and a high trust score; App Store 4.74 from 24,073 ratings",
     "REST API and the proprietary OANDA Trade terminal alongside the mobile app"
    ],
    "lacked": "The NFA fined OANDA $600,000 in 2025 over a pricing display error, and the FX/CFD focus means no stock portfolio analytics."
+  },
+  {
+   "slug": "itinvest",
+   "whyHere": "A free Russian-market trading terminal (QUIK/SmartX) with portfolio analytics, reports and investment tracking, backed by Central Bank licenses.",
+   "strengths": [
+    "Free professional terminal with portfolio analytics and reports",
+    "UX audit found no withdrawal problems and a strong reliability record"
+   ],
+   "lacked": "Russian market only, and fresh independent user evidence from 2025 is thin."
   }
  ],
  "faq": [
   {
    "q": "Is there a genuinely free trading platform with portfolio analytics?",
-   "a": "Yes — Saxo, Moomoo and Interactive Brokers all run without a subscription and carry the catalog's portfolioAnalytics tag. Saxo's apps are free with no minimum initial funding, as its own site states; Moomoo charges $0 commissions and $0 per contract on US stocks and options for US residents; Interactive Brokers charges no platform subscription for its Trader Workstation and PortfolioAnalyst analytics. The audit's warning: 'free' platforms can still add fees — Webull, for one, announced a $5/month inactivity fee for 2026 despite its free claims."
+   "a": "Yes — Interactive Brokers, MetaTrader 5, Moomoo and Saxo tie at 89 points and all run without a subscription while carrying the catalog's portfolioAnalytics tag. Interactive Brokers charges no platform subscription for Trader Workstation and PortfolioAnalyst analytics; MetaTrader 5 is a free terminal for broker accounts; Moomoo charges $0 commissions and $0 per contract on US stocks and options for US residents; Saxo's apps are free with no minimum initial funding, as its own site states. The audit's warning: 'free' platforms can still add fees — Webull, for one, announced a $5/month inactivity fee for 2026."
   },
   {
    "q": "Which free platform has the best charts?",
@@ -180,5 +190,9 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-11-27",
+ "criteriaDepthFeatures": [
+  "reportsAndCharts",
+  "investmentTracking"
+ ]
 }

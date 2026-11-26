@@ -93,6 +93,11 @@ for (const f of files) {
       if (!validFeatures.has(feat)) problems.push(`${tag}: неизвестный ключ feature: ${feat}`);
     }
   }
+  if (pkg.criteriaDepthFeatures !== undefined) {
+    for (const feat of pkg.criteriaDepthFeatures) {
+      if (!validFeatures.has(feat)) problems.push(`${tag}: неизвестный ключ depth feature: ${feat}`);
+    }
+  }
   if (!Array.isArray(pkg.apps)) {
     problems.push(`${tag}: нет массива apps — факт-блок обязателен для каждого order-slug`);
   } else {
@@ -151,6 +156,7 @@ for (const f of files) {
   if (pkg.faq) top.faq = pkg.faq;
   if (pkg.why) top.why = pkg.why;
   if (pkg.criteriaFeatures) top.criteria.features = pkg.criteriaFeatures;
+  if (pkg.criteriaDepthFeatures) top.criteria.depthFeatures = pkg.criteriaDepthFeatures;
   if (pkg.pricingModel) top.criteria.pricingModel = pkg.pricingModel;
   if (pkg.criteriaCategory) top.criteria.category = pkg.criteriaCategory;
   if (pkg.apps) top.apps = pkg.apps;

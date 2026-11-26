@@ -1,26 +1,41 @@
 {
  "slug": "top-best-budgeting-apps",
- "title": "Best Budgeting Apps 2026: Actual Budget, Goodbudget, YNAB",
- "description": "Best budgeting apps of 2026, ranked by the v3 method and real-user UX audit: Actual Budget, Goodbudget and YNAB lead.",
- "intro": "A budgeting app turns scattered income and spending into a plan you can follow: it records every expense, splits money into budgets or envelopes, and keeps savings goals visible until they are funded. The right choice depends on how hands-on you want to be — automatic bank sync versus deliberate manual entry, one safe-to-spend number versus allocating every dollar, a free core versus a paid method with a support team behind it.\n\nHow entries are scored: the v3 weights add up per app, and in this category the heaviest share belongs to purpose fit — genuine budgeting, expense tracking and savings goals together decide as many as 40 of those points — while device support, pricing candor, ongoing maintenance and privacy fill out the rest. Because a budget lives or dies in daily use, a fifth of every total score is set by a UX audit assembled from real user reviews, which logged what holds up, what breaks, and warning signs such as unexpected charges or transaction history that disappears.\n\nRead the order as a factor sum taken as the baseline, not as a popularity list: purpose weights are refined per this category, and audit-documented red flags move apps down from where the raw total would place them — a core that works and pricing that tells the truth still lift an app, while failures the audit documented are written into its 'lacked' note. The feature card acts as a weighting factor, not a hard gate: purpose scoring runs continuously, and an app from a neighboring catalog category is not disqualified. External roundups informed candidates only and added no points; services whose trust problems outweigh their feature lists were excluded outright, and the remaining picks close the list with a caution attached, so you can weigh both sides before installing anything.",
- "why": "This top covers apps whose primary job is turning income into a spending plan, ordered by the v3 factor sum with a 0–20 UX rating measured in the real-user audit standing in for the catalog estimate: purpose fit can add up to 40 of those points, refined per this category around genuine budgeting, expense tracking and savings goals, while the pool's platform, price, maintenance and privacy marks complete the base. The criteria features act as weighting factors rather than hard gates — purpose scoring is continuous, and apps filed in a neighboring catalog category (Copilot Money and EveryDollar sit in personal finance) are not disqualified. Auditor-confirmed failures lower an entry's place and surface in its 'lacked' notes, and red flags documented in the audit — unrequested charges, opaque monetization, wiped records — move apps down even where their cores work; external roundups informed the candidate pool only and never added a point. Two candidates were excluded outright on audit-documented failures: Quicken Simplifi (a connection reset wiped most of a user's history, and the renewal price jumps about 50% after the promo year) and CoinKeeper (card sync drops connections, and ads run in the paid tier). Free and open-source tools earn their positions through price and privacy factors rather than promotion.",
+ "title": "Best Budgeting Apps 2026: Fingrom, Actual Budget, Cashew",
+ "description": "Best budgeting apps of 2026, ranked by Total across purpose fit, platforms, price, UX audit, liveness and privacy: Fingrom, Actual Budget and Cashew lead.",
+ "intro": "A budgeting app turns scattered income and spending into a plan you can follow: it records every expense, splits money into budgets or envelopes, and keeps savings goals visible until they are funded. The right choice depends on how hands-on you want to be — automatic bank sync versus deliberate manual entry, one safe-to-spend number versus allocating every dollar, a free core versus a paid method with a support team behind it.\n\nHow entries are scored: the v3 weights add up per app, and in this category the heaviest share belongs to purpose fit — genuine budgeting, expense tracking and savings goals together decide as many as 40 of those points — while device support, pricing candor, ongoing maintenance and privacy fill out the rest. Because a budget lives or dies in daily use, a fifth of every total score is set by a UX audit assembled from real user reviews, which logged what holds up, what breaks, and warning signs such as unexpected charges or transaction history that disappears.\n\nRead the order as a Total taken as the baseline, not as a popularity list: purpose weights are refined per this category, and audit-documented red flags are reflected in the UX audit score — a core that works and pricing that tells the truth still lift an app, while failures the audit documented are written into its 'lacked' note. The feature card acts as a weighting factor, not a hard gate: purpose scoring runs continuously, and an app from a neighboring catalog category is not disqualified. External roundups informed candidates only and added no points; services whose trust problems outweigh their feature lists were excluded outright, and the remaining picks close the list with a caution attached, so you can weigh both sides before installing anything.",
+ "why": "This top covers apps whose primary job is turning income into a spending plan, ordered by the v3 Total with a 0–20 UX rating measured in the real-user audit standing in for the catalog estimate: purpose fit can add up to 40 of those points, refined per this category around genuine budgeting, expense tracking and savings goals, while the pool's platform, price, maintenance and privacy marks complete the base. Mandatory features act as gates, depth features (goals and reports) make purpose scoring continuous, and apps filed in a neighboring catalog category (Copilot Money and EveryDollar sit in personal finance) are not disqualified for that reason alone. Auditor-confirmed failures and red flags — unrequested charges, opaque monetization, wiped records — are reflected in UX scores and surface in 'lacked' notes; external roundups informed the candidate pool only and never added a point. Two candidates were excluded outright on audit-documented failures: Quicken Simplifi (a connection reset wiped most of a user's history, and the renewal price jumps about 50% after the promo year) and CoinKeeper (card sync drops connections, and ads run in the paid tier). Free and open-source tools earn their positions through price and privacy factors rather than promotion.",
  "order": [
+  "fingrom",
   "actual-budget",
-  "goodbudget",
+  "cashew",
+  "myfin-budget",
+  "drebedengi",
+  "koody",
+  "outlayr",
+  "wallet-by-budgetbakers",
   "ynab",
-  "copilot-money",
   "monarch-money",
   "timelybills",
-  "everydollar",
-  "koody",
+  "lunch-money",
   "xpenc",
-  "today-s-budget",
-  "myfin-budget"
+  "goodbudget",
+  "copilot-money",
+  "everydollar",
+  "today-s-budget"
  ],
  "top3": [
   {
+   "slug": "fingrom",
+   "whyHere": "An open-source finance tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms.",
+   "strengths": [
+    "Broad platform coverage with local data and encrypted P2P sync",
+    "CSV/QIF/OFX import and XLSX export documented"
+   ],
+   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
+  },
+  {
    "slug": "actual-budget",
-   "whyHere": "First place: the factor sum is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and the highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users). It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
+   "whyHere": "Actual Budget combines the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and a joint-highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users), with purpose fit narrowed by the missing goals depth feature. It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
    "strengths": [
     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
@@ -30,30 +45,28 @@
    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
   },
   {
-   "slug": "goodbudget",
-   "whyHere": "Second place: the envelope core is confirmed working by real users — including people who migrated from YNAB and call it cheaper and more effective — and the freemium price factor beats every subscription pick. It sits behind Actual Budget, which offers the same envelope philosophy fully free and open-source with a better audited experience, and ahead of YNAB because its free tier (10 regular and 10 annual envelopes on one account and two devices) is a complete budget, not a trial.",
+   "slug": "cashew",
+   "whyHere": "An open-source budget tracker with a large, current review base: budgets, goals, charts and backups on the free tier, no ads and no mandatory sign-up.",
    "strengths": [
-    "Electronic envelopes with flexible fills (weekly, monthly, quarterly), plus annual envelopes for longer-horizon savings targets — a full envelope method whose free tier runs entirely on manual entry",
-    "Workable free tier: 10 regular + 10 annual envelopes, 1 account, 2 devices; Premium ($10/month or $80/year) adds auto-sync of US banks, unlimited envelopes and 5 devices",
-    "User-confirmed: chosen over YNAB as cheaper and more effective; manual entry builds discipline"
+    "4.9 App Store / 4.83 Google Play across roughly 28,000 ratings",
+    "Free tier covers budgets, bills, subscriptions, charts and backups"
    ],
-   "lacked": "Dated, unintuitive interface with limited and glitchy reporting (no printing), infeasible with credit-card spending, bank auto-sync reserved for Premium, and budget sharing runs through one household account rather than separate logins."
-  },
-  {
-   "slug": "ynab",
-   "whyHere": "Third place: full marks on purpose fit (budgeting, expense tracking, goals, plus a debt payoff plan and shared access) and the audit's strongest outcome evidence — users report $70k of debt paid off in three years — at a UX score of 14/20. Pricing and the 34-day no-credit-card trial were re-confirmed on the vendor's own site in November 2026. It ranks below Goodbudget on the price factor: a $109/year subscription with no free plan and a documented history of price hikes, plus a learning curve that the audit says repels newcomers. It stays above Copilot Money because its method depth and confirmed results outweigh Copilot's thinner feature set.",
-   "strengths": [
-    "Zero-based four-rule method taught in the vendor's own guides; audit-confirmed real results ($70k debt paid off in 3 years, loyalty since 2014, fabulous support)",
-    "Real-time sync between web and mobile (iOS 4.8/25,400 ratings, Android 4.6), bank connections, target-based goals, debt payoff plan, spending reports and shared access",
-    "34-day trial that requires no credit card, confirmed on the official pricing data"
-   ],
-   "lacked": "No free plan outside the 34-day trial, repeated price hikes ($50 in 2016 to $109 in 2025) that users flag every year, a steep learning curve that churns even tech-savvy beginners, and audit-documented bank-sync limits (Amex users told to avoid YNAB, variable income unsupported)."
+   "lacked": "Cross-device sync is the systemic weak point, with late-2026 reports of Gmail sync failures and lagging web data."
   }
  ],
  "apps": [
   {
+   "slug": "fingrom",
+   "whyHere": "An open-source finance tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms.",
+   "strengths": [
+    "Broad platform coverage with local data and encrypted P2P sync",
+    "CSV/QIF/OFX import and XLSX export documented"
+   ],
+   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
+  },
+  {
    "slug": "actual-budget",
-   "whyHere": "First place: the factor sum is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and the highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users). It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
+   "whyHere": "Actual Budget combines the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and a joint-highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users), with purpose fit narrowed by the missing goals depth feature. It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
    "strengths": [
     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
@@ -63,18 +76,64 @@
    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
   },
   {
-   "slug": "goodbudget",
-   "whyHere": "Second place: the envelope core is confirmed working by real users — including people who migrated from YNAB and call it cheaper and more effective — and the freemium price factor beats every subscription pick. It sits behind Actual Budget, which offers the same envelope philosophy fully free and open-source with a better audited experience, and ahead of YNAB because its free tier (10 regular and 10 annual envelopes on one account and two devices) is a complete budget, not a trial.",
+   "slug": "cashew",
+   "whyHere": "An open-source budget tracker with a large, current review base: budgets, goals, charts and backups on the free tier, no ads and no mandatory sign-up.",
    "strengths": [
-    "Electronic envelopes with flexible fills (weekly, monthly, quarterly), plus annual envelopes for longer-horizon savings targets — a full envelope method whose free tier runs entirely on manual entry",
-    "Workable free tier: 10 regular + 10 annual envelopes, 1 account, 2 devices; Premium ($10/month or $80/year) adds auto-sync of US banks, unlimited envelopes and 5 devices",
-    "User-confirmed: chosen over YNAB as cheaper and more effective; manual entry builds discipline"
+    "4.9 App Store / 4.83 Google Play across roughly 28,000 ratings",
+    "Free tier covers budgets, bills, subscriptions, charts and backups"
    ],
-   "lacked": "Dated, unintuitive interface with limited and glitchy reporting (no printing), infeasible with credit-card spending, bank auto-sync reserved for Premium, and budget sharing runs through one household account rather than separate logins."
+   "lacked": "Cross-device sync is the systemic weak point, with late-2026 reports of Gmail sync failures and lagging web data."
+  },
+  {
+   "slug": "myfin-budget",
+   "whyHere": "MyFin Budget is a free, open-source (GPL-3.0) budgeting platform that matches every criteria feature of this top and adds investment tracking, multi-currency, cashflow projection and offline mode, self-hosted or in a cloud demo mode. Its Total rides on the maximum price factor and honest privacy, while the audit found no independent user reviews — only project mentions and some self-hosting deployment friction.",
+   "strengths": [
+    "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
+    "Every criteria feature of this top covered, with goals also on the card, plus investment tracking, multi-currency and cashflow projection",
+    "Android client alongside the web platform, with an offline mode"
+   ],
+   "lacked": "No independent user reviews found in the audit (the score rests on card facts), no bank sync by design, end-to-end encryption is absent from the card, and self-hosting brings deployment friction."
+  },
+  {
+   "slug": "drebedengi",
+   "whyHere": "A long-running Russian family budget service with QR-receipt entry, automatic categorization rules and shared family access, updated through October 2026.",
+   "strengths": [
+    "Receipt and SMS automation praised by a loyal user base",
+    "Family multi-user budgets with per-user accounting"
+   ],
+   "lacked": "Setup tasks need the web version, design is dated, and occasional update breakage is reported."
+  },
+  {
+   "slug": "koody",
+   "whyHere": "A freemium AI budgeting app that needs no bank connection — manual entry or PDF/CSV statement import — with budgets aligned to pay cycles, a tax set-aside counter and an AI chat, on web, iOS and Android (Standard $2.99/month with the first month free). It matches every criteria feature of this top, but the audit calls the feedback too sparse for a firm call (4.83 stars across just 24 App Store ratings) and Google Play users report bugs including trouble editing budgets, which keeps it behind EveryDollar's proven base and ahead of XPENC's single community review.",
+   "strengths": [
+    "Works without a bank connection: manual entry or PDF/CSV statement import, aimed at individuals and the self-employed",
+    "Budgets aligned to pay cycles, a tax set-aside counter and an AI chat about spending",
+    "Standard is $2.99/month ($32.49/year) with the first month free; Plus is $4.99/month ($53.90/year), with −10% on annual payment"
+   ],
+   "lacked": "The verdict rests on 24 App Store ratings — the audit finds too little independent feedback for a firm call — Google Play users report bugs including trouble editing budgets, there is no bank sync by design, and the card lists no net worth or investment tracking."
+  },
+  {
+   "slug": "outlayr",
+   "whyHere": "A weeks-old open-source, local-first budget tracker built around sentence-based entry with voice and receipt capture, category budgets with carry-over and 165 currencies.",
+   "strengths": [
+    "Local-first open-source storage with no account requirement",
+    "Sentence, voice and receipt entry with budget carry-over"
+   ],
+   "lacked": "Effectively no independent UX evidence yet; free voice and receipt captures cap at 20 per 30 days."
+  },
+  {
+   "slug": "wallet-by-budgetbakers",
+   "whyHere": "BudgetBakers' Wallet: a large-scale manual budgeting app with flexible budgets, planned payments and multi-currency support across hundreds of thousands of ratings.",
+   "strengths": [
+    "Manual tracking and budgets praised at scale (4.6 across ~388,000 Play ratings)",
+    "Lifetime license option valued by long-term users"
+   ],
+   "lacked": "Premium bank sync and support draw systemic complaints, including year-long sync failures and slow refunds."
   },
   {
    "slug": "ynab",
-   "whyHere": "Third place: full marks on purpose fit (budgeting, expense tracking, goals, plus a debt payoff plan and shared access) and the audit's strongest outcome evidence — users report $70k of debt paid off in three years — at a UX score of 14/20. Pricing and the 34-day no-credit-card trial were re-confirmed on the vendor's own site in November 2026. It ranks below Goodbudget on the price factor: a $109/year subscription with no free plan and a documented history of price hikes, plus a learning curve that the audit says repels newcomers. It stays above Copilot Money because its method depth and confirmed results outweigh Copilot's thinner feature set.",
+   "whyHere": "Full marks on purpose fit (budgeting, expense tracking, goals, plus a debt payoff plan and shared access) and the audit's strongest outcome evidence — users report $70k of debt paid off in three years — at a UX score of 14/20. Pricing and the 34-day no-credit-card trial were re-confirmed on the vendor's own site in November 2026. It ranks below Goodbudget on the price factor: a $109/year subscription with no free plan and a documented history of price hikes, plus a learning curve that the audit says repels newcomers. It stays above Copilot Money because its method depth and confirmed results outweigh Copilot's thinner feature set.",
    "strengths": [
     "Zero-based four-rule method taught in the vendor's own guides; audit-confirmed real results ($70k debt paid off in 3 years, loyalty since 2014, fabulous support)",
     "Real-time sync between web and mobile (iOS 4.8/25,400 ratings, Android 4.6), bank connections, target-based goals, debt payoff plan, spending reports and shared access",
@@ -83,19 +142,8 @@
    "lacked": "No free plan outside the 34-day trial, repeated price hikes ($50 in 2016 to $109 in 2025) that users flag every year, a steep learning curve that churns even tech-savvy beginners, and audit-documented bank-sync limits (Amex users told to avoid YNAB, variable income unsupported)."
   },
   {
-   "slug": "copilot-money",
-   "whyHere": "Fourth place: the audit's design leader — the strongest UI feedback in the audit, across native iPhone, iPad and Mac apps plus a web client, with three-plus years of problem-free use confirmed by long-term users, for a UX score of 14/20. It ranks below YNAB because the audit finds the feature set lags the polished interface: no statement import, categorization rules editable only via support, payees adjusted one by one. It stays above Monarch Money on stability — Copilot's confirmed record is 'not a single problem in 3+ years', while Monarch's is fragile bank connections.",
-   "strengths": [
-    "Interface consistently praised in the audit across native iPhone, iPad and Mac apps, with a web client and automatic syncing from more than 16,000 banks",
-    "Long-term stability confirmed by users: 3+ years without a single problem, and the app retains its users",
-    "AI assistant that cleans up transactions and suggests budget changes, in a single subscription with no plan tiers: $9/month or $109/year (limited offer, instead of $119/year), with a 1-month trial",
-    "4.8 stars across 31,000 App Store ratings, with investment tracking and net worth on the card"
-   ],
-   "lacked": "There is no Android app (Apple platforms plus the web only), the audit finds no statement (CSV) import — transactions arrive via bank sync or manual entry — categorization rules can only be edited via support, and payees must be adjusted one by one."
-  },
-  {
    "slug": "monarch-money",
-   "whyHere": "Fifth place: the all-in-one of the top — budgets and goals attached to a net worth timeline, investment tracking and crypto — with 4.89 stars across more than 116,000 App Store ratings and audit-confirmed savings (one user found $500 of unused charges in 3 months). It ranks below Copilot Money because the audit documents fragile bank connections (reconnects, nightly 2FA texts, one institution dead over a year) and export lock-in, and above TimelyBills on verdict depth and the breadth of the financial picture.",
+   "whyHere": "The all-in-one of the top — budgets and goals attached to a net worth timeline, investment tracking and crypto — with 4.89 stars across more than 116,000 App Store ratings and audit-confirmed savings (one user found $500 of unused charges in 3 months). It ranks below Copilot Money because the audit documents fragile bank connections (reconnects, nightly 2FA texts, one institution dead over a year) and export lock-in, and above TimelyBills on verdict depth and the breadth of the financial picture.",
    "strengths": [
     "Budgets plus the full balance sheet: net worth timeline, investment tracking and crypto as asset accounts, on web, iOS, Android and iPadOS",
     "4.89 stars across 116,000+ App Store ratings; confirmed by users as the Mint replacement — 'everything Mint should have been'",
@@ -106,7 +154,7 @@
   },
   {
    "slug": "timelybills",
-   "whyHere": "Sixth place: the cheapest paid entry — a free ad-supported core with Premium from $0.99/month to $5.99/month ($39.99/year) — built around bill discipline (reminders for bills, subscriptions, rent and loans), budgets, goals and an AI overspending warning, rated on both stores (4.55 App Store, 4.7 Google Play, 38,000 ratings). It ranks below Monarch Money on feature breadth and verdict depth, and above MyFin Budget because its 38,000 ratings and audit-confirmed responsive developer give it real user evidence the open-source project lacks.",
+   "whyHere": "The cheapest paid entry — a free ad-supported core with Premium from $0.99/month to $5.99/month ($39.99/year) — built around bill discipline (reminders for bills, subscriptions, rent and loans), budgets, goals and an AI overspending warning, rated on both stores (4.55 App Store, 4.7 Google Play, 38,000 ratings). It ranks below Monarch Money on feature breadth and verdict depth, and above MyFin Budget because its 38,000 ratings and audit-confirmed responsive developer give it real user evidence the open-source project lacks.",
    "strengths": [
     "Free ad-supported core with Premium tiers from $0.99/month (Basic) through $1.99/month (Pro) to $5.99/month or $39.99/year (Pro Plus)",
     "Bill reminders covering bills, subscriptions, rent and loans, plus subscription tracking and an AI assistant that warns about overspending",
@@ -115,28 +163,17 @@
    "lacked": "Multi-device sync bugs are the most-cited problem, Reddit users question the safety of connecting bank accounts for tracking, the card lists Android and iOS only (no web), and neither net worth nor investment tracking is on the card."
   },
   {
-   "slug": "everydollar",
-   "whyHere": "Seventh place: zero-based budgeting built on Dave Ramsey's methodology with a 'free forever' tier, and audit-confirmed habit-building — users stay 5+ years, and the paid tier's real-time bank sync is loved by beginners. It ranks below MyFin Budget because the audit documents failures that strike the core loop: unreliable sync (duplicates, disconnects, once-a-day updates, no weekends), linked accounts deleted forcing users to start from zero, and premium subscribers reporting zero customer service. It stays above Koody on proven method depth and years-long user loyalty.",
+   "slug": "lunch-money",
+   "whyHere": "A web-first budgeting app praised for multi-currency handling across 160+ currencies, a transparent rules engine, split transactions and an open API.",
    "strengths": [
-    "Simple, intuitive zero-based budgeting that builds consistency — audit-confirmed users who stay for 5+ years",
-    "Free tier available ('free forever' per user discussions), with the paid Premium tier ($17.99/month or $79.99/year per the card) adding bank linking and automatic imports",
-    "Loved by beginners for getting a workable budget going quickly"
+    "Excellent multi-currency support and free additional collaborators",
+    "Responsive support and an active community"
    ],
-   "lacked": "Sync is unreliable (duplicates, disconnects, once-a-day updates, no weekends, no account picking), linked accounts get deleted and force users to start from zero, updates lock past months and block late transaction entry, and premium subscribers report zero customer service."
-  },
-  {
-   "slug": "koody",
-   "whyHere": "Eighth place: a freemium AI budgeting app that needs no bank connection — manual entry or PDF/CSV statement import — with budgets aligned to pay cycles, a tax set-aside counter and an AI chat, on web, iOS and Android (Standard $2.99/month with the first month free). It matches every criteria feature of this top, but the audit calls the feedback too sparse for a firm call (4.83 stars across just 24 App Store ratings) and Google Play users report bugs including trouble editing budgets, which keeps it behind EveryDollar's proven base and ahead of XPENC's single community review.",
-   "strengths": [
-    "Works without a bank connection: manual entry or PDF/CSV statement import, aimed at individuals and the self-employed",
-    "Budgets aligned to pay cycles, a tax set-aside counter and an AI chat about spending",
-    "Standard is $2.99/month ($32.49/year) with the first month free; Plus is $4.99/month ($53.90/year), with −10% on annual payment"
-   ],
-   "lacked": "The verdict rests on 24 App Store ratings — the audit finds too little independent feedback for a firm call — Google Play users report bugs including trouble editing budgets, there is no bank sync by design, and the card lists no net worth or investment tracking."
+   "lacked": "No free tier, budgets and rules require the web app, and bank sync covers the US, Canada and select European banks."
   },
   {
    "slug": "xpenc",
-   "whyHere": "Ninth place: an offline-first, open-source (MIT) income and expense tracker — 'Money, tracked honestly' — that manages budgets, savings goals and debts without mandatory accounts or cloud, and on Android can read bank SMS on the device to record transactions automatically. It carries the strongest privacy factor among the mobile picks (3.5/5) and an active 2026 release, but Android-only coverage and a single positive community review place it behind Koody's multi-platform toolkit.",
+   "whyHere": "An offline-first, open-source (MIT) income and expense tracker — 'Money, tracked honestly' — that manages budgets, savings goals and debts without mandatory accounts or cloud, and on Android can read bank SMS on the device to record transactions automatically. It carries the strongest privacy factor among the mobile picks (3.5/5) and an active 2026 release, but Android-only coverage and a single positive community review are reflected in its Total below Koody's multi-platform toolkit.",
    "strengths": [
     "Free, open source (MIT), offline-first — works without mandatory accounts or cloud",
     "Budgets, savings goals and debt management, with every criteria feature of this top matched on the card",
@@ -145,30 +182,51 @@
    "lacked": "Android only (no iOS, web or desktop on the card), the audit found just one positive community review and otherwise insufficient independent feedback, and end-to-end encryption is unknown."
   },
   {
+   "slug": "goodbudget",
+   "whyHere": "The envelope core is confirmed working by real users — including people who migrated from YNAB and call it cheaper and more effective — and the freemium price factor beats every subscription pick. It sits behind Actual Budget, which offers the same envelope philosophy fully free and open-source with a better audited experience, and ahead of YNAB because its free tier (10 regular and 10 annual envelopes on one account and two devices) is a complete budget, not a trial.",
+   "strengths": [
+    "Electronic envelopes with flexible fills (weekly, monthly, quarterly), plus annual envelopes for longer-horizon savings targets — a full envelope method whose free tier runs entirely on manual entry",
+    "Workable free tier: 10 regular + 10 annual envelopes, 1 account, 2 devices; Premium ($10/month or $80/year) adds auto-sync of US banks, unlimited envelopes and 5 devices",
+    "User-confirmed: chosen over YNAB as cheaper and more effective; manual entry builds discipline"
+   ],
+   "lacked": "Dated, unintuitive interface with limited and glitchy reporting (no printing), infeasible with credit-card spending, bank auto-sync reserved for Premium, and budget sharing runs through one household account rather than separate logins."
+  },
+  {
+   "slug": "copilot-money",
+   "whyHere": "The audit's design leader — the strongest UI feedback in the audit, across native iPhone, iPad and Mac apps plus a web client, with three-plus years of problem-free use confirmed by long-term users, for a UX score of 14/20. It ranks below YNAB because the audit finds the feature set lags the polished interface: no statement import, categorization rules editable only via support, payees adjusted one by one. It stays above Monarch Money on stability — Copilot's confirmed record is 'not a single problem in 3+ years', while Monarch's is fragile bank connections.",
+   "strengths": [
+    "Interface consistently praised in the audit across native iPhone, iPad and Mac apps, with a web client and automatic syncing from more than 16,000 banks",
+    "Long-term stability confirmed by users: 3+ years without a single problem, and the app retains its users",
+    "AI assistant that cleans up transactions and suggests budget changes, in a single subscription with no plan tiers: $9/month or $109/year (limited offer, instead of $119/year), with a 1-month trial",
+    "4.8 stars across 31,000 App Store ratings, with investment tracking and net worth on the card"
+   ],
+   "lacked": "There is no Android app (Apple platforms plus the web only), the audit finds no statement (CSV) import — transactions arrive via bank sync or manual entry — categorization rules can only be edited via support, and payees must be adjusted one by one."
+  },
+  {
+   "slug": "everydollar",
+   "whyHere": "Zero-based budgeting built on Dave Ramsey's methodology with a 'free forever' tier, and audit-confirmed habit-building — users stay 5+ years, and the paid tier's real-time bank sync is loved by beginners. It ranks below MyFin Budget because the audit documents failures that strike the core loop: unreliable sync (duplicates, disconnects, once-a-day updates, no weekends), linked accounts deleted forcing users to start from zero, and premium subscribers reporting zero customer service. It stays above Koody on proven method depth and years-long user loyalty.",
+   "strengths": [
+    "Simple, intuitive zero-based budgeting that builds consistency — audit-confirmed users who stay for 5+ years",
+    "Free tier available ('free forever' per user discussions), with the paid Premium tier ($17.99/month or $79.99/year per the card) adding bank linking and automatic imports",
+    "Loved by beginners for getting a workable budget going quickly"
+   ],
+   "lacked": "Sync is unreliable (duplicates, disconnects, once-a-day updates, no weekends, no account picking), linked accounts get deleted and force users to start from zero, updates lock past months and block late transaction entry, and premium subscribers report zero customer service."
+  },
+  {
    "slug": "today-s-budget",
-   "whyHere": "Tenth place: budgeting reduced to one number — income, bills and savings goals become how much you can spend today — from Berlin's Ruttinger Software (the makers of Daily Budget Original), with no bank connections, at $3.99/month, $24.99/year or a $49.99 one-time purchase. It holds a 4.8-star App Store verdict across 588 ratings and a clean trust record, which keeps it ahead of the billing-complaint cases the audit removed from this ranking, but iOS-only coverage and a five-feature card hold it below the broader toolkits above.",
+   "whyHere": "Budgeting reduced to one number — income, bills and savings goals become how much you can spend today — from Berlin's Ruttinger Software (the makers of Daily Budget Original), with no bank connections, at $3.99/month, $24.99/year or a $49.99 one-time purchase. It holds a 4.8-star App Store verdict across 588 ratings and a clean trust record, which keeps it ahead of the billing-complaint cases the audit removed from this ranking, but iOS-only coverage and a five-feature card hold it below the broader toolkits above.",
    "strengths": [
     "Turns income, bills and savings goals into a single spend-today number — simple daily discipline without bank connections",
     "4.8 stars across 588 App Store ratings",
     "Flexible pricing: $3.99/month, $24.99/year or a $49.99 one-time purchase"
    ],
-   "lacked": "iOS only, no independent user discussions found in the audit beyond store listings, no bank sync by design, and the card lists no bill reminders, subscription tracking or reports."
-  },
-  {
-   "slug": "myfin-budget",
-   "whyHere": "Eleventh place: a free, open-source (GPL-3.0) budgeting platform that matches every criteria feature of this top and adds investment tracking, multi-currency, cashflow projection and offline mode, self-hosted or in a cloud demo mode. Its factor sum rides on the maximum price factor and honest privacy, but the audit found no independent user reviews — only project mentions and some self-hosting deployment friction — which keeps it behind TimelyBills and its 38,000 ratings.",
-   "strengths": [
-    "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
-    "Every criteria feature of this top covered, with goals also on the card, plus investment tracking, multi-currency and cashflow projection",
-    "Android client alongside the web platform, with an offline mode"
-   ],
-   "lacked": "No independent user reviews found in the audit (the score rests on card facts), no bank sync by design, end-to-end encryption is absent from the card, and self-hosting brings deployment friction."
+   "lacked": "IOS only, no independent user discussions found in the audit beyond store listings, no bank sync by design, and the card lists no bill reminders, subscription tracking or reports."
   }
  ],
  "faq": [
   {
    "q": "What is the best free budgeting app in 2026?",
-   "a": "Actual Budget — a completely free, open-source envelope budgeting system that runs local-first with end-to-end encryption; the only cost is hosting your own sync server or about $1.50/month for managed hosting. The UX audit confirms ex-YNAB users run it as their daily driver, with easy Docker deployment and a smooth YNAB budget import. The trade-offs are the missing goals module and a bank-sync setup (SimpleFin/GoCardless) that trips some users up. Goodbudget's free tier of ten regular and ten annual envelopes is the simpler, no-setup alternative."
+   "a": "Fingrom leads this ranking by Total: a free, open-source tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms. Its independent review base is still thin, so if audited depth matters more than platform breadth, Actual Budget is the close second: a completely free, open-source envelope system that runs local-first with end-to-end encryption, with the only cost being your own sync server or about $1.50/month for managed hosting. Cashew is third with the largest current review base."
   },
   {
    "q": "Which budgeting app works without connecting my bank?",
@@ -202,5 +260,9 @@
   "https://monarchmoney.com"
  ],
  "datePublished": "2026-11-11",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-11-27",
+ "criteriaDepthFeatures": [
+  "goals",
+  "reportsAndCharts"
+ ]
 }

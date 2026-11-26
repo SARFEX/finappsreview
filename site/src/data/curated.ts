@@ -32,6 +32,7 @@ export interface ComparePair {
 
 export interface TopCriteria {
   features?: string[];
+  depthFeatures?: string[];
   pricingModel?: string;
   category?: string;
 }

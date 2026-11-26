@@ -306,6 +306,95 @@
         "Unrequested subscription charges after deleting app; reviewer cites many identical 1-star cases"
       ],
       "verdict": "Good personalization and category views, but buggy sync, no rollover and sketchy billing complaints undermine trust."
+    },
+    {
+      "slug": "drebedengi",
+      "uxScore": 11,
+      "confirmed": [
+        "Multi-user mode with a shared family budget: Google Play listing (4.61 stars, 11,123 ratings) advertises multi-user mode and sync with drebedengi.ru, and the Android app was still updated in October 2026",
+        "2026 Russian store reviews confirm real shared use, including a business partner tracking transparent money movement and a reviewer calling the website-configured multi-user mode a solid four stars",
+        "Long-lived service operating since 2009 with family wallets that keep per-user accounting while consolidating into one household budget; one Premium subscription covers all participants"
+      ],
+      "uxFailures": [
+        "The iOS app is markedly weaker than Android and web: 2026 reviews report receipt photos crashing to the home screen, auto-entered expenses that cannot be deleted after switching from Android, ungrouped accounts, minimal report filters, and categories or tags editable only on the website",
+        "The free tier is a poor fit for sharing: mobile sync is disabled without Premium and the free plan caps lifetime operations at 1,000 (checked August 2026)",
+        "The interface is repeatedly described as dated, and SMS parsing is semi-automatic, requiring user-configured rules and manual control"
+      ],
+      "redFlags": [
+        "Repeated 2026 sync and access failures from independent reports: server sync stopping without a VPN workaround, history not transferring after a switch to iOS, a login failure on every version right after annual payment, and a Play changelog entry fixing sync errors that caused transaction duplication"
+      ],
+      "verdict": "Shared budgeting genuinely works on Android and web and has a long track record, but the weak iOS app and recurring sync complaints make mixed-device households risky."
+    },
+    {
+      "slug": "spliit",
+      "uxScore": 12,
+      "confirmed": [
+        "No-account group sharing: anyone with the group link can add expenses in the browser, with splits by percentage, shares or exact amounts plus balances and suggested reimbursements",
+        "An independent hands-on test in October 2026 verified the math: balances matched exactly, the two suggested reimbursements were correct, and expenses saved in 70-87 ms",
+        "Actively developed open source (MIT) with releases through version 1.30.0 in October 2026, usable on the public instance or self-hosted"
+      ],
+      "uxFailures": [
+        "Recurring expenses and AI receipt scanning are still labelled beta, and self-hosted receipt extraction needs a configured model provider",
+        "No built-in payments: balances must be settled outside the app",
+        "The built-in currency list is limited (34 in the October 2026 test; AED and GEL missing, custom labels as workaround), and foreign-currency conversion was not verified in hands-on testing",
+        "A self-hosted copy only works for the group if every member can reach it; a local-only instance is just a calculator"
+      ],
+      "redFlags": [],
+      "verdict": "Core splitting is verified correct and the no-account link model is ideal for groups, but the user-review base is thin: evidence comes from editorial reviews, one hands-on test and GitHub rather than store ratings."
+    },
+    {
+      "slug": "splitwise",
+      "uxScore": 11,
+      "confirmed": [
+        "Mature group mechanics: unlimited groups and friends, equal and unequal splits, and debt simplification that settles a group in the fewest payments, with the strongest network effect in the category",
+        "Product Hunt reviewers in 2026 still praise flexible split options, quick expense entry, stability and clear settlement of group balances",
+        "Pro adds unlimited expenses, receipt scanning and itemization, currency conversion, charts and search"
+      ],
+      "uxFailures": [
+        "Pro is priced per user (about $4.99/month or $40/year), so every member of a household or group pays separately for unlimited entries",
+        "Multi-currency handling draws complaints on the feedback board, including conversion rates differing from market rates and old expenses being revalued at current rates",
+        "Settlement rails are geographically limited, so many groups still settle balances outside the app"
+      ],
+      "redFlags": [
+        "The free plan's daily cap of roughly three expenses with ads between entries is reported across Trustpilot (2.0 stars, 73 reviews), Reddit summaries, Product Hunt and 2026 store reviews as breaking group-trip and batch-entry use, with some groups migrating to other platforms mid-trip"
+      ],
+      "verdict": "The splitting engine remains reliable, but the free tier now frustrates exactly the shared use this top measures, and full relief requires every participant to pay."
+    },
+    {
+      "slug": "goodbudget",
+      "uxScore": 10,
+      "confirmed": [
+        "One shared Household budget syncs across web, iPhone and Android; the free plan covers 2 devices with 20 envelopes and Premium raises this to 5 devices",
+        "Premium bank sync through Plaid imports US transactions within 1-3 days and added pending transactions in 2026; the iOS app (4.6 stars, about 13.6K ratings) received version 5.5 in October 2026",
+        "Couples have run shared envelope budgets on it for a decade, and envelope balances update for both partners after sync"
+      ],
+      "uxFailures": [
+        "Sharing uses one common household login rather than separate member accounts, with no per-partner visibility controls",
+        "The Android app trails iOS (3.17 stars from 18,466 Play ratings): imports, reconciliation and some debt payments are web-only, and there is no multi-currency support, receipt photos or iPad app",
+        "Premium bank sync is US-only, every synced purchase must be confirmed by hand, and a bank password change can stop syncing until re-linking"
+      ],
+      "redFlags": [
+        "An August 2026 update broke backup and sync on both platforms for several days; after the fixes, multiple independent reports (Play reviews on August 7 and 17, 2026 and later review summaries) still describe wrong envelope and account totals and phantom or duplicate transactions that cannot be deleted, despite the vendor marking the incident resolved"
+      ],
+      "verdict": "The shared-envelope concept is proven, but the August 2026 totals incident directly undermines trust in the numbers both partners rely on."
+    },
+    {
+      "slug": "everydollar",
+      "uxScore": 12,
+      "confirmed": [
+        "Household sharing lets two people manage one budget with separate email logins across phones and web, and one Premium subscription covers both",
+        "The free version is a real budget: unlimited categories, manual transactions, sinking funds, split transactions and bill due dates, with overall store ratings of 4.7 on the App Store (about 84K ratings) and 4.3 on Google Play (about 16K)",
+        "Couples credit the shared budget with clearing debt over years of use"
+      ],
+      "uxFailures": [
+        "Sharing is hard-capped at two people and framed for spouses, so larger households and family groups cannot join one budget",
+        "Recent sentiment is much cooler than lifetime ratings: the last 100 reviews average 2.88 on Google Play and 3.13 on the App Store, with a 2026 redesign moving the Save button so entries get lost and the Cash Flow view moving behind the paywall in September 2026",
+        "Budgets are locked to calendar months, unspent money in regular lines does not roll over, and search covers only the month being viewed"
+      ],
+      "redFlags": [
+        "Repeated 2026 reports from independent review summaries of Premium bank connections dropping, with transactions arriving days late, duplicated or never appearing"
+      ],
+      "verdict": "For a couple, the separate-login shared budget works well, but the two-person cap and a turbulent 2026 of redesigns and bank-sync complaints keep it below the strongest sharers."
     }
   ],
   "gaps": []

@@ -53,21 +53,19 @@
     },
     {
       "slug": "hunter-vault",
-      "uxScore": 14,
+      "uxScore": 11,
       "confirmed": [
-        "RPG gamification (XP, quests) makes logging feel like a game and builds consistency",
-        "Clean UI; works locally with no signup and no bank linking"
+        "Real payoff planner: snowball and avalanche methods with balance, APR, minimum payment and due date per debt, a projected debt-free date and a War Plan for extra payments",
+        "Free tier covers up to 3 debts without a subscription on the core planner",
+        "Actively updated in November 2026 (App Store v6.8.8, Google Play updated 15.11.2026)"
       ],
       "uxFailures": [
-        "Card payment does not reduce the Raid debt tracker balance; some cannot find how to log payments",
-        "Budgets monthly-only; categories not personalized",
-        "Goal deposits deduct from bank ledger causing mismatch with real accounts",
-        "Broken home-screen widget; no overall dashboard of remaining funds"
+        "Thin independent evidence: only 3 App Store ratings and a solo developer",
+        "Manual entry only, no bank sync; linking a card account to a debt is manual",
+        "Free tier stops at 3 debts"
       ],
-      "redFlags": [
-        "Card payments not reducing tracked debt balance reported by two independent users"
-      ],
-      "verdict": "Gamification genuinely motivates consistency, but the debt tracker misses core scenarios (card payments) and the app is young with thin depth."
+      "redFlags": [],
+      "verdict": "A genuine snowball/avalanche planner with a working free core, held back by a very thin independent review base and manual-only tracking. An earlier card-payment tracking bug was fixed in v1.9 (April 2026)."
     },
     {
       "slug": "ynab",

@@ -6,7 +6,10 @@
  * по database/apps.json; за куратором (workflow) остаются назначение топа и
  * UX-корректировка по реальным отзывам пользователей.
  *
- *  purpose   (40) — доля покрытых criteriaFeatures топа × 40
+ *  purpose   (40) — 40 × (0.7 × покрытие обязательных criteria.features +
+ *                   0.3 × покрытие criteria.depthFeatures), округление как на сайте;
+ *                   без depth-фич — 40 × покрытие обязательных; пустой список
+ *                   обязательных = полное покрытие
  *  platforms (10) — охват платформ: 1→3, 2→5, 3→7, 4→9, 5+→10
  *  price     (15) — free 15 · freemium 11 · open-core 10 · onetime 9 ·
  *                   subscription 6 · free-trial 5 · unknown 0
@@ -103,9 +106,14 @@ function scorePrivacy(app) {
 
 function scoreApp(app, criteria) {
   const feats = Array.isArray(criteria.features) ? criteria.features : [];
+  const depth = Array.isArray(criteria.depthFeatures) ? criteria.depthFeatures : [];
   const appFeats = Array.isArray(app.features) ? app.features : [];
   const matched = feats.filter((f) => appFeats.includes(f));
-  const purpose = feats.length === 0 ? 20 : Math.round((matched.length / feats.length) * 40);
+  const mcov = feats.length === 0 ? 1 : matched.length / feats.length;
+  const purpose =
+    depth.length === 0
+      ? Math.round(40 * mcov)
+      : Math.round(40 * (0.7 * mcov + 0.3 * (depth.filter((f) => appFeats.includes(f)).length / depth.length)));
   const breakdown = {
     purpose,
     platforms: scorePlatform(app.platforms),
