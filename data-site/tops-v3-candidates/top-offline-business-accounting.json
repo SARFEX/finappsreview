@@ -313,14 +313,14 @@
   },
   {
    "slug": "blueseer",
-   "preScore": 69.5,
+   "preScore": 83.5,
    "breakdown": {
-    "purpose": 27,
+    "purpose": 40,
     "platforms": 7,
     "price": 15,
     "uxBase": 8,
     "liveness": 10,
-    "privacy": 2.5
+    "privacy": 3.5
    },
    "card": {
     "name": "Blueseer",
@@ -338,11 +338,13 @@
      "manualTransactions",
      "multiCurrency",
      "invoicing",
-     "taxEstimates"
+     "taxEstimates",
+     "offlineMode"
     ],
     "matchedFeatures": [
      "manualTransactions",
-     "multiCurrency"
+     "multiCurrency",
+     "offlineMode"
     ],
     "appStoreRating": null,
     "googlePlayRating": null,
