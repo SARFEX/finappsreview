@@ -340,8 +340,9 @@ function isExternalHttp(href: string): boolean {
               features an app covers: offline mode, manual transactions and multi-currency support. The total
               keeps the methodology weights for the shown criteria: criteria fit 40, platforms 10, price 15,
               real-user UX audit 20 and privacy 5. Bonus points are shown separately for extra signals such as
-              open source, local storage, end-to-end encryption, shared access and data export; they explain
-              added value without changing the editorial rank.
+              open source, local storage, end-to-end encryption, shared access and data export; click a Bonus
+              score to see which signals earned it. Bonus points explain added value without changing the
+              editorial rank.
             </p>
           </>
         ) : (
@@ -405,12 +406,14 @@ function isExternalHttp(href: string): boolean {
                       <td>{fmtScore(score.price)}</td>
                       <td>{fmtScore(score.ux)}</td>
                       <td>{fmtScore(score.privacy)}</td>
-                      <td>
+                      <td class="bonus-cell">
                         {score.bonus.points > 0 ? (
-                          <>
-                            <strong>+{fmtScore(score.bonus.points)}</strong>
-                            <span class="bonus-labels">{score.bonus.labels.join(' · ')}</span>
-                          </>
+                          <details class="bonus-details">
+                            <summary aria-label={`Bonus details: ${score.bonus.labels.join(', ')}`}>
+                              +{fmtScore(score.bonus.points)}
+                            </summary>
+                            <span class="bonus-popover">{score.bonus.labels.join(' · ')}</span>
+                          </details>
                         ) : (
                           '—'
                         )}
@@ -650,11 +653,37 @@ function isExternalHttp(href: string): boolean {
       text-align: center;
       white-space: nowrap;
     }
-    .score-table .bonus-labels {
-      display: block;
-      margin-top: 2px;
-      color: var(--muted);
+    .score-table .bonus-cell {
+      position: relative;
+    }
+    .bonus-details {
+      position: relative;
+      display: inline-block;
+    }
+    .bonus-details summary {
+      cursor: pointer;
+      font-weight: 700;
+      list-style: none;
+    }
+    .bonus-details summary::-webkit-details-marker {
+      display: none;
+    }
+    .bonus-popover {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 6px);
+      z-index: 5;
+      width: max-content;
+      max-width: 220px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-card);
       font-size: 12px;
+      line-height: 1.35;
+      text-align: left;
       white-space: normal;
     }
     .top-list {
