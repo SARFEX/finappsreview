@@ -225,14 +225,13 @@
    "pricingModel": "free",
    "category": "personal-finance"
   },
-  "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Nine of the twelve ranked apps pass it as written; the remaining three — Money Manager Expense & Budget, AndroMoney and Monefy — carry a freemium tag in the catalog, and they keep their places only because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance sits out for a formal rather than an audited reason: the catalog files it under business accounting, and it is covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
+  "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Ten of the thirteen ranked apps pass it as written; the remaining three — Money Manager Expense & Budget, AndroMoney and Monefy — carry a freemium tag in the catalog, and they keep their places only because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance sits out for a formal rather than an audited reason: the catalog files it under business accounting, and it is covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
   "intro": "An offline finance tracker does its work on the device you are holding: you enter the transaction yourself — a cash payment, a card charge, a move between your own accounts — and the ledger is written to local storage rather than to somebody's cloud. Nothing here depends on a bank login, an account with the vendor, or even a network connection. To make this page a real shortlist, the catalog was filtered on four hard requirements alongside the free price tag: offline mode, manual transaction entry, multi-currency accounts and expense tracking.\n\nThe ranking itself follows the catalog's v3 methodology, which adds an audit of real user reports to the formal factors (purpose, platforms, pricing, liveness, privacy). A feature list alone cannot hold a position: tools whose updates broke core functions or whose free tiers gate the basics are scored down, and confirmed day-to-day experience decides who reaches the podium.",
   "order": [
    "hledger",
    "money-manager-ex",
    "homebank-2",
    "flow",
-   "kmymoney",
    "skrooge",
    "fingrom",
    "paisa",
@@ -240,7 +239,8 @@
    "flowgraph",
    "money-manager-expense-budget",
    "andromoney",
-   "monefy"
+   "monefy",
+   "kmymoney"
   ],
   "top3": [
    {
@@ -340,18 +340,8 @@
     "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
    },
    {
-    "slug": "kmymoney",
-    "whyHere": "KMyMoney holds fifth as the double-entry KDE manager: the catalog pairs bank reconciliation with investment tracking, net worth, budgets, reports and charts, and multi-currency accounts on Windows, macOS and Linux. Users find it easier to approach than GnuCash for home finance. The audit keeps it off the podium, though: multi-currency reports convert to the base currency incorrectly — its multi-currency support cannot be taken at face value — and balance errors plus unsaved ledger entries have been reported on r/kde.",
-    "strengths": [
-     "Free open source under the GPL: double-entry accounting, bank reconciliation, investments and net worth",
-     "Users report it is more approachable than GnuCash for personal home finance",
-     "Budgets, reports and charts and multi-currency accounts on Windows, macOS and Linux"
-    ],
-    "lacked": "Multi-currency reports misbehave in practice — base-currency conversion comes out wrong — and balance errors and unsaved entries have been reported."
-   },
-   {
     "slug": "skrooge",
-    "whyHere": "Skrooge takes sixth as the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
+    "whyHere": "Skrooge takes fifth as the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
     "strengths": [
      "Free open source with budgets, reports and charts and multi-currency handling",
      "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
@@ -361,7 +351,7 @@
    },
    {
     "slug": "fingrom",
-    "whyHere": "Fingrom takes seventh on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
+    "whyHere": "Fingrom takes sixth on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
     "strengths": [
      "Widest platform coverage in this top: Windows, macOS, Linux, web, Android and iOS",
      "Free, open source, no ads and no paid tier; budgets, goals, bill reminders and cash-flow projection built in",
@@ -381,7 +371,7 @@
    },
    {
     "slug": "tally",
-    "whyHere": "Tally takes ninth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
+    "whyHere": "Tally takes eighth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
     "strengths": [
      "Completely free with no ads or purchases; permissive MIT license and an F-Droid listing",
      "Offline-only Android tracking with no account; one tap per expense and per-ledger currencies",
@@ -391,7 +381,7 @@
    },
    {
     "slug": "flowgraph",
-    "whyHere": "FlowGraph takes tenth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+    "whyHere": "FlowGraph takes ninth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
     "strengths": [
      "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
      "Data stored only on the device; no bank connections",
@@ -401,7 +391,7 @@
    },
    {
     "slug": "money-manager-expense-budget",
-    "whyHere": "Money Manager Expense & Budget enters at eleventh as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
+    "whyHere": "Money Manager Expense & Budget enters at tenth as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
     "strengths": [
      "Strongest confirmed mobile record here: 4.8/5 on both major stores with roughly 459K ratings in the catalog",
      "Offline-first manual tracking with dense double-entry reporting; collects no user data per a 2026 privacy analysis",
@@ -411,7 +401,7 @@
    },
    {
     "slug": "andromoney",
-    "whyHere": "AndroMoney takes twelfth as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+    "whyHere": "AndroMoney takes eleventh as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
     "strengths": [
      "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
      "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
@@ -421,13 +411,23 @@
    },
    {
     "slug": "monefy",
-    "whyHere": "Monefy closes the ranking with the fastest entry of any app here — a purchase takes one or two taps, no sign-up — and its loyalty is real: the audit cites users staying two to eight years, while optional sync goes only to your personal Google Drive or Dropbox. It finishes last because its free tier fails this top's core promise: basic actions are locked behind the auto-renewing Premium subscription, and buyers of the old one-time license report it does not carry over when switching devices or moving from Android to iOS.",
+    "whyHere": "Monefy sits twelfth with the fastest entry of any app here — a purchase takes one or two taps, no sign-up — and its loyalty is real: the audit cites users staying two to eight years, while optional sync goes only to your personal Google Drive or Dropbox. It sits near the bottom because its free tier fails this top's core promise: basic actions are locked behind the auto-renewing Premium subscription, and buyers of the old one-time license report it does not carry over when switching devices or moving from Android to iOS.",
     "strengths": [
      "One or two taps per transaction, no sign-up, no bank login anywhere in the flow",
      "Data stays on the device; optional sync runs only through your own Google Drive or Dropbox",
      "Long-term loyalty confirmed: users report staying two to eight years; 150+ currencies per the official site"
     ],
     "lacked": "The free version is locked so heavily that basic actions need the Premium subscription, and old one-time licenses do not restore on device or platform switches."
+   },
+   {
+    "slug": "kmymoney",
+    "whyHere": "KMyMoney closes the ranking as the double-entry KDE manager: the catalog pairs bank reconciliation with investment tracking, net worth, budgets, reports and charts, and multi-currency accounts on Windows, macOS and Linux. Users find it easier to approach than GnuCash for home finance. The audit puts it last, though: multi-currency reports convert to the base currency incorrectly — its multi-currency support cannot be taken at face value — and balance errors plus unsaved ledger entries have been reported on r/kde.",
+    "strengths": [
+     "Free open source under the GPL: double-entry accounting, bank reconciliation, investments and net worth",
+     "Users report it is more approachable than GnuCash for personal home finance",
+     "Budgets, reports and charts and multi-currency accounts on Windows, macOS and Linux"
+    ],
+    "lacked": "Multi-currency reports misbehave in practice — base-currency conversion comes out wrong — and balance errors and unsaved entries have been reported."
    }
   ],
   "relatedTops": [
@@ -450,7 +450,7 @@
  {
   "slug": "top-offline-budget-trackers-freemium",
   "title": "Best Offline Budget Tracker Apps 2026",
-  "description": "Cashew, AndroMoney and Money Flow lead the freemium offline budget trackers of 2026: real budgets and multi-currency accounts with no internet and no bank login.",
+  "description": "Cashew, AndroMoney and Money Manager lead the freemium offline budget trackers of 2026: real budgets and multi-currency accounts with no internet and no bank login.",
   "category": "personal-finance",
   "criteria": {
    "features": [
@@ -466,18 +466,18 @@
   "order": [
    "cashew",
    "andromoney",
+   "money-manager-expense-budget",
+   "alzex-finance",
    "money-flow",
+   "fudget",
+   "8udget",
+   "vento",
    "outlayr",
    "monefy",
-   "8udget",
-   "alzex-finance",
-   "vento",
    "bluecoins",
    "etrackly",
    "trackmyrupee",
-   "cashjot",
-   "fudget",
-   "money-manager-expense-budget"
+   "cashjot"
   ],
   "top3": [
    {
@@ -501,24 +501,24 @@
     "lacked": "Users consider the reporting options weaker than rivals, data transfer to a new phone is confusing, occasional negative-balance and budget glitches are reported, and the free version shows ads."
    },
    {
-    "slug": "money-flow",
-    "whyHere": "Money Flow covers the Apple ecosystem across iPhone, iPad and Mac: a minimalist tracker with fast transaction entry, flexible budgets, scheduled payments and 170+ currencies with a built-in converter. Independent feedback is sparse but consistently positive — users recommend it as a simple, cheap, no-account manual tracker and specifically value its privacy — and 4.7 stars across 7,700 App Store ratings back that up.",
+    "slug": "money-manager-expense-budget",
+    "whyHere": "Money Manager (Realbyte) is the battle-tested heavyweight: double-entry style records, budgets and statistics backed by 4.8 stars across 459,000 ratings. Five- and six-year users confirm it is intuitive and fully customizable, and many see the absence of bank sync as a privacy plus; complaints stay minor and scattered. It sits third because the audit is the strongest in this pool; the dedicated budgeting interface is considered weaker than Cashew’s, which keeps it off the top step.",
     "strengths": [
-     "Free core covers fast entry, flexible budgets, scheduled payments, bill reminders and reports, backed by 4.7 stars across 7,700 App Store ratings.",
-     "More than 170 currencies with a built-in converter, syncing across iPhone, iPad and Mac.",
-     "Users value the privacy and simplicity — audited feedback describes a no-account manual tracker — and PRO sells as one-time or subscription purchases from $1.99 to $49.99 in the US App Store."
+     "Massive and battle-tested: 4.8 stars across 459,000 ratings; users of five or six years call it the best for manual accounting.",
+     "Fully customizable accounts and categories; double-entry style bookkeeping with daily and weekly statistics.",
+     "Offline-first with no bank sync — audited users see that as a privacy advantage."
     ],
-    "lacked": "Runs on Apple devices only — no Android or web version — and independent user feedback remains sparse, with no confirmed complaint patterns either way."
+    "lacked": "The dedicated budgeting interface is considered weak by some users, timezone glitches and duplicated recurring payments have been reported."
    }
   ],
   "faq": [
    {
     "q": "Can I track expenses without connecting my bank?",
-    "a": "Yes — none of the podium apps touches a bank. Cashew skips bank sync by design, AndroMoney works offline with no bank linking, and Money Flow keeps budgeting local with no bank connection. Statements still get in without a connection where import exists: Cashew pulls existing history from CSV or Google Sheets, while the others rely on fast manual entry, which is the trade-off for staying offline."
+    "a": "Yes — none of the podium apps touches a bank. Cashew skips bank sync by design, AndroMoney works offline with no bank linking, and Money Manager keeps manual records, budgets and statistics local with no bank connection. Statements still get in without a connection where import exists: Cashew pulls existing history from CSV or Google Sheets, while the others rely on fast manual entry, which is the trade-off for staying offline."
    },
    {
     "q": "Which of these budgeting apps can I use without paying?",
-    "a": "All three podium apps work on a genuine free tier rather than a demo. Cashew's free core covers budgets with custom cycles, savings goals, subscriptions and debts. AndroMoney is free with ads, and a one-time ~$3.99 Pro purchase removes them and adds synchronization. Money Flow's free core covers fast entry, flexible budgets, scheduled payments and reports. One caution from the audit: Monefy's free tier has been cut back so far that long-time users say it now requires a subscription to do anything."
+    "a": "All three podium apps work on a genuine free tier rather than a demo. Cashew's free core covers budgets with custom cycles, savings goals, subscriptions and debts. AndroMoney is free with ads, and a one-time ~$3.99 Pro purchase removes them and adds synchronization. Money Manager's free core covers manual double-entry style records, budgets and statistics without a bank login. One caution from the audit: Monefy's free tier has been cut back so far that long-time users say it now requires a subscription to do anything."
    },
    {
     "q": "Is a local-first app the same as an offline app?",
@@ -530,7 +530,7 @@
    },
    {
     "q": "What's the best offline budget app right now?",
-    "a": "Cashew — it leads on free-tier completeness: budgets with custom cycles, savings goals, subscriptions, debts and credit tracking all run without payment, the source is public under GPL-3.0, and one install covers Android, iOS and the web, with auditors confirming fast entry and honest freemium. AndroMoney follows as the most proven Android-first pick with a one-time Pro upgrade, and Money Flow takes the Apple ecosystem with 170+ currencies across iPhone, iPad and Mac."
+    "a": "Cashew — it leads on free-tier completeness: budgets with custom cycles, savings goals, subscriptions, debts and credit tracking all run without payment, the source is public under GPL-3.0, and one install covers Android, iOS and the web, with auditors confirming fast entry and honest freemium. AndroMoney follows as the most proven Android-first pick with a one-time Pro upgrade, Money Manager is third on the strongest audit in the pool, while Money Flow is the Apple-ecosystem pick below the podium with 170+ currencies across iPhone, iPad and Mac."
    }
   ],
   "apps": [
@@ -555,43 +555,14 @@
     "lacked": "Users consider the reporting options weaker than rivals, data transfer to a new phone is confusing, occasional negative-balance and budget glitches are reported, and the free version shows ads."
    },
    {
-    "slug": "money-flow",
-    "whyHere": "Money Flow covers the Apple ecosystem across iPhone, iPad and Mac: a minimalist tracker with fast transaction entry, flexible budgets, scheduled payments and 170+ currencies with a built-in converter. Independent feedback is sparse but consistently positive — users recommend it as a simple, cheap, no-account manual tracker and specifically value its privacy — and 4.7 stars across 7,700 App Store ratings back that up.",
+    "slug": "money-manager-expense-budget",
+    "whyHere": "Money Manager (Realbyte) is the battle-tested heavyweight: double-entry style records, budgets and statistics backed by 4.8 stars across 459,000 ratings. Five- and six-year users confirm it is intuitive and fully customizable, and many see the absence of bank sync as a privacy plus; complaints stay minor and scattered. It sits third because the audit is the strongest in this pool; the dedicated budgeting interface is considered weaker than Cashew’s, which keeps it off the top step.",
     "strengths": [
-     "Free core covers fast entry, flexible budgets, scheduled payments, bill reminders and reports, backed by 4.7 stars across 7,700 App Store ratings.",
-     "More than 170 currencies with a built-in converter, syncing across iPhone, iPad and Mac.",
-     "Users value the privacy and simplicity — audited feedback describes a no-account manual tracker — and PRO sells as one-time or subscription purchases from $1.99 to $49.99 in the US App Store."
+     "Massive and battle-tested: 4.8 stars across 459,000 ratings; users of five or six years call it the best for manual accounting.",
+     "Fully customizable accounts and categories; double-entry style bookkeeping with daily and weekly statistics.",
+     "Offline-first with no bank sync — audited users see that as a privacy advantage."
     ],
-    "lacked": "Runs on Apple devices only — no Android or web version — and independent user feedback remains sparse, with no confirmed complaint patterns either way."
-   },
-   {
-    "slug": "outlayr",
-    "whyHere": "Outlayr is open source (GPL-3.0): a purchase is logged with one sentence, by voice or by scanning a receipt, while subscriptions and paychecks are entered automatically on their scheduled day — all offline, with sync and an account optional. It is too new and small for independent user reviews, so its high rank rests on the feature set, the free no-ads plan and the privacy posture rather than on confirmed user experience.",
-    "strengths": [
-     "Free plan works without ads and covers manual entry; Pro runs $7.99/month, $49.99/year or a one-time $129.99 lifetime unlock.",
-     "One-sentence entry by typing, voice or receipt scan, with subscriptions and bills logged automatically on schedule; budgets, goals and reports included.",
-     "165 currencies with conversion and CSV import; the source is public under GPL-3.0."
-    ],
-    "lacked": "No independent user reviews exist yet — the catalog shows a single App Store rating — and there is no web or desktop version beyond Android and iOS."
-   },
-   {
-    "slug": "monefy",
-    "whyHere": "Monefy is built for fast entry: a purchase is logged in seconds, data stays on the device, and syncing runs only through the user's own Google Drive or Dropbox accounts — there is no local Wi-Fi sync and no bank connection. Auditors confirmed the loyalty — users stay two to eight years and praise the simplest fast entry around — but also confirmed the free tier has been cut back to the point where it 'basically REQUIRES a subscription to do ANYTHING'.",
-    "strengths": [
-     "The fastest entry in the top: audited users report staying two to eight years, and offline local storage with sync via the user's own Drive/Dropbox works.",
-     "Multi-currency support with budgeting; Android and iOS apps; no mandatory sign-up and no bank connections."
-    ],
-    "lacked": "The free tier is too limited without the subscription, the old one-time license became an auto-renewing plan (Monefy Premium listed at $59.99 in the US App Store with the billing period unstated), Android-to-iOS restore fails, and one 2023 report describes expense data resetting to zero overnight."
-   },
-   {
-    "slug": "8udget",
-    "whyHere": "8udget runs on iOS, Android, macOS and the web as an offline-first tracker with no required account and no bank sign-in; the free tier covers up to 100 transactions. It is too new to have independent user reviews, so its rank rests on the breadth of platforms and features rather than confirmed experience.",
-    "strengths": [
-     "Free tier holds 100 transactions without sync or AI; the subscription runs $5.99/month or $59.99/year.",
-     "Paying unlocks AI receipt scanning, bank-statement imports, cloud sync and 50 AI requests a month.",
-     "Investment tracking through Yahoo Finance and net worth sit alongside budgets and goals."
-    ],
-    "lacked": "The free tier stops at 100 transactions with no synchronization and no statement imports — both arrive with the subscription — and no independent user feedback exists yet."
+    "lacked": "The dedicated budgeting interface is considered weak by some users, timezone glitches and duplicated recurring payments have been reported."
    },
    {
     "slug": "alzex-finance",
@@ -605,6 +576,35 @@
     "lacked": "The UI is dated next to modern apps, and the first run starts with a demo database that must be cleaned up."
    },
    {
+    "slug": "money-flow",
+    "whyHere": "Money Flow covers the Apple ecosystem across iPhone, iPad and Mac: a minimalist tracker with fast transaction entry, flexible budgets, scheduled payments and 170+ currencies with a built-in converter. Independent feedback is sparse but consistently positive — users recommend it as a simple, cheap, no-account manual tracker and specifically value its privacy — and 4.7 stars across 7,700 App Store ratings back that up.",
+    "strengths": [
+     "Free core covers fast entry, flexible budgets, scheduled payments, bill reminders and reports, backed by 4.7 stars across 7,700 App Store ratings.",
+     "More than 170 currencies with a built-in converter, syncing across iPhone, iPad and Mac.",
+     "Users value the privacy and simplicity — audited feedback describes a no-account manual tracker — and PRO sells as one-time or subscription purchases from $1.99 to $49.99 in the US App Store."
+    ],
+    "lacked": "Runs on Apple devices only — no Android or web version — and independent user feedback remains sparse, with no confirmed complaint patterns either way."
+   },
+   {
+    "slug": "fudget",
+    "whyHere": "Fudget is the deliberately minimal pick: income and expense lists with no registration, no categories and no syncing, on iOS, Android, macOS and Windows. Its app-store reviews are phenomenal — 'best budgeting app I've tried' with five-star support — and the only consistent criticism is the bare-bones design users eventually outgrow, which keeps it below the fuller budgeters despite the audit.",
+    "strengths": [
+     "Audited app-store reviews are exceptional: users call it the best budgeting app they have tried and praise five-star support.",
+     "Ultra-simple and fast, with updates that improved speed and smoothness; full offline use across iOS, Android, macOS and Windows."
+    ],
+    "lacked": "It is bare-bones by design — no reports, no automation and no multi-currency accounts — so users outgrow it, and Fudget Plus runs $19.99/year as a subscription."
+   },
+   {
+    "slug": "8udget",
+    "whyHere": "8udget runs on iOS, Android, macOS and the web as an offline-first tracker with no required account and no bank sign-in; the free tier covers up to 100 transactions. It is too new to have independent user reviews, so its rank rests on the breadth of platforms and features rather than confirmed experience.",
+    "strengths": [
+     "Free tier holds 100 transactions without sync or AI; the subscription runs $5.99/month or $59.99/year.",
+     "Paying unlocks AI receipt scanning, bank-statement imports, cloud sync and 50 AI requests a month.",
+     "Investment tracking through Yahoo Finance and net worth sit alongside budgets and goals."
+    ],
+    "lacked": "The free tier stops at 100 transactions with no synchronization and no statement imports — both arrive with the subscription — and no independent user feedback exists yet."
+   },
+   {
     "slug": "vento",
     "whyHere": "Vento is the local-first pick: every record lives in an on-device SQLite database with no ads, trackers or bank links, and envelope budgeting, savings goals and subscription tracking sit in the free Core tier. Early users call it the best-looking tracker around and the developer responds to suggestions quickly, but its maintenance signal is weaker than the leaders' and closed source leaves the privacy marketing unverified.",
     "strengths": [
@@ -613,6 +613,25 @@
      "Records live in an on-device SQLite database; optional Google Drive sync is described by the developer as AES-256 end-to-end encrypted, with native iOS, iPadOS and Android builds."
     ],
     "lacked": "Budgets lack flexibility — no fortnightly cycles or budget subcategories — there is no bank-statement reconciliation with starting balances or entry locking, and closed source means the encryption and offline claims rest on the developer's word."
+   },
+   {
+    "slug": "outlayr",
+    "whyHere": "Outlayr is open source (GPL-3.0): a purchase is logged with one sentence, by voice or by scanning a receipt, while subscriptions and paychecks are entered automatically on their scheduled day — all offline, with sync and an account optional. It is too new and small for independent user reviews, so its place rests on the feature set, the free no-ads plan and the privacy posture rather than on confirmed user experience.",
+    "strengths": [
+     "Free plan works without ads and covers manual entry; Pro runs $7.99/month, $49.99/year or a one-time $129.99 lifetime unlock.",
+     "One-sentence entry by typing, voice or receipt scan, with subscriptions and bills logged automatically on schedule; budgets, goals and reports included.",
+     "165 currencies with conversion and CSV import; the source is public under GPL-3.0."
+    ],
+    "lacked": "No independent user reviews exist yet — the catalog shows a single App Store rating — and there is no web or desktop version beyond Android and iOS."
+   },
+   {
+    "slug": "monefy",
+    "whyHere": "Monefy is built for fast entry: a purchase is logged in seconds, data stays on the device, and syncing runs only through the user's own Google Drive or Dropbox accounts — there is no local Wi-Fi sync and no bank connection. Auditors confirmed the loyalty — users stay two to eight years and praise the simplest fast entry around — but also confirmed the free tier has been cut back to the point where it 'basically REQUIRES a subscription to do ANYTHING'. That cutback, plus a reported overnight data reset, keeps it below the proven free cores.",
+    "strengths": [
+     "The fastest entry in the top: audited users report staying two to eight years, and offline local storage with sync via the user's own Drive/Dropbox works.",
+     "Multi-currency support with budgeting; Android and iOS apps; no mandatory sign-up and no bank connections."
+    ],
+    "lacked": "The free tier is too limited without the subscription, the old one-time license became an auto-renewing plan (Monefy Premium listed at $59.99 in the US App Store with the billing period unstated), Android-to-iOS restore fails, and one 2023 report describes expense data resetting to zero overnight."
    },
    {
     "slug": "bluecoins",
@@ -653,25 +672,6 @@
      "CashJot Plus runs $2.99/month, $14.99/year or a $29.99 lifetime unlock."
     ],
     "lacked": "Runs on iOS only, storage is local-only with no declared sync or backup options, and independent user feedback is still too thin to judge."
-   },
-   {
-    "slug": "fudget",
-    "whyHere": "Fudget is the deliberately minimal pick: income and expense lists with no registration, no categories and no syncing, on iOS, Android, macOS and Windows. Its app-store reviews are phenomenal — 'best budgeting app I've tried' with five-star support — and the only consistent criticism is the bare-bones design users eventually outgrow.",
-    "strengths": [
-     "Audited app-store reviews are exceptional: users call it the best budgeting app they have tried and praise five-star support.",
-     "Ultra-simple and fast, with updates that improved speed and smoothness; full offline use across iOS, Android, macOS and Windows."
-    ],
-    "lacked": "It is bare-bones by design — no reports, no automation and no multi-currency accounts — so users outgrow it, and Fudget Plus runs $19.99/year as a subscription."
-   },
-   {
-    "slug": "money-manager-expense-budget",
-    "whyHere": "Money Manager (Realbyte) is the battle-tested heavyweight: double-entry style records, budgets and statistics backed by 4.8 stars across 459,000 ratings. Five- and six-year users confirm it is intuitive and fully customizable, and many see the absence of bank sync as a privacy plus; complaints stay minor and scattered. It sits last because the dedicated budgeting interface is considered weak and multi-currency is not among its matched features for this top.",
-    "strengths": [
-     "Massive and battle-tested: 4.8 stars across 459,000 ratings; users of five or six years call it the best for manual accounting.",
-     "Fully customizable accounts and categories; double-entry style bookkeeping with daily and weekly statistics.",
-     "Offline-first with no bank sync — audited users see that as a privacy advantage."
-    ],
-    "lacked": "The dedicated budgeting interface is considered weak by some users, timezone glitches and duplicated recurring payments have been reported, and multi-currency support is not among its matched features for this top."
    }
   ],
   "relatedTops": [
@@ -1632,11 +1632,11 @@
    "smart-receipts",
    "shoeboxed",
    "ramp",
-   "wellybox",
    "bill-dock",
    "autoentry",
    "foreceipt",
    "sparkreceipt",
+   "wellybox",
    "expensify",
    "sap-concur"
   ],
@@ -1756,18 +1756,8 @@
     "lacked": "Support is unreachable on fraud and billing issues — no phone, chat never loads, emails ignored — and one user's data-deletion request went unanswered."
    },
    {
-    "slug": "wellybox",
-    "whyHere": "WellyBox flips the capture workflow: instead of photographing receipts, it finds them automatically in Gmail and Office 365, collects paper ones through a WhatsApp chatbot, and users confirm it surfaces receipts they had missed, easing tax-time prep. It is recommended as a Wave companion, and the snap-and-sync workflow works as promised. The costs are duplicate clutter — 2-3 receipt emails per purchase need manual cleanup — and the absence of a mobile app for a product positioned as a receipt scanner.",
-    "strengths": [
-     "Email scanning finds receipts users missed, confirmed easing tax-time prep",
-     "Paper receipts arrive through a WhatsApp chatbot, with AI and OCR extracting the data",
-     "Recommended as a Wave companion; snap-and-sync workflow works"
-    ],
-    "lacked": "Web only — no mobile app despite the scanner positioning — and 2-3 duplicate receipt emails per purchase need manual cleanup."
-   },
-   {
     "slug": "bill-dock",
-    "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks eighth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
+    "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks seventh because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
     "strengths": [
      "Photo-to-categorized-transaction workflow with ready expense reports and no manual entry",
      "Published tiers: Starter €9.90/month (10 scans), Pro €29.90/month (unlimited); 2026 release",
@@ -1804,6 +1794,16 @@
      "190 currencies, bank statement reconciliation and tax reports, with 4.8 on the App Store and 4.6 on Google Play"
     ],
     "lacked": "Line-item extraction is weak per bookkeepers, 1 in 50-100 receipts fails to upload with full outages, and the single Elite plan costs $199.98/year after a 7-day trial — no free tier."
+   },
+   {
+    "slug": "wellybox",
+    "whyHere": "WellyBox flips the capture workflow: instead of photographing receipts, it finds them automatically in Gmail and Office 365, collects paper ones through a WhatsApp chatbot, and users confirm it surfaces receipts they had missed, easing tax-time prep. It is recommended as a Wave companion, and the snap-and-sync workflow works as promised. The costs are duplicate clutter — 2-3 receipt emails per purchase need manual cleanup — and the absence of a mobile app for a product positioned as a receipt scanner keeps it below the mobile-first entries.",
+    "strengths": [
+     "Email scanning finds receipts users missed, confirmed easing tax-time prep",
+     "Paper receipts arrive through a WhatsApp chatbot, with AI and OCR extracting the data",
+     "Recommended as a Wave companion; snap-and-sync workflow works"
+    ],
+    "lacked": "Web only — no mobile app despite the scanner positioning — and 2-3 duplicate receipt emails per purchase need manual cleanup."
    },
    {
     "slug": "expensify",
@@ -2204,12 +2204,12 @@
    },
    {
     "slug": "ngrave",
-    "whyHere": "NGRAVE ZERO brings genuinely respected security design — fully air-gapped QR signing with a fingerprint scanner, no USB, Bluetooth or network connections, and a steel Graphene seed backup — and Trustpilot reviewers call it super easy to use. The audit counters with EAL7 certification marketing the community calls misleading (the certificate covers the operating system, not the wallet), official site information outdated by more than three years, a $398–498 price and limited coin support. Staking runs through the Liquid Vault and partners rather than broad native coverage, which caps its purpose score.",
+    "whyHere": "NGRAVE ZERO brings genuinely respected security design — fully air-gapped QR signing with a fingerprint scanner, no USB, Bluetooth or network connections, and a steel Graphene seed backup — and Trustpilot reviewers call it super easy to use. Maintenance is current, with firmware 1.8 shipped in August 2026. The audit counters with EAL7 certification marketing the community calls misleading (the certificate covers the operating system, not the wallet), a $398–498 price and limited coin support. Staking runs through the Liquid Vault and partners rather than broad native coverage, which caps its purpose score.",
     "strengths": [
      "Fully air-gapped QR signing with biometrics and a steel Graphene seed backup, praised as a genuinely secure design",
      "Trustpilot reviewers call it 'super easy to use'"
     ],
-    "lacked": "EAL7 certification is marketed as security proof while critics note it certifies the operating system, not the wallet, the official site's information is outdated by more than three years, and the $398–498 price buys limited coin support with staking only via the Liquid Vault and partners."
+    "lacked": "EAL7 certification is marketed as security proof while critics note it certifies the operating system, not the wallet, and the $398–498 price buys limited coin support with staking only via the Liquid Vault and partners."
    },
    {
     "slug": "secux-wallet",
@@ -2259,13 +2259,13 @@
    "tradestation",
    "interactive-brokers",
    "tastytrade",
-   "renta-4",
    "tradingview",
    "fusion-markets",
    "oanda",
    "koyfin",
    "webull",
-   "alor"
+   "alor",
+   "renta-4"
   ],
   "top3": [
    {
@@ -2383,16 +2383,6 @@
     "lacked": "Option order fills draw complaints — limits stuck at mid and missed exits — and the Desktop 2.0 redesign is widely called a confusing downgrade."
    },
    {
-    "slug": "renta-4",
-    "whyHere": "Renta 4 is the mobile app of Spain's Renta 4 Banco: stocks, ETFs, funds, fixed income and pension plans with real-time quotes (a subscription service), free to use and carrying the catalog's portfolioAnalytics tag. The audit credits its advisor-led service quality but logs repeated fee surprises — custody fees extended to money-market funds and charges on accounts without movement. Its App Store rating of 3.04 from 253 ratings is the lowest in the ranking.",
-    "strengths": [
-     "Access to Spanish stocks, ETFs, funds, fixed income and pension plans",
-     "Advisor-led service quality valued by some clients",
-     "Free app from a leading Spanish broker; Spanish-market shares from €2 per transaction"
-    ],
-    "lacked": "Custody costs 0.40% a year plus VAT, fee surprises angered existing clients, real-time quotes sit behind a subscription, and App Store 3.04 from 253 ratings is the ranking's lowest score."
-   },
-   {
     "slug": "tradingview",
     "whyHere": "TradingView is the reference free charting platform and the audit's confirmed strength there: best-in-class web charting with a huge indicator and community ecosystem, and the ranking's highest store ratings — App Store 4.84, Google Play 4.8. Its catalog card carries the portfolioAnalytics tag alongside reports and charts. What holds it back is the free tier itself: the audit documents the plan being cut to 2 indicators and 1 chart per tab, with aggressive paywall pressure.",
     "strengths": [
@@ -2444,13 +2434,23 @@
    },
    {
     "slug": "alor",
-    "whyHere": "Alor rounds out the order as the ranking's algorithmic-trading entry: free terminals and app since 1993, transparent commissions and responsive support confirmed by users, and the open Alor OpenAPI for custom analytics. The audit's red flags set its place last: USD withdrawals were discontinued citing correspondent-bank requirements, and the terminal lagged with orders hanging exactly during sharp market moves in October 2025.",
+    "whyHere": "Alor sits near the bottom of the order as the ranking's algorithmic-trading entry: free terminals and app since 1993, transparent commissions and responsive support confirmed by users, and the open Alor OpenAPI for custom analytics. The audit's red flags keep it second-last: USD withdrawals were discontinued citing correspondent-bank requirements, and the terminal lagged with orders hanging exactly during sharp market moves in October 2025.",
     "strengths": [
      "Open Alor OpenAPI trading API for custom and algorithmic analytics",
      "Transparent commissions and responsive support confirmed by users; free terminals and app",
      "Operating since 1993 with web, Android and iOS coverage"
     ],
     "lacked": "Red flags: USD withdrawals halted and terminal lags with hanging orders during sharp market moves (October 2025)."
+   },
+   {
+    "slug": "renta-4",
+    "whyHere": "Renta 4 is the mobile app of Spain's Renta 4 Banco: stocks, ETFs, funds, fixed income and pension plans with real-time quotes (a subscription service), free to use and carrying the catalog's portfolioAnalytics tag. The audit credits its advisor-led service quality but logs repeated fee surprises — custody fees extended to money-market funds and charges on accounts without movement. Its App Store rating of 3.04 from 253 ratings is the lowest in the ranking.",
+    "strengths": [
+     "Access to Spanish stocks, ETFs, funds, fixed income and pension plans",
+     "Advisor-led service quality valued by some clients",
+     "Free app from a leading Spanish broker; Spanish-market shares from €2 per transaction"
+    ],
+    "lacked": "Custody costs 0.40% a year plus VAT, fee surprises angered existing clients, real-time quotes sit behind a subscription, and App Store 3.04 from 253 ratings is the ranking's lowest score."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -3363,7 +3363,7 @@
  {
   "slug": "top-best-corporate-finance-tools",
   "title": "Best Corporate Finance Tools 2026: ERP Suites & FP&A",
-  "description": "Workday, Dynamics 365 Finance and Sage Intacct lead the best corporate finance tools of 2026 — v3-scored suites and FP&A platforms ranked on real-user UX audits.",
+  "description": "Workday, Jedox and Sage Intacct lead the best corporate finance tools of 2026 — v3-scored suites and FP&A platforms ranked on real-user UX audits.",
   "category": "corporate-finance",
   "criteria": {
    "features": [
@@ -3377,24 +3377,24 @@
    "pricingModel": "subscription",
    "category": "corporate-finance"
   },
-  "why": "The v3 weights set the ranking: purpose fit for corporate finance work is scored out of 40, platforms out of 10, price transparency out of 15, release liveness out of 10 and privacy out of 5; the final 20 points come from a UX factor measured in real-user audits in place of the baseline, and vendor 'best of' lists are kept out of the score. Workday Financial Management leads on the best combination of full purpose fit and audited UX, Dynamics 365 Finance follows as the only suite with published per-user pricing, and Sage Intacct's support red flag keeps its well-regarded core at third; Oracle NetSuite is excluded outright over 25–170% renewal price hikes after bait discounts, and Oracle Fusion Cloud ERP drops to fifth on forced-bundling complaints. SAP S/4HANA stays unranked — implementations run into the millions with consulting dwarfing license fees — and six-figure, consultant-heavy planning platforms (Anaplan) and Excel-bound planners with scaling complaints (Vena) fell below the cut.",
+  "why": "The v3 weights set the ranking: purpose fit for corporate finance work is scored out of 40, platforms out of 10, price transparency out of 15, release liveness out of 10 and privacy out of 5; the final 20 points come from a UX factor measured in real-user audits in place of the baseline, and vendor 'best of' lists are kept out of the score. Workday Financial Management leads editorially as the ERP core with full purpose fit and the strongest audited ERP-suite UX; Jedox follows on full criteria coverage, the widest platform reach and a strong modelling engine, held from first by usability evidence despite the higher raw factor sum. SAP S/4HANA stays unranked — implementations run into the millions with consulting dwarfing license fees — and six-figure, consultant-heavy planning platforms (Anaplan) and Excel-bound planners with scaling complaints (Vena) fell below the cut.",
   "intro": "Corporate finance tools run the record-to-report cycle: the general ledger, payables and receivables, budgets and rolling forecasts, consolidation, and board reporting. This ranking applies one entry bar — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation — and scores every suite and platform that clears it with the catalog's v3 method: a 0–100 rating across purpose fit, platform coverage, price transparency, release liveness and privacy, plus a 0–20 UX factor built from audited real-user feedback rather than vendor marketing.\n\nThe pool is mixed by design: ERP-grade accounting suites share this page with planning-first FP&A platforms, so a buyer can see where a transactional core ends and a modelling layer begins. Pricing and feature claims for the podium were re-checked on the vendors' own pages in November 2026, and complaint patterns found in the audits — bait pricing at renewal, support that never calls back, forced bundling — move a product down or out of the ranking entirely.",
   "order": [
    "workday-financial-management",
-   "microsoft-dynamics-365-finance",
+   "jedox",
    "sage-intacct",
-   "ifs-cloud",
-   "oracle-fusion-cloud-erp",
-   "cch-tagetik",
-   "onestream",
    "prophix",
    "lucanet",
-   "jedox"
+   "microsoft-dynamics-365-finance",
+   "ifs-cloud",
+   "onestream",
+   "oracle-fusion-cloud-erp",
+   "cch-tagetik"
   ],
   "top3": [
    {
     "slug": "workday-financial-management",
-    "whyHere": "Workday Financial Management takes the first place on the strongest v3 sum in the pool: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
+    "whyHere": "Workday Financial Management takes the first place on the strongest combination of full purpose fit and audited ERP UX: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
     "strengths": [
      "Full 40/40 purpose fit and the best audited UX among the ERP suites (12/20): users rate its functionality deeper than NetSuite and Great Plains, with praised month-end close automation and real-time reporting",
      "One data model for financial, operational and workforce data with real-time consolidation; the worktag-based ledger attaches every transaction to projects, grants and cost centers",
@@ -3404,19 +3404,18 @@
     "lacked": "Workday publishes no prices (the ~$100/user/month list estimate and $30–60 discounted range are third-party figures), auditors found no dashboard with search-only navigation and severely tedious report building, and it carries the most expensive implementations of the compared ERPs — large projects have failed."
    },
    {
-    "slug": "microsoft-dynamics-365-finance",
-    "whyHere": "Microsoft Dynamics 365 Finance holds the second place as the only suite a buyer can cost before the first vendor call: $210 per user per month for a full Finance user and $300 for Finance Premium on Microsoft's product page (the rise from $180 took effect October 1, 2024), with a Team Member seat around $30 per month per the catalog record. The official page covers the full finance office — planning and analysis, accounting and close, tax, quote to cash, cash management and business performance management — and Copilot agents for account reconciliation and finance are named on the product page. The audited UX (11/20) is two-sided: developers and finance controllers call it more customizable and friendlier than SAP or Oracle, with strong finance control, intercompany accounting and real-time reporting, while end users report slow, overcomplicated screens and a heavy dependence on consultants.",
+    "slug": "jedox",
+    "whyHere": "Jedox takes second place with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence keeps it from first place: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
     "strengths": [
-     "Published pricing: $210/user/month for Finance and $300 for Finance Premium on Microsoft's product page, Team Member ~$30/user/month per the catalog — the only ranked suite priced without a quote",
-     "Full finance-office coverage verified on the official page: planning and analysis, accounting and close, tax, quote to cash, cash management, business performance management",
-     "Copilot agents (Account Reconciliation, Finance) named on the product page; deep ties to Power Platform, Excel and the Microsoft ecosystem",
-     "Auditors credit strong finance control, intercompany accounting and real-time reporting, and call it more customizable and friendlier than SAP or Oracle"
+     "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
+     "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
+     "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
     ],
-    "lacked": "End users call the UX slow and overcomplicated and describe a 'pay a fortune, then hire an army of consultants' reality, the mobile expense module fails half the time per auditors, Finance Premium costs nearly 50% above base, and no published price covers implementation."
+    "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
    },
    {
     "slug": "sage-intacct",
-    "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What keeps it below the podium is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
+    "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What caps its place is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
     "strengths": [
      "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations — the accounting core users explicitly praise",
      "Four releases a year adding AP automation and month-end close automation that auditors confirmed users value",
@@ -3459,7 +3458,7 @@
   "apps": [
    {
     "slug": "workday-financial-management",
-    "whyHere": "Workday Financial Management takes the first place on the strongest v3 sum in the pool: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
+    "whyHere": "Workday Financial Management takes the first place on the strongest combination of full purpose fit and audited ERP UX: a full 40/40 purpose fit for the corporate-finance bar and the best audited UX of the ERP suites (12/20), with users calling its functionality deeper than NetSuite's and Great Plains' and praising month-end close automation and real-time reporting. One data model carries financial, operational and workforce data, so consolidation is real-time and organizational change flows straight into the books, and the worktag-based ledger ties every transaction to projects, grants and cost centers. It is also the only top-three suite with native iOS and Android clients alongside the web. The price of that power is real: auditors found no dashboard, search-only navigation demanding exact terms, severely tedious report building, and the most expensive implementations of the compared ERPs, with large projects failed.",
     "strengths": [
      "Full 40/40 purpose fit and the best audited UX among the ERP suites (12/20): users rate its functionality deeper than NetSuite and Great Plains, with praised month-end close automation and real-time reporting",
      "One data model for financial, operational and workforce data with real-time consolidation; the worktag-based ledger attaches every transaction to projects, grants and cost centers",
@@ -3469,19 +3468,18 @@
     "lacked": "Workday publishes no prices (the ~$100/user/month list estimate and $30–60 discounted range are third-party figures), auditors found no dashboard with search-only navigation and severely tedious report building, and it carries the most expensive implementations of the compared ERPs — large projects have failed."
    },
    {
-    "slug": "microsoft-dynamics-365-finance",
-    "whyHere": "Microsoft Dynamics 365 Finance holds the second place as the only suite a buyer can cost before the first vendor call: $210 per user per month for a full Finance user and $300 for Finance Premium on Microsoft's product page (the rise from $180 took effect October 1, 2024), with a Team Member seat around $30 per month per the catalog record. The official page covers the full finance office — planning and analysis, accounting and close, tax, quote to cash, cash management and business performance management — and Copilot agents for account reconciliation and finance are named on the product page. The audited UX (11/20) is two-sided: developers and finance controllers call it more customizable and friendlier than SAP or Oracle, with strong finance control, intercompany accounting and real-time reporting, while end users report slow, overcomplicated screens and a heavy dependence on consultants.",
+    "slug": "jedox",
+    "whyHere": "Jedox takes second place with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence keeps it from first place: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
     "strengths": [
-     "Published pricing: $210/user/month for Finance and $300 for Finance Premium on Microsoft's product page, Team Member ~$30/user/month per the catalog — the only ranked suite priced without a quote",
-     "Full finance-office coverage verified on the official page: planning and analysis, accounting and close, tax, quote to cash, cash management, business performance management",
-     "Copilot agents (Account Reconciliation, Finance) named on the product page; deep ties to Power Platform, Excel and the Microsoft ecosystem",
-     "Auditors credit strong finance control, intercompany accounting and real-time reporting, and call it more customizable and friendlier than SAP or Oracle"
+     "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
+     "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
+     "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
     ],
-    "lacked": "End users call the UX slow and overcomplicated and describe a 'pay a fortune, then hire an army of consultants' reality, the mobile expense module fails half the time per auditors, Finance Premium costs nearly 50% above base, and no published price covers implementation."
+    "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
    },
    {
     "slug": "sage-intacct",
-    "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What keeps it below the podium is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
+    "whyHere": "Sage Intacct lands third on the strength of its core: a multidimensional general ledger with AP/AR, contract management and multi-entity consolidations, aimed at midsize companies and nonprofits, with four releases a year adding AP and month-end close automation that users explicitly value. Its audited UX (12/20) matches Workday's on the quality of the accounting core, and its entry price is the most concrete after Dynamics — from about $400/month for the basic Financials module, with modular totals typically $15,000–$50,000+ per year per catalog data. What caps its place is a red flag auditors found across years of threads: support repeatedly called unhelpful and slow — 'nobody calls back' — plus add-on module costs that scale with entities, users and modules.",
     "strengths": [
      "Multidimensional general ledger with AP/AR, contract management and multi-entity consolidations — the accounting core users explicitly praise",
      "Four releases a year adding AP automation and month-end close automation that auditors confirmed users value",
@@ -3489,46 +3487,6 @@
      "Most concrete entry price after Dynamics: from about $400/month for the basic Financials module per catalog data"
     ],
     "lacked": "Support is the red flag — repeatedly called unhelpful and slow across years of threads ('nobody calls back') — while add-on modules are expensive with costs scaling by entity, user and module, the modular total typically lands at $15,000–$50,000+ per year, and the product is web-only."
-   },
-   {
-    "slug": "ifs-cloud",
-    "whyHere": "IFS Cloud ranks fourth as the finance core inside a wider operational platform: ERP, service management, asset management and projects in one composable cloud system built for project-driven, manufacturing and service organizations. The finance core clears the full six-feature bar — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation — plus time tracking, and G2 reviewers call the platform flexible and adaptable and strong for asset- and service-driven operations. It keeps a top-five seat on purpose fit and release cadence (quarterly updates since the 2021 launch), not on implementation experience: auditors flagged bad implementations with partners lacking delivery depth, and a red flag that consultants were repeatedly unsure of their own system.",
-    "strengths": [
-     "ERP, service management, asset management and projects in one composable cloud platform, with a finance core that clears all six criteria features plus time tracking",
-     "G2 reviewers call it flexible and adaptable and strong for asset- and service-driven operations",
-     "Quarterly release cycle with AI features since the 2021 launch; 2026 release recorded"
-    ],
-    "lacked": "Auditors found finance depth below dedicated finance ERPs and implementation partner quality repeatedly criticized — consultants reportedly unsure of their own system — with no published pricing (third-party estimates ~$500/user/month and $25,000–500,000+ implementations) and a web-only product."
-   },
-   {
-    "slug": "oracle-fusion-cloud-erp",
-    "whyHere": "Oracle Fusion Cloud ERP holds fifth place — demoted by the UX audit despite a full 40/40 purpose fit. The financial core (general ledger, receivables, payables, assets) sits with procurement, projects and risk management in one suite for large and multinational companies, and quarterly updates ship AI agents for the ledger, expenses, payables and payments (release 26B). The audit is the roughest of the top five: a two-year implementation ended with users calling it 'horrible' and reporting forced through FDI, an implementer describes daily frustration, and Oracle refused to sell SCM without its finance software — forced bundling that pushed it below Sage Intacct and IFS Cloud.",
-    "strengths": [
-     "Full-purpose ERP finance core — GL, receivables, payables and assets — plus procurement, projects and risk management for large and multinational organizations",
-     "Quarterly updates carry AI into finance: release 26B made the Ledger, Expenses, Payables and Payments agents generally available",
-     "All six criteria features matched in the catalog record; some reviewers praise the financial modules and cite effective support"
-    ],
-    "lacked": "The audit records forced bundling (an SCM sale refused without finance software), reporting forced through FDI, clunky mobile sign-in and timecards, and pricing gated behind a price-list PDF (~$625/user/month list for the Financials core per the catalog card, unconfirmed by Oracle)."
-   },
-   {
-    "slug": "cch-tagetik",
-    "whyHere": "CCH Tagetik takes sixth as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
-    "strengths": [
-     "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
-     "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
-     "GenAI assistant (Ask AI) built into analytics"
-    ],
-    "lacked": "Report creation is overly difficult (a six-year user would never implement again), implementations and upgrades require costly external consultants, the Excel add-in is glitchy, and no 2026 release is recorded."
-   },
-   {
-    "slug": "onestream",
-    "whyHere": "OneStream is the unified EPM pick for large organizations: financial close, consolidation, planning, reporting and ESG in one space, with the vendor claiming 1,900+ companies and a current 2026 release. FP&A users confirm a powerful unified consolidation and close platform. The audit (11/20) mirrors the enterprise-EPM pattern: long implementations heavily dependent on consultants, a system that is not very intuitive with little learning content online, and high cost below enterprise scale — and the record carries no privacy signals (unknown encryption, closed source).",
-    "strengths": [
-     "Unified EPM: close, consolidation, planning, reporting and ESG in one platform, confirmed powerful by FP&A users",
-     "All six criteria features matched; current 2026 release",
-     "Vendor claims 1,900+ companies; AI assistant and shared access on the card"
-    ],
-    "lacked": "Implementations run long and consultant-dependent, the platform is not very intuitive with thin learning content, costs stay high below enterprise scale, and pricing is quote-only (~$700 for 10 users/month is a third-party starting point)."
    },
    {
     "slug": "prophix",
@@ -3542,7 +3500,7 @@
    },
    {
     "slug": "lucanet",
-    "whyHere": "Lucanet is the German CFO Solution Platform — consolidation, planning and budgeting, reporting, ESG and tax reporting for mid-sized and large European companies — and one of the three confirmed UX leaders (14/20): implementations run fast with BARC rating project success excellent, the platform reduces manual work in consolidation, planning and reporting, and Capterra and OMR users call it good value for money. It sits below the 59-point tier only on the sum of factors: the latest recorded release is 2025, and UI and report flexibility draw the main criticism.",
+    "whyHere": "Lucanet is the German CFO Solution Platform — consolidation, planning and budgeting, reporting, ESG and tax reporting for mid-sized and large European companies — and the strongest confirmed UX audit in this top (14/20): implementations run fast with BARC rating project success excellent, the platform reduces manual work in consolidation, planning and reporting, and Capterra and OMR users call it good value for money. It sits fifth on criteria coverage and the strongest UX audit in this group, held back by the sum of factors: the latest recorded release is 2025, and UI and report flexibility draw the main criticism.",
     "strengths": [
      "Top-tier audited UX (14/20): fast implementations with BARC-rated excellent project success and reduced manual consolidation work",
      "Good value for money per Capterra and OMR users; free demo available",
@@ -3551,21 +3509,62 @@
     "lacked": "The UI is called less intuitive and report creation has limitations, pricing is unpublished (case studies start around €15,000/year), the latest recorded release is 2025."
    },
    {
-    "slug": "jedox",
-    "whyHere": "Jedox closes the ranking with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). It ranks last on usability evidence: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+    "slug": "microsoft-dynamics-365-finance",
+    "whyHere": "Microsoft Dynamics 365 Finance stays in the upper half as the only suite a buyer can cost before the first vendor call: $210 per user per month for a full Finance user and $300 for Finance Premium on Microsoft's product page (the rise from $180 took effect October 1, 2024), with a Team Member seat around $30 per month per the catalog record. The official page covers the full finance office — planning and analysis, accounting and close, tax, quote to cash, cash management and business performance management — and Copilot agents for account reconciliation and finance are named on the product page. The audited UX (11/20) is two-sided: developers and finance controllers call it more customizable and friendlier than SAP or Oracle, with strong finance control, intercompany accounting and real-time reporting, while end users report slow, overcomplicated screens and a heavy dependence on consultants.",
     "strengths": [
-     "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
-     "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
-     "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+     "Published pricing: $210/user/month for Finance and $300 for Finance Premium on Microsoft's product page, Team Member ~$30/user/month per the catalog — the only ranked suite priced without a quote",
+     "Full finance-office coverage verified on the official page: planning and analysis, accounting and close, tax, quote to cash, cash management, business performance management",
+     "Copilot agents (Account Reconciliation, Finance) named on the product page; deep ties to Power Platform, Excel and the Microsoft ecosystem",
+     "Auditors credit strong finance control, intercompany accounting and real-time reporting, and call it more customizable and friendlier than SAP or Oracle"
     ],
-    "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
+    "lacked": "End users call the UX slow and overcomplicated and describe a 'pay a fortune, then hire an army of consultants' reality, the mobile expense module fails half the time per auditors, Finance Premium costs nearly 50% above base, and no published price covers implementation."
+   },
+   {
+    "slug": "ifs-cloud",
+    "whyHere": "IFS Cloud sits in the middle of the ranking as the finance core inside a wider operational platform: ERP, service management, asset management and projects in one composable cloud system built for project-driven, manufacturing and service organizations. The finance core clears the full six-feature bar — financial statements, budgeting, multi-currency, cash-flow projection, tax estimates and bank reconciliation — plus time tracking, and G2 reviewers call the platform flexible and adaptable and strong for asset- and service-driven operations. It keeps a top-five seat on purpose fit and release cadence (quarterly updates since the 2021 launch), not on implementation experience: auditors flagged bad implementations with partners lacking delivery depth, and a red flag that consultants were repeatedly unsure of their own system.",
+    "strengths": [
+     "ERP, service management, asset management and projects in one composable cloud platform, with a finance core that clears all six criteria features plus time tracking",
+     "G2 reviewers call it flexible and adaptable and strong for asset- and service-driven operations",
+     "Quarterly release cycle with AI features since the 2021 launch; 2026 release recorded"
+    ],
+    "lacked": "Auditors found finance depth below dedicated finance ERPs and implementation partner quality repeatedly criticized — consultants reportedly unsure of their own system — with no published pricing (third-party estimates ~$500/user/month and $25,000–500,000+ implementations) and a web-only product."
+   },
+   {
+    "slug": "onestream",
+    "whyHere": "OneStream is the unified EPM pick for large organizations: financial close, consolidation, planning, reporting and ESG in one space, with the vendor claiming 1,900+ companies and a current 2026 release. FP&A users confirm a powerful unified consolidation and close platform. The audit (11/20) mirrors the enterprise-EPM pattern: long implementations heavily dependent on consultants, a system that is not very intuitive with little learning content online, and high cost below enterprise scale — and the record carries no privacy signals (unknown encryption, closed source).",
+    "strengths": [
+     "Unified EPM: close, consolidation, planning, reporting and ESG in one platform, confirmed powerful by FP&A users",
+     "All six criteria features matched; current 2026 release",
+     "Vendor claims 1,900+ companies; AI assistant and shared access on the card"
+    ],
+    "lacked": "Implementations run long and consultant-dependent, the platform is not very intuitive with thin learning content, costs stay high below enterprise scale, and pricing is quote-only (~$700 for 10 users/month is a third-party starting point)."
+   },
+   {
+    "slug": "oracle-fusion-cloud-erp",
+    "whyHere": "Oracle Fusion Cloud ERP sits in the lower half — demoted by the UX audit despite a full 40/40 purpose fit. The financial core (general ledger, receivables, payables, assets) sits with procurement, projects and risk management in one suite for large and multinational companies, and quarterly updates ship AI agents for the ledger, expenses, payables and payments (release 26B). The audit is the roughest of the top five: a two-year implementation ended with users calling it 'horrible' and reporting forced through FDI, an implementer describes daily frustration, and Oracle refused to sell SCM without its finance software — forced bundling that pushed it below Sage Intacct and IFS Cloud.",
+    "strengths": [
+     "Full-purpose ERP finance core — GL, receivables, payables and assets — plus procurement, projects and risk management for large and multinational organizations",
+     "Quarterly updates carry AI into finance: release 26B made the Ledger, Expenses, Payables and Payments agents generally available",
+     "All six criteria features matched in the catalog record; some reviewers praise the financial modules and cite effective support"
+    ],
+    "lacked": "The audit records forced bundling (an SCM sale refused without finance software), reporting forced through FDI, clunky mobile sign-in and timecards, and pricing gated behind a price-list PDF (~$625/user/month list for the Financials core per the catalog card, unconfirmed by Oracle)."
+   },
+   {
+    "slug": "cch-tagetik",
+    "whyHere": "CCH Tagetik closes the ranking as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
+    "strengths": [
+     "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
+     "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
+     "GenAI assistant (Ask AI) built into analytics"
+    ],
+    "lacked": "Report creation is overly difficult (a six-year user would never implement again), implementations and upgrades require costly external consultants, the Excel add-in is glitchy, and no 2026 release is recorded."
    }
   ]
  },
  {
   "slug": "top-best-investment-tracking-apps",
   "title": "Best Investment Tracking Apps 2026: StockAnalysis.com, Trading 212",
-  "description": "Best investment tracking apps of 2026, ranked by the v3 method and real-user UX audit: StockAnalysis.com, Trading 212 and DealCheck lead the factor-sum ranking.",
+  "description": "Best investment tracking apps of 2026, ranked by the v3 method and real-user UX audit: StockAnalysis.com, Trading 212 and Simply Wall St lead the ranking.",
   "category": "investments",
   "criteria": {
    "features": [
@@ -3580,11 +3579,11 @@
   "order": [
    "stockanalysis-com",
    "trading-212",
-   "dealcheck",
    "simply-wall-st",
    "sharesight",
    "kubera",
    "delta",
+   "dealcheck",
    "yahoo-finance",
    "investing-com",
    "snowball-analytics",
@@ -3596,42 +3595,42 @@
   "top3": [
    {
     "slug": "stockanalysis-com",
-    "whyHere": "StockAnalysis.com takes first place on the best factor sum in the pool (85/100) with a completely clean audit — no red flags and a 16/20 UX score — and users who call the free data 'so much better than Yahoo, Google'. The product is an independent site with free data on 150,000+ global stocks and funds: a screener with hundreds of filters, interactive charts, decades of financial statements and a portfolio tracker, plus mobile apps released in 2026. Its verdict is the strongest of any candidate — 4.9 on the App Store across roughly 7,700 ratings and 4.8 on Google Play across about 8,700 per the site's own badges — and the vendor claims more than 5 million investors use it each month. The paid ladder is small and public, so the free tier is the product, not a demo.",
+    "whyHere": "First place on the best factor sum in the pool (85/100): a clean audit with no red flags and a 16/20 UX score, the strongest store verdict of any candidate — 4.9 on the App Store across roughly 7,700 ratings and 4.8 on Google Play across about 8,700 per the official site badges — and a free core that is the actual product. The independent site publishes free data on 150,000+ global stocks and funds: a screener with hundreds of filters, interactive charts, decades of financial statements and a portfolio tracker, on web, iOS and Android with a 2026 release, and the vendor claims more than 5 million investors use it monthly. The audit confirms the data as reliable with automated quality checks, and users call it 'so much better than Yahoo, Google'.",
     "strengths": [
-     "Free data on 150,000+ global stocks and funds: a screener with hundreds of filters, interactive charts, decades of financials and a portfolio tracker on web, iOS and Android",
-     "Strongest store verdict of any candidate: 4.9 on the App Store (~7,700 ratings) and 4.8 on Google Play (~8,700) per the official site badges, with a 2026 app release",
-     "Clean audit, no red flags, 16/20 UX score; the vendor claims over 5 million investors use the platform monthly",
-     "Small, publicly priced paid ladder confirmed on the official page: Pro $9.99/month or $79/year; Unlimited $16.58/month billed annually; 60-day money-back guarantee"
+     "Free data on 150,000+ global stocks and funds: screener, interactive charts, decades of financials and a portfolio tracker on web, iOS and Android",
+     "Strongest store verdict of the pool: 4.9 App Store across ~7,700 ratings and 4.8 Google Play across ~8,700; active 2026 release and 1M–10M user scale",
+     "Clean audit (uxScore 16/20, no red flags): reliability backed by automated data-quality checks and praise over Yahoo and Google Finance",
+     "Public paid ladder verified on the official page: Pro $9.99/month or $79/year; Unlimited $16.58/month billed annually (~$199/year)"
     ],
-    "lacked": "The portfolio tracker is deliberately basic — no tax-lot tracking, risk analytics or deep return attribution — the card lists no crypto support, and some users report metrics occasionally going stale."
+    "lacked": "The portfolio tracker is basic — no tax-lot tracking, risk analytics or deep attribution — the card lists no crypto support, and some users report metrics occasionally going stale."
    },
    {
     "slug": "trading-212",
-    "whyHere": "Trading 212 holds second place on a factor sum of 84 with the joint-best UX score of the audit (16/20, no red flags): long-term reviews confirm years of smooth use, interest actually paid on idle cash — about 3.8% in GBP and 2.3% in EUR per the card's 2025 figures — and free, hassle-free withdrawals, on a Trustpilot verdict near 4 from roughly 108,000 reviews. Founded in Bulgaria in 2004, it is now one of Europe's largest retail brokers, and it covers the tracking job with portfolio analytics, multi-currency accounts and fractional investing in commission-free stocks and ETFs, at a verdict scale nothing else in the top matches: 4.8 on the App Store across about 272,000 ratings and 4.7 on Google Play. It stays below StockAnalysis.com because it is a broker's account view rather than a standalone multi-broker tracker.",
+    "whyHere": "Second place on a factor sum of 84 with the joint-best UX score of the audit (16/20, no red flags): the audit confirms years of problem-free use, interest actually paid on idle cash (about 3.8% GBP and 2.3% EUR per the card's 2025 figures) and free, smooth withdrawals — on a verdict base of 4.8 across ~272,000 store ratings plus ~4 on Trustpilot from ~108,000 reviews. The tracking job is covered by portfolio analytics and multi-currency accounts on commission-free stocks and ETFs with fractional shares and no account fee, from one of Europe's largest retail brokers (founded in Bulgaria in 2004, 1M–10M users). It sits below StockAnalysis.com because it is a broker's account view, not a standalone multi-broker tracker.",
     "strengths": [
-     "0% commission on stocks and ETFs with no account fee (FX conversion 0.15% on Invest/ISA, 0.5% on CFD), fractional shares and multi-currency portfolio analytics",
-     "Interest paid on uninvested cash — about 3.8% GBP and 2.3% EUR per the card's 2025 figures — audit-confirmed as actually reaching users",
-     "Massive verdict base: 4.8 across ~272,000 App Store ratings, 4.7 on Google Play and ~4 on Trustpilot from ~108,000 reviews",
-     "Clean record on money movement: withdrawals reported free and smooth (uxScore 16/20, no red flags)"
+     "0% commission on stocks and ETFs with no account fee, fractional shares, and portfolio analytics with multi-currency support built into the account",
+     "Interest on uninvested cash — about 3.8% GBP and 2.3% EUR per the card's 2025 figures — audit-confirmed across long-term reviews",
+     "Huge verdict base: 4.8 App Store across ~272,000 ratings, 4.7 Google Play, ~4 on Trustpilot from ~108,000 reviews",
+     "Free, smooth withdrawals confirmed by most users; uxScore 16/20 with no red flags"
     ],
-    "lacked": "It tracks only the portfolio you hold with it — the card lists no third-party account aggregation — AML source-of-funds checks can delay withdrawals, and payment-for-order-flow on the Invest account plus gamification UX draw criticism from some users."
+    "lacked": "It tracks only the Trading 212 account (no third-party aggregation on the card), AML source-of-funds questions can delay withdrawals, and PFOF on the Invest account plus gamification UX make some users call it 'shady'."
    },
    {
-    "slug": "dealcheck",
-    "whyHere": "DealCheck is third on a factor sum of 84 (UX score 15/20, no red flags) as the purpose-built pick for property investors: it analyzes rental, BRRRR, flip, multi-family and wholesale deals and computes cash flow, cap rate, ROI and long-term projections, with a web app plus iOS and Android apps. The official site reports over 350,000 professionals as users, and the audit confirms it as the most popular US property deal-analysis tool, with a 4/5 Trustpilot verdict and wide recommendations in real-estate investing communities. The pricing page confirms a free plan for up to 15 saved properties, Plus at $10/month and Pro at $20/month, each paid plan starting with a 14-day trial.",
+    "slug": "simply-wall-st",
+    "whyHere": "Third place on a factor sum of 83 (uxScore 13/20, no red flags): the visual-research pick, best known for its hexagonal 'Snowflake' charts that compress a company's value, future prospects, past performance, financial health and dividends into one picture across more than 50,000 companies, with portfolio tracking and analytics on web, iOS, Android and iPadOS (shared access on the card). The free tier is real, and paid Plus and Premium plans start around $10/month (~$120/year) on the card. The audit praises the Snowflake visuals as easy to read with portfolio analytics improving, but the audit questions keep it from rising higher because the audit questions its outputs: Snowflake scores oversimplify and misclassify growth profiles, and DCF fair values diverge wildly from market prices.",
     "strengths": [
-     "Purpose-built deal and portfolio analysis for real estate: cash flow, cap rate, ROI, profit from sale and long-term projections for rentals, BRRRRs, flips and wholesale deals",
-     "Free plan covers up to 15 saved properties; Plus $10/month and Pro $20/month confirmed on the official pricing page, with a 14-day trial on paid plans",
-     "Vendor-reported scale of 350,000+ professionals; 4.8 on the App Store across ~1,700 ratings and a 4/5 Trustpilot verdict",
-     "Works on web, iOS and Android with comps lookup, ARV estimates and branded PDF reports"
+     "Hexagonal Snowflake charts make value, growth, performance, health and dividend profiles readable at a glance across 50,000+ companies",
+     "Portfolio tracking and analytics across 50,000+ companies on web, iOS, Android and iPadOS, with shared access on the card",
+     "Real free tier; paid Plus and Premium plans from ~$10/month (~$120/year)",
+     "Audit-confirmed easy-to-read layout with improving portfolio analytics; no red flags (uxScore 13/20)"
     ],
-    "lacked": "Property data is mostly US-based and weak internationally, App Store pricing runs higher than the site (Plus $13.99/month or $119.99/year), and some users find the analysis workflow slow compared with their own spreadsheets."
+    "lacked": "Snowflake scores oversimplify and misclassify portfolio growth profiles, DCF fair values diverge wildly from market prices (estimated $50 against a $10 price in the audit), and the free plan allows only five company reports a month."
    }
   ],
   "faq": [
    {
     "q": "What is the best investment tracking app in 2026?",
-    "a": "StockAnalysis.com leads this ranking on the v3 factor sum: free independent data on 150,000+ stocks and funds with a screener, charts, financial statements and a portfolio tracker, a 4.9 App Store and 4.8 Google Play verdict and a completely clean UX audit — the trade-off is a basic tracker with no tax-lot or risk analytics. Trading 212 follows as the broker-account pick with the joint-best UX score (16/20), and DealCheck is third for real-estate portfolios. If you want dividend- and fee-adjusted true returns across many accounts, Sharesight at fifth is the strongest dedicated tracker here."
+    "a": "StockAnalysis.com leads this ranking on the v3 factor sum: free independent data on 150,000+ stocks and funds with a screener, charts, financial statements and a portfolio tracker, a 4.9 App Store and 4.8 Google Play verdict and a completely clean UX audit — the trade-off is a basic tracker with no tax-lot or risk analytics. Trading 212 follows as the broker-account pick with the joint-best UX score (16/20), and Simply Wall St is third for visual research. If you want dividend- and fee-adjusted true returns across many accounts, Sharesight at fourth is the strongest dedicated tracker here."
    },
    {
     "q": "Which portfolio trackers work without connecting my accounts?",
@@ -3682,19 +3681,8 @@
     "lacked": "It tracks only the Trading 212 account (no third-party aggregation on the card), AML source-of-funds questions can delay withdrawals, and PFOF on the Invest account plus gamification UX make some users call it 'shady'."
    },
    {
-    "slug": "dealcheck",
-    "whyHere": "Third place on a factor sum of 84 (uxScore 15/20, no red flags): a purpose-built real-estate deal and portfolio analyzer that computes cash flow, cap rate, ROI and long-term projections and runs rental, BRRRR, flip, multi-family and wholesale analyses, free for up to 15 saved properties with Plus at $10/month and Pro at $20/month confirmed on the official pricing page, on web, iOS and Android. The official site reports over 350,000 professionals as users, and the audit confirms it as the most popular US property deal-analysis tool — 4.8 on the App Store across ~1,700 ratings, Trustpilot 4/5 and wide recommendations in REI communities — with analysis produced in minutes and only minor complaints.",
-    "strengths": [
-     "Cash flow, cap rate, ROI and rental-yield analysis plus BRRRR, flip and wholesale deal workflows for a property portfolio",
-     "Free tier covers up to 15 saved properties; Plus $10/month and Pro $20/month per the official pricing page (App Store: Plus $13.99/month or $119.99/year)",
-     "Vendor-reported scale of 350,000+ professionals; 4/5 Trustpilot and recommendations across REI communities per the audit",
-     "Reports, charts, comps lookup and cash-flow projection across web, iOS and Android; bank sync not required for the workflow"
-    ],
-    "lacked": "Property data is mostly US-based and weak for international properties, and some users find the analysis workflow slow and cumbersome compared with spreadsheets."
-   },
-   {
     "slug": "simply-wall-st",
-    "whyHere": "Fourth place on a factor sum of 83 (uxScore 13/20, no red flags): the visual-research pick, best known for its hexagonal 'Snowflake' charts that compress a company's value, future prospects, past performance, financial health and dividends into one picture across more than 50,000 companies, with portfolio tracking and analytics on web, iOS, Android and iPadOS (shared access on the card). The free tier is real, and paid Plus and Premium plans start around $10/month (~$120/year) on the card. The audit praises the Snowflake visuals as easy to read with portfolio analytics improving, but it stays off the podium because the audit questions its outputs: Snowflake scores oversimplify and misclassify growth profiles, and DCF fair values diverge wildly from market prices.",
+    "whyHere": "Third place on a factor sum of 83 (uxScore 13/20, no red flags): the visual-research pick, best known for its hexagonal 'Snowflake' charts that compress a company's value, future prospects, past performance, financial health and dividends into one picture across more than 50,000 companies, with portfolio tracking and analytics on web, iOS, Android and iPadOS (shared access on the card). The free tier is real, and paid Plus and Premium plans start around $10/month (~$120/year) on the card. The audit praises the Snowflake visuals as easy to read with portfolio analytics improving, but the audit questions keep it from rising higher because the audit questions its outputs: Snowflake scores oversimplify and misclassify growth profiles, and DCF fair values diverge wildly from market prices.",
     "strengths": [
      "Hexagonal Snowflake charts make value, growth, performance, health and dividend profiles readable at a glance across 50,000+ companies",
      "Portfolio tracking and analytics across 50,000+ companies on web, iOS, Android and iPadOS, with shared access on the card",
@@ -3705,7 +3693,7 @@
    },
    {
     "slug": "sharesight",
-    "whyHere": "Fifth place and the strongest dedicated tracker in the ranking: Sharesight rebuilds performance from a portfolio's own cash flows, so the annualized figure captures dividends, currency movements and brokerage fees across 700,000+ stocks, ETFs and funds, with 100+ cryptocurrencies imported from Coinbase and CoinSpot tracked in the same portfolios, and tax reports on paid plans that users have handed to accountants for years. The audit scores it 13/20 and confirms the free 10-holding plan as genuinely useful with same-day support; its failures are comparatively minor — buggy IBKR file imports and a companion mobile app whose numbers don't always match the website — which keeps it above the apps below despite a web-first platform (free 1 portfolio/10 holdings; Starter $7; Standard $18; Premium $23.25 a month billed annually).",
+    "whyHere": "Fourth place and the strongest dedicated tracker in the ranking: Sharesight rebuilds performance from a portfolio's own cash flows, so the annualized figure captures dividends, currency movements and brokerage fees across 700,000+ stocks, ETFs and funds, with 100+ cryptocurrencies imported from Coinbase and CoinSpot tracked in the same portfolios, and tax reports on paid plans that users have handed to accountants for years. The audit scores it 13/20 and confirms the free 10-holding plan as genuinely useful with same-day support; its failures are comparatively minor — buggy IBKR file imports and a companion mobile app whose numbers don't always match the website — which keeps it above the apps below despite a web-first platform (free 1 portfolio/10 holdings; Starter $7; Standard $18; Premium $23.25 a month billed annually).",
     "strengths": [
      "Annualized returns rebuilt from cash flows, with dividends, exchange rates and brokerage fees included, across 700,000+ securities",
      "100+ cryptocurrencies in the same portfolios via Coinbase and CoinSpot import; tax reports on paid plans trusted enough to hand to accountants",
@@ -3716,7 +3704,7 @@
    },
    {
     "slug": "kubera",
-    "whyHere": "Sixth place as the research-confirmed specialist for complex, multi-country portfolios: external comparisons conclude that 'for pure investment tracking, Kubera still wins', and it is a long-standing favorite of the r/ChubbyFIRE community. The audit scores it 14/20 with no red flags: asset coverage spans crypto, real estate, cars, company stakes and private notes alongside stocks and brokerage accounts, values refresh reliably, and estate-planning tools sit on top — all in a web dashboard, with the card listing no mobile app in 2026. It ranks here because the tracking core is the most dependable in its class, and below Sharesight because it is subscription-only at $250/year for the Essentials household plan (Kubera Black runs $2,500/year for trusts and entities) with no transaction import at all.",
+    "whyHere": "Fifth place as the research-confirmed specialist for complex, multi-country portfolios: external comparisons conclude that 'for pure investment tracking, Kubera still wins', and it is a long-standing favorite of the r/ChubbyFIRE community. The audit scores it 14/20 with no red flags: asset coverage spans crypto, real estate, cars, company stakes and private notes alongside stocks and brokerage accounts, values refresh reliably, and estate-planning tools sit on top — all in a web dashboard, with the card listing no mobile app in 2026. It ranks here because the tracking core is the most dependable in its class, and below Sharesight because it is subscription-only at $250/year for the Essentials household plan (Kubera Black runs $2,500/year for trusts and entities) with no transaction import at all.",
     "strengths": [
      "Broadest asset coverage in the top: crypto, real estate, cars, company stakes and private notes alongside stocks, valued in any currency for multi-country portfolios",
      "Audit-confirmed reliability: asset values refresh reliably (uxScore 14/20, no red flags)",
@@ -3727,7 +3715,7 @@
    },
    {
     "slug": "delta",
-    "whyHere": "Seventh place: the breadth pick — crypto next to stocks, ETFs, forex and commodities in one app with live prices, returns and personalized alerts, connecting directly to exchanges, brokers and wallets, built by Opus Labs CVBA under eToro since 2019 and rated 4.7 across roughly 11,000 US App Store ratings. The audit confirms API-connected tracking as near-effortless with Pro and notes decade-long users who haven't switched, but its red flag is disqualifying for a higher place: in 2026 the free tier was hard-capped at 10 assets and older manually entered history was locked behind PRO without warning, breaking long-time users' trust (uxScore 12/20).",
+    "whyHere": "Sixth place: the breadth pick — crypto next to stocks, ETFs, forex and commodities in one app with live prices, returns and personalized alerts, connecting directly to exchanges, brokers and wallets, built by Opus Labs CVBA under eToro since 2019 and rated 4.7 across roughly 11,000 US App Store ratings. The audit confirms API-connected tracking as near-effortless with Pro and notes decade-long users who haven't switched, but its red flag is disqualifying for a higher place: in 2026 the free tier was hard-capped at 10 assets and older manually entered history was locked behind PRO without warning, breaking long-time users' trust (uxScore 12/20).",
     "strengths": [
      "Crypto, stocks, ETFs, forex and commodities tracked side by side with live prices, returns and personalized alerts",
      "API links to exchanges, brokers and wallets instead of file imports; apps on web, iOS and Android (PRO $6.99/month, PRO+ $13.99/month per the card)",
@@ -3735,6 +3723,17 @@
      "Audit-confirmed: API-connected tracking near-effortless with Pro; decade-long users have stayed"
     ],
     "lacked": "The 2026 free tier is hard-capped at 10 assets and previously free manually entered history was locked behind PRO without warning ('held hostage' per reviews), the flat PRO price ignores many unsupported exchanges, and the card lists no tax reporting or fee-adjusted return math."
+   },
+   {
+    "slug": "dealcheck",
+    "whyHere": "Seventh place as the real-estate niche pick, despite a factor sum of 84 (uxScore 15/20, no red flags): a purpose-built real-estate deal and portfolio analyzer that computes cash flow, cap rate, ROI and long-term projections and runs rental, BRRRR, flip, multi-family and wholesale analyses, free for up to 15 saved properties with Plus at $10/month and Pro at $20/month confirmed on the official pricing page, on web, iOS and Android. The official site reports over 350,000 professionals as users, and the audit confirms it as the most popular US property deal-analysis tool — 4.8 on the App Store across ~1,700 ratings, Trustpilot 4/5 and wide recommendations in REI communities — with analysis produced in minutes and only minor complaints.",
+    "strengths": [
+     "Cash flow, cap rate, ROI and rental-yield analysis plus BRRRR, flip and wholesale deal workflows for a property portfolio",
+     "Free tier covers up to 15 saved properties; Plus $10/month and Pro $20/month per the official pricing page (App Store: Plus $13.99/month or $119.99/year)",
+     "Vendor-reported scale of 350,000+ professionals; 4/5 Trustpilot and recommendations across REI communities per the audit",
+     "Reports, charts, comps lookup and cash-flow projection across web, iOS and Android; bank sync not required for the workflow"
+    ],
+    "lacked": "Property data is mostly US-based and weak for international properties, and some users find the analysis workflow slow and cumbersome compared with spreadsheets."
    },
    {
     "slug": "yahoo-finance",
@@ -4945,7 +4944,7 @@
  {
   "slug": "top-best-ai-finance-assistants",
   "title": "Best AI Finance Assistants 2026: Copilot Money",
-  "description": "Copilot Money leads the 2026 AI finance assistants; Outflow, Finny and eight more picks are ranked on real AI substance, price and a real-user UX audit.",
+  "description": "Copilot Money leads the 2026 AI finance assistants; Outflow, Finny and seven more picks are ranked on real AI substance, price and a real-user UX audit.",
   "category": "personal-finance",
   "criteria": {
    "features": [
@@ -4954,17 +4953,16 @@
    "category": "personal-finance",
    "pricingModel": "freemium"
   },
-  "why": "The v3 re-ranking puts the assistants whose AI survived a real-user audit at the top: Copilot Money's Money Assistant reached general availability with positive reception, Outflow computes everything on-device, and Finny's hands-free logging is confirmed effortless by its users — while one assistant that kept charging users after trial cancellation was removed outright, and apps with paywalled cancellations, broken sync or confirmed wrong tax advice were demoted to the bottom third. External 'best AI' roundups were consulted but kept out of the score, because many are published by the AI apps themselves.",
+  "why": "The v3 re-ranking puts the assistants whose AI survived a real-user audit at the top: Copilot Money's Money Assistant reached general availability with positive reception, Outflow computes everything on-device, and Finny's hands-free logging is confirmed effortless by its users — while one assistant that kept charging users after trial cancellation was removed outright, and apps with paywalled cancellations, broken sync, confirmed wrong figures or marketing-thin AI were demoted or removed. External 'best AI' roundups were consulted but kept out of the score, because many are published by the AI apps themselves.",
   "intro": "This ranking exists to answer one question: which apps put a genuine AI assistant to work on your everyday money — categorizing, explaining, forecasting and answering questions — rather than stamping an 'AI' label on ordinary automation? The pool comes from the catalog's personal-finance category, where 26 active apps carry the AI-assistant feature among 337 eligible apps, plus candidates surfaced by external research. Every price below was re-verified on the vendors' own pages in November 2026.\n\nScoring follows the v3 methodology: purpose (0-40) judges how real and how central the AI is to the product, platforms (0-10), price (0-15), liveness (0-10) and privacy (0-5) come from the catalog breakdown, and a 0-20 UX score from a real-user audit — Reddit threads, store reviews, complaint forums — replaces the editorial estimate. Failure patterns count against the score: subscription traps, products confirmed to hand out wrong financial advice and apps whose vendors pulled their predecessors are excluded or pushed to the bottom, and any AI claim that only marketing supports was discounted. External 'best AI budgeting' roundups were read but deliberately kept out of the score, since many are published by the AI apps themselves.",
   "order": [
    "copilot-money",
    "outflow",
    "finny",
-   "kebo",
    "fina",
-   "balance-pro",
    "ryt-bank",
    "monarch-money",
+   "kebo",
    "rocket-money",
    "origin",
    "moneywiz"
@@ -5022,7 +5020,7 @@
    },
    {
     "q": "Is the AI in these apps real or just marketing?",
-    "a": "Genuinely mixed, which is why this ranking scores AI substance separately. Copilot's Money Assistant (GA, approval-gated, beta MCP-connected), Fina's AskFina natural-language queries and Finny's receipt and voice extraction are real assistants. At the other extreme, Balance Pro's 'AI features' are paywalled and unproven, Rocket Money's AI claims rest on vendor and roundup statements rather than its catalog card, some card labels amount to ordinary auto-categorization, and KeboWise AI reportedly confuses income with expenses. The v3 methodology deliberately discounts AI that only marketing supports and weighs what users actually report."
+    "a": "Genuinely mixed, which is why this ranking scores AI substance separately. Copilot's Money Assistant (GA, approval-gated, beta MCP-connected), Fina's AskFina natural-language queries and Finny's receipt and voice extraction are real assistants. At the other extreme, marketing-thin AI was removed from the ranking, Rocket Money's AI claims rest on vendor and roundup statements rather than its catalog card, some card labels amount to ordinary auto-categorization, and KeboWise AI reportedly confuses income with expenses. The v3 methodology deliberately discounts AI that only marketing supports and weighs what users actually report."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -5071,34 +5069,14 @@
     "lacked": "Apple Pay auto-logging is unreliable — sometimes it works, sometimes it does not — the listing is iPhone-only, the 4.4 rating rests on just 38 App Store ratings, and a rate-us popup after every transaction plus AI-slop TikTok ads annoy users."
    },
    {
-    "slug": "kebo",
-    "whyHere": "Kebo ranks fourth as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. It lands below the leaders because its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
-    "strengths": [
-     "Open source under Apache-2.0 with a reported 200k+ users in Latin America; all accounts — cash, cards, bank — in one register with real-time budget progress",
-     "KeboWise AI explains your spending; interface in Spanish, English and Portuguese on iOS and Android",
-     "Free download with Kebo Plus at €3.99/month or €34.99/year (7 days free) and regional pricing, e.g. ~14,500 COP/month in Colombia"
-    ],
-    "lacked": "The audit found KeboWise AI reportedly confuses income with expenses and produces wrong figures, so verify its numbers; the AI explains spending instead of planning it — no net worth, investment or goals features are on the card — and the 4.6 App Store rating carries no published count."
-   },
-   {
     "slug": "fina",
-    "whyHere": "Fina takes fifth as the most flexible AI workspace: a web-only 'Notion for finance' from Fina Labs (Austin, Texas) where you build your own categories, blocks and templates, and the AI — AskFina — answers natural-language questions over your transaction data while also helping categorization and analysis. The audit praises exactly that: users build fully personalized finance views and call the customization best in class. It stays out of the top three because it is web-only with no store ratings to lean on, its last recorded release year is 2025, and the audit found that tracking is loved while sticking to the budget is not enforced.",
+    "whyHere": "Fina takes fourth as the most flexible AI workspace: a web-only 'Notion for finance' from Fina Labs (Austin, Texas) where you build your own categories, blocks and templates, and the AI — AskFina — answers natural-language questions over your transaction data while also helping categorization and analysis. The audit praises exactly that: users build fully personalized finance views and call the customization best in class. It stays out of the top three because it is web-only with no store ratings to lean on, its last recorded release year is 2025, and the audit found that tracking is loved while sticking to the budget is not enforced.",
     "strengths": [
      "AskFina answers natural-language questions over your transaction data; the AI handles categorization and analysis on a structure you build yourself",
      "Best-in-class customization per the audit: modular categories, blocks and templates for fully personalized finance views",
      "Manual entry is free; Premium ~$12/month or $99/year and Business ~$25/month or $240/year add bank connections, plus budgets, multi-currency and cash-flow projection"
     ],
     "lacked": "Web-only with no mobile app and no store ratings at all, the last recorded release was 2025, and the audit notes that sticking to a budget remains hard — the tracking is loved, the enforcement is not."
-   },
-   {
-    "slug": "balance-pro",
-    "whyHere": "Balance Pro covers more platforms than any other pick here — iOS, iPadOS, Android, web and macOS — around a virtual checkbook register built by indie developer Jordan Kennedy (Nashville, USA), handling accounts, budgets, goals, bills and subscriptions, with syncing to more than 12,000 banks on the top Ultra tier. The card bills paid tiers as adding 'AI features', and that is exactly where its ranking suffers: the audit found no independent user experience data at all, and store ratings are split — 4.1 on iOS versus 3.8 on Android from only 251 ratings. It stays on the list for breadth and a reasonable $47.99/year Premium, but its AI is marketing-thin until proven otherwise.",
-    "strengths": [
-     "Widest platform coverage in this top: iOS, iPadOS, Android, web and macOS around a virtual checkbook register",
-     "Full feature set: accounts, budgets, goals, bills, subscriptions, multi-currency, net worth and receipt scanning; Ultra adds 12,000+ bank connections",
-     "Free with advertising; Premium $47.99/year or $4.99/month, Ultra $99.99/year or $12.99/month"
-    ],
-    "lacked": "The 'AI features' are paywalled and unproven — the audit found no independent user feedback anywhere, and ratings split 4.1 iOS versus 3.8 Android on a small 251-rating sample."
    },
    {
     "slug": "ryt-bank",
@@ -5112,13 +5090,23 @@
    },
    {
     "slug": "monarch-money",
-    "whyHere": "Monarch Money is the strongest Mint heir in the audit — 'everything Mint should have been', with Mint migrants still happily paying — and it demonstrably saves money: one user found unused charges and got refunds worth $500 in three months. Its AI shows up as insights and auto-categorization layered over budgets, goals, a net worth timeline, investments, crypto and shared family access on web, iOS, Android and iPad, synced via the MX aggregator, and the company reported more than a million users in 2026. It sits eighth because the audit's failure list is expensive: bank connections break with constant reconnects and nightly 2FA texts, the Fidelity integration stayed dead for over a year, moving data out is called a horrendous task, and the $99.99-$199.99/year cost is the top recurring complaint.",
+    "whyHere": "Monarch Money is the strongest Mint heir in the audit — 'everything Mint should have been', with Mint migrants still happily paying — and it demonstrably saves money: one user found unused charges and got refunds worth $500 in three months. Its AI shows up as insights and auto-categorization layered over budgets, goals, a net worth timeline, investments, crypto and shared family access on web, iOS, Android and iPad, synced via the MX aggregator, and the company reported more than a million users in 2026. It sits sixth because the audit's failure list is expensive: bank connections break with constant reconnects and nightly 2FA texts, the Fidelity integration stayed dead for over a year, moving data out is called a horrendous task, and the $99.99-$199.99/year cost is the top recurring complaint.",
     "strengths": [
      "Best-rated app here: 4.89 on the App Store from 116,321 ratings; audit users call it the Mint replacement that finally works and keep paying for it",
      "Full family finance picture: budgets, goals, net worth timeline, investments, crypto, subscription tracking and shared access, with AI insights over transactions",
      "Demonstrated savings: an audit user found unused charges and recovered refunds worth $500 in three months"
     ],
     "lacked": "Bank connections break — constant reconnects, nightly 2FA texts and a Fidelity integration dead for over a year — data export is a horrendous task (a lock-in red flag), debt payoff is poorly integrated with the budget, and the $99.99-$199.99/year price is the audit's top complaint; its catalog card does not even carry an AI-assistant feature tag."
+   },
+   {
+    "slug": "kebo",
+    "whyHere": "Kebo sits in the lower half as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. It lands below the leaders because its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
+    "strengths": [
+     "Open source under Apache-2.0 with a reported 200k+ users in Latin America; all accounts — cash, cards, bank — in one register with real-time budget progress",
+     "KeboWise AI explains your spending; interface in Spanish, English and Portuguese on iOS and Android",
+     "Free download with Kebo Plus at €3.99/month or €34.99/year (7 days free) and regional pricing, e.g. ~14,500 COP/month in Colombia"
+    ],
+    "lacked": "The audit found KeboWise AI reportedly confuses income with expenses and produces wrong figures, so verify its numbers; the AI explains spending instead of planning it — no net worth, investment or goals features are on the card — and the 4.6 App Store rating carries no published count."
    },
    {
     "slug": "rocket-money",
@@ -5132,7 +5120,7 @@
    },
    {
     "slug": "origin",
-    "whyHere": "Origin is the hybrid advisor: a proactive AI financial advisor plus one-on-one sessions with a Certified Financial Planner at $119 each, over an all-in-one dashboard of budgets, spending, income, investments, net worth, goals and forecasting with full shared access for couples on web, iOS and Android. The audit likes the feel — the simple approach reduces stress, the app clicks instantly even for novices, and one switcher rated its interface nicer than Monarch's. But it falls from the top of the pack to tenth on a confidence-breaking audit finding: users report the app's tax advice was flat-out wrong and left people owing extra taxes, while the investment and planning tools are called bare-bones and bugs and connection failures persist.",
+    "whyHere": "Origin is the hybrid advisor: a proactive AI financial advisor plus one-on-one sessions with a Certified Financial Planner at $119 each, over an all-in-one dashboard of budgets, spending, income, investments, net worth, goals and forecasting with full shared access for couples on web, iOS and Android. The audit likes the feel — the simple approach reduces stress, the app clicks instantly even for novices, and one switcher rated its interface nicer than Monarch's. But it falls from the top of the pack to ninth on a confidence-breaking audit finding: users report the app's tax advice was flat-out wrong and left people owing extra taxes, while the investment and planning tools are called bare-bones and bugs and connection failures persist.",
     "strengths": [
      "Proactive AI financial advisor backed by human Certified Financial Planner sessions at $119 each — a hybrid no other pick here offers",
      "All-in-one dashboard for couples: budgets, spending, income, investments, net worth, goals and forecasting with shared access on web, iOS and Android",
@@ -5405,19 +5393,17 @@
    "pricingModel": "free",
    "category": "personal-finance"
   },
-  "why": "This top covers apps whose job touches the credit score — checking it, watching it change, or feeding positive data into it — drawn from the catalog's creditScore feature (34 active apps) and ordered by a weighted v3 total: purpose fit can contribute up to 40 points, platform, price, maintenance and privacy marks from the pool sit behind it, and the 0–20 UX figure measured by the real-user audit substitutes for the catalog estimate. Auditor-confirmed failures and red flags — stale score data, surprise charges, broken cancellation, tradelines lenders ignore — lower an entry's place and surface in its 'lacked' notes, and apps whose score promise fails the audit outright (Spring Financial, Flex, Identity Guard, Up by Experian) were excluded. Top-three claims were re-checked against the vendors' own sites in November 2026; positions four to eleven rest on the catalog's digests plus the audit. External roundups informed candidate selection but were kept out of the scoring.",
+  "why": "This top covers apps whose job touches the credit score — checking it, watching it change, or feeding positive data into it — drawn from the catalog's creditScore feature (34 active apps) and ordered by a weighted v3 total: purpose fit can contribute up to 40 points, platform, price, maintenance and privacy marks from the pool sit behind it, and the 0–20 UX figure measured by the real-user audit substitutes for the catalog estimate. Auditor-confirmed failures and red flags — stale score data, surprise charges, broken cancellation, tradelines lenders ignore — lower an entry's place and surface in its 'lacked' notes, and apps whose score promise fails the audit outright (Spring Financial, Flex, Identity Guard, Up by Experian) were excluded. Top-three claims were re-checked against the vendors' own sites in November 2026; positions four to nine rest on the catalog's digests plus the audit. External roundups informed candidate selection but were kept out of the scoring.",
   "intro": "A credit score app puts the number lenders see — and the report behind it — in your pocket: it shows where your score stands, explains what moved it this month, warns you about changes and missed payments as they happen, and in some cases feeds positive data of its own into the bureaus, from rent payments to everyday spending. Some services do this as their whole product, others bolt a score onto banking, wage advances or identity protection, so the differences run deeper than feature lists suggest.\n\nThe v3 methodology contributes six factors to every score. Purpose fit here measures the credit-monitoring job itself — showing the score, explaining its movement, feeding positive data — and is worth as many as 40 points, while system reach, pricing candor, update pulse and privacy round out the base. What remains, a fifth of the total, is decided by a UX audit of genuine user feedback: what users confirmed as strengths, what they documented as broken, and hazards such as surprise charges, cancellation that will not go through, or scores frozen in place.\n\nNothing but that sum orders the page. Problems the auditor confirmed weigh an entry down and end up written into its 'lacked' note, and services whose score promise collapses under user evidence — tradelines lenders disregard, data months out of date, monitoring that cannot be verified — were demoted or removed whatever their marketing said. Roundup articles on other sites surfaced candidates only and never entered the numbers.",
   "order": [
    "totallymoney",
    "clearscore",
    "anyfin",
-   "esusu",
-   "boom",
-   "koho",
    "tandem-bank",
    "bilt-rewards",
    "earnin",
    "meineschufa",
+   "esusu",
    "aura"
   ],
   "top3": [
@@ -5455,19 +5441,19 @@
   "faq": [
    {
     "q": "Which app shows the most accurate credit score?",
-    "a": "No app shows the one 'accurate' number, because each reflects one bureau's or one model's view of your credit: TotallyMoney reads TransUnion, ClearScore reads Equifax in the UK, Aura tracks all three US bureaus in a single app, and Esusu and Boom report your rent to all three so the bureaus themselves see more of your history. The audit's most common user warning is that the numbers disagree — TotallyMoney users are confused when Experian or Equifax apps show different figures — so treat any one app as a trend line, not the number a lender will pull."
+    "a": "No app shows the one 'accurate' number, because each reflects one bureau's or one model's view of your credit: TotallyMoney reads TransUnion, ClearScore reads Equifax in the UK, Aura tracks all three US bureaus in a single app, and Esusu reports rent to all three bureaus for enrolled buildings so the bureaus themselves see more of your history. The audit's most common user warning is that the numbers disagree — TotallyMoney users are confused when Experian or Equifax apps show different figures — so treat any one app as a trend line, not the number a lender will pull."
    },
    {
     "q": "Are free credit score apps really free?",
     "a": "The two dedicated score services in the top are free because lenders pay, not you: TotallyMoney and ClearScore earn commissions when users take marketplace credit products, and both audits confirm the score and report work with no paywall. Free does not mean feature-complete — ClearScore has paid premium tiers in some markets — and marketplace-funded apps will show you offers; the audit's main complaint about ClearScore is that some shown offers turn out to be ones users are then found ineligible for."
    },
    {
-    "q": "Can rent reporting apps like Esusu and Boom really raise my score?",
-    "a": "Yes, when your rent is on time and the lender's decision process uses rental tradelines: the audit confirms tradelines appearing as promised at Esusu and visible score gains within months for most Boom users, with a claimed average gain of about 28 points. The caveats are real, though — some Esusu users saw no benefit after three years and the new tradeline initially lowered some scores, one Boom user had rent misreported as a loan, and both services have documented consent and opt-out problems. Timing matters too: KOHO's credit-building users report being flagged late even one day behind."
+    "q": "Can rent reporting apps like Esusu really raise my score?",
+    "a": "Yes, when rent is on time and the lender uses rental tradelines: the audit confirms tradelines appearing as promised at Esusu. The caveats are real: some Esusu users saw no benefit after three years, the new tradeline initially lowered some scores, and consent and opt-out problems keep Esusu near the bottom. Boom is excluded from this ranking after rent was misreported as a loan amid consent and opt-out complaints."
    },
    {
     "q": "Which credit-building apps should I avoid?",
-    "a": "The audit excluded Spring Financial outright (users describe being sold a credit-builder plan they thought was a loan, the plan appearing on reports as an installment loan without disbursed money, and refunds described as nearly impossible), Flex (it took payments and failed to pay rent, leaving users with late fees and ignored refunds), Identity Guard (a cancel button that errors out and re-billing after cancellation) and Up by Experian (Boost gains that reverse within 72 hours amid aggressive upselling). Step is excluded from this ranking because lenders mostly ignore its tradeline; KOHO stays with a warning — users report overnight 50-point drops — so read its 'lacked' note before signing up."
+    "a": "The audit excluded Spring Financial outright (users describe being sold a credit-builder plan they thought was a loan, the plan appearing on reports as an installment loan without disbursed money, and refunds described as nearly impossible), Flex (it took payments and failed to pay rent, leaving users with late fees and ignored refunds), Identity Guard (a cancel button that errors out and re-billing after cancellation) and Up by Experian (Boost gains that reverse within 72 hours amid aggressive upselling). Step is excluded from this ranking because lenders mostly ignore its tradeline; Boom and KOHO are excluded from this ranking: Boom for rent misreported as a loan with consent and opt-out complaints, KOHO for reported overnight 50-point drops and late reporting even one day behind."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -5514,38 +5500,8 @@
     "lacked": "The credit-score feature is barely discussed by users and the audit finds thin evidence for it, and the app is only useful if the loans you already carry have high rates."
    },
    {
-    "slug": "esusu",
-    "whyHere": "Fourth place as the scale pick in rent reporting: on-time rent payments are reported to all three bureaus — Experian, Equifax and TransUnion — free for residents whose buildings enroll through partner property-management programs, on a platform the vendor reports serving millions of renters. The audit confirms the promised rent tradeline does appear for many renters, which is the whole point of the service. Its 9/20 UX score and an enrollment-without-consent red flag keep it out of the top three: renters report being auto-enrolled without clear consent, some saw the new tradeline initially lower their score, and others report no benefit even after three years of reporting.",
-    "strengths": [
-     "Reports on-time rent to all three credit bureaus — Experian, Equifax and TransUnion — not just one",
-     "Free for residents through partner property-management programs; vendor-reported reach above 10 million renters",
-     "Audit-confirmed: the rent tradeline appears as promised for many renters"
-    ],
-    "lacked": "Renters report auto-enrollment without clear consent, an opt-out that is slow or unclear, cases where three years of reporting produced no visible benefit, and a new tradeline that initially lowered some scores."
-   },
-   {
-    "slug": "boom",
-    "whyHere": "Fifth place as the direct-to-renter version of the same idea: rent is verified automatically from bank transactions — the audit saw setup complete in about 48 hours — and reported to all three bureaus, with a claimed average gain of about 28 points and store users reporting visible gains within months, for a UX score of 11/20. It costs $10 to register plus $2/month on annual billing, the cheapest paid rent reporting here, with web, iOS and Android access. It ranks below Esusu because its verdict base is far smaller (1,278 ratings) and the audit flags a horrendously difficult opt-out, enrollment without clear consent on Trustpilot, and one case of rent misreported as a 'loan' with a single payment made.",
-    "strengths": [
-     "Rent reported to all three bureaus with a claimed average gain of about 28 points; rent verified from bank data in about 48 hours",
-     "Store users report visible score gains within months (4.56 App Store across 1,278 ratings)",
-     "Cheapest paid rent reporting in the top: $10 one-time registration and $2/month on annual billing, across web, iOS and Android"
-    ],
-    "lacked": "The opt-out is described as horrendously difficult, enrollment without clear consent is flagged on Trustpilot, and one user's rent was reported as a 'loan' with a single payment made — misreporting that can damage the very profile being built."
-   },
-   {
-    "slug": "koho",
-    "whyHere": "Sixth place as the credit-rebuilding pick: the Canadian neobank builds credit with no credit check, and the audit confirms real outcomes — users who rebuilt their score and later got approved for actual credit cards — on CDIC-insured infrastructure with a free Core tier (Extra C$12/month, Everything C$14.75/month). It lands mid-table because the audit's failures strike exactly the job this top is about: users report a score dropping 50 points overnight, late payments reported even one day late, the roughly C$7/month credit-building fee widely called not worth it, poor support and aggressive upselling of products vulnerable users do not need — the 50-point drop is cited in dedicated PSA threads as a red flag.",
-    "strengths": [
-     "Credit building with no credit check, audit-confirmed: some users rebuilt their score and were later approved for real credit cards",
-     "CDIC-insured neobank with a free Core tier (Extra C$12/month, Everything C$14.75/month) plus budgeting, goals and cashback",
-     "Well-rated at scale: 4.79 App Store on a 1M–10M user base, 2026 release"
-    ],
-    "lacked": "Users report a 50-point overnight score drop and late payments reported even one day late, the roughly C$7/month credit-building fee is widely called not worth it, and support is called poor while upselling targets vulnerable users."
-   },
-   {
     "slug": "tandem-bank",
-    "whyHere": "Seventh place as the free banking pick with a score bolted on: a British digital bank with free accounts, savings and Cash ISAs up to 4.93% AER, FSCS protection, and audit-confirmed onboarding — cards issued in days and in-app support replies within 24 hours. Its raw factor sum would place it higher, but the audit documents the core misfiring: balances that fail to update properly with unaccounted amounts appearing, pending and completed transactions merged into unreconcilable lists, and slow email-first support — while the credit-score feature that qualifies it for this top is barely discussed by users at all.",
+    "whyHere": "Fourth place as the free banking pick with a score bolted on: a British digital bank with free accounts, savings and Cash ISAs up to 4.93% AER, FSCS protection, and audit-confirmed onboarding — cards issued in days and in-app support replies within 24 hours. Its raw factor sum would place it higher, but the audit documents the core misfiring: balances that fail to update properly with unaccounted amounts appearing, pending and completed transactions merged into unreconcilable lists, and slow email-first support — while the credit-score feature that qualifies it for this top is barely discussed by users at all.",
     "strengths": [
      "Free accounts with FSCS protection, plus savings and Cash ISA rates up to 4.93% AER",
      "Audit-confirmed onboarding: cards issued within days, in-app support replies within 24 hours",
@@ -5555,7 +5511,7 @@
    },
    {
     "slug": "bilt-rewards",
-    "whyHere": "Eighth place and the cautionary scale story of the top: the rent-points program with the no-annual-fee Bilt Mastercard holds a 4.85 rating across 236,000+ store ratings on a 1M–10M user base, and users still defend the core rent-points value. Yet the audit scores it 10/20 and documents an Android app broken for many users, login lockouts lasting up to 36 days with canned 'engineering is on it' replies, a Bilt 2.0 migration users call a disaster, and a red flag of 70 regulator complaints filed in a single month — while the credit-score feature that qualifies it for this top goes essentially unmentioned in user discussions.",
+    "whyHere": "Fifth place and the cautionary scale story of the top: the rent-points program with the no-annual-fee Bilt Mastercard holds a 4.85 rating across 236,000+ store ratings on a 1M–10M user base, and users still defend the core rent-points value. Yet the audit scores it 10/20 and documents an Android app broken for many users, login lockouts lasting up to 36 days with canned 'engineering is on it' replies, a Bilt 2.0 migration users call a disaster, and a red flag of 70 regulator complaints filed in a single month — while the credit-score feature that qualifies it for this top goes essentially unmentioned in user discussions.",
     "strengths": [
      "Points on rent and everyday spending with the no-annual-fee Bilt Mastercard; the core rent-points value is still defended by users",
      "4.85 stars across 236,000+ ratings on a 1M–10M user scale, free program, 2026 release"
@@ -5564,7 +5520,7 @@
    },
    {
     "slug": "earnin",
-    "whyHere": "Ninth place: free Credit Monitoring — a VantageScore from Experian refreshed monthly, with no credit check — rides inside an earned-wage-access app (advances up to $200/day and $1,000 per pay period) that 505,000+ raters score 4.7 on both stores, and the audit confirms the advances arrive fast with easy repayment and no mandatory fees. It falls from its old podium spot because the monitoring is a side feature with no improvement plan, report browsing or alerts comparable to the dedicated picks, and the audit's red flags sit in the money mechanics: repayments pulled days before payday that overdraw accounts, a fee raised from $2.99 to $4.99 without warning, and limits cut suddenly from $250 to $50 for on-time users.",
+    "whyHere": "Sixth place: free Credit Monitoring — a VantageScore from Experian refreshed monthly, with no credit check — rides inside an earned-wage-access app (advances up to $200/day and $1,000 per pay period) that 505,000+ raters score 4.7 on both stores, and the audit confirms the advances arrive fast with easy repayment and no mandatory fees. It falls from its old podium spot because the monitoring is a side feature with no improvement plan, report browsing or alerts comparable to the dedicated picks, and the audit's red flags sit in the money mechanics: repayments pulled days before payday that overdraw accounts, a fee raised from $2.99 to $4.99 without warning, and limits cut suddenly from $250 to $50 for on-time users.",
     "strengths": [
      "Free Credit Monitoring in-app: a VantageScore from Experian refreshed monthly with no credit check",
      "4.7 stars on both stores across 505,000+ ratings; advances up to $200/day and $1,000 per pay period, free on the standard 1–3 business day transfer",
@@ -5574,7 +5530,7 @@
    },
    {
     "slug": "meineschufa",
-    "whyHere": "Tenth place as the bureau-official entry: the German SCHUFA's own app gives free access to your stored credit data on iOS and Android, and the audit confirms it has become genuinely clearer — a transparent layout, historical data and score explanations that users praise. It sits near the bottom because the up-to-date everyday SCORE — the thing this top is for — sits behind the paid kompakt/plus packages, the new score model has left consumers rated worse than expected without clear explanation, and no store ratings are on record to weigh it against the rest.",
+    "whyHere": "Seventh place as the bureau-official entry: the German SCHUFA's own app gives free access to your stored credit data on iOS and Android, and the audit confirms it has become genuinely clearer — a transparent layout, historical data and score explanations that users praise. It sits near the bottom because the up-to-date everyday SCORE — the thing this top is for — sits behind the paid kompakt/plus packages, the new score model has left consumers rated worse than expected without clear explanation, and no store ratings are on record to weigh it against the rest.",
     "strengths": [
      "The official app of the German credit bureau SCHUFA: free access to your stored credit data on iOS and Android",
      "Audit-confirmed improvements: a clear, transparent layout with historical data and score explanations"
@@ -5582,8 +5538,18 @@
     "lacked": "The current everyday SCORE is only in the paid meineSCHUFA packages, the new score model has produced surprising unexplained downgrades, coverage is Germany-only, and no App Store or Google Play ratings are on record."
    },
    {
+    "slug": "esusu",
+    "whyHere": "Near the bottom as the scale pick in rent reporting: on-time rent payments are reported to all three bureaus — Experian, Equifax and TransUnion — free for residents whose buildings enroll through partner property-management programs, on a platform the vendor reports serving millions of renters. The audit confirms the promised rent tradeline does appear for many renters, which is the whole point of the service. Its 9/20 UX score and an enrollment-without-consent red flag keep it near the bottom: renters report being auto-enrolled without clear consent, some saw the new tradeline initially lower their score, and others report no benefit even after three years of reporting.",
+    "strengths": [
+     "Reports on-time rent to all three credit bureaus — Experian, Equifax and TransUnion — not just one",
+     "Free for residents through partner property-management programs; vendor-reported reach above 10 million renters",
+     "Audit-confirmed: the rent tradeline appears as promised for many renters"
+    ],
+    "lacked": "Renters report auto-enrollment without clear consent, an opt-out that is slow or unclear, cases where three years of reporting produced no visible benefit, and a new tradeline that initially lowered some scores."
+   },
+   {
     "slug": "aura",
-    "whyHere": "Eleventh place: the breadth pick the audit cannot fully endorse. Aura's Credit Score Tracker reads all three US bureaus inside an identity-protection subscription — dark web monitoring, $1,000,000 identity insurance, VPN, antivirus and a password manager — from $12/month billed annually with a 14-day free trial, and the audit confirms the parts that matter day-to-day: credit alerts arriving fast, often alongside bank notifications, support that walks users through setup, and help getting report errors fixed. But its 12/20 UX score carries a red flag that caps its place: unauthorized-looking yearly renewals of a 'lifetime membership' and cancellation fights that ended in forced account closures and partial refunds only after bank disputes.",
+    "whyHere": "Last place: the breadth pick the audit cannot fully endorse. Aura's Credit Score Tracker reads all three US bureaus inside an identity-protection subscription — dark web monitoring, $1,000,000 identity insurance, VPN, antivirus and a password manager — from $12/month billed annually with a 14-day free trial, and the audit confirms the parts that matter day-to-day: credit alerts arriving fast, often alongside bank notifications, support that walks users through setup, and help getting report errors fixed. But its 12/20 UX score carries a red flag that caps its place: unauthorized-looking yearly renewals of a 'lifetime membership' and cancellation fights that ended in forced account closures and partial refunds only after bank disputes.",
     "strengths": [
      "Three-bureau credit monitoring (Experian, TransUnion, Equifax) bundled with identity protection, $1,000,000 insurance, dark web monitoring, VPN and antivirus",
      "Audit-confirmed: credit alerts arrive fast — often alongside bank notifications — and support helps fix report errors",
