@@ -205,14 +205,6 @@ const uxBaseScore = (app: AppRecord) => {
   const count = app.ratingsCount ?? 0;
   return count > 0 && count < 500 ? Math.round((base + 8) / 2) : base;
 };
-const livenessScore = (app: AppRecord) => {
-  const y = app.yearLatestRelease;
-  if (typeof y !== 'number') return 5;
-  if (y >= 2026) return 10;
-  if (y === 2025) return 7;
-  if (y === 2024) return 4;
-  return 2;
-};
 const privacyScore = (app: AppRecord) => {
   let s = 0;
   if (app.openSource) s += 1.5;
@@ -248,15 +240,13 @@ const scoreFor = (app: AppRecord) => {
   const platforms = platformScore(app.platforms);
   const price = PRICE_SCORE[app.pricingModel ?? 'unknown'] ?? 0;
   const ux = uxScores[app.slug] ?? uxBaseScore(app);
-  const liveness = livenessScore(app);
   const privacy = privacyScore(app);
-  const total = purpose + platforms + price + ux + liveness + privacy;
+  const total = purpose + platforms + price + ux + privacy;
   return {
     purpose: purpose / 4,
     platforms,
     price: price / 1.5,
     ux: ux / 2,
-    liveness,
     privacy: privacy * 2,
     bonus: bonusSignals(app),
     total,
@@ -342,15 +332,16 @@ function isExternalHttp(href: string): boolean {
           <>
             <p class="lead">
               GnuCash leads this offline business accounting ranking, with Frappe Books and onbalance tied
-              behind it: all three keep books local or on-device, support manual entry and multi-currency
-              work, and score at least 88.5 on the V3 scale.
+              behind it: all three keep books local or on-device and support manual entry and multi-currency
+              work.
             </p>
             <p class="muted">
-              Each criterion is shown on a 0–10 scale. The V3 total keeps the original methodology weights:
-              purpose fit 40, platforms 10, price 15, real-user UX audit 20, liveness 10 and privacy 5.
-              Bonus points are shown separately for extra signals such as open source, local storage,
-              end-to-end encryption, shared access and data export; they explain added value without changing
-              the editorial rank.
+              Each criterion is shown on a 0–10 scale. Criteria fit is the share of this top’s required
+              features an app covers: offline mode, manual transactions and multi-currency support. The total
+              keeps the methodology weights for the shown criteria: criteria fit 40, platforms 10, price 15,
+              real-user UX audit 20 and privacy 5. Bonus points are shown separately for extra signals such as
+              open source, local storage, end-to-end encryption, shared access and data export; they explain
+              added value without changing the editorial rank.
             </p>
           </>
         ) : (
@@ -387,14 +378,13 @@ function isExternalHttp(href: string): boolean {
               <thead>
                 <tr>
                   <th>App</th>
-                  <th>Purpose fit /10</th>
-                  <th>Platforms /10</th>
-                  <th>Price /10</th>
-                  <th>UX audit /10</th>
-                  <th>Liveness /10</th>
-                  <th>Privacy /10</th>
+                  <th>Criteria fit</th>
+                  <th>Platforms</th>
+                  <th>Price</th>
+                  <th>UX audit</th>
+                  <th>Privacy</th>
                   <th>Bonus</th>
-                  <th>V3 total /100</th>
+                  <th>Total</th>
                 </tr>
               </thead>
               <tbody>
@@ -414,7 +404,6 @@ function isExternalHttp(href: string): boolean {
                       <td>{fmtScore(score.platforms)}</td>
                       <td>{fmtScore(score.price)}</td>
                       <td>{fmtScore(score.ux)}</td>
-                      <td>{fmtScore(score.liveness)}</td>
                       <td>{fmtScore(score.privacy)}</td>
                       <td>
                         {score.bonus.points > 0 ? (
