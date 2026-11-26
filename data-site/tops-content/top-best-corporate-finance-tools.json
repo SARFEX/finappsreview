@@ -10,12 +10,8 @@
   "sage-intacct",
   "ifs-cloud",
   "oracle-fusion-cloud-erp",
-  "pigment",
-  "datarails",
   "cch-tagetik",
   "onestream",
-  "planfakt",
-  "centage",
   "prophix",
   "lucanet",
   "jedox"
@@ -110,28 +106,8 @@
    "lacked": "The audit records forced bundling (an SCM sale refused without finance software), reporting forced through FDI, clunky mobile sign-in and timecards, and pricing gated behind a price-list PDF (~$625/user/month list for the Financials core per the catalog card, unconfirmed by Oracle)."
   },
   {
-   "slug": "pigment",
-   "whyHere": "Pigment is the highest-ranked pure planning platform and one of the three confirmed UX leaders of this pool (14/20): auditors describe a modern, flexible planner that users say is winning over unhappy Anaplan customers, who rave about its flexibility and speed of change. The card shows multidimensional modelling, what-if scenarios, consolidation and dashboards for finance, sales and HR teams, positioned as a faster, more modern alternative to Anaplan, with the 2026 release current. It sits below the ERP suites because the card carries planning features rather than a transactional accounting core — no multi-currency, tax estimates or bank reconciliation on the feature list.",
-   "strengths": [
-    "Top-tier audited UX (14/20): users rave about flexibility and speed of change, and reviewers say it is winning over unhappy Anaplan customers",
-    "Multidimensional modelling with what-if scenarios, consolidation and dashboards for finance, sales and HR teams; AI assistant and shared access on the card",
-    "Current 2026 release; positioned as a faster, more modern alternative to Anaplan"
-   ],
-   "lacked": "Pricing is quote-only (contact sales), the card lacks multi-currency, tax estimates and bank reconciliation, and auditors note an Excel re-learning curve plus implementation effort that remains substantial."
-  },
-  {
-   "slug": "datarails",
-   "whyHere": "Datarails is the Excel-native route into this ranking: its FinanceOS runs on top of Excel, consolidating data from 600+ sources into planning, budgeting and reporting with an AI assistant (FP&A Genius), so the finance team keeps its familiar spreadsheets. The card matches five of the six criteria features (all but tax estimates) and adds bank reconciliation, subscription tracking, spend management and mobile apps. Auditors confirmed capable Excel-native reporting and consolidation, but the UX score (11/20) carries heavy complaints: admins and budget users call the UI awful and unintuitive, larger datasets run slow, support suffers rep turnover, and value is questioned at $34,000–$74,000 per year.",
-   "strengths": [
-    "Excel-native FinanceOS with consolidation from 600+ sources, planning, budgeting and reporting plus the FP&A Genius AI assistant",
-    "Five of six criteria features matched, with bank reconciliation, subscription tracking and spend management on the card; web plus iOS and Android apps",
-    "Auditors confirm capable Excel-native reporting and consolidation"
-   ],
-   "lacked": "Users call the UI awful and unintuitive, larger datasets run slow, support suffers rep turnover, and value is questioned at $34,000–$74,000 per year (some cite ~$100,000)."
-  },
-  {
    "slug": "cch-tagetik",
-   "whyHere": "CCH Tagetik takes eighth as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
+   "whyHere": "CCH Tagetik takes sixth as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
    "strengths": [
     "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
     "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
@@ -148,26 +124,6 @@
     "Vendor claims 1,900+ companies; AI assistant and shared access on the card"
    ],
    "lacked": "Implementations run long and consultant-dependent, the platform is not very intuitive with thin learning content, costs stay high below enterprise scale, and pricing is quote-only (~$700 for 10 users/month is a third-party starting point)."
-  },
-  {
-   "slug": "planfakt",
-   "whyHere": "PlanFact is the cleanest UX record in the pool — the only ranked app with zero user complaints in the audit (14/20): Russian users praise the payment calendar for warning of cash gaps in advance, report eliminating cash gaps over two years of use, and call support responsive and the interface intuitive. It automatically builds the three core management reports — cash flow, P&L and balance sheet — maintains a payment calendar and integrates with Russian banks, with published ruble pricing from 2,050 to 11,933 ₽ per month and an App Store rating of 4.38. It ranks mid-table because it covers management accounting and planning for small and mid-sized businesses, not the full accounting-suite bar: the card matches three of six criteria and carries no tax estimates or bank reconciliation.",
-   "strengths": [
-    "Zero complaints in the UX audit (14/20): the payment calendar warns of cash gaps in advance, and users report eliminating them over two years",
-    "Automatically builds cash flow, P&L and balance sheet; bank integrations and offline mode on the card; web plus Android and iOS apps",
-    "Published pricing from 2,050 to 11,933 ₽/month with 3/6/12/24-month terms; App Store rated 4.38"
-   ],
-   "lacked": "The card matches only three of the six criteria features — no tax estimates or bank reconciliation — and the product targets Russian SMBs with ruble-denominated pricing rather than multinational finance teams."
-  },
-  {
-   "slug": "centage",
-   "whyHere": "Centage ranks eleventh with the second-best audited UX (13/20): budgeting and forecasting automation is praised, and support and training get called responsive and strong. The card covers budgeting, rolling forecasts, workforce planning, multi-entity consolidation and board-ready reporting from $699 per month published. Auditors' reservations are practical rather than structural: getting data out to Excel is cumbersome and slow, report customization has limits such as collapsing rows, and initial setup takes time.",
-   "strengths": [
-    "Audited UX 13/20: budgeting and forecasting automation praised, support responsive and training strong",
-    "Published pricing from $699/month depending on the number of organizations, chart-of-accounts depth and users",
-    "Budgeting, rolling forecasts, workforce planning and multi-entity consolidation with board-ready reporting; four of six criteria matched"
-   ],
-   "lacked": "Getting data out to Excel is cumbersome and slow, report customization has limits (for example collapsing rows), setup takes time, and the card has no tax estimates or bank reconciliation."
   },
   {
    "slug": "prophix",
@@ -203,7 +159,7 @@
  "faq": [
   {
    "q": "What is a good financial management system?",
-   "a": "One that covers the accounting core first — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation, the six-feature bar this ranking applies — and holds up in a real-user UX audit, not just in vendor marketing. The ERP-grade suites in this ranking (Workday Financial Management, Dynamics 365 Finance, Sage Intacct, IFS Cloud, Oracle Fusion Cloud ERP) clear the bar in full; planning-first platforms such as Pigment, Lucanet and PlanFact cover budgeting, forecasting and consolidation but not a transactional accounting core. The v3 score weights purpose fit, platforms, price transparency, release liveness and privacy, with a 0–20 UX factor from audited user feedback."
+   "a": "One that covers the accounting core first — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation, the six-feature bar this ranking applies — and holds up in a real-user UX audit, not just in vendor marketing. The ERP-grade suites in this ranking (Workday Financial Management, Dynamics 365 Finance, Sage Intacct, IFS Cloud, Oracle Fusion Cloud ERP) clear the bar in full, as do the consolidation and planning platforms that cover all six features. The v3 score weights purpose fit, platforms, price transparency, release liveness and privacy, with a 0–20 UX factor from audited user feedback."
   },
   {
    "q": "What's the best financial reporting software for multi-entity companies?",
@@ -211,7 +167,7 @@
   },
   {
    "q": "What is the best corporate finance software for small business?",
-   "a": "None of the ERP suites here is built for small business — Workday, Dynamics 365 Finance, Oracle Fusion, Sage Intacct and IFS Cloud target midsize and large companies and are bought the enterprise way. The accessible picks in this ranking are PlanFact, from 2,050 ₽ per month with a payment calendar that warns of cash gaps in advance, and Centage, from $699 per month for budgeting and rolling forecasts. A company that needs only simple bookkeeping sits below this ranking's six-feature bar."
+   "a": "None of the ERP suites here is built for small business — Workday, Dynamics 365 Finance, Oracle Fusion, Sage Intacct and IFS Cloud target midsize and large companies and are bought the enterprise way. The planning and consolidation platforms in this ranking are likewise sold by quote or per-seat contracts. A company that needs only simple bookkeeping sits below this ranking's six-feature bar."
   },
   {
    "q": "How do you choose the right financial management tool for your business?",
@@ -219,7 +175,7 @@
   },
   {
    "q": "Which software is most used in finance?",
-   "a": "This ranking does not track install bases. At the ERP level of corporate finance, the flagship suites of Microsoft, Oracle, Workday and SAP dominate the conversation, and planning teams gravitate to Excel-native tools (Datarails, Vena) or modern planners (Pigment). The order on this page reflects the v3 sum of purpose fit, platforms, price transparency, liveness and privacy plus audited UX — not market share."
+   "a": "This ranking does not track install bases. At the ERP level of corporate finance, the flagship suites of Microsoft, Oracle, Workday and SAP dominate the conversation, and planning teams gravitate to Excel-native tools (Vena) or modern planners. The order on this page reflects the v3 sum of purpose fit, platforms, price transparency, liveness and privacy plus audited UX — not market share."
   }
  ],
  "criteriaFeatures": [

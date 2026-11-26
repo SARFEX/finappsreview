@@ -20,7 +20,10 @@
     "audience": ["средний бизнес"],
     "platforms": ["web"],
     "userScale": "10k-100k",
-    "features": ["budgeting", "manualTransactions", "multiCurrency", "reportsAndCharts", "cashflowProjection", "financialStatements", "aiAssistant", "sharedAccess", "autoCategorization"],
+    "features": ["budgeting", "manualTransactions", "multiCurrency", "reportsAndCharts", "cashflowProjection", "financialStatements", "aiAssistant", "sharedAccess", "autoCategorization",
+   "taxEstimates",
+   "bankReconciliation"
+  ],
     "cashflowForecast": "yes",
     "e2eEncryption": "unknown",
     "deviceSync": "yes",
@@ -64,7 +67,9 @@
     "audience": ["средний бизнес"],
     "platforms": ["web"],
     "userScale": "<10k",
-    "features": ["budgeting", "incomeTracking", "expenseTracking", "manualTransactions", "multiCurrency", "reportsAndCharts", "cashflowProjection", "financialStatements", "aiAssistant", "sharedAccess", "spendManagement"],
+    "features": ["budgeting", "incomeTracking", "expenseTracking", "manualTransactions", "multiCurrency", "reportsAndCharts", "cashflowProjection", "financialStatements", "aiAssistant", "sharedAccess", "spendManagement",
+   "taxEstimates"
+  ],
     "cashflowForecast": "yes",
     "e2eEncryption": "unknown",
     "deviceSync": "yes",
@@ -460,7 +465,9 @@
     "audience": ["крупный бизнес", "средний бизнес"],
     "platforms": ["web"],
     "userScale": "10k-100k",
-    "features": ["budgeting", "multiCurrency", "reportsAndCharts", "cashflowProjection", "financialStatements", "aiAssistant", "sharedAccess", "autoCategorization", "bankReconciliation"],
+    "features": ["budgeting", "multiCurrency", "reportsAndCharts", "cashflowProjection", "financialStatements", "aiAssistant", "sharedAccess", "autoCategorization", "bankReconciliation",
+   "taxEstimates"
+  ],
     "cashflowForecast": "yes",
     "e2eEncryption": "unknown",
     "deviceSync": "yes",
