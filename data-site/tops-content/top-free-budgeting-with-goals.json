@@ -1,18 +1,15 @@
 {
  "slug": "top-free-budgeting-with-goals",
  "title": "Best Free Budgeting Apps with Goals in 2026",
- "description": "Fingrom, Paisa and Banzai top the 2026 ranking of free budgeting apps with goals — v3 methodology: formal factors summed with a UX audit of real user reports.",
+ "description": "Fingrom, Paisa and Firefly III top the 2026 ranking of free budgeting apps with goals — v3 methodology: formal factors summed with a UX audit of real user reports.",
  "intro": "A free budgeting app with goals has to keep two promises at once: cost nothing where it counts — building the budget, creating savings targets, following progress — and actually deliver the goal-tracking part instead of parking it behind a subscription. This page filters the catalog for exactly that purpose: a free pricing model, the personal-finance category, and two required features — goals and budgeting. Anything that fails the filter, whatever its marketing, is not on the list.\n\nRanking follows the catalog’s v3 method: five formal marks — fitness for free goal-based budgeting, platform reach, price, update pulse and privacy — are added up and combined with a UX audit built from real user reports, so even a polished feature grid by itself cannot keep an app ranked. Apps with failed withdrawals, broken syncs or paywalled basics are scored down or removed, and confirmed user experience — not the feature grid — decides the podium. Every claim below is tied to a catalog card, a developer page or a documented user report, and each caveat is stated as openly as each strength.",
  "why": "Free budgeting is the segment where the gap between marketing and reality is widest: 'free' tiers cap the very features the app is named for, and savings apps can fail at the exact moment your money moves. The v3 methodology answers with arithmetic — purpose fit for free budgeting with goals, platforms, price, liveness and privacy, summed with a UX audit of real user reports — and with hard exclusions: two apps with trust red flags (Step, for unexplained account closures and withheld funds; PiggyVest, for failed withdrawals) are out, and apps whose core budgeting features draw repeated bug reports rank below clean-audit tools regardless of feature count.",
  "order": [
   "fingrom",
   "paisa",
-  "banzai",
   "firefly-iii",
   "zerro",
-  "futuresmart",
   "budget-board",
-  "budgetpulse",
   "mydoh",
   "everydollar",
   "goodbudget",
@@ -43,14 +40,14 @@
    "lacked": "Every transaction and category is created by hand, and statement imports depend heavily on your bank and country."
   },
   {
-   "slug": "banzai",
-   "whyHere": "Banzai holds third place as the best-confirmed free product of the ranking: teachers praise the easy grading, administration and engaging scenarios, and the audit confirmed the free-for-schools claim — costs are covered by sponsoring local banks and credit unions, not by users or ads. Students in grades 3–12 work through real-life financial scenarios — budgeting, saving, debt, credit — in interactive games, with budgeting, expense tracking and goals on the feature card, exactly this top's criteria. The single audit failure is that the content runs too basic for students who already know the basics of personal finance.",
+   "slug": "firefly-iii",
+   "whyHere": "Firefly III is the most complete self-hosted budgeting manager of the list: free, open source, installed on your own server (typically via Docker), tracking income and expenses on double-entry principles with budgets, piggy-bank savings goals, recurring transactions, auto-categorization rules, bill reminders, multi-currency support and bank reconciliation. The audit confirms the project is actively maintained — the developer fixes bugs and takes feature requests — and users praise the powerful rules engine and REST API. The ranking discounts it for real failures in this top's core feature: some long-term users report the budgeting layer 'just doesn't work at all', a GitHub bug shows the auto-budget amount does not apply, and one year-long user calls it a maintainability nightmare.",
    "strengths": [
-    "Free confirmed: funded by sponsoring banks and credit unions, not users, ads or upsells",
-    "Teachers praise easy grading, administration and engaging scenarios (UX 15/20)",
-    "Budgeting, expense tracking and goals inside real-life game scenarios for grades 3–12"
+    "Actively maintained: the developer fixes bugs and takes feature requests",
+    "Powerful double-entry bookkeeping, rules engine and REST API, praised by users",
+    "Budgets, piggy-bank savings goals, recurring transactions and auto-categorization — free and self-hosted"
    ],
-   "lacked": "It is a classroom simulation, not a ledger for your own transactions, and the content is too basic for students with prior financial knowledge."
+   "lacked": "The audit logged real budgeting failures — unreliable budgets for some users and an auto-budget amount that does not apply — and it runs on your own server."
   }
  ],
  "apps": [
@@ -77,16 +74,6 @@
    "lacked": "Every transaction and category is created by hand, and statement imports depend heavily on your bank and country."
   },
   {
-   "slug": "banzai",
-   "whyHere": "Banzai holds third place as the best-confirmed free product of the ranking: teachers praise the easy grading, administration and engaging scenarios, and the audit confirmed the free-for-schools claim — costs are covered by sponsoring local banks and credit unions, not by users or ads. Students in grades 3–12 work through real-life financial scenarios — budgeting, saving, debt, credit — in interactive games, with budgeting, expense tracking and goals on the feature card, exactly this top's criteria. The single audit failure is that the content runs too basic for students who already know the basics of personal finance.",
-   "strengths": [
-    "Free confirmed: funded by sponsoring banks and credit unions, not users, ads or upsells",
-    "Teachers praise easy grading, administration and engaging scenarios (UX 15/20)",
-    "Budgeting, expense tracking and goals inside real-life game scenarios for grades 3–12"
-   ],
-   "lacked": "It is a classroom simulation, not a ledger for your own transactions, and the content is too basic for students with prior financial knowledge."
-  },
-  {
    "slug": "firefly-iii",
    "whyHere": "Firefly III is the most complete self-hosted budgeting manager of the list: free, open source, installed on your own server (typically via Docker), tracking income and expenses on double-entry principles with budgets, piggy-bank savings goals, recurring transactions, auto-categorization rules, bill reminders, multi-currency support and bank reconciliation. The audit confirms the project is actively maintained — the developer fixes bugs and takes feature requests — and users praise the powerful rules engine and REST API. The ranking discounts it for real failures in this top's core feature: some long-term users report the budgeting layer 'just doesn't work at all', a GitHub bug shows the auto-budget amount does not apply, and one year-long user calls it a maintainability nightmare.",
    "strengths": [
@@ -107,16 +94,6 @@
    "lacked": "The audit found no independent user reviews, it is web-only, and it cannot work without a ZenMoney account."
   },
   {
-   "slug": "futuresmart",
-   "whyHere": "FutureSmart is the MassMutual-backed education program: completely free for schools and students, built with EVERFI around an interactive game that simulates real-life financial decisions, reaching more than 6 million students since 2015. The audit confirms engagement and impact — a study showed 90% of students made knowledge gains — and confirms the program is genuinely free through the MassMutual Foundation. Budgeting and goals are on the feature card; there is no expense tracking, which keeps it below Banzai on criteria coverage.",
-   "strengths": [
-    "Completely free confirmed — sponsored by the MassMutual Foundation in partnership with EVERFI",
-    "Engaging for students; a study showed 90% made knowledge gains (UX 15/20)",
-    "Budgeting and goals inside a game simulating real-life financial decisions"
-   ],
-   "lacked": "There is no expense tracking on the card, the reach figures are the program's own, and it is a school product rather than a household tracker."
-  },
-  {
    "slug": "budget-board",
    "whyHere": "Budget Board is the leanest self-hosted entry: a free, open-source web app for tracking monthly spending and progress toward financial goals, deployed via Docker, with per-category budgets, accounts, assets, recurring transactions and savings goals plus auto-categorization — the whole criteria set with nothing paywalled, because there is no paid tier at all. Reception on r/selfhosted is positive as a Mint-style alternative, but the audit found no detailed user reviews, which keeps it below the audited self-hosted managers above it.",
    "strengths": [
@@ -125,16 +102,6 @@
     "Positive reception on r/selfhosted as a Mint-style alternative"
    ],
    "lacked": "The audit found no detailed user reviews, there is no mobile app on record, and it requires your own server."
-  },
-  {
-   "slug": "budgetpulse",
-   "whyHere": "BudgetPulse is the simplest ready-to-use pick of the list: a completely free web service for budgeting and cash-flow forecasting with no downloads and no bank linking — expense and income tracking by category, bill reminders, goals, net worth and charts. The audit is clean: users confirm it is simple to set up, easy to use, and completely free with manual entry, as claimed; there are no failures and no red flags. It sits mid-table because the feedback is dated and sparse, and the catalog records no recent release.",
-   "strengths": [
-    "Completely free confirmed, with no downloads and no bank linking",
-    "Confirmed easy to set up and use, with a clean, quick interface (UX 14/20)",
-    "Budgeting, goals, bill reminders, net worth and charts on the feature card"
-   ],
-   "lacked": "User feedback is dated and sparse, the catalog records no release year, and it is a web-only manual-entry service."
   },
   {
    "slug": "mydoh",
@@ -190,11 +157,11 @@
  "faq": [
   {
    "q": "What is the best free budgeting app with goals in 2026?",
-   "a": "By the v3 sum, Fingrom leads: one free app with published source on Windows, macOS, Linux, web, Android and iOS with budgets, goals, bill reminders and no ads — with the honest caveat that independent user reviews have not surfaced yet. Paisa is the strongest audited pick for hands-on users, with a confirmed ledger core and plain-text data ownership, and Banzai is the best-confirmed free product for classrooms. If you prefer a familiar freemium app, EveryDollar and Goodbudget still include goal tracking on their free tiers, ranked below the fully free tools."
+   "a": "By the v3 sum, Fingrom leads: one free app with published source on Windows, macOS, Linux, web, Android and iOS with budgets, goals, bill reminders and no ads — with the honest caveat that independent user reviews have not surfaced yet. Paisa is the strongest audited pick for hands-on users, with a confirmed ledger core and plain-text data ownership, and Firefly III is the complete self-hosted option, with double-entry tracking, budgets and piggy-bank goals on your own server. If you prefer a familiar freemium app, EveryDollar and Goodbudget still include goal tracking on their free tiers, ranked below the fully free tools."
   },
   {
    "q": "Which of these apps are truly free, not free trials?",
-   "a": "Several are free without a paid gate: Fingrom is free with published source (CC BY-NC-ND license), no ads and no limits; Paisa, Firefly III and Budget Board are open source and self-hosted, costing only your server; Banzai and FutureSmart are confirmed free through bank and MassMutual Foundation sponsorship; and BudgetPulse is a completely free manual web service. The freemium entries — EveryDollar, Goodbudget, PocketGuard and Rocket Money — have durable free tiers but reserve bank sync or headline convenience for paid plans."
+   "a": "Several are free without a paid gate: Fingrom is free with published source (CC BY-NC-ND license), no ads and no limits; Paisa, Firefly III and Budget Board are open source and self-hosted, costing only your server. The freemium entries — EveryDollar, Goodbudget, PocketGuard and Rocket Money — have durable free tiers but reserve bank sync or headline convenience for paid plans."
   },
   {
    "q": "Can I track savings goals on the free tiers?",
@@ -202,7 +169,7 @@
   },
   {
    "q": "Is it safer to avoid bank connections in a free budgeting app?",
-   "a": "Manual-entry apps avoid the risk entirely: Goodbudget, BudgetPulse, EveryDollar's free tier and the self-hosted tools need no bank login. Where apps do connect accounts, the audit found real failures — EveryDollar's paid sync drops and duplicates transactions, PocketGuard leaves transactions pending for months and can wipe categorization work, and Rocket Money lists subscriptions that do not exist. If you connect accounts, check the export options first."
+   "a": "Manual-entry apps avoid the risk entirely: Goodbudget, EveryDollar's free tier and the self-hosted tools need no bank login. Where apps do connect accounts, the audit found real failures — EveryDollar's paid sync drops and duplicates transactions, PocketGuard leaves transactions pending for months and can wipe categorization work, and Rocket Money lists subscriptions that do not exist. If you connect accounts, check the export options first."
   },
   {
    "q": "Why did EveryDollar, PocketGuard and Goodbudget drop in this ranking?",

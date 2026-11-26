@@ -77,11 +77,13 @@ if (Array.isArray(top.criteria.features) && top.criteria.features.length > 0) {
 }
 if (top.criteria.pricingModel) {
   criteriaLines.push(
-    `Pricing model: ${PRICING_MODEL_LABELS[top.criteria.pricingModel] ?? top.criteria.pricingModel}.`,
+    `Target pricing model: ${PRICING_MODEL_LABELS[top.criteria.pricingModel] ?? top.criteria.pricingModel}.`,
   );
 }
 if (top.criteria.category) {
-  criteriaLines.push(`Catalog category: ${CATEGORY_LABELS[top.criteria.category] ?? top.criteria.category}.`);
+  criteriaLines.push(
+    `Target catalog category: ${CATEGORY_LABELS[top.criteria.category] ?? top.criteria.category}.`,
+  );
 }
 
 // Признак, удовлетворяющее ли приложение формальным критериям (для пометок в списке).
@@ -326,10 +328,12 @@ function isExternalHttp(href: string): boolean {
         <p class="lead">{scoreLead}</p>
         <p class="muted">
           Each criterion is shown on a 0–10 scale. The total keeps the methodology weights for the shown
-          criteria: platforms 10, price 15, real-user UX audit 20 and privacy 5. Bonus points are shown
-          separately for extra signals such as open source, local storage, end-to-end encryption, shared
+          criteria: platforms 10, price 15, real-user UX audit 20 and privacy 5. Ranked apps first pass the
+          inclusion gates for this top: mandatory features, core fit and safe adoptability. Bonus points are
+          shown separately for extra signals such as open source, local storage, end-to-end encryption, shared
           access and data export; click a Bonus score to see which signals earned it. Bonus points explain
-          added value without changing the editorial rank.
+          added value without changing the editorial rank. Total adds only the shown factors; documented red
+          flags can cap a place, so Total alone does not reorder the list.
         </p>
         <div class="table-scroll">
             <table class="score-table">
@@ -390,7 +394,9 @@ function isExternalHttp(href: string): boolean {
       {criteriaLines.length > 0 ? (
         <>
           <p class="muted">
-            The list includes catalog apps that satisfy all of the following conditions at once:
+            Ranked apps must pass this top’s core-fit and adoptability gates; where required features are
+            listed, ranked apps cover them. The target pricing model and catalog category frame the pool and
+            scoring.
           </p>
           <ul>
             {criteriaLines.map((line) => <li>{line}</li>)}
@@ -476,11 +482,12 @@ function isExternalHttp(href: string): boolean {
         <details class="tail-details">
           <summary>
             Full catalog match: {tail.length} more {tail.length === 1 ? 'app' : 'apps'} that{' '}
-            {tail.length === 1 ? 'meets' : 'meet'} the criteria
+            {tail.length === 1 ? 'meets' : 'meet'} the formal catalog criteria
           </summary>
           <p class="muted">
-            These apps satisfy the inclusion criteria above but sit outside the editorial order; they are listed
-            for completeness, without ranks or editorial cards.
+            These apps match the formal catalog criteria but sit outside the editorial ranking; core-fit and
+            adoptability gates can still keep an app out of the ranked list. They are listed for completeness,
+            without ranks or editorial cards.
           </p>
           <ul class="tail-list">
             {tail.map((app) => (

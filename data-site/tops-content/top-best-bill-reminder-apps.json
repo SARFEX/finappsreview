@@ -11,7 +11,6 @@
   "kebo",
   "fingrom",
   "money-flow",
-  "okcredit",
   "outflow",
   "homebudget",
   "timelybills",
@@ -23,33 +22,33 @@
  "top3": [
   {
    "slug": "wallos",
-   "whyHere": "Wallos takes first place as the audit's co-leader at 14/20 UX: r/selfhosted users call it 'easily the best subscription tracker for me' once dockerized, and development is active — v2.0 added multi-user support. It is a free, open-source (GPL-3.0) web app you host yourself: subscriptions with categories and billing dates, a payment calendar, spending statistics, and reminders delivered by email, Telegram, Discord, Pushover, Gotify or webhooks. Multi-currency runs on Fixer API rates, family members are supported, and the responsive web UI works in a phone browser. For readers willing to run one container, nothing else on this page matches the combination of free pricing, your-own-server privacy and a reminder engine real users vouch for.",
+   "whyHere": "Wallos is the audit's co-leader (14/20 UX) and the only free, open-source option real users enthusiastically vouch for: an r/selfhosted favorite — 'easily the best subscription tracker for me' dockerized — with active development (v2.0 added multi-user support). You deploy it on your own server and get subscriptions with categories and billing dates, a payment calendar, spending statistics, and notifications by email, Telegram, Discord, Pushover, Gotify or webhooks. Multi-currency works with Fixer API rates, family members are supported, and the responsive web UI works in a phone browser — with subscription entries manual, since there is no bank sync.",
    "strengths": [
-    "Confirmed by real users: r/selfhosted favorite — 'easily the best subscription tracker for me' — with active development and v2.0 multi-user support",
-    "Free and open source (GPL-3.0), self-hosted: payment calendar, spending statistics and notifications via email, Telegram, Discord, Pushover, Gotify and webhooks",
-    "Multi-currency with Fixer API rates and family member support; the responsive web UI covers phones without a native app"
+    "Confirmed by real users: r/selfhosted favorite with active development and v2.0 multi-user support",
+    "Free and open source (GPL-3.0), self-hosted: payment calendar, statistics and notifications via email, Telegram, Discord, Pushover, Gotify and webhooks",
+    "Multi-currency with Fixer API rates, family member support, and a responsive web UI for mobile use"
    ],
-   "lacked": "You need your own server (Docker, or PHP 8.3 behind NGINX/Apache) and you apply updates yourself — there is no native mobile app and no automatic bank sync, so every bill is entered by hand."
+   "lacked": "It requires a server (Docker, or PHP 8.3 with the required extensions behind NGINX/Apache) and self-applied updates — no native mobile app, no bank sync, and no store ratings to fall back on."
   },
   {
    "slug": "chronicle",
-   "whyHere": "Chronicle is the audit's other confirmed leader at 14/20 UX and the most purpose-built bill organizer here: long-time App Store reviewers repeatedly name its persistent, timely reminders the top feature and praise the clear visual overview of bills and cards. It covers Mac, iPhone and iPad with payment history, receipts and spending reports, and the base app is free (up to 5 accounts on Mac) with Chronicle Pro at $14.99 and a Setapp inclusion. The audit's caveats are real but secondary: payment-logging bugs, an aggressive paywall, and macOS notifications that need a manual setup step to arrive.",
+   "whyHere": "Chronicle is the second confirmed audit leader (14/20 UX) and the most dedicated bill organizer on the page: its persistent, timely reminders are repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings), alongside a clear visual overview of bills and cards. It runs on Mac, iPhone and iPad, keeps payment history and receipts, and shows spending reports and charts; the base app is free with up to 5 accounts on Mac, Chronicle Pro is $14.99 as an auto-renewable subscription, and Setapp includes it. The audit documents payment-logging bugs (re-entered amounts, miscounted decimals), an aggressive paywall where all four tabs can route to a payment page, and macOS notifications that require a manual 'Immediate Delivery' setup.",
    "strengths": [
-    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83 across 3,891 ratings)",
-    "Purpose-built bill organizer for Mac, iPhone and iPad: payment history, receipts, spending reports and charts",
-    "Base app free (up to 5 accounts on Mac); Chronicle Pro $14.99; also included in Setapp"
+    "Persistent, timely reminders repeatedly named the top feature in App Store reviews (4.83, 3,891 ratings)",
+    "Payment history, receipts, spending reports and charts across Mac, iPhone and iPad",
+    "Free base app (up to 5 accounts on Mac); Pro $14.99; included in Setapp"
    ],
-   "lacked": "A one-time purchase became an auto-renewing subscription while the old Pro version stopped updating, payment logging has bugs (users re-enter amounts, decimals sometimes miscounted), and macOS notifications stay silent until you enable manual 'Immediate Delivery'."
+   "lacked": "The move from a one-time purchase to a subscription — with the old Pro version left unupdated — annoys long-time fans, and the logging bugs plus the macOS notification setup step are the audit's documented friction."
   },
   {
    "slug": "billiant",
-   "whyHere": "Billiant earns third place with a 13/20 audited UX on the strongest reminder automation available for free: it connects to your email inbox, recognizes new bills automatically, categorizes them and warns you before due dates — with no ads and no in-app purchases at all. Users praise exactly that loop, plus a clean interface that shows what is owed and when (4.6 on the App Store). Documented complaints are minor — UI sizing bugs on some iPhones and one report of the app stopping after an update — but the small user base keeps it off the top.",
+   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
    "strengths": [
-    "Automatic bill detection from your email inbox with categorization and due-date reminders — the core loop users actually praise",
-    "Completely free: no ads, no in-app purchases, on iOS, Android and macOS",
-    "Clean interface showing what is owed and when; 4.6 App Store rating"
+    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
+    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
+    "Clean interface showing what is owed and when; spending visualization included"
    ],
-   "lacked": "The user base is small (365 App Store ratings), the audit counts UI sizing bugs on some devices and one report of the app breaking after an update, so long-term reliability is unproven."
+   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
   }
  ],
  "apps": [
@@ -112,16 +111,6 @@
     "Cross-device sync, shared access and offline mode"
    ],
    "lacked": "No independent user opinions on reminders or sync were found, PRO pricing depends on region (one-time and subscription options coexist), and there is no Android or web version."
-  },
-  {
-   "slug": "okcredit",
-   "whyHere": "OkCredit is the mass-market outlier: an Indian digital debt ledger (udhar bahi khata) for shops with over 10 million registered users, 4.4 on Google Play across 433,000 ratings and 4.9 on the App Store. Its reminder feature works — WhatsApp/SMS payment reminders to customers are a confirmed core function — but note the direction: they nudge your customers to pay you, not you to pay your bills, so the fit is for merchants keeping customer ledgers rather than household bill payers. The audit also records that the 'free' claim is undercut by reports of previously free features moving behind a forced monthly subscription, and the app went through unstable crash spells before fixes.",
-   "strengths": [
-    "WhatsApp/SMS payment reminders to customers confirmed working as a core feature",
-    "Massive real-world base: 10M+ users, 4.4 on Google Play across 433,000 ratings, 4.9 on the App Store",
-    "Free with UPI payments, invoicing and billing attached"
-   ],
-   "lacked": "Reminders target your customers' debts rather than your own bills, the app is ad-supported, and merchants report previously free features being moved behind a forced monthly subscription."
   },
   {
    "slug": "outflow",
