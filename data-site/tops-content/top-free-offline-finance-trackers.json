@@ -12,6 +12,7 @@
   "kmymoney",
   "skrooge",
   "fingrom",
+  "paisa",
   "tally",
   "flowgraph",
   "money-manager-expense-budget",
@@ -124,8 +125,18 @@
    "lacked": "No independent user reviews or store ratings exist yet to confirm the experience, and the catalog lists no bank statement import."
   },
   {
+   "slug": "paisa",
+   "whyHere": "Paisa joins the ranking as the plain-text option with a friendly face: a free open-source personal finance manager built on double-entry ledger files, where the data stays with the user as readable text and the app adds dashboards, budgets, asset price tracking and tax reports on top. The UX audit scores it 13/20, level with the solid mid-table entries, and the feature card is broad for a free tracker: budgeting, goals, investment tracking, portfolio analytics and multi-currency in one local toolset. It sits below the desktop veterans because the interface is a locally served web UI rather than native apps, so the platform factor is the weakest in this part of the table.",
+   "strengths": [
+    "Free and open source; finances live in plain-text ledger files the user owns",
+    "Budgets, goals, investment tracking and tax reports beyond plain expense logging",
+    "Multi-currency accounts with data export"
+   ],
+   "lacked": "Local web interface instead of native desktop or mobile apps; Ledger-file model asks more setup patience than tap-and-go trackers."
+  },
+  {
    "slug": "tally",
-   "whyHere": "Tally takes eighth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
+   "whyHere": "Tally takes ninth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
    "strengths": [
     "Completely free with no ads or purchases; permissive MIT license and an F-Droid listing",
     "Offline-only Android tracking with no account; one tap per expense and per-ledger currencies",
@@ -135,7 +146,7 @@
   },
   {
    "slug": "flowgraph",
-   "whyHere": "FlowGraph takes ninth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+   "whyHere": "FlowGraph takes tenth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
    "strengths": [
     "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
     "Data stored only on the device; no bank connections",
@@ -145,7 +156,7 @@
   },
   {
    "slug": "money-manager-expense-budget",
-   "whyHere": "Money Manager Expense & Budget enters at tenth as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
+   "whyHere": "Money Manager Expense & Budget enters at eleventh as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
    "strengths": [
     "Strongest confirmed mobile record here: 4.8/5 on both major stores with roughly 459K ratings in the catalog",
     "Offline-first manual tracking with dense double-entry reporting; collects no user data per a 2026 privacy analysis",
@@ -155,7 +166,7 @@
   },
   {
    "slug": "andromoney",
-   "whyHere": "AndroMoney takes eleventh as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+   "whyHere": "AndroMoney takes twelfth as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
    "strengths": [
     "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
     "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
@@ -181,7 +192,7 @@
   },
   {
    "q": "Do budget apps need internet?",
-   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the twelve records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example Monefy's opt-in sync with your personal Google Drive or Dropbox."
+   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the thirteen records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example Monefy's opt-in sync with your personal Google Drive or Dropbox."
   },
   {
    "q": "Which budget apps don't require linking a bank?",

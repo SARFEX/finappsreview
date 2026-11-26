@@ -244,6 +244,94 @@
       "uxFailures": [],
       "redFlags": [],
       "verdict": "No independent user reviews; roundups disagree on pricing ($29 once vs $5.90/mo Plus), claims unverified."
+    },
+    {
+      "slug": "recur",
+      "uxScore": 8,
+      "confirmed": [
+        "Some users praise the design and say Recur Pro is worth the money",
+        "Users confirm the core concept works for keeping recurring subscriptions in one place"
+      ],
+      "uxFailures": [
+        "iCloud sync failures and a report of entered data disappearing",
+        "Crash reported when enabling the renewal notification toggle",
+        "Blank-screen report after sending a tip",
+        "Billing-cycle and currency coverage limits reported by users"
+      ],
+      "redFlags": [
+        "Repeated iCloud sync and data-reliability complaints"
+      ],
+      "verdict": "Mixed and thin evidence: the tracker concept is liked, but sync/data-loss and crash reports are serious even though the developer says several issues were fixed."
+    },
+    {
+      "slug": "subfind",
+      "uxScore": 10,
+      "confirmed": [
+        "App Store shows 4.7 from 10 ratings, but written reviews are only brief positives"
+      ],
+      "uxFailures": [
+        "No substantive 2025-2026 user reviews verify statement scanning or renewal reminders",
+        "Weekly Pro pricing creates a very high annualized cost if selected"
+      ],
+      "redFlags": [],
+      "verdict": "Thin data: ratings are positive but too few and too brief to confirm the AI scan and reminder experience."
+    },
+    {
+      "slug": "subless",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [
+        "No independent user reviews found to confirm reminders, AI import, or cancellation guidance",
+        "Free tier caps tracking at five subscriptions; AI import and advanced analytics are Premium"
+      ],
+      "redFlags": [],
+      "verdict": "No real review base found, so the score stays neutral despite a clear local/iCloud privacy claim."
+    },
+    {
+      "slug": "subsee",
+      "uxScore": 12,
+      "confirmed": [
+        "Sustained 4.4 rating from 117 App Store ratings",
+        "Still updated in 2026 after a 2020 release"
+      ],
+      "uxFailures": [
+        "Manual entry only; no bank auto-detection",
+        "Recent written reviews verifying reminders were not available in the sources checked"
+      ],
+      "redFlags": [],
+      "verdict": "Solid aggregate signal for a long-lived Apple tracker, with the main trade-off being manual entry rather than reported breakage."
+    },
+    {
+      "slug": "subtle",
+      "uxScore": 9,
+      "confirmed": [
+        "One reviewer calls the concept fantastic"
+      ],
+      "uxFailures": [
+        "Free tier stops at three subscriptions before a paywall",
+        "Pro pricing is called ridiculously expensive in the available written review"
+      ],
+      "redFlags": [],
+      "verdict": "Thin review base with a clear paywall complaint: the idea is liked, but basic tracking beyond three subscriptions is expensive."
+    },
+    {
+      "slug": "subtrack",
+      "uxScore": 12,
+      "confirmed": [
+        "Users praise the interface, reminders, iCloud sync, and Siri dues checks",
+        "193 App Store ratings average about 4.5",
+        "Version 1.10.3 shipped reliability fixes for stale subscriptions, sync removal, totals, and crashes"
+      ],
+      "uxFailures": [
+        "Frequent crash reports, including a mark-as-paid crash the developer says was fixed",
+        "Unreliable notifications reported in review summaries",
+        "Sync and data-loss complaints, including data deleting itself"
+      ],
+      "redFlags": [
+        "Recurring crash reports",
+        "Sync/data-loss complaints across reviews and release-note fixes"
+      ],
+      "verdict": "The strongest review base of the new entries and generally liked, but reliability complaints around crashes, notifications, and sync keep it below a clean strong score."
     }
   ],
   "gaps": [

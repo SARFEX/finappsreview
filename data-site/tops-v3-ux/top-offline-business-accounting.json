@@ -287,6 +287,44 @@
    "uxFailures": [],
    "redFlags": [],
    "verdict": "Multiple apps share this name; no verifiable user reviews for the shop-ledger MoneyBook found."
+  },
+  {
+   "slug": "busy",
+   "uxScore": 12,
+   "confirmed": [
+    "GST billing, inventory and accounting workflows are repeatedly described as easy to use for daily business operations",
+    "Reports, inventory integration and multi-company management receive positive user mentions",
+    "Several 2025-2026 reviewers say the software is fast, reliable and practical for small businesses"
+   ],
+   "uxFailures": [
+    "Interface is repeatedly described as old-fashioned or visually busy",
+    "Large datasets can make the software slow and produce runtime errors or report data mismatches",
+    "Banking integration is limited, leaving manual statement downloads and reconciliation",
+    "Some users report poor support, refund refusal and failed migration from Tally"
+   ],
+   "redFlags": [
+    "Repeated support and refund complaints across independent reviews",
+    "Repeated heavy-data performance problems, including runtime errors and data mismatch in reports"
+   ],
+   "verdict": "BUSY has a solid recent review base and strong confirmed GST/accounting utility, but dated UX, heavy-data instability and support complaints keep it below a strong score."
+  },
+  {
+   "slug": "solar-accounts",
+   "uxScore": 9,
+   "confirmed": [
+    "Long-term users describe Solar Accounts as simple to use for small-business accounting",
+    "Support still responds on the official forum in December 2025 and February 2026",
+    "The current online version can store data only on the user's computer in its offline mode"
+   ],
+   "uxFailures": [
+    "The old offline desktop version is 32-bit and will not run on newer macOS versions",
+    "The offline version is no longer developed and cannot open backup files created by the online version",
+    "The current offline mode still requires login and an active subscription"
+   ],
+   "redFlags": [
+    "Offline path is fragmented: legacy offline desktop is abandoned/incompatible while current offline mode remains login-gated"
+   ],
+   "verdict": "Recent independent review evidence is thin, and the offline claim is materially caveated by login/subscription requirements and the abandoned legacy desktop version."
   }
  ],
  "gaps": [
