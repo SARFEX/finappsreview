@@ -3,17 +3,17 @@
  "title": "Best Offline Business Accounting Apps 2026",
  "description": "GnuCash, Manager and TallyPrime lead the offline business accounting apps of 2026: local ledgers, manual entry, no subscription — ranked by a real-user UX audit.",
  "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with three required features: offline mode, manual transactions and multi-currency accounts — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and confirmed user experience decides the podium.",
- "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance closes the ranking: it passes the formal gate, but with no invoicing, financial statements or reports it is a cash-flow tracker for micro-businesses rather than a full ledger, and its entry says so plainly.",
+ "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — now cost real positions. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance takes fifth as the freelancer pick: it passes the formal gate with the strongest mobile experience here, but with no invoicing, financial statements or reports it is a cash-flow tracker for micro-businesses rather than a full ledger, and its entry says so plainly.",
  "order": [
   "gnucash",
   "manager",
   "tallyprime",
   "pohoda",
+  "onbalance",
   "turbocash",
   "blueseer",
   "busy",
-  "accountedge",
-  "onbalance"
+  "accountedge"
  ],
  "top3": [
   {
@@ -89,6 +89,16 @@
    "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
   },
   {
+   "slug": "onbalance",
+   "whyHere": "Fifth place and the mobile pick: for freelancers, solopreneurs and micro-businesses it is the strongest option in this ranking — a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. It sits below the four full desktop ledgers for one reason: there is no invoicing, no financial statements and no reports module, so a business that must issue invoices or file statements needs a desktop suite above it; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
+   "strengths": [
+    "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
+    "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
+    "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
+   ],
+   "lacked": "No invoicing, financial statements or reports — a cash-flow tracker, not a full ledger; forced re-logins undermine the offline claim, and export is not the CSV users expect."
+  },
+  {
    "slug": "turbocash",
    "whyHere": "TurboCASH joins the ranking as the veteran free desktop ledger: a double-entry package developed since the mid-1980s in South Africa, distributed under the GNU GPL with a supported premium version around $200 a year. It runs locally on Windows with a general ledger, cash book, inventory, debtors, creditors and invoicing, and the interface is translated into 17 languages. The UX audit scores it 12/20: the local-first model is unambiguous, with data export and no vendor cloud in the loop, but the single-platform Windows footprint and the age of the interface keep it below the cross-platform free leaders.",
    "strengths": [
@@ -100,7 +110,7 @@
   },
   {
    "slug": "blueseer",
-   "whyHere": "Blueseer takes sixth as the free manufacturing-side option: an MIT-licensed open-source desktop ERP for small and mid-sized manufacturing and freight businesses that runs locally on Windows, Linux and macOS with a local SQLite or MySQL database, combining accounting with inventory, sales, purchasing, HR and a built-in EDI toolkit with AS2 support. Users confirm it works for simple SMB cases while calling the interface dated and the accounting basic. It ranks on price and local control rather than accounting depth, and the in-depth review base is thin.",
+   "whyHere": "Blueseer takes seventh as the free manufacturing-side option: an MIT-licensed open-source desktop ERP for small and mid-sized manufacturing and freight businesses that runs locally on Windows, Linux and macOS with a local SQLite or MySQL database, combining accounting with inventory, sales, purchasing, HR and a built-in EDI toolkit with AS2 support. Users confirm it works for simple SMB cases while calling the interface dated and the accounting basic. It ranks on price and local control rather than accounting depth, and the in-depth review base is thin.",
    "strengths": [
     "Free open source (MIT) including the EDI module; desktop app runs locally on Windows, Linux and macOS",
     "ERP scope beyond the ledger: inventory, sales, purchasing, HR and built-in AS2 EDI",
@@ -127,16 +137,6 @@
     "Data export supported; optional Connect/Hosted for remote access"
    ],
    "lacked": "Subscription pricing ($20-50 a month) against free desktop rivals; No store ratings in the catalog and no end-to-end encryption claim."
-  },
-  {
-   "slug": "onbalance",
-   "whyHere": "Ninth place and the mobile pick: a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. It sits last because its accounting depth is the thinnest here: there is no invoicing, no financial statements and no reports module, so it serves micro-businesses and solopreneurs who track cash flow rather than keep full books; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
-   "strengths": [
-    "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
-    "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
-    "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
-   ],
-   "lacked": "No invoicing, financial statements or reports — a cash-flow tracker, not a full ledger; forced re-logins undermine the offline claim, and export is not the CSV users expect."
   }
  ],
  "faq": [
@@ -158,7 +158,7 @@
   },
   {
    "q": "QuickBooks Desktop vs online: which is best for your business?",
-   "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Manager (free desktop ledger) and TallyPrime (local Windows statutory accounting) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, and TallyPrime handles Indian statutory compliance."
+   "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Manager (free desktop ledger) and TallyPrime (local Windows statutory accounting) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, TallyPrime handles Indian statutory compliance, and onbalance covers freelancers who track cash flow on the phone."
   }
  ],
  "criteriaFeatures": [
