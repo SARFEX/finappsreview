@@ -11,46 +11,42 @@
   "paypal",
   "cash-app",
   "wave-mobile-money",
-  "venmo",
   "flouci",
+  "venmo",
   "lydia",
   "zelle",
-  "cuenca",
-  "kuda",
-  "niyo",
-  "discovery-bank"
+  "cuenca"
  ],
  "top3": [
   {
    "slug": "apple-pay",
-   "whyHere": "Apple Pay takes first place with the highest UX-audit score in the pool (15/20) and a clean red-flag record: auditors confirm fast, widely accepted contactless payments, with every purchase tokenized so the real card number never reaches the merchant. Apple's official page confirms the service charges users nothing for in-store, online and in-app payments, and that Apple Cash person-to-person payments work only inside the United States. It runs on iPhone, iPad, Mac and Apple Watch, is available in more than 90 countries, and its documented failures are minor - double charges that turn out to be pending holds and payments failing when the billing address does not exactly match bank records.",
+   "whyHere": "Apple Pay ranks first on the strongest audit record in the pool: 15/20 UX with no red flags, fast and widely accepted contactless payments, and device-specific tokenization so merchants never see the real card number. Apple's own documentation states it charges no fees when you pay in stores, online or in apps, and the catalog lists it on iOS, iPadOS and macOS across more than 90 countries with 2026 releases. The audit's only gripes are duplicate charges that are usually pending holds dropping off and payments failing when the billing address does not exactly match bank records.",
    "strengths": [
-    "Highest UX-audit score in this top (15/20) with zero red flags; confirmed failures are minor pending-hold double charges and billing-address mismatches",
-    "Device-specific tokenization plus Face ID/Touch ID: a unique code for every purchase, confirmed on Apple's official page",
-    "Free for users on iPhone, iPad, Mac and Apple Watch, in more than 90 countries, with 2026 releases",
-    "Person-to-person payments through Apple Cash for users in the US"
+    "Device-specific tokenization with Face ID/Touch ID: a unique code per purchase, so card data never reaches the merchant",
+    "Apple charges users nothing for in-store, online and in-app payments, per the official Apple Pay page",
+    "Highest UX-audit score here (15/20) with no red flags; contactless payments fast and reliable day-to-day"
    ],
-   "lacked": "No Android or Windows support locks it to Apple devices, P2P through Apple Cash is US-only, and the audit logged double charges (usually pending holds) plus billing-address mismatches that make some payments fail."
+   "lacked": "Apple hardware only - no Android or Windows, though Apple Vision Pro also works - P2P via Apple Cash is limited to the United States, and pending-hold double charges plus billing-address mismatches cause occasional payment failures."
   },
   {
    "slug": "remitbee",
-   "whyHere": "RemitBee lands second with the second-highest UX score (14/20) and a clean red-flag record: auditors confirm free transfers over 500 CAD and strong rates on the Canada-to-India corridor, with many reviews rating delivery about 4.5/5 for speed. The official site confirms the service moves money from Canada to 100+ countries, is FINTRAC-regulated and runs on iOS, Android and web. Founded in 2014 in Mississauga, Ontario, it adds currency exchange and tuition-payment transfers for students on top of remittances. The annoyances are real but minority-scoped: bank-connection errors that block some users entirely, scripted support replies, and verification limits that cap how much new users can send.",
+   "whyHere": "RemitBee takes second on a 14/20 UX score with no red flags: auditors confirm free transfers over 500 CAD and strong rates for the Canada-to-India corridor, and many reviews rate delivery about 4.5/5 for speed. It is a Canadian company founded in 2014 in Mississauga, Ontario, FINTRAC-regulated per its official site, sending to 100+ countries on iOS, Android and web, with currency exchange and tuition-payment transfers for students on top. Smaller amounts carry a fixed fee with a ~0.3-0.5% markup to the exchange rate.",
    "strengths": [
-    "Free transfers over 500 CAD with a ~0.3-0.5% exchange-rate markup on smaller amounts",
-    "UX audit 14/20 with no red flags; many reviews rate delivery about 4.5/5 for speed",
+    "Free transfers over 500 CAD; below that a fixed fee plus a ~0.3-0.5% exchange-rate markup",
+    "UX audit 14/20, no red flags; many reviews rate delivery about 4.5/5 for speed",
     "FINTRAC-regulated Canadian service on iOS, Android and web that also covers currency exchange and student tuition payments"
    ],
-   "lacked": "Bank-connection errors can block some users entirely, support leans on scripted blame-the-bank-and-wait replies, and verification limits cap transfer sizes for new users."
+   "lacked": "Bank-connection errors block some users entirely, support responds with scripted replies that blame the bank and say wait, and verification limits cap transfer sizes for new users."
   },
   {
    "slug": "global66",
-   "whyHere": "Global66 rounds out the top three as the highest-scoring multi-currency account in the pool with something rare in this ranking: no freeze or funds-hold pattern in the UX audit. The Chilean fintech's Cuenta Global holds and exchanges 10+ currencies including USD and EUR, sends money to 70+ countries, and works for receiving client payments across Latin America, backed by a Trustpilot score around 4/5 over more than 10,000 reviews and a 4.82 App Store rating. The official site blocks automated checks, so its pricing figures rest on the catalog record; the audit's complaints are service-quality issues - card top-ups failing when needed most and inconsistent support - not trapped money.",
+   "whyHere": "Global66 is the top multi-currency account in the ranking: the Chilean fintech's Cuenta Global holds and exchanges 10+ currencies including USD and EUR, sends money to 70+ countries and receives client payments across Latin America. The audit scores it 13/20 and found no freeze or funds-hold pattern - a distinction in this top - with Trustpilot around 4/5 over 10,000+ reviews and a 4.82 App Store rating across roughly 3,500 ratings. Opening an account is free, with commissions for exchange and international transfers depending on currency and destination; the official site blocks automated checks, so pricing details rest on the catalog record.",
    "strengths": [
-    "Multi-currency global account: hold and exchange 10+ currencies including USD and EUR, send to 70+ countries",
-    "No freeze or funds-hold pattern in the UX audit; Trustpilot ~4/5 across 10k+ reviews",
-    "4.82 App Store rating across ~3,500 ratings; account opening is free, with per-transfer commissions instead of subscriptions"
+    "Hold and exchange 10+ currencies including USD and EUR; send money to 70+ countries",
+    "Audit-confirmed use for receiving USD and EUR client payments across LatAm; Trustpilot ~4/5 over 10k reviews",
+    "No freeze or funds-hold pattern in the audit; 4.82 App Store rating with free account opening"
    ],
-   "lacked": "Card top-ups can fail at the worst moment, customer service is inconsistent on exchange and transfer issues, and commissions for exchange and international transfers depend on currency and destination rather than a flat published schedule."
+   "lacked": "Top-ups to the card can fail when needed most, customer service is inconsistent on exchange and transfer issues, and exchange/international commissions vary by currency and destination with no flat schedule."
   }
  ],
  "apps": [
@@ -115,24 +111,24 @@
    "lacked": "Account blocks pending KYC or security checks trap balances for days (72h+ reported), personal info cannot be edited after signup, and transfers to non-Wave numbers confuse recipients."
   },
   {
-   "slug": "venmo",
-   "whyHere": "Venmo falls to seventh from its old podium spot: the feed with comments and emoji still makes splitting rent, dinners and shared expenses the app's native use case, standard bank transfers are free, the instant transfer is capped at 1.75% (min $0.25, max $25), and the fee schedule is published down to the dollar, with many auditors reporting years of trouble-free bill splitting. But the August 2025 freeze wave - accounts locked with thousands held and no accessible support - plus scam victims refused refunds and purchased bitcoin that cannot be sent out drag it below Wave.",
-   "strengths": [
-    "Standard transfers to a bank cost nothing; instant transfer runs a capped 1.75% (min $0.25, max $25)",
-    "Payments land in a feed with comments and emoji that turns shared expenses - rent, dinners, group bills - into the native use case, with an option to keep transactions private",
-    "Fee schedule published to the dollar: business profiles 1.9% + $0.10, credit-card-funded transfers 3%, MoneyPass ATM withdrawals free"
-   ],
-   "lacked": "In August 2025 accounts were frozen in a wave that held users' thousands with support unreachable, scam victims are refused refunds because they authorized payments, bitcoin bought in-app cannot be sent out, and sale withdrawals wait days on hold."
-  },
-  {
    "slug": "flouci",
-   "whyHere": "Flouci enters at eighth as the cleanest small app in the pool: the audit found smooth onboarding and payments - users call it among the best Tunisian payment apps - with no freeze, closure or funds-hold pattern and no red flags. The Tunisian super app from Kaoun runs fully electronic KYC under central-bank approval, covering transfers, QR payments and a business gateway across more than 250,000 opened accounts, rated 4.66 on the App Store. Its ceiling is service quality rather than money safety.",
+   "whyHere": "Flouci enters at seventh as the cleanest small app in the pool: the audit found smooth onboarding and payments - users call it among the best Tunisian payment apps - with no freeze, closure or funds-hold pattern and no red flags. The Tunisian super app from Kaoun runs fully electronic KYC under central-bank approval, covering transfers, QR payments and a business gateway across more than 250,000 opened accounts, rated 4.66 on the App Store. Its ceiling is service quality rather than money safety.",
    "strengths": [
     "Smooth onboarding and payments; ranked by users among the best Tunisian payment apps",
     "Digital account with fully electronic KYC operating with Tunisia central bank approval; 250,000+ accounts opened",
     "No freeze or closure pattern in the audit; 4.66 App Store rating"
    ],
    "lacked": "Customer service is unresponsive - a recurring review complaint - card declines are common enough to need an official error dictionary, and transaction and gateway fees for businesses are only set under agreement."
+  },
+  {
+   "slug": "venmo",
+   "whyHere": "Venmo falls to eighth from its old podium spot: the feed with comments and emoji still makes splitting rent, dinners and shared expenses the app's native use case, standard bank transfers are free, the instant transfer is capped at 1.75% (min $0.25, max $25), and the fee schedule is published down to the dollar, with many auditors reporting years of trouble-free bill splitting. But the August 2025 freeze wave - accounts locked with thousands held and no accessible support - plus scam victims refused refunds and purchased bitcoin that cannot be sent out drag it below Wave.",
+   "strengths": [
+    "Standard transfers to a bank cost nothing; instant transfer runs a capped 1.75% (min $0.25, max $25)",
+    "Payments land in a feed with comments and emoji that turns shared expenses - rent, dinners, group bills - into the native use case, with an option to keep transactions private",
+    "Fee schedule published to the dollar: business profiles 1.9% + $0.10, credit-card-funded transfers 3%, MoneyPass ATM withdrawals free"
+   ],
+   "lacked": "In August 2025 accounts were frozen in a wave that held users' thousands with support unreachable, scam victims are refused refunds because they authorized payments, bitcoin bought in-app cannot be sent out, and sale withdrawals wait days on hold."
   },
   {
    "slug": "lydia",
@@ -163,36 +159,6 @@
     "No funds-integrity red flags in the audit; operates as an IFPE under Mexico's Fintech Law"
    ],
    "lacked": "Recurring service outages acknowledged by the company itself, accounts blocked pending KYC and AML checks, per-transaction commissions (up to 35 MXN on older schedules), and signs of declining user activity and trust."
-  },
-  {
-   "slug": "kuda",
-   "whyHere": "Kuda keeps its place on the pull of its free core: 25 free bank transfers monthly plus free Kuda-to-Kuda transfers, savings pockets up to 14% p.a., US stock investing and bill payments, all under a Central Bank of Nigeria microfinance license and rated 4.7 across ~382,000 App Store reviews - one of the largest verdict bases here. The audit's red flag holds it down: multiple user reports of accounts frozen without explanation with balances locked, transfers stuck in transit for 16+ hours, and virtual cards declining due to region restrictions.",
-   "strengths": [
-    "25 free bank transfers monthly plus free Kuda-to-Kuda transfers; savings pockets up to 14% p.a.",
-    "Licensed by the Central Bank of Nigeria with budgeting, goals, reports and US stock investing built in",
-    "4.7 App Store across ~382,000 ratings - one of the largest verdict bases in the top"
-   ],
-   "lacked": "Accounts freeze without explanation with balances locked (multiple user reports), transfers get stuck for 16+ hours, virtual cards decline on region restrictions, and in-app support is slow - users say X/Twitter replies work better."
-  },
-  {
-   "slug": "niyo",
-   "whyHere": "Niyo earns its spot on the confirmed value of its global cards: auditors confirm the DCB card genuinely saved forex costs for many travellers, with cards carrying no issuance or maintenance fees and no conversion margin, working in 180+ countries alongside a UPI-enabled account and expense tracking. It sits near the bottom because its red flag is about money integrity: declined-but-debited amounts and fraud cases reported with accounts frozen pending investigation, plus hidden exchange-rate spreads that offset the zero-forex promise in user reviews.",
-   "strengths": [
-    "Zero-forex-margin global cards working in 180+ countries with no issuance or maintenance fees",
-    "Audit-confirmed: the DCB global card genuinely saved forex costs for many travellers",
-    "UPI-enabled account with expense tracking and reports; 4.7 App Store across ~40,000 ratings"
-   ],
-   "lacked": "POS declines can debit the amount without completing the transaction, hidden exchange-rate spreads offset the zero-forex promise per reviews, declines vary by banking partner and region, and the Global DCB card adds 100 rupees + GST on the first international transaction each month with a 5,000-rupee quarterly average balance."
-  },
-  {
-   "slug": "discovery-bank",
-   "whyHere": "Discovery Bank closes the ranking as the most feature-rich app here - accounts, cards, credit, forex accounts, investments and crypto under one behavioral-banking app with Vitality Money rewards, rated 4.8 on Google Play. It ranks last because payment fundamentals wobble: extremely long support hold times with wrong information from staff, users unable to withdraw despite following protocol, and an August 2025 security flaw that let cards be accepted online with a wrong CVV.",
-   "strengths": [
-    "Feature-rich: accounts, cards, credit, forex, investments and crypto in one app",
-    "Vitality Money rewards for healthy financial habits; 4.8 Google Play rating",
-    "Choice of pay-as-you-transact or bundled monthly pricing"
-   ],
-   "lacked": "Users report inability to withdraw despite following protocol, extremely long support hold times with wrong information, and an August 2025 flaw that let online purchases pass with a wrong CVV."
   }
  ],
  "faq": [
@@ -214,7 +180,7 @@
   },
   {
    "q": "Do these payment apps work on both Android and iPhone?",
-   "a": "Mostly yes, with one exception: Apple Pay requires Apple devices - iPhone, iPad, Mac and Apple Watch - and has no Android app, while Zelle, Cash App, Venmo, PayPal, Wave, Kuda and the rest of the ranking run on both iOS and Android, several with web access on top. Zelle is also a special case in form: it lives inside the apps of more than 1,800 US banks, so many users never install a separate Zelle app at all."
+   "a": "Mostly yes, with one exception: Apple Pay requires Apple devices - iPhone, iPad, Mac and Apple Watch - and has no Android app, while Zelle, Cash App, Venmo, PayPal, Wave and the rest of the ranking run on both iOS and Android, several with web access on top. Zelle is also a special case in form: it lives inside the apps of more than 1,800 US banks, so many users never install a separate Zelle app at all."
   }
  ],
  "criteriaFeatures": [

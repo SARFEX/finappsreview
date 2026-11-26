@@ -3,7 +3,7 @@
  "title": "Best Free Offline Finance Tracker Apps in 2026",
  "description": "hledger, Money Manager Ex and HomeBank lead the free offline finance trackers of 2026: manual entries, local ledgers, no bank login, audited user experience.",
  "intro": "An offline finance tracker does its work on the device you are holding: you enter the transaction yourself — a cash payment, a card charge, a move between your own accounts — and the ledger is written to local storage rather than to somebody's cloud. Nothing here depends on a bank login, an account with the vendor, or even a network connection. To make this page a real shortlist, the catalog was filtered on four hard requirements alongside the free price tag: offline mode, manual transaction entry, multi-currency accounts and expense tracking.\n\nThe ranking itself follows the catalog's v3 methodology, which adds an audit of real user reports to the formal factors (purpose, platforms, pricing, liveness, privacy). A feature list alone cannot hold a position: tools whose updates broke core functions or whose free tiers gate the basics are scored down, and confirmed day-to-day experience decides who reaches the podium.",
- "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Ten of the thirteen ranked apps pass it as written; the remaining three — Money Manager Expense & Budget, AndroMoney and Monefy — carry a freemium tag in the catalog, and they keep their places only because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance sits out for a formal rather than an audited reason: the catalog files it under business accounting, and it is covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
+ "why": "Free and offline pull in opposite directions more often than not: apps that cost nothing tend to lean on ads, upsells or account sign-ups, while apps that promise privacy tend to charge — this page holds both demands at once through a strict formal filter (free, personal finance, offline mode, manual transactions, multi-currency accounts, expense tracking). Nine of the eleven ranked apps pass it as written; the remaining two — Money Manager Expense & Budget and AndroMoney — carry a freemium tag in the catalog, and they keep their places only because their free tiers genuinely do the manual, offline tracking this top is about, with every catch named on the card. On top of the filter, the v3 methodology folds audited user experience into the score, which is why Bluecoins — the long-time Android favorite whose v13 update broke balances and whose iOS sync wiped data — is gone from this ranking, and why fully free tools with clean audits now lead it. onbalance sits out for a formal rather than an audited reason: the catalog files it under business accounting, and it is covered by the sibling ranking [top-offline-business-accounting](/top/top-offline-business-accounting/).",
  "order": [
   "hledger",
   "money-manager-ex",
@@ -15,9 +15,7 @@
   "tally",
   "flowgraph",
   "money-manager-expense-budget",
-  "andromoney",
-  "monefy",
-  "kmymoney"
+  "andromoney"
  ],
  "top3": [
   {
@@ -43,9 +41,8 @@
   },
   {
    "slug": "homebank-2",
-   "whyHere": "HomeBank takes third place with the cleanest audit in the ranking: users call it the easiest to use and the most updated of the free desktop suites — ahead of GnuCash, Skrooge and KMyMoney — with no failures and no red flags anywhere. The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
+   "whyHere": "The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
    "strengths": [
-    "Judged the easiest to use and most updated free desktop tracker against GnuCash, Skrooge and KMyMoney",
     "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
     "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
    ],
@@ -76,9 +73,8 @@
   },
   {
    "slug": "homebank-2",
-   "whyHere": "HomeBank takes third place with the cleanest audit in the ranking: users call it the easiest to use and the most updated of the free desktop suites — ahead of GnuCash, Skrooge and KMyMoney — with no failures and no red flags anywhere. The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
+   "whyHere": "The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
    "strengths": [
-    "Judged the easiest to use and most updated free desktop tracker against GnuCash, Skrooge and KMyMoney",
     "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
     "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
    ],
@@ -163,26 +159,6 @@
     "Offline use on Android, iOS and the web; Dropbox or Google Drive sync arrives with the paid Pro version"
    ],
    "lacked": "The budget feature miscalculates — budgeted amounts are pre-deducted incorrectly — and the free Android version is ad-supported."
-  },
-  {
-   "slug": "monefy",
-   "whyHere": "Monefy sits twelfth with the fastest entry of any app here — a purchase takes one or two taps, no sign-up — and its loyalty is real: the audit cites users staying two to eight years, while optional sync goes only to your personal Google Drive or Dropbox. It sits near the bottom because its free tier fails this top's core promise: basic actions are locked behind the auto-renewing Premium subscription, and buyers of the old one-time license report it does not carry over when switching devices or moving from Android to iOS.",
-   "strengths": [
-    "One or two taps per transaction, no sign-up, no bank login anywhere in the flow",
-    "Data stays on the device; optional sync runs only through your own Google Drive or Dropbox",
-    "Long-term loyalty confirmed: users report staying two to eight years; 150+ currencies per the official site"
-   ],
-   "lacked": "The free version is locked so heavily that basic actions need the Premium subscription, and old one-time licenses do not restore on device or platform switches."
-  },
-  {
-   "slug": "kmymoney",
-   "whyHere": "KMyMoney closes the ranking as the double-entry KDE manager: the catalog pairs bank reconciliation with investment tracking, net worth, budgets, reports and charts, and multi-currency accounts on Windows, macOS and Linux. Users find it easier to approach than GnuCash for home finance. The audit puts it last, though: multi-currency reports convert to the base currency incorrectly — its multi-currency support cannot be taken at face value — and balance errors plus unsaved ledger entries have been reported on r/kde.",
-   "strengths": [
-    "Free open source under the GPL: double-entry accounting, bank reconciliation, investments and net worth",
-    "Users report it is more approachable than GnuCash for personal home finance",
-    "Budgets, reports and charts and multi-currency accounts on Windows, macOS and Linux"
-   ],
-   "lacked": "Multi-currency reports misbehave in practice — base-currency conversion comes out wrong — and balance errors and unsaved entries have been reported."
   }
  ],
  "faq": [
@@ -192,19 +168,19 @@
   },
   {
    "q": "Do budget apps need internet?",
-   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the thirteen records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example Monefy's opt-in sync with your personal Google Drive or Dropbox."
+   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the eleven records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example AndroMoney's Pro sync with your personal Google Drive or Dropbox."
   },
   {
    "q": "Which budget apps don't require linking a bank?",
-   "a": "None of the ranked apps asks for one — manual entry is a selection criterion and bank feeds play no part in the ranking. Statements reach the ledger as files instead: Money Manager Ex imports QIF and CSV, HomeBank takes OFX, QIF and CSV, and hledger converts CSV through its rule files. HomeBank and KMyMoney add reconciliation tools for matching your ledger against the bank's own records, and no ranked app connects to your accounts on its own."
+   "a": "None of the ranked apps asks for one — manual entry is a selection criterion and bank feeds play no part in the ranking. Statements reach the ledger as files instead: Money Manager Ex imports QIF and CSV, HomeBank takes OFX, QIF and CSV, and hledger converts CSV through its rule files. HomeBank adds reconciliation tools for matching your ledger against the bank's own records, and no ranked app connects to your accounts on its own."
   },
   {
    "q": "Can I record expenses offline and sync later?",
-   "a": "Yes. Every app here records by hand with no network, and syncing, where it exists, is optional and stays within your own accounts: Monefy syncs on request to your personal Google Drive or Dropbox, AndroMoney reserves cloud sync for its paid Pro version, and Fingrom syncs peer-to-peer between your own devices over encryption. The desktop suites keep ledgers in local files that you back up yourself, and hledger's plain-text journal diffs and versions like source code."
+   "a": "Yes. Every app here records by hand with no network, and syncing, where it exists, is optional and stays within your own accounts: AndroMoney reserves cloud sync for its paid Pro version, and Fingrom syncs peer-to-peer between your own devices over encryption. The desktop suites keep ledgers in local files that you back up yourself, and hledger's plain-text journal diffs and versions like source code."
   },
   {
    "q": "Which free expense trackers have no account or sign-up?",
-   "a": "Account-free is the norm on this page: Tally works offline-only with no account, Flow installs with no ads, no subscriptions and no account, Fingrom ships free and open source with no upgrade tier, and the desktop suites — HomeBank, Money Manager Ex, KMyMoney, Skrooge — have no sign-up by design. Monefy also skips sign-up, though its free tier keeps basic actions behind the Premium subscription."
+   "a": "Account-free is the norm on this page: Tally works offline-only with no account, Flow installs with no ads, no subscriptions and no account, Fingrom ships free and open source with no upgrade tier, and the desktop suites — HomeBank, Money Manager Ex, Skrooge — have no sign-up by design."
   }
  ],
  "criteriaFeatures": [

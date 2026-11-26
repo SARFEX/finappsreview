@@ -1,18 +1,15 @@
 {
  "slug": "top-open-core-business-accounting",
  "title": "Best Open-Source Accounting Software 2026",
- "description": "GnuCash, Frappe Books and ERPNext head the 2026 ranking of genuinely free open-source accounting: real double-entry cores, no clamped tiers, self-hosted.",
+ "description": "GnuCash, ERPNext and Axelor head the 2026 ranking of genuinely free open-source accounting: real double-entry cores, no clamped tiers, self-hosted.",
  "intro": "Open-source accounting software promises something no subscription can: books that stay on your own server, in formats you control, with a licence fee of zero. The catch is that \"open source\" is used loosely. Some vendors clamp the free edition behind user and invoice caps; some switch the licence to a Business Source Licence and sell the features that matter as add-ons; some lock tax localization or double-entry reporting behind a paid edition; and some community forks quietly stall. This page exists to separate honest free accounting from clamped freemium, so that a freelancer, a small business or an accountant recommending self-hosted software lands on a tool whose free core is genuinely the product.\n\nCandidates are scored 0–100 under methodology v3. Purpose fit — honestly open-source, self-hostable business accounting with real double-entry books — weighs up to 40 points; platforms, price transparency, release liveness and privacy add up to 40 more; and a 0–20 user-experience score, built from an audit of real user reviews, replaces the baseline. Entries with systemic failures — clamped free tiers, abandoned community editions, stalled development — are excluded from the ranking outright. Every price, licence and release claim on this page was re-checked against vendor pages and repositories in November 2026.",
  "why": "The case for open-core accounting is control without licence fees — but only when the free core is honest. Under methodology v3, purpose fit (an honestly open-source, self-hostable double-entry ledger) earns up to 40 of the 100 points, published prices, platform coverage, release liveness and privacy carry up to 40 more, and a 0–20 user-experience score from an audit of real user reviews replaces the baseline. This revision moved genuinely free ledger tools to the front and applied the exclusion rule where the honesty test fails: Akaunting left the ranking for a free edition capped at one user plus an accountant and 1,000 invoices, paid-only double-entry add-ons and a Business Source Licence, while clamped community editions and stalled forks were cut outright.",
  "order": [
   "gnucash",
-  "frappe-books",
   "erpnext",
   "axelor",
   "turbocash",
-  "bigcapital",
-  "etendo",
-  "odoo"
+  "bigcapital"
  ],
  "top3": [
   {
@@ -27,16 +24,6 @@
    "lacked": "The honest core demands manual work: bank sync is effectively broken for many users, who download statements by hand; the Android companion app is rough, with broken import and wrong export signs; and there are no classes, cost centers or bulk editing."
   },
   {
-   "slug": "frappe-books",
-   "whyHere": "Frappe Books is the gentlest on-ramp to proper double-entry bookkeeping: fully free open source under AGPL-3.0 with no subscriptions and no caps. The current edition is a self-hosted web app built on the Frappe Framework, covering quotations, invoices, payments, inventory with stock ledgers and FIFO valuation, and the standard profit-and-loss and balance-sheet reports. The UX audit ties it for the top score (15/20) — users call it the best free option for self-hosters, praise the intuitive interface, and find it easier to learn than ERPNext; no red flags surfaced beyond weak documentation and the absence of bank sync.",
-   "strengths": [
-    "Completely free open source (AGPL-3.0) with no subscriptions and no caps — audited users name it the best free option for self-hosters.",
-    "Double-entry ledger with quotations, invoices, payments, inventory (stock ledger, batches, FIFO valuation) and General Ledger, profit-and-loss and balance-sheet reports.",
-    "The current edition self-hosts on your own server via the Frappe Framework, with a phone layout installable from the browser."
-   ],
-   "lacked": "Documentation is weak per users and there is no bank sync; the original Electron desktop app reached end of life with its repository archived on 2 October 2026, so staying current means the self-hosted web edition."
-  },
-  {
    "slug": "erpnext",
    "whyHere": "ERPNext carries the broadest genuinely free accounting stack on the list: financial statements, budgets, invoicing, payroll, multi-currency books, bank reconciliation, expense claims, timesheets and client payments all ship in the GPL-3.0 core, while Frappe Cloud hosting bills by compute resources rather than per user. The UX audit scores it 13/20 — users love the all-in-one scope, rate its customization above Odoo, and implementers report running 18+ client projects on it, with G2 at 4.5/5 for cost-effective SMB accounting. Releases keep coming: v16.60.0 shipped on 17 November 2026, so the free core is no museum piece.",
    "strengths": [
@@ -45,6 +32,16 @@
     "Usage-based hosting economics on Frappe Cloud — \"pay only for what you use, and not per user\" ($5/month shared sites, dedicated servers from $20/month)."
    ],
    "lacked": "The audit flags real taxes: v16 was called \"easily the buggiest software\", accounting reporting thins out beyond the minimal set, and documentation and navigation trail Odoo — budget patience or a partner for setup."
+  },
+  {
+   "slug": "axelor",
+   "whyHere": "Axelor posts the cleanest audit record in this ranking: the AGPLv3 Open Suite community edition self-hosts free with a complete accounting set — financial statements, invoicing, tax estimates, bank reconciliation, multi-currency — on top of a French low-code ERP/CRM platform. The UX audit scores it 13/20: audited users praise its flexibility and low-code customization and call it a credible open-source Odoo alternative, and no failures or red flags surfaced. Releases continue through 2026; the enterprise subscription, quoted from about €35 per user monthly in public catalogues, adds support and hosting.",
+   "strengths": [
+    "Complete accounting set in the free AGPLv3 edition — statements, invoicing, tax estimates, bank reconciliation, multi-currency.",
+    "Low-code studio in the open core lets firms reshape screens and workflows without a developer team; audited users call it a credible open-source Odoo alternative.",
+    "Active release cadence through 2026 with no UX failures or red flags surfaced."
+   ],
+   "lacked": "Independent user feedback is sparse next to the leaders, and enterprise pricing starts around €35 per user monthly, with the vendor's exact quote available only on request."
   }
  ],
  "apps": [
@@ -58,16 +55,6 @@
     "Continuous maintenance since 1998; version 5.17 is the current release line as of November 2026."
    ],
    "lacked": "The honest core demands manual work: bank sync is effectively broken for many users, who download statements by hand; the Android companion app is rough, with broken import and wrong export signs; and there are no classes, cost centers or bulk editing."
-  },
-  {
-   "slug": "frappe-books",
-   "whyHere": "Frappe Books is the gentlest on-ramp to proper double-entry bookkeeping: fully free open source under AGPL-3.0 with no subscriptions and no caps. The current edition is a self-hosted web app built on the Frappe Framework, covering quotations, invoices, payments, inventory with stock ledgers and FIFO valuation, and the standard profit-and-loss and balance-sheet reports. The UX audit ties it for the top score (15/20) — users call it the best free option for self-hosters, praise the intuitive interface, and find it easier to learn than ERPNext; no red flags surfaced beyond weak documentation and the absence of bank sync.",
-   "strengths": [
-    "Completely free open source (AGPL-3.0) with no subscriptions and no caps — audited users name it the best free option for self-hosters.",
-    "Double-entry ledger with quotations, invoices, payments, inventory (stock ledger, batches, FIFO valuation) and General Ledger, profit-and-loss and balance-sheet reports.",
-    "The current edition self-hosts on your own server via the Frappe Framework, with a phone layout installable from the browser."
-   ],
-   "lacked": "Documentation is weak per users and there is no bank sync; the original Electron desktop app reached end of life with its repository archived on 2 October 2026, so staying current means the self-hosted web edition."
   },
   {
    "slug": "erpnext",
@@ -108,32 +95,12 @@
     "Development resumed after the 2025 abandonment scare and kept receiving pushes through 2026."
    ],
    "lacked": "The self-hosting stack is overkill for a small server (MongoDB + MySQL + Redis), API documentation is \"severely lacking\", there is no standard bank connectivity, and the hosted cloud remains a \"coming soon\" promise."
-  },
-  {
-   "slug": "etendo",
-   "whyHere": "Etendo continues the classic Openbravo ERP under a team of its former engineers, and the inherited accounting core stays free: financial statements, invoicing, tax estimates, bank reconciliation and multi-currency books, delivered as composable bundles with releases through 2026. The UX audit scores it 11/20 — continuity and a migration path for stranded Openbravo users are the confirmed value, while independent user reviews remain essentially absent. Check each component's licence: inherited code stays under OBPL 1.1, but new FUTIT components ship under the more restrictive Etendo License 1.0.",
-   "strengths": [
-    "Actively maintained successor to classic Openbravo — statements, invoicing, tax estimates, bank reconciliation and multi-currency stay in the free core.",
-    "Run by the ERP's former engineers, offering continuity and a migration path for stranded Openbravo deployments.",
-    "Composable bundles let a firm install only the components it needs, with catalog releases through 2026."
-   ],
-   "lacked": "Licensing is split between OBPL 1.1 for inherited code and the restrictive Etendo License 1.0 for new components, commercial add-ons are quote-only, and independent user reviews are essentially absent."
-  },
-  {
-   "slug": "odoo",
-   "whyHere": "Odoo makes the list on capability, not honesty: the modular open-source ERP self-hosts free on the Community edition with CRM, inventory, invoicing and basic accounting, and audited users confirm a strong price-to-feature ratio across the app ecosystem (PCMag named it an Editors' Choice all-in-one). The UX audit scores it 12/20 with a structural caveat: the Community edition is hobbled by design — accounting localization and key workflows are Enterprise-only — configuration is called \"a nightmare\" with reports of deep post-implementation regret, and Community ships with no official support.",
-   "strengths": [
-    "Modular all-in-one (accounting, inventory, CRM, website) that self-hosts free on the Community edition, with a large app ecosystem.",
-    "Strong price-to-feature ratio versus SaaS rivals per audited users; PCMag Editors' Choice all-in-one pick.",
-    "A large partner network exists if you later outgrow the free edition and move to Enterprise."
-   ],
-   "lacked": "The free Community edition is hobbled by design — accounting localization and key workflows sit behind Enterprise — configuration is called \"a nightmare\", and Community users get no official support."
   }
  ],
  "faq": [
   {
    "q": "What is the best free open-source accounting software in 2026?",
-   "a": "For genuinely free double-entry accounting, GnuCash leads: GPL-licensed since 1998, complete small-business coverage in the free core, no paid tier or feature gates, and the top UX-audit score here (15/20). Frappe Books is the friendlier pick for freelancers and small firms — AGPL-3.0, self-hosted on your own server, easier to learn than ERPNext. ERPNext is the choice when the free core must cover a whole accounting department: budgets, payroll, multi-currency books, bank reconciliation and client payments all ship under GPL-3.0. All three earn their places precisely because the free core is the whole product."
+   "a": "For genuinely free double-entry accounting, GnuCash leads: GPL-licensed since 1998, complete small-business coverage in the free core, no paid tier or feature gates, and the top UX-audit score here (15/20). Axelor is the cleaner-audited community suite for mid-size firms. ERPNext is the choice when the free core must cover a whole accounting department: budgets, payroll, multi-currency books, bank reconciliation and client payments all ship under GPL-3.0. All three earn their places precisely because the free core is the whole product."
   },
   {
    "q": "How was this ranking put together?",
@@ -145,7 +112,7 @@
   },
   {
    "q": "Is Odoo Community really free for accounting?",
-   "a": "The Community edition is free and self-hostable, but it is limited by design: accounting localization and several key workflows are reserved for the paid Enterprise edition, so a usable accounting setup often means Enterprise pricing after all. Audited users also call configuration \"a nightmare\", and Community comes with no official support — self-service or a paid partner. Odoo stays on this list as a capable modular ERP, not as a straightforward free accounting department."
+   "a": "The Community edition is free and self-hostable, but its accounting is limited by design: full double-entry accounting — general ledger, bank reconciliation and financial reports — is reserved for the paid Enterprise edition, while Community ships invoicing only. That is why Odoo no longer sits in this ranking: a usable accounting setup means Enterprise pricing after all. Audited users also call configuration 'a nightmare', and Community comes with no official support — self-service or a paid partner."
   },
   {
    "q": "Which of these run fully offline on the desktop?",

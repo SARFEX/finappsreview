@@ -23433,8 +23433,8 @@
   "developer": "Frappe Technologies",
   "developerCountry": "India",
   "yearCreated": 2008,
-  "yearLatestRelease": null,
-  "latestVersion": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "v16.60.0",
   "status": "active",
   "audience": [
    "small business",
@@ -48864,8 +48864,7 @@
    "expenseTracking",
    "clientPayments",
    "taxEstimates",
-   "manualTransactions",
-   "timeTracking"
+   "manualTransactions"
   ],
   "cashflowForecast": "unknown",
   "e2eEncryption": "no",
@@ -53099,27 +53098,25 @@
   "slug": "frappe-books",
   "website": "https://frappebooks.com",
   "category": "business-accounting",
-  "descriptionShort": "Frappe Books is a free, open-source desktop accounting app for freelancers and small businesses on Windows, macOS, and Linux. It offers double-entry bookkeeping, invoices and quotations, payments, inventory, and standard reports (P&L, balance sheet) — fully offline on a local database. It is developed by Frappe Technologies, the team behind ERPNext.",
-  "descriptionLong": "Frappe Books is a free open-source application (the frappe/books repository was created in January 2018, AGPL-3.0 license) built on Electron + Vue.js that runs offline with a local database. Features include double-entry accounting with a chart of accounts and journal entries, professional invoices, quotations, purchase invoices, payments and returns with print templates and PDF export, inventory tracking (stock in/out), and reports — P&L, balance sheet, general ledger. The latest desktop release is v0.36.0 (November 2025); in 2026 the original repository was archived and development continued in a new frappe/frappe-books branch as a server-side module on Frappe Framework (v16.x releases, October 2026). Limitations: no cloud sync or multi-user access out of the box, and bank statement import (OFX/QIF) long remained a community request; the interface is English.",
+  "descriptionShort": "Frappe Books is a free, open-source accounting app for freelancers and small businesses, rebuilt on the Frappe Framework as a self-hosted web app after the original Electron desktop edition reached end of life in 2026. It offers double-entry bookkeeping, invoices and quotations, payments, inventory, and standard reports (P&L, balance sheet). It is developed by Frappe Technologies, the team behind ERPNext.",
+  "descriptionLong": "Frappe Books is a free open-source accounting application (AGPL-3.0) from Frappe Technologies. The original Electron/Vue desktop edition (frappe/books, latest release v0.36.0 in November 2025) reached end of life and its repository was archived on 2 October 2026; development continued as frappe/frappe-books, a server-side module on Frappe Framework (v16.x releases in October 2026) that runs on your own server and is used through a web browser. Features include double-entry accounting with a chart of accounts and journal entries, professional invoices, quotations, purchase invoices, payments and returns with print templates and PDF export, inventory tracking, and reports — P&L, balance sheet, general ledger. Because the current edition is a self-hosted web app rather than an offline desktop program, it needs a server deployment; the interface is English.",
   "pricingModel": "free",
   "priceDetails": "Free (open source, no subscriptions or paid plans)",
   "openSource": true,
   "license": "AGPL-3.0",
-  "sourceUrl": "https://github.com/frappe/books",
+  "sourceUrl": "https://github.com/frappe/frappe-books",
   "developer": "Frappe Technologies Pvt. Ltd.",
   "developerCountry": "India",
   "yearCreated": 2018,
   "yearLatestRelease": 2026,
-  "latestVersion": "v0.36.0",
+  "latestVersion": "16.1.1",
   "status": "active",
   "audience": [
    "small business",
    "freelancers"
   ],
   "platforms": [
-   "windows",
-   "macos",
-   "linux"
+   "web"
   ],
   "userScale": "unknown",
   "features": [
@@ -53127,13 +53124,12 @@
    "manualTransactions",
    "multiCurrency",
    "reportsAndCharts",
-   "financialStatements",
-   "offlineMode"
+   "financialStatements"
   ],
   "cashflowForecast": "no",
   "e2eEncryption": "no",
-  "deviceSync": "no",
-  "multiUser": "no",
+  "deviceSync": "yes",
+  "multiUser": "teams",
   "bankSync": "no",
   "integrations": null,
   "dataExport": "unknown",
@@ -108037,8 +108033,8 @@
   "developer": "Acclivity LLC (owned by Priority Software)",
   "developerCountry": "USA",
   "yearCreated": 1989,
-  "yearLatestRelease": null,
-  "latestVersion": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "Build 34 (r34.0.24, October 2026)",
   "status": "active",
   "audience": [
    "small business"
@@ -110032,8 +110028,7 @@
    "clientPayments",
    "reportsAndCharts",
    "manualTransactions",
-   "sharedAccess",
-   "timeTracking"
+   "sharedAccess"
   ],
   "cashflowForecast": "partly",
   "e2eEncryption": "unknown",
