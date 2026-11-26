@@ -35,7 +35,7 @@ const catsSrc = fs.readFileSync(path.join(root, "site", "src", "data", "categori
 const labelsBlock = catsSrc.match(/FEATURE_LABELS[^=]*=\s*\{([\s\S]*?)\n\}/);
 // ключи FEATURE_LABELS объявлены без кавычек (budgeting: 'Budgeting'), поэтому
 // ловим «слово:» внутри блока; значения-строки двоеточий не содержат
-const validFeatures = new Set([...(labelsBlock ? labelsBlock[1].matchAll(/([a-zA-Z]+)\s*:/g) : [])].map((m) => m[1]));
+const validFeatures = new Set([...(labelsBlock ? labelsBlock[1].matchAll(/([a-zA-Z0-9]+)\s*:/g) : [])].map((m) => m[1]));
 
 const bySlug = new Map(apps.map((a) => [a.slug, a]));
 const problems = [];

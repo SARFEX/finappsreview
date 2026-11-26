@@ -8,7 +8,6 @@
   "bakuraku",
   "dext",
   "veryfi",
-  "marginedge",
   "smart-receipts",
   "shoeboxed",
   "ramp",
@@ -84,16 +83,6 @@
    "lacked": "No ongoing free tier on the app — a 14-day trial, then $17.50-$19.99 per active user/month for 300 documents — plus a $500/month API Starter floor and a 10-line-item cap per document."
   },
   {
-   "slug": "marginedge",
-   "whyHere": "MarginEdge is the OCR-quality wildcard of this ranking: a human review layer catches machine errors, restaurant users confirm fewer mistakes than competitors, and App Store ratings sit at 4.9 across 754 reviews. Supplier invoices are digitized line by line from phone photos, feeding real-time dish costs and a daily P&L. It ranks fourth despite a partial feature match because this top's core purpose is accurate capture — and MarginEdge's is the best-verified in the pool — but it is a restaurant platform, not a general expense-report tool, and it prices accordingly.",
-   "strengths": [
-    "Human review layer catches OCR errors — fewer mistakes than competitors, confirmed by restaurant users",
-    "Supplier invoices digitized line by line feed real-time dish costing and a daily P&L",
-    "App Store 4.9 across 754 ratings; 2026 release on web, iOS, Android and iPadOS"
-   ],
-   "lacked": "$350 per location per month and a restaurant-only scope — there is no expense-report workflow for general teams."
-  },
-  {
    "slug": "smart-receipts",
    "whyHere": "Smart Receipts is the mobile-first free pick with the most loyal user base in the pool: 4.8 on the App Store across 13,000 ratings, a free tier that works without an account, and on-device data storage users explicitly praise. Receipt photos become categorized expenses grouped into folders and export as customizable PDF and CSV reports. It stays out of the top three because its OCR captures receipt totals only — line-item extraction is weak — and a recent update plus Pro paywall creep drew visible user backlash.",
    "strengths": [
@@ -135,7 +124,7 @@
   },
   {
    "slug": "bill-dock",
-   "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks ninth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
+   "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks eighth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
    "strengths": [
     "Photo-to-categorized-transaction workflow with ready expense reports and no manual entry",
     "Published tiers: Starter €9.90/month (10 scans), Pro €29.90/month (unlimited); 2026 release",
@@ -201,7 +190,7 @@
   },
   {
    "q": "How do receipt scanner apps work?",
-   "a": "You photograph, email or mail a receipt and the app's OCR extracts the merchant, date, amount and tax lines into a categorized expense that flows into a report. The strongest products add a verification layer on top of the machine reading: bakuraku's AI-OCR is tuned until users report near-zero corrections, Dext pairs 99% claimed accuracy with bank feeds from 11,500+ institutions, and Shoeboxed and MarginEdge put a human review step between the scanner and your books so errors are caught before they land."
+   "a": "You photograph, email or mail a receipt and the app's OCR extracts the merchant, date, amount and tax lines into a categorized expense that flows into a report. The strongest products add a verification layer on top of the machine reading: bakuraku's AI-OCR is tuned until users report near-zero corrections, Dext pairs 99% claimed accuracy with bank feeds from 11,500+ institutions, and Shoeboxed puts a human review step between the scanner and your books so errors are caught before they land."
   },
   {
    "q": "What is the best free receipt scanner app?",
@@ -209,11 +198,11 @@
   },
   {
    "q": "Are paid receipt scanners more accurate than free ones?",
-   "a": "Usually yes at the line-item level: the paid leaders in this ranking earn their fees on confirmed extraction depth — bakuraku's near-zero-correction AI-OCR, Dext's line items and tax breakdown on crumpled receipts, MarginEdge's human review that catches machine errors. Free tools like Smart Receipts cap extraction at receipt totals, which is fine for expense logs but not for itemized reconciliation."
+   "a": "Usually yes at the line-item level: the paid leaders in this ranking earn their fees on confirmed extraction depth — bakuraku's near-zero-correction AI-OCR, Dext's line items and tax breakdown on crumpled receipts. Free tools like Smart Receipts cap extraction at receipt totals, which is fine for expense logs but not for itemized reconciliation."
   },
   {
    "q": "Which receipt scanner should restaurants or paper-heavy businesses use?",
-   "a": "MarginEdge for restaurants — supplier invoices are digitized line by line with a human review layer, feeding real-time dish costs and a daily P&L, at $350 per location per month. For paper-heavy businesses elsewhere, Shoeboxed's prepaid Magic Envelope replaces scanning entirely: mail the receipts in, humans scan and categorize them, and the output is IRS-accepted."
+   "a": "No ranked pick is restaurant-specific: the restaurant-focused MarginEdge sits outside this ranking because its reports feed dish costing rather than expense reports. For paper-heavy businesses, Shoeboxed's prepaid Magic Envelope replaces scanning entirely: mail the receipts in, humans scan and categorize them, and the output is IRS-accepted."
   }
  ],
  "criteriaFeatures": [

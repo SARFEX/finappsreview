@@ -3,7 +3,7 @@
  "title": "Best Free Trading Platforms with Analytics 2026",
  "description": "Saxo, Moomoo and MetaTrader 5 lead the 2026 ranking of free trading platforms with portfolio analytics, re-ranked by the v3 methodology and a UX audit.",
  "intro": "A free trading platform with analytics has to clear a higher bar than a free charting toy or a paid terminal trial: it must cost nothing to run, connect you to real markets, and still deliver the analytical layer — portfolio analytics, reports and charting — that trading decisions rest on. This page filters the catalog for trading apps tagged portfolioAnalytics that run without a subscription, then adds research-round participants from neighboring categories — charting services, research platforms and multi-market brokers — that serve the same purpose.\n\nRanking follows the v3 methodology: purpose fit for free trading with analytics and charts (0-40), platform coverage (0-10), price honesty (0-15), liveness (0-10) and privacy (0-5), summed with a 0-20 UX audit score built from real user reports. Audit failures subtract from the score; systemic failures — stop-losses that do not fire, withdrawal delays — remove an app from the order entirely, and red flags demote an app below clean-audit tools.",
- "why": "The UX audit reshapes a ranking that used to be awards-and-ratings arithmetic: Webull — the previous leader — falls to the bottom of the order after an October 2025 futures outage with failed stop-losses and a $5/month inactivity fee arriving in 2026, Freedom Broker and NinjaTrader are excluded outright for withdrawal delays and an outage with failed stops, while the round's cleanest audits (StockCharts, Koyfin and Fusion Markets, 15/20) climb above every flagged rival. Saxo, Moomoo and MetaTrader 5 take the podium on purpose fit, platform coverage and price, with red flags deciding the 89-point tie: MetaTrader 5's crash reports in volatile markets and Moomoo's unanswered support requests sit below Saxo's clean record. Apps without an analytics capability (Investmate, ThinkTrader, FOREX.com, IG) stay out by the onbalance rule.",
+ "why": "The UX audit reshapes a ranking that used to be awards-and-ratings arithmetic: Webull — the previous leader — falls to the bottom of the order after an October 2025 futures outage with failed stop-losses and a $5/month inactivity fee arriving in 2026, Freedom Broker and NinjaTrader are excluded outright for withdrawal delays and an outage with failed stops, while the round's cleanest audits (Koyfin and Fusion Markets, 15/20) climb above every flagged rival. Saxo, Moomoo and MetaTrader 5 take the podium on purpose fit, platform coverage and price, with red flags deciding the 89-point tie: MetaTrader 5's crash reports in volatile markets and Moomoo's unanswered support requests sit below Saxo's clean record. Apps without an analytics capability (Investmate, ThinkTrader, FOREX.com, IG) stay out by the onbalance rule.",
  "order": [
   "saxo",
   "moomoo",
@@ -16,7 +16,6 @@
   "fusion-markets",
   "oanda",
   "koyfin",
-  "stockcharts",
   "webull",
   "alor"
  ],
@@ -164,16 +163,6 @@
    "lacked": "The free plan limits historical data depth and dashboards, paid plans start at $39 a month, and there is no trading execution."
   },
   {
-   "slug": "stockcharts",
-   "whyHere": "StockCharts shares the audit's top score (15/20): a respected technical-analysis toolset with SharpCharts and scans praised, and Trustpilot feedback described as overwhelmingly great customer experience. A free plan exists, but the audit notes the real value starts at the paid Basic tier ($19.95 a month). Web-only distribution and no trading execution place it at the bottom of the clean band.",
-   "strengths": [
-    "Audit's top score (15/20): SharpCharts and the scanning toolset praised; Trustpilot overwhelmingly positive",
-    "Respected technical-analysis service publishing ChartWatchers with well-known analysts",
-    "Free plan available with watchlists (ChartLists) and market scanners"
-   ],
-   "lacked": "The free plan is limited — full value needs the $19.95/month Basic tier — and there is no trading execution or mobile app."
-  },
-  {
    "slug": "webull",
    "whyHere": "Webull keeps real strengths — the only participant rated 4.6 or higher on both stores (App Store 4.7, Google Play 4.6 from 208,360 ratings), $0 commissions on stocks, ETFs and options, and desktop charting and watchlists the audit praises. But the same audit documents an October 2025 futures outage in which stop-losses failed and accounts were affected with reimbursement refused, support that stays silent, and a $5/month inactivity fee announced for 2026 despite the free claims. Those red flags demote the former leader below every clean-audit app in this ranking.",
    "strengths": [
@@ -201,7 +190,7 @@
   },
   {
    "q": "Which free platform has the best charts?",
-   "a": "TradingView is the reference: the audit confirms best-in-class web charting and a huge indicator ecosystem, backed by the ranking's highest store ratings (App Store 4.84, Google Play 4.8). The catch is the free plan — cut to 2 indicators and 1 chart per tab — so serious charting on $0 is cramped. StockCharts matches it on audit score (15/20) with SharpCharts and scanners, though its free plan is limited too, and MetaTrader 5 serves algo traders with MQL5 and free Expert Advisors."
+   "a": "TradingView is the reference: the audit confirms best-in-class web charting and a huge indicator ecosystem, backed by the ranking's highest store ratings (App Store 4.84, Google Play 4.8). The catch is the free plan — cut to 2 indicators and 1 chart per tab — so serious charting on $0 is cramped. MetaTrader 5 serves algo traders with MQL5 and free Expert Advisors."
   },
   {
    "q": "Which apps were removed from this ranking, and why?",
@@ -213,7 +202,7 @@
   },
   {
    "q": "What does 'free' actually cover on this page?",
-   "a": "The platform: every ranked app, terminal and its analytics run at $0, confirmed against the catalog's pricing data. Trading costs are separate and stated per entry — Saxo charges custody of 0.15%-0.09% a year by tier, TradeStation and tastytrade price options and futures per contract, Fusion Markets and OANDA run on spreads plus commission, and freemium analytics tools (TradingView, StockCharts, Koyfin) keep their real depth behind paid tiers."
+   "a": "The platform: every ranked app, terminal and its analytics run at $0, confirmed against the catalog's pricing data. Trading costs are separate and stated per entry — Saxo charges custody of 0.15%-0.09% a year by tier, TradeStation and tastytrade price options and futures per contract, Fusion Markets and OANDA run on spreads plus commission, and freemium analytics tools (TradingView, Koyfin) keep their real depth behind paid tiers."
   }
  ],
  "criteriaFeatures": [

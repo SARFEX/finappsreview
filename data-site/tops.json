@@ -1113,10 +1113,7 @@
    "homey",
    "roostermoney",
    "kiddie-kredit",
-   "modak",
-   "cashew",
-   "fudget",
-   "chronicle"
+   "modak"
   ],
   "top3": [
    {
@@ -1166,11 +1163,11 @@
    },
    {
     "q": "Which chore apps pay kids real money?",
-    "a": "Three apps in this ranking move real money under parental control: NatWest Rooster Money with a prepaid card for ages 6–17 in the UK (£1.99/month or £19.99/year, free for NatWest customers), Junio with a prepaid RuPay card in India (₹1 with Aadhaar verification), and Modak with a Visa debit card in the US on its free MoBasic tier — but Modak's banking service ends on or before December 15, 2026, so treat it as a wind-down, not an option. Homey records earnings as IOUs or transfers to a child's US bank account, and the rest keep money virtual: Gimi, Bankaroo, Kiddie Kredit and S'moresUp track balances and rewards, while Hunter Vault, Fortune City, Cashew, Fudget and Chronicle handle no money movement at all."
+    "a": "Three apps in this ranking move real money under parental control: NatWest Rooster Money with a prepaid card for ages 6–17 in the UK (£1.99/month or £19.99/year, free for NatWest customers), Junio with a prepaid RuPay card in India (₹1 with Aadhaar verification), and Modak with a Visa debit card in the US on its free MoBasic tier — but Modak's banking service ends on or before December 15, 2026, so treat it as a wind-down, not an option. Homey records earnings as IOUs or transfers to a child's US bank account, and the rest keep money virtual: Gimi, Bankaroo, Kiddie Kredit and S'moresUp track balances and rewards, while Hunter Vault and Fortune City handle no money movement at all."
    },
    {
     "q": "Do gamified finance apps actually work, or is the game layer a gimmick?",
-    "a": "The audit says it depends on the loop: Hunter Vault's XP and ranks genuinely motivate consistent logging, Fortune City keeps multi-year users tracking daily, and Gimi's chore loop keeps kids engaged — but the same audit documents gamification fatigue when the game gets in the way, which is exactly why Fortune City's gem gating and game-first redesign dropped it to sixth. If game layers feel childish to you, the tail of this ranking holds three non-gamified trackers with the strongest confirmed UX in the pool: Cashew (16/20), Fudget and Chronicle (15/20 each). Rewards-driven apps are the weakest bet: CRED, a bill-pay incumbent with coins, spins and scratch cards, stayed out of this ranking because users report hollow rewards in exchange for broad data demands."
+    "a": "The audit says it depends on the loop: Hunter Vault's XP and ranks genuinely motivate consistent logging, Fortune City keeps multi-year users tracking daily, and Gimi's chore loop keeps kids engaged — but the same audit documents gamification fatigue when the game gets in the way, which is exactly why Fortune City's gem gating and game-first redesign dropped it to sixth. If game layers feel childish to you, this ranking is the wrong shelf: every entry here keeps a game loop at its core, and plain trackers sit in the budgeting tops instead. Rewards-driven apps are the weakest bet: CRED, a bill-pay incumbent with coins, spins and scratch cards, stayed out of this ranking because users report hollow rewards in exchange for broad data demands."
    }
   ],
   "apps": [
@@ -1274,36 +1271,6 @@
      "MBX earned via steps and daily challenges, redeemable at a stated 100 MBX = $1.00; MoGold adds 2% cash back at $5.99/month"
     ],
     "lacked": "Banking ends on or before December 15, 2026 per the site's own banner — accounts close, so the app cannot be recommended as a new home for a family's money; MBX are not cash and not FDIC insured, past-due chores reportedly cannot be edited or deleted, and the UI confuses some parents into accidental fund adds."
-   },
-   {
-    "slug": "cashew",
-    "whyHere": "Cashew anchors the tail as the audit's best-confirmed app with no gamification at all: the open-source Flutter tracker scores 16/20 — the highest in the pool — because manual entry takes under a minute, the freemium is generous enough that premium features can be used free, and the tool is flexible with cloud sync, browser access and CSV import/export. It is listed here as a vetted non-game alternative for readers who tried game layers and bounced, and it ranks in the tail because its purpose fit for gamified personal finance is zero. Documented friction: confusing goal and budget setup, an app freeze after data export, unreliable debt and lending tracking, and a paywalled past-month budget breakdown.",
-    "strengths": [
-     "Highest confirmed UX in the pool (16/20): manual entry takes under a minute, easier than spreadsheets",
-     "Generous freemium: premium features free if you choose not to pay; Pro also offered at $1.49/month, $11.99/year or $19.99 lifetime",
-     "Proven with users: 4.9 on the App Store and 4.89 on Google Play across ~28,000 ratings; open-source with local data, sync and CSV import/export"
-    ],
-    "lacked": "No gamification — its purpose fit for this ranking is zero — plus confusing goal and budget setup, a freeze after data export, and unreliable debt and lending tracking."
-   },
-   {
-    "slug": "fudget",
-    "whyHere": "Fudget holds twelfth place as the minimalist alternative with no game layer: an ultra-simple income and expense planner from independent developer Danny Connell with no required registration, categories or syncing, a claimed 1.5 million+ downloads, and a 15/20 audit score confirming it is bare-bones and fast, gets straight to the point, and pairs five-star support with a reputation as a great first-budget tool. Its factor sum keeps it in the tail of a gamified ranking — purpose fit is zero — and its free tier is deliberately minimal, with multi-device sync, export and unlimited budgets behind Fudget Plus at $19.99/year.",
-    "strengths": [
-     "Bare-bones and fast: gets straight to the point; Fudget 2 is smoother still",
-     "Five-star support praised in store reviews; a great first-budget tool for a claimed 1.5M+ downloads",
-     "No registration, categories or syncing required; runs on iOS, Android, macOS and Windows"
-    ],
-    "lacked": "No gamification — its purpose fit for this ranking is zero — and multi-device sync, export and unlimited budgets sit behind the $19.99/year Pro paywall."
-   },
-   {
-    "slug": "chronicle",
-    "whyHere": "Chronicle finishes the ranking as the second non-gamified alternative: a bill and subscription organizer for Mac, iPhone and iPad from LittleFin whose 15/20 audit confirms persistent, timely reminders, a good monthly forecast and loyalty going back to users who started in 2014. It sits at the tail because bills-and-subscriptions tracking carries no gamification — purpose fit for this top is zero — and because the audit's one documented limitation compounds for growing households: it suits simpler financial lives and gets outgrown as needs grow. The Pro upgrade moved from a one-time purchase to an auto-renewable subscription at $14.99.",
-    "strengths": [
-     "Persistent, timely bill reminders praised in App Store reviews; a good monthly forecast and overview",
-     "Long-serving reliability: users since 2014 stay organized; 4.83 across ~3.9k App Store ratings",
-     "Covers Mac, iPhone and iPad; also included in Setapp"
-    ],
-    "lacked": "No gamification — its purpose fit for this ranking is zero — it suits simpler financial lives and gets outgrown as needs grow, and Chronicle Pro moved from one-time purchase to an auto-renewable $14.99 subscription."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -1343,10 +1310,7 @@
    "everydollar",
    "alzex-finance",
    "pocketguard",
-   "whizbudget",
-   "fudget",
-   "andromoney",
-   "money-manager-expense-budget"
+   "whizbudget"
   ],
   "top3": [
    {
@@ -1398,11 +1362,11 @@
    },
    {
     "q": "Are free debt payoff apps safe to use?",
-    "a": "The apps ranked here give you concrete, checkable choices about your data: Cashew is open source under GPL-3.0 and stores data on the device with no central server, Alzex Finance and Money Manager run fully offline, and EveryDollar's free plan needs no bank connection at all because everything is manual. The UX audit doubles as a trust check — it caught 2026 reports of unrequested or failed-trial charges at PocketGuard, months-long paid bank-sync failures at Wallet by BudgetBakers and the P2P lending fallout around SuiShouJi's company, all reasons those apps were demoted or excluded. This ranking checked features and pricing against official pages and catalog data — not security audits — so read each vendor's data policy before connecting a bank."
+    "a": "The apps ranked here give you concrete, checkable choices about your data: Cashew is open source under GPL-3.0 and stores data on the device with no central server, Alzex Finance runs fully offline, and EveryDollar's free plan needs no bank connection at all because everything is manual. The UX audit doubles as a trust check — it caught 2026 reports of unrequested or failed-trial charges at PocketGuard, months-long paid bank-sync failures at Wallet by BudgetBakers and the P2P lending fallout around SuiShouJi's company, all reasons those apps were demoted or excluded. This ranking checked features and pricing against official pages and catalog data — not security audits — so read each vendor's data policy before connecting a bank."
    },
    {
     "q": "What can you actually do without paying in these apps?",
-    "a": "More than the word 'free' usually promises, but with different limits. Cashew's free core covers budgets, debt and loan tracking and reports, with Pro at $1.49/month, $11.99/year or a one-time $19.99. EveryDollar's free tier is the full zero-based budget on manual entry, with no debt tooling. WhizBudget gives 2 accounts, 8 categories and 6 months of history before its €19.99 lifetime upgrade, and Alzex's catalog-listed free Home edition covers debts and loans — though the vendor's purchase page leads with trial-and-subscription pricing. PocketGuard is the one whose free-tier scope its own pages never state, while Fudget, AndroMoney and Money Manager stay free-with-limits budget ledgers rather than payoff planners."
+    "a": "More than the word 'free' usually promises, but with different limits. Cashew's free core covers budgets, debt and loan tracking and reports, with Pro at $1.49/month, $11.99/year or a one-time $19.99. EveryDollar's free tier is the full zero-based budget on manual entry, with no debt tooling. WhizBudget gives 2 accounts, 8 categories and 6 months of history before its €19.99 lifetime upgrade, and Alzex's catalog-listed free Home edition covers debts and loans — though the vendor's purchase page leads with trial-and-subscription pricing. PocketGuard is the one whose free-tier scope its own pages never state."
    }
   ],
   "relatedTops": [
@@ -1466,39 +1430,6 @@
      "Runs on Android, Windows and as a web app — desktop coverage unusual in a mobile-first category"
     ],
     "lacked": "Independent user feedback is nearly nonexistent — three Trustpilot reviews and no forum threads — and there are no bank connections (everything is manual), no iOS or macOS version, and no release year or store ratings in the catalog."
-   },
-   {
-    "slug": "fudget",
-    "whyHere": "Fudget is the minimalists' pick and the highest-ranked entry without a payoff planner: an ultra-simple income-and-expense planner from independent developer Danny Connell with no required registration, categories or syncing, running on iOS, Android, macOS and Windows. The audit is warm: bare-bones simplicity is loved, on-the-fly planning is fast, support gets five-star praise, and users returned to raise ratings after updates made the app faster and smoother. As a debt tool it is deliberately thin — its job in this ranking is the budget half: a strict, friction-free ledger that frees up cash for extra payments.",
-    "strengths": [
-     "Zero-friction planning: no registration, no required categories, no syncing — just income and expense lists",
-     "UX audit: users love the bare-bones speed and five-star support; some returned to raise ratings after performance updates",
-     "Four platforms — iOS, Android, macOS and Windows — with offline mode in the free core",
-     "Fudget Plus is $19.99/year or a monthly subscription; the free core stays usable indefinitely"
-    ],
-    "lacked": "There is no debt payoff feature at all — no payoff order, schedules or loan tracking — and the free core has no categories, sync or reporting, which the audit says users outgrow quickly once debts and budgets get complex."
-   },
-   {
-    "slug": "andromoney",
-    "whyHere": "AndroMoney is the reliable free logger of this ranking: a popular Android-first expense tracker (with an iOS version and a web app) covering accounts, budgets, custom fields, currency rates and detailed reports, free with ads or AndroMoney Pro for a one-time ~$3.99 on Android. The audit confirms the basics work: users recommend it as a reliable manual tracker, one got addicted to logging all expenses, Google Play reviews call it simple and effective, and support replies quickly. It ranks seventh because its budgeting depth is shallow next to the payoff planners — the audit's verdict is that it is fine as a free expense logger, not a debt planner.",
-    "strengths": [
-     "Free Android tracker with an iOS version and a web app; Pro is a one-time ~$3.99 purchase on Android — no subscription",
-     "UX audit: recommended as a reliable manual tracker — one user got addicted to logging all expenses; support replies quickly",
-     "Accounts, budgets, custom fields, multi-currency rates and detailed reports",
-     "Offline mode, with device-to-device cloud sync (including Dropbox and Google Drive) in the paid Pro version"
-    ],
-    "lacked": "Budgeting depth is weak versus the payoff planners — no payoff scheduling of any kind — and the audit flags problematic data transfer when moving to a new phone."
-   },
-   {
-    "slug": "money-manager-expense-budget",
-    "whyHere": "Money Manager (Realbyte) is the most-recommended offline tracker in this ranking's audit: Reddit users push it for privacy-conscious, no-bank-link budgeting, and the free version is generous, with most features usable. It keeps income and expense records in double-entry style, manages budgets, and shows daily statistics, on Android and iOS with roughly 459,000 ratings at 4.8 on both stores. It closes this ranking because it is a budget, not a payoff planner: no debt tools at all, the free tier plays loud ads after every entry, and the audit notes that manual-logging habits fade after weeks when no payoff goal pulls users forward.",
-    "strengths": [
-     "One of the most-recommended trackers on Reddit for offline, privacy-conscious budgeting, with a generous free version",
-     "4.8 on both the App Store and Google Play across roughly 459,000 ratings — the largest audited base in this ranking",
-     "Double-entry-style records, budgets and daily statistics on Android and iOS, with offline mode",
-     "The paid version removes ads and the free tier's 15-account limit"
-    ],
-    "lacked": "No debt payoff tooling whatsoever — the free tier plays loud ads after every entry, onboarding is not intuitive at first, and the audit watched users quit after weeks when the manual-logging habit faded."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -1529,7 +1460,6 @@
    "budget-board",
    "budgetpulse",
    "mydoh",
-   "atom-bank",
    "everydollar",
    "goodbudget",
    "pocketguard",
@@ -1685,16 +1615,6 @@
     "lacked": "The Smart Cash Card cannot be used for online shopping, task approvals are awkward and restrictive, and the catalog records no store ratings."
    },
    {
-    "slug": "atom-bank",
-    "whyHere": "Atom bank carries the best confirmed user experience of the entire ranking — an audit score of 17/20 with zero failures and zero red flags: the app is well laid out with good security (a near-perfect Trustpilot rating from about 22,000 reviews), account setup takes around 15 minutes with clear guidance at every step, and human advisors are actually reachable when problems occur. The UK's first app-only bank offers free accounts whose savings goals map onto this top's goals criterion. It ranks tenth rather than higher because it is a bank, not a budgeting tool — the feature card lists no budgeting capability.",
-    "strengths": [
-     "Best confirmed UX of the ranking: 17/20 audit, zero failures, zero red flags",
-     "Easy ~15-minute account setup with clear guidance; human advisors actually reachable",
-     "Near-perfect Trustpilot rating from about 22,000 reviews; free accounts with savings goals"
-    ],
-    "lacked": "It is a UK bank app with savings goals rather than a budgeting tool — no budgeting feature is on the card — and its reach figures are not published."
-   },
-   {
     "slug": "everydollar",
     "whyHere": "EveryDollar keeps a mid-table slot as the freemium zero-based pick: the free tier runs a complete zero-based budget on manual entry, with sinking funds and goal tracking included rather than paywalled, and the audit confirms the interface is simple and intuitive — many users run it for years and find it easier than YNAB. Premium, at $17.99/month or $79.99/year, adds linked accounts, and that is where the audit bites: duplicates, disconnects, once-a-day refreshes that skip weekends, login loops forcing password resets, and linked accounts deleted. Because the product is freemium with automation sold separately, it scores below the fully free tools on purpose and price.",
     "strengths": [
@@ -1775,7 +1695,6 @@
    "bakuraku",
    "dext",
    "veryfi",
-   "marginedge",
    "smart-receipts",
    "shoeboxed",
    "ramp",
@@ -1826,7 +1745,7 @@
    },
    {
     "q": "How do receipt scanner apps work?",
-    "a": "You photograph, email or mail a receipt and the app's OCR extracts the merchant, date, amount and tax lines into a categorized expense that flows into a report. The strongest products add a verification layer on top of the machine reading: bakuraku's AI-OCR is tuned until users report near-zero corrections, Dext pairs 99% claimed accuracy with bank feeds from 11,500+ institutions, and Shoeboxed and MarginEdge put a human review step between the scanner and your books so errors are caught before they land."
+    "a": "You photograph, email or mail a receipt and the app's OCR extracts the merchant, date, amount and tax lines into a categorized expense that flows into a report. The strongest products add a verification layer on top of the machine reading: bakuraku's AI-OCR is tuned until users report near-zero corrections, Dext pairs 99% claimed accuracy with bank feeds from 11,500+ institutions, and Shoeboxed puts a human review step between the scanner and your books so errors are caught before they land."
    },
    {
     "q": "What is the best free receipt scanner app?",
@@ -1834,11 +1753,11 @@
    },
    {
     "q": "Are paid receipt scanners more accurate than free ones?",
-    "a": "Usually yes at the line-item level: the paid leaders in this ranking earn their fees on confirmed extraction depth — bakuraku's near-zero-correction AI-OCR, Dext's line items and tax breakdown on crumpled receipts, MarginEdge's human review that catches machine errors. Free tools like Smart Receipts cap extraction at receipt totals, which is fine for expense logs but not for itemized reconciliation."
+    "a": "Usually yes at the line-item level: the paid leaders in this ranking earn their fees on confirmed extraction depth — bakuraku's near-zero-correction AI-OCR, Dext's line items and tax breakdown on crumpled receipts. Free tools like Smart Receipts cap extraction at receipt totals, which is fine for expense logs but not for itemized reconciliation."
    },
    {
     "q": "Which receipt scanner should restaurants or paper-heavy businesses use?",
-    "a": "MarginEdge for restaurants — supplier invoices are digitized line by line with a human review layer, feeding real-time dish costs and a daily P&L, at $350 per location per month. For paper-heavy businesses elsewhere, Shoeboxed's prepaid Magic Envelope replaces scanning entirely: mail the receipts in, humans scan and categorize them, and the output is IRS-accepted."
+    "a": "No ranked pick is restaurant-specific: the restaurant-focused MarginEdge sits outside this ranking because its reports feed dish costing rather than expense reports. For paper-heavy businesses, Shoeboxed's prepaid Magic Envelope replaces scanning entirely: mail the receipts in, humans scan and categorize them, and the output is IRS-accepted."
    }
   ],
   "apps": [
@@ -1871,16 +1790,6 @@
      "Receipts, invoices and bank statements recognized in any format, language and currency; the API's free tier covers 100 documents a month"
     ],
     "lacked": "No ongoing free tier on the app — a 14-day trial, then $17.50-$19.99 per active user/month for 300 documents — plus a $500/month API Starter floor and a 10-line-item cap per document."
-   },
-   {
-    "slug": "marginedge",
-    "whyHere": "MarginEdge is the OCR-quality wildcard of this ranking: a human review layer catches machine errors, restaurant users confirm fewer mistakes than competitors, and App Store ratings sit at 4.9 across 754 reviews. Supplier invoices are digitized line by line from phone photos, feeding real-time dish costs and a daily P&L. It ranks fourth despite a partial feature match because this top's core purpose is accurate capture — and MarginEdge's is the best-verified in the pool — but it is a restaurant platform, not a general expense-report tool, and it prices accordingly.",
-    "strengths": [
-     "Human review layer catches OCR errors — fewer mistakes than competitors, confirmed by restaurant users",
-     "Supplier invoices digitized line by line feed real-time dish costing and a daily P&L",
-     "App Store 4.9 across 754 ratings; 2026 release on web, iOS, Android and iPadOS"
-    ],
-    "lacked": "$350 per location per month and a restaurant-only scope — there is no expense-report workflow for general teams."
    },
    {
     "slug": "smart-receipts",
@@ -1924,7 +1833,7 @@
    },
    {
     "slug": "bill-dock",
-    "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks ninth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
+    "whyHere": "Bill.Dock turns a receipt photo into a categorized transaction and a ready-made expense report with no manual entry, targeting European freelancers and small businesses, and the catalog shows a 2026 release with published tiers from €9.90/month. It ranks eighth because it is the pool's unverified bet: the UX audit found no independent user feedback, so the advertised 95%+ extraction accuracy remains a marketing claim rather than a confirmed fact.",
     "strengths": [
      "Photo-to-categorized-transaction workflow with ready expense reports and no manual entry",
      "Published tiers: Starter €9.90/month (10 scans), Pro €29.90/month (unlimited); 2026 release",
@@ -2418,7 +2327,7 @@
    "pricingModel": "free",
    "category": "trading"
   },
-  "why": "The UX audit reshapes a ranking that used to be awards-and-ratings arithmetic: Webull — the previous leader — falls to the bottom of the order after an October 2025 futures outage with failed stop-losses and a $5/month inactivity fee arriving in 2026, Freedom Broker and NinjaTrader are excluded outright for withdrawal delays and an outage with failed stops, while the round's cleanest audits (StockCharts, Koyfin and Fusion Markets, 15/20) climb above every flagged rival. Saxo, Moomoo and MetaTrader 5 take the podium on purpose fit, platform coverage and price, with red flags deciding the 89-point tie: MetaTrader 5's crash reports in volatile markets and Moomoo's unanswered support requests sit below Saxo's clean record. Apps without an analytics capability (Investmate, ThinkTrader, FOREX.com, IG) stay out by the onbalance rule.",
+  "why": "The UX audit reshapes a ranking that used to be awards-and-ratings arithmetic: Webull — the previous leader — falls to the bottom of the order after an October 2025 futures outage with failed stop-losses and a $5/month inactivity fee arriving in 2026, Freedom Broker and NinjaTrader are excluded outright for withdrawal delays and an outage with failed stops, while the round's cleanest audits (Koyfin and Fusion Markets, 15/20) climb above every flagged rival. Saxo, Moomoo and MetaTrader 5 take the podium on purpose fit, platform coverage and price, with red flags deciding the 89-point tie: MetaTrader 5's crash reports in volatile markets and Moomoo's unanswered support requests sit below Saxo's clean record. Apps without an analytics capability (Investmate, ThinkTrader, FOREX.com, IG) stay out by the onbalance rule.",
   "intro": "A free trading platform with analytics has to clear a higher bar than a free charting toy or a paid terminal trial: it must cost nothing to run, connect you to real markets, and still deliver the analytical layer — portfolio analytics, reports and charting — that trading decisions rest on. This page filters the catalog for trading apps tagged portfolioAnalytics that run without a subscription, then adds research-round participants from neighboring categories — charting services, research platforms and multi-market brokers — that serve the same purpose.\n\nRanking follows the v3 methodology: purpose fit for free trading with analytics and charts (0-40), platform coverage (0-10), price honesty (0-15), liveness (0-10) and privacy (0-5), summed with a 0-20 UX audit score built from real user reports. Audit failures subtract from the score; systemic failures — stop-losses that do not fire, withdrawal delays — remove an app from the order entirely, and red flags demote an app below clean-audit tools.",
   "order": [
    "saxo",
@@ -2432,7 +2341,6 @@
    "fusion-markets",
    "oanda",
    "koyfin",
-   "stockcharts",
    "webull",
    "alor"
   ],
@@ -2475,7 +2383,7 @@
    },
    {
     "q": "Which free platform has the best charts?",
-    "a": "TradingView is the reference: the audit confirms best-in-class web charting and a huge indicator ecosystem, backed by the ranking's highest store ratings (App Store 4.84, Google Play 4.8). The catch is the free plan — cut to 2 indicators and 1 chart per tab — so serious charting on $0 is cramped. StockCharts matches it on audit score (15/20) with SharpCharts and scanners, though its free plan is limited too, and MetaTrader 5 serves algo traders with MQL5 and free Expert Advisors."
+    "a": "TradingView is the reference: the audit confirms best-in-class web charting and a huge indicator ecosystem, backed by the ranking's highest store ratings (App Store 4.84, Google Play 4.8). The catch is the free plan — cut to 2 indicators and 1 chart per tab — so serious charting on $0 is cramped. MetaTrader 5 serves algo traders with MQL5 and free Expert Advisors."
    },
    {
     "q": "Which apps were removed from this ranking, and why?",
@@ -2487,7 +2395,7 @@
    },
    {
     "q": "What does 'free' actually cover on this page?",
-    "a": "The platform: every ranked app, terminal and its analytics run at $0, confirmed against the catalog's pricing data. Trading costs are separate and stated per entry — Saxo charges custody of 0.15%-0.09% a year by tier, TradeStation and tastytrade price options and futures per contract, Fusion Markets and OANDA run on spreads plus commission, and freemium analytics tools (TradingView, StockCharts, Koyfin) keep their real depth behind paid tiers."
+    "a": "The platform: every ranked app, terminal and its analytics run at $0, confirmed against the catalog's pricing data. Trading costs are separate and stated per entry — Saxo charges custody of 0.15%-0.09% a year by tier, TradeStation and tastytrade price options and futures per contract, Fusion Markets and OANDA run on spreads plus commission, and freemium analytics tools (TradingView, Koyfin) keep their real depth behind paid tiers."
    }
   ],
   "apps": [
@@ -2600,16 +2508,6 @@
      "Covers stocks, ETFs, currencies and macro data; the developer claims more than half a million investors"
     ],
     "lacked": "The free plan limits historical data depth and dashboards, paid plans start at $39 a month, and there is no trading execution."
-   },
-   {
-    "slug": "stockcharts",
-    "whyHere": "StockCharts shares the audit's top score (15/20): a respected technical-analysis toolset with SharpCharts and scans praised, and Trustpilot feedback described as overwhelmingly great customer experience. A free plan exists, but the audit notes the real value starts at the paid Basic tier ($19.95 a month). Web-only distribution and no trading execution place it at the bottom of the clean band.",
-    "strengths": [
-     "Audit's top score (15/20): SharpCharts and the scanning toolset praised; Trustpilot overwhelmingly positive",
-     "Respected technical-analysis service publishing ChartWatchers with well-known analysts",
-     "Free plan available with watchlists (ChartLists) and market scanners"
-    ],
-    "lacked": "The free plan is limited — full value needs the $19.95/month Basic tier — and there is no trading execution or mobile app."
    },
    {
     "slug": "webull",
@@ -3170,7 +3068,7 @@
    "pricingModel": "freemium",
    "category": "invoicing"
   },
-  "why": "An invoice that grows out of logged hours is the core freelance workflow, so the ranking admits only freemium services that keep time tracking, invoicing and online client payments inside one product; missing any of the three means an app fails the formal criteria before scoring starts. The 2026 UX audit then reordered the field on real-user evidence: Invoicely lost its long-held first place after users reported invoice emails failing to deliver, account lockouts and charges that continued after cancellation, and Due was excluded as a dormant product with hourly billing no longer supported. Regional all-in-ones rose on the highest audited UX scores — Tiime and Abby are built for French entrepreneurs and Tellow for Dutch freelancers — while specialist trackers such as Desklog qualified by converting tracked time straight into invoices. The final order follows the audited UX score and the usefulness of each $0 tier, and all three leaders turn tracked hours into a client-ready invoice for free.",
+  "why": "An invoice that grows out of logged hours is the core freelance workflow, so the ranking admits only freemium services that keep time tracking, invoicing and online client payments inside one product; missing any of the three means an app fails the formal criteria before scoring starts. The 2026 UX audit then reordered the field on real-user evidence: Invoicely lost its long-held first place after users reported invoice emails failing to deliver, account lockouts and charges that continued after cancellation, and Due was excluded as a dormant product with hourly billing no longer supported. Regional all-in-ones rose on the highest audited UX scores — Tiime and Abby are built for French entrepreneurs and Tellow for Dutch freelancers. The final order follows the audited UX score and the usefulness of each $0 tier, and all three leaders turn tracked hours into a client-ready invoice for free.",
   "intro": "Freelancers bill by the hour, so the invoice has to grow straight out of the timesheet: this ranking looks for services where tracking time, issuing the invoice and collecting the payment happen inside one product instead of three. The formal gates are identical for every candidate — a freemium model with a usable free tier, time tracking, and online client payments — and an app that misses any one of them is out before scoring starts.\n\nThe v3 methodology scores purpose fit, platforms, price, liveness and privacy for up to 80 points, then adds up to 20 audited from real-user reports on review sites, app stores and forums. Where that audit shows a broken core flow — invoices that never reach the client, hour logs that cannot become invoices, a dormant product — the app leaves the ranking no matter how cheap its plans are.\n\nThe 2026 audit reshuffled the field: long-standing incumbents lost their places over undelivered invoice emails and dormant products, while regional all-in-ones entered on the highest audited UX scores. The free tiers below differ mainly in where they cut you off — by client, by user or by monthly document count — and the ranking follows those caps.",
   "order": [
    "avaza",
@@ -3180,11 +3078,8 @@
    "abby",
    "tellow",
    "bookipi",
-   "wave",
    "invoice-ninja",
-   "desklog",
-   "refrens",
-   "square-invoices"
+   "refrens"
   ],
   "top3": [
    {
@@ -3223,11 +3118,11 @@
   "faq": [
    {
     "q": "How do I turn tracked hours into an invoice?",
-    "a": "Track and bill in the same product, so billable hours never need retyping. Avaza converts timesheets into invoices and lets clients pay through its portal; Hiveage lists time tracking on its free plan and converts entries into invoices; Elorus pairs time tracking with invoicing and tax estimates; Desklog turns tracked time into billable entries automatically; Invoice Ninja includes time and expense tracking in both self-hosted and cloud editions."
+    "a": "Track and bill in the same product, so billable hours never need retyping. Avaza converts timesheets into invoices and lets clients pay through its portal; Hiveage lists time tracking on its free plan and converts entries into invoices; Elorus pairs time tracking with invoicing and tax estimates; Invoice Ninja includes time and expense tracking in both self-hosted and cloud editions."
    },
    {
     "q": "Which freelance invoicing app is completely free?",
-    "a": "Tiime's invoicing and electronic invoices are 100% free per independent reviews, and Abby keeps basic invoicing free for French micro-entrepreneurs. Wave's Starter plan is free with unlimited invoices, Hiveage's free plan covers unlimited invoices for up to 5 clients, and Desklog is free for up to 3 users. Every free tier cuts off somewhere, so check the caps before committing."
+    "a": "Tiime's invoicing and electronic invoices are 100% free per independent reviews, and Abby keeps basic invoicing free for French micro-entrepreneurs. Hiveage's free plan covers unlimited invoices for up to 5 clients. Every free tier cuts off somewhere, so check the caps before committing."
    },
    {
     "q": "Why is Invoicely no longer ranked first?",
@@ -3239,7 +3134,7 @@
    },
    {
     "q": "Can clients pay invoices online inside these apps?",
-    "a": "Most leaders support it: Avaza's client portal lets customers view and pay invoices and approve quotes, Hiveage routes payments through PayPal, Stripe, Square and Braintree, and Wave, Bookipi, Square Invoices and Refrens take card payments. Tiime and Abby list client payments among their features but are built for French entrepreneurs, while Tellow and Desklog focus on invoicing and tracking without a built-in client checkout."
+    "a": "Most leaders support it: Avaza's client portal lets customers view and pay invoices and approve quotes, Hiveage routes payments through PayPal, Stripe, Square and Braintree, and Bookipi and Refrens take card payments. Tiime and Abby list client payments among their features but are built for French entrepreneurs, and Tellow serves Dutch freelancers with payment links in every invoice."
    }
   ],
   "apps": [
@@ -3314,16 +3209,6 @@
     "lacked": "The free plan caps at 3 invoices per 30 days, UI redesigns are widely disliked, and there is no time tracking in the feature list."
    },
    {
-    "slug": "wave",
-    "whyHere": "Wave keeps invoicing, estimates and accounting free for micro-businesses and freelancers, with the paid Pro plan at $19/month adding automatic bank imports — research threads consistently name it the stable answer to free invoicing. The UX audit (12/20) confirms the free invoicing core is genuinely useful, but payment-processing trust incidents and near-absent support make users wary of running revenue through it.",
-    "strengths": [
-     "Free Starter plan with invoicing, estimates and accounting; bank sync available",
-     "1M–10M users, 2026 releases, owned by H&R Block with a US and Canada focus",
-     "UX audit 12/20: the free invoicing and accounting core is long loved by users"
-    ],
-    "lacked": "Support is slow or unreachable even for loyal multi-year users, some report held payments after incidents, and the feature list has no time tracking."
-   },
-   {
     "slug": "invoice-ninja",
     "whyHere": "Invoice Ninja is the open-deployment option: self-hosted for free, or a cloud free tier for up to 5 clients with invoices, estimates, recurring billing and time and expense tracking; paid cloud plans start at Ninja Pro $14/month ($140/year). The UX audit (10/20) confirms affordable, flexible self-hosting that pulled users over from pricier tools, but also a dated, clunky UI and email-sending problems.",
     "strengths": [
@@ -3334,16 +3219,6 @@
     "lacked": "The free self-hosted edition ships under the Elastic License v2 with brand removal behind payment, and users report a dated clunky UI plus email-sending problems."
    },
    {
-    "slug": "desklog",
-    "whyHere": "Desklog is an automatic time and activity tracker that logs time by project and task and converts tracked time into billable entries and invoices, free for up to 3 users. The UX audit (12/20) calls it exceptionally intuitive and notes active 2025–2026 maintenance fixing invoice counts and timeline export.",
-    "strengths": [
-     "Tracked time converts into billable entries and invoices; timesheets, screenshots and attendance are included",
-     "Free for up to 3 users; Business $3.5/user/month on annual billing; six platform builds including Linux",
-     "UX audit 12/20: exceptionally intuitive time tracking; actively maintained with 2025–2026 fixes"
-    ],
-    "lacked": "Almost no independent user discussion exists to corroborate the experience, and the feature list has no online client-payment acceptance."
-   },
-   {
     "slug": "refrens",
     "whyHere": "Refrens runs invoicing, payment collection, expenses and GST documents for freelancers and small businesses in India, with 150,000+ businesses on board. The UX audit (14/20) confirms the free tier is real — about 15 documents a month is enough for a few retainer clients — with fast, polished invoices and overwhelmingly positive Trustpilot feedback.",
     "strengths": [
@@ -3352,16 +3227,6 @@
      "UX audit 14/20: fast, polished invoice generation; Trustpilot overwhelmingly positive"
     ],
     "lacked": "No time tracking in the feature list, the free plan limits customization, and paid plans feel pricey for light users."
-   },
-   {
-    "slug": "square-invoices",
-    "whyHere": "Square Invoices gives freelancers a free invoicing and estimates tier where you pay only per-transaction fees (~2.9% + $0.30 online), backed by the Square ecosystem from Block. The UX audit (12/20) confirms the free tier is genuinely free with unlimited invoices, but Reddit repeatedly reports sudden account holds and frozen funds after sales spikes.",
-    "strengths": [
-     "Free tier with unlimited invoices, recurring invoices and reminders; well rated (~4.3 on Trustpilot, 4.8 on the App Store)",
-     "Card payments built in across web, iOS and Android; 1M–10M users",
-     "UX audit 12/20: convenient invoicing and payment flow for small businesses"
-    ],
-    "lacked": "No time tracking in the feature list, per-invoice fees feel high to some users, and sudden fund holds after sales spikes are a real payment-side risk."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -3652,12 +3517,8 @@
    "sage-intacct",
    "ifs-cloud",
    "oracle-fusion-cloud-erp",
-   "pigment",
-   "datarails",
    "cch-tagetik",
    "onestream",
-   "planfakt",
-   "centage",
    "prophix",
    "lucanet",
    "jedox"
@@ -3700,7 +3561,7 @@
   "faq": [
    {
     "q": "What is a good financial management system?",
-    "a": "One that covers the accounting core first — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation, the six-feature bar this ranking applies — and holds up in a real-user UX audit, not just in vendor marketing. The ERP-grade suites in this ranking (Workday Financial Management, Dynamics 365 Finance, Sage Intacct, IFS Cloud, Oracle Fusion Cloud ERP) clear the bar in full; planning-first platforms such as Pigment, Lucanet and PlanFact cover budgeting, forecasting and consolidation but not a transactional accounting core. The v3 score weights purpose fit, platforms, price transparency, release liveness and privacy, with a 0–20 UX factor from audited user feedback."
+    "a": "One that covers the accounting core first — financial statements, budgeting, multi-currency handling, cash-flow projection, tax estimates and bank reconciliation, the six-feature bar this ranking applies — and holds up in a real-user UX audit, not just in vendor marketing. The ERP-grade suites in this ranking (Workday Financial Management, Dynamics 365 Finance, Sage Intacct, IFS Cloud, Oracle Fusion Cloud ERP) clear the bar in full, as do the consolidation and planning platforms that cover all six features. The v3 score weights purpose fit, platforms, price transparency, release liveness and privacy, with a 0–20 UX factor from audited user feedback."
    },
    {
     "q": "What's the best financial reporting software for multi-entity companies?",
@@ -3708,7 +3569,7 @@
    },
    {
     "q": "What is the best corporate finance software for small business?",
-    "a": "None of the ERP suites here is built for small business — Workday, Dynamics 365 Finance, Oracle Fusion, Sage Intacct and IFS Cloud target midsize and large companies and are bought the enterprise way. The accessible picks in this ranking are PlanFact, from 2,050 ₽ per month with a payment calendar that warns of cash gaps in advance, and Centage, from $699 per month for budgeting and rolling forecasts. A company that needs only simple bookkeeping sits below this ranking's six-feature bar."
+    "a": "None of the ERP suites here is built for small business — Workday, Dynamics 365 Finance, Oracle Fusion, Sage Intacct and IFS Cloud target midsize and large companies and are bought the enterprise way. The planning and consolidation platforms in this ranking are likewise sold by quote or per-seat contracts. A company that needs only simple bookkeeping sits below this ranking's six-feature bar."
    },
    {
     "q": "How do you choose the right financial management tool for your business?",
@@ -3716,7 +3577,7 @@
    },
    {
     "q": "Which software is most used in finance?",
-    "a": "This ranking does not track install bases. At the ERP level of corporate finance, the flagship suites of Microsoft, Oracle, Workday and SAP dominate the conversation, and planning teams gravitate to Excel-native tools (Datarails, Vena) or modern planners (Pigment). The order on this page reflects the v3 sum of purpose fit, platforms, price transparency, liveness and privacy plus audited UX — not market share."
+    "a": "This ranking does not track install bases. At the ERP level of corporate finance, the flagship suites of Microsoft, Oracle, Workday and SAP dominate the conversation, and planning teams gravitate to Excel-native tools (Vena) or modern planners. The order on this page reflects the v3 sum of purpose fit, platforms, price transparency, liveness and privacy plus audited UX — not market share."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -3782,28 +3643,8 @@
     "lacked": "The audit records forced bundling (an SCM sale refused without finance software), reporting forced through FDI, clunky mobile sign-in and timecards, and pricing gated behind a price-list PDF (~$625/user/month list for the Financials core per the catalog card, unconfirmed by Oracle)."
    },
    {
-    "slug": "pigment",
-    "whyHere": "Pigment is the highest-ranked pure planning platform and one of the three confirmed UX leaders of this pool (14/20): auditors describe a modern, flexible planner that users say is winning over unhappy Anaplan customers, who rave about its flexibility and speed of change. The card shows multidimensional modelling, what-if scenarios, consolidation and dashboards for finance, sales and HR teams, positioned as a faster, more modern alternative to Anaplan, with the 2026 release current. It sits below the ERP suites because the card carries planning features rather than a transactional accounting core — no multi-currency, tax estimates or bank reconciliation on the feature list.",
-    "strengths": [
-     "Top-tier audited UX (14/20): users rave about flexibility and speed of change, and reviewers say it is winning over unhappy Anaplan customers",
-     "Multidimensional modelling with what-if scenarios, consolidation and dashboards for finance, sales and HR teams; AI assistant and shared access on the card",
-     "Current 2026 release; positioned as a faster, more modern alternative to Anaplan"
-    ],
-    "lacked": "Pricing is quote-only (contact sales), the card lacks multi-currency, tax estimates and bank reconciliation, and auditors note an Excel re-learning curve plus implementation effort that remains substantial."
-   },
-   {
-    "slug": "datarails",
-    "whyHere": "Datarails is the Excel-native route into this ranking: its FinanceOS runs on top of Excel, consolidating data from 600+ sources into planning, budgeting and reporting with an AI assistant (FP&A Genius), so the finance team keeps its familiar spreadsheets. The card matches five of the six criteria features (all but tax estimates) and adds bank reconciliation, subscription tracking, spend management and mobile apps. Auditors confirmed capable Excel-native reporting and consolidation, but the UX score (11/20) carries heavy complaints: admins and budget users call the UI awful and unintuitive, larger datasets run slow, support suffers rep turnover, and value is questioned at $34,000–$74,000 per year.",
-    "strengths": [
-     "Excel-native FinanceOS with consolidation from 600+ sources, planning, budgeting and reporting plus the FP&A Genius AI assistant",
-     "Five of six criteria features matched, with bank reconciliation, subscription tracking and spend management on the card; web plus iOS and Android apps",
-     "Auditors confirm capable Excel-native reporting and consolidation"
-    ],
-    "lacked": "Users call the UI awful and unintuitive, larger datasets run slow, support suffers rep turnover, and value is questioned at $34,000–$74,000 per year (some cite ~$100,000)."
-   },
-   {
     "slug": "cch-tagetik",
-    "whyHere": "CCH Tagetik takes eighth as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
+    "whyHere": "CCH Tagetik takes sixth as the Wolters Kluwer CPM platform: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax and analytics with its Ask AI assistant, matching all six criteria features including tax estimates and bank reconciliation. Auditors confirm a stable platform with strong consolidation capabilities and support praised by some G2 users. It ranks below the leaders because report creation is overly difficult — a six-year user calls it awful and would never implement again — and implementations and upgrades lean on external consultants, driving a high total cost of ownership; the record also shows no 2026 release, the weakest liveness signal in the top ten.",
     "strengths": [
      "All six criteria features matched, including tax estimates and bank reconciliation, with close, consolidation, ESG and statutory reporting in one platform",
      "Auditors confirm a stable platform with strong consolidation capabilities; support praised by some G2 users",
@@ -3820,26 +3661,6 @@
      "Vendor claims 1,900+ companies; AI assistant and shared access on the card"
     ],
     "lacked": "Implementations run long and consultant-dependent, the platform is not very intuitive with thin learning content, costs stay high below enterprise scale, and pricing is quote-only (~$700 for 10 users/month is a third-party starting point)."
-   },
-   {
-    "slug": "planfakt",
-    "whyHere": "PlanFact is the cleanest UX record in the pool — the only ranked app with zero user complaints in the audit (14/20): Russian users praise the payment calendar for warning of cash gaps in advance, report eliminating cash gaps over two years of use, and call support responsive and the interface intuitive. It automatically builds the three core management reports — cash flow, P&L and balance sheet — maintains a payment calendar and integrates with Russian banks, with published ruble pricing from 2,050 to 11,933 ₽ per month and an App Store rating of 4.38. It ranks mid-table because it covers management accounting and planning for small and mid-sized businesses, not the full accounting-suite bar: the card matches three of six criteria and carries no tax estimates or bank reconciliation.",
-    "strengths": [
-     "Zero complaints in the UX audit (14/20): the payment calendar warns of cash gaps in advance, and users report eliminating them over two years",
-     "Automatically builds cash flow, P&L and balance sheet; bank integrations and offline mode on the card; web plus Android and iOS apps",
-     "Published pricing from 2,050 to 11,933 ₽/month with 3/6/12/24-month terms; App Store rated 4.38"
-    ],
-    "lacked": "The card matches only three of the six criteria features — no tax estimates or bank reconciliation — and the product targets Russian SMBs with ruble-denominated pricing rather than multinational finance teams."
-   },
-   {
-    "slug": "centage",
-    "whyHere": "Centage ranks eleventh with the second-best audited UX (13/20): budgeting and forecasting automation is praised, and support and training get called responsive and strong. The card covers budgeting, rolling forecasts, workforce planning, multi-entity consolidation and board-ready reporting from $699 per month published. Auditors' reservations are practical rather than structural: getting data out to Excel is cumbersome and slow, report customization has limits such as collapsing rows, and initial setup takes time.",
-    "strengths": [
-     "Audited UX 13/20: budgeting and forecasting automation praised, support responsive and training strong",
-     "Published pricing from $699/month depending on the number of organizations, chart-of-accounts depth and users",
-     "Budgeting, rolling forecasts, workforce planning and multi-entity consolidation with board-ready reporting; four of six criteria matched"
-    ],
-    "lacked": "Getting data out to Excel is cumbersome and slow, report customization has limits (for example collapsing rows), setup takes time, and the card has no tax estimates or bank reconciliation."
    },
    {
     "slug": "prophix",
@@ -4131,7 +3952,7 @@
   "category": "payments",
   "criteria": {
    "features": [
-    "pTransfers"
+    "p2pTransfers"
    ],
    "pricingModel": "freemium",
    "category": "payments"
@@ -4614,14 +4435,14 @@
  {
   "slug": "top-best-multiuser-finance-apps",
   "title": "Best Budgeting Apps for Couples 2026: Actual Budget",
-  "description": "The best budgeting apps for couples in 2026 are Actual Budget, Monee and Tricount: free shared budgets and bill splitting that held up under a real-user UX audit.",
+  "description": "The best budgeting apps for couples in 2026 are Actual Budget, Monee and onbalance: free shared budgets that held up under a real-user UX audit.",
   "category": "personal-finance",
   "criteria": {
    "features": [
     "sharedAccess"
    ]
   },
-  "why": "This top exists for one catalog flag: sharedAccess — apps that more than one person can use as a household, couple or team — carried by 239 live apps across budgeting, expense splitting and family tracking. The v3 rerank adds a 0–20 UX score from a real-user audit on top of the pool breakdown, so products whose sharing is confirmed by couples — one synced budget file, a partner invite that works, six seats on one subscription — rank above apps whose sharing is only claimed on a marketing page. Documented failures and red flags move entries down or out, and the pick whose sharing is advertised but not user-confirmed sits last with that caveat spelled out.",
+  "why": "This top exists for one catalog flag: sharedAccess — apps that more than one person can use as a household, couple or team — carried by 239 live apps across budgeting, expense splitting and family tracking. The v3 rerank adds a 0–20 UX score from a real-user audit on top of the pool breakdown, so products whose sharing is confirmed by couples — one synced budget file, a partner invite that works, six seats on one subscription — rank above apps whose sharing is only claimed on a marketing page. Documented failures and red flags move entries down or out.",
   "intro": "Running money as a couple or a family is a different job from tracking your own spending: two people earn, spend and save against the same accounts, and a plan only holds if both partners see the same numbers at the same time. A shared-finance app replaces the argue-and-reconcile cycle with one live household budget — or, for pairs who keep their accounts separate, a clean ledger of who paid for what and who owes whom.\n\nThis ranking screens the catalog for one thing first: real shared access, meaning more than one person working with the same budget, envelopes or expense groups — a joint household budget, a partner invited onto one subscription, or a shared count of common expenses. Because the audience is two people, price fairness weighs heavily: a second seat or a second license should not double the bill, so free and one-time-purchase tools compete on equal terms with subscriptions. Platform coverage, an alive release cadence and privacy handling complete the formal criteria, and the top three's prices and sharing claims were re-verified on the vendors' own sites in November 2026.\n\nThe order is the v3 factor sum on a 0–100 scale: purpose fit for couples and families worth up to 40 points, then platforms, honest pricing, liveness and privacy from the catalog breakdown, plus a 0–20 score from a UX audit built on real user reviews that replaces the base estimate. Documented failures and red flags — frozen funds, paid sync that loses transactions, sharing claims that reviews contradict — push entries down or out of the ranking, and every claim in the write-ups below comes from the auditors or the vendors, never from us.",
   "order": [
    "actual-budget",
