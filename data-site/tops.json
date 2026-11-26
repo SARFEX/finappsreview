@@ -20,8 +20,12 @@
    "onbalance",
    "blueseer",
    "manager",
+   "turbocash",
    "pohoda",
-   "tallyprime"
+   "busy",
+   "tallyprime",
+   "accountedge",
+   "solar-accounts"
   ],
   "top3": [
    {
@@ -129,14 +133,34 @@
     "lacked": "Updates ship untested and have broken submitted reports with no acknowledgement or diffs from the developer, and the UI demands patience with redundant steps and a steep learning curve."
    },
    {
+    "slug": "turbocash",
+    "whyHere": "TurboCASH joins the ranking as the veteran free desktop ledger: a double-entry package developed since the mid-1980s in South Africa, distributed under the GNU GPL with a supported premium version around $200 a year. It runs locally on Windows with a general ledger, cash book, inventory, debtors, creditors and invoicing, and the interface is translated into 17 languages. The UX audit scores it 12/20: the local-first model is unambiguous, with data export and no vendor cloud in the loop, but the single-platform Windows footprint and the age of the interface keep it below the cross-platform free leaders.",
+    "strengths": [
+     "Free under the GNU GPL; the company file stays on the local Windows machine",
+     "Full small-business set: ledger, cash book, inventory, debtors, creditors, invoicing",
+     "Interface translated into 17 languages; data export supported"
+    ],
+    "lacked": "Windows only, so Mac and Linux businesses are out; Interface and workflow feel dated next to the modern desktop ledgers above it."
+   },
+   {
     "slug": "pohoda",
-    "whyHere": "POHODA holds sixth as the Czech desktop suite: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection in one Windows program that runs fully offline, with multi-currency ledgers and one-time licenses per workstation (Mini from 2,980 Kč excluding VAT as of 1 September 2026). Users confirm it suits everyone from VAT non-payers to large firms and that updates are regular. The audit keeps it off the podium: support is unreachable even for VIP-contract holders, and contract and licence terms change annually mid-year.",
+    "whyHere": "POHODA holds seventh as the Czech desktop suite: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection in one Windows program that runs fully offline, with multi-currency ledgers and one-time licenses per workstation (Mini from 2,980 Kč excluding VAT as of 1 September 2026). Users confirm it suits everyone from VAT non-payers to large firms and that updates are regular. The audit keeps it off the podium: support is unreachable even for VIP-contract holders, and contract and licence terms change annually mid-year.",
     "strengths": [
      "One program covers bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows",
      "One-time licenses per workstation (Mini from 2,980 Kč excl. VAT as of 1 September 2026); serves everyone from VAT non-payers to large firms per users",
      "Established install base in the Czech Republic and Slovakia with regular updates"
     ],
     "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
+   },
+   {
+    "slug": "busy",
+    "whyHere": "BUSY enters as the India-focused desktop option: accounting, GST billing and inventory for micro, small and medium businesses, sold through partners in Basic, Standard and Enterprise editions with an optional BUSY Online cloud tier and an Android app. The desktop editions work without the internet with data on the local machine, and the UX audit (12/20) confirms the GST and inventory workflows are repeatedly described as easy for daily operations. It sits below the free leaders because the interface reads old-fashioned in recent reviews and heavy datasets bring slowdowns, runtime errors and report mismatches, with support and refund complaints as red flags.",
+    "strengths": [
+     "GST-ready billing, inventory and multi-company accounting confirmed in 2025-2026 reviews",
+     "Desktop editions run locally without the internet; Android companion app available",
+     "One-time Basic licensing from about 7,200 INR for a single user"
+    ],
+    "lacked": "Dated, visually busy interface and limited banking integration; Heavy-data instability and repeated support/refund complaints in the audit."
    },
    {
     "slug": "tallyprime",
@@ -147,6 +171,26 @@
      "Full Indian statutory coverage: GST, e-invoicing, inventory, payroll and reporting down to the balance sheet"
     ],
     "lacked": "Windows only, the annual TSS fee is required for updates, remote access and support, and multi-user Gold plus cloud or mobile hosting cost extra."
+   },
+   {
+    "slug": "accountedge",
+    "whyHere": "AccountEdge joins as the North American desktop suite: AccountEdge Pro keeps the company file on a local Mac or Windows machine and covers sales, purchases, banking, payroll, inventory and time tracking, with Connect and Hosted add-ons for access away from the office. The audit scores the experience 12/20 and the platform spread is the widest of the new entries, but the pricing model pulls it down the order: Pro runs $20 a month, the two-user Network Edition $30, and Hosted $50 per user, so a business pays subscription rates for what the free desktop leaders above deliver without a recurring bill.",
+    "strengths": [
+     "Local company file on Mac and Windows with payroll, inventory and time tracking included",
+     "Widest platform spread of the new entries: Windows, macOS, iOS and web access",
+     "Data export supported; optional Connect/Hosted for remote access"
+    ],
+    "lacked": "Subscription pricing ($20-50 a month) against free desktop rivals; No store ratings in the catalog and no end-to-end encryption claim."
+   },
+   {
+    "slug": "solar-accounts",
+    "whyHere": "Solar Accounts closes the ranking as the UK small-business option with the most caveated offline story. It offers simple double-entry accounting with MTD VAT support, invoicing, bank statement imports and foreign-currency invoices, and the current version can store data only on the user's computer. The UX audit scores it 9/20, the lowest here: the legacy offline desktop edition is 32-bit, unmaintained and will not run on newer macOS, while the current offline mode still requires a login and an active subscription at 11 to 25 pounds a month. The books can stay local, but the offline path is fragmented in a way the entries above avoid.",
+    "strengths": [
+     "Simple double-entry accounting with MTD VAT, invoicing and foreign-currency support",
+     "Current version can keep data only on the user's own computer",
+     "Long-term users describe it as easy for small-business bookkeeping"
+    ],
+    "lacked": "Offline mode still needs a login and an active subscription; Legacy offline desktop edition is abandoned and incompatible with newer macOS."
    }
   ],
   "relatedTops": [
@@ -191,6 +235,7 @@
    "kmymoney",
    "skrooge",
    "fingrom",
+   "paisa",
    "tally",
    "flowgraph",
    "money-manager-expense-budget",
@@ -325,8 +370,18 @@
     "lacked": "No independent user reviews or store ratings exist yet to confirm the experience, and the catalog lists no bank statement import."
    },
    {
+    "slug": "paisa",
+    "whyHere": "Paisa joins the ranking as the plain-text option with a friendly face: a free open-source personal finance manager built on double-entry ledger files, where the data stays with the user as readable text and the app adds dashboards, budgets, asset price tracking and tax reports on top. The UX audit scores it 13/20, level with the solid mid-table entries, and the feature card is broad for a free tracker: budgeting, goals, investment tracking, portfolio analytics and multi-currency in one local toolset. It sits below the desktop veterans because the interface is a locally served web UI rather than native apps, so the platform factor is the weakest in this part of the table.",
+    "strengths": [
+     "Free and open source; finances live in plain-text ledger files the user owns",
+     "Budgets, goals, investment tracking and tax reports beyond plain expense logging",
+     "Multi-currency accounts with data export"
+    ],
+    "lacked": "Local web interface instead of native desktop or mobile apps; Ledger-file model asks more setup patience than tap-and-go trackers."
+   },
+   {
     "slug": "tally",
-    "whyHere": "Tally takes eighth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
+    "whyHere": "Tally takes ninth as the minimalist Android option built around its slogan of one tap per expense: every ledger carries its own account and its own currency, bill reminders and simple reports ride on top, and the whole thing works without internet and without an account. It is completely free with no ads or purchases, licensed permissively under MIT and listed on F-Droid. The audit surfaced only that listing — no third-party reviews — so its experience score sits at the neutral base.",
     "strengths": [
      "Completely free with no ads or purchases; permissive MIT license and an F-Droid listing",
      "Offline-only Android tracking with no account; one tap per expense and per-ledger currencies",
@@ -336,7 +391,7 @@
    },
    {
     "slug": "flowgraph",
-    "whyHere": "FlowGraph takes ninth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+    "whyHere": "FlowGraph takes tenth as the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
     "strengths": [
      "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
      "Data stored only on the device; no bank connections",
@@ -346,7 +401,7 @@
    },
    {
     "slug": "money-manager-expense-budget",
-    "whyHere": "Money Manager Expense & Budget enters at tenth as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
+    "whyHere": "Money Manager Expense & Budget enters at eleventh as the most-confirmed mobile tracker in the audit: five- and six-year users call it intuitive, it holds 4.8/5 on both the App Store and Google Play with the catalog counting about 459K ratings, and its clean offline-first tracking is praised on Reddit. Realbyte's double-entry, bookkeeping-style structure and dense reporting make the free version a genuine daily ledger, and a 2026 privacy analysis found it collects no user data. It ranks below the fully free apps because the free tier plays loud intrusive ads after every entry, and recurring payments cannot be edited once set.",
     "strengths": [
      "Strongest confirmed mobile record here: 4.8/5 on both major stores with roughly 459K ratings in the catalog",
      "Offline-first manual tracking with dense double-entry reporting; collects no user data per a 2026 privacy analysis",
@@ -356,7 +411,7 @@
    },
    {
     "slug": "andromoney",
-    "whyHere": "AndroMoney takes eleventh as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+    "whyHere": "AndroMoney takes twelfth as one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
     "strengths": [
      "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
      "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
@@ -2833,14 +2888,21 @@
    "cashew",
    "outflow",
    "bills-io",
+   "subsee",
+   "subfind",
+   "subtle",
+   "subtrack",
    "outlayr",
    "vento",
    "finny",
+   "resubs",
    "managesubs",
    "cashjot",
    "subsmind",
+   "recur",
    "bobby",
-   "duezen"
+   "duezen",
+   "subless"
   ],
   "top3": [
    {
@@ -2885,7 +2947,7 @@
    },
    {
     "q": "Which offline subscription trackers work on Android?",
-    "a": "Four of the eleven: Cashew (Android, iOS and the web — the ranking's sole web build), Outlayr, Vento and ManageSubs, all with manual entry and local storage. The rest of the ranking is Apple-side: Outflow, Bills io, Bobby, CashJot, Subsmind and DueZen are iPhone-first, with Outflow and Bills io also on iPad and Mac."
+    "a": "Four of the eleven: Cashew (Android, iOS and the web — the ranking's sole web build), Outlayr, Vento and ManageSubs, all with manual entry and local storage. The rest of the ranking is Apple-side: Outflow, Bills io, Bobby, CashJot, Subsmind, DueZen, Recur and SubLess are iPhone-first, Subsee and Subtle cover the Apple ecosystem, with Outflow and Bills io also on iPad and Mac."
    },
    {
     "q": "Are offline subscription trackers safe to use?",
@@ -2928,8 +2990,48 @@
     "lacked": "The user base is tiny (34 ratings), so long-term reliability is unproven, and the company's web product prices households separately at $6.99 per group per month — a different, costlier model than the phone app's ladder."
    },
    {
+    "slug": "subsee",
+    "whyHere": "Subsee is the strongest of the new Apple-only entries on confirmed experience: a private tracker for iPhone, iPad and Mac that collects recurring payments, trials and contracts, shows monthly and yearly totals and reminds before renewals, with no bank connection and no logins. The audit scores it 12/20 on a sustained 4.4 rating across 117 App Store ratings and a release history still active in 2026, six years after launch. Manual entry is the trade-off: nothing scans statements or detects charges automatically, so the list is only as complete as the user's own entries.",
+    "strengths": [
+     "Sustained 4.4 App Store rating from 117 ratings; still updated in 2026",
+     "No bank connection and no account; data stays on Apple devices",
+     "Covers trials and contracts alongside ordinary subscriptions"
+    ],
+    "lacked": "Manual entry only, with no statement scanning or auto-detection; Recent written reviews verifying reminder reliability are thin."
+   },
+   {
+    "slug": "subfind",
+    "whyHere": "SubFind joins on breadth: it is the only new entry spanning iPhone, iPad, Mac and Android, and it finds recurring charges by scanning bank statements in PDF or CSV form without asking for a bank login. Monthly and yearly spending views and renewal reminders round out the feature card, and the catalog records a 4.8 App Store and 4.4 Google Play rating. The audit holds it at 10/20 because the written review base is too thin to confirm the scanning and reminder experience in practice, and the weekly Pro option at $9.99 is an expensive way to pay for a tracker if selected carelessly.",
+    "strengths": [
+     "Widest platform spread of the new entries: iOS, iPadOS, macOS and Android",
+     "Finds subscriptions from PDF/CSV statements without a bank login",
+     "4.8 App Store and 4.4 Google Play ratings in the catalog"
+    ],
+    "lacked": "Thin written review base; scanning and reminders unverified by users; Weekly Pro pricing annualizes to a very high cost."
+   },
+   {
+    "slug": "subtle",
+    "whyHere": "Subtle enters as the privacy-first Apple tracker from NorthStudio: subscription data stays on the device with sync through the user's own encrypted iCloud, and it recognizes subscriptions from screenshots on-device against a catalog of 256 services, with step-by-step cancellation guides for each. The privacy factor is the best of the new entries, with end-to-end encrypted sync and data export. The audit scores the experience 9/20, though: the free tier stops at three subscriptions, and the one substantive written review calls the concept fantastic but the Pro pricing ridiculously expensive, so the paywall arrives before the tracker proves itself.",
+    "strengths": [
+     "On-device data with sync through the user's own encrypted iCloud",
+     "Screenshot recognition runs on-device; 256-service catalog with cancellation guides",
+     "Data export supported"
+    ],
+    "lacked": "Free tier caps at three subscriptions before the paywall; Pro pricing criticized as expensive in the available written review."
+   },
+   {
+    "slug": "subtrack",
+    "whyHere": "Subtrack brings the deepest review base of the new entries: an independent-developer tracker for iPhone, iPad and Mac with a catalog of 300-plus ready-made services, due-date reminders, iCloud sync and Siri answers about upcoming payments, with no registration and no personal data collection. Users praise the interface and reminders across 193 App Store ratings averaging about 4.5, and the Pro unlock is a one-time $8.99 rather than a subscription. The audit scores it 12/20 because the same review base carries recurring crash reports and sync complaints, including data deleting itself, even though recent releases shipped reliability fixes.",
+    "strengths": [
+     "193 App Store ratings averaging about 4.5; interface and reminders praised",
+     "One-time $8.99 Pro unlock instead of a tracker subscription",
+     "300-plus service catalog, iCloud sync and Siri dues checks"
+    ],
+    "lacked": "Recurring crash reports in the audit, including a mark-as-paid crash; Sync and data-loss complaints across reviews."
+   },
+   {
     "slug": "outlayr",
-    "whyHere": "Outlayr holds fourth place as the open-source pick with the best privacy factor in the pool (3.5/5). An open-source app that tracks expenses, budgets and subscriptions, it captures a purchase in one sentence — typed, spoken or scanned from a receipt — and enters subscriptions and paychecks by itself on the day they fall due. Offline use is native; sync and an account are both optional, and the free plan carries no advertising. The Pro ladder is public: $7.99/month, $49.99/year or a $129.99 lifetime. The audit found no independent user reviews of it anywhere — too new and small to have accumulated any — so its 10/20 base UX stands unverified, and that missing real-world record is exactly what keeps it under the confirmed apps above.",
+    "whyHere": "Outlayr holds eighth place as the open-source pick with the best privacy factor in the pool (3.5/5). An open-source app that tracks expenses, budgets and subscriptions, it captures a purchase in one sentence — typed, spoken or scanned from a receipt — and enters subscriptions and paychecks by itself on the day they fall due. Offline use is native; sync and an account are both optional, and the free plan carries no advertising. The Pro ladder is public: $7.99/month, $49.99/year or a $129.99 lifetime. The audit found no independent user reviews of it anywhere — too new and small to have accumulated any — so its 10/20 base UX stands unverified, and that missing real-world record is exactly what keeps it under the confirmed apps above.",
     "strengths": [
      "Open source, with one-sentence, voice and receipt-scan entry plus automatic scheduled entry for subscriptions and paychecks",
      "Offline-native, with sync and an account both optional; the free plan shows no advertising and the pool's best privacy factor (3.5/5)",
@@ -2956,6 +3058,16 @@
      "Account optional, no bank connections; 150+ currencies; free core with one-time Pro buys of $3.49 and $24.99"
     ],
     "lacked": "The automation core is inconsistent — Apple Pay auto-recording misses regularly — rating popups and AI-slop ads erode goodwill, and subscription tracking rides second to an expense-first design."
+   },
+   {
+    "slug": "resubs",
+    "whyHere": "ReSubs joins as the cross-platform manual tracker: iOS and Android apps that keep data on the device with no bank access, adding subscriptions by hand, from a 461-service catalog, by CSV import, receipt photos or Gmail scanning, with renewal reminders and a payment calendar. The audit scores it 11/20: it is mentioned positively in Android and Mac tracker threads, but the free tier reportedly limits how many subscriptions can be tracked and much of the visible buzz comes from developer giveaways rather than long-term users. Premium runs to a $49.99 lifetime option, with weekly and monthly tiers in between.",
+    "strengths": [
+     "Runs on both Android and iOS with on-device data and no bank access",
+     "461-service catalog plus CSV, receipt-photo and Gmail import paths",
+     "Mentioned positively in community tracker threads"
+    ],
+    "lacked": "Free tier reportedly limits the number of tracked subscriptions; Review buzz leans on developer giveaways; one editor was unimpressed."
    },
    {
     "slug": "managesubs",
@@ -2988,6 +3100,16 @@
     "lacked": "No independent user reviews exist on record, a rival roundup reports weekly pricing that contradicts the advertised plans, and the card offers no budgets, goals or multi-currency."
    },
    {
+    "slug": "recur",
+    "whyHere": "Recur enters near the foot of the ranking as the iPhone-only quiet ledger: a billing calendar with monthly-load reports, price history and renewal reminders, plus Smart Add recognition from screenshots and emails processed on the device itself. The full version is a one-time $4.99 with no tracker subscription, and the privacy card is strong. The audit scores the experience 8/20, the lowest of the new entries: users like the design and concept, but the review base carries iCloud sync failures, a report of entered data disappearing and a crash when enabling the renewal notification toggle, which the developer says were addressed in fixes.",
+    "strengths": [
+     "One-time $4.99 full version; no subscription for the tracker itself",
+     "On-device Smart Add recognition from screenshots and emails",
+     "Billing calendar with price history and monthly-load reports"
+    ],
+    "lacked": "iCloud sync failures and a data-disappearing report in the audit; Crash reported on the renewal notification toggle; iPhone only."
+   },
+   {
     "slug": "bobby",
     "whyHere": "Bobby is the beloved minimalist iPhone subscription tracker — 4.75 stars across 8,029 App Store ratings and CNBC Select's 'Best free service' pick — with a tidy interface users praise as seamless, manual entries stored on the device or in your own iCloud, no bank connections, and Pro sold as one-time unlocks of $0.99–$2.99 (the All-in-one Pack v2 tops the list at $2.99). The audit confirms the pleasant core experience but drops it to the tail: reminder notifications repeatedly stopped arriving, including for paying Pro users, with a December 2025 patch targeting consistency, and the free tier caps at 5 subscriptions while basics like iCloud sync and dark mode are paywalled. It keeps a place because the core tracking is real, proven and loved — but in an offline tracker, a reminder that may not fire is a flaw you should know up front.",
     "strengths": [
@@ -3006,6 +3128,16 @@
      "Bills, subscriptions, budget and savings goals combined in one iPhone app"
     ],
     "lacked": "Only self-promotional content exists on record — no independent user reviews — so the offline behavior and pricing claims are unverified, the store base is a single 5.0 rating, and it is iPhone-only."
+   },
+   {
+    "slug": "subless",
+    "whyHere": "SubLess closes the ranking as the least-verified new entry: an iPhone subscription manager that lists recurring charges and renewal dates, reminds before each charge and offers AI import from bank statements and Apple screenshots, a savings tracker and a payment calendar, positioned against forgotten subscriptions. The privacy claim is clear, with data kept local and in the user's iCloud. The audit could find no independent user reviews to confirm the reminders or the AI import, so the experience score stays at a neutral 10/20, and the free tier caps tracking at five subscriptions with AI import and advanced analytics behind Premium at $2.99 a month or $24.99 lifetime.",
+    "strengths": [
+     "Clear local/iCloud privacy positioning with no bank connection",
+     "AI import from statements and screenshots; savings tracker included",
+     "Lifetime Premium option at $24.99 alongside monthly and yearly tiers"
+    ],
+    "lacked": "No independent user reviews found to verify reminders or AI import; Free tier caps at five subscriptions; iPhone only."
    }
   ],
   "lastUpdated": "2026-11-27",
