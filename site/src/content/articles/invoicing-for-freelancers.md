@@ -5,7 +5,7 @@ date: "2026-11-07"
 keywords: ["invoicing service","freelance invoicing","invoice for freelancers","time tracking and invoicing","accept client payments"]
 ---
 
-An invoice is a freelancer's main accounting document — and the thing most likely to slow down your money: companies won't pay without a number, date, and details. The catalog lists 148 invoicing services out of 2,212 apps, all gathered in the [invoicing category](/category/invoicing/). Below, five filters separate a working tool from a storefront.
+An invoice is a freelancer's main accounting document — and the thing most likely to slow down your money: companies won't pay without a number, date, and details. The catalog lists 148 invoicing services out of 2,216 apps, all gathered in the [invoicing category](/category/invoicing/). Below, five filters separate a working tool from a storefront.
 
 ## When an invoice is mandatory: companies and foreign clients
 

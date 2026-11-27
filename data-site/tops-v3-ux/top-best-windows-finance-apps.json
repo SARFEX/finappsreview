@@ -1,0 +1,162 @@
+{
+  "slug": "top-best-windows-finance-apps",
+  "apps": [
+    {
+      "slug": "actual-budget",
+      "uxScore": 15,
+      "confirmed": [
+        "Praised as free local-first YNAB replacement; daily driver for ex-YNAB users",
+        "Easy Docker deployment; smooth YNAB budget import"
+      ],
+      "uxFailures": [
+        "Bank sync setup finicky: SimpleFin/GoCardless connections trip users up"
+      ],
+      "redFlags": [],
+      "verdict": "Enthusiast favorite: free, private, local-first envelope budgeting; bank-sync setup is the main friction."
+    },
+    {
+      "slug": "money-manager-ex",
+      "uxScore": 14,
+      "confirmed": [
+        "Free, cross-platform, solid: 'almost a no brainer' for basic tracking",
+        "Called a hidden gem; reliable MS Money-style manager"
+      ],
+      "uxFailures": [
+        "Dated clunky interface, limited reports",
+        "Mobile app weak for entering data on the go"
+      ],
+      "redFlags": [],
+      "verdict": "Reliable free veteran desktop tracker; polish and mobile UX lag behind modern apps."
+    },
+    {
+      "slug": "gnucash",
+      "uxScore": 14,
+      "confirmed": [
+        "Double-entry core called near-flawless; users replaced paid QuickBooks and Sage",
+        "Powerful and truly free; users stay for years, runs fully offline on desktop"
+      ],
+      "uxFailures": [
+        "Bank sync does not work for many: statements downloaded manually",
+        "Mobile companion rough: broken import, wrong export signs",
+        "No classes/cost centers, no bulk editing; corrections by hand"
+      ],
+      "redFlags": [],
+      "verdict": "Long-time users praise the free double-entry core; steep interface, weak bank sync and a rough mobile app are the price."
+    },
+    {
+      "slug": "homebank-2",
+      "uxScore": 15,
+      "confirmed": [
+        "Called easiest to use and most updated vs GnuCash, Skrooge, KMyMoney",
+        "Strong OFX/QIF/CSV import; responsive developer with frequent updates"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Well-maintained free desktop tracker; manual import workflow suits those who do not need bank feeds or investments."
+    },
+    {
+      "slug": "fingrom",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user feedback found; open-source cross-platform design remains unverified by real users."
+    },
+    {
+      "slug": "hledger",
+      "uxScore": 14,
+      "confirmed": [
+        "Forecast via --forecast and periodic rules works; enthusiast community around plain-text accounting",
+        "Free, open source, data stays in readable text files users control"
+      ],
+      "uxFailures": [
+        "Steep learning curve: some users walked away after two months of faffing"
+      ],
+      "redFlags": [],
+      "verdict": "Free, reliable forecaster for technical users; too manual and complex for mainstream personal finance."
+    },
+    {
+      "slug": "kmymoney",
+      "uxScore": 12,
+      "confirmed": [
+        "Seen as more approachable than GnuCash for personal home finance"
+      ],
+      "uxFailures": [
+        "Multi-currency reports broken: base-currency conversion totally wrong",
+        "Balance calculation errors; unsaved ledger entries reported (r/kde)",
+        "Fee import can double-count charges; plugins off by default confuse users"
+      ],
+      "redFlags": [],
+      "verdict": "Capable double-entry manager, but multi-currency report bugs, balance errors and a near-dead community hurt."
+    },
+    {
+      "slug": "alzex-finance",
+      "uxScore": 13,
+      "confirmed": [
+        "Long-term users (up to 6 years PC-iPhone sync) call it complete and intuitive",
+        "Demo database helps beginners start home accounting"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Feedback is scarce but positive: long-term loyal users, good cross-device sync; no significant complaint threads surfaced anywhere."
+    },
+    {
+      "uxScore": 11,
+      "confirmed": [
+        "Users praise the straightforward setup for personal budgeting, daily accounts and transaction tracking",
+        "Perpetual license is a repeated reason for switching away from subscription finance software",
+        "Support is often described as prompt and helpful for imports and technical questions"
+      ],
+      "uxFailures": [
+        "Cloud and mobile synchronization difficulties appear in multiple reviews",
+        "Some users report slow email support and no phone contact option",
+        "Investment management and reporting flexibility are limiting for some desktop users"
+      ],
+      "redFlags": [
+        "Sync difficulties across computers and mobile devices",
+        "Online services require continued paid major-version upgrades after the first year"
+      ],
+      "verdict": "Approachable perpetual-license desktop tracker with good basic workflows, weakened by sync reliability and upgrade pressure for online services.",
+      "slug": "moneyspire"
+    },
+    {
+      "uxScore": 12,
+      "confirmed": [
+        "Long-term users rely on it for complete financial history across banking, budgets and investments",
+        "Investment, tax-schedule and reporting depth is repeatedly cited as the reason users stay",
+        "Local desktop data file remains a differentiator versus cloud-only finance apps"
+      ],
+      "uxFailures": [
+        "Bank connection and automatic download errors recur in 2026 reviews",
+        "Large historical files can feel slow, including multi-second transaction entry on fast PCs",
+        "Support is described as difficult or dismissive when connectivity problems occur"
+      ],
+      "redFlags": [
+        "Bank sync/download failures with repeated connection errors",
+        "Rising annual renewal pricing and first-year offer confusion"
+      ],
+      "verdict": "Deep and durable desktop finance software, held back by subscription cost, connection reliability and performance with large files.",
+      "slug": "quicken-classic"
+    },
+    {
+      "uxScore": 11,
+      "confirmed": [
+        "One-time license and local data file are repeatedly praised as a Quicken alternative",
+        "Desktop registers, budgeting, investments and multi-currency handling cover the core desktop workflow",
+        "Support is described as responsive in several long-term user reports"
+      ],
+      "uxFailures": [
+        "Interface feels dated and cluttered compared with newer finance apps",
+        "Broad automatic bank downloads require the optional Moneydance+ subscription",
+        "Android companion sync through Dropbox failed for multiple users in 2026"
+      ],
+      "redFlags": [
+        "Mobile Dropbox sync stopped working for multiple Android users in 2026",
+        "Dated interface and heavier navigation than modern competitors"
+      ],
+      "verdict": "Solid local-first desktop value, but the mobile sync story and dated interface keep it below the strongest desktop picks.",
+      "slug": "moneydance"
+    }
+  ],
+  "gaps": []
+}
