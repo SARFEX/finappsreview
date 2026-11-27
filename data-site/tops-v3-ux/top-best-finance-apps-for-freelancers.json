@@ -1,0 +1,140 @@
+{
+  "slug": "top-best-finance-apps-for-freelancers",
+  "apps": [
+    {
+      "slug": "hledger",
+      "uxScore": 14,
+      "confirmed": [
+        "Forecast via --forecast and periodic rules works; enthusiast community around plain-text accounting",
+        "Free, open source, data stays in readable text files users control"
+      ],
+      "uxFailures": [
+        "Steep learning curve: some users walked away after two months of faffing"
+      ],
+      "redFlags": [],
+      "verdict": "Free, reliable forecaster for technical users; too manual and complex for mainstream personal finance."
+    },
+    {
+      "slug": "onbalance",
+      "uxScore": 13,
+      "confirmed": [
+        "Very simple interface and fast everyday tracking praised in RU/KZ App Store reviews",
+        "Balance forecasting from recurring bills valued for planning ahead",
+        "Organization invite links let several people share one ledger; end-to-end encryption is preserved for every member"
+      ],
+      "uxFailures": [
+        "No web interface; export exists but not as CSV"
+      ],
+      "redFlags": [
+        "3 of 4 Reddit praise quotes posted by accounts with astroturf-like patterns"
+      ],
+      "verdict": "Simple offline tracker with working invite-based sharing under end-to-end encryption; held back by no web interface, non-CSV export and scarce independent praise."
+    },
+    {
+      "slug": "fingrom",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user feedback found; open-source cross-platform design remains unverified by real users."
+    },
+    {
+      "slug": "myfin-budget",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user reviews found; open-source project mentions only, plus some self-hosting deployment friction."
+    },
+    {
+      "slug": "pohoda",
+      "uxScore": 13,
+      "confirmed": [
+        "Comprehensive Czech system: bookkeeping, VAT, inventory, payroll in one",
+        "Suits everyone from VAT non-payers to large firms; regular updates"
+      ],
+      "uxFailures": [
+        "Support unreachable even with VIP contracts",
+        "Contract/licence terms change annually mid-year"
+      ],
+      "redFlags": [
+        "VIP-contract holders report cannot get support; conditions changed mid-year"
+      ],
+      "verdict": "Proven Czech desktop accounting praised for coverage, but slow paid support and annually shifting contract terms irritate loyal users."
+    },
+    {
+      "slug": "pocketsmith",
+      "uxScore": 14,
+      "confirmed": [
+        "Forecasting called vital for planning; users rely on it daily for years",
+        "Syncs accounts across several countries; automatic bank import is why users pay"
+      ],
+      "uxFailures": [
+        "Fiddly bank integrations and categorisation made some users give up",
+        "Mobile app severely stripped down, called useless; only one budget allowed"
+      ],
+      "redFlags": [],
+      "verdict": "Serious forecasting tool for engaged planners; weak mobile app and fiddly sync for everyone else."
+    },
+    {
+      "slug": "moneywiz",
+      "uxScore": 9,
+      "confirmed": [
+        "Bank connections work without a hitch when set up; multi-device sync near-instant",
+        "Deep feature set spans accounts, budgets, investments and reports"
+      ],
+      "uxFailures": [
+        "Sync breaks create duplicate transactions and categorization errors; one mistake can cost a weekend",
+        "Support described as horrible or nonexistent in recent App Store reviews",
+        "MoneyWiz 3 removed from App Store in 2025; 10-year users fear data future"
+      ],
+      "redFlags": [],
+      "verdict": "Powerful Apple-first manager with real sync strengths, but duplicates, weak support and a pulled predecessor app erode trust."
+    },
+    {
+      "slug": "zenmoney",
+      "uxScore": 13,
+      "confirmed": [
+        "Many users say it is the only app with trouble-free bank sync; support praised",
+        "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
+      ],
+      "uxFailures": [
+        "Bank sync stops for some banks and categories get misdetected; RuStore update gap blocks sync"
+      ],
+      "redFlags": [],
+      "verdict": "Popular tracker with mostly reliable sync and good support; some banks break and stay broken."
+    },
+    {
+      "slug": "fina",
+      "uxScore": 13,
+      "confirmed": [
+        "Flexibility praised: users build fully personalized finance views, best-in-class customization",
+        "AskFina answers natural-language questions over your transaction data"
+      ],
+      "uxFailures": [
+        "Tracking loved but sticking to budget still hard; overspending continues",
+        "Financial-health overview incomplete; onboarding and polish gaps noted"
+      ],
+      "redFlags": [],
+      "verdict": "Genuinely flexible Notion-like tracker with useful AI queries; weaker at enforcing budgets than at analyzing them."
+    },
+    {
+      "slug": "monarch-money",
+      "uxScore": 12,
+      "confirmed": [
+        "Best Mint replacement: everything Mint should have been, migrants keep paying",
+        "Saves real money: user found unused charges and got refunds, $500 in 3 months"
+      ],
+      "uxFailures": [
+        "Bank connections break: constant reconnects, nightly 2FA texts, Fidelity dead over a year",
+        "Debt payoff poorly integrated with monthly budget"
+      ],
+      "redFlags": [
+        "Export lock-in: moving data out called a horrendous task",
+        "Cost is the top recurring complaint at $100-200/yr"
+      ],
+      "verdict": "Strong Mint heir with real savings, but fragile bank connections exhaust users; expensive and hard to leave."
+    }
+  ],
+  "gaps": []
+}

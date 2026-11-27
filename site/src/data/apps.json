@@ -8899,7 +8899,9 @@
    "web"
   ],
   "userScale": "unknown",
-  "features": ["stakingDeFi", "taxFiling", 
+  "features": [
+   "stakingDeFi",
+   "taxFiling",
    "taxEstimates",
    "cryptoSupport",
    "investmentTracking",
@@ -143676,7 +143678,8 @@
    "android"
   ],
   "userScale": "1M-10M",
-  "features": ["sharedAccess", 
+  "features": [
+   "sharedAccess",
    "budgeting",
    "expenseTracking",
    "incomeTracking",
@@ -144154,6 +144157,292 @@
   "supportChannels": null,
   "importFormats": null,
   "pricingUrl": "https://www.okimia.com/fr/tarifs",
+  "minRequirements": null
+ },
+ {
+  "name": "Quicken Classic",
+  "slug": "quicken-classic",
+  "website": "https://www.quicken.com",
+  "category": "personal-finance",
+  "descriptionShort": "Quicken Classic is subscription desktop personal finance software for Windows and Mac with local data files, bank downloads, budgeting, investments, tax reports and bill tracking.",
+  "descriptionLong": "Quicken Classic keeps the master data file on the user’s computer while connecting to more than 14,000 financial institutions for automatic transactions and balances. Deluxe covers budgets, spending, debt tools, reports and core investment tracking; Premier adds deeper investment and tax tools, and Business & Personal adds invoicing, rental and business reporting. It is Windows-stronger than Mac: multi-currency, rental tools, Lifetime Planner and some advanced investment reporting are Windows-led or Windows-only. Limitations include annual subscription pricing, no free trial, bank-connection errors reported by users, and slower performance with very large historical files.",
+  "pricingModel": "subscription",
+  "priceDetails": "Subscription billed annually; Deluxe from about $6.99/month, higher tiers for investments and business",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": "https://www.quicken.com/products/pricing-comparison-classic/",
+  "developer": "Quicken Inc.",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "Mac 9.3.1 (2026-11-05); Windows R70 (2026-11)",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "web",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "offlineMode",
+   "multiCurrency",
+   "investmentTracking",
+   "netWorth",
+   "billReminders",
+   "goals",
+   "bankReconciliation",
+   "autoCategorization",
+   "debtPayoffPlan",
+   "financialStatements",
+   "invoicing"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "single",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Moneydance",
+  "slug": "moneydance",
+  "website": "https://infinitekind.com",
+  "category": "personal-finance",
+  "descriptionShort": "Moneydance is a one-time-license desktop finance app for Mac, Windows and Linux with local data, budgeting, investments, reminders, reports and multi-currency accounts.",
+  "descriptionLong": "Moneydance is desktop-first personal finance software from The Infinite Kind, with companion apps for iOS, iPad and Android. It covers account registers, budgeting, investment tracking, transaction reminders, graphs and reports, and multi-currency handling, with data stored locally and optional sync. Automatic bank downloads are available, but broad North American bank syncing sits behind the optional Moneydance+ subscription. Limitations include a dated, dense interface, weaker mobile companions than the desktop app, and a stable desktop release line that was still on 2024.4 in February 2025.",
+  "pricingModel": "onetime",
+  "priceDetails": "One-time licence about $65; optional Moneydance+ bank downloads about $4/month or $40/year",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": "https://infinitekind.com/purchase",
+  "developer": "The Infinite Kind",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2025,
+  "latestVersion": "2024.4 build 5253 (2025-02-20)",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "ios",
+   "ipados",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "offlineMode",
+   "multiCurrency",
+   "investmentTracking",
+   "netWorth",
+   "billReminders",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "single",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": 2.4,
+  "ratingsCount": 454,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Banktivity",
+  "slug": "banktivity",
+  "website": "https://www.banktivity.com",
+  "category": "personal-finance",
+  "descriptionShort": "Banktivity is a native Mac, iPhone and iPad finance app with envelope budgeting, Direct Access bank sync, reports, goals and investment tracking.",
+  "descriptionLong": "Banktivity is built only for Apple platforms, with native macOS, iOS and iPadOS apps, local data storage and end-to-end encrypted cloud sync. It covers budgeting, transaction management, reconciliation, reports, net worth and goal planning; Silver adds investment reports and real-estate tracking, while Gold adds multi-currency accounts, exchange-rate and crypto downloads and check printing. Limitations include subscription pricing, no Windows or Android version, investment and multi-currency features gated to higher tiers, and recurring user complaints about bank-connection reliability.",
+  "pricingModel": "subscription",
+  "priceDetails": "Subscription from $59.99/year (Bronze); Silver $79.99/year, Gold $99.99/year billed annually",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": "https://www.banktivity.com/content/plans/plans.php",
+  "developer": "IGG Software",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "10.2.2 (2026-11-04)",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "macos",
+   "ios",
+   "ipados"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "offlineMode",
+   "multiCurrency",
+   "investmentTracking",
+   "netWorth",
+   "billReminders",
+   "goals",
+   "bankReconciliation",
+   "autoCategorization"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "yes",
+  "deviceSync": "yes",
+  "multiUser": "single",
+  "bankSync": "yes",
+  "integrations": [
+   "Direct Access"
+  ],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": null,
+  "pricingUrl": null,
+  "minRequirements": null
+ },
+ {
+  "name": "Moneyspire",
+  "slug": "moneyspire",
+  "website": "https://www.moneyspire.com",
+  "category": "personal-finance",
+  "descriptionShort": "Moneyspire is perpetual-license desktop finance software for Mac, Windows, Linux and Chromebook with accounts, budgets, bills, reports, investments and optional bank sync.",
+  "descriptionLong": "Moneyspire is a desktop-first personal finance program for bank accounts, cards, loans, cash and investments, with customizable categories, budgets, bill reminders, reconciliation and detailed reports. A perpetual license covers household computers across Mac, Windows, Linux and Chromebook, and includes one year of Moneyspire Cloud, Moneyspire Connect bank sync, stock quotes and currency-rate downloads. It supports world currencies, QIF/CSV/PDF export, financial statements for business and nonprofit use, and invoicing in the Pro version. Limitations include optional annual upgrades to keep online services running, mobile sync complaints, and investment/reporting depth that some users find inflexible.",
+  "pricingModel": "onetime",
+  "priceDetails": "Perpetual licence about $59.99; includes one year of cloud sync, bank sync and quote downloads",
+  "openSource": false,
+  "license": null,
+  "sourceUrl": "https://www.moneyspire.com/moneyspire-desktop/",
+  "developer": "Moneyspire Inc.",
+  "developerCountry": null,
+  "yearCreated": null,
+  "yearLatestRelease": 2026,
+  "latestVersion": "27.0.1 (2026-10-16)",
+  "status": "active",
+  "audience": [
+   "individual"
+  ],
+  "platforms": [
+   "windows",
+   "macos",
+   "linux",
+   "ios",
+   "android"
+  ],
+  "userScale": "unknown",
+  "features": [
+   "budgeting",
+   "expenseTracking",
+   "incomeTracking",
+   "manualTransactions",
+   "reportsAndCharts",
+   "offlineMode",
+   "multiCurrency",
+   "investmentTracking",
+   "netWorth",
+   "billReminders",
+   "goals",
+   "bankReconciliation",
+   "financialStatements",
+   "invoicing"
+  ],
+  "cashflowForecast": "unknown",
+  "e2eEncryption": "unknown",
+  "deviceSync": "yes",
+  "multiUser": "single",
+  "bankSync": "yes",
+  "integrations": [],
+  "dataExport": "yes",
+  "api": "unknown",
+  "languages": [
+   "english"
+  ],
+  "regions": [
+   "globally"
+  ],
+  "verificationNotes": null,
+  "appStoreRating": null,
+  "googlePlayRating": null,
+  "ratingsCount": null,
+  "dataMonetization": "no",
+  "dataStorage": "both",
+  "certifications": null,
+  "supportChannels": null,
+  "importFormats": [
+   "QIF",
+   "CSV"
+  ],
+  "pricingUrl": null,
   "minRequirements": null
  }
 ]

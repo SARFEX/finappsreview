@@ -5,7 +5,7 @@ date: "2026-11-07"
 keywords: ["expense tracker","expense tracking app","how to choose an expense tracker","personal expense tracking","personal finance app"]
 ---
 
-Our catalog holds 2,212 financial apps, and expense trackers are the least uniform category—same rating, very different solutions.
+Our catalog holds 2,216 financial apps, and expense trackers are the least uniform category—same rating, very different solutions.
 
 ## Manual entry or bank sync: the case for each
 
