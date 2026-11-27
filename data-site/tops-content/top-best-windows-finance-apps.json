@@ -26,7 +26,7 @@
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
   },
   {
    "slug": "money-manager-ex",
@@ -59,7 +59,7 @@
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
   },
   {
    "slug": "money-manager-ex",
@@ -92,7 +92,7 @@
   },
   {
    "slug": "fingrom",
-   "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across every platform. No independent reviews have surfaced yet, which caps its UX score.",
+   "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across desktop and mobile platforms. No independent reviews have surfaced yet, which caps its UX score.",
    "strengths": [
     "Broad platform coverage with local data and encrypted P2P sync",
     "CSV/QIF/OFX import and XLSX export documented"
@@ -121,11 +121,11 @@
   },
   {
    "slug": "alzex-finance",
-   "whyHere": "Alzex Finance covers budgets, multi-currency accounts and reports across Windows and mobile. A subscription price holds it below the free field.",
+   "whyHere": "Alzex Finance covers budgets, multi-currency accounts and reports across Windows and mobile. Freemium pricing with paid tiers holds it below the free field.",
    "strengths": [
     "Debt and credit tracking is an official feature — borrow, lend and repay in any account and any currency — alongside budgets and categories with unlimited nesting",
-    "Widest platform coverage in the ranking: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
-    "Cleanest UX audit in the top: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
+    "Wide platform coverage: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
+    "Clean UX audit: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
     "Paid tiers stay cheap: subscriptions from $4/month with cloud sync included, and the catalog prices the desktop Pro edition for Windows at $29.95 one-time"
    ],
    "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
@@ -169,7 +169,7 @@
   },
   {
    "q": "Which Windows finance apps work fully offline?",
-   "a": "Actual Budget, Money Manager Ex, GnuCash, HomeBank, KMyMoney and Moneydance all keep data in a local file and work without a connection; bank downloads are optional where offered."
+   "a": "Every ranked app here keeps data in a local file and works without a connection: Actual Budget, Money Manager Ex, GnuCash, HomeBank, Fingrom, hledger, KMyMoney, Alzex Finance, Moneyspire, Quicken Classic and Moneydance. Bank downloads are optional where offered."
   }
  ],
  "why": "The pool was built from the catalog’s Windows applications and cross-checked against external 2026 Windows finance roundups, which is why Quicken Classic, Moneydance and Moneyspire sit beside the open-source leaders. Web-only services are excluded by the desktop gate and covered by the budgeting ranking. Free local-first tools lead because price and privacy factors reward them; Quicken Classic’s depth is real, but subscription cost and connection reliability are reflected in its score.",

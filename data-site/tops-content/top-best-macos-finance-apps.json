@@ -29,7 +29,7 @@
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
   },
   {
    "slug": "money-manager-ex",
@@ -43,7 +43,7 @@
   },
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank sync is file-based.",
+   "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank connections run through HBCI/OFX DirectConnect in some countries plus statement import.",
    "strengths": [
     "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
     "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
@@ -62,7 +62,7 @@
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
   },
   {
    "slug": "money-manager-ex",
@@ -76,7 +76,7 @@
   },
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank sync is file-based.",
+   "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank connections run through HBCI/OFX DirectConnect in some countries plus statement import.",
    "strengths": [
     "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
     "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
@@ -134,11 +134,11 @@
   },
   {
    "slug": "alzex-finance",
-   "whyHere": "Alzex Finance spans macOS and mobile with budgets, multi-currency accounts and reports. Subscription pricing holds it in the lower half.",
+   "whyHere": "Alzex Finance spans macOS and mobile with budgets, multi-currency accounts and reports. Freemium pricing with paid tiers holds it in the lower half.",
    "strengths": [
     "Debt and credit tracking is an official feature — borrow, lend and repay in any account and any currency — alongside budgets and categories with unlimited nesting",
-    "Widest platform coverage in the ranking: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
-    "Cleanest UX audit in the top: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
+    "Wide platform coverage: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
+    "Clean UX audit: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
     "Paid tiers stay cheap: subscriptions from $4/month with cloud sync included, and the catalog prices the desktop Pro edition for Windows at $29.95 one-time"
    ],
    "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."

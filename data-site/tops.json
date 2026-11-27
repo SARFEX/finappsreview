@@ -17,7 +17,7 @@
     "reportsAndCharts"
    ]
   },
-  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — are reflected in UX audit scores. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance is the freelancer pick: it passes the formal gate with the strongest mobile experience here, but with no invoicing, financial statements or reports its purpose fit is narrower, so its Total places it below the full ledgers; its entry says so plainly.",
+  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — are reflected in UX audit scores. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance is the freelancer pick: it passes the formal gate with the strongest mobile experience here, but with no invoicing, financial statements or reports its purpose fit is narrower, so its Total places it below the full desktop ledgers; its entry says so plainly.",
   "intro": "An offline business accounting app keeps the books where you can reach them without asking anyone's permission: on your own desktop or phone, typed in by hand, working with no internet connection and no vendor cloud between you and your ledger.\n\nThis page filters the catalog for exactly that kind of tool — the business-accounting category with three required features: offline mode, manual transactions and multi-currency accounts — and treats real offline capability as a gate, not a marketing claim. This page scores on the catalog's v3 method: five formal marks — how well an app fits offline bookkeeping, which systems it runs on, what it costs, how recently it shipped, how it treats your data — are added together, and then a UX audit drawn from real user reports weighs in, so no feature list by itself can keep an app ranked.\n\nProducts that are cloud-only, past end of life, or whose key features fail in the field drop out of the order entirely, and places follow the Total after the inclusion gates.",
   "order": [
    "gnucash",
@@ -81,7 +81,7 @@
    },
    {
     "q": "QuickBooks Desktop vs online: which is best for your business?",
-    "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Manager (free desktop ledger) and TallyPrime (local Windows statutory accounting) hold the Top 3, Blueseer adds a free local ERP option, Manager and POHODA cover the full desktop suite, TallyPrime handles Indian statutory compliance, and onbalance covers freelancers who track cash flow on the phone."
+    "a": "For a business that needs the books to work with no internet connection, desktop wins by default — and this ranking lists apps built for exactly that rather than comparing QuickBooks editions. GnuCash (free GPL double-entry bookkeeping), Blueseer (free local ERP) and Manager (free desktop ledger) hold the Top 3, Manager and POHODA cover the full desktop suite, TallyPrime handles Indian statutory compliance, and onbalance covers freelancers who track cash flow on the phone."
    }
   ],
   "apps": [
@@ -147,7 +147,7 @@
    },
    {
     "slug": "onbalance",
-    "whyHere": "The mobile pick: for freelancers, solopreneurs and micro-businesses it is the strongest mobile option in this ranking — a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. Its Total is lower because purpose fit counts the missing invoicing, statements and reports depth features. It sits below the four full desktop ledgers for one reason: there is no invoicing, no financial statements and no reports module, so a business that must issue invoices or file statements needs a desktop suite above it; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
+    "whyHere": "The mobile pick: for freelancers, solopreneurs and micro-businesses it is the strongest mobile option in this ranking — a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. Its Total is lower because purpose fit counts the missing invoicing, statements and reports depth features. It sits below the full desktop ledgers for one reason: there is no invoicing, no financial statements and no reports module, so a business that must issue invoices or file statements needs a desktop suite above it; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
     "strengths": [
      "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
      "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
@@ -370,7 +370,7 @@
      "Works fully offline with manual multi-currency tracking",
      "End-to-end encryption keeps data unreadable to the vendor"
     ],
-    "lacked": "No reports and charts module, no bank sync or web version, and no store ratings yet."
+    "lacked": "No reports and charts module, no bank sync or web version, and no store ratings yet. Forced re-logins also recur in user reports."
    },
    {
     "slug": "money-manager-expense-budget",
@@ -1531,7 +1531,7 @@
   "top3": [
    {
     "slug": "smart-receipts",
-    "whyHere": "Smart Receipts is the mobile-first free pick with the most loyal user base in the pool: 4.8 on the App Store across 13,000 ratings, a free tier that works without an account, and on-device data storage users explicitly praise. Receipt photos become categorized expenses grouped into folders and export as customizable PDF and CSV reports. It stays out of the top three because its OCR captures receipt totals only — line-item extraction is weak — and a recent update plus Pro paywall creep drew visible user backlash.",
+    "whyHere": "Smart Receipts is the mobile-first free pick with the most loyal user base in the pool: 4.8 on the App Store across 13,000 ratings, a free tier that works without an account, and on-device data storage users explicitly praise. Receipt photos become categorized expenses grouped into folders and export as customizable PDF and CSV reports. It leads this ranking on loyalty and free-tier depth, even though its OCR captures receipt totals only — line-item extraction is weak — and a recent update plus Pro paywall creep drew visible user backlash.",
     "strengths": [
      "Free tier that needs no account and keeps data on-device, per long-time users; 4.8 on the App Store across 13,000 ratings",
      "Receipts group into folders and categories, then export as customizable PDF and CSV reports",
@@ -1585,7 +1585,7 @@
   "apps": [
    {
     "slug": "smart-receipts",
-    "whyHere": "Smart Receipts is the mobile-first free pick with the most loyal user base in the pool: 4.8 on the App Store across 13,000 ratings, a free tier that works without an account, and on-device data storage users explicitly praise. Receipt photos become categorized expenses grouped into folders and export as customizable PDF and CSV reports. It stays out of the top three because its OCR captures receipt totals only — line-item extraction is weak — and a recent update plus Pro paywall creep drew visible user backlash.",
+    "whyHere": "Smart Receipts is the mobile-first free pick with the most loyal user base in the pool: 4.8 on the App Store across 13,000 ratings, a free tier that works without an account, and on-device data storage users explicitly praise. Receipt photos become categorized expenses grouped into folders and export as customizable PDF and CSV reports. It leads this ranking on loyalty and free-tier depth, even though its OCR captures receipt totals only — line-item extraction is weak — and a recent update plus Pro paywall creep drew visible user backlash.",
     "strengths": [
      "Free tier that needs no account and keeps data on-device, per long-time users; 4.8 on the App Store across 13,000 ratings",
      "Receipts group into folders and categories, then export as customizable PDF and CSV reports",
@@ -1665,7 +1665,7 @@
    },
    {
     "slug": "veryfi",
-    "whyHere": "Veryfi's extraction is the best pure-OCR show in the ranking: users call the accuracy superb even on hard receipts and the processing fast — the vendor's own pages clock 2.6 seconds per receipt — with the same engine returning structured JSON for developers. It stays second rather than first because access is walled: the app has no ongoing free tier (a 14-day trial, then $17.50-$19.99 per active user for up to 300 documents a month), and the API's paid entry point starts at $500/month. The OCR is genuinely best-in-class; the pricing around it is not.",
+    "whyHere": "Veryfi's extraction is the best pure-OCR show in the ranking: users call the accuracy superb even on hard receipts and the processing fast — the vendor's own pages clock 2.6 seconds per receipt — with the same engine returning structured JSON for developers. It sits in the lower half because access is walled: the app has no ongoing free tier (a 14-day trial, then $17.50-$19.99 per active user for up to 300 documents a month), and the API's paid entry point starts at $500/month. The OCR is genuinely best-in-class; the pricing around it is not.",
     "strengths": [
      "OCR accuracy superb even on hard receipts — extraction almost always correct per user reviews; the vendor clocks 2.6 seconds per receipt",
      "One engine serves the mobile app and the developer API, returning structured JSON with fraud detection in the same call",
@@ -3742,7 +3742,7 @@
    },
    {
     "slug": "cash-app",
-    "whyHere": "Cash App holds a top-five place on confirmed everyday value: the audit praises convenient payments that for some users replaced a bank, low fees compared with PayPal, Venmo and traditional banks, and direct deposit arriving on time for years - inside a free super app with bitcoin, commission-free stocks, savings and the Cash Card, rated 4.8 across ~8.8M App Store ratings. Its severe red flag is sudden account closures that lock all funds with zero recourse, including after users dispute fraud, with support silent and no escalation path.",
+    "whyHere": "Cash App holds a place in the upper half on confirmed everyday value: the audit praises convenient payments that for some users replaced a bank, low fees compared with PayPal, Venmo and traditional banks, and direct deposit arriving on time for years - inside a free super app with bitcoin, commission-free stocks, savings and the Cash Card, rated 4.8 across ~8.8M App Store ratings. Its severe red flag is sudden account closures that lock all funds with zero recourse, including after users dispute fraud, with support silent and no escalation path.",
     "strengths": [
      "Free P2P core with the Cash Card carrying no monthly or hidden fees; direct deposit up to 2 days early",
      "One app covers more than transfers: bitcoin, commission-free stocks and savings, rated 4.8 across ~8.8M App Store ratings",
@@ -3772,7 +3772,7 @@
    },
    {
     "slug": "flouci",
-    "whyHere": "Flouci enters at seventh as the cleanest small app in the pool: the audit found smooth onboarding and payments - users call it among the best Tunisian payment apps - with no freeze, closure or funds-hold pattern and no red flags. The Tunisian super app from Kaoun runs fully electronic KYC under central-bank approval, covering transfers, QR payments and a business gateway across more than 250,000 opened accounts, rated 4.66 on the App Store. Its ceiling is service quality rather than money safety.",
+    "whyHere": "Flouci ranks ninth as the cleanest small app in the pool: the audit found smooth onboarding and payments - users call it among the best Tunisian payment apps - with no freeze, closure or funds-hold pattern and no red flags. The Tunisian super app from Kaoun runs fully electronic KYC under central-bank approval, covering transfers, QR payments and a business gateway across more than 250,000 opened accounts, rated 4.66 on the App Store. Its ceiling is service quality rather than money safety.",
     "strengths": [
      "Smooth onboarding and payments; ranked by users among the best Tunisian payment apps",
      "Digital account with fully electronic KYC operating with Tunisia central bank approval; 250,000+ accounts opened",
@@ -3792,7 +3792,7 @@
    },
    {
     "slug": "cuenca",
-    "whyHere": "Cuenca qualifies as a free, fast-entry SPEI account in Mexico: the audit confirms accounts open in minutes and SPEI transfers work day-to-day for receiving payroll, sending money around the clock and paying services. It ranks mid-table because the rest of the record is thin and shaky: recurring service outages the company itself acknowledged on social media, accounts blocked or restricted pending KYC and AML checks, and signs of shrinking user activity and trust.",
+    "whyHere": "Cuenca qualifies as a free, fast-entry SPEI account in Mexico: the audit confirms accounts open in minutes and SPEI transfers work day-to-day for receiving payroll, sending money around the clock and paying services. It ranks last because the rest of the record is thin and shaky: recurring service outages the company itself acknowledged on social media, accounts blocked or restricted pending KYC and AML checks, and signs of shrinking user activity and trust.",
     "strengths": [
      "Free account opening in minutes with SPEI transfers working day-to-day",
      "Around-the-clock money sending and bill payment in one app on iOS and Android",
@@ -4018,7 +4018,7 @@
    },
    {
     "slug": "eztax-in",
-    "whyHere": "74 of 100 — purpose 40, platforms 5 (web, Android), price 11, liveness 7 — with an 11/20 UX score and no red flags. The Indian TaxTech platform from MYD Labs covers ITR, GST and TDS in self-service and expert-assisted variants, with self-filing from ₹0 running through an AI portal with guidance and a tax optimizer, and a 4.8 Google Play rating across about 4,400 ratings. The audit's confirmed strength is quick expert responses that helped one user refile with clarifications. What holds it in last: independent evidence is thin — three Trustpilot reviews at 3/5 diverge sharply from the claimed 51k ratings at 4.8 — and resuming an unfinished session takes many clicks per Play Store feedback.",
+    "whyHere": "74 of 100 — purpose 40, platforms 5 (web, Android), price 11, liveness 7 — with an 11/20 UX score and no red flags. The Indian TaxTech platform from MYD Labs covers ITR, GST and TDS in self-service and expert-assisted variants, with self-filing from ₹0 running through an AI portal with guidance and a tax optimizer, and a 4.8 Google Play rating across about 4,400 ratings. The audit's confirmed strength is quick expert responses that helped one user refile with clarifications. What holds it near the bottom: independent evidence is thin — three Trustpilot reviews at 3/5 diverge sharply from the claimed 51k ratings at 4.8 — and resuming an unfinished session takes many clicks per Play Store feedback.",
     "strengths": [
      "Self-service ITR from ₹0 with an AI-guided portal and tax optimizer; expert-assisted plans from ₹974",
      "Audit-confirmed quick expert responses, including help refiling with clarifications",
@@ -4037,7 +4037,7 @@
    },
    {
     "slug": "studiotax",
-    "whyHere": "StudioTax scores 70 of 100 — purpose 28 (no tax-estimates depth feature), platforms 9 (Windows, macOS, Android, iOS), price 11, UX 15, liveness 7 — with a 15/20 UX score and no red flags. The Canadian NETFILE veteran from BHOK IT Consulting has been around since 2004 and calls itself a pioneer of free Canadian tax software: the desktop license costs about $15–17.50 (CAD) per tax year, the mobile apps are free, and filing is free for low-income users under $20k. The audit's confirmed record is unusually warm for a budget tool — users gladly pay the modest license to support a Canadian company and recommend it as a reliable TurboTax alternative. What holds it in fifth is liveness (the latest card release dates to 2025) and a plain interface next to the leaders.",
+    "whyHere": "StudioTax scores 70 of 100 — purpose 28 (no tax-estimates depth feature), platforms 9 (Windows, macOS, Android, iOS), price 11, UX 15, liveness 7 — with a 15/20 UX score and no red flags. The Canadian NETFILE veteran from BHOK IT Consulting has been around since 2004 and calls itself a pioneer of free Canadian tax software: the desktop license costs about $15–17.50 (CAD) per tax year, the mobile apps are free, and filing is free for low-income users under $20k. The audit's confirmed record is unusually warm for a budget tool — users gladly pay the modest license to support a Canadian company and recommend it as a reliable TurboTax alternative. What holds it in the lower half is liveness (the latest card release dates to 2025) and a plain interface next to the leaders.",
     "strengths": [
      "CRA-certified NETFILE filing recommended by users as a reliable TurboTax alternative, with a ~$15–17.50 (CAD) desktop license and free iOS/Android apps",
      "Free filing for low-income users (under $20k income), and users gladly pay the modest license to support a Canadian company",
@@ -4118,7 +4118,7 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'. Forced re-logins also recur in user reports."
    }
   ],
   "faq": [
@@ -4175,7 +4175,7 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'. Forced re-logins also recur in user reports."
    },
    {
     "slug": "tricount",
@@ -4531,7 +4531,7 @@
   "top3": [
    {
     "slug": "billiant",
-    "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
+    "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main caveat behind its lead.",
     "strengths": [
      "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
      "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
@@ -4587,7 +4587,7 @@
   "apps": [
    {
     "slug": "billiant",
-    "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main reason it ranks third rather than first.",
+    "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main caveat behind its lead.",
     "strengths": [
      "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
      "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
@@ -5510,7 +5510,7 @@
  {
   "slug": "top-best-mobile-finance-apps",
   "title": "Best Mobile Finance Apps 2026: Money Manager Ex, onbalance",
-  "description": "Money Manager Ex, onbalance and Fingrom lead the mobile finance apps of 2026 for manual income and expense tracking with offline use and cash-flow projection.",
+  "description": "Money Manager Ex, onbalance and Fingrom lead the mobile finance apps of 2026: manual income and expense tracking, offline use and multi-currency accounts.",
   "category": "personal-finance",
   "criteria": {
    "features": [
@@ -5525,7 +5525,7 @@
    ]
   },
   "why": "The pool was filtered to mobile trackers: income and expense tracking with manual entry on iOS or Android, then scored on offline use, multi-currency support and cash-flow projection. Bank-sync-first budgeting suites are covered by the budgeting ranking; here the question is how well the phone itself handles the daily tracking loop. onbalance ranks on that loop — free, offline-first, with a future-balance forecast — while its lacked note states the missing budgeting, reports and bank sync plainly.",
-  "intro": "A mobile finance app earns its place on the phone by making the daily money loop fast: record income, record spending, see what the balance does next. This ranking is built for that loop, not for bank-linked dashboards.\n\nEvery ranked app tracks both income and expenses with manual entry on iOS or Android. Purpose fit then rewards the depth features that matter on a phone — offline use, multi-currency accounts and cash-flow projection — and places follow the Total after the inclusion gates. Desktop-first tools whose mobile side is only a companion do not hold a rank here.",
+  "intro": "A mobile finance app earns its place on the phone by making the daily money loop fast: record income, record spending, see what the balance does next. This ranking is built for that loop, not for bank-linked dashboards.\n\nEvery ranked app tracks both income and expenses with manual entry on iOS or Android. Purpose fit then rewards the depth features that matter on a phone — offline use, multi-currency accounts and cash-flow projection — and places follow the Total after the inclusion gates. Desktop-first tools rank only when their mobile apps cover the full tracking loop, not as read-only companions.",
   "order": [
    "money-manager-ex",
    "onbalance",
@@ -5557,7 +5557,7 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
     "slug": "fingrom",
@@ -5580,7 +5580,7 @@
    },
    {
     "q": "Which mobile finance app is best for cash-flow forecasting?",
-    "a": "onbalance and Fingrom carry cash-flow projection in this pool. onbalance forecasts future balances from recurring income and bills on the device; Fingrom adds budgets and goals around the same core."
+    "a": "onbalance, Fingrom and MyFin Budget carry cash-flow projection in this pool. onbalance forecasts future balances from recurring income and bills on the device; Fingrom adds budgets and goals around the same core, and MyFin Budget forecasts from its web-and-Android platform."
    }
   ],
   "apps": [
@@ -5602,7 +5602,7 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
     "slug": "fingrom",
@@ -5637,7 +5637,7 @@
     "slug": "cashew",
     "whyHere": "Cashew brings the strongest audit in this pool and a polished manual-entry flow. Missing cash-flow projection keeps its purpose fit below the forecast-first apps.",
     "strengths": [
-     "4.9 App Store / 4.83 Google Play across roughly 28,000 ratings",
+     "4.9 App Store / 4.89 Google Play across roughly 28,000 ratings",
      "Free tier covers budgets, bills, subscriptions, charts and backups"
     ],
     "lacked": "Cross-device sync is the systemic weak point, with late-2026 reports of Gmail sync failures and lagging web data."
@@ -5648,13 +5648,13 @@
     "strengths": [
      "Audited app-store reviews are exceptional: users call it the best budgeting app they have tried and praise five-star support.",
      "Ultra-simple and fast, with updates that improved speed and smoothness; full offline use across iOS, Android, macOS and Windows.",
-     "Multiple currencies are supported for lists and totals, with a one-time Plus unlock at $19.99/year."
+     "Multiple currencies are supported for lists and totals, with Fudget Plus at $19.99/year."
     ],
     "lacked": "It is bare-bones by design — no reports and no automation — it is a list tool, not an accounts ledger — so users outgrow it, and Fudget Plus runs $19.99/year as a subscription."
    },
    {
     "slug": "monee",
-    "whyHere": "Monee is the chat-style quick-entry pick with shared household budgets and no ads or tracking. Its depth set is narrower, with no multi-currency or forecast coverage in the catalog.",
+    "whyHere": "Monee is the chat-style quick-entry pick with shared household budgets and no ads or tracking. Its depth set is narrower: multi-currency lists are covered, but cash-flow forecasting is absent.",
     "strengths": [
      "The official site promises 100% free with all features included — no ads, no tracking, no registration; optional tips ($1.29–$14.49) are the only recorded purchases",
      "Shared household budgeting is on the official feature list — invite others and manage shared finances, ideal for families or roommates — with device sync, recurring transactions, multi-currency and CSV import/export, audit-confirmed for couples",
@@ -5674,11 +5674,11 @@
    },
    {
     "slug": "alzex-finance",
-    "whyHere": "Alzex Finance covers income, expenses, budgets and multi-currency accounts across mobile and desktop. A subscription price and no forecast depth hold it in the lower half.",
+    "whyHere": "Alzex Finance covers income, expenses, budgets and multi-currency accounts across mobile and desktop. Freemium pricing with paid tiers and no forecast depth hold it in the lower half.",
     "strengths": [
      "Debt and credit tracking is an official feature — borrow, lend and repay in any account and any currency — alongside budgets and categories with unlimited nesting",
-     "Widest platform coverage in the ranking: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
-     "Cleanest UX audit in the top: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
+     "Wide platform coverage: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
+     "Clean UX audit: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
      "Paid tiers stay cheap: subscriptions from $4/month with cloud sync included, and the catalog prices the desktop Pro edition for Windows at $29.95 one-time"
     ],
     "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
@@ -5738,7 +5738,7 @@
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
    },
    {
     "slug": "money-manager-ex",
@@ -5772,7 +5772,7 @@
    },
    {
     "q": "Which Windows finance apps work fully offline?",
-    "a": "Actual Budget, Money Manager Ex, GnuCash, HomeBank, KMyMoney and Moneydance all keep data in a local file and work without a connection; bank downloads are optional where offered."
+    "a": "Every ranked app here keeps data in a local file and works without a connection: Actual Budget, Money Manager Ex, GnuCash, HomeBank, Fingrom, hledger, KMyMoney, Alzex Finance, Moneyspire, Quicken Classic and Moneydance. Bank downloads are optional where offered."
    }
   ],
   "apps": [
@@ -5785,7 +5785,7 @@
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
    },
    {
     "slug": "money-manager-ex",
@@ -5818,7 +5818,7 @@
    },
    {
     "slug": "fingrom",
-    "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across every platform. No independent reviews have surfaced yet, which caps its UX score.",
+    "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across desktop and mobile platforms. No independent reviews have surfaced yet, which caps its UX score.",
     "strengths": [
      "Broad platform coverage with local data and encrypted P2P sync",
      "CSV/QIF/OFX import and XLSX export documented"
@@ -5847,11 +5847,11 @@
    },
    {
     "slug": "alzex-finance",
-    "whyHere": "Alzex Finance covers budgets, multi-currency accounts and reports across Windows and mobile. A subscription price holds it below the free field.",
+    "whyHere": "Alzex Finance covers budgets, multi-currency accounts and reports across Windows and mobile. Freemium pricing with paid tiers holds it below the free field.",
     "strengths": [
      "Debt and credit tracking is an official feature — borrow, lend and repay in any account and any currency — alongside budgets and categories with unlimited nesting",
-     "Widest platform coverage in the ranking: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
-     "Cleanest UX audit in the top: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
+     "Wide platform coverage: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
+     "Clean UX audit: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
      "Paid tiers stay cheap: subscriptions from $4/month with cloud sync included, and the catalog prices the desktop Pro edition for Windows at $29.95 one-time"
     ],
     "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
@@ -5941,7 +5941,7 @@
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
    },
    {
     "slug": "money-manager-ex",
@@ -5955,7 +5955,7 @@
    },
    {
     "slug": "gnucash",
-    "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank sync is file-based.",
+    "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank connections run through HBCI/OFX DirectConnect in some countries plus statement import.",
     "strengths": [
      "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
      "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
@@ -5988,7 +5988,7 @@
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
    },
    {
     "slug": "money-manager-ex",
@@ -6002,7 +6002,7 @@
    },
    {
     "slug": "gnucash",
-    "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank sync is file-based.",
+    "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank connections run through HBCI/OFX DirectConnect in some countries plus statement import.",
     "strengths": [
      "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
      "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
@@ -6060,11 +6060,11 @@
    },
    {
     "slug": "alzex-finance",
-    "whyHere": "Alzex Finance spans macOS and mobile with budgets, multi-currency accounts and reports. Subscription pricing holds it in the lower half.",
+    "whyHere": "Alzex Finance spans macOS and mobile with budgets, multi-currency accounts and reports. Freemium pricing with paid tiers holds it in the lower half.",
     "strengths": [
      "Debt and credit tracking is an official feature — borrow, lend and repay in any account and any currency — alongside budgets and categories with unlimited nesting",
-     "Widest platform coverage in the ranking: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
-     "Cleanest UX audit in the top: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
+     "Wide platform coverage: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
+     "Clean UX audit: long-term users (up to six years on one sync chain) call it complete and intuitive; no complaint threads surfaced anywhere",
      "Paid tiers stay cheap: subscriptions from $4/month with cloud sync included, and the catalog prices the desktop Pro edition for Windows at $29.95 one-time"
     ],
     "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
@@ -6181,11 +6181,11 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
     "slug": "fingrom",
-    "whyHere": "Fingrom matches the cash-flow core with budgets, goals and recurring payments across every platform, free and open source. No independent reviews have surfaced yet, which caps its UX score.",
+    "whyHere": "Fingrom matches the cash-flow core with budgets, goals and recurring payments across desktop and mobile platforms, free and open source. No independent reviews have surfaced yet, which caps its UX score.",
     "strengths": [
      "Broad platform coverage with local data and encrypted P2P sync",
      "CSV/QIF/OFX import and XLSX export documented"
@@ -6204,7 +6204,7 @@
    },
    {
     "q": "Which freelancer finance apps work offline?",
-    "a": "onbalance, Fingrom, hledger and MoneyWiz work offline with local data. onbalance keeps the forecast on the device under end-to-end encryption with no bank connection."
+    "a": "onbalance, Fingrom, hledger, MoneyWiz, MyFin Budget and POHODA work offline with local data. onbalance keeps the forecast on the device under end-to-end encryption with no bank connection."
    }
   ],
   "apps": [
@@ -6227,11 +6227,11 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
     "slug": "fingrom",
-    "whyHere": "Fingrom matches the cash-flow core with budgets, goals and recurring payments across every platform, free and open source. No independent reviews have surfaced yet, which caps its UX score.",
+    "whyHere": "Fingrom matches the cash-flow core with budgets, goals and recurring payments across desktop and mobile platforms, free and open source. No independent reviews have surfaced yet, which caps its UX score.",
     "strengths": [
      "Broad platform coverage with local data and encrypted P2P sync",
      "CSV/QIF/OFX import and XLSX export documented"
@@ -6260,7 +6260,7 @@
    },
    {
     "slug": "pocketsmith",
-    "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances across currencies. Subscription pricing and bank-sync dependence hold it mid-table.",
+    "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances across currencies. Freemium pricing with paid tiers and bank-sync dependence hold it mid-table.",
     "strengths": [
      "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
      "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
@@ -6280,7 +6280,7 @@
    },
    {
     "slug": "zenmoney",
-    "whyHere": "ZenMoney tracks income and expenses with multi-currency accounts and a long track record in Eastern Europe. Its forecast depth is narrower than the leaders.",
+    "whyHere": "ZenMoney tracks income and expenses with bank sync across 3,300+ institutions and a long track record in Eastern Europe. Its forecast depth is narrower than the leaders.",
     "strengths": [
      "Bank sync across 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry",
      "Users call it the only app with trouble-free bank sync; support is praised",
@@ -6290,7 +6290,7 @@
    },
    {
     "slug": "fina",
-    "whyHere": "Fina brings AI-assisted tracking and cash-flow views to freelancers who want automation. It is web-only and subscription-priced, with a thinner audit trail.",
+    "whyHere": "Fina brings AI-assisted tracking and cash-flow views to freelancers who want automation. It is web-only with freemium pricing, and its audit trail is thinner.",
     "strengths": [
      "AskFina answers natural-language questions over your transaction data; the AI handles categorization and analysis on a structure you build yourself",
      "Best-in-class customization per the audit: modular categories, blocks and templates for fully personalized finance views",
@@ -6340,7 +6340,7 @@
     "sharedAccess"
    ]
   },
-  "why": "The pool is mobile-first by design: cash-flow projection with manual income and expense entry on iOS or Android, scored on multi-currency support, offline use and shared access. onbalance leads because it is the only pick that combines all three depth features with a free, offline-first forecast; its lacked note states the missing invoicing, reports and bank sync plainly. Desktop accounting suites are covered by the offline business ranking.",
+  "why": "The pool is mobile-first by design: cash-flow projection with manual income and expense entry on iOS or Android, scored on multi-currency support, offline use and shared access. onbalance leads because it is the only free pick that combines all three depth features with an offline-first forecast; its lacked note states the missing invoicing, reports and bank sync plainly. Desktop accounting suites are covered by the offline business ranking.",
   "intro": "A solopreneur runs the business from the phone: client payments land, expenses go out, and the only forecast that matters is whether the balance holds. This ranking covers mobile apps built for that loop.\n\nEvery ranked app projects cash flow from manually tracked income and expenses on iOS or Android. Purpose fit rewards multi-currency accounts, offline use and shared access for partners or small crews. Places follow the Total after the inclusion gates.",
   "order": [
    "onbalance",
@@ -6361,7 +6361,7 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
     "slug": "fingrom",
@@ -6374,7 +6374,7 @@
    },
    {
     "slug": "pocketsmith",
-    "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances and shared household access. Subscription pricing and bank-sync dependence hold it third.",
+    "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances and shared household access. Freemium pricing with paid tiers and bank-sync dependence hold it third.",
     "strengths": [
      "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
      "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
@@ -6406,7 +6406,7 @@
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'."
+    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
     "slug": "fingrom",
@@ -6419,7 +6419,7 @@
    },
    {
     "slug": "pocketsmith",
-    "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances and shared household access. Subscription pricing and bank-sync dependence hold it third.",
+    "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances and shared household access. Freemium pricing with paid tiers and bank-sync dependence hold it third.",
     "strengths": [
      "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
      "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
@@ -6459,7 +6459,7 @@
    },
    {
     "slug": "zenmoney",
-    "whyHere": "ZenMoney tracks income and expenses with multi-currency accounts on mobile. Its forecast and sharing depth are narrower than the leaders.",
+    "whyHere": "ZenMoney tracks income and expenses on mobile with bank sync across 3,300+ institutions. Its forecast and sharing depth are narrower than the leaders.",
     "strengths": [
      "Bank sync across 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry",
      "Users call it the only app with trouble-free bank sync; support is praised",
