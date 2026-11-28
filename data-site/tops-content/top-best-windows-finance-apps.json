@@ -8,9 +8,9 @@
   "money-manager-ex",
   "gnucash",
   "homebank-2",
-  "fingrom",
   "hledger",
   "kmymoney",
+  "fingrom",
   "alzex-finance",
   "moneyspire",
   "quicken-classic",
@@ -91,15 +91,6 @@
    "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
   },
   {
-   "slug": "fingrom",
-   "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across desktop and mobile platforms. No independent reviews have surfaced yet, which caps its UX score.",
-   "strengths": [
-    "Broad platform coverage with local data and encrypted P2P sync",
-    "CSV/QIF/OFX import and XLSX export documented"
-   ],
-   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-  },
-  {
    "slug": "hledger",
    "whyHere": "hledger is the plain-text pick for Windows users who want their ledger as a readable, version-controllable file. Entry happens in an editor or terminal, not a graphical register.",
    "strengths": [
@@ -118,6 +109,15 @@
     "Free and open source with active KDE maintenance"
    ],
    "lacked": "The interface feels dated and bank import depth trails GnuCash and Money Manager Ex."
+  },
+  {
+   "slug": "fingrom",
+   "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across desktop and mobile platforms. No independent reviews have surfaced yet, which caps its UX score.",
+   "strengths": [
+    "Broad platform coverage with local data and encrypted P2P sync",
+    "CSV/QIF/OFX import and XLSX export documented"
+   ],
+   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
   },
   {
    "slug": "alzex-finance",
@@ -169,7 +169,7 @@
   },
   {
    "q": "Which Windows finance apps work fully offline?",
-   "a": "Every ranked app here keeps data in a local file and works without a connection: Actual Budget, Money Manager Ex, GnuCash, HomeBank, Fingrom, hledger, KMyMoney, Alzex Finance, Moneyspire, Quicken Classic and Moneydance. Bank downloads are optional where offered."
+   "a": "Every ranked app here keeps data in a local file and works without a connection: Actual Budget, Money Manager Ex, GnuCash, HomeBank, hledger, KMyMoney, Fingrom, Alzex Finance, Moneyspire, Quicken Classic and Moneydance. Bank downloads are optional where offered."
   }
  ],
  "why": "The pool was built from the catalog’s Windows applications and cross-checked against external 2026 Windows finance roundups, which is why Quicken Classic, Moneydance and Moneyspire sit beside the open-source leaders. Web-only services are excluded by the desktop gate and covered by the budgeting ranking. Free local-first tools lead because price and privacy factors reward them; Quicken Classic’s depth is real, but subscription cost and connection reliability are reflected in its score.",

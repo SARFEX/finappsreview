@@ -8,8 +8,8 @@
   "hledger",
   "money-manager-ex",
   "homebank-2",
-  "fingrom",
   "skrooge",
+  "fingrom",
   "paisa",
   "flow",
   "andromoney",
@@ -82,6 +82,16 @@
    "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
   },
   {
+   "slug": "skrooge",
+   "whyHere": "Skrooge is the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
+   "strengths": [
+    "Free open source with budgets, reports and charts and multi-currency handling",
+    "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
+    "Interface translated into dozens of languages"
+   ],
+   "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
+  },
+  {
    "slug": "fingrom",
    "whyHere": "Fingrom is ranked on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
    "strengths": [
@@ -90,16 +100,6 @@
     "Multi-currency with crypto, offline mode and manual entry; data stays local with encrypted P2P sync"
    ],
    "lacked": "No independent user reviews or store ratings exist yet to confirm the experience, and the catalog lists no bank statement import."
-  },
-  {
-   "slug": "skrooge",
-   "whyHere": "Skrooge is the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
-   "strengths": [
-    "Free open source with budgets, reports and charts and multi-currency handling",
-    "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
-    "Interface translated into dozens of languages"
-   ],
-   "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
   },
   {
    "slug": "paisa",
@@ -123,7 +123,7 @@
   },
   {
    "slug": "andromoney",
-   "whyHere": "AndroMoney is one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+   "whyHere": "AndroMoney is one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes ahead of Money Manager Expense & Budget on feature breadth, though its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
    "strengths": [
     "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
     "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
@@ -152,7 +152,7 @@
   },
   {
    "slug": "flowgraph",
-   "whyHere": "FlowGraph is the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+   "whyHere": "FlowGraph is the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally below it, no independent user review has surfaced — only the App Store listing.",
    "strengths": [
     "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
     "Data stored only on the device; no bank connections",
@@ -178,7 +178,7 @@
   },
   {
    "q": "Do budget apps need internet?",
-   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the eleven records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example AndroMoney's Pro sync with your personal Google Drive or Dropbox."
+   "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the twelve records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example AndroMoney's Pro sync with your personal Google Drive or Dropbox."
   },
   {
    "q": "Which budget apps don't require linking a bank?",

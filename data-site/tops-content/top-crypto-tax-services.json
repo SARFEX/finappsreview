@@ -1,19 +1,18 @@
 {
  "slug": "top-crypto-tax-services",
- "title": "Best Crypto Tax Software 2026: Recap, Summ, Waltio",
- "description": "Best crypto tax software 2026, ranked by Total: Recap, Summ and Waltio lead on purpose fit, price and audited UX; systemic failures were excluded before scoring.",
+ "title": "Best Crypto Tax Software 2026: Recap, Koinly, Summ",
+ "description": "Best crypto tax software 2026, ranked by Total: Recap, Koinly and Summ lead on purpose fit, price and audited UX; systemic failures were excluded before scoring.",
  "intro": "A crypto tax service exists to do one job: turn a messy pile of exchange, wallet and DeFi history into numbers a tax authority accepts. It imports your transactions, matches transfers between your own wallets so they are not mistaken for taxable events, rebuilds an accurate cost basis, classifies staking rewards, DeFi yields and NFT trades, and produces the filing output — Form 8949 and Schedule D in the US, Self Assessment and CGT pages in the UK, declarations under French and EU rules — or feeds it straight into filing software. The stakes rose with Form 1099-DA: for 2025 brokers report gross proceeds without your cost basis, so the reconciliation work still has to happen on your side.\n\nScoring runs on the v3 methodology. In this category purpose fit means the full crypto-tax loop — import, cost basis, DeFi and staking classification, jurisdiction-ready output — and it can contribute up to 40 points; operating-system reach, truthful pricing, ongoing development and data handling supply the remainder. Because crypto-tax marketing is the most affiliate-saturated corner of the catalog, one fifth of every total comes from a UX audit of confirmed user reviews — what delivers as promised, what malfunctions, and hazards like surprise billing, refused refunds or support that stops answering. External roundup articles never touch the score; they only surfaced candidates. A systemic failure the audit documents — miscalculated tax figures, ghosting of paying customers — ejects an app from the order entirely, however loud its advertising.\n\nRead the order as a Total, not a popularity list: identical totals are ordered by the audited UX score, and red flags are reflected in the UX audit score. Whatever you pick, confirm it covers your jurisdiction and your exchanges before paying — the free tiers all preview, but every downloadable report costs money, and the fee can scale past what a small portfolio actually owes.",
- "why": "Ranked by Total with the audited uxScore replacing the base estimate: Recap leads at 81.5, then a six-way 80-point tie — Summ, Waltio, Koinly, Kryptos, CoinTracker and CoinTracking — ordered inside the tie by UX audit, then purpose fit, followed by KoinX 69 and TokenTax 65. Purpose fit is computed from card features: mandatory tax-filing and crypto features gate the ranking, and DeFi/staking plus portfolio analytics count as depth features. TurboTax is excluded: a general filing suite that delegates the crypto calculation to partner engines is not a crypto tax service for this top. ZenLedger (uxScore 5: wrong tax reports, ghosted refunds, silent support) and CoinLedger (inflated gains in TurboTax exports, support silent since 2026, refunds denied after download, astroturfing accusations) were excluded as systemic failures; H&R Block, Abby and CoinGecko lack one of the top's two required features (crypto tax filing), and KoinX's cost-basis holes from closed exchanges plus TokenTax's opaque math and support complaints hold them to the bottom two places. TokenTax remains ranked because subscription products without a free tier are admitted and its Total clears the inclusion gates. Waltio remains ranked despite a January 2026 data breach that exposed emails and personal details of about 50,000 users — the vendor says no funds or private keys were affected and published an incident Q&A — logged as a security red flag rather than a product failure.",
+ "why": "Ranked by Total with the audited uxScore replacing the base estimate: Recap leads at 81.5, Koinly follows at 81, then a five-way 80-point tie — Summ, Waltio, Kryptos, CoinTracker and CoinTracking — ordered inside the tie by UX audit, then purpose fit, followed by KoinX 69. Purpose fit is computed from card features: mandatory tax-filing and crypto features gate the ranking, and DeFi/staking plus portfolio analytics count as depth features. TurboTax is excluded: a general filing suite that delegates the crypto calculation to partner engines is not a crypto tax service for this top. ZenLedger (uxScore 5: wrong tax reports, ghosted refunds, silent support) and CoinLedger (inflated gains in TurboTax exports, support silent since 2026, refunds denied after download, astroturfing accusations) were excluded as systemic failures; H&R Block, Abby and CoinGecko lack one of the top's two required features (crypto tax filing), and KoinX's cost-basis holes from closed exchanges hold it to the bottom place. TokenTax was removed from the ranking: opaque math and support complaints left its evidence too weak for a ranked place. Waltio remains ranked despite a January 2026 data breach that exposed emails and personal details of about 50,000 users — the vendor says no funds or private keys were affected and published an incident Q&A — logged as a security red flag rather than a product failure.",
  "order": [
   "recap",
+  "koinly",
   "summ",
   "waltio",
-  "koinly",
   "kryptos",
   "cointracker",
   "cointracking",
-  "koinx",
-  "tokentax"
+  "koinx"
  ],
  "top3": [
   {
@@ -27,6 +26,16 @@
    "lacked": "The free tier shows calculations but no downloadable report, the product is web-only and UK-first, and independent user feedback beyond Trustpilot is scarce."
   },
   {
+   "slug": "koinly",
+   "whyHere": "Koinly stays high on audited accuracy: its figures held up in user audits, and CPA firms rate its client UI the best of the tools they handle — the one strength no other service here can match. The platform imports from 900+ exchanges and wallets per its own site with automatic transfer matching, classifies income, staking, DeFi and NFT events, produces country-specific tax reports worldwide, and the free tier tracks up to 10,000 transactions indefinitely with a tax preview before any payment. What keeps it below the top two is the audit's other half: support is effectively silent even for paying users — weeks-long queues, no phone, refunds refused once a report is generated — and a tax-year report at volume runs to £250 (~$330) on top of months of manual fixing without tx-hash grouping.",
+   "strengths": [
+    "Accuracy is its audited strength: figures held up in user audits, and CPA firms rate its client UI the best among the tools they handle",
+    "900+ exchanges and wallets per its own site with automatic transfer matching; income, staking, DeFi and NFT classification; country-specific tax reports worldwide",
+    "Free forever tracking up to 10,000 transactions with a tax preview; per-tax-year plans bought once with no auto-renewal — Newbie $49 (100 transactions), Hodler $99 (1,000), Trader from $199 (3,000+)"
+   ],
+   "lacked": "Support is effectively silent even for paying users and refunds are refused once a report has been generated, swaps get mislabeled as sends without tx-hash grouping, and GBP 250 (~$330) per tax-year report at volume is the steepest price in the ranking."
+  },
+  {
    "slug": "summ",
    "whyHere": "A crypto tax platform built for high-volume and on-chain-heavy traders: 3,500+ integrations, DeFi, staking and NFT categorization, and Form 8949 and Schedule D reports with 1099-DA reconciliation.",
    "strengths": [
@@ -34,16 +43,6 @@
     "Consistently praised human support (Trustpilot around 4.6/5)"
    ],
    "lacked": "A steeper learning curve for first-time crypto tax users, with occasional billing and cancellation complaints."
-  },
-  {
-   "slug": "waltio",
-   "whyHere": "Waltio is in the six-way 80-point tie: a crypto tax calculator built around French and other European rules, 700+ supported exchanges, wallets and blockchains with DeFi, staking and spam-token detection, and an audited UX score of 14/20. Two documented data leaks are reflected in its UX score and privacy factor. The record backs it up: Trustpilot rates it 4.4/5 (~390 reviews), French users call the declaration greatly facilitated, and calculation debates end with users conceding Waltio's math is right. It is free until you download a report, with pricing by transaction volume — which is also where the risk sits, because on small portfolios that fee can exceed the tax owed.",
-   "strengths": [
-    "Purpose-maxed calculation engine: built around French and other European tax rules, connecting 700+ exchanges, wallets and blockchains with DeFi, staking and spam-token detection",
-    "Trustpilot 4.4/5 across ~390 reviews, and calculation disputes that end with users concluding Waltio's math is right",
-    "Free start — payment only when downloading tax reports, priced by transaction volume; 150,000+ users claimed and Android and iOS apps alongside the web app"
-   ],
-   "lacked": "The paid report scales to €999/year, so on small portfolios the fee can exceed the tax owed (r/vosfinances); the vendor publishes no first-party price list to check before you connect your accounts; and a January 2026 breach exposed emails and personal details of ~50,000 users — Waltio says no funds or private keys were affected."
   }
  ],
  "apps": [
@@ -58,25 +57,6 @@
    "lacked": "The free tier shows calculations but no downloadable report, the product is web-only and UK-first, and independent user feedback beyond Trustpilot is scarce."
   },
   {
-   "slug": "summ",
-   "whyHere": "A crypto tax platform built for high-volume and on-chain-heavy traders: 3,500+ integrations, DeFi, staking and NFT categorization, and Form 8949 and Schedule D reports with 1099-DA reconciliation.",
-   "strengths": [
-    "Strong DeFi and NFT handling across 3,500+ integrations",
-    "Consistently praised human support (Trustpilot around 4.6/5)"
-   ],
-   "lacked": "A steeper learning curve for first-time crypto tax users, with occasional billing and cancellation complaints."
-  },
-  {
-   "slug": "waltio",
-   "whyHere": "Waltio is in the six-way 80-point tie: a crypto tax calculator built around French and other European rules, 700+ supported exchanges, wallets and blockchains with DeFi, staking and spam-token detection, and an audited UX score of 14/20. Two documented data leaks are reflected in its UX score and privacy factor. The record backs it up: Trustpilot rates it 4.4/5 (~390 reviews), French users call the declaration greatly facilitated, and calculation debates end with users conceding Waltio's math is right. It is free until you download a report, with pricing by transaction volume — which is also where the risk sits, because on small portfolios that fee can exceed the tax owed.",
-   "strengths": [
-    "Purpose-maxed calculation engine: built around French and other European tax rules, connecting 700+ exchanges, wallets and blockchains with DeFi, staking and spam-token detection",
-    "Trustpilot 4.4/5 across ~390 reviews, and calculation disputes that end with users concluding Waltio's math is right",
-    "Free start — payment only when downloading tax reports, priced by transaction volume; 150,000+ users claimed and Android and iOS apps alongside the web app"
-   ],
-   "lacked": "The paid report scales to €999/year, so on small portfolios the fee can exceed the tax owed (r/vosfinances); the vendor publishes no first-party price list to check before you connect your accounts; and a January 2026 breach exposed emails and personal details of ~50,000 users — Waltio says no funds or private keys were affected."
-  },
-  {
    "slug": "koinly",
    "whyHere": "Koinly stays high on audited accuracy: its figures held up in user audits, and CPA firms rate its client UI the best of the tools they handle — the one strength no other service here can match. The platform imports from 900+ exchanges and wallets per its own site with automatic transfer matching, classifies income, staking, DeFi and NFT events, produces country-specific tax reports worldwide, and the free tier tracks up to 10,000 transactions indefinitely with a tax preview before any payment. What keeps it below the top two is the audit's other half: support is effectively silent even for paying users — weeks-long queues, no phone, refunds refused once a report is generated — and a tax-year report at volume runs to £250 (~$330) on top of months of manual fixing without tx-hash grouping.",
    "strengths": [
@@ -87,8 +67,27 @@
    "lacked": "Support is effectively silent even for paying users and refunds are refused once a report has been generated, swaps get mislabeled as sends without tx-hash grouping, and GBP 250 (~$330) per tax-year report at volume is the steepest price in the ranking."
   },
   {
+   "slug": "summ",
+   "whyHere": "A crypto tax platform built for high-volume and on-chain-heavy traders: 3,500+ integrations, DeFi, staking and NFT categorization, and Form 8949 and Schedule D reports with 1099-DA reconciliation.",
+   "strengths": [
+    "Strong DeFi and NFT handling across 3,500+ integrations",
+    "Consistently praised human support (Trustpilot around 4.6/5)"
+   ],
+   "lacked": "A steeper learning curve for first-time crypto tax users, with occasional billing and cancellation complaints."
+  },
+  {
+   "slug": "waltio",
+   "whyHere": "Waltio is in the five-way 80-point tie: a crypto tax calculator built around French and other European rules, 700+ supported exchanges, wallets and blockchains with DeFi, staking and spam-token detection, and an audited UX score of 14/20. Two documented data leaks are reflected in its UX score and privacy factor. The record backs it up: Trustpilot rates it 4.4/5 (~390 reviews), French users call the declaration greatly facilitated, and calculation debates end with users conceding Waltio's math is right. It is free until you download a report, with pricing by transaction volume — which is also where the risk sits, because on small portfolios that fee can exceed the tax owed.",
+   "strengths": [
+    "Purpose-maxed calculation engine: built around French and other European tax rules, connecting 700+ exchanges, wallets and blockchains with DeFi, staking and spam-token detection",
+    "Trustpilot 4.4/5 across ~390 reviews, and calculation disputes that end with users concluding Waltio's math is right",
+    "Free start — payment only when downloading tax reports, priced by transaction volume; 150,000+ users claimed and Android and iOS apps alongside the web app"
+   ],
+   "lacked": "The paid report scales to €999/year, so on small portfolios the fee can exceed the tax owed (r/vosfinances); the vendor publishes no first-party price list to check before you connect your accounts; and a January 2026 breach exposed emails and personal details of ~50,000 users — Waltio says no funds or private keys were affected."
+  },
+  {
    "slug": "kryptos",
-   "whyHere": "Kryptos is in the six-way 80-point tie as a crypto tax and portfolio platform with DeFi, staking and NFT support operating in 35+ countries with dedicated tooling for India, the US and Europe. The free tier covers up to 100 transactions per tax year and paid plans start from $39 — called fair value in reviews — with iOS and Android apps alongside the web. The audit found no wrong-output or billing complaints, only limited support options, syncing delays and very thin independent discussion, which is what keeps it below the leaders rather than any documented failure.",
+   "whyHere": "Kryptos is in the five-way 80-point tie as a crypto tax and portfolio platform with DeFi, staking and NFT support operating in 35+ countries with dedicated tooling for India, the US and Europe. The free tier covers up to 100 transactions per tax year and paid plans start from $39 — called fair value in reviews — with iOS and Android apps alongside the web. The audit found no wrong-output or billing complaints, only limited support options, syncing delays and very thin independent discussion, which is what keeps it below the leaders rather than any documented failure.",
    "strengths": [
     "DeFi, staking and NFT handling sit next to tax calculation and portfolio tracking in one platform, operating in 35+ countries with dedicated tooling for India, the US and Europe",
     "Free tier up to 100 transactions per tax year and paid plans from $39 — seen as fair value in reviews — with iOS and Android apps on top of the web app",
@@ -98,7 +97,7 @@
   },
   {
    "slug": "cointracker",
-   "whyHere": "CoinTracker is in the six-way 80-point tie: an official Coinbase partner now in its sixth year, syncing 500+ wallets, exchanges and blockchains with reconciliation against Form 1099-DA and filing-ready Form 8949 and Schedule D exported to TurboTax and H&R Block, plus native iOS and Android apps no other ranked service matches. Its billing red flags are reflected in its UX score. Multi-year users report a smooth ride through heavy trading, staking and swaps and call its setup the easiest around. The audit evidence is reflected in its UX score: tax forms sit behind the yearly paywall, support is 'almost impossible' to reach with complaints repeating for years, and billing red flags include a $1,000+ auto-charge for unused service with the refund refused.",
+   "whyHere": "CoinTracker is in the five-way 80-point tie: an official Coinbase partner now in its sixth year, syncing 500+ wallets, exchanges and blockchains with reconciliation against Form 1099-DA and filing-ready Form 8949 and Schedule D exported to TurboTax and H&R Block, plus native iOS and Android apps no other ranked service matches. Its billing red flags are reflected in its UX score. Multi-year users report a smooth ride through heavy trading, staking and swaps and call its setup the easiest around. The audit evidence is reflected in its UX score: tax forms sit behind the yearly paywall, support is 'almost impossible' to reach with complaints repeating for years, and billing red flags include a $1,000+ auto-charge for unused service with the refund refused.",
    "strengths": [
     "Official Coinbase partner for a sixth year, with 500+ supported wallets, exchanges and blockchains and reconciliation against Form 1099-DA",
     "Filing-ready Form 8949 and Schedule D on paid plans, exported to TurboTax and H&R Block; multi-year users report a smooth ride through heavy trading, staking and swaps",
@@ -125,16 +124,6 @@
     "Free basic functionality with tax reports from ~₹115 and assisted ITR filing up to ~₹4,250"
    ],
    "lacked": "History from closed exchanges cannot reconcile — one user was left with 151 transactions missing cost basis — the T&C disclaims liability for incorrect tax calculations, and volume pricing stings at about ₹6,097 for 5,000 transactions with CoinDCX reports costing extra."
-  },
-  {
-   "slug": "tokentax",
-   "whyHere": "TokenTax closes the ranking as the full-service end of the niche: it imports from 100+ exchanges, wallets and blockchains, produces CPA-ready Form 8949 and Schedule D output, and the top tiers include return preparation and filing by professional accountants, with VIP adding 30-minute consultations. Its Trustpilot sits at a glowing 5/5 across ~221 reviews, but the audit shows the gap behind it: Reddit users call customer service horrible and unresponsive, the product shows no audit trail of how gains and cost basis are calculated, and a CPA review advises skipping the $1,999 Pro tier. It lands last because the ladder starts at $49 with no free tier, and the audited support complaints mirror the failures that excluded worse offenders.",
-   "strengths": [
-    "The upper tiers put return preparation and filing in the hands of professional accountants, with VIP adding 30-minute consultations",
-    "CPA-ready Form 8949 and Schedule D output from imports across 100+ exchanges, wallets and blockchains, with DeFi supported",
-    "Trustpilot 5/5 across ~221 reviews"
-   ],
-   "lacked": "No free tier exists — the subscription ladder runs Basic $49, Premium $199, Pro $1,999 and VIP about $3,499 per year — Reddit users call support 'horrible' and unresponsive, and the math comes with no audit trail you can check."
   }
  ],
  "faq": [
