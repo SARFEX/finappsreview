@@ -1,267 +1,274 @@
 {
- "slug": "top-free-offline-finance-trackers",
- "apps": [
-  {
-   "slug": "bluecoins",
-   "uxScore": 7,
-   "confirmed": [
-    "Longtime Android favorite: manual entry, pie-chart spending reports, data stored locally",
-    "Premium was seen as worth paying; dev answered promptly (pre-2025)"
-   ],
-   "uxFailures": [
-    "v13 broke balances: Transactions tab vs Balance Sheet mismatch, invisible transactions",
-    "After v13 entry takes 15-20s on big DBs; forced DB migration blocks return to v12",
-    "iOS sync crash wiped all data; iOS build buggy and years without updates",
-    "v13.1 patches (Aug 2026) claim fixes, Play users still report broken notification amounts"
-   ],
-   "redFlags": [
-    "Developer silent on direct bug reports (Reddit 2026, App Store 2025-2026)",
-    "v13 forced database migration with no rollback to v12"
-   ],
-   "verdict": "Beloved Android tracker until v13 broke balances and speed; iOS sync wiped data. Patching continues, trust shaken."
-  },
-  {
-   "slug": "monefy",
-   "uxScore": 12,
-   "confirmed": [
-    "Fast manual entry and easy setup; users stay 2-8 years",
-    "Cloud sync via own Google Drive/Dropbox praised after lag fix"
-   ],
-   "uxFailures": [
-    "Free version heavily locked: basic actions need subscription (App Store 2025)",
-    "One-time license replaced by subscription; licenses lost on device switch"
-   ],
-   "redFlags": [
-    "Free tier too restricted to actually use (Reddit 2016, App Store 2025)",
-    "Paid license not restored switching Android to iOS (2026)"
-   ],
-   "verdict": "Simple and beloved, but free tier is gutted: subscription locks basics and old one-time licenses do not carry over."
-  },
-  {
-   "slug": "onbalance",
-   "uxScore": 13,
-   "confirmed": [
-    "Simple clean UI; users cite simplicity as why they chose it",
-    "Offline CSV export and cash-flow projections work for small-business tracking",
-    "Data stored on device; privacy presented as core advantage"
-   ],
-   "uxFailures": [
-    "Forced re-login every few days annoys a long-term user",
-    "No web interface; export exists but not as CSV"
-   ],
-   "redFlags": [
-    "3 of 4 Reddit mentions posted by promo-pattern accounts (astroturf)"
-   ],
-   "verdict": "Young small-business tracker praised for simplicity, offline export and on-device data; independent feedback scarce, some praise promotional."
-  },
-  {
-   "slug": "money-manager-ex",
-   "uxScore": 13,
-   "confirmed": [
-    "Frequently recommended free open-source alternative to paid tools",
-    "Solid and simple for desktop budget tracking (r/actualbudgeting 2025)"
-   ],
-   "uxFailures": [
-    "Development slow and few ready-made reports push users to migrate",
-    "Clunky UI: common actions take extra clicks",
-    "Android cash-flow report works only on ALL ACCOUNTS, not selected ones"
-   ],
-   "redFlags": [],
-   "verdict": "Reliable free desktop classic, but slow development, dated UI and mobile quirks push some users to migrate."
-  },
-  {
-   "slug": "hledger",
-   "uxScore": 15,
-   "confirmed": [
-    "CSV import with rules called extremely efficient (r/plaintextaccounting)",
-    "Gentle learning curve for PTA; dependable, local, version-controllable data"
-   ],
-   "uxFailures": [
-    "Manual entry burden; Fava GUI for Beancount seen as more polished"
-   ],
-   "redFlags": [],
-   "verdict": "Enthusiast favorite: efficient CSV imports and full data ownership; command-line burden is the main cost."
-  },
-  {
-   "slug": "homebank-2",
-   "uxScore": 15,
-   "confirmed": [
-    "Called easiest to use and most updated vs GnuCash, Skrooge, KMyMoney",
-    "Strong OFX/QIF/CSV import; responsive developer with frequent updates"
-   ],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "Well-maintained free desktop tracker; manual import workflow suits those who do not need bank feeds or investments."
-  },
-  {
-   "slug": "kmymoney",
-   "uxScore": 12,
-   "confirmed": [
-    "Seen as more approachable than GnuCash for personal home finance"
-   ],
-   "uxFailures": [
-    "Multi-currency reports broken: base-currency conversion totally wrong",
-    "Balance calculation errors; unsaved ledger entries reported (r/kde)",
-    "Fee import can double-count charges; plugins off by default confuse users"
-   ],
-   "redFlags": [],
-   "verdict": "Capable double-entry manager, but multi-currency report bugs, balance errors and a near-dead community hurt."
-  },
-  {
-   "slug": "skrooge",
-   "uxScore": 13,
-   "confirmed": [
-    "Long-term user calls it wonderful after 1.5 years from a Mac tool",
-    "Budgets via simple rules; reimbursement tracking appreciated"
-   ],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "Positive but sparse feedback: solid KDE tracker with single-entry model; little complaint data available."
-  },
-  {
-   "slug": "flow",
-   "uxScore": 13,
-   "confirmed": [
-    "Called underrated and feature-complete; solves issues users had with Paisa",
-    "Praised on r/iosapps as free with no ads and no subscriptions"
-   ],
-   "uxFailures": [
-    "Name collision with a non-open-source Flow app on Play Store confuses users"
-   ],
-   "redFlags": [],
-   "verdict": "Small but warmly received open-source tracker: offline, free, no ads; few independent reviews so far."
-  },
-  {
-   "slug": "fingrom",
-   "uxScore": 10,
-   "confirmed": [],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "No independent user reviews found; only developer listings and a Flutter-apps roundup mention."
-  },
-  {
-   "slug": "tally",
-   "uxScore": 10,
-   "confirmed": [],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "Only the F-Droid listing surfaced; no third-party reviews or user threads found."
-  },
-  {
-   "slug": "flowgraph",
-   "uxScore": 10,
-   "confirmed": [],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "Only App Store listing found; no independent user reviews of FlowGraph surfaced."
-  },
-  {
-   "slug": "fava",
-   "uxScore": 14,
-   "confirmed": [
-    "Go-to web UI for Beancount: budgets, charts, clean interface",
-    "Multi-currency tracked side-by-side relatively seamlessly (r/plaintextaccounting)"
-   ],
-   "uxFailures": [
-    "Steep setup and confusing docs for beginners; no forecasting built in"
-   ],
-   "redFlags": [],
-   "verdict": "Best-known Beancount front-end, praised for charts and budgets; setup and docs demand technical patience."
-  },
-  {
-   "slug": "firefly-iii",
-   "uxScore": 11,
-   "confirmed": [
-    "Praised as best privacy-first budgeting app; powerful once learned",
-    "Recommended alongside Actual Budget by self-hosters"
-   ],
-   "uxFailures": [
-    "Bank/importing complicated: users gave up after weeks vs GnuCash",
-    "Auto-categorization needs heavy manual rule-building, tedious over time",
-    "Awkward UX; credit card input issues reported",
-    "Weak budgeting for irregular income: 'doesn't help me budget at all'"
-   ],
-   "redFlags": [],
-   "verdict": "Powerful privacy-first manager, but steep rules-heavy setup, clunky imports and manual chores make many quit early."
-  },
-  {
-   "slug": "ihatemoney",
-   "uxScore": 12,
-   "confirmed": [
-    "Simple settlement math for groups; create project, add members, done",
-    "Lightweight, ad-free, privacy-friendly; popular on YunoHost self-hosting"
-   ],
-   "uxFailures": [
-    "Dated UI vs polished rivals like Splitwise; no native mobile app"
-   ],
-   "redFlags": [],
-   "verdict": "Reliable no-frills group expense splitter; works as promised but feels dated and web-only."
-  },
-  {
-   "slug": "paisa",
-   "uxScore": 13,
-   "confirmed": [
-    "Beautiful interface and strong interactive reports on ledger files",
-    "Privacy-first: never collects or sends data (r/selfhosted, HN)"
-   ],
-   "uxFailures": [
-    "Every transaction entered by hand: no automatic bank import",
-    "Steeper learning curve: requires plain-text accounting familiarity"
-   ],
-   "redFlags": [],
-   "verdict": "Well-regarded by self-hosting and PTA enthusiasts; manual ledger workflow is the universal complaint."
-  },
-  {
-   "slug": "recurred",
-   "uxScore": 10,
-   "confirmed": [],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "Only App Store listing surfaced (5.0 rating, no-ads pitch); no written user reviews found."
-  },
-  {
-   "slug": "ezbookkeeping",
-   "uxScore": 10,
-   "confirmed": [],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "No independent user opinions found; only developer announcements and directory listings."
-  },
-  {
-   "slug": "subtrackr",
-   "uxScore": 10,
-   "confirmed": [],
-   "uxFailures": [],
-   "redFlags": [],
-   "verdict": "Editorial comparisons only (Wallos ranked above it); no direct user reviews found."
-  },
-  {
-   "slug": "money-manager-expense-budget",
-   "uxScore": 14,
-   "confirmed": [
-    "5-6 year users call it intuitive; 4.8/5 App Store with 2.8K ratings",
-    "Clean offline-first tracking praised (r/CreditCardsIndia)"
-   ],
-   "uxFailures": [
-    "Recurring payments cannot be edited or discontinued once set",
-    "Loud intrusive ads after every entry in free version"
-   ],
-   "redFlags": [],
-   "verdict": "Long-standing favorite for manual offline tracking; free version shows loud ads and recurring payments cannot be edited."
-  },
-  {
-   "slug": "andromoney",
-   "uxScore": 13,
-   "confirmed": [
-    "Addictive simple manual tracking: 'completely changed my finances' (r/androidapps)",
-    "Reliable, privacy-friendly category-based expense manager"
-   ],
-   "uxFailures": [
-    "Budget feature miscalculates: pre-deducts budgeted amount incorrectly (App Store)"
-   ],
-   "redFlags": [],
-   "verdict": "Well-liked simple manual tracker, but buggy budget math and weak budgeting hold it back."
-  }
- ],
- "gaps": ["fingrom", "tally", "flowgraph", "ezbookkeeping", "recurred", "subtrackr"]
+  "slug": "top-free-offline-finance-trackers",
+  "apps": [
+    {
+      "slug": "bluecoins",
+      "uxScore": 7,
+      "confirmed": [
+        "Longtime Android favorite: manual entry, pie-chart spending reports, data stored locally",
+        "Premium was seen as worth paying; dev answered promptly (pre-2025)"
+      ],
+      "uxFailures": [
+        "v13 broke balances: Transactions tab vs Balance Sheet mismatch, invisible transactions",
+        "After v13 entry takes 15-20s on big DBs; forced DB migration blocks return to v12",
+        "iOS sync crash wiped all data; iOS build buggy and years without updates",
+        "v13.1 patches (Aug 2026) claim fixes, Play users still report broken notification amounts"
+      ],
+      "redFlags": [
+        "Developer silent on direct bug reports (Reddit 2026, App Store 2025-2026)",
+        "v13 forced database migration with no rollback to v12"
+      ],
+      "verdict": "Beloved Android tracker until v13 broke balances and speed; iOS sync wiped data. Patching continues, trust shaken."
+    },
+    {
+      "slug": "monefy",
+      "uxScore": 12,
+      "confirmed": [
+        "Fast manual entry and easy setup; users stay 2-8 years",
+        "Cloud sync via own Google Drive/Dropbox praised after lag fix"
+      ],
+      "uxFailures": [
+        "Free version heavily locked: basic actions need subscription (App Store 2025)",
+        "One-time license replaced by subscription; licenses lost on device switch"
+      ],
+      "redFlags": [
+        "Free tier too restricted to actually use (Reddit 2016, App Store 2025)",
+        "Paid license not restored switching Android to iOS (2026)"
+      ],
+      "verdict": "Simple and beloved, but free tier is gutted: subscription locks basics and old one-time licenses do not carry over."
+    },
+    {
+      "slug": "onbalance",
+      "uxScore": 13,
+      "confirmed": [
+        "Simple clean UI; users cite simplicity as why they chose it",
+        "Offline CSV export and cash-flow projections work for small-business tracking",
+        "Data stored on device; privacy presented as core advantage"
+      ],
+      "uxFailures": [
+        "Forced re-login every few days annoys a long-term user",
+        "No web interface; export exists but not as CSV"
+      ],
+      "redFlags": [
+        "3 of 4 Reddit mentions posted by promo-pattern accounts (astroturf)"
+      ],
+      "verdict": "Young small-business tracker praised for simplicity, offline export and on-device data; independent feedback scarce, some praise promotional."
+    },
+    {
+      "slug": "money-manager-ex",
+      "uxScore": 13,
+      "confirmed": [
+        "Frequently recommended free open-source alternative to paid tools",
+        "Solid and simple for desktop budget tracking (r/actualbudgeting 2025)"
+      ],
+      "uxFailures": [
+        "Development slow and few ready-made reports push users to migrate",
+        "Clunky UI: common actions take extra clicks",
+        "Android cash-flow report works only on ALL ACCOUNTS, not selected ones"
+      ],
+      "redFlags": [],
+      "verdict": "Reliable free desktop classic, but slow development, dated UI and mobile quirks push some users to migrate."
+    },
+    {
+      "slug": "hledger",
+      "uxScore": 15,
+      "confirmed": [
+        "CSV import with rules called extremely efficient (r/plaintextaccounting)",
+        "Gentle learning curve for PTA; dependable, local, version-controllable data"
+      ],
+      "uxFailures": [
+        "Manual entry burden; Fava GUI for Beancount seen as more polished"
+      ],
+      "redFlags": [],
+      "verdict": "Enthusiast favorite: efficient CSV imports and full data ownership; command-line burden is the main cost."
+    },
+    {
+      "slug": "homebank-2",
+      "uxScore": 15,
+      "confirmed": [
+        "Called easiest to use and most updated vs GnuCash, Skrooge, KMyMoney",
+        "Strong OFX/QIF/CSV import; responsive developer with frequent updates"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Well-maintained free desktop tracker; manual import workflow suits those who do not need bank feeds or investments."
+    },
+    {
+      "slug": "kmymoney",
+      "uxScore": 12,
+      "confirmed": [
+        "Seen as more approachable than GnuCash for personal home finance"
+      ],
+      "uxFailures": [
+        "Multi-currency reports broken: base-currency conversion totally wrong",
+        "Balance calculation errors; unsaved ledger entries reported (r/kde)",
+        "Fee import can double-count charges; plugins off by default confuse users"
+      ],
+      "redFlags": [],
+      "verdict": "Capable double-entry manager, but multi-currency report bugs, balance errors and a near-dead community hurt."
+    },
+    {
+      "slug": "skrooge",
+      "uxScore": 13,
+      "confirmed": [
+        "Long-term user calls it wonderful after 1.5 years from a Mac tool",
+        "Budgets via simple rules; reimbursement tracking appreciated"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Positive but sparse feedback: solid KDE tracker with single-entry model; little complaint data available."
+    },
+    {
+      "slug": "flow",
+      "uxScore": 13,
+      "confirmed": [
+        "Called underrated and feature-complete; solves issues users had with Paisa",
+        "Praised on r/iosapps as free with no ads and no subscriptions"
+      ],
+      "uxFailures": [
+        "Name collision with a non-open-source Flow app on Play Store confuses users"
+      ],
+      "redFlags": [],
+      "verdict": "Small but warmly received open-source tracker: offline, free, no ads; few independent reviews so far."
+    },
+    {
+      "slug": "fingrom",
+      "uxScore": 7,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user reviews found; only developer listings and a Flutter-apps roundup mention. Unproven usability caps the score below evidenced rivals."
+    },
+    {
+      "slug": "tally",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Only the F-Droid listing surfaced; no third-party reviews or user threads found."
+    },
+    {
+      "slug": "flowgraph",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Only App Store listing found; no independent user reviews of FlowGraph surfaced."
+    },
+    {
+      "slug": "fava",
+      "uxScore": 14,
+      "confirmed": [
+        "Go-to web UI for Beancount: budgets, charts, clean interface",
+        "Multi-currency tracked side-by-side relatively seamlessly (r/plaintextaccounting)"
+      ],
+      "uxFailures": [
+        "Steep setup and confusing docs for beginners; no forecasting built in"
+      ],
+      "redFlags": [],
+      "verdict": "Best-known Beancount front-end, praised for charts and budgets; setup and docs demand technical patience."
+    },
+    {
+      "slug": "firefly-iii",
+      "uxScore": 11,
+      "confirmed": [
+        "Praised as best privacy-first budgeting app; powerful once learned",
+        "Recommended alongside Actual Budget by self-hosters"
+      ],
+      "uxFailures": [
+        "Bank/importing complicated: users gave up after weeks vs GnuCash",
+        "Auto-categorization needs heavy manual rule-building, tedious over time",
+        "Awkward UX; credit card input issues reported",
+        "Weak budgeting for irregular income: 'doesn't help me budget at all'"
+      ],
+      "redFlags": [],
+      "verdict": "Powerful privacy-first manager, but steep rules-heavy setup, clunky imports and manual chores make many quit early."
+    },
+    {
+      "slug": "ihatemoney",
+      "uxScore": 12,
+      "confirmed": [
+        "Simple settlement math for groups; create project, add members, done",
+        "Lightweight, ad-free, privacy-friendly; popular on YunoHost self-hosting"
+      ],
+      "uxFailures": [
+        "Dated UI vs polished rivals like Splitwise; no native mobile app"
+      ],
+      "redFlags": [],
+      "verdict": "Reliable no-frills group expense splitter; works as promised but feels dated and web-only."
+    },
+    {
+      "slug": "paisa",
+      "uxScore": 13,
+      "confirmed": [
+        "Beautiful interface and strong interactive reports on ledger files",
+        "Privacy-first: never collects or sends data (r/selfhosted, HN)"
+      ],
+      "uxFailures": [
+        "Every transaction entered by hand: no automatic bank import",
+        "Steeper learning curve: requires plain-text accounting familiarity"
+      ],
+      "redFlags": [],
+      "verdict": "Well-regarded by self-hosting and PTA enthusiasts; manual ledger workflow is the universal complaint."
+    },
+    {
+      "slug": "recurred",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Only App Store listing surfaced (5.0 rating, no-ads pitch); no written user reviews found."
+    },
+    {
+      "slug": "ezbookkeeping",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user opinions found; only developer announcements and directory listings."
+    },
+    {
+      "slug": "subtrackr",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Editorial comparisons only (Wallos ranked above it); no direct user reviews found."
+    },
+    {
+      "slug": "money-manager-expense-budget",
+      "uxScore": 14,
+      "confirmed": [
+        "5-6 year users call it intuitive; 4.8/5 App Store with 2.8K ratings",
+        "Clean offline-first tracking praised (r/CreditCardsIndia)"
+      ],
+      "uxFailures": [
+        "Recurring payments cannot be edited or discontinued once set",
+        "Loud intrusive ads after every entry in free version"
+      ],
+      "redFlags": [],
+      "verdict": "Long-standing favorite for manual offline tracking; free version shows loud ads and recurring payments cannot be edited."
+    },
+    {
+      "slug": "andromoney",
+      "uxScore": 13,
+      "confirmed": [
+        "Addictive simple manual tracking: 'completely changed my finances' (r/androidapps)",
+        "Reliable, privacy-friendly category-based expense manager"
+      ],
+      "uxFailures": [
+        "Budget feature miscalculates: pre-deducts budgeted amount incorrectly (App Store)"
+      ],
+      "redFlags": [],
+      "verdict": "Well-liked simple manual tracker, but buggy budget math and weak budgeting hold it back."
+    }
+  ],
+  "gaps": [
+    "fingrom",
+    "tally",
+    "flowgraph",
+    "ezbookkeeping",
+    "recurred",
+    "subtrackr"
+  ]
 }

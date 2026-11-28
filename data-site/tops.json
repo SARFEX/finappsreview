@@ -218,8 +218,8 @@
    "hledger",
    "money-manager-ex",
    "homebank-2",
-   "fingrom",
    "skrooge",
+   "fingrom",
    "paisa",
    "flow",
    "andromoney",
@@ -267,7 +267,7 @@
    },
    {
     "q": "Do budget apps need internet?",
-    "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the eleven records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example AndroMoney's Pro sync with your personal Google Drive or Dropbox."
+    "a": "Not the apps on this page. Offline mode is a hard selection criterion, so each of the twelve records transactions with no network involved: the desktop suites — HomeBank, Money Manager Ex, Skrooge, hledger — read and write local files, while the mobile picks store their databases on the device itself, and Paisa keeps plain-text ledger files on your own machine. Cloud features, where they exist at all, are optional extras routed through your own accounts — for example AndroMoney's Pro sync with your personal Google Drive or Dropbox."
    },
    {
     "q": "Which budget apps don't require linking a bank?",
@@ -314,6 +314,16 @@
     "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
    },
    {
+    "slug": "skrooge",
+    "whyHere": "Skrooge is the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
+    "strengths": [
+     "Free open source with budgets, reports and charts and multi-currency handling",
+     "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
+     "Interface translated into dozens of languages"
+    ],
+    "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
+   },
+   {
     "slug": "fingrom",
     "whyHere": "Fingrom is ranked on the strength of its feature card: an open-source financial accounting app with no ads and no limits that runs on Windows, macOS, Linux, the web, Android and iOS — the widest platform coverage in this top — with budgets, goals, recurring payments, bill reminders, cash-flow projection and multi-currency support including crypto, plus local data with encrypted peer-to-peer sync. It matches this top's formal filter on every point. No independent user review has surfaced yet — the audit found only developer listings — which is exactly what keeps it below the audited apps.",
     "strengths": [
@@ -322,16 +332,6 @@
      "Multi-currency with crypto, offline mode and manual entry; data stays local with encrypted P2P sync"
     ],
     "lacked": "No independent user reviews or store ratings exist yet to confirm the experience, and the catalog lists no bank statement import."
-   },
-   {
-    "slug": "skrooge",
-    "whyHere": "Skrooge is the KDE option for Linux and macOS desktops: budgets, multi-currency accounts and reports and charts for analyzing spending and income, in an interface translated into dozens of languages. Independent feedback is sparse but positive — a long-term user calls it wonderful after a year and a half, having switched from a Mac tool, and singles out reimbursement tracking. It finishes above the equal-scoring Fingrom because confirmed user experience counts for more than Fingrom's complete absence of independent feedback.",
-    "strengths": [
-     "Free open source with budgets, reports and charts and multi-currency handling",
-     "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
-     "Interface translated into dozens of languages"
-    ],
-    "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
    },
    {
     "slug": "paisa",
@@ -355,7 +355,7 @@
    },
    {
     "slug": "andromoney",
-    "whyHere": "AndroMoney is one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes behind Money Manager Expense & Budget because its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
+    "whyHere": "AndroMoney is one of the most feature-rich free Android options: offline use with cloud sync reserved for the paid Pro version, category-based expense tracking and a manual flow users describe as addictive — one r/androidapps commenter says it completely changed their finances. The audit marks it reliable and privacy-friendly, with one real defect: the budget feature miscalculates, pre-deducting budgeted amounts incorrectly. It finishes ahead of Money Manager Expense & Budget on feature breadth, though its confirmed record is far thinner — 4.5/5 on the App Store from roughly 130 ratings.",
     "strengths": [
      "Feature-rich free core: accounts, budgets, custom fields, currency rates and detailed reports",
      "Simple manual tracking users call addictive and reliable; privacy-friendly category-based design",
@@ -384,7 +384,7 @@
    },
    {
     "slug": "flowgraph",
-    "whyHere": "FlowGraph is the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally above it, no independent user review has surfaced — only the App Store listing.",
+    "whyHere": "FlowGraph is the iPhone-only entry and the only ranked app with a dedicated subscription-tracking view: it draws your money as a living graph of flows — the Flow Map — with a heatmap of large expenses instead of spreadsheets. Data is stored only on the device with no bank connections, and currencies convert automatically inside an account. Like Tally below it, no independent user review has surfaced — only the App Store listing.",
     "strengths": [
      "Visual Flow Map and expense heatmap instead of spreadsheets; subscription tracking built in",
      "Data stored only on the device; no bank connections",
@@ -799,8 +799,8 @@
  },
  {
   "slug": "top-crypto-tax-services",
-  "title": "Best Crypto Tax Software 2026: Recap, Summ, Waltio",
-  "description": "Best crypto tax software 2026, ranked by Total: Recap, Summ and Waltio lead on purpose fit, price and audited UX; systemic failures were excluded before scoring.",
+  "title": "Best Crypto Tax Software 2026: Recap, Koinly, Summ",
+  "description": "Best crypto tax software 2026, ranked by Total: Recap, Koinly and Summ lead on purpose fit, price and audited UX; systemic failures were excluded before scoring.",
   "category": "taxes",
   "criteria": {
    "features": [
@@ -814,18 +814,17 @@
     "portfolioAnalytics"
    ]
   },
-  "why": "Ranked by Total with the audited uxScore replacing the base estimate: Recap leads at 81.5, then a six-way 80-point tie — Summ, Waltio, Koinly, Kryptos, CoinTracker and CoinTracking — ordered inside the tie by UX audit, then purpose fit, followed by KoinX 69 and TokenTax 65. Purpose fit is computed from card features: mandatory tax-filing and crypto features gate the ranking, and DeFi/staking plus portfolio analytics count as depth features. TurboTax is excluded: a general filing suite that delegates the crypto calculation to partner engines is not a crypto tax service for this top. ZenLedger (uxScore 5: wrong tax reports, ghosted refunds, silent support) and CoinLedger (inflated gains in TurboTax exports, support silent since 2026, refunds denied after download, astroturfing accusations) were excluded as systemic failures; H&R Block, Abby and CoinGecko lack one of the top's two required features (crypto tax filing), and KoinX's cost-basis holes from closed exchanges plus TokenTax's opaque math and support complaints hold them to the bottom two places. TokenTax remains ranked because subscription products without a free tier are admitted and its Total clears the inclusion gates. Waltio remains ranked despite a January 2026 data breach that exposed emails and personal details of about 50,000 users — the vendor says no funds or private keys were affected and published an incident Q&A — logged as a security red flag rather than a product failure.",
+  "why": "Ranked by Total with the audited uxScore replacing the base estimate: Recap leads at 81.5, Koinly follows at 81, then a five-way 80-point tie — Summ, Waltio, Kryptos, CoinTracker and CoinTracking — ordered inside the tie by UX audit, then purpose fit, followed by KoinX 69. Purpose fit is computed from card features: mandatory tax-filing and crypto features gate the ranking, and DeFi/staking plus portfolio analytics count as depth features. TurboTax is excluded: a general filing suite that delegates the crypto calculation to partner engines is not a crypto tax service for this top. ZenLedger (uxScore 5: wrong tax reports, ghosted refunds, silent support) and CoinLedger (inflated gains in TurboTax exports, support silent since 2026, refunds denied after download, astroturfing accusations) were excluded as systemic failures; H&R Block, Abby and CoinGecko lack one of the top's two required features (crypto tax filing), and KoinX's cost-basis holes from closed exchanges hold it to the bottom place. TokenTax was removed from the ranking: opaque math and support complaints left its evidence too weak for a ranked place. Waltio remains ranked despite a January 2026 data breach that exposed emails and personal details of about 50,000 users — the vendor says no funds or private keys were affected and published an incident Q&A — logged as a security red flag rather than a product failure.",
   "intro": "A crypto tax service exists to do one job: turn a messy pile of exchange, wallet and DeFi history into numbers a tax authority accepts. It imports your transactions, matches transfers between your own wallets so they are not mistaken for taxable events, rebuilds an accurate cost basis, classifies staking rewards, DeFi yields and NFT trades, and produces the filing output — Form 8949 and Schedule D in the US, Self Assessment and CGT pages in the UK, declarations under French and EU rules — or feeds it straight into filing software. The stakes rose with Form 1099-DA: for 2025 brokers report gross proceeds without your cost basis, so the reconciliation work still has to happen on your side.\n\nScoring runs on the v3 methodology. In this category purpose fit means the full crypto-tax loop — import, cost basis, DeFi and staking classification, jurisdiction-ready output — and it can contribute up to 40 points; operating-system reach, truthful pricing, ongoing development and data handling supply the remainder. Because crypto-tax marketing is the most affiliate-saturated corner of the catalog, one fifth of every total comes from a UX audit of confirmed user reviews — what delivers as promised, what malfunctions, and hazards like surprise billing, refused refunds or support that stops answering. External roundup articles never touch the score; they only surfaced candidates. A systemic failure the audit documents — miscalculated tax figures, ghosting of paying customers — ejects an app from the order entirely, however loud its advertising.\n\nRead the order as a Total, not a popularity list: identical totals are ordered by the audited UX score, and red flags are reflected in the UX audit score. Whatever you pick, confirm it covers your jurisdiction and your exchanges before paying — the free tiers all preview, but every downloadable report costs money, and the fee can scale past what a small portfolio actually owes.",
   "order": [
    "recap",
+   "koinly",
    "summ",
    "waltio",
-   "koinly",
    "kryptos",
    "cointracker",
    "cointracking",
-   "koinx",
-   "tokentax"
+   "koinx"
   ],
   "top3": [
    {
@@ -839,6 +838,16 @@
     "lacked": "The free tier shows calculations but no downloadable report, the product is web-only and UK-first, and independent user feedback beyond Trustpilot is scarce."
    },
    {
+    "slug": "koinly",
+    "whyHere": "Koinly stays high on audited accuracy: its figures held up in user audits, and CPA firms rate its client UI the best of the tools they handle — the one strength no other service here can match. The platform imports from 900+ exchanges and wallets per its own site with automatic transfer matching, classifies income, staking, DeFi and NFT events, produces country-specific tax reports worldwide, and the free tier tracks up to 10,000 transactions indefinitely with a tax preview before any payment. What keeps it below the top two is the audit's other half: support is effectively silent even for paying users — weeks-long queues, no phone, refunds refused once a report is generated — and a tax-year report at volume runs to £250 (~$330) on top of months of manual fixing without tx-hash grouping.",
+    "strengths": [
+     "Accuracy is its audited strength: figures held up in user audits, and CPA firms rate its client UI the best among the tools they handle",
+     "900+ exchanges and wallets per its own site with automatic transfer matching; income, staking, DeFi and NFT classification; country-specific tax reports worldwide",
+     "Free forever tracking up to 10,000 transactions with a tax preview; per-tax-year plans bought once with no auto-renewal — Newbie $49 (100 transactions), Hodler $99 (1,000), Trader from $199 (3,000+)"
+    ],
+    "lacked": "Support is effectively silent even for paying users and refunds are refused once a report has been generated, swaps get mislabeled as sends without tx-hash grouping, and GBP 250 (~$330) per tax-year report at volume is the steepest price in the ranking."
+   },
+   {
     "slug": "summ",
     "whyHere": "A crypto tax platform built for high-volume and on-chain-heavy traders: 3,500+ integrations, DeFi, staking and NFT categorization, and Form 8949 and Schedule D reports with 1099-DA reconciliation.",
     "strengths": [
@@ -846,16 +855,6 @@
      "Consistently praised human support (Trustpilot around 4.6/5)"
     ],
     "lacked": "A steeper learning curve for first-time crypto tax users, with occasional billing and cancellation complaints."
-   },
-   {
-    "slug": "waltio",
-    "whyHere": "Waltio is in the six-way 80-point tie: a crypto tax calculator built around French and other European rules, 700+ supported exchanges, wallets and blockchains with DeFi, staking and spam-token detection, and an audited UX score of 14/20. Two documented data leaks are reflected in its UX score and privacy factor. The record backs it up: Trustpilot rates it 4.4/5 (~390 reviews), French users call the declaration greatly facilitated, and calculation debates end with users conceding Waltio's math is right. It is free until you download a report, with pricing by transaction volume — which is also where the risk sits, because on small portfolios that fee can exceed the tax owed.",
-    "strengths": [
-     "Purpose-maxed calculation engine: built around French and other European tax rules, connecting 700+ exchanges, wallets and blockchains with DeFi, staking and spam-token detection",
-     "Trustpilot 4.4/5 across ~390 reviews, and calculation disputes that end with users concluding Waltio's math is right",
-     "Free start — payment only when downloading tax reports, priced by transaction volume; 150,000+ users claimed and Android and iOS apps alongside the web app"
-    ],
-    "lacked": "The paid report scales to €999/year, so on small portfolios the fee can exceed the tax owed (r/vosfinances); the vendor publishes no first-party price list to check before you connect your accounts; and a January 2026 breach exposed emails and personal details of ~50,000 users — Waltio says no funds or private keys were affected."
    }
   ],
   "faq": [
@@ -892,25 +891,6 @@
     "lacked": "The free tier shows calculations but no downloadable report, the product is web-only and UK-first, and independent user feedback beyond Trustpilot is scarce."
    },
    {
-    "slug": "summ",
-    "whyHere": "A crypto tax platform built for high-volume and on-chain-heavy traders: 3,500+ integrations, DeFi, staking and NFT categorization, and Form 8949 and Schedule D reports with 1099-DA reconciliation.",
-    "strengths": [
-     "Strong DeFi and NFT handling across 3,500+ integrations",
-     "Consistently praised human support (Trustpilot around 4.6/5)"
-    ],
-    "lacked": "A steeper learning curve for first-time crypto tax users, with occasional billing and cancellation complaints."
-   },
-   {
-    "slug": "waltio",
-    "whyHere": "Waltio is in the six-way 80-point tie: a crypto tax calculator built around French and other European rules, 700+ supported exchanges, wallets and blockchains with DeFi, staking and spam-token detection, and an audited UX score of 14/20. Two documented data leaks are reflected in its UX score and privacy factor. The record backs it up: Trustpilot rates it 4.4/5 (~390 reviews), French users call the declaration greatly facilitated, and calculation debates end with users conceding Waltio's math is right. It is free until you download a report, with pricing by transaction volume — which is also where the risk sits, because on small portfolios that fee can exceed the tax owed.",
-    "strengths": [
-     "Purpose-maxed calculation engine: built around French and other European tax rules, connecting 700+ exchanges, wallets and blockchains with DeFi, staking and spam-token detection",
-     "Trustpilot 4.4/5 across ~390 reviews, and calculation disputes that end with users concluding Waltio's math is right",
-     "Free start — payment only when downloading tax reports, priced by transaction volume; 150,000+ users claimed and Android and iOS apps alongside the web app"
-    ],
-    "lacked": "The paid report scales to €999/year, so on small portfolios the fee can exceed the tax owed (r/vosfinances); the vendor publishes no first-party price list to check before you connect your accounts; and a January 2026 breach exposed emails and personal details of ~50,000 users — Waltio says no funds or private keys were affected."
-   },
-   {
     "slug": "koinly",
     "whyHere": "Koinly stays high on audited accuracy: its figures held up in user audits, and CPA firms rate its client UI the best of the tools they handle — the one strength no other service here can match. The platform imports from 900+ exchanges and wallets per its own site with automatic transfer matching, classifies income, staking, DeFi and NFT events, produces country-specific tax reports worldwide, and the free tier tracks up to 10,000 transactions indefinitely with a tax preview before any payment. What keeps it below the top two is the audit's other half: support is effectively silent even for paying users — weeks-long queues, no phone, refunds refused once a report is generated — and a tax-year report at volume runs to £250 (~$330) on top of months of manual fixing without tx-hash grouping.",
     "strengths": [
@@ -921,8 +901,27 @@
     "lacked": "Support is effectively silent even for paying users and refunds are refused once a report has been generated, swaps get mislabeled as sends without tx-hash grouping, and GBP 250 (~$330) per tax-year report at volume is the steepest price in the ranking."
    },
    {
+    "slug": "summ",
+    "whyHere": "A crypto tax platform built for high-volume and on-chain-heavy traders: 3,500+ integrations, DeFi, staking and NFT categorization, and Form 8949 and Schedule D reports with 1099-DA reconciliation.",
+    "strengths": [
+     "Strong DeFi and NFT handling across 3,500+ integrations",
+     "Consistently praised human support (Trustpilot around 4.6/5)"
+    ],
+    "lacked": "A steeper learning curve for first-time crypto tax users, with occasional billing and cancellation complaints."
+   },
+   {
+    "slug": "waltio",
+    "whyHere": "Waltio is in the five-way 80-point tie: a crypto tax calculator built around French and other European rules, 700+ supported exchanges, wallets and blockchains with DeFi, staking and spam-token detection, and an audited UX score of 14/20. Two documented data leaks are reflected in its UX score and privacy factor. The record backs it up: Trustpilot rates it 4.4/5 (~390 reviews), French users call the declaration greatly facilitated, and calculation debates end with users conceding Waltio's math is right. It is free until you download a report, with pricing by transaction volume — which is also where the risk sits, because on small portfolios that fee can exceed the tax owed.",
+    "strengths": [
+     "Purpose-maxed calculation engine: built around French and other European tax rules, connecting 700+ exchanges, wallets and blockchains with DeFi, staking and spam-token detection",
+     "Trustpilot 4.4/5 across ~390 reviews, and calculation disputes that end with users concluding Waltio's math is right",
+     "Free start — payment only when downloading tax reports, priced by transaction volume; 150,000+ users claimed and Android and iOS apps alongside the web app"
+    ],
+    "lacked": "The paid report scales to €999/year, so on small portfolios the fee can exceed the tax owed (r/vosfinances); the vendor publishes no first-party price list to check before you connect your accounts; and a January 2026 breach exposed emails and personal details of ~50,000 users — Waltio says no funds or private keys were affected."
+   },
+   {
     "slug": "kryptos",
-    "whyHere": "Kryptos is in the six-way 80-point tie as a crypto tax and portfolio platform with DeFi, staking and NFT support operating in 35+ countries with dedicated tooling for India, the US and Europe. The free tier covers up to 100 transactions per tax year and paid plans start from $39 — called fair value in reviews — with iOS and Android apps alongside the web. The audit found no wrong-output or billing complaints, only limited support options, syncing delays and very thin independent discussion, which is what keeps it below the leaders rather than any documented failure.",
+    "whyHere": "Kryptos is in the five-way 80-point tie as a crypto tax and portfolio platform with DeFi, staking and NFT support operating in 35+ countries with dedicated tooling for India, the US and Europe. The free tier covers up to 100 transactions per tax year and paid plans start from $39 — called fair value in reviews — with iOS and Android apps alongside the web. The audit found no wrong-output or billing complaints, only limited support options, syncing delays and very thin independent discussion, which is what keeps it below the leaders rather than any documented failure.",
     "strengths": [
      "DeFi, staking and NFT handling sit next to tax calculation and portfolio tracking in one platform, operating in 35+ countries with dedicated tooling for India, the US and Europe",
      "Free tier up to 100 transactions per tax year and paid plans from $39 — seen as fair value in reviews — with iOS and Android apps on top of the web app",
@@ -932,7 +931,7 @@
    },
    {
     "slug": "cointracker",
-    "whyHere": "CoinTracker is in the six-way 80-point tie: an official Coinbase partner now in its sixth year, syncing 500+ wallets, exchanges and blockchains with reconciliation against Form 1099-DA and filing-ready Form 8949 and Schedule D exported to TurboTax and H&R Block, plus native iOS and Android apps no other ranked service matches. Its billing red flags are reflected in its UX score. Multi-year users report a smooth ride through heavy trading, staking and swaps and call its setup the easiest around. The audit evidence is reflected in its UX score: tax forms sit behind the yearly paywall, support is 'almost impossible' to reach with complaints repeating for years, and billing red flags include a $1,000+ auto-charge for unused service with the refund refused.",
+    "whyHere": "CoinTracker is in the five-way 80-point tie: an official Coinbase partner now in its sixth year, syncing 500+ wallets, exchanges and blockchains with reconciliation against Form 1099-DA and filing-ready Form 8949 and Schedule D exported to TurboTax and H&R Block, plus native iOS and Android apps no other ranked service matches. Its billing red flags are reflected in its UX score. Multi-year users report a smooth ride through heavy trading, staking and swaps and call its setup the easiest around. The audit evidence is reflected in its UX score: tax forms sit behind the yearly paywall, support is 'almost impossible' to reach with complaints repeating for years, and billing red flags include a $1,000+ auto-charge for unused service with the refund refused.",
     "strengths": [
      "Official Coinbase partner for a sixth year, with 500+ supported wallets, exchanges and blockchains and reconciliation against Form 1099-DA",
      "Filing-ready Form 8949 and Schedule D on paid plans, exported to TurboTax and H&R Block; multi-year users report a smooth ride through heavy trading, staking and swaps",
@@ -959,16 +958,6 @@
      "Free basic functionality with tax reports from ~₹115 and assisted ITR filing up to ~₹4,250"
     ],
     "lacked": "History from closed exchanges cannot reconcile — one user was left with 151 transactions missing cost basis — the T&C disclaims liability for incorrect tax calculations, and volume pricing stings at about ₹6,097 for 5,000 transactions with CoinDCX reports costing extra."
-   },
-   {
-    "slug": "tokentax",
-    "whyHere": "TokenTax closes the ranking as the full-service end of the niche: it imports from 100+ exchanges, wallets and blockchains, produces CPA-ready Form 8949 and Schedule D output, and the top tiers include return preparation and filing by professional accountants, with VIP adding 30-minute consultations. Its Trustpilot sits at a glowing 5/5 across ~221 reviews, but the audit shows the gap behind it: Reddit users call customer service horrible and unresponsive, the product shows no audit trail of how gains and cost basis are calculated, and a CPA review advises skipping the $1,999 Pro tier. It lands last because the ladder starts at $49 with no free tier, and the audited support complaints mirror the failures that excluded worse offenders.",
-    "strengths": [
-     "The upper tiers put return preparation and filing in the hands of professional accountants, with VIP adding 30-minute consultations",
-     "CPA-ready Form 8949 and Schedule D output from imports across 100+ exchanges, wallets and blockchains, with DeFi supported",
-     "Trustpilot 5/5 across ~221 reviews"
-    ],
-    "lacked": "No free tier exists — the subscription ladder runs Basic $49, Premium $199, Pro $1,999 and VIP about $3,499 per year — Reddit users call support 'horrible' and unresponsive, and the math comes with no audit trail you can check."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -1183,8 +1172,8 @@
  },
  {
   "slug": "top-debt-payoff-apps-freemium",
-  "title": "Best Free Debt Payoff Apps 2026: Cashew, Alzex, Foreseenly",
-  "description": "The best free debt payoff apps of 2026, ranked by Total: Cashew, Alzex Finance and Foreseenly pair payoff planning with real budgeting on a free tier.",
+  "title": "Best Free Debt Payoff Apps 2026: Cashew, Alzex, EveryDollar",
+  "description": "The best free debt payoff apps of 2026, ranked by Total: Cashew, Alzex Finance and EveryDollar pair payoff planning with real budgeting on a free tier.",
   "category": "budgeting",
   "criteria": {
    "features": [
@@ -1199,8 +1188,8 @@
   "order": [
    "cashew",
    "alzex-finance",
-   "foreseenly",
    "everydollar",
+   "foreseenly",
    "hunter-vault"
   ],
   "top3": [
@@ -1227,20 +1216,21 @@
     "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
    },
    {
-    "slug": "foreseenly",
-    "whyHere": "Foreseenly is the fully free forecaster: the whole app is free (in-app purchases are voluntary developer support that unlock nothing), and its day-by-day balance forecast visualizes debt payoff paths alongside bills, income and planned purchases on iPhone, iPad, Mac and Apple Watch. There are no bank connections and no ads, and optional iCloud sync shares the picture across Apple devices. It sits below Cashew and Alzex because the evidence base is thin — about 171 store ratings — and the payoff view is a forecast path rather than a named snowball or avalanche scheduler.",
+    "slug": "everydollar",
+    "whyHere": "EveryDollar is the snowball specialist: Ramsey Solutions' zero-based budgeting app, where every dollar of income is assigned a category before the month begins, and the Premium tier's payoff tracker applies the debt snowball strictly — smallest balance first — even suggesting a new payment amount and where to find the margin when you fall behind. The interface is the audit's strongest confirmed point: simple enough that users stay consistent for years, with several calling it simpler than YNAB. Its free tier lists debts smallest-to-largest with balances and minimum payments; Premium adds on/off-track guidance and a projected debt-free date. The catch that keeps it below Cashew and Alzex: the budget-first design means debt guidance stays basic next to dedicated payoff tools, and Premium is where the projected debt-free date lives.",
     "strengths": [
-     "Completely free with full functionality; in-app purchases are voluntary support and unlock no features",
-     "Day-by-day cash-flow forecast that visualizes debt payoff paths next to bills, income and planned purchases",
-     "No bank connections and no ads; works offline with optional iCloud sync across Apple devices"
+     "The free plan runs the full zero-based budget on manual entry — unlimited categories, sinking funds, split transactions and bill due dates, with no advertised time limit",
+     "Premium's payoff tracker implements Ramsey's debt snowball — smallest balance cleared first — inside the budget",
+     "UX audit: the simple, intuitive interface keeps users consistent for years; many call it simpler than YNAB",
+     "Works on web, iOS and Android; Premium bank sync pulls transactions in real time, with a 14-day free trial"
     ],
-    "lacked": "Apple-only (iOS, iPadOS, macOS, watchOS), manual entry only, and the independent evidence base is thin at roughly 171 ratings; the payoff path is a forecast visualization, not a dedicated snowball/avalanche planner."
+    "lacked": "The free tier lists debts smallest-to-largest, but the guidance layer — on/off-track hints and a projected debt-free date — is Premium-only, the method stops at the snowball with no avalanche variant, and paying users report bank sync that duplicates transactions, skips weekends and comes with zero reachable customer service."
    }
   ],
   "faq": [
    {
     "q": "What is the best free app for paying off debt?",
-    "a": "Cashew takes first place in this ranking: its free version covers budgets, goals, subscriptions and debt and loan tracking on Android, iOS and a web app, your data stays on the device by default, and auditors found its optional Pro upgrade ($1.49/month, $11.99/year or a one-time $19.99) effectively free in practice — with one flagged bug, payments sometimes failing to deduct part of a debt, so check balances manually. Alzex Finance is second for its free desktop Home edition with debt tracking, and Foreseenly third: fully free, it visualizes how extra payments move your debt-free date."
+    "a": "Cashew takes first place in this ranking: its free version covers budgets, goals, subscriptions and debt and loan tracking on Android, iOS and a web app, your data stays on the device by default, and auditors found its optional Pro upgrade ($1.49/month, $11.99/year or a one-time $19.99) effectively free in practice — with one flagged bug, payments sometimes failing to deduct part of a debt, so check balances manually. Alzex Finance is second for its free desktop Home edition with debt tracking, EveryDollar third as the snowball specialist, and Foreseenly fourth: fully free, it visualizes how extra payments move your debt-free date."
    },
    {
     "q": "Is there a truly free debt snowball app?",
@@ -1289,18 +1279,8 @@
     "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
    },
    {
-    "slug": "foreseenly",
-    "whyHere": "Foreseenly is the fully free forecaster: the whole app is free (in-app purchases are voluntary developer support that unlock nothing), and its day-by-day balance forecast visualizes debt payoff paths alongside bills, income and planned purchases on iPhone, iPad, Mac and Apple Watch. There are no bank connections and no ads, and optional iCloud sync shares the picture across Apple devices. It sits below Cashew and Alzex because the evidence base is thin — about 171 store ratings — and the payoff view is a forecast path rather than a named snowball or avalanche scheduler.",
-    "strengths": [
-     "Completely free with full functionality; in-app purchases are voluntary support and unlock no features",
-     "Day-by-day cash-flow forecast that visualizes debt payoff paths next to bills, income and planned purchases",
-     "No bank connections and no ads; works offline with optional iCloud sync across Apple devices"
-    ],
-    "lacked": "Apple-only (iOS, iPadOS, macOS, watchOS), manual entry only, and the independent evidence base is thin at roughly 171 ratings; the payoff path is a forecast visualization, not a dedicated snowball/avalanche planner."
-   },
-   {
     "slug": "everydollar",
-    "whyHere": "EveryDollar is the snowball specialist: Ramsey Solutions' zero-based budgeting app, where every dollar of income is assigned a category before the month begins, and the Premium tier's payoff tracker applies the debt snowball strictly — smallest balance first — even suggesting a new payment amount and where to find the margin when you fall behind. The interface is the audit's strongest confirmed point: simple enough that users stay consistent for years, with several calling it simpler than YNAB. Its free tier lists debts smallest-to-largest with balances and minimum payments; Premium adds on/off-track guidance and a projected debt-free date. The catch that keeps it fourth: the budget-first design means debt guidance stays basic next to dedicated payoff tools, and Premium is where the projected debt-free date lives.",
+    "whyHere": "EveryDollar is the snowball specialist: Ramsey Solutions' zero-based budgeting app, where every dollar of income is assigned a category before the month begins, and the Premium tier's payoff tracker applies the debt snowball strictly — smallest balance first — even suggesting a new payment amount and where to find the margin when you fall behind. The interface is the audit's strongest confirmed point: simple enough that users stay consistent for years, with several calling it simpler than YNAB. Its free tier lists debts smallest-to-largest with balances and minimum payments; Premium adds on/off-track guidance and a projected debt-free date. The catch that keeps it below Cashew and Alzex: the budget-first design means debt guidance stays basic next to dedicated payoff tools, and Premium is where the projected debt-free date lives.",
     "strengths": [
      "The free plan runs the full zero-based budget on manual entry — unlimited categories, sinking funds, split transactions and bill due dates, with no advertised time limit",
      "Premium's payoff tracker implements Ramsey's debt snowball — smallest balance cleared first — inside the budget",
@@ -1308,6 +1288,16 @@
      "Works on web, iOS and Android; Premium bank sync pulls transactions in real time, with a 14-day free trial"
     ],
     "lacked": "The free tier lists debts smallest-to-largest, but the guidance layer — on/off-track hints and a projected debt-free date — is Premium-only, the method stops at the snowball with no avalanche variant, and paying users report bank sync that duplicates transactions, skips weekends and comes with zero reachable customer service."
+   },
+   {
+    "slug": "foreseenly",
+    "whyHere": "Foreseenly is the fully free forecaster: the whole app is free (in-app purchases are voluntary developer support that unlock nothing), and its day-by-day balance forecast visualizes debt payoff paths alongside bills, income and planned purchases on iPhone, iPad, Mac and Apple Watch. There are no bank connections and no ads, and optional iCloud sync shares the picture across Apple devices. It sits below Cashew, Alzex and EveryDollar because the evidence base is thin — about 171 store ratings — and the payoff view is a forecast path rather than a named snowball or avalanche scheduler.",
+    "strengths": [
+     "Completely free with full functionality; in-app purchases are voluntary support and unlock no features",
+     "Day-by-day cash-flow forecast that visualizes debt payoff paths next to bills, income and planned purchases",
+     "No bank connections and no ads; works offline with optional iCloud sync across Apple devices"
+    ],
+    "lacked": "Apple-only (iOS, iPadOS, macOS, watchOS), manual entry only, and the independent evidence base is thin at roughly 171 ratings; the payoff path is a forecast visualization, not a dedicated snowball/avalanche planner."
    },
    {
     "slug": "hunter-vault",
@@ -1918,9 +1908,9 @@
    "onekey",
    "ngrave",
    "tangem-wallet",
-   "coolwallet",
    "gridplus-lattice1",
    "keepkey",
+   "coolwallet",
    "secux-wallet"
   ],
   "top3": [
@@ -1968,7 +1958,7 @@
    },
    {
     "q": "Which hardware wallet in this top stakes the most coins?",
-    "a": "Ledger — its free app stakes ETH, SOL and popular stablecoins natively and takes delegations for DOT, ATOM, ADA and more, the widest staking set the audit found here. CoolWallet follows with nine proof-of-stake chains on its official staking page — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM, XTZ — plus stablecoin earn on USDT, USDC, DAI and RLUSD. OneKey stakes SOL in-app via Everstake, though ETH staking was removed from its V5 app. Check the current supported list before buying: this page's audit caught vendors advertising far more than they deliver — SecuX markets 10,000-plus coins while real staking covers only ADA and FIO."
+    "a": "Ledger — its free app stakes ETH, SOL and popular stablecoins natively and takes delegations for DOT, ATOM, ADA and more, the widest staking set the audit found here. CoolWallet's official staking page lists nine proof-of-stake chains — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM, XTZ — plus stablecoin earn on USDT, USDC, DAI and RLUSD. OneKey stakes SOL in-app via Everstake, though ETH staking was removed from its V5 app. Check the current supported list before buying: this page's audit caught vendors advertising far more than they deliver — SecuX markets 10,000-plus coins while real staking covers only ADA and FIO."
    },
    {
     "q": "Why are DCENT, Arculus and ELLIPAL not ranked here?",
@@ -2032,16 +2022,6 @@
     "lacked": "Staking options are few and in-app swaps often fail with 'asset unavailable or unsupported'; a 2025 seed-generation bug leaked keys into app logs, the October 2026 help-desk breach leaked emails and triggered a phishing wave, and owners of failing cards report weeks of silent support."
    },
    {
-    "slug": "coolwallet",
-    "whyHere": "CoolWallet is ranked on a factor tie with Tangem that its staking breadth breaks: the official staking page counts nine proof-of-stake staking chains — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM and XTZ plus stablecoin yield on USDT, USDC, DAI and RLUSD — with Everstake, Kiln, Lombard, P2P.org and Figment named as providers. That makes a credit-card-sized signer one of the most staking-friendly devices on this page; keys stay in a secure element and never travel over Bluetooth, which is end-to-end encrypted. The UX audit credits fast live support that answered within a day and helped recover assets, and owners who shelved a Trezor to use CoolWallet daily. It stays behind the top two because the audit documents in-app third-party swaps where funds were taken with no explanation, new units that never pair over Bluetooth at all, and closed-source code with reported key leaks.",
-    "strengths": [
-     "Battery-free NFC signing on the Go set ($69 for two cards) and a secure element in the Pro ($149) whose keys the maker says never travel over Bluetooth or any network",
-     "Everstake — called the biggest decentralized staking provider, trusted by 625,000 users, on the official page — heads the provider list alongside Kiln, Lombard, P2P.org, Doppler Finance and Figment",
-     "Fast live support answered within a day and documented as helping recover assets; the line has shipped since 2014"
-    ],
-    "lacked": "The code is closed source with reported key leaks and users warning it is 'not cold storage', in-app swaps route to third-party exchanges that have taken funds without explanation, and some new units never pair over Bluetooth."
-   },
-   {
     "slug": "gridplus-lattice1",
     "whyHere": "GridPlus Lattice1 earns a mid-table place on an innovative SafeCard design — removable PIN-protected secure modules, one screen, unlimited wallets — and MetaMask integration that reaches every network MetaMask supports, with SOL staking reachable through third-party frontends. The audit praises the SafeCard system as genuinely innovative for seed storage and considers the device a strong Ledger alternative. A $397 plugged-in desktop unit with no battery and an awkward keyboard, and a firmware flaw the company itself confirmed could have extracted the seed, hold it down.",
     "strengths": [
@@ -2058,6 +2038,16 @@
      "Documented staking for Solana, TRON and Cosmos from firmware 7.14.1 onward."
     ],
     "lacked": "Staking coverage is narrower and newer than the leaders', and the audit documented a broken updater and silent support."
+   },
+   {
+    "slug": "coolwallet",
+    "whyHere": "CoolWallet ranks on staking breadth despite reported key leaks and closed-source doubts: the official staking page counts nine proof-of-stake staking chains — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM and XTZ plus stablecoin yield on USDT, USDC, DAI and RLUSD — with Everstake, Kiln, Lombard, P2P.org and Figment named as providers. That makes a credit-card-sized signer one of the most staking-friendly devices on this page; keys stay in a secure element and never travel over Bluetooth, which is end-to-end encrypted. The UX audit credits fast live support that answered within a day and helped recover assets, and owners who shelved a Trezor to use CoolWallet daily. It ranks low here because the audit documents in-app third-party swaps where funds were taken with no explanation, new units that never pair over Bluetooth at all, and closed-source code with reported key leaks.",
+    "strengths": [
+     "Battery-free NFC signing on the Go set ($69 for two cards) and a secure element in the Pro ($149) whose keys the maker says never travel over Bluetooth or any network",
+     "Everstake — called the biggest decentralized staking provider, trusted by 625,000 users, on the official page — heads the provider list alongside Kiln, Lombard, P2P.org, Doppler Finance and Figment",
+     "Fast live support answered within a day and documented as helping recover assets; the line has shipped since 2014"
+    ],
+    "lacked": "The code is closed source with reported key leaks and users warning it is 'not cold storage', in-app swaps route to third-party exchanges that have taken funds without explanation, and some new units never pair over Bluetooth."
    },
    {
     "slug": "secux-wallet",
@@ -2908,8 +2898,8 @@
  },
  {
   "slug": "top-best-budgeting-apps",
-  "title": "Best Budgeting Apps 2026: Fingrom, Actual Budget, Cashew",
-  "description": "Best budgeting apps of 2026, ranked by Total across purpose fit, platforms, price, UX audit, liveness and privacy: Fingrom, Actual Budget and Cashew lead.",
+  "title": "Best Budgeting Apps 2026: Actual Budget, Cashew, Fingrom",
+  "description": "Best budgeting apps of 2026, ranked by Total across purpose fit, platforms, price, UX audit, liveness and privacy: Actual Budget, Cashew and Fingrom lead.",
   "category": "budgeting",
   "criteria": {
    "features": [
@@ -2924,9 +2914,9 @@
   "why": "This top covers apps whose primary job is turning income into a spending plan, ordered by the v3 Total with a 0–20 UX rating measured in the real-user audit standing in for the catalog estimate: purpose fit can add up to 40 of those points, refined per this category around genuine budgeting, expense tracking and savings goals, while the pool's platform, price, maintenance and privacy marks complete the base. Mandatory features act as gates, depth features (goals and reports) make purpose scoring continuous, and apps filed in a neighboring catalog category (Copilot Money and EveryDollar sit in personal finance) are not disqualified for that reason alone. Auditor-confirmed failures and red flags — unrequested charges, opaque monetization, wiped records — are reflected in UX scores and surface in 'lacked' notes; external roundups informed the candidate pool only and never added a point. Two candidates were excluded outright on audit-documented failures: Quicken Simplifi (a connection reset wiped most of a user's history, and the renewal price jumps about 50% after the promo year) and CoinKeeper (card sync drops connections, and ads run in the paid tier). Free and open-source tools earn their positions through price and privacy factors rather than promotion.",
   "intro": "A budgeting app turns scattered income and spending into a plan you can follow: it records every expense, splits money into budgets or envelopes, and keeps savings goals visible until they are funded. The right choice depends on how hands-on you want to be — automatic bank sync versus deliberate manual entry, one safe-to-spend number versus allocating every dollar, a free core versus a paid method with a support team behind it.\n\nHow entries are scored: the v3 weights add up per app, and in this category the heaviest share belongs to purpose fit — genuine budgeting, expense tracking and savings goals together decide as many as 40 of those points — while device support, pricing candor, ongoing maintenance and privacy fill out the rest. Because a budget lives or dies in daily use, a fifth of every total score is set by a UX audit assembled from real user reviews, which logged what holds up, what breaks, and warning signs such as unexpected charges or transaction history that disappears.\n\nRead the order as a Total taken as the baseline, not as a popularity list: purpose weights are refined per this category, and audit-documented red flags are reflected in the UX audit score — a core that works and pricing that tells the truth still lift an app, while failures the audit documented are written into its 'lacked' note. The feature card acts as a weighting factor, not a hard gate: purpose scoring runs continuously, and an app from a neighboring catalog category is not disqualified. External roundups informed candidates only and added no points; services whose trust problems outweigh their feature lists were excluded outright, and the remaining picks close the list with a caution attached, so you can weigh both sides before installing anything.",
   "order": [
-   "fingrom",
    "actual-budget",
    "cashew",
+   "fingrom",
    "myfin-budget",
    "drebedengi",
    "koody",
@@ -2943,15 +2933,6 @@
    "today-s-budget"
   ],
   "top3": [
-   {
-    "slug": "fingrom",
-    "whyHere": "An open-source finance tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms.",
-    "strengths": [
-     "Broad platform coverage with local data and encrypted P2P sync",
-     "CSV/QIF/OFX import and XLSX export documented"
-    ],
-    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-   },
    {
     "slug": "actual-budget",
     "whyHere": "Actual Budget combines the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and a joint-highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users), with purpose fit narrowed by the missing goals depth feature. It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
@@ -2971,12 +2952,21 @@
      "Free tier covers budgets, bills, subscriptions, charts and backups"
     ],
     "lacked": "Cross-device sync is the systemic weak point, with late-2026 reports of Gmail sync failures and lagging web data."
+   },
+   {
+    "slug": "fingrom",
+    "whyHere": "An open-source finance tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms.",
+    "strengths": [
+     "Broad platform coverage with local data and encrypted P2P sync",
+     "CSV/QIF/OFX import and XLSX export documented"
+    ],
+    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
    }
   ],
   "faq": [
    {
     "q": "What is the best free budgeting app in 2026?",
-    "a": "Fingrom leads this ranking by Total: a free, open-source tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms. Its independent review base is still thin, so if audited depth matters more than platform breadth, Actual Budget is the close second: a completely free, open-source envelope system that runs local-first with end-to-end encryption, with the only cost being your own sync server or about $1.50/month for managed hosting. Cashew is third with the largest current review base."
+    "a": "Actual Budget leads this ranking by Total: a completely free, open-source envelope system that runs local-first with end-to-end encryption, with the only cost being your own sync server or about $1.50/month for managed hosting. Cashew is second with the largest current review base, and Fingrom third — a free, open-source tracker across many platforms whose independent review base is still thin."
    },
    {
     "q": "Which budgeting app works without connecting my bank?",
@@ -3013,15 +3003,6 @@
   ],
   "apps": [
    {
-    "slug": "fingrom",
-    "whyHere": "An open-source finance tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms.",
-    "strengths": [
-     "Broad platform coverage with local data and encrypted P2P sync",
-     "CSV/QIF/OFX import and XLSX export documented"
-    ],
-    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-   },
-   {
     "slug": "actual-budget",
     "whyHere": "Actual Budget combines the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and a joint-highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users), with purpose fit narrowed by the missing goals depth feature. It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
     "strengths": [
@@ -3040,6 +3021,15 @@
      "Free tier covers budgets, bills, subscriptions, charts and backups"
     ],
     "lacked": "Cross-device sync is the systemic weak point, with late-2026 reports of Gmail sync failures and lagging web data."
+   },
+   {
+    "slug": "fingrom",
+    "whyHere": "An open-source finance tracker with budget categories and monthly or income-relative limits, goals, recurring bills, P2P sync and WebDAV recovery across many platforms.",
+    "strengths": [
+     "Broad platform coverage with local data and encrypted P2P sync",
+     "CSV/QIF/OFX import and XLSX export documented"
+    ],
+    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
    },
    {
     "slug": "myfin-budget",
@@ -3062,7 +3052,7 @@
    },
    {
     "slug": "koody",
-    "whyHere": "A freemium AI budgeting app that needs no bank connection — manual entry or PDF/CSV statement import — with budgets aligned to pay cycles, a tax set-aside counter and an AI chat, on web, iOS and Android (Standard $2.99/month with the first month free). It matches every criteria feature of this top, but the audit calls the feedback too sparse for a firm call (4.83 stars across just 24 App Store ratings) and Google Play users report bugs including trouble editing budgets, which keeps it behind EveryDollar's proven base and ahead of XPENC's single community review.",
+    "whyHere": "A freemium AI budgeting app that needs no bank connection — manual entry or PDF/CSV statement import — with budgets aligned to pay cycles, a tax set-aside counter and an AI chat, on web, iOS and Android (Standard $2.99/month with the first month free). It matches every criteria feature of this top, but the audit calls the feedback too sparse for a firm call (4.83 stars across just 24 App Store ratings) and Google Play users report bugs including trouble editing budgets, which keeps it below the leaders despite a broader toolkit than XPENC's single community review.",
     "strengths": [
      "Works without a bank connection: manual entry or PDF/CSV statement import, aimed at individuals and the self-employed",
      "Budgets aligned to pay cycles, a tax set-aside counter and an AI chat about spending",
@@ -3090,7 +3080,7 @@
    },
    {
     "slug": "ynab",
-    "whyHere": "Full marks on purpose fit (budgeting, expense tracking, goals, plus a debt payoff plan and shared access) and the audit's strongest outcome evidence — users report $70k of debt paid off in three years — at a UX score of 14/20. Pricing and the 34-day no-credit-card trial were re-confirmed on the vendor's own site in November 2026. It ranks below Goodbudget on the price factor: a $109/year subscription with no free plan and a documented history of price hikes, plus a learning curve that the audit says repels newcomers. It stays above Copilot Money because its method depth and confirmed results outweigh Copilot's thinner feature set.",
+    "whyHere": "Full marks on purpose fit (budgeting, expense tracking, goals, plus a debt payoff plan and shared access) and the audit's strongest outcome evidence — users report $70k of debt paid off in three years — at a UX score of 14/20. Pricing and the 34-day no-credit-card trial were re-confirmed on the vendor's own site in November 2026. Its price factor trails Goodbudget's: a $109/year subscription with no free plan and a documented history of price hikes, plus a learning curve that the audit says repels newcomers. It stays above Copilot Money because its method depth and confirmed results outweigh Copilot's thinner feature set.",
     "strengths": [
      "Zero-based four-rule method taught in the vendor's own guides; audit-confirmed real results ($70k debt paid off in 3 years, loyalty since 2014, fabulous support)",
      "Real-time sync between web and mobile (iOS 4.8/25,400 ratings, Android 4.6), bank connections, target-based goals, debt payoff plan, spending reports and shared access",
@@ -3100,7 +3090,7 @@
    },
    {
     "slug": "monarch-money",
-    "whyHere": "The all-in-one of the top — budgets and goals attached to a net worth timeline, investment tracking and crypto — with 4.89 stars across more than 116,000 App Store ratings and audit-confirmed savings (one user found $500 of unused charges in 3 months). It ranks below Copilot Money because the audit documents fragile bank connections (reconnects, nightly 2FA texts, one institution dead over a year) and export lock-in, and above TimelyBills on verdict depth and the breadth of the financial picture.",
+    "whyHere": "The all-in-one of the top — budgets and goals attached to a net worth timeline, investment tracking and crypto — with 4.89 stars across more than 116,000 App Store ratings and audit-confirmed savings (one user found $500 of unused charges in 3 months). It ranks below the free leaders because the audit documents fragile bank connections (reconnects, nightly 2FA texts, one institution dead over a year) and export lock-in, and above TimelyBills on verdict depth and the breadth of the financial picture.",
     "strengths": [
      "Budgets plus the full balance sheet: net worth timeline, investment tracking and crypto as asset accounts, on web, iOS, Android and iPadOS",
      "4.89 stars across 116,000+ App Store ratings; confirmed by users as the Mint replacement — 'everything Mint should have been'",
@@ -3111,7 +3101,7 @@
    },
    {
     "slug": "timelybills",
-    "whyHere": "The cheapest paid entry — a free ad-supported core with Premium from $0.99/month to $5.99/month ($39.99/year) — built around bill discipline (reminders for bills, subscriptions, rent and loans), budgets, goals and an AI overspending warning, rated on both stores (4.55 App Store, 4.7 Google Play, 38,000 ratings). It ranks below Monarch Money on feature breadth and verdict depth, and above MyFin Budget because its 38,000 ratings and audit-confirmed responsive developer give it real user evidence the open-source project lacks.",
+    "whyHere": "The cheapest paid entry — a free ad-supported core with Premium from $0.99/month to $5.99/month ($39.99/year) — built around bill discipline (reminders for bills, subscriptions, rent and loans), budgets, goals and an AI overspending warning, rated on both stores (4.55 App Store, 4.7 Google Play, 38,000 ratings). It ranks below Monarch Money on feature breadth and verdict depth, while its 38,000 ratings and audit-confirmed responsive developer give it real user evidence.",
     "strengths": [
      "Free ad-supported core with Premium tiers from $0.99/month (Basic) through $1.99/month (Pro) to $5.99/month or $39.99/year (Pro Plus)",
      "Bill reminders covering bills, subscriptions, rent and loans, plus subscription tracking and an AI assistant that warns about overspending",
@@ -3140,7 +3130,7 @@
    },
    {
     "slug": "goodbudget",
-    "whyHere": "The envelope core is confirmed working by real users — including people who migrated from YNAB and call it cheaper and more effective — and the freemium price factor beats every subscription pick. It sits behind Actual Budget, which offers the same envelope philosophy fully free and open-source with a better audited experience, and ahead of YNAB because its free tier (10 regular and 10 annual envelopes on one account and two devices) is a complete budget, not a trial.",
+    "whyHere": "The envelope core is confirmed working by real users — including people who migrated from YNAB and call it cheaper and more effective — and the freemium price factor beats every subscription pick. It sits behind Actual Budget, which offers the same envelope philosophy fully free and open-source with a better audited experience, and behind YNAB despite its free tier (10 regular and 10 annual envelopes on one account and two devices) is a complete budget, not a trial.",
     "strengths": [
      "Electronic envelopes with flexible fills (weekly, monthly, quarterly), plus annual envelopes for longer-horizon savings targets — a full envelope method whose free tier runs entirely on manual entry",
      "Workable free tier: 10 regular + 10 annual envelopes, 1 account, 2 devices; Premium ($10/month or $80/year) adds auto-sync of US banks, unlimited envelopes and 5 devices",
@@ -3150,7 +3140,7 @@
    },
    {
     "slug": "copilot-money",
-    "whyHere": "The audit's design leader — the strongest UI feedback in the audit, across native iPhone, iPad and Mac apps plus a web client, with three-plus years of problem-free use confirmed by long-term users, for a UX score of 14/20. It ranks below YNAB because the audit finds the feature set lags the polished interface: no statement import, categorization rules editable only via support, payees adjusted one by one. It stays above Monarch Money on stability — Copilot's confirmed record is 'not a single problem in 3+ years', while Monarch's is fragile bank connections.",
+    "whyHere": "The audit's design leader — the strongest UI feedback in the audit, across native iPhone, iPad and Mac apps plus a web client, with three-plus years of problem-free use confirmed by long-term users, for a UX score of 14/20. It ranks below YNAB because the audit finds the feature set lags the polished interface: no statement import, categorization rules editable only via support, payees adjusted one by one. It trails Monarch Money despite a stronger stability record — Copilot's confirmed record is 'not a single problem in 3+ years', while Monarch's is fragile bank connections.",
     "strengths": [
      "Interface consistently praised in the audit across native iPhone, iPad and Mac apps, with a web client and automatic syncing from more than 16,000 banks",
      "Long-term stability confirmed by users: 3+ years without a single problem, and the app retains its users",
@@ -3161,7 +3151,7 @@
    },
    {
     "slug": "everydollar",
-    "whyHere": "Zero-based budgeting built on Dave Ramsey's methodology with a 'free forever' tier, and audit-confirmed habit-building — users stay 5+ years, and the paid tier's real-time bank sync is loved by beginners. It ranks below MyFin Budget because the audit documents failures that strike the core loop: unreliable sync (duplicates, disconnects, once-a-day updates, no weekends), linked accounts deleted forcing users to start from zero, and premium subscribers reporting zero customer service. It stays above Koody on proven method depth and years-long user loyalty.",
+    "whyHere": "Zero-based budgeting built on Dave Ramsey's methodology with a 'free forever' tier, and audit-confirmed habit-building — users stay 5+ years, and the paid tier's real-time bank sync is loved by beginners. It ranks below MyFin Budget because the audit documents failures that strike the core loop: unreliable sync (duplicates, disconnects, once-a-day updates, no weekends), linked accounts deleted forcing users to start from zero, and premium subscribers reporting zero customer service. It trails Koody despite proven method depth and years-long user loyalty.",
     "strengths": [
      "Simple, intuitive zero-based budgeting that builds consistency — audit-confirmed users who stay for 5+ years",
      "Free tier available ('free forever' per user discussions), with the paid Premium tier ($17.99/month or $79.99/year per the card) adding bank linking and automatic imports",
@@ -3413,8 +3403,8 @@
    "sharesight",
    "blossom",
    "trading-212",
-   "ziggma",
-   "kubera"
+   "kubera",
+   "ziggma"
   ],
   "top3": [
    {
@@ -3468,7 +3458,7 @@
    },
    {
     "q": "Why is Yahoo Finance so far down this ranking?",
-    "a": "Because of what the UX audit documented in 2025: portfolios that load endlessly, a website users call 'unbelievably slow' with timeouts, delayed quotes and ad bloat blamed for the degradation — flagged as a red flag across multiple communities. The free product remains the default quote and news reference for millions, and the 4.75 App Store verdict across ~244,000 ratings is real, but the paid Plus tiers buy research and tools rather than a faster tracker, so it ranks in the tail on a 10/20 UX score."
+    "a": "Because of what the UX audit documented in 2025: portfolios that load endlessly, a website users call 'unbelievably slow' with timeouts, delayed quotes and ad bloat blamed for the degradation — flagged as a red flag across multiple communities. The free product remains the default quote and news reference for millions, and the 4.75 App Store verdict across ~244,000 ratings is real, but the paid Plus tiers buy research and tools rather than a faster tracker, so it ranks mid-table on a 10/20 UX score."
    }
   ],
   "lastUpdated": "2026-11-27",
@@ -3533,7 +3523,7 @@
    },
    {
     "slug": "yahoo-finance",
-    "whyHere": "The scale pick: a free market-data portal — quotes for stocks, ETFs, currencies and cryptocurrencies, financial news and the My Portfolio tracker — used by more than 10 million people, with the largest verdict base of any candidate at 4.75 stars across roughly 244,000 App Store ratings (4.6 on Google Play) and portfolio analytics plus crypto support on the free, ad-supported tier. The audit score of 10/20 and a 2025 red flag are why it sits in the tail: users across communities report portfolios that load endlessly, a site that is 'unbelievably slow' with timeouts, and ad bloat blamed for the degradation — and the paid Plus ladder (Bronze $9.95/month to Gold $49.95/month) buys research, not better tracking.",
+    "whyHere": "The scale pick: a free market-data portal — quotes for stocks, ETFs, currencies and cryptocurrencies, financial news and the My Portfolio tracker — used by more than 10 million people, with the largest verdict base of any candidate at 4.75 stars across roughly 244,000 App Store ratings (4.6 on Google Play) and portfolio analytics plus crypto support on the free, ad-supported tier. The audit score of 10/20 and a 2025 red flag are why it sits mid-table: users across communities report portfolios that load endlessly, a site that is 'unbelievably slow' with timeouts, and ad bloat blamed for the degradation — and the paid Plus ladder (Bronze $9.95/month to Gold $49.95/month) buys research, not better tracking.",
     "strengths": [
      "The largest verdict base in this ranking: 4.75 App Store across ~244,000 ratings, 4.6 on Google Play, >10M users",
      "My Portfolio with analytics and crypto support sits on the free, ad-supported tier across web, iOS, iPadOS and Android",
@@ -3585,15 +3575,6 @@
     "lacked": "It tracks only the Trading 212 account (no third-party aggregation on the card), AML source-of-funds questions can delay withdrawals, and PFOF on the Invest account plus gamification UX make some users call it 'shady'."
    },
    {
-    "slug": "ziggma",
-    "whyHere": "A web portfolio tracker with unlimited securities, return calculation, a diversification Portfolio Checkup and dividend analysis, named best budget-friendly by Investopedia research.",
-    "strengths": [
-     "Consolidated multi-account view praised by G2 reviewers",
-     "Fast support response reported by users"
-    ],
-    "lacked": "Thin evidence (18 G2 reviews), US-market coverage only, and no mobile apps."
-   },
-   {
     "slug": "kubera",
     "whyHere": "Kubera is the asset-coverage specialist for complex, multi-country portfolios: external comparisons conclude that 'for pure investment tracking, Kubera still wins', and it is a long-standing favorite of the r/ChubbyFIRE community. Its Total is lower because purpose fit is narrower here and the price factor is subscription-level. The audit scores it 14/20 with no red flags: asset coverage spans crypto, real estate, cars, company stakes and private notes alongside stocks and brokerage accounts, values refresh reliably, and estate-planning tools sit on top — all in a web dashboard, with the card listing no mobile app in 2026. It ranks here because the tracking core is the most dependable in its class, and below Sharesight because it is subscription-only at $250/year for the Essentials household plan (Kubera Black runs $2,500/year for trusts and entities) with no transaction import at all.",
     "strengths": [
@@ -3603,6 +3584,15 @@
      "Endorsed by external comparisons ('for pure investment tracking, Kubera still wins') and favored on r/ChubbyFIRE"
     ],
     "lacked": "There is no transaction import at all ('zero' per the audit), it costs $250/year for the Essentials household plan with no free tier (Black is $2,500/year), there is no mobile app on the card in 2026, and bank coverage outside the US — especially Canada — is weak."
+   },
+   {
+    "slug": "ziggma",
+    "whyHere": "A web portfolio tracker with unlimited securities, return calculation, a diversification Portfolio Checkup and dividend analysis, named best budget-friendly by Investopedia research.",
+    "strengths": [
+     "Consolidated multi-account view praised by G2 reviewers",
+     "Fast support response reported by users"
+    ],
+    "lacked": "Thin evidence (18 G2 reviews), US-market coverage only, and no mobile apps."
    }
   ]
  },
@@ -4731,8 +4721,8 @@
  },
  {
   "slug": "top-best-ai-finance-assistants",
-  "title": "Best AI Finance Assistants 2026: Balance Pro, Kebo, Copilot",
-  "description": "Balance Pro, Kebo and Copilot Money lead the 2026 AI finance assistants, ranked by Total: purpose fit, platforms, price, UX audit, liveness and privacy.",
+  "title": "Best AI Finance Assistants 2026: Kebo, Copilot, Hunter Vault",
+  "description": "Kebo, Copilot Money and Hunter Vault lead the 2026 AI finance assistants, ranked by Total: purpose fit, platforms, price, UX audit, liveness and privacy.",
   "category": "personal-finance",
   "criteria": {
    "features": [
@@ -4741,13 +4731,13 @@
    "category": "personal-finance",
    "pricingModel": "freemium"
   },
-  "why": "Balance Pro leads the Total ranking, Kebo follows, and Copilot Money is third with the strongest audited AI reception: its Money Assistant reached general availability with positive reception, while Fina's AskFina answers questions over your data, Monarch's AI Assistant explains spending, cash flow and net worth, and Finny's hands-free logging is confirmed effortless by its users. Assistants with confirmed wrong advice or balance-draining charge reports were removed outright, and documented failures are reflected in UX scores and 'lacked' notes. External 'best AI' roundups were consulted but kept out of the score, because many are published by the AI apps themselves.",
+  "why": "Kebo leads the Total ranking, Copilot Money follows with the strongest audited AI reception — its Money Assistant reached general availability with positive reception — and Hunter Vault is third; Balance Pro ranks fourth, its unproven usability capping the score, while Fina's AskFina answers questions over your data, Monarch's AI Assistant explains spending, cash flow and net worth, and Finny's hands-free logging is confirmed effortless by its users. Assistants with confirmed wrong advice or balance-draining charge reports were removed outright, and documented failures are reflected in UX scores and 'lacked' notes. External 'best AI' roundups were consulted but kept out of the score, because many are published by the AI apps themselves.",
   "intro": "This ranking exists to answer one question: which apps put a genuine AI assistant to work on your everyday money — categorizing, explaining, forecasting and answering questions — rather than stamping an 'AI' label on ordinary automation? The pool comes from the catalog's personal-finance category, where 26 active apps carry the AI-assistant feature among 337 eligible apps, plus candidates surfaced by external research. Every price below was re-verified on the vendors' own pages in November 2026.\n\nScoring follows the v3 methodology: purpose (0-40) judges how real and how central the AI is to the product, platforms (0-10), price (0-15), liveness (0-10) and privacy (0-5) come from the catalog breakdown, and a 0-20 UX score from a real-user audit — Reddit threads, store reviews, complaint forums — replaces the editorial estimate. Failure patterns count against the score: subscription traps, products confirmed to hand out wrong financial advice and apps whose vendors pulled their predecessors are excluded or pushed to the bottom, and any AI claim that only marketing supports was discounted. External 'best AI budgeting' roundups were read but deliberately kept out of the score, since many are published by the AI apps themselves.",
   "order": [
-   "balance-pro",
    "kebo",
    "copilot-money",
    "hunter-vault",
+   "balance-pro",
    "ray",
    "finny",
    "monarch-money",
@@ -4757,17 +4747,8 @@
   ],
   "top3": [
    {
-    "slug": "balance-pro",
-    "whyHere": "A budgeting and checkbook app whose Fin AI chat answers budget and debt questions, with AI receipt scanning and bank-sync auto-categorization in the Ultra tier.",
-    "strengths": [
-     "AI chat grounded in the app's own budget data",
-     "Broad platform coverage with a 2026 release"
-    ],
-    "lacked": "UX audit 10/20: the AI chat's depth is only lightly evidenced by independent reviews."
-   },
-   {
     "slug": "kebo",
-    "whyHere": "Kebo closes the ranking as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. It lands below the leaders because its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
+    "whyHere": "Kebo leads the ranking as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. Its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
     "strengths": [
      "Open source under Apache-2.0 with a reported 200k+ users in Latin America; all accounts — cash, cards, bank — in one register with real-time budget progress",
      "KeboWise AI explains your spending; interface in Spanish, English and Portuguese on iOS and Android",
@@ -4786,12 +4767,21 @@
      "One subscription, no tiers and no AI credits: $109/year billed yearly (normally $119, limited-time offer) with a 1-month free trial per the App Store, which also lists a $18.00 monthly option"
     ],
     "lacked": "There is no transaction import per user reports — you cannot bring history in to build accurate budgets — categorization rules can only be edited or deleted via support, the Money Assistant itself is currently iPhone-only per the App Store listing, and the $109 site price is a limited-time offer while App Store monthly billing runs $18.00."
+   },
+   {
+    "slug": "hunter-vault",
+    "whyHere": "A gamified finance tracker whose built-in Huntee AI chat reads actual Hunter Vault data to answer spending, safe-to-spend and debt questions.",
+    "strengths": [
+     "AI answers grounded in the user's own tracked data",
+     "Offline core; data goes to Google Gemini only if the optional online feature is on"
+    ],
+    "lacked": "Thin independent evidence (3 App Store ratings) and manual entry without bank sync."
    }
   ],
   "faq": [
    {
     "q": "What is the best AI finance assistant in 2026?",
-    "a": "Balance Pro leads this ranking by Total: its Fin AI chat answers budget and debt questions over the app's own data, with AI receipt scanning and bank-sync auto-categorization in the Ultra tier. Kebo follows as the manual-register pick with AI explanations of spending, and Copilot Money is third with the strongest audited AI reception: its Money Assistant reached general availability, cleans up transactions, runs natural-language background instructions, spots trends and proposes budget rebalances, and per the vendor it never acts without your approval."
+    "a": "Kebo leads this ranking by Total as the manual-register pick with AI explanations of spending, and Copilot Money is second with the strongest audited AI reception: its Money Assistant reached general availability, cleans up transactions, runs natural-language background instructions, spots trends and proposes budget rebalances, and per the vendor it never acts without your approval."
    },
    {
     "q": "Which AI finance assistants work without connecting my bank?",
@@ -4824,17 +4814,8 @@
   ],
   "apps": [
    {
-    "slug": "balance-pro",
-    "whyHere": "A budgeting and checkbook app whose Fin AI chat answers budget and debt questions, with AI receipt scanning and bank-sync auto-categorization in the Ultra tier.",
-    "strengths": [
-     "AI chat grounded in the app's own budget data",
-     "Broad platform coverage with a 2026 release"
-    ],
-    "lacked": "UX audit 10/20: the AI chat's depth is only lightly evidenced by independent reviews."
-   },
-   {
     "slug": "kebo",
-    "whyHere": "Kebo closes the ranking as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. It lands below the leaders because its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
+    "whyHere": "Kebo leads the ranking as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. Its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
     "strengths": [
      "Open source under Apache-2.0 with a reported 200k+ users in Latin America; all accounts — cash, cards, bank — in one register with real-time budget progress",
      "KeboWise AI explains your spending; interface in Spanish, English and Portuguese on iOS and Android",
@@ -4862,6 +4843,15 @@
      "Offline core; data goes to Google Gemini only if the optional online feature is on"
     ],
     "lacked": "Thin independent evidence (3 App Store ratings) and manual entry without bank sync."
+   },
+   {
+    "slug": "balance-pro",
+    "whyHere": "A budgeting and checkbook app whose Fin AI chat answers budget and debt questions, with AI receipt scanning and bank-sync auto-categorization in the Ultra tier.",
+    "strengths": [
+     "AI chat grounded in the app's own budget data",
+     "Broad platform coverage with a 2026 release"
+    ],
+    "lacked": "UX audit 10/20: the AI chat's depth is only lightly evidenced by independent reviews."
    },
    {
     "slug": "ray",
@@ -5350,7 +5340,7 @@
    },
    {
     "slug": "fingrom",
-    "whyHere": "Fingrom lands seventh despite a strong non-UX profile: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
+    "whyHere": "Fingrom lands third despite a strong non-UX profile: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score stays capped below evidenced rivals, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
     "strengths": [
      "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
      "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
@@ -5406,7 +5396,7 @@
    },
    {
     "slug": "fingrom",
-    "whyHere": "Fingrom lands seventh despite a strong non-UX profile: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score is the catalog baseline, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
+    "whyHere": "Fingrom lands third despite a strong non-UX profile: completely free with no ads, and the widest platform coverage here — Windows, macOS, Linux, web, Android and iOS, all confirmed in the official repository. The feature list covers budgets, recurring payments, goals, multi-currency and crypto alongside a forecast with Monte Carlo simulation, with local data storage, P2P sync between devices and a 2026 release. The honest caveats: the audit found no independent user feedback, so its UX score stays capped below evidenced rivals, and the source ships under a restrictive CC BY-NC-ND 4.0 license rather than a standard open-source one.",
     "strengths": [
      "Free with no ads and no limits, on Windows, macOS, Linux, web, Android and iOS — the widest platform coverage in this top, confirmed in the official repository",
      "Budgets, recurring payments, goals, multi-currency and crypto surround a forecast with Monte Carlo simulation",
@@ -5510,7 +5500,7 @@
  {
   "slug": "top-best-mobile-finance-apps",
   "title": "Best Mobile Finance Apps 2026: Money Manager Ex, onbalance",
-  "description": "Money Manager Ex, onbalance and Fingrom lead the mobile finance apps of 2026: manual income and expense tracking, offline use and multi-currency accounts.",
+  "description": "Money Manager Ex, onbalance and Flow lead the mobile finance apps of 2026: manual income and expense tracking, offline use and multi-currency accounts.",
   "category": "personal-finance",
   "criteria": {
    "features": [
@@ -5529,8 +5519,8 @@
   "order": [
    "money-manager-ex",
    "onbalance",
-   "fingrom",
    "flow",
+   "fingrom",
    "myfin-budget",
    "cashew",
    "fudget",
@@ -5560,13 +5550,14 @@
     "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
-    "slug": "fingrom",
-    "whyHere": "Fingrom matches the full depth set — offline, multi-currency and cash-flow projection — with the widest platform coverage in this ranking. Thin independent review evidence keeps its UX score below the leaders.",
+    "slug": "flow",
+    "whyHere": "Flow is the clean mobile-first open-source tracker: unlimited accounts and currencies, fully offline, no ads or tracking. It records rather than forecasts, which caps its purpose fit here.",
     "strengths": [
-     "Broad platform coverage with local data and encrypted P2P sync",
-     "CSV/QIF/OFX import and XLSX export documented"
+     "No ads, no subscriptions, no account; fully offline with no trackers or analytics",
+     "Unlimited accounts and currencies, cryptocurrencies included, across Android, iOS, Linux and macOS",
+     "CSV and PDF export plus device backups keep the ledger portable"
     ],
-    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
+    "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
    }
   ],
   "faq": [
@@ -5605,15 +5596,6 @@
     "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
    },
    {
-    "slug": "fingrom",
-    "whyHere": "Fingrom matches the full depth set — offline, multi-currency and cash-flow projection — with the widest platform coverage in this ranking. Thin independent review evidence keeps its UX score below the leaders.",
-    "strengths": [
-     "Broad platform coverage with local data and encrypted P2P sync",
-     "CSV/QIF/OFX import and XLSX export documented"
-    ],
-    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-   },
-   {
     "slug": "flow",
     "whyHere": "Flow is the clean mobile-first open-source tracker: unlimited accounts and currencies, fully offline, no ads or tracking. It records rather than forecasts, which caps its purpose fit here.",
     "strengths": [
@@ -5622,6 +5604,15 @@
      "CSV and PDF export plus device backups keep the ledger portable"
     ],
     "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
+   },
+   {
+    "slug": "fingrom",
+    "whyHere": "Fingrom matches the full depth set — offline, multi-currency and cash-flow projection — with the widest platform coverage in this ranking. Thin independent review evidence keeps its UX score below the leaders.",
+    "strengths": [
+     "Broad platform coverage with local data and encrypted P2P sync",
+     "CSV/QIF/OFX import and XLSX export documented"
+    ],
+    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
    },
    {
     "slug": "myfin-budget",
@@ -5720,9 +5711,9 @@
    "money-manager-ex",
    "gnucash",
    "homebank-2",
-   "fingrom",
    "hledger",
    "kmymoney",
+   "fingrom",
    "alzex-finance",
    "moneyspire",
    "quicken-classic",
@@ -5772,7 +5763,7 @@
    },
    {
     "q": "Which Windows finance apps work fully offline?",
-    "a": "Every ranked app here keeps data in a local file and works without a connection: Actual Budget, Money Manager Ex, GnuCash, HomeBank, Fingrom, hledger, KMyMoney, Alzex Finance, Moneyspire, Quicken Classic and Moneydance. Bank downloads are optional where offered."
+    "a": "Every ranked app here keeps data in a local file and works without a connection: Actual Budget, Money Manager Ex, GnuCash, HomeBank, hledger, KMyMoney, Fingrom, Alzex Finance, Moneyspire, Quicken Classic and Moneydance. Bank downloads are optional where offered."
    }
   ],
   "apps": [
@@ -5817,15 +5808,6 @@
     "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
    },
    {
-    "slug": "fingrom",
-    "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across desktop and mobile platforms. No independent reviews have surfaced yet, which caps its UX score.",
-    "strengths": [
-     "Broad platform coverage with local data and encrypted P2P sync",
-     "CSV/QIF/OFX import and XLSX export documented"
-    ],
-    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-   },
-   {
     "slug": "hledger",
     "whyHere": "hledger is the plain-text pick for Windows users who want their ledger as a readable, version-controllable file. Entry happens in an editor or terminal, not a graphical register.",
     "strengths": [
@@ -5844,6 +5826,15 @@
      "Free and open source with active KDE maintenance"
     ],
     "lacked": "The interface feels dated and bank import depth trails GnuCash and Money Manager Ex."
+   },
+   {
+    "slug": "fingrom",
+    "whyHere": "Fingrom is the modern free entrant: budgets, goals, recurring payments and encrypted peer-to-peer sync across desktop and mobile platforms. No independent reviews have surfaced yet, which caps its UX score.",
+    "strengths": [
+     "Broad platform coverage with local data and encrypted P2P sync",
+     "CSV/QIF/OFX import and XLSX export documented"
+    ],
+    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
    },
    {
     "slug": "alzex-finance",
@@ -5920,10 +5911,10 @@
    "money-manager-ex",
    "gnucash",
    "homebank-2",
-   "fingrom",
    "hledger",
    "kmymoney",
    "skrooge",
+   "fingrom",
    "alzex-finance",
    "flow",
    "moneyspire",
@@ -6020,15 +6011,6 @@
     "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
    },
    {
-    "slug": "fingrom",
-    "whyHere": "Fingrom is the modern free cross-platform entrant with budgets, goals and encrypted sync. Thin independent review evidence caps its UX score.",
-    "strengths": [
-     "Broad platform coverage with local data and encrypted P2P sync",
-     "CSV/QIF/OFX import and XLSX export documented"
-    ],
-    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-   },
-   {
     "slug": "hledger",
     "whyHere": "hledger suits Mac users who want a plain-text ledger they can diff and version-control. Entry is manual in an editor or terminal.",
     "strengths": [
@@ -6057,6 +6039,15 @@
      "Interface translated into dozens of languages"
     ],
     "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
+   },
+   {
+    "slug": "fingrom",
+    "whyHere": "Fingrom is the modern free cross-platform entrant with budgets, goals and encrypted sync. Thin independent review evidence caps its UX score.",
+    "strengths": [
+     "Broad platform coverage with local data and encrypted P2P sync",
+     "CSV/QIF/OFX import and XLSX export documented"
+    ],
+    "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
    },
    {
     "slug": "alzex-finance",
@@ -6131,8 +6122,8 @@
  },
  {
   "slug": "top-best-finance-apps-for-freelancers",
-  "title": "Best Finance Apps for Freelancers 2026: hledger, onbalance",
-  "description": "hledger, onbalance and Fingrom lead the finance apps for freelancers in 2026: income and expense tracking with cash-flow projection and offline use.",
+  "title": "Best Finance Apps for Freelancers 2026: onbalance, hledger",
+  "description": "onbalance, hledger and Fingrom lead the finance apps for freelancers in 2026: income and expense tracking with cash-flow projection and offline use.",
   "category": "business-accounting",
   "criteria": {
    "features": [
@@ -6147,32 +6138,21 @@
     "invoicing"
    ]
   },
-  "why": "The pool requires the freelancer cash-flow core — income tracking, expense tracking, manual entry and cash-flow projection — then rewards multi-currency support, offline use and invoicing as depth. onbalance ranks second on that core: free, offline-first, with a future-balance forecast across currencies. Its lacked note states plainly that invoicing is missing, which is exactly what the depth score reflects.",
+  "why": "The pool requires the freelancer cash-flow core — income tracking, expense tracking, manual entry and cash-flow projection — then rewards multi-currency support, offline use and invoicing as depth. onbalance leads on that core: free, offline-first, with a future-balance forecast across currencies. Its lacked note states plainly that invoicing is missing, which is exactly what the depth score reflects.",
   "intro": "Freelance income arrives in lumps, so the finance question is rarely what you spent — it is whether the balance survives until the next client pays. This ranking is built for that question.\n\nEvery ranked app tracks income and expenses, supports manual entry and projects cash flow. Purpose fit rewards multi-currency accounts, offline use and invoicing. Invoicing-first accounting suites are covered by the freelance invoicing ranking; here the core job is seeing future balances clearly.",
   "order": [
-   "hledger",
    "onbalance",
+   "hledger",
    "fingrom",
    "myfin-budget",
    "pohoda",
    "pocketsmith",
-   "moneywiz",
    "zenmoney",
+   "moneywiz",
    "fina",
    "monarch-money"
   ],
   "top3": [
-   {
-    "slug": "hledger",
-    "whyHere": "hledger leads for freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
-    "strengths": [
-     "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-     "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-     "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-     "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-    ],
-    "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-   },
    {
     "slug": "onbalance",
     "whyHere": "onbalance is the mobile freelancer pick: manual income and expense entry, multi-currency accounts including crypto, offline use and a future-balance forecast that flags cash shortfalls. It has no invoicing, reports or bank sync, so client billing needs a separate tool.",
@@ -6182,6 +6162,17 @@
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
     "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+   },
+   {
+    "slug": "hledger",
+    "whyHere": "hledger suits freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
+    "strengths": [
+     "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+     "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+     "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+     "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+    ],
+    "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
    },
    {
     "slug": "fingrom",
@@ -6196,11 +6187,11 @@
   "faq": [
    {
     "q": "What is the best finance app for freelancers with irregular income?",
-    "a": "hledger, onbalance and Fingrom lead here because all three project cash flow from tracked income and expenses. onbalance is the mobile-first pick; hledger suits freelancers comfortable with plain-text accounting."
+    "a": "onbalance, hledger and Fingrom lead here because all three project cash flow from tracked income and expenses. onbalance is the mobile-first pick; hledger suits freelancers comfortable with plain-text accounting."
    },
    {
     "q": "Do freelancers need invoicing in the same app?",
-    "a": "Not for cash-flow tracking. Invoicing is scored as depth here, and onbalance ranks second without it. Freelancers whose week centers on client invoices should also check the freelance invoicing ranking."
+    "a": "Not for cash-flow tracking. Invoicing is scored as depth here, and onbalance leads without it. Freelancers whose week centers on client invoices should also check the freelance invoicing ranking."
    },
    {
     "q": "Which freelancer finance apps work offline?",
@@ -6208,17 +6199,6 @@
    }
   ],
   "apps": [
-   {
-    "slug": "hledger",
-    "whyHere": "hledger leads for freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
-    "strengths": [
-     "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-     "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-     "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-     "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-    ],
-    "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-   },
    {
     "slug": "onbalance",
     "whyHere": "onbalance is the mobile freelancer pick: manual income and expense entry, multi-currency accounts including crypto, offline use and a future-balance forecast that flags cash shortfalls. It has no invoicing, reports or bank sync, so client billing needs a separate tool.",
@@ -6228,6 +6208,17 @@
      "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
     "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+   },
+   {
+    "slug": "hledger",
+    "whyHere": "hledger suits freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
+    "strengths": [
+     "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+     "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+     "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+     "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+    ],
+    "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
    },
    {
     "slug": "fingrom",
@@ -6269,16 +6260,6 @@
     "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
    },
    {
-    "slug": "moneywiz",
-    "whyHere": "MoneyWiz covers income, expenses, budgets and cash-flow forecasting with strong multi-currency support on Apple platforms. A subscription price and a weaker audit keep it in the lower half.",
-    "strengths": [
-     "Deep, Apple-first feature set: accounts, budgets, recurring payments, investments, multi-currency, reports and shared access on iPhone, iPad, Mac and Apple Watch",
-     "Audit-confirmed sync: bank connections work without a hitch when set up, and multi-device sync is near-instant via SYNCbits and iCloud",
-     "Free demo mode; Standard $29.99/year, Premium $59.99/year or $5.99/month"
-    ],
-    "lacked": "Sync breaks produce duplicate transactions and categorization errors, support is described as horrible or nonexistent in recent reviews, and the removal of MoneyWiz 3 from the App Store in 2025 has ten-year users doubting their data's future — the reason it sits below the cleaner assistants."
-   },
-   {
     "slug": "zenmoney",
     "whyHere": "ZenMoney tracks income and expenses with bank sync across 3,300+ institutions and a long track record in Eastern Europe. Its forecast depth is narrower than the leaders.",
     "strengths": [
@@ -6287,6 +6268,16 @@
      "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
     ],
     "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, and pricing is quoted in rubles and varies by platform and region."
+   },
+   {
+    "slug": "moneywiz",
+    "whyHere": "MoneyWiz covers income, expenses, budgets and cash-flow forecasting with strong multi-currency support on Apple platforms. A subscription price and a weaker audit keep it in the lower half.",
+    "strengths": [
+     "Deep, Apple-first feature set: accounts, budgets, recurring payments, investments, multi-currency, reports and shared access on iPhone, iPad, Mac and Apple Watch",
+     "Audit-confirmed sync: bank connections work without a hitch when set up, and multi-device sync is near-instant via SYNCbits and iCloud",
+     "Free demo mode; Standard $29.99/year, Premium $59.99/year or $5.99/month"
+    ],
+    "lacked": "Sync breaks produce duplicate transactions and categorization errors, support is described as horrible or nonexistent in recent reviews, and the removal of MoneyWiz 3 from the App Store in 2025 has ten-year users doubting their data's future — the reason it sits below the cleaner assistants."
    },
    {
     "slug": "fina",
@@ -6347,7 +6338,6 @@
    "fingrom",
    "pocketsmith",
    "myfin-budget",
-   "moneywiz",
    "monarch-money",
    "zenmoney",
    "cashflow-calendar"
@@ -6436,16 +6426,6 @@
      "Android client alongside the web platform, with an offline mode"
     ],
     "lacked": "No independent user reviews found in the audit (the score rests on card facts), no bank sync by design, end-to-end encryption is absent from the card, and self-hosting brings deployment friction."
-   },
-   {
-    "slug": "moneywiz",
-    "whyHere": "MoneyWiz brings budgets, multi-currency accounts and cash-flow forecasting to Apple devices with shared access. A subscription price and weaker audit keep it mid-table.",
-    "strengths": [
-     "Deep, Apple-first feature set: accounts, budgets, recurring payments, investments, multi-currency, reports and shared access on iPhone, iPad, Mac and Apple Watch",
-     "Audit-confirmed sync: bank connections work without a hitch when set up, and multi-device sync is near-instant via SYNCbits and iCloud",
-     "Free demo mode; Standard $29.99/year, Premium $59.99/year or $5.99/month"
-    ],
-    "lacked": "Sync breaks produce duplicate transactions and categorization errors, support is described as horrible or nonexistent in recent reviews, and the removal of MoneyWiz 3 from the App Store in 2025 has ten-year users doubting their data's future — the reason it sits below the cleaner assistants."
    },
    {
     "slug": "monarch-money",

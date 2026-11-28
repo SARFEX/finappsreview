@@ -8,10 +8,10 @@
   "money-manager-ex",
   "gnucash",
   "homebank-2",
-  "fingrom",
   "hledger",
   "kmymoney",
   "skrooge",
+  "fingrom",
   "alzex-finance",
   "flow",
   "moneyspire",
@@ -94,15 +94,6 @@
    "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
   },
   {
-   "slug": "fingrom",
-   "whyHere": "Fingrom is the modern free cross-platform entrant with budgets, goals and encrypted sync. Thin independent review evidence caps its UX score.",
-   "strengths": [
-    "Broad platform coverage with local data and encrypted P2P sync",
-    "CSV/QIF/OFX import and XLSX export documented"
-   ],
-   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
-  },
-  {
    "slug": "hledger",
    "whyHere": "hledger suits Mac users who want a plain-text ledger they can diff and version-control. Entry is manual in an editor or terminal.",
    "strengths": [
@@ -131,6 +122,15 @@
     "Interface translated into dozens of languages"
    ],
    "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
+  },
+  {
+   "slug": "fingrom",
+   "whyHere": "Fingrom is the modern free cross-platform entrant with budgets, goals and encrypted sync. Thin independent review evidence caps its UX score.",
+   "strengths": [
+    "Broad platform coverage with local data and encrypted P2P sync",
+    "CSV/QIF/OFX import and XLSX export documented"
+   ],
+   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
   },
   {
    "slug": "alzex-finance",

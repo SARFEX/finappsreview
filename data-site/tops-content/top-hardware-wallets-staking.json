@@ -10,9 +10,9 @@
   "onekey",
   "ngrave",
   "tangem-wallet",
-  "coolwallet",
   "gridplus-lattice1",
   "keepkey",
+  "coolwallet",
   "secux-wallet"
  ],
  "top3": [
@@ -102,16 +102,6 @@
    "lacked": "Staking options are few and in-app swaps often fail with 'asset unavailable or unsupported'; a 2025 seed-generation bug leaked keys into app logs, the October 2026 help-desk breach leaked emails and triggered a phishing wave, and owners of failing cards report weeks of silent support."
   },
   {
-   "slug": "coolwallet",
-   "whyHere": "CoolWallet is ranked on a factor tie with Tangem that its staking breadth breaks: the official staking page counts nine proof-of-stake staking chains — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM and XTZ plus stablecoin yield on USDT, USDC, DAI and RLUSD — with Everstake, Kiln, Lombard, P2P.org and Figment named as providers. That makes a credit-card-sized signer one of the most staking-friendly devices on this page; keys stay in a secure element and never travel over Bluetooth, which is end-to-end encrypted. The UX audit credits fast live support that answered within a day and helped recover assets, and owners who shelved a Trezor to use CoolWallet daily. It stays behind the top two because the audit documents in-app third-party swaps where funds were taken with no explanation, new units that never pair over Bluetooth at all, and closed-source code with reported key leaks.",
-   "strengths": [
-    "Battery-free NFC signing on the Go set ($69 for two cards) and a secure element in the Pro ($149) whose keys the maker says never travel over Bluetooth or any network",
-    "Everstake — called the biggest decentralized staking provider, trusted by 625,000 users, on the official page — heads the provider list alongside Kiln, Lombard, P2P.org, Doppler Finance and Figment",
-    "Fast live support answered within a day and documented as helping recover assets; the line has shipped since 2014"
-   ],
-   "lacked": "The code is closed source with reported key leaks and users warning it is 'not cold storage', in-app swaps route to third-party exchanges that have taken funds without explanation, and some new units never pair over Bluetooth."
-  },
-  {
    "slug": "gridplus-lattice1",
    "whyHere": "GridPlus Lattice1 earns a mid-table place on an innovative SafeCard design — removable PIN-protected secure modules, one screen, unlimited wallets — and MetaMask integration that reaches every network MetaMask supports, with SOL staking reachable through third-party frontends. The audit praises the SafeCard system as genuinely innovative for seed storage and considers the device a strong Ledger alternative. A $397 plugged-in desktop unit with no battery and an awkward keyboard, and a firmware flaw the company itself confirmed could have extracted the seed, hold it down.",
    "strengths": [
@@ -128,6 +118,16 @@
     "Documented staking for Solana, TRON and Cosmos from firmware 7.14.1 onward."
    ],
    "lacked": "Staking coverage is narrower and newer than the leaders', and the audit documented a broken updater and silent support."
+  },
+  {
+   "slug": "coolwallet",
+   "whyHere": "CoolWallet ranks on staking breadth despite reported key leaks and closed-source doubts: the official staking page counts nine proof-of-stake staking chains — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM and XTZ plus stablecoin yield on USDT, USDC, DAI and RLUSD — with Everstake, Kiln, Lombard, P2P.org and Figment named as providers. That makes a credit-card-sized signer one of the most staking-friendly devices on this page; keys stay in a secure element and never travel over Bluetooth, which is end-to-end encrypted. The UX audit credits fast live support that answered within a day and helped recover assets, and owners who shelved a Trezor to use CoolWallet daily. It ranks low here because the audit documents in-app third-party swaps where funds were taken with no explanation, new units that never pair over Bluetooth at all, and closed-source code with reported key leaks.",
+   "strengths": [
+    "Battery-free NFC signing on the Go set ($69 for two cards) and a secure element in the Pro ($149) whose keys the maker says never travel over Bluetooth or any network",
+    "Everstake — called the biggest decentralized staking provider, trusted by 625,000 users, on the official page — heads the provider list alongside Kiln, Lombard, P2P.org, Doppler Finance and Figment",
+    "Fast live support answered within a day and documented as helping recover assets; the line has shipped since 2014"
+   ],
+   "lacked": "The code is closed source with reported key leaks and users warning it is 'not cold storage', in-app swaps route to third-party exchanges that have taken funds without explanation, and some new units never pair over Bluetooth."
   },
   {
    "slug": "secux-wallet",
@@ -150,7 +150,7 @@
   },
   {
    "q": "Which hardware wallet in this top stakes the most coins?",
-   "a": "Ledger — its free app stakes ETH, SOL and popular stablecoins natively and takes delegations for DOT, ATOM, ADA and more, the widest staking set the audit found here. CoolWallet follows with nine proof-of-stake chains on its official staking page — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM, XTZ — plus stablecoin earn on USDT, USDC, DAI and RLUSD. OneKey stakes SOL in-app via Everstake, though ETH staking was removed from its V5 app. Check the current supported list before buying: this page's audit caught vendors advertising far more than they deliver — SecuX markets 10,000-plus coins while real staking covers only ADA and FIO."
+   "a": "Ledger — its free app stakes ETH, SOL and popular stablecoins natively and takes delegations for DOT, ATOM, ADA and more, the widest staking set the audit found here. CoolWallet's official staking page lists nine proof-of-stake chains — BTC, ETH, XRP, DOT, ADA, TRX, SOL, ATOM, XTZ — plus stablecoin earn on USDT, USDC, DAI and RLUSD. OneKey stakes SOL in-app via Everstake, though ETH staking was removed from its V5 app. Check the current supported list before buying: this page's audit caught vendors advertising far more than they deliver — SecuX markets 10,000-plus coins while real staking covers only ADA and FIO."
   },
   {
    "q": "Why are DCENT, Arculus and ELLIPAL not ranked here?",

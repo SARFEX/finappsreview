@@ -1,32 +1,21 @@
 {
  "slug": "top-best-finance-apps-for-freelancers",
- "title": "Best Finance Apps for Freelancers 2026: hledger, onbalance",
- "description": "hledger, onbalance and Fingrom lead the finance apps for freelancers in 2026: income and expense tracking with cash-flow projection and offline use.",
+ "title": "Best Finance Apps for Freelancers 2026: onbalance, hledger",
+ "description": "onbalance, hledger and Fingrom lead the finance apps for freelancers in 2026: income and expense tracking with cash-flow projection and offline use.",
  "intro": "Freelance income arrives in lumps, so the finance question is rarely what you spent — it is whether the balance survives until the next client pays. This ranking is built for that question.\n\nEvery ranked app tracks income and expenses, supports manual entry and projects cash flow. Purpose fit rewards multi-currency accounts, offline use and invoicing. Invoicing-first accounting suites are covered by the freelance invoicing ranking; here the core job is seeing future balances clearly.",
  "order": [
-  "hledger",
   "onbalance",
+  "hledger",
   "fingrom",
   "myfin-budget",
   "pohoda",
   "pocketsmith",
-  "moneywiz",
   "zenmoney",
+  "moneywiz",
   "fina",
   "monarch-money"
  ],
  "top3": [
-  {
-   "slug": "hledger",
-   "whyHere": "hledger leads for freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
-   "strengths": [
-    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-   ],
-   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-  },
   {
    "slug": "onbalance",
    "whyHere": "onbalance is the mobile freelancer pick: manual income and expense entry, multi-currency accounts including crypto, offline use and a future-balance forecast that flags cash shortfalls. It has no invoicing, reports or bank sync, so client billing needs a separate tool.",
@@ -36,6 +25,17 @@
     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
    ],
    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+  },
+  {
+   "slug": "hledger",
+   "whyHere": "hledger suits freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
+   "strengths": [
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+   ],
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
   },
   {
    "slug": "fingrom",
@@ -49,17 +49,6 @@
  ],
  "apps": [
   {
-   "slug": "hledger",
-   "whyHere": "hledger leads for freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
-   "strengths": [
-    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
-    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
-    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
-    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
-   ],
-   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
-  },
-  {
    "slug": "onbalance",
    "whyHere": "onbalance is the mobile freelancer pick: manual income and expense entry, multi-currency accounts including crypto, offline use and a future-balance forecast that flags cash shortfalls. It has no invoicing, reports or bank sync, so client billing needs a separate tool.",
    "strengths": [
@@ -68,6 +57,17 @@
     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
    ],
    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+  },
+  {
+   "slug": "hledger",
+   "whyHere": "hledger suits freelancers who want a plain-text double-entry journal: income, expenses, multi-currency accounts and cash-flow reports from a file they own. Entry happens in an editor or terminal, and there is no invoicing.",
+   "strengths": [
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+   ],
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
   },
   {
    "slug": "fingrom",
@@ -109,16 +109,6 @@
    "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
   },
   {
-   "slug": "moneywiz",
-   "whyHere": "MoneyWiz covers income, expenses, budgets and cash-flow forecasting with strong multi-currency support on Apple platforms. A subscription price and a weaker audit keep it in the lower half.",
-   "strengths": [
-    "Deep, Apple-first feature set: accounts, budgets, recurring payments, investments, multi-currency, reports and shared access on iPhone, iPad, Mac and Apple Watch",
-    "Audit-confirmed sync: bank connections work without a hitch when set up, and multi-device sync is near-instant via SYNCbits and iCloud",
-    "Free demo mode; Standard $29.99/year, Premium $59.99/year or $5.99/month"
-   ],
-   "lacked": "Sync breaks produce duplicate transactions and categorization errors, support is described as horrible or nonexistent in recent reviews, and the removal of MoneyWiz 3 from the App Store in 2025 has ten-year users doubting their data's future — the reason it sits below the cleaner assistants."
-  },
-  {
    "slug": "zenmoney",
    "whyHere": "ZenMoney tracks income and expenses with bank sync across 3,300+ institutions and a long track record in Eastern Europe. Its forecast depth is narrower than the leaders.",
    "strengths": [
@@ -127,6 +117,16 @@
     "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
    ],
    "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, and pricing is quoted in rubles and varies by platform and region."
+  },
+  {
+   "slug": "moneywiz",
+   "whyHere": "MoneyWiz covers income, expenses, budgets and cash-flow forecasting with strong multi-currency support on Apple platforms. A subscription price and a weaker audit keep it in the lower half.",
+   "strengths": [
+    "Deep, Apple-first feature set: accounts, budgets, recurring payments, investments, multi-currency, reports and shared access on iPhone, iPad, Mac and Apple Watch",
+    "Audit-confirmed sync: bank connections work without a hitch when set up, and multi-device sync is near-instant via SYNCbits and iCloud",
+    "Free demo mode; Standard $29.99/year, Premium $59.99/year or $5.99/month"
+   ],
+   "lacked": "Sync breaks produce duplicate transactions and categorization errors, support is described as horrible or nonexistent in recent reviews, and the removal of MoneyWiz 3 from the App Store in 2025 has ten-year users doubting their data's future — the reason it sits below the cleaner assistants."
   },
   {
    "slug": "fina",
@@ -152,18 +152,18 @@
  "faq": [
   {
    "q": "What is the best finance app for freelancers with irregular income?",
-   "a": "hledger, onbalance and Fingrom lead here because all three project cash flow from tracked income and expenses. onbalance is the mobile-first pick; hledger suits freelancers comfortable with plain-text accounting."
+   "a": "onbalance, hledger and Fingrom lead here because all three project cash flow from tracked income and expenses. onbalance is the mobile-first pick; hledger suits freelancers comfortable with plain-text accounting."
   },
   {
    "q": "Do freelancers need invoicing in the same app?",
-   "a": "Not for cash-flow tracking. Invoicing is scored as depth here, and onbalance ranks second without it. Freelancers whose week centers on client invoices should also check the freelance invoicing ranking."
+   "a": "Not for cash-flow tracking. Invoicing is scored as depth here, and onbalance leads without it. Freelancers whose week centers on client invoices should also check the freelance invoicing ranking."
   },
   {
    "q": "Which freelancer finance apps work offline?",
    "a": "onbalance, Fingrom, hledger, MoneyWiz, MyFin Budget and POHODA work offline with local data. onbalance keeps the forecast on the device under end-to-end encryption with no bank connection."
   }
  ],
- "why": "The pool requires the freelancer cash-flow core — income tracking, expense tracking, manual entry and cash-flow projection — then rewards multi-currency support, offline use and invoicing as depth. onbalance ranks second on that core: free, offline-first, with a future-balance forecast across currencies. Its lacked note states plainly that invoicing is missing, which is exactly what the depth score reflects.",
+ "why": "The pool requires the freelancer cash-flow core — income tracking, expense tracking, manual entry and cash-flow projection — then rewards multi-currency support, offline use and invoicing as depth. onbalance leads on that core: free, offline-first, with a future-balance forecast across currencies. Its lacked note states plainly that invoicing is missing, which is exactly what the depth score reflects.",
  "criteriaFeatures": [
   "incomeTracking",
   "expenseTracking",
