@@ -141,3 +141,12 @@ onbalance проходит критериям: top-offline-business-accounting, 
 - Инфраструктура: бренд консистентен в текстах, валидация тулз усилена (p2pTransfers-фикс, depthFeatures), страницы валидны, 13 warnings — шум (discontinued-фильтр).
 - ПРОБЛЕМЫ: (1) og-картинки — 27 со старым брендом + 5 новых топов отдают 404; (2) COI не раскрыт: onbalance #1 в трёх топах, повышение через понижение hledger в том же коммите, шеринг подтверждён только вендором; (3) zenmoney: заявлены рейтинги 4.5/4.2 при null в базе; (4) freelancers-топ = клон personal-cashflow (тот же top3), mobile-cashflow-solopreneurs — пул из 7; (5) windows-топ = префикс macos-топа; (6) pool-артефакт разъехался с depth-формулой; (7) digest-дрейф (banktivity/moneydance/quicken-classic/moneyspire без карточек).
 - Стэш: регрессивный дубль HEAD — подлежит удалению (архивный тег как осторожный вариант).
+
+**2026-11-28, исполнение решений владельца:**
+- og: 32 PNG перегенерированы (бренд FinAppsReview; было 27 старобрендных + 5 отсутствующих → 404).
+- Дайджест resync (make-tops-digest): карточки banktivity/moneydance/quicken-classic/moneyspire/alzex актуальны.
+- Фиксы: zenmoney рейтинги (null в базе) удалены из personal-cashflow/freelancers/solopreneurs + ux-файлы; Balance Pro stale 10/20→7/20; 23 тайтла под лимит 70 с суффиксом бренда.
+- Развод клонов: freelancers — core income/expense/manual + depth cashflow/invoicing/clientPayments/taxEstimates/multiCurrency, 14 позиций (abby/tiime/tellow/bookipi/avaza вошли по формуле, ux из инвойсингового топа); solopreneurs — 9 позиций (moneytool/copilot-money вошли). onbalance: #1 в обоих — по формуле (81.5/83.5), без правок скора.
+- tools/tops-v3-recompute.mjs: проверка «order = Total» по всем 32 топам — 0 нарушений.
+- Следы связи onbalance с каталогом: 0 в src и в собранных HTML (10 страниц с onbalance проверены).
+- Гейты: apply 32/32 · build 2490 · audit 0/0 · quality 0/15 info · uniqueness 0. Коммит 7225b2d (включая 1493 логотипа параллельной сессии, попавшие в git add -A).
