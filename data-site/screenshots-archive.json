@@ -1,0 +1,4412 @@
+{
+ "_meta": {
+  "source": "git stash@{0} — WIP параллельной сессии (снято перед pull 2026-11-28)",
+  "extracted": "2026-11-28",
+  "note": "Полные списки /shots/<slug>-N.jpg из WIP apps.json. Live-база хранит максимум 3 на приложение (шаблон карточки рендерит .slice(0,3)); файлы /shots/* лежат в site/public/shots/ (частично untracked). Слагов, где список длиннее live-базы: 456 из 466."
+ },
+ "apps": {
+  "monarch-money": [
+   "/shots/monarch-money-1.jpg",
+   "/shots/monarch-money-2.jpg",
+   "/shots/monarch-money-3.jpg",
+   "/shots/monarch-money-4.jpg",
+   "/shots/monarch-money-5.jpg",
+   "/shots/monarch-money-6.jpg",
+   "/shots/monarch-money-7.jpg",
+   "/shots/monarch-money-8.jpg",
+   "/shots/monarch-money-9.jpg",
+   "/shots/monarch-money-10.jpg"
+  ],
+  "quicken-simplifi": [
+   "/shots/quicken-simplifi-1.jpg",
+   "/shots/quicken-simplifi-2.jpg",
+   "/shots/quicken-simplifi-3.jpg",
+   "/shots/quicken-simplifi-4.jpg",
+   "/shots/quicken-simplifi-5.jpg",
+   "/shots/quicken-simplifi-6.jpg",
+   "/shots/quicken-simplifi-7.jpg"
+  ],
+  "outbank-2": [
+   "/shots/outbank-2-1.jpg",
+   "/shots/outbank-2-2.jpg",
+   "/shots/outbank-2-3.jpg",
+   "/shots/outbank-2-4.jpg",
+   "/shots/outbank-2-5.jpg",
+   "/shots/outbank-2-6.jpg",
+   "/shots/outbank-2-7.jpg",
+   "/shots/outbank-2-8.jpg",
+   "/shots/outbank-2-9.jpg"
+  ],
+  "moze-2": [
+   "/shots/moze-2-1.jpg",
+   "/shots/moze-2-2.jpg",
+   "/shots/moze-2-3.jpg",
+   "/shots/moze-2-4.jpg",
+   "/shots/moze-2-5.jpg",
+   "/shots/moze-2-6.jpg",
+   "/shots/moze-2-7.jpg",
+   "/shots/moze-2-8.jpg",
+   "/shots/moze-2-9.jpg"
+  ],
+  "fudget": [
+   "/shots/fudget-1.jpg",
+   "/shots/fudget-2.jpg",
+   "/shots/fudget-3.jpg",
+   "/shots/fudget-4.jpg",
+   "/shots/fudget-5.jpg",
+   "/shots/fudget-6.jpg"
+  ],
+  "bluecoins": [
+   "/shots/bluecoins-1.jpg",
+   "/shots/bluecoins-2.jpg",
+   "/shots/bluecoins-3.jpg",
+   "/shots/bluecoins-4.jpg",
+   "/shots/bluecoins-5.jpg"
+  ],
+  "homebudget": [
+   "/shots/homebudget-1.jpg",
+   "/shots/homebudget-2.jpg",
+   "/shots/homebudget-3.jpg",
+   "/shots/homebudget-4.jpg",
+   "/shots/homebudget-5.jpg",
+   "/shots/homebudget-6.jpg",
+   "/shots/homebudget-7.jpg",
+   "/shots/homebudget-8.jpg",
+   "/shots/homebudget-9.jpg",
+   "/shots/homebudget-10.jpg"
+  ],
+  "money-manager-expense-budget": [
+   "/shots/money-manager-expense-budget-1.jpg",
+   "/shots/money-manager-expense-budget-2.jpg",
+   "/shots/money-manager-expense-budget-3.jpg",
+   "/shots/money-manager-expense-budget-4.jpg",
+   "/shots/money-manager-expense-budget-5.jpg",
+   "/shots/money-manager-expense-budget-6.jpg",
+   "/shots/money-manager-expense-budget-7.jpg",
+   "/shots/money-manager-expense-budget-8.jpg"
+  ],
+  "expensify": [
+   "/shots/expensify-1.jpg",
+   "/shots/expensify-2.jpg",
+   "/shots/expensify-3.jpg",
+   "/shots/expensify-4.jpg",
+   "/shots/expensify-5.jpg",
+   "/shots/expensify-6.jpg",
+   "/shots/expensify-7.jpg",
+   "/shots/expensify-8.jpg",
+   "/shots/expensify-9.jpg"
+  ],
+  "ramp": [
+   "/shots/ramp-1.jpg",
+   "/shots/ramp-2.jpg",
+   "/shots/ramp-3.jpg",
+   "/shots/ramp-4.jpg",
+   "/shots/ramp-5.jpg",
+   "/shots/ramp-6.jpg",
+   "/shots/ramp-7.jpg",
+   "/shots/ramp-8.jpg",
+   "/shots/ramp-9.jpg"
+  ],
+  "brex": [
+   "/shots/brex-1.jpg",
+   "/shots/brex-2.jpg",
+   "/shots/brex-3.jpg",
+   "/shots/brex-4.jpg",
+   "/shots/brex-5.jpg",
+   "/shots/brex-6.jpg",
+   "/shots/brex-7.jpg",
+   "/shots/brex-8.jpg"
+  ],
+  "sap-concur": [
+   "/shots/sap-concur-1.jpg",
+   "/shots/sap-concur-2.jpg",
+   "/shots/sap-concur-3.jpg",
+   "/shots/sap-concur-4.jpg",
+   "/shots/sap-concur-5.jpg",
+   "/shots/sap-concur-6.jpg",
+   "/shots/sap-concur-7.jpg",
+   "/shots/sap-concur-8.jpg",
+   "/shots/sap-concur-9.jpg"
+  ],
+  "aura": [
+   "/shots/aura-1.jpg",
+   "/shots/aura-2.jpg",
+   "/shots/aura-3.jpg",
+   "/shots/aura-4.jpg",
+   "/shots/aura-5.jpg",
+   "/shots/aura-6.jpg",
+   "/shots/aura-7.jpg",
+   "/shots/aura-8.jpg",
+   "/shots/aura-9.jpg",
+   "/shots/aura-10.jpg"
+  ],
+  "clearscore": [
+   "/shots/clearscore-1.jpg",
+   "/shots/clearscore-2.jpg",
+   "/shots/clearscore-3.jpg",
+   "/shots/clearscore-4.jpg",
+   "/shots/clearscore-5.jpg",
+   "/shots/clearscore-6.jpg",
+   "/shots/clearscore-7.jpg",
+   "/shots/clearscore-8.jpg"
+  ],
+  "totallymoney": [
+   "/shots/totallymoney-1.jpg",
+   "/shots/totallymoney-2.jpg",
+   "/shots/totallymoney-3.jpg",
+   "/shots/totallymoney-4.jpg",
+   "/shots/totallymoney-5.jpg",
+   "/shots/totallymoney-6.jpg",
+   "/shots/totallymoney-7.jpg"
+  ],
+  "onescore": [
+   "/shots/onescore-1.jpg",
+   "/shots/onescore-2.jpg",
+   "/shots/onescore-3.jpg",
+   "/shots/onescore-4.jpg",
+   "/shots/onescore-5.jpg",
+   "/shots/onescore-6.jpg",
+   "/shots/onescore-7.jpg",
+   "/shots/onescore-8.jpg"
+  ],
+  "ledger-live-2": [
+   "/shots/ledger-live-2-1.jpg",
+   "/shots/ledger-live-2-2.jpg",
+   "/shots/ledger-live-2-3.jpg",
+   "/shots/ledger-live-2-4.jpg",
+   "/shots/ledger-live-2-5.jpg",
+   "/shots/ledger-live-2-6.jpg",
+   "/shots/ledger-live-2-7.jpg",
+   "/shots/ledger-live-2-8.jpg",
+   "/shots/ledger-live-2-9.jpg"
+  ],
+  "mycelium-bitcoin-wallet-2": [
+   "/shots/mycelium-bitcoin-wallet-2-1.jpg",
+   "/shots/mycelium-bitcoin-wallet-2-2.jpg",
+   "/shots/mycelium-bitcoin-wallet-2-3.jpg",
+   "/shots/mycelium-bitcoin-wallet-2-4.jpg",
+   "/shots/mycelium-bitcoin-wallet-2-5.jpg",
+   "/shots/mycelium-bitcoin-wallet-2-6.jpg"
+  ],
+  "keeper": [
+   "/shots/keeper-1.jpg",
+   "/shots/keeper-2.jpg",
+   "/shots/keeper-3.jpg",
+   "/shots/keeper-4.jpg",
+   "/shots/keeper-5.jpg",
+   "/shots/keeper-6.jpg",
+   "/shots/keeper-7.jpg",
+   "/shots/keeper-8.jpg"
+  ],
+  "my-wallet": [
+   "/shots/my-wallet-1.jpg",
+   "/shots/my-wallet-2.jpg",
+   "/shots/my-wallet-3.jpg",
+   "/shots/my-wallet-4.jpg",
+   "/shots/my-wallet-5.jpg",
+   "/shots/my-wallet-6.jpg",
+   "/shots/my-wallet-7.jpg"
+  ],
+  "cake-wallet": [
+   "/shots/cake-wallet-1.jpg",
+   "/shots/cake-wallet-2.jpg",
+   "/shots/cake-wallet-3.jpg",
+   "/shots/cake-wallet-4.jpg",
+   "/shots/cake-wallet-5.jpg",
+   "/shots/cake-wallet-6.jpg"
+  ],
+  "imtoken": [
+   "/shots/imtoken-1.jpg",
+   "/shots/imtoken-2.jpg",
+   "/shots/imtoken-3.jpg",
+   "/shots/imtoken-4.jpg",
+   "/shots/imtoken-5.jpg",
+   "/shots/imtoken-6.jpg",
+   "/shots/imtoken-7.jpg",
+   "/shots/imtoken-8.jpg"
+  ],
+  "ellipal": [
+   "/shots/ellipal-1.jpg",
+   "/shots/ellipal-2.jpg",
+   "/shots/ellipal-3.jpg",
+   "/shots/ellipal-4.jpg",
+   "/shots/ellipal-5.jpg",
+   "/shots/ellipal-6.jpg"
+  ],
+  "tangem-wallet": [
+   "/shots/tangem-wallet-1.jpg",
+   "/shots/tangem-wallet-2.jpg",
+   "/shots/tangem-wallet-3.jpg",
+   "/shots/tangem-wallet-4.jpg",
+   "/shots/tangem-wallet-5.jpg",
+   "/shots/tangem-wallet-6.jpg"
+  ],
+  "coolwallet": [
+   "/shots/coolwallet-1.jpg",
+   "/shots/coolwallet-2.jpg",
+   "/shots/coolwallet-3.jpg",
+   "/shots/coolwallet-4.jpg"
+  ],
+  "unstoppable-wallet": [
+   "/shots/unstoppable-wallet-1.jpg",
+   "/shots/unstoppable-wallet-2.jpg",
+   "/shots/unstoppable-wallet-3.jpg",
+   "/shots/unstoppable-wallet-4.jpg",
+   "/shots/unstoppable-wallet-5.jpg",
+   "/shots/unstoppable-wallet-6.jpg"
+  ],
+  "1inch-wallet": [
+   "/shots/1inch-wallet-1.jpg",
+   "/shots/1inch-wallet-2.jpg",
+   "/shots/1inch-wallet-3.jpg",
+   "/shots/1inch-wallet-4.jpg",
+   "/shots/1inch-wallet-5.jpg",
+   "/shots/1inch-wallet-6.jpg",
+   "/shots/1inch-wallet-7.jpg",
+   "/shots/1inch-wallet-8.jpg",
+   "/shots/1inch-wallet-9.jpg"
+  ],
+  "subwallet": [
+   "/shots/subwallet-1.jpg",
+   "/shots/subwallet-2.jpg",
+   "/shots/subwallet-3.jpg",
+   "/shots/subwallet-4.jpg",
+   "/shots/subwallet-5.jpg",
+   "/shots/subwallet-6.jpg",
+   "/shots/subwallet-7.jpg",
+   "/shots/subwallet-8.jpg"
+  ],
+  "nova-wallet": [
+   "/shots/nova-wallet-1.jpg",
+   "/shots/nova-wallet-2.jpg",
+   "/shots/nova-wallet-3.jpg",
+   "/shots/nova-wallet-4.jpg",
+   "/shots/nova-wallet-5.jpg",
+   "/shots/nova-wallet-6.jpg",
+   "/shots/nova-wallet-7.jpg",
+   "/shots/nova-wallet-8.jpg",
+   "/shots/nova-wallet-9.jpg",
+   "/shots/nova-wallet-10.jpg"
+  ],
+  "keplr": [
+   "/shots/keplr-1.jpg",
+   "/shots/keplr-2.jpg",
+   "/shots/keplr-3.jpg",
+   "/shots/keplr-4.jpg",
+   "/shots/keplr-5.jpg",
+   "/shots/keplr-6.jpg"
+  ],
+  "lobstr": [
+   "/shots/lobstr-1.jpg",
+   "/shots/lobstr-2.jpg",
+   "/shots/lobstr-3.jpg",
+   "/shots/lobstr-4.jpg",
+   "/shots/lobstr-5.jpg",
+   "/shots/lobstr-6.jpg",
+   "/shots/lobstr-7.jpg",
+   "/shots/lobstr-8.jpg"
+  ],
+  "hashpack": [
+   "/shots/hashpack-1.jpg",
+   "/shots/hashpack-2.jpg",
+   "/shots/hashpack-3.jpg",
+   "/shots/hashpack-4.jpg",
+   "/shots/hashpack-5.jpg",
+   "/shots/hashpack-6.jpg",
+   "/shots/hashpack-7.jpg",
+   "/shots/hashpack-8.jpg",
+   "/shots/hashpack-9.jpg",
+   "/shots/hashpack-10.jpg"
+  ],
+  "petra": [
+   "/shots/petra-1.jpg",
+   "/shots/petra-2.jpg",
+   "/shots/petra-3.jpg",
+   "/shots/petra-4.jpg",
+   "/shots/petra-5.jpg",
+   "/shots/petra-6.jpg",
+   "/shots/petra-7.jpg"
+  ],
+  "wallet-of-satoshi": [
+   "/shots/wallet-of-satoshi-1.jpg",
+   "/shots/wallet-of-satoshi-2.jpg",
+   "/shots/wallet-of-satoshi-3.jpg",
+   "/shots/wallet-of-satoshi-4.jpg",
+   "/shots/wallet-of-satoshi-5.jpg",
+   "/shots/wallet-of-satoshi-6.jpg"
+  ],
+  "edge-wallet": [
+   "/shots/edge-wallet-1.jpg",
+   "/shots/edge-wallet-2.jpg",
+   "/shots/edge-wallet-3.jpg",
+   "/shots/edge-wallet-4.jpg",
+   "/shots/edge-wallet-5.jpg",
+   "/shots/edge-wallet-6.jpg",
+   "/shots/edge-wallet-7.jpg",
+   "/shots/edge-wallet-8.jpg"
+  ],
+  "klever-wallet": [
+   "/shots/klever-wallet-1.jpg",
+   "/shots/klever-wallet-2.jpg",
+   "/shots/klever-wallet-3.jpg",
+   "/shots/klever-wallet-4.jpg",
+   "/shots/klever-wallet-5.jpg",
+   "/shots/klever-wallet-6.jpg",
+   "/shots/klever-wallet-7.jpg",
+   "/shots/klever-wallet-8.jpg",
+   "/shots/klever-wallet-9.jpg"
+  ],
+  "coinmarketcap": [
+   "/shots/coinmarketcap-1.jpg",
+   "/shots/coinmarketcap-2.jpg",
+   "/shots/coinmarketcap-3.jpg",
+   "/shots/coinmarketcap-4.jpg",
+   "/shots/coinmarketcap-5.jpg",
+   "/shots/coinmarketcap-6.jpg"
+  ],
+  "coingecko": [
+   "/shots/coingecko-1.jpg",
+   "/shots/coingecko-2.jpg",
+   "/shots/coingecko-3.jpg",
+   "/shots/coingecko-4.jpg",
+   "/shots/coingecko-5.jpg",
+   "/shots/coingecko-6.jpg",
+   "/shots/coingecko-7.jpg",
+   "/shots/coingecko-8.jpg"
+  ],
+  "coinstats": [
+   "/shots/coinstats-1.jpg",
+   "/shots/coinstats-2.jpg",
+   "/shots/coinstats-3.jpg",
+   "/shots/coinstats-4.jpg",
+   "/shots/coinstats-5.jpg",
+   "/shots/coinstats-6.jpg",
+   "/shots/coinstats-7.jpg",
+   "/shots/coinstats-8.jpg",
+   "/shots/coinstats-9.jpg",
+   "/shots/coinstats-10.jpg"
+  ],
+  "delta": [
+   "/shots/delta-1.jpg",
+   "/shots/delta-2.jpg",
+   "/shots/delta-3.jpg",
+   "/shots/delta-4.jpg",
+   "/shots/delta-5.jpg",
+   "/shots/delta-6.jpg",
+   "/shots/delta-7.jpg"
+  ],
+  "crypto-pro": [
+   "/shots/crypto-pro-1.jpg",
+   "/shots/crypto-pro-2.jpg",
+   "/shots/crypto-pro-3.jpg",
+   "/shots/crypto-pro-4.jpg",
+   "/shots/crypto-pro-5.jpg",
+   "/shots/crypto-pro-6.jpg",
+   "/shots/crypto-pro-7.jpg"
+  ],
+  "koinly": [
+   "/shots/koinly-1.jpg",
+   "/shots/koinly-2.jpg",
+   "/shots/koinly-3.jpg"
+  ],
+  "cointracker": [
+   "/shots/cointracker-1.jpg",
+   "/shots/cointracker-2.jpg",
+   "/shots/cointracker-3.jpg",
+   "/shots/cointracker-4.jpg",
+   "/shots/cointracker-5.jpg"
+  ],
+  "atom-bank": [
+   "/shots/atom-bank-1.jpg",
+   "/shots/atom-bank-2.jpg",
+   "/shots/atom-bank-3.jpg",
+   "/shots/atom-bank-4.jpg",
+   "/shots/atom-bank-5.jpg",
+   "/shots/atom-bank-6.jpg",
+   "/shots/atom-bank-7.jpg",
+   "/shots/atom-bank-8.jpg"
+  ],
+  "lunar": [
+   "/shots/lunar-1.jpg",
+   "/shots/lunar-2.jpg",
+   "/shots/lunar-3.jpg",
+   "/shots/lunar-4.jpg",
+   "/shots/lunar-5.jpg",
+   "/shots/lunar-6.jpg",
+   "/shots/lunar-7.jpg",
+   "/shots/lunar-8.jpg"
+  ],
+  "anna": [
+   "/shots/anna-1.jpg",
+   "/shots/anna-2.jpg",
+   "/shots/anna-3.jpg",
+   "/shots/anna-4.jpg",
+   "/shots/anna-5.jpg",
+   "/shots/anna-6.jpg",
+   "/shots/anna-7.jpg",
+   "/shots/anna-8.jpg",
+   "/shots/anna-9.jpg",
+   "/shots/anna-10.jpg"
+  ],
+  "neon": [
+   "/shots/neon-1.jpg",
+   "/shots/neon-2.jpg",
+   "/shots/neon-3.jpg",
+   "/shots/neon-4.jpg",
+   "/shots/neon-5.jpg",
+   "/shots/neon-6.jpg",
+   "/shots/neon-7.jpg",
+   "/shots/neon-8.jpg"
+  ],
+  "monobank": [
+   "/shots/monobank-1.jpg",
+   "/shots/monobank-2.jpg",
+   "/shots/monobank-3.jpg",
+   "/shots/monobank-4.jpg",
+   "/shots/monobank-5.jpg",
+   "/shots/monobank-6.jpg",
+   "/shots/monobank-7.jpg",
+   "/shots/monobank-8.jpg",
+   "/shots/monobank-9.jpg"
+  ],
+  "stc-pay": [
+   "/shots/stc-pay-1.jpg",
+   "/shots/stc-pay-2.jpg",
+   "/shots/stc-pay-3.jpg",
+   "/shots/stc-pay-4.jpg",
+   "/shots/stc-pay-5.jpg",
+   "/shots/stc-pay-6.jpg",
+   "/shots/stc-pay-7.jpg",
+   "/shots/stc-pay-8.jpg"
+  ],
+  "current": [
+   "/shots/current-1.jpg",
+   "/shots/current-2.jpg",
+   "/shots/current-3.jpg",
+   "/shots/current-4.jpg",
+   "/shots/current-5.jpg",
+   "/shots/current-6.jpg",
+   "/shots/current-7.jpg",
+   "/shots/current-8.jpg",
+   "/shots/current-9.jpg",
+   "/shots/current-10.jpg"
+  ],
+  "cash-app": [
+   "/shots/cash-app-1.jpg",
+   "/shots/cash-app-2.jpg",
+   "/shots/cash-app-3.jpg",
+   "/shots/cash-app-4.jpg",
+   "/shots/cash-app-5.jpg",
+   "/shots/cash-app-6.jpg",
+   "/shots/cash-app-7.jpg",
+   "/shots/cash-app-8.jpg",
+   "/shots/cash-app-9.jpg",
+   "/shots/cash-app-10.jpg"
+  ],
+  "novo": [
+   "/shots/novo-1.jpg",
+   "/shots/novo-2.jpg",
+   "/shots/novo-3.jpg",
+   "/shots/novo-4.jpg",
+   "/shots/novo-5.jpg",
+   "/shots/novo-6.jpg",
+   "/shots/novo-7.jpg",
+   "/shots/novo-8.jpg"
+  ],
+  "found": [
+   "/shots/found-1.jpg",
+   "/shots/found-2.jpg",
+   "/shots/found-3.jpg",
+   "/shots/found-4.jpg",
+   "/shots/found-5.jpg",
+   "/shots/found-6.jpg",
+   "/shots/found-7.jpg",
+   "/shots/found-8.jpg",
+   "/shots/found-9.jpg"
+  ],
+  "jupiter": [
+   "/shots/jupiter-1.jpg",
+   "/shots/jupiter-2.jpg",
+   "/shots/jupiter-3.jpg",
+   "/shots/jupiter-4.jpg",
+   "/shots/jupiter-5.jpg",
+   "/shots/jupiter-6.jpg",
+   "/shots/jupiter-7.jpg",
+   "/shots/jupiter-8.jpg"
+  ],
+  "niyo": [
+   "/shots/niyo-1.jpg",
+   "/shots/niyo-2.jpg",
+   "/shots/niyo-3.jpg",
+   "/shots/niyo-4.jpg",
+   "/shots/niyo-5.jpg",
+   "/shots/niyo-6.jpg",
+   "/shots/niyo-7.jpg",
+   "/shots/niyo-8.jpg",
+   "/shots/niyo-9.jpg"
+  ],
+  "kotak811": [
+   "/shots/kotak811-1.jpg",
+   "/shots/kotak811-2.jpg",
+   "/shots/kotak811-3.jpg",
+   "/shots/kotak811-4.jpg",
+   "/shots/kotak811-5.jpg",
+   "/shots/kotak811-6.jpg",
+   "/shots/kotak811-7.jpg",
+   "/shots/kotak811-8.jpg",
+   "/shots/kotak811-9.jpg",
+   "/shots/kotak811-10.jpg"
+  ],
+  "digibank": [
+   "/shots/digibank-1.jpg",
+   "/shots/digibank-2.jpg",
+   "/shots/digibank-3.jpg",
+   "/shots/digibank-4.jpg",
+   "/shots/digibank-5.jpg",
+   "/shots/digibank-6.jpg",
+   "/shots/digibank-7.jpg"
+  ],
+  "kakaobank": [
+   "/shots/kakaobank-1.jpg",
+   "/shots/kakaobank-2.jpg",
+   "/shots/kakaobank-3.jpg",
+   "/shots/kakaobank-4.jpg",
+   "/shots/kakaobank-5.jpg",
+   "/shots/kakaobank-6.jpg",
+   "/shots/kakaobank-7.jpg",
+   "/shots/kakaobank-8.jpg"
+  ],
+  "k-bank": [
+   "/shots/k-bank-1.jpg",
+   "/shots/k-bank-2.jpg",
+   "/shots/k-bank-3.jpg",
+   "/shots/k-bank-4.jpg",
+   "/shots/k-bank-5.jpg"
+  ],
+  "webank": [
+   "/shots/webank-1.jpg",
+   "/shots/webank-2.jpg",
+   "/shots/webank-3.jpg",
+   "/shots/webank-4.jpg",
+   "/shots/webank-5.jpg",
+   "/shots/webank-6.jpg",
+   "/shots/webank-7.jpg",
+   "/shots/webank-8.jpg",
+   "/shots/webank-9.jpg",
+   "/shots/webank-10.jpg"
+  ],
+  "mybank": [
+   "/shots/mybank-1.jpg",
+   "/shots/mybank-2.jpg",
+   "/shots/mybank-3.jpg",
+   "/shots/mybank-4.jpg",
+   "/shots/mybank-5.jpg",
+   "/shots/mybank-6.jpg",
+   "/shots/mybank-7.jpg",
+   "/shots/mybank-8.jpg"
+  ],
+  "za-bank": [
+   "/shots/za-bank-1.jpg",
+   "/shots/za-bank-2.jpg",
+   "/shots/za-bank-3.jpg",
+   "/shots/za-bank-4.jpg",
+   "/shots/za-bank-5.jpg"
+  ],
+  "mox": [
+   "/shots/mox-1.jpg",
+   "/shots/mox-2.jpg",
+   "/shots/mox-3.jpg",
+   "/shots/mox-4.jpg",
+   "/shots/mox-5.jpg",
+   "/shots/mox-6.jpg",
+   "/shots/mox-7.jpg"
+  ],
+  "welab-bank": [
+   "/shots/welab-bank-1.jpg",
+   "/shots/welab-bank-2.jpg",
+   "/shots/welab-bank-3.jpg",
+   "/shots/welab-bank-4.jpg",
+   "/shots/welab-bank-5.jpg",
+   "/shots/welab-bank-6.jpg",
+   "/shots/welab-bank-7.jpg",
+   "/shots/welab-bank-8.jpg"
+  ],
+  "livi-bank": [
+   "/shots/livi-bank-1.jpg",
+   "/shots/livi-bank-2.jpg",
+   "/shots/livi-bank-3.jpg",
+   "/shots/livi-bank-4.jpg"
+  ],
+  "maribank": [
+   "/shots/maribank-1.jpg",
+   "/shots/maribank-2.jpg",
+   "/shots/maribank-3.jpg",
+   "/shots/maribank-4.jpg",
+   "/shots/maribank-5.jpg",
+   "/shots/maribank-6.jpg",
+   "/shots/maribank-7.jpg",
+   "/shots/maribank-8.jpg"
+  ],
+  "gxs-bank": [
+   "/shots/gxs-bank-1.jpg",
+   "/shots/gxs-bank-2.jpg",
+   "/shots/gxs-bank-3.jpg",
+   "/shots/gxs-bank-4.jpg",
+   "/shots/gxs-bank-5.jpg",
+   "/shots/gxs-bank-6.jpg",
+   "/shots/gxs-bank-7.jpg"
+  ],
+  "trust-bank": [
+   "/shots/trust-bank-1.jpg",
+   "/shots/trust-bank-2.jpg",
+   "/shots/trust-bank-3.jpg",
+   "/shots/trust-bank-4.jpg",
+   "/shots/trust-bank-5.jpg",
+   "/shots/trust-bank-6.jpg",
+   "/shots/trust-bank-7.jpg",
+   "/shots/trust-bank-8.jpg",
+   "/shots/trust-bank-9.jpg",
+   "/shots/trust-bank-10.jpg"
+  ],
+  "maya": [
+   "/shots/maya-1.jpg",
+   "/shots/maya-2.jpg",
+   "/shots/maya-3.jpg",
+   "/shots/maya-4.jpg",
+   "/shots/maya-5.jpg",
+   "/shots/maya-6.jpg",
+   "/shots/maya-7.jpg"
+  ],
+  "gotyme-bank": [
+   "/shots/gotyme-bank-1.jpg",
+   "/shots/gotyme-bank-2.jpg",
+   "/shots/gotyme-bank-3.jpg",
+   "/shots/gotyme-bank-4.jpg",
+   "/shots/gotyme-bank-5.jpg",
+   "/shots/gotyme-bank-6.jpg",
+   "/shots/gotyme-bank-7.jpg",
+   "/shots/gotyme-bank-8.jpg",
+   "/shots/gotyme-bank-9.jpg",
+   "/shots/gotyme-bank-10.jpg"
+  ],
+  "maribank-philippines": [
+   "/shots/maribank-philippines-1.jpg",
+   "/shots/maribank-philippines-2.jpg",
+   "/shots/maribank-philippines-3.jpg",
+   "/shots/maribank-philippines-4.jpg",
+   "/shots/maribank-philippines-5.jpg",
+   "/shots/maribank-philippines-6.jpg",
+   "/shots/maribank-philippines-7.jpg",
+   "/shots/maribank-philippines-8.jpg"
+  ],
+  "tonik": [
+   "/shots/tonik-1.jpg",
+   "/shots/tonik-2.jpg",
+   "/shots/tonik-3.jpg",
+   "/shots/tonik-4.jpg",
+   "/shots/tonik-5.jpg",
+   "/shots/tonik-6.jpg",
+   "/shots/tonik-7.jpg",
+   "/shots/tonik-8.jpg"
+  ],
+  "jenius": [
+   "/shots/jenius-1.jpg",
+   "/shots/jenius-2.jpg",
+   "/shots/jenius-3.jpg",
+   "/shots/jenius-4.jpg",
+   "/shots/jenius-5.jpg",
+   "/shots/jenius-6.jpg",
+   "/shots/jenius-7.jpg",
+   "/shots/jenius-8.jpg"
+  ],
+  "superbank": [
+   "/shots/superbank-1.jpg",
+   "/shots/superbank-2.jpg",
+   "/shots/superbank-3.jpg",
+   "/shots/superbank-4.jpg",
+   "/shots/superbank-5.jpg",
+   "/shots/superbank-6.jpg",
+   "/shots/superbank-7.jpg",
+   "/shots/superbank-8.jpg"
+  ],
+  "rakuten-bank": [
+   "/shots/rakuten-bank-1.jpg",
+   "/shots/rakuten-bank-2.jpg",
+   "/shots/rakuten-bank-3.jpg"
+  ],
+  "paypay-bank": [
+   "/shots/paypay-bank-1.jpg",
+   "/shots/paypay-bank-2.jpg",
+   "/shots/paypay-bank-3.jpg",
+   "/shots/paypay-bank-4.jpg",
+   "/shots/paypay-bank-5.jpg"
+  ],
+  "sony-bank": [
+   "/shots/sony-bank-1.jpg",
+   "/shots/sony-bank-2.jpg",
+   "/shots/sony-bank-3.jpg",
+   "/shots/sony-bank-4.jpg",
+   "/shots/sony-bank-5.jpg",
+   "/shots/sony-bank-6.jpg"
+  ],
+  "up": [
+   "/shots/up-1.jpg",
+   "/shots/up-2.jpg",
+   "/shots/up-3.jpg",
+   "/shots/up-4.jpg",
+   "/shots/up-5.jpg",
+   "/shots/up-6.jpg",
+   "/shots/up-7.jpg",
+   "/shots/up-8.jpg",
+   "/shots/up-9.jpg",
+   "/shots/up-10.jpg"
+  ],
+  "ubank": [
+   "/shots/ubank-1.jpg",
+   "/shots/ubank-2.jpg",
+   "/shots/ubank-3.jpg",
+   "/shots/ubank-4.jpg",
+   "/shots/ubank-5.jpg",
+   "/shots/ubank-6.jpg",
+   "/shots/ubank-7.jpg",
+   "/shots/ubank-8.jpg",
+   "/shots/ubank-9.jpg",
+   "/shots/ubank-10.jpg"
+  ],
+  "bank-zero": [
+   "/shots/bank-zero-1.jpg",
+   "/shots/bank-zero-2.jpg",
+   "/shots/bank-zero-3.jpg",
+   "/shots/bank-zero-4.jpg",
+   "/shots/bank-zero-5.jpg",
+   "/shots/bank-zero-6.jpg",
+   "/shots/bank-zero-7.jpg"
+  ],
+  "kuda": [
+   "/shots/kuda-1.jpg",
+   "/shots/kuda-2.jpg",
+   "/shots/kuda-3.jpg",
+   "/shots/kuda-4.jpg",
+   "/shots/kuda-5.jpg",
+   "/shots/kuda-6.jpg",
+   "/shots/kuda-7.jpg",
+   "/shots/kuda-8.jpg",
+   "/shots/kuda-9.jpg",
+   "/shots/kuda-10.jpg"
+  ],
+  "carbon": [
+   "/shots/carbon-1.jpg",
+   "/shots/carbon-2.jpg",
+   "/shots/carbon-3.jpg",
+   "/shots/carbon-4.jpg",
+   "/shots/carbon-5.jpg",
+   "/shots/carbon-6.jpg",
+   "/shots/carbon-7.jpg"
+  ],
+  "nayapay": [
+   "/shots/nayapay-1.jpg",
+   "/shots/nayapay-2.jpg",
+   "/shots/nayapay-3.jpg",
+   "/shots/nayapay-4.jpg",
+   "/shots/nayapay-5.jpg",
+   "/shots/nayapay-6.jpg",
+   "/shots/nayapay-7.jpg",
+   "/shots/nayapay-8.jpg"
+  ],
+  "agibank": [
+   "/shots/agibank-1.jpg",
+   "/shots/agibank-2.jpg",
+   "/shots/agibank-3.jpg",
+   "/shots/agibank-4.jpg",
+   "/shots/agibank-5.jpg",
+   "/shots/agibank-6.jpg",
+   "/shots/agibank-7.jpg",
+   "/shots/agibank-8.jpg"
+  ],
+  "cora": [
+   "/shots/cora-1.jpg",
+   "/shots/cora-2.jpg",
+   "/shots/cora-3.jpg",
+   "/shots/cora-4.jpg",
+   "/shots/cora-5.jpg",
+   "/shots/cora-6.jpg",
+   "/shots/cora-7.jpg",
+   "/shots/cora-8.jpg"
+  ],
+  "albo": [
+   "/shots/albo-1.jpg",
+   "/shots/albo-2.jpg",
+   "/shots/albo-3.jpg",
+   "/shots/albo-4.jpg",
+   "/shots/albo-5.jpg",
+   "/shots/albo-6.jpg",
+   "/shots/albo-7.jpg",
+   "/shots/albo-8.jpg"
+  ],
+  "klar": [
+   "/shots/klar-1.jpg",
+   "/shots/klar-2.jpg",
+   "/shots/klar-3.jpg",
+   "/shots/klar-4.jpg",
+   "/shots/klar-5.jpg",
+   "/shots/klar-6.jpg",
+   "/shots/klar-7.jpg",
+   "/shots/klar-8.jpg",
+   "/shots/klar-9.jpg",
+   "/shots/klar-10.jpg"
+  ],
+  "fondeadora": [
+   "/shots/fondeadora-1.jpg",
+   "/shots/fondeadora-2.jpg",
+   "/shots/fondeadora-3.jpg",
+   "/shots/fondeadora-4.jpg",
+   "/shots/fondeadora-5.jpg"
+  ],
+  "ual": [
+   "/shots/ual-1.jpg",
+   "/shots/ual-2.jpg",
+   "/shots/ual-3.jpg",
+   "/shots/ual-4.jpg",
+   "/shots/ual-5.jpg",
+   "/shots/ual-6.jpg"
+  ],
+  "brubank": [
+   "/shots/brubank-1.jpg",
+   "/shots/brubank-2.jpg",
+   "/shots/brubank-3.jpg",
+   "/shots/brubank-4.jpg",
+   "/shots/brubank-5.jpg",
+   "/shots/brubank-6.jpg",
+   "/shots/brubank-7.jpg",
+   "/shots/brubank-8.jpg",
+   "/shots/brubank-9.jpg",
+   "/shots/brubank-10.jpg"
+  ],
+  "nequi": [
+   "/shots/nequi-1.jpg",
+   "/shots/nequi-2.jpg",
+   "/shots/nequi-3.jpg",
+   "/shots/nequi-4.jpg",
+   "/shots/nequi-5.jpg"
+  ],
+  "daviplata": [
+   "/shots/daviplata-1.jpg",
+   "/shots/daviplata-2.jpg",
+   "/shots/daviplata-3.jpg",
+   "/shots/daviplata-4.jpg",
+   "/shots/daviplata-5.jpg",
+   "/shots/daviplata-6.jpg"
+  ],
+  "cuenca": [
+   "/shots/cuenca-1.jpg",
+   "/shots/cuenca-2.jpg",
+   "/shots/cuenca-3.jpg",
+   "/shots/cuenca-4.jpg"
+  ],
+  "tenpo": [
+   "/shots/tenpo-1.jpg",
+   "/shots/tenpo-2.jpg",
+   "/shots/tenpo-3.jpg",
+   "/shots/tenpo-4.jpg",
+   "/shots/tenpo-5.jpg",
+   "/shots/tenpo-6.jpg",
+   "/shots/tenpo-7.jpg"
+  ],
+  "machbank": [
+   "/shots/machbank-1.jpg",
+   "/shots/machbank-2.jpg",
+   "/shots/machbank-3.jpg",
+   "/shots/machbank-4.jpg"
+  ],
+  "finimize": [
+   "/shots/finimize-1.jpg",
+   "/shots/finimize-2.jpg",
+   "/shots/finimize-3.jpg",
+   "/shots/finimize-4.jpg",
+   "/shots/finimize-5.jpg",
+   "/shots/finimize-6.jpg"
+  ],
+  "stock-trainer-virtual-trading": [
+   "/shots/stock-trainer-virtual-trading-1.jpg",
+   "/shots/stock-trainer-virtual-trading-2.jpg",
+   "/shots/stock-trainer-virtual-trading-3.jpg",
+   "/shots/stock-trainer-virtual-trading-4.jpg",
+   "/shots/stock-trainer-virtual-trading-5.jpg",
+   "/shots/stock-trainer-virtual-trading-6.jpg",
+   "/shots/stock-trainer-virtual-trading-7.jpg",
+   "/shots/stock-trainer-virtual-trading-8.jpg"
+  ],
+  "trading-game": [
+   "/shots/trading-game-1.jpg",
+   "/shots/trading-game-2.jpg",
+   "/shots/trading-game-3.jpg",
+   "/shots/trading-game-4.jpg",
+   "/shots/trading-game-5.jpg",
+   "/shots/trading-game-6.jpg",
+   "/shots/trading-game-7.jpg",
+   "/shots/trading-game-8.jpg",
+   "/shots/trading-game-9.jpg",
+   "/shots/trading-game-10.jpg"
+  ],
+  "forex-game": [
+   "/shots/forex-game-1.jpg",
+   "/shots/forex-game-2.jpg",
+   "/shots/forex-game-3.jpg",
+   "/shots/forex-game-4.jpg",
+   "/shots/forex-game-5.jpg",
+   "/shots/forex-game-6.jpg",
+   "/shots/forex-game-7.jpg",
+   "/shots/forex-game-8.jpg",
+   "/shots/forex-game-9.jpg",
+   "/shots/forex-game-10.jpg"
+  ],
+  "stock-market-simulator": [
+   "/shots/stock-market-simulator-1.jpg",
+   "/shots/stock-market-simulator-2.jpg",
+   "/shots/stock-market-simulator-3.jpg",
+   "/shots/stock-market-simulator-4.jpg",
+   "/shots/stock-market-simulator-5.jpg",
+   "/shots/stock-market-simulator-6.jpg",
+   "/shots/stock-market-simulator-7.jpg",
+   "/shots/stock-market-simulator-8.jpg",
+   "/shots/stock-market-simulator-9.jpg",
+   "/shots/stock-market-simulator-10.jpg",
+   "/shots/stock-market-simulator-11.jpg",
+   "/shots/stock-market-simulator-12.jpg",
+   "/shots/stock-market-simulator-13.jpg",
+   "/shots/stock-market-simulator-14.jpg",
+   "/shots/stock-market-simulator-15.jpg"
+  ],
+  "oracle-fusion-cloud-erp": [
+   "/shots/oracle-fusion-cloud-erp-1.jpg",
+   "/shots/oracle-fusion-cloud-erp-2.jpg",
+   "/shots/oracle-fusion-cloud-erp-3.jpg",
+   "/shots/oracle-fusion-cloud-erp-4.jpg",
+   "/shots/oracle-fusion-cloud-erp-5.jpg"
+  ],
+  "workday-financial-management": [
+   "/shots/workday-financial-management-1.jpg",
+   "/shots/workday-financial-management-2.jpg",
+   "/shots/workday-financial-management-3.jpg",
+   "/shots/workday-financial-management-4.jpg",
+   "/shots/workday-financial-management-5.jpg",
+   "/shots/workday-financial-management-6.jpg",
+   "/shots/workday-financial-management-7.jpg"
+  ],
+  "wallet-by-budgetbakers": [
+   "/shots/wallet-by-budgetbakers-1.jpg",
+   "/shots/wallet-by-budgetbakers-2.jpg",
+   "/shots/wallet-by-budgetbakers-3.jpg",
+   "/shots/wallet-by-budgetbakers-4.jpg",
+   "/shots/wallet-by-budgetbakers-5.jpg",
+   "/shots/wallet-by-budgetbakers-6.jpg",
+   "/shots/wallet-by-budgetbakers-7.jpg",
+   "/shots/wallet-by-budgetbakers-8.jpg",
+   "/shots/wallet-by-budgetbakers-9.jpg",
+   "/shots/wallet-by-budgetbakers-10.jpg"
+  ],
+  "fortune-city": [
+   "/shots/fortune-city-1.jpg",
+   "/shots/fortune-city-2.jpg",
+   "/shots/fortune-city-3.jpg",
+   "/shots/fortune-city-4.jpg",
+   "/shots/fortune-city-5.jpg",
+   "/shots/fortune-city-6.jpg",
+   "/shots/fortune-city-7.jpg"
+  ],
+  "travelspend": [
+   "/shots/travelspend-1.jpg",
+   "/shots/travelspend-2.jpg",
+   "/shots/travelspend-3.jpg",
+   "/shots/travelspend-4.jpg",
+   "/shots/travelspend-5.jpg",
+   "/shots/travelspend-6.jpg"
+  ],
+  "suishouji": [
+   "/shots/suishouji-1.jpg",
+   "/shots/suishouji-2.jpg",
+   "/shots/suishouji-3.jpg",
+   "/shots/suishouji-4.jpg",
+   "/shots/suishouji-5.jpg",
+   "/shots/suishouji-6.jpg",
+   "/shots/suishouji-7.jpg",
+   "/shots/suishouji-8.jpg",
+   "/shots/suishouji-9.jpg",
+   "/shots/suishouji-10.jpg"
+  ],
+  "splitwise": [
+   "/shots/splitwise-1.jpg",
+   "/shots/splitwise-2.jpg",
+   "/shots/splitwise-3.jpg",
+   "/shots/splitwise-4.jpg",
+   "/shots/splitwise-5.jpg"
+  ],
+  "tricount": [
+   "/shots/tricount-1.jpg",
+   "/shots/tricount-2.jpg",
+   "/shots/tricount-3.jpg",
+   "/shots/tricount-4.jpg",
+   "/shots/tricount-5.jpg",
+   "/shots/tricount-6.jpg",
+   "/shots/tricount-7.jpg",
+   "/shots/tricount-8.jpg"
+  ],
+  "splid": [
+   "/shots/splid-1.jpg",
+   "/shots/splid-2.jpg",
+   "/shots/splid-3.jpg",
+   "/shots/splid-4.jpg",
+   "/shots/splid-5.jpg"
+  ],
+  "settle-up": [
+   "/shots/settle-up-1.jpg",
+   "/shots/settle-up-2.jpg",
+   "/shots/settle-up-3.jpg",
+   "/shots/settle-up-4.jpg",
+   "/shots/settle-up-5.jpg",
+   "/shots/settle-up-6.jpg",
+   "/shots/settle-up-7.jpg",
+   "/shots/settle-up-8.jpg",
+   "/shots/settle-up-9.jpg",
+   "/shots/settle-up-10.jpg"
+  ],
+  "till-financial": [
+   "/shots/till-financial-1.jpg",
+   "/shots/till-financial-2.jpg",
+   "/shots/till-financial-3.jpg",
+   "/shots/till-financial-4.jpg",
+   "/shots/till-financial-5.jpg",
+   "/shots/till-financial-6.jpg",
+   "/shots/till-financial-7.jpg",
+   "/shots/till-financial-8.jpg",
+   "/shots/till-financial-9.jpg"
+  ],
+  "goalsetter": [
+   "/shots/goalsetter-1.jpg",
+   "/shots/goalsetter-2.jpg",
+   "/shots/goalsetter-3.jpg",
+   "/shots/goalsetter-4.jpg",
+   "/shots/goalsetter-5.jpg",
+   "/shots/goalsetter-6.jpg"
+  ],
+  "ourfamilywizard": [
+   "/shots/ourfamilywizard-1.jpg",
+   "/shots/ourfamilywizard-2.jpg",
+   "/shots/ourfamilywizard-3.jpg",
+   "/shots/ourfamilywizard-4.jpg",
+   "/shots/ourfamilywizard-5.jpg",
+   "/shots/ourfamilywizard-6.jpg",
+   "/shots/ourfamilywizard-7.jpg",
+   "/shots/ourfamilywizard-8.jpg",
+   "/shots/ourfamilywizard-9.jpg",
+   "/shots/ourfamilywizard-10.jpg"
+  ],
+  "appclose": [
+   "/shots/appclose-1.jpg",
+   "/shots/appclose-2.jpg",
+   "/shots/appclose-3.jpg",
+   "/shots/appclose-4.jpg",
+   "/shots/appclose-5.jpg",
+   "/shots/appclose-6.jpg",
+   "/shots/appclose-7.jpg",
+   "/shots/appclose-8.jpg",
+   "/shots/appclose-9.jpg",
+   "/shots/appclose-10.jpg"
+  ],
+  "talkingparents": [
+   "/shots/talkingparents-1.jpg",
+   "/shots/talkingparents-2.jpg",
+   "/shots/talkingparents-3.jpg",
+   "/shots/talkingparents-4.jpg",
+   "/shots/talkingparents-5.jpg",
+   "/shots/talkingparents-6.jpg",
+   "/shots/talkingparents-7.jpg",
+   "/shots/talkingparents-8.jpg",
+   "/shots/talkingparents-9.jpg"
+  ],
+  "roostermoney": [
+   "/shots/roostermoney-1.jpg",
+   "/shots/roostermoney-2.jpg",
+   "/shots/roostermoney-3.jpg",
+   "/shots/roostermoney-4.jpg",
+   "/shots/roostermoney-5.jpg",
+   "/shots/roostermoney-6.jpg",
+   "/shots/roostermoney-7.jpg"
+  ],
+  "nimbl": [
+   "/shots/nimbl-1.jpg",
+   "/shots/nimbl-2.jpg",
+   "/shots/nimbl-3.jpg",
+   "/shots/nimbl-4.jpg",
+   "/shots/nimbl-5.jpg",
+   "/shots/nimbl-6.jpg",
+   "/shots/nimbl-7.jpg",
+   "/shots/nimbl-8.jpg",
+   "/shots/nimbl-9.jpg"
+  ],
+  "pixpay": [
+   "/shots/pixpay-1.jpg",
+   "/shots/pixpay-2.jpg",
+   "/shots/pixpay-3.jpg",
+   "/shots/pixpay-4.jpg",
+   "/shots/pixpay-5.jpg",
+   "/shots/pixpay-6.jpg",
+   "/shots/pixpay-7.jpg"
+  ],
+  "spriggy": [
+   "/shots/spriggy-1.jpg",
+   "/shots/spriggy-2.jpg",
+   "/shots/spriggy-3.jpg",
+   "/shots/spriggy-4.jpg",
+   "/shots/spriggy-5.jpg",
+   "/shots/spriggy-6.jpg"
+  ],
+  "invoicely": [
+   "/shots/invoicely-1.jpg",
+   "/shots/invoicely-2.jpg",
+   "/shots/invoicely-3.jpg",
+   "/shots/invoicely-4.jpg",
+   "/shots/invoicely-5.jpg"
+  ],
+  "avaza": [
+   "/shots/avaza-1.jpg",
+   "/shots/avaza-2.jpg",
+   "/shots/avaza-3.jpg",
+   "/shots/avaza-4.jpg",
+   "/shots/avaza-5.jpg",
+   "/shots/avaza-6.jpg",
+   "/shots/avaza-7.jpg",
+   "/shots/avaza-8.jpg"
+  ],
+  "yahoo-finance": [
+   "/shots/yahoo-finance-1.jpg",
+   "/shots/yahoo-finance-2.jpg",
+   "/shots/yahoo-finance-3.jpg",
+   "/shots/yahoo-finance-4.jpg",
+   "/shots/yahoo-finance-5.jpg"
+  ],
+  "morningstar": [
+   "/shots/morningstar-1.jpg",
+   "/shots/morningstar-2.jpg",
+   "/shots/morningstar-3.jpg",
+   "/shots/morningstar-4.jpg",
+   "/shots/morningstar-5.jpg",
+   "/shots/morningstar-6.jpg"
+  ],
+  "zacks": [
+   "/shots/zacks-1.jpg",
+   "/shots/zacks-2.jpg",
+   "/shots/zacks-3.jpg",
+   "/shots/zacks-4.jpg",
+   "/shots/zacks-5.jpg"
+  ],
+  "stockanalysis-com": [
+   "/shots/stockanalysis-com-1.jpg",
+   "/shots/stockanalysis-com-2.jpg",
+   "/shots/stockanalysis-com-3.jpg",
+   "/shots/stockanalysis-com-4.jpg",
+   "/shots/stockanalysis-com-5.jpg",
+   "/shots/stockanalysis-com-6.jpg",
+   "/shots/stockanalysis-com-7.jpg",
+   "/shots/stockanalysis-com-8.jpg",
+   "/shots/stockanalysis-com-9.jpg",
+   "/shots/stockanalysis-com-10.jpg"
+  ],
+  "finanzen-net": [
+   "/shots/finanzen-net-1.jpg",
+   "/shots/finanzen-net-2.jpg",
+   "/shots/finanzen-net-3.jpg",
+   "/shots/finanzen-net-4.jpg",
+   "/shots/finanzen-net-5.jpg",
+   "/shots/finanzen-net-6.jpg",
+   "/shots/finanzen-net-7.jpg"
+  ],
+  "sharesight": [
+   "/shots/sharesight-1.jpg",
+   "/shots/sharesight-2.jpg",
+   "/shots/sharesight-3.jpg",
+   "/shots/sharesight-4.jpg",
+   "/shots/sharesight-5.jpg",
+   "/shots/sharesight-6.jpg"
+  ],
+  "snowball-analytics": [
+   "/shots/snowball-analytics-1.jpg",
+   "/shots/snowball-analytics-2.jpg",
+   "/shots/snowball-analytics-3.jpg",
+   "/shots/snowball-analytics-4.jpg",
+   "/shots/snowball-analytics-5.jpg"
+  ],
+  "blossom": [
+   "/shots/blossom-1.jpg",
+   "/shots/blossom-2.jpg",
+   "/shots/blossom-3.jpg",
+   "/shots/blossom-4.jpg",
+   "/shots/blossom-5.jpg",
+   "/shots/blossom-6.jpg",
+   "/shots/blossom-7.jpg",
+   "/shots/blossom-8.jpg"
+  ],
+  "snowball-income": [
+   "/shots/snowball-income-1.jpg",
+   "/shots/snowball-income-2.jpg",
+   "/shots/snowball-income-3.jpg",
+   "/shots/snowball-income-4.jpg",
+   "/shots/snowball-income-5.jpg"
+  ],
+  "divtracker": [
+   "/shots/divtracker-1.jpg",
+   "/shots/divtracker-2.jpg",
+   "/shots/divtracker-3.jpg",
+   "/shots/divtracker-4.jpg",
+   "/shots/divtracker-5.jpg",
+   "/shots/divtracker-6.jpg",
+   "/shots/divtracker-7.jpg"
+  ],
+  "quartr": [
+   "/shots/quartr-1.jpg",
+   "/shots/quartr-2.jpg",
+   "/shots/quartr-3.jpg",
+   "/shots/quartr-4.jpg",
+   "/shots/quartr-5.jpg",
+   "/shots/quartr-6.jpg",
+   "/shots/quartr-7.jpg",
+   "/shots/quartr-8.jpg",
+   "/shots/quartr-9.jpg",
+   "/shots/quartr-10.jpg"
+  ],
+  "stockedge": [
+   "/shots/stockedge-1.jpg",
+   "/shots/stockedge-2.jpg",
+   "/shots/stockedge-3.jpg",
+   "/shots/stockedge-4.jpg",
+   "/shots/stockedge-5.jpg",
+   "/shots/stockedge-6.jpg",
+   "/shots/stockedge-7.jpg",
+   "/shots/stockedge-8.jpg",
+   "/shots/stockedge-9.jpg"
+  ],
+  "freshbooks": [
+   "/shots/freshbooks-1.jpg",
+   "/shots/freshbooks-2.jpg",
+   "/shots/freshbooks-3.jpg",
+   "/shots/freshbooks-4.jpg",
+   "/shots/freshbooks-5.jpg",
+   "/shots/freshbooks-6.jpg",
+   "/shots/freshbooks-7.jpg"
+  ],
+  "hiveage": [
+   "/shots/hiveage-1.jpg",
+   "/shots/hiveage-2.jpg",
+   "/shots/hiveage-3.jpg",
+   "/shots/hiveage-4.jpg",
+   "/shots/hiveage-5.jpg"
+  ],
+  "billdu": [
+   "/shots/billdu-1.jpg",
+   "/shots/billdu-2.jpg",
+   "/shots/billdu-3.jpg",
+   "/shots/billdu-4.jpg",
+   "/shots/billdu-5.jpg",
+   "/shots/billdu-6.jpg",
+   "/shots/billdu-7.jpg",
+   "/shots/billdu-8.jpg",
+   "/shots/billdu-9.jpg"
+  ],
+  "bookipi": [
+   "/shots/bookipi-1.jpg",
+   "/shots/bookipi-2.jpg",
+   "/shots/bookipi-3.jpg",
+   "/shots/bookipi-4.jpg",
+   "/shots/bookipi-5.jpg",
+   "/shots/bookipi-6.jpg",
+   "/shots/bookipi-7.jpg",
+   "/shots/bookipi-8.jpg",
+   "/shots/bookipi-9.jpg",
+   "/shots/bookipi-10.jpg"
+  ],
+  "invoice-fly": [
+   "/shots/invoice-fly-1.jpg",
+   "/shots/invoice-fly-2.jpg",
+   "/shots/invoice-fly-3.jpg",
+   "/shots/invoice-fly-4.jpg",
+   "/shots/invoice-fly-5.jpg",
+   "/shots/invoice-fly-6.jpg",
+   "/shots/invoice-fly-7.jpg"
+  ],
+  "joist": [
+   "/shots/joist-1.jpg",
+   "/shots/joist-2.jpg",
+   "/shots/joist-3.jpg",
+   "/shots/joist-4.jpg",
+   "/shots/joist-5.jpg",
+   "/shots/joist-6.jpg",
+   "/shots/joist-7.jpg",
+   "/shots/joist-8.jpg",
+   "/shots/joist-9.jpg"
+  ],
+  "refrens": [
+   "/shots/refrens-1.jpg",
+   "/shots/refrens-2.jpg",
+   "/shots/refrens-3.jpg",
+   "/shots/refrens-4.jpg",
+   "/shots/refrens-5.jpg",
+   "/shots/refrens-6.jpg",
+   "/shots/refrens-7.jpg",
+   "/shots/refrens-8.jpg",
+   "/shots/refrens-9.jpg",
+   "/shots/refrens-10.jpg"
+  ],
+  "vyapar": [
+   "/shots/vyapar-1.jpg",
+   "/shots/vyapar-2.jpg",
+   "/shots/vyapar-3.jpg",
+   "/shots/vyapar-4.jpg",
+   "/shots/vyapar-5.jpg",
+   "/shots/vyapar-6.jpg",
+   "/shots/vyapar-7.jpg",
+   "/shots/vyapar-8.jpg"
+  ],
+  "mybillbook": [
+   "/shots/mybillbook-1.jpg",
+   "/shots/mybillbook-2.jpg",
+   "/shots/mybillbook-3.jpg",
+   "/shots/mybillbook-4.jpg",
+   "/shots/mybillbook-5.jpg",
+   "/shots/mybillbook-6.jpg",
+   "/shots/mybillbook-7.jpg"
+  ],
+  "alegra": [
+   "/shots/alegra-1.jpg",
+   "/shots/alegra-2.jpg",
+   "/shots/alegra-3.jpg",
+   "/shots/alegra-4.jpg",
+   "/shots/alegra-5.jpg",
+   "/shots/alegra-6.jpg"
+  ],
+  "fatture-in-cloud": [
+   "/shots/fatture-in-cloud-1.jpg",
+   "/shots/fatture-in-cloud-2.jpg",
+   "/shots/fatture-in-cloud-3.jpg",
+   "/shots/fatture-in-cloud-4.jpg"
+  ],
+  "infakt": [
+   "/shots/infakt-1.jpg",
+   "/shots/infakt-2.jpg",
+   "/shots/infakt-3.jpg",
+   "/shots/infakt-4.jpg",
+   "/shots/infakt-5.jpg",
+   "/shots/infakt-6.jpg",
+   "/shots/infakt-7.jpg",
+   "/shots/infakt-8.jpg",
+   "/shots/infakt-9.jpg",
+   "/shots/infakt-10.jpg"
+  ],
+  "housecall-pro": [
+   "/shots/housecall-pro-1.jpg",
+   "/shots/housecall-pro-2.jpg",
+   "/shots/housecall-pro-3.jpg",
+   "/shots/housecall-pro-4.jpg",
+   "/shots/housecall-pro-5.jpg",
+   "/shots/housecall-pro-6.jpg",
+   "/shots/housecall-pro-7.jpg"
+  ],
+  "cashew": [
+   "/shots/cashew-1.jpg",
+   "/shots/cashew-2.jpg",
+   "/shots/cashew-3.jpg",
+   "/shots/cashew-4.jpg",
+   "/shots/cashew-5.jpg",
+   "/shots/cashew-6.jpg"
+  ],
+  "metamask-2": [
+   "/shots/metamask-2-1.jpg",
+   "/shots/metamask-2-2.jpg",
+   "/shots/metamask-2-3.jpg",
+   "/shots/metamask-2-4.jpg",
+   "/shots/metamask-2-5.jpg",
+   "/shots/metamask-2-6.jpg",
+   "/shots/metamask-2-7.jpg",
+   "/shots/metamask-2-8.jpg",
+   "/shots/metamask-2-9.jpg"
+  ],
+  "paypal": [
+   "/shots/paypal-1.jpg",
+   "/shots/paypal-2.jpg",
+   "/shots/paypal-3.jpg",
+   "/shots/paypal-4.jpg",
+   "/shots/paypal-5.jpg",
+   "/shots/paypal-6.jpg",
+   "/shots/paypal-7.jpg",
+   "/shots/paypal-8.jpg"
+  ],
+  "venmo": [
+   "/shots/venmo-1.jpg",
+   "/shots/venmo-2.jpg",
+   "/shots/venmo-3.jpg",
+   "/shots/venmo-4.jpg",
+   "/shots/venmo-5.jpg",
+   "/shots/venmo-6.jpg",
+   "/shots/venmo-7.jpg",
+   "/shots/venmo-8.jpg",
+   "/shots/venmo-9.jpg"
+  ],
+  "bhim": [
+   "/shots/bhim-1.jpg",
+   "/shots/bhim-2.jpg",
+   "/shots/bhim-3.jpg",
+   "/shots/bhim-4.jpg",
+   "/shots/bhim-5.jpg",
+   "/shots/bhim-6.jpg",
+   "/shots/bhim-7.jpg"
+  ],
+  "skrill": [
+   "/shots/skrill-1.jpg",
+   "/shots/skrill-2.jpg",
+   "/shots/skrill-3.jpg",
+   "/shots/skrill-4.jpg",
+   "/shots/skrill-5.jpg",
+   "/shots/skrill-6.jpg",
+   "/shots/skrill-7.jpg",
+   "/shots/skrill-8.jpg"
+  ],
+  "paysera": [
+   "/shots/paysera-1.jpg",
+   "/shots/paysera-2.jpg",
+   "/shots/paysera-3.jpg",
+   "/shots/paysera-4.jpg",
+   "/shots/paysera-5.jpg",
+   "/shots/paysera-6.jpg"
+  ],
+  "webmoney": [
+   "/shots/webmoney-1.jpg",
+   "/shots/webmoney-2.jpg",
+   "/shots/webmoney-3.jpg",
+   "/shots/webmoney-4.jpg",
+   "/shots/webmoney-5.jpg",
+   "/shots/webmoney-6.jpg"
+  ],
+  "remitly": [
+   "/shots/remitly-1.jpg",
+   "/shots/remitly-2.jpg",
+   "/shots/remitly-3.jpg",
+   "/shots/remitly-4.jpg",
+   "/shots/remitly-5.jpg",
+   "/shots/remitly-6.jpg",
+   "/shots/remitly-7.jpg",
+   "/shots/remitly-8.jpg",
+   "/shots/remitly-9.jpg",
+   "/shots/remitly-10.jpg"
+  ],
+  "worldremit": [
+   "/shots/worldremit-1.jpg",
+   "/shots/worldremit-2.jpg",
+   "/shots/worldremit-3.jpg",
+   "/shots/worldremit-4.jpg",
+   "/shots/worldremit-5.jpg",
+   "/shots/worldremit-6.jpg",
+   "/shots/worldremit-7.jpg"
+  ],
+  "xe-money-transfer": [
+   "/shots/xe-money-transfer-1.jpg",
+   "/shots/xe-money-transfer-2.jpg",
+   "/shots/xe-money-transfer-3.jpg",
+   "/shots/xe-money-transfer-4.jpg",
+   "/shots/xe-money-transfer-5.jpg",
+   "/shots/xe-money-transfer-6.jpg",
+   "/shots/xe-money-transfer-7.jpg",
+   "/shots/xe-money-transfer-8.jpg",
+   "/shots/xe-money-transfer-9.jpg"
+  ],
+  "paysend": [
+   "/shots/paysend-1.jpg",
+   "/shots/paysend-2.jpg",
+   "/shots/paysend-3.jpg",
+   "/shots/paysend-4.jpg",
+   "/shots/paysend-5.jpg",
+   "/shots/paysend-6.jpg"
+  ],
+  "taptap-send": [
+   "/shots/taptap-send-1.jpg",
+   "/shots/taptap-send-2.jpg",
+   "/shots/taptap-send-3.jpg",
+   "/shots/taptap-send-4.jpg",
+   "/shots/taptap-send-5.jpg",
+   "/shots/taptap-send-6.jpg",
+   "/shots/taptap-send-7.jpg",
+   "/shots/taptap-send-8.jpg"
+  ],
+  "sendwave": [
+   "/shots/sendwave-1.jpg",
+   "/shots/sendwave-2.jpg",
+   "/shots/sendwave-3.jpg",
+   "/shots/sendwave-4.jpg",
+   "/shots/sendwave-5.jpg",
+   "/shots/sendwave-6.jpg",
+   "/shots/sendwave-7.jpg"
+  ],
+  "sharemoney": [
+   "/shots/sharemoney-1.jpg",
+   "/shots/sharemoney-2.jpg",
+   "/shots/sharemoney-3.jpg",
+   "/shots/sharemoney-4.jpg",
+   "/shots/sharemoney-5.jpg",
+   "/shots/sharemoney-6.jpg"
+  ],
+  "pangea": [
+   "/shots/pangea-1.jpg",
+   "/shots/pangea-2.jpg",
+   "/shots/pangea-3.jpg",
+   "/shots/pangea-4.jpg",
+   "/shots/pangea-5.jpg",
+   "/shots/pangea-6.jpg",
+   "/shots/pangea-7.jpg",
+   "/shots/pangea-8.jpg"
+  ],
+  "nala": [
+   "/shots/nala-1.jpg",
+   "/shots/nala-2.jpg",
+   "/shots/nala-3.jpg",
+   "/shots/nala-4.jpg",
+   "/shots/nala-5.jpg",
+   "/shots/nala-6.jpg"
+  ],
+  "afriex": [
+   "/shots/afriex-1.jpg",
+   "/shots/afriex-2.jpg",
+   "/shots/afriex-3.jpg",
+   "/shots/afriex-4.jpg",
+   "/shots/afriex-5.jpg",
+   "/shots/afriex-6.jpg",
+   "/shots/afriex-7.jpg",
+   "/shots/afriex-8.jpg"
+  ],
+  "chipper-cash": [
+   "/shots/chipper-cash-1.jpg",
+   "/shots/chipper-cash-2.jpg",
+   "/shots/chipper-cash-3.jpg",
+   "/shots/chipper-cash-4.jpg",
+   "/shots/chipper-cash-5.jpg",
+   "/shots/chipper-cash-6.jpg",
+   "/shots/chipper-cash-7.jpg",
+   "/shots/chipper-cash-8.jpg",
+   "/shots/chipper-cash-9.jpg",
+   "/shots/chipper-cash-10.jpg"
+  ],
+  "wave-mobile-money": [
+   "/shots/wave-mobile-money-1.jpg",
+   "/shots/wave-mobile-money-2.jpg",
+   "/shots/wave-mobile-money-3.jpg",
+   "/shots/wave-mobile-money-4.jpg"
+  ],
+  "koronapay": [
+   "/shots/koronapay-1.jpg",
+   "/shots/koronapay-2.jpg",
+   "/shots/koronapay-3.jpg",
+   "/shots/koronapay-4.jpg"
+  ],
+  "panda-remit": [
+   "/shots/panda-remit-1.jpg",
+   "/shots/panda-remit-2.jpg",
+   "/shots/panda-remit-3.jpg",
+   "/shots/panda-remit-4.jpg",
+   "/shots/panda-remit-5.jpg",
+   "/shots/panda-remit-6.jpg",
+   "/shots/panda-remit-7.jpg",
+   "/shots/panda-remit-8.jpg",
+   "/shots/panda-remit-9.jpg"
+  ],
+  "ding": [
+   "/shots/ding-1.jpg",
+   "/shots/ding-2.jpg",
+   "/shots/ding-3.jpg",
+   "/shots/ding-4.jpg",
+   "/shots/ding-5.jpg",
+   "/shots/ding-6.jpg",
+   "/shots/ding-7.jpg"
+  ],
+  "global66": [
+   "/shots/global66-1.jpg",
+   "/shots/global66-2.jpg",
+   "/shots/global66-3.jpg",
+   "/shots/global66-4.jpg",
+   "/shots/global66-5.jpg",
+   "/shots/global66-6.jpg",
+   "/shots/global66-7.jpg"
+  ],
+  "boss-money": [
+   "/shots/boss-money-1.jpg",
+   "/shots/boss-money-2.jpg",
+   "/shots/boss-money-3.jpg",
+   "/shots/boss-money-4.jpg",
+   "/shots/boss-money-5.jpg",
+   "/shots/boss-money-6.jpg",
+   "/shots/boss-money-7.jpg"
+  ],
+  "felix-pago": [
+   "/shots/felix-pago-1.jpg",
+   "/shots/felix-pago-2.jpg",
+   "/shots/felix-pago-3.jpg",
+   "/shots/felix-pago-4.jpg",
+   "/shots/felix-pago-5.jpg"
+  ],
+  "dash-by-western-union": [
+   "/shots/dash-by-western-union-1.jpg",
+   "/shots/dash-by-western-union-2.jpg",
+   "/shots/dash-by-western-union-3.jpg",
+   "/shots/dash-by-western-union-4.jpg",
+   "/shots/dash-by-western-union-5.jpg",
+   "/shots/dash-by-western-union-6.jpg"
+  ],
+  "opay": [
+   "/shots/opay-1.jpg",
+   "/shots/opay-2.jpg",
+   "/shots/opay-3.jpg",
+   "/shots/opay-4.jpg",
+   "/shots/opay-5.jpg",
+   "/shots/opay-6.jpg",
+   "/shots/opay-7.jpg",
+   "/shots/opay-8.jpg"
+  ],
+  "palmpay": [
+   "/shots/palmpay-1.jpg",
+   "/shots/palmpay-2.jpg",
+   "/shots/palmpay-3.jpg",
+   "/shots/palmpay-4.jpg",
+   "/shots/palmpay-5.jpg",
+   "/shots/palmpay-6.jpg",
+   "/shots/palmpay-7.jpg",
+   "/shots/palmpay-8.jpg"
+  ],
+  "paga": [
+   "/shots/paga-1.jpg",
+   "/shots/paga-2.jpg",
+   "/shots/paga-3.jpg",
+   "/shots/paga-4.jpg",
+   "/shots/paga-5.jpg",
+   "/shots/paga-6.jpg",
+   "/shots/paga-7.jpg",
+   "/shots/paga-8.jpg"
+  ],
+  "easypaisa": [
+   "/shots/easypaisa-1.jpg",
+   "/shots/easypaisa-2.jpg",
+   "/shots/easypaisa-3.jpg",
+   "/shots/easypaisa-4.jpg",
+   "/shots/easypaisa-5.jpg",
+   "/shots/easypaisa-6.jpg",
+   "/shots/easypaisa-7.jpg"
+  ],
+  "gcash": [
+   "/shots/gcash-1.jpg",
+   "/shots/gcash-2.jpg",
+   "/shots/gcash-3.jpg",
+   "/shots/gcash-4.jpg",
+   "/shots/gcash-5.jpg",
+   "/shots/gcash-6.jpg",
+   "/shots/gcash-7.jpg"
+  ],
+  "e-money": [
+   "/shots/e-money-1.jpg",
+   "/shots/e-money-2.jpg",
+   "/shots/e-money-3.jpg",
+   "/shots/e-money-4.jpg",
+   "/shots/e-money-5.jpg",
+   "/shots/e-money-6.jpg",
+   "/shots/e-money-7.jpg",
+   "/shots/e-money-8.jpg",
+   "/shots/e-money-9.jpg"
+  ],
+  "touch-n-go-ewallet": [
+   "/shots/touch-n-go-ewallet-1.jpg",
+   "/shots/touch-n-go-ewallet-2.jpg",
+   "/shots/touch-n-go-ewallet-3.jpg",
+   "/shots/touch-n-go-ewallet-4.jpg",
+   "/shots/touch-n-go-ewallet-5.jpg",
+   "/shots/touch-n-go-ewallet-6.jpg"
+  ],
+  "boost": [
+   "/shots/boost-1.jpg",
+   "/shots/boost-2.jpg",
+   "/shots/boost-3.jpg",
+   "/shots/boost-4.jpg",
+   "/shots/boost-5.jpg",
+   "/shots/boost-6.jpg",
+   "/shots/boost-7.jpg",
+   "/shots/boost-8.jpg",
+   "/shots/boost-9.jpg"
+  ],
+  "gopay": [
+   "/shots/gopay-1.jpg",
+   "/shots/gopay-2.jpg",
+   "/shots/gopay-3.jpg",
+   "/shots/gopay-4.jpg",
+   "/shots/gopay-5.jpg",
+   "/shots/gopay-6.jpg",
+   "/shots/gopay-7.jpg",
+   "/shots/gopay-8.jpg"
+  ],
+  "ovo": [
+   "/shots/ovo-1.jpg",
+   "/shots/ovo-2.jpg",
+   "/shots/ovo-3.jpg",
+   "/shots/ovo-4.jpg",
+   "/shots/ovo-5.jpg",
+   "/shots/ovo-6.jpg",
+   "/shots/ovo-7.jpg"
+  ],
+  "dana": [
+   "/shots/dana-1.jpg",
+   "/shots/dana-2.jpg",
+   "/shots/dana-3.jpg",
+   "/shots/dana-4.jpg",
+   "/shots/dana-5.jpg",
+   "/shots/dana-6.jpg",
+   "/shots/dana-7.jpg"
+  ],
+  "linkaja": [
+   "/shots/linkaja-1.jpg",
+   "/shots/linkaja-2.jpg",
+   "/shots/linkaja-3.jpg",
+   "/shots/linkaja-4.jpg",
+   "/shots/linkaja-5.jpg",
+   "/shots/linkaja-6.jpg",
+   "/shots/linkaja-7.jpg",
+   "/shots/linkaja-8.jpg"
+  ],
+  "shopeepay": [
+   "/shots/shopeepay-1.jpg",
+   "/shots/shopeepay-2.jpg",
+   "/shots/shopeepay-3.jpg",
+   "/shots/shopeepay-4.jpg",
+   "/shots/shopeepay-5.jpg",
+   "/shots/shopeepay-6.jpg",
+   "/shots/shopeepay-7.jpg",
+   "/shots/shopeepay-8.jpg"
+  ],
+  "momo": [
+   "/shots/momo-1.jpg",
+   "/shots/momo-2.jpg",
+   "/shots/momo-3.jpg",
+   "/shots/momo-4.jpg",
+   "/shots/momo-5.jpg",
+   "/shots/momo-6.jpg",
+   "/shots/momo-7.jpg",
+   "/shots/momo-8.jpg",
+   "/shots/momo-9.jpg"
+  ],
+  "zalopay": [
+   "/shots/zalopay-1.jpg",
+   "/shots/zalopay-2.jpg",
+   "/shots/zalopay-3.jpg",
+   "/shots/zalopay-4.jpg",
+   "/shots/zalopay-5.jpg",
+   "/shots/zalopay-6.jpg"
+  ],
+  "paypay": [
+   "/shots/paypay-1.jpg",
+   "/shots/paypay-2.jpg",
+   "/shots/paypay-3.jpg",
+   "/shots/paypay-4.jpg",
+   "/shots/paypay-5.jpg",
+   "/shots/paypay-6.jpg",
+   "/shots/paypay-7.jpg"
+  ],
+  "kakao-pay": [
+   "/shots/kakao-pay-1.jpg",
+   "/shots/kakao-pay-2.jpg",
+   "/shots/kakao-pay-3.jpg",
+   "/shots/kakao-pay-4.jpg",
+   "/shots/kakao-pay-5.jpg",
+   "/shots/kakao-pay-6.jpg",
+   "/shots/kakao-pay-7.jpg",
+   "/shots/kakao-pay-8.jpg"
+  ],
+  "naver-pay": [
+   "/shots/naver-pay-1.jpg",
+   "/shots/naver-pay-2.jpg",
+   "/shots/naver-pay-3.jpg",
+   "/shots/naver-pay-4.jpg",
+   "/shots/naver-pay-5.jpg",
+   "/shots/naver-pay-6.jpg",
+   "/shots/naver-pay-7.jpg",
+   "/shots/naver-pay-8.jpg",
+   "/shots/naver-pay-9.jpg",
+   "/shots/naver-pay-10.jpg"
+  ],
+  "toss": [
+   "/shots/toss-1.jpg",
+   "/shots/toss-2.jpg",
+   "/shots/toss-3.jpg",
+   "/shots/toss-4.jpg",
+   "/shots/toss-5.jpg",
+   "/shots/toss-6.jpg"
+  ],
+  "mercado-pago": [
+   "/shots/mercado-pago-1.jpg",
+   "/shots/mercado-pago-2.jpg",
+   "/shots/mercado-pago-3.jpg",
+   "/shots/mercado-pago-4.jpg",
+   "/shots/mercado-pago-5.jpg",
+   "/shots/mercado-pago-6.jpg",
+   "/shots/mercado-pago-7.jpg",
+   "/shots/mercado-pago-8.jpg",
+   "/shots/mercado-pago-9.jpg"
+  ],
+  "picpay": [
+   "/shots/picpay-1.jpg",
+   "/shots/picpay-2.jpg",
+   "/shots/picpay-3.jpg",
+   "/shots/picpay-4.jpg",
+   "/shots/picpay-5.jpg",
+   "/shots/picpay-6.jpg",
+   "/shots/picpay-7.jpg"
+  ],
+  "yape": [
+   "/shots/yape-1.jpg",
+   "/shots/yape-2.jpg",
+   "/shots/yape-3.jpg"
+  ],
+  "modo": [
+   "/shots/modo-1.jpg",
+   "/shots/modo-2.jpg",
+   "/shots/modo-3.jpg",
+   "/shots/modo-4.jpg",
+   "/shots/modo-5.jpg",
+   "/shots/modo-6.jpg",
+   "/shots/modo-7.jpg",
+   "/shots/modo-8.jpg",
+   "/shots/modo-9.jpg"
+  ],
+  "papara": [
+   "/shots/papara-1.jpg",
+   "/shots/papara-2.jpg",
+   "/shots/papara-3.jpg",
+   "/shots/papara-4.jpg",
+   "/shots/papara-5.jpg",
+   "/shots/papara-6.jpg",
+   "/shots/papara-7.jpg",
+   "/shots/papara-8.jpg",
+   "/shots/papara-9.jpg",
+   "/shots/papara-10.jpg"
+  ],
+  "swish": [
+   "/shots/swish-1.jpg",
+   "/shots/swish-2.jpg",
+   "/shots/swish-3.jpg",
+   "/shots/swish-4.jpg",
+   "/shots/swish-5.jpg",
+   "/shots/swish-6.jpg"
+  ],
+  "twint": [
+   "/shots/twint-1.jpg",
+   "/shots/twint-2.jpg",
+   "/shots/twint-3.jpg",
+   "/shots/twint-4.jpg",
+   "/shots/twint-5.jpg"
+  ],
+  "vipps": [
+   "/shots/vipps-1.jpg",
+   "/shots/vipps-2.jpg",
+   "/shots/vipps-3.jpg",
+   "/shots/vipps-4.jpg",
+   "/shots/vipps-5.jpg",
+   "/shots/vipps-6.jpg",
+   "/shots/vipps-7.jpg",
+   "/shots/vipps-8.jpg",
+   "/shots/vipps-9.jpg"
+  ],
+  "mobilepay": [
+   "/shots/mobilepay-1.jpg",
+   "/shots/mobilepay-2.jpg",
+   "/shots/mobilepay-3.jpg",
+   "/shots/mobilepay-4.jpg",
+   "/shots/mobilepay-5.jpg",
+   "/shots/mobilepay-6.jpg",
+   "/shots/mobilepay-7.jpg",
+   "/shots/mobilepay-8.jpg",
+   "/shots/mobilepay-9.jpg"
+  ],
+  "wero": [
+   "/shots/wero-1.jpg",
+   "/shots/wero-2.jpg",
+   "/shots/wero-3.jpg",
+   "/shots/wero-4.jpg",
+   "/shots/wero-5.jpg",
+   "/shots/wero-6.jpg"
+  ],
+  "lydia": [
+   "/shots/lydia-1.jpg",
+   "/shots/lydia-2.jpg",
+   "/shots/lydia-3.jpg",
+   "/shots/lydia-4.jpg",
+   "/shots/lydia-5.jpg",
+   "/shots/lydia-6.jpg",
+   "/shots/lydia-7.jpg",
+   "/shots/lydia-8.jpg"
+  ],
+  "beem": [
+   "/shots/beem-1.jpg",
+   "/shots/beem-2.jpg",
+   "/shots/beem-3.jpg",
+   "/shots/beem-4.jpg",
+   "/shots/beem-5.jpg",
+   "/shots/beem-6.jpg"
+  ],
+  "rippling": [
+   "/shots/rippling-1.jpg",
+   "/shots/rippling-2.jpg",
+   "/shots/rippling-3.jpg",
+   "/shots/rippling-4.jpg",
+   "/shots/rippling-5.jpg",
+   "/shots/rippling-6.jpg"
+  ],
+  "ukg": [
+   "/shots/ukg-1.jpg",
+   "/shots/ukg-2.jpg",
+   "/shots/ukg-3.jpg",
+   "/shots/ukg-4.jpg",
+   "/shots/ukg-5.jpg",
+   "/shots/ukg-6.jpg",
+   "/shots/ukg-7.jpg"
+  ],
+  "dayforce": [
+   "/shots/dayforce-1.jpg",
+   "/shots/dayforce-2.jpg",
+   "/shots/dayforce-3.jpg",
+   "/shots/dayforce-4.jpg",
+   "/shots/dayforce-5.jpg",
+   "/shots/dayforce-6.jpg",
+   "/shots/dayforce-7.jpg",
+   "/shots/dayforce-8.jpg",
+   "/shots/dayforce-9.jpg"
+  ],
+  "sap-successfactors": [
+   "/shots/sap-successfactors-1.jpg",
+   "/shots/sap-successfactors-2.jpg",
+   "/shots/sap-successfactors-3.jpg",
+   "/shots/sap-successfactors-4.jpg",
+   "/shots/sap-successfactors-5.jpg",
+   "/shots/sap-successfactors-6.jpg",
+   "/shots/sap-successfactors-7.jpg",
+   "/shots/sap-successfactors-8.jpg",
+   "/shots/sap-successfactors-9.jpg",
+   "/shots/sap-successfactors-10.jpg"
+  ],
+  "bamboohr": [
+   "/shots/bamboohr-1.jpg",
+   "/shots/bamboohr-2.jpg",
+   "/shots/bamboohr-3.jpg",
+   "/shots/bamboohr-4.jpg",
+   "/shots/bamboohr-5.jpg",
+   "/shots/bamboohr-6.jpg",
+   "/shots/bamboohr-7.jpg",
+   "/shots/bamboohr-8.jpg",
+   "/shots/bamboohr-9.jpg"
+  ],
+  "namely": [
+   "/shots/namely-1.jpg",
+   "/shots/namely-2.jpg",
+   "/shots/namely-3.jpg",
+   "/shots/namely-4.jpg",
+   "/shots/namely-5.jpg",
+   "/shots/namely-6.jpg"
+  ],
+  "isolved-hcm": [
+   "/shots/isolved-hcm-1.jpg",
+   "/shots/isolved-hcm-2.jpg",
+   "/shots/isolved-hcm-3.jpg",
+   "/shots/isolved-hcm-4.jpg",
+   "/shots/isolved-hcm-5.jpg"
+  ],
+  "aps-payroll": [
+   "/shots/aps-payroll-1.jpg",
+   "/shots/aps-payroll-2.jpg",
+   "/shots/aps-payroll-3.jpg",
+   "/shots/aps-payroll-4.jpg",
+   "/shots/aps-payroll-5.jpg",
+   "/shots/aps-payroll-6.jpg",
+   "/shots/aps-payroll-7.jpg",
+   "/shots/aps-payroll-8.jpg"
+  ],
+  "viventium": [
+   "/shots/viventium-1.jpg",
+   "/shots/viventium-2.jpg",
+   "/shots/viventium-3.jpg",
+   "/shots/viventium-4.jpg"
+  ],
+  "roll-by-adp": [
+   "/shots/roll-by-adp-1.jpg",
+   "/shots/roll-by-adp-2.jpg",
+   "/shots/roll-by-adp-3.jpg",
+   "/shots/roll-by-adp-4.jpg",
+   "/shots/roll-by-adp-5.jpg",
+   "/shots/roll-by-adp-6.jpg"
+  ],
+  "greythr": [
+   "/shots/greythr-1.jpg",
+   "/shots/greythr-2.jpg",
+   "/shots/greythr-3.jpg",
+   "/shots/greythr-4.jpg",
+   "/shots/greythr-5.jpg",
+   "/shots/greythr-6.jpg",
+   "/shots/greythr-7.jpg"
+  ],
+  "keka": [
+   "/shots/keka-1.jpg",
+   "/shots/keka-2.jpg",
+   "/shots/keka-3.jpg",
+   "/shots/keka-4.jpg",
+   "/shots/keka-5.jpg",
+   "/shots/keka-6.jpg",
+   "/shots/keka-7.jpg",
+   "/shots/keka-8.jpg",
+   "/shots/keka-9.jpg"
+  ],
+  "darwinbox": [
+   "/shots/darwinbox-1.jpg",
+   "/shots/darwinbox-2.jpg",
+   "/shots/darwinbox-3.jpg",
+   "/shots/darwinbox-4.jpg",
+   "/shots/darwinbox-5.jpg",
+   "/shots/darwinbox-6.jpg",
+   "/shots/darwinbox-7.jpg",
+   "/shots/darwinbox-8.jpg",
+   "/shots/darwinbox-9.jpg",
+   "/shots/darwinbox-10.jpg"
+  ],
+  "hrone": [
+   "/shots/hrone-1.jpg",
+   "/shots/hrone-2.jpg",
+   "/shots/hrone-3.jpg",
+   "/shots/hrone-4.jpg",
+   "/shots/hrone-5.jpg"
+  ],
+  "zinghr": [
+   "/shots/zinghr-1.jpg",
+   "/shots/zinghr-2.jpg",
+   "/shots/zinghr-3.jpg",
+   "/shots/zinghr-4.jpg",
+   "/shots/zinghr-5.jpg",
+   "/shots/zinghr-6.jpg",
+   "/shots/zinghr-7.jpg",
+   "/shots/zinghr-8.jpg"
+  ],
+  "factohr": [
+   "/shots/factohr-1.jpg",
+   "/shots/factohr-2.jpg",
+   "/shots/factohr-3.jpg",
+   "/shots/factohr-4.jpg",
+   "/shots/factohr-5.jpg",
+   "/shots/factohr-6.jpg",
+   "/shots/factohr-7.jpg",
+   "/shots/factohr-8.jpg"
+  ],
+  "payboy": [
+   "/shots/payboy-1.jpg",
+   "/shots/payboy-2.jpg",
+   "/shots/payboy-3.jpg",
+   "/shots/payboy-4.jpg",
+   "/shots/payboy-5.jpg",
+   "/shots/payboy-6.jpg",
+   "/shots/payboy-7.jpg",
+   "/shots/payboy-8.jpg"
+  ],
+  "justlogin": [
+   "/shots/justlogin-1.jpg",
+   "/shots/justlogin-2.jpg",
+   "/shots/justlogin-3.jpg",
+   "/shots/justlogin-4.jpg"
+  ],
+  "zenhr": [
+   "/shots/zenhr-1.jpg",
+   "/shots/zenhr-2.jpg",
+   "/shots/zenhr-3.jpg",
+   "/shots/zenhr-4.jpg",
+   "/shots/zenhr-5.jpg",
+   "/shots/zenhr-6.jpg",
+   "/shots/zenhr-7.jpg",
+   "/shots/zenhr-8.jpg",
+   "/shots/zenhr-9.jpg",
+   "/shots/zenhr-10.jpg"
+  ],
+  "menaitech": [
+   "/shots/menaitech-1.jpg",
+   "/shots/menaitech-2.jpg",
+   "/shots/menaitech-3.jpg",
+   "/shots/menaitech-4.jpg",
+   "/shots/menaitech-5.jpg",
+   "/shots/menaitech-6.jpg",
+   "/shots/menaitech-7.jpg",
+   "/shots/menaitech-8.jpg",
+   "/shots/menaitech-9.jpg",
+   "/shots/menaitech-10.jpg"
+  ],
+  "jisr": [
+   "/shots/jisr-1.jpg",
+   "/shots/jisr-2.jpg",
+   "/shots/jisr-3.jpg"
+  ],
+  "smarthcm": [
+   "/shots/smarthcm-1.jpg",
+   "/shots/smarthcm-2.jpg",
+   "/shots/smarthcm-3.jpg",
+   "/shots/smarthcm-4.jpg",
+   "/shots/smarthcm-5.jpg"
+  ],
+  "employment-hero": [
+   "/shots/employment-hero-1.jpg",
+   "/shots/employment-hero-2.jpg",
+   "/shots/employment-hero-3.jpg",
+   "/shots/employment-hero-4.jpg",
+   "/shots/employment-hero-5.jpg"
+  ],
+  "tanda": [
+   "/shots/tanda-1.jpg",
+   "/shots/tanda-2.jpg",
+   "/shots/tanda-3.jpg",
+   "/shots/tanda-4.jpg",
+   "/shots/tanda-5.jpg",
+   "/shots/tanda-6.jpg",
+   "/shots/tanda-7.jpg"
+  ],
+  "rentredi": [
+   "/shots/rentredi-1.jpg",
+   "/shots/rentredi-2.jpg",
+   "/shots/rentredi-3.jpg",
+   "/shots/rentredi-4.jpg",
+   "/shots/rentredi-5.jpg",
+   "/shots/rentredi-6.jpg",
+   "/shots/rentredi-7.jpg",
+   "/shots/rentredi-8.jpg",
+   "/shots/rentredi-9.jpg",
+   "/shots/rentredi-10.jpg"
+  ],
+  "turbotenant": [
+   "/shots/turbotenant-1.jpg",
+   "/shots/turbotenant-2.jpg",
+   "/shots/turbotenant-3.jpg",
+   "/shots/turbotenant-4.jpg",
+   "/shots/turbotenant-5.jpg",
+   "/shots/turbotenant-6.jpg",
+   "/shots/turbotenant-7.jpg",
+   "/shots/turbotenant-8.jpg",
+   "/shots/turbotenant-9.jpg",
+   "/shots/turbotenant-10.jpg"
+  ],
+  "entrata": [
+   "/shots/entrata-1.jpg",
+   "/shots/entrata-2.jpg",
+   "/shots/entrata-3.jpg",
+   "/shots/entrata-4.jpg",
+   "/shots/entrata-5.jpg",
+   "/shots/entrata-6.jpg"
+  ],
+  "domuso": [
+   "/shots/domuso-1.jpg",
+   "/shots/domuso-2.jpg",
+   "/shots/domuso-3.jpg",
+   "/shots/domuso-4.jpg"
+  ],
+  "bilt-rewards": [
+   "/shots/bilt-rewards-1.jpg",
+   "/shots/bilt-rewards-2.jpg",
+   "/shots/bilt-rewards-3.jpg"
+  ],
+  "flex": [
+   "/shots/flex-1.jpg",
+   "/shots/flex-2.jpg",
+   "/shots/flex-3.jpg",
+   "/shots/flex-4.jpg",
+   "/shots/flex-5.jpg",
+   "/shots/flex-6.jpg",
+   "/shots/flex-7.jpg",
+   "/shots/flex-8.jpg"
+  ],
+  "boom": [
+   "/shots/boom-1.jpg",
+   "/shots/boom-2.jpg",
+   "/shots/boom-3.jpg",
+   "/shots/boom-4.jpg"
+  ],
+  "fundrise": [
+   "/shots/fundrise-1.jpg",
+   "/shots/fundrise-2.jpg",
+   "/shots/fundrise-3.jpg",
+   "/shots/fundrise-4.jpg",
+   "/shots/fundrise-5.jpg",
+   "/shots/fundrise-6.jpg",
+   "/shots/fundrise-7.jpg",
+   "/shots/fundrise-8.jpg"
+  ],
+  "arrived": [
+   "/shots/arrived-1.jpg",
+   "/shots/arrived-2.jpg",
+   "/shots/arrived-3.jpg",
+   "/shots/arrived-4.jpg",
+   "/shots/arrived-5.jpg",
+   "/shots/arrived-6.jpg",
+   "/shots/arrived-7.jpg"
+  ],
+  "groundfloor": [
+   "/shots/groundfloor-1.jpg",
+   "/shots/groundfloor-2.jpg",
+   "/shots/groundfloor-3.jpg",
+   "/shots/groundfloor-4.jpg"
+  ],
+  "ark7": [
+   "/shots/ark7-1.jpg",
+   "/shots/ark7-2.jpg",
+   "/shots/ark7-3.jpg",
+   "/shots/ark7-4.jpg",
+   "/shots/ark7-5.jpg",
+   "/shots/ark7-6.jpg",
+   "/shots/ark7-7.jpg",
+   "/shots/ark7-8.jpg",
+   "/shots/ark7-9.jpg"
+  ],
+  "dealcheck": [
+   "/shots/dealcheck-1.jpg",
+   "/shots/dealcheck-2.jpg",
+   "/shots/dealcheck-3.jpg",
+   "/shots/dealcheck-4.jpg",
+   "/shots/dealcheck-5.jpg",
+   "/shots/dealcheck-6.jpg",
+   "/shots/dealcheck-7.jpg"
+  ],
+  "ibotta": [
+   "/shots/ibotta-1.jpg",
+   "/shots/ibotta-2.jpg",
+   "/shots/ibotta-3.jpg",
+   "/shots/ibotta-4.jpg",
+   "/shots/ibotta-5.jpg",
+   "/shots/ibotta-6.jpg"
+  ],
+  "receipt-hog": [
+   "/shots/receipt-hog-1.jpg",
+   "/shots/receipt-hog-2.jpg",
+   "/shots/receipt-hog-3.jpg",
+   "/shots/receipt-hog-4.jpg",
+   "/shots/receipt-hog-5.jpg",
+   "/shots/receipt-hog-6.jpg",
+   "/shots/receipt-hog-7.jpg",
+   "/shots/receipt-hog-8.jpg",
+   "/shots/receipt-hog-9.jpg"
+  ],
+  "receipt-pal": [
+   "/shots/receipt-pal-1.jpg",
+   "/shots/receipt-pal-2.jpg",
+   "/shots/receipt-pal-3.jpg",
+   "/shots/receipt-pal-4.jpg",
+   "/shots/receipt-pal-5.jpg",
+   "/shots/receipt-pal-6.jpg",
+   "/shots/receipt-pal-7.jpg",
+   "/shots/receipt-pal-8.jpg"
+  ],
+  "coinout": [
+   "/shots/coinout-1.jpg",
+   "/shots/coinout-2.jpg",
+   "/shots/coinout-3.jpg",
+   "/shots/coinout-4.jpg",
+   "/shots/coinout-5.jpg",
+   "/shots/coinout-6.jpg",
+   "/shots/coinout-7.jpg",
+   "/shots/coinout-8.jpg",
+   "/shots/coinout-9.jpg"
+  ],
+  "checkout-51": [
+   "/shots/checkout-51-1.jpg",
+   "/shots/checkout-51-2.jpg",
+   "/shots/checkout-51-3.jpg",
+   "/shots/checkout-51-4.jpg",
+   "/shots/checkout-51-5.jpg",
+   "/shots/checkout-51-6.jpg",
+   "/shots/checkout-51-7.jpg",
+   "/shots/checkout-51-8.jpg"
+  ],
+  "swagbucks": [
+   "/shots/swagbucks-1.jpg",
+   "/shots/swagbucks-2.jpg",
+   "/shots/swagbucks-3.jpg",
+   "/shots/swagbucks-4.jpg",
+   "/shots/swagbucks-5.jpg",
+   "/shots/swagbucks-6.jpg"
+  ],
+  "ncpmobile": [
+   "/shots/ncpmobile-1.jpg",
+   "/shots/ncpmobile-2.jpg",
+   "/shots/ncpmobile-3.jpg",
+   "/shots/ncpmobile-4.jpg",
+   "/shots/ncpmobile-5.jpg",
+   "/shots/ncpmobile-6.jpg",
+   "/shots/ncpmobile-7.jpg"
+  ],
+  "inkind": [
+   "/shots/inkind-1.jpg",
+   "/shots/inkind-2.jpg",
+   "/shots/inkind-3.jpg",
+   "/shots/inkind-4.jpg",
+   "/shots/inkind-5.jpg",
+   "/shots/inkind-6.jpg"
+  ],
+  "fluz": [
+   "/shots/fluz-1.jpg",
+   "/shots/fluz-2.jpg",
+   "/shots/fluz-3.jpg",
+   "/shots/fluz-4.jpg",
+   "/shots/fluz-5.jpg",
+   "/shots/fluz-6.jpg"
+  ],
+  "rakuten-rewards": [
+   "/shots/rakuten-rewards-1.jpg",
+   "/shots/rakuten-rewards-2.jpg",
+   "/shots/rakuten-rewards-3.jpg",
+   "/shots/rakuten-rewards-4.jpg",
+   "/shots/rakuten-rewards-5.jpg",
+   "/shots/rakuten-rewards-6.jpg",
+   "/shots/rakuten-rewards-7.jpg",
+   "/shots/rakuten-rewards-8.jpg"
+  ],
+  "topcashback": [
+   "/shots/topcashback-1.jpg",
+   "/shots/topcashback-2.jpg",
+   "/shots/topcashback-3.jpg",
+   "/shots/topcashback-4.jpg",
+   "/shots/topcashback-5.jpg",
+   "/shots/topcashback-6.jpg"
+  ],
+  "befrugal": [
+   "/shots/befrugal-1.jpg",
+   "/shots/befrugal-2.jpg",
+   "/shots/befrugal-3.jpg",
+   "/shots/befrugal-4.jpg",
+   "/shots/befrugal-5.jpg",
+   "/shots/befrugal-6.jpg",
+   "/shots/befrugal-7.jpg"
+  ],
+  "couponcabin": [
+   "/shots/couponcabin-1.jpg",
+   "/shots/couponcabin-2.jpg",
+   "/shots/couponcabin-3.jpg"
+  ],
+  "retailmenot": [
+   "/shots/retailmenot-1.jpg",
+   "/shots/retailmenot-2.jpg",
+   "/shots/retailmenot-3.jpg",
+   "/shots/retailmenot-4.jpg",
+   "/shots/retailmenot-5.jpg",
+   "/shots/retailmenot-6.jpg",
+   "/shots/retailmenot-7.jpg",
+   "/shots/retailmenot-8.jpg"
+  ],
+  "quidco": [
+   "/shots/quidco-1.jpg",
+   "/shots/quidco-2.jpg",
+   "/shots/quidco-3.jpg",
+   "/shots/quidco-4.jpg",
+   "/shots/quidco-5.jpg"
+  ],
+  "airtime-rewards": [
+   "/shots/airtime-rewards-1.jpg",
+   "/shots/airtime-rewards-2.jpg",
+   "/shots/airtime-rewards-3.jpg",
+   "/shots/airtime-rewards-4.jpg",
+   "/shots/airtime-rewards-5.jpg",
+   "/shots/airtime-rewards-6.jpg",
+   "/shots/airtime-rewards-7.jpg"
+  ],
+  "jamdoughnut": [
+   "/shots/jamdoughnut-1.jpg",
+   "/shots/jamdoughnut-2.jpg",
+   "/shots/jamdoughnut-3.jpg",
+   "/shots/jamdoughnut-4.jpg",
+   "/shots/jamdoughnut-5.jpg",
+   "/shots/jamdoughnut-6.jpg",
+   "/shots/jamdoughnut-7.jpg",
+   "/shots/jamdoughnut-8.jpg"
+  ],
+  "cheddar": [
+   "/shots/cheddar-1.jpg",
+   "/shots/cheddar-2.jpg",
+   "/shots/cheddar-3.jpg",
+   "/shots/cheddar-4.jpg",
+   "/shots/cheddar-5.jpg",
+   "/shots/cheddar-6.jpg",
+   "/shots/cheddar-7.jpg"
+  ],
+  "easyfundraising": [
+   "/shots/easyfundraising-1.jpg",
+   "/shots/easyfundraising-2.jpg",
+   "/shots/easyfundraising-3.jpg",
+   "/shots/easyfundraising-4.jpg",
+   "/shots/easyfundraising-5.jpg",
+   "/shots/easyfundraising-6.jpg",
+   "/shots/easyfundraising-7.jpg",
+   "/shots/easyfundraising-8.jpg",
+   "/shots/easyfundraising-9.jpg"
+  ],
+  "weshop": [
+   "/shots/weshop-1.jpg",
+   "/shots/weshop-2.jpg",
+   "/shots/weshop-3.jpg",
+   "/shots/weshop-4.jpg",
+   "/shots/weshop-5.jpg",
+   "/shots/weshop-6.jpg"
+  ],
+  "shoppix": [
+   "/shots/shoppix-1.jpg",
+   "/shots/shoppix-2.jpg",
+   "/shots/shoppix-3.jpg",
+   "/shots/shoppix-4.jpg",
+   "/shots/shoppix-5.jpg"
+  ],
+  "joko": [
+   "/shots/joko-1.jpg",
+   "/shots/joko-2.jpg",
+   "/shots/joko-3.jpg",
+   "/shots/joko-4.jpg",
+   "/shots/joko-5.jpg",
+   "/shots/joko-6.jpg",
+   "/shots/joko-7.jpg",
+   "/shots/joko-8.jpg",
+   "/shots/joko-9.jpg",
+   "/shots/joko-10.jpg"
+  ],
+  "igraal": [
+   "/shots/igraal-1.jpg",
+   "/shots/igraal-2.jpg",
+   "/shots/igraal-3.jpg",
+   "/shots/igraal-4.jpg",
+   "/shots/igraal-5.jpg",
+   "/shots/igraal-6.jpg",
+   "/shots/igraal-7.jpg",
+   "/shots/igraal-8.jpg"
+  ],
+  "poulpeo": [
+   "/shots/poulpeo-1.jpg",
+   "/shots/poulpeo-2.jpg",
+   "/shots/poulpeo-3.jpg",
+   "/shots/poulpeo-4.jpg",
+   "/shots/poulpeo-5.jpg",
+   "/shots/poulpeo-6.jpg",
+   "/shots/poulpeo-7.jpg"
+  ],
+  "shoop": [
+   "/shots/shoop-1.jpg",
+   "/shots/shoop-2.jpg",
+   "/shots/shoop-3.jpg",
+   "/shots/shoop-4.jpg",
+   "/shots/shoop-5.jpg",
+   "/shots/shoop-6.jpg",
+   "/shots/shoop-7.jpg",
+   "/shots/shoop-8.jpg"
+  ],
+  "mliuz": [
+   "/shots/mliuz-1.jpg",
+   "/shots/mliuz-2.jpg",
+   "/shots/mliuz-3.jpg",
+   "/shots/mliuz-4.jpg",
+   "/shots/mliuz-5.jpg",
+   "/shots/mliuz-6.jpg"
+  ],
+  "cuponomia": [
+   "/shots/cuponomia-1.jpg",
+   "/shots/cuponomia-2.jpg",
+   "/shots/cuponomia-3.jpg",
+   "/shots/cuponomia-4.jpg",
+   "/shots/cuponomia-5.jpg",
+   "/shots/cuponomia-6.jpg",
+   "/shots/cuponomia-7.jpg"
+  ],
+  "pc-optimum": [
+   "/shots/pc-optimum-1.jpg",
+   "/shots/pc-optimum-2.jpg",
+   "/shots/pc-optimum-3.jpg",
+   "/shots/pc-optimum-4.jpg",
+   "/shots/pc-optimum-5.jpg",
+   "/shots/pc-optimum-6.jpg"
+  ],
+  "shopback": [
+   "/shots/shopback-1.jpg",
+   "/shots/shopback-2.jpg",
+   "/shots/shopback-3.jpg",
+   "/shots/shopback-4.jpg",
+   "/shots/shopback-5.jpg",
+   "/shots/shopback-6.jpg",
+   "/shots/shopback-7.jpg",
+   "/shots/shopback-8.jpg"
+  ],
+  "cashkaro": [
+   "/shots/cashkaro-1.jpg",
+   "/shots/cashkaro-2.jpg",
+   "/shots/cashkaro-3.jpg",
+   "/shots/cashkaro-4.jpg",
+   "/shots/cashkaro-5.jpg",
+   "/shots/cashkaro-6.jpg",
+   "/shots/cashkaro-7.jpg",
+   "/shots/cashkaro-8.jpg"
+  ],
+  "magicpin": [
+   "/shots/magicpin-1.jpg",
+   "/shots/magicpin-2.jpg",
+   "/shots/magicpin-3.jpg",
+   "/shots/magicpin-4.jpg",
+   "/shots/magicpin-5.jpg",
+   "/shots/magicpin-6.jpg",
+   "/shots/magicpin-7.jpg",
+   "/shots/magicpin-8.jpg",
+   "/shots/magicpin-9.jpg"
+  ],
+  "moppy": [
+   "/shots/moppy-1.jpg",
+   "/shots/moppy-2.jpg",
+   "/shots/moppy-3.jpg",
+   "/shots/moppy-4.jpg",
+   "/shots/moppy-5.jpg",
+   "/shots/moppy-6.jpg",
+   "/shots/moppy-7.jpg",
+   "/shots/moppy-8.jpg"
+  ],
+  "receiptjar": [
+   "/shots/receiptjar-1.jpg",
+   "/shots/receiptjar-2.jpg",
+   "/shots/receiptjar-3.jpg",
+   "/shots/receiptjar-4.jpg",
+   "/shots/receiptjar-5.jpg",
+   "/shots/receiptjar-6.jpg"
+  ],
+  "fold": [
+   "/shots/fold-1.jpg",
+   "/shots/fold-2.jpg",
+   "/shots/fold-3.jpg",
+   "/shots/fold-4.jpg",
+   "/shots/fold-5.jpg",
+   "/shots/fold-6.jpg",
+   "/shots/fold-7.jpg",
+   "/shots/fold-8.jpg"
+  ],
+  "paypal-honey": [
+   "/shots/paypal-honey-1.jpg",
+   "/shots/paypal-honey-2.jpg",
+   "/shots/paypal-honey-3.jpg",
+   "/shots/paypal-honey-4.jpg",
+   "/shots/paypal-honey-5.jpg",
+   "/shots/paypal-honey-6.jpg"
+  ],
+  "sparkreceipt": [
+   "/shots/sparkreceipt-1.jpg",
+   "/shots/sparkreceipt-2.jpg",
+   "/shots/sparkreceipt-3.jpg",
+   "/shots/sparkreceipt-4.jpg",
+   "/shots/sparkreceipt-5.jpg",
+   "/shots/sparkreceipt-6.jpg",
+   "/shots/sparkreceipt-7.jpg",
+   "/shots/sparkreceipt-8.jpg"
+  ],
+  "smart-receipts": [
+   "/shots/smart-receipts-1.jpg",
+   "/shots/smart-receipts-2.jpg",
+   "/shots/smart-receipts-3.jpg",
+   "/shots/smart-receipts-4.jpg",
+   "/shots/smart-receipts-5.jpg",
+   "/shots/smart-receipts-6.jpg",
+   "/shots/smart-receipts-7.jpg",
+   "/shots/smart-receipts-8.jpg"
+  ],
+  "banco-itau": [
+   "/shots/banco-itau-1.jpg",
+   "/shots/banco-itau-2.jpg",
+   "/shots/banco-itau-3.jpg",
+   "/shots/banco-itau-4.jpg",
+   "/shots/banco-itau-5.jpg",
+   "/shots/banco-itau-6.jpg",
+   "/shots/banco-itau-7.jpg",
+   "/shots/banco-itau-8.jpg"
+  ],
+  "caixa-tem": [
+   "/shots/caixa-tem-1.jpg",
+   "/shots/caixa-tem-2.jpg",
+   "/shots/caixa-tem-3.jpg",
+   "/shots/caixa-tem-4.jpg",
+   "/shots/caixa-tem-5.jpg",
+   "/shots/caixa-tem-6.jpg"
+  ],
+  "stori": [
+   "/shots/stori-1.jpg",
+   "/shots/stori-2.jpg",
+   "/shots/stori-3.jpg",
+   "/shots/stori-4.jpg",
+   "/shots/stori-5.jpg",
+   "/shots/stori-6.jpg",
+   "/shots/stori-7.jpg",
+   "/shots/stori-8.jpg"
+  ],
+  "spin-by-oxxo": [
+   "/shots/spin-by-oxxo-1.jpg",
+   "/shots/spin-by-oxxo-2.jpg",
+   "/shots/spin-by-oxxo-3.jpg",
+   "/shots/spin-by-oxxo-4.jpg",
+   "/shots/spin-by-oxxo-5.jpg",
+   "/shots/spin-by-oxxo-6.jpg",
+   "/shots/spin-by-oxxo-7.jpg",
+   "/shots/spin-by-oxxo-8.jpg"
+  ],
+  "banorte": [
+   "/shots/banorte-1.jpg",
+   "/shots/banorte-2.jpg",
+   "/shots/banorte-3.jpg",
+   "/shots/banorte-4.jpg",
+   "/shots/banorte-5.jpg",
+   "/shots/banorte-6.jpg"
+  ],
+  "bbva-mexico": [
+   "/shots/bbva-mexico-1.jpg",
+   "/shots/bbva-mexico-2.jpg",
+   "/shots/bbva-mexico-3.jpg",
+   "/shots/bbva-mexico-4.jpg",
+   "/shots/bbva-mexico-5.jpg",
+   "/shots/bbva-mexico-6.jpg",
+   "/shots/bbva-mexico-7.jpg"
+  ],
+  "naranja-x": [
+   "/shots/naranja-x-1.jpg",
+   "/shots/naranja-x-2.jpg",
+   "/shots/naranja-x-3.jpg",
+   "/shots/naranja-x-4.jpg",
+   "/shots/naranja-x-5.jpg",
+   "/shots/naranja-x-6.jpg"
+  ],
+  "lulo-bank": [
+   "/shots/lulo-bank-1.jpg",
+   "/shots/lulo-bank-2.jpg",
+   "/shots/lulo-bank-3.jpg",
+   "/shots/lulo-bank-4.jpg",
+   "/shots/lulo-bank-5.jpg",
+   "/shots/lulo-bank-6.jpg",
+   "/shots/lulo-bank-7.jpg"
+  ],
+  "bancolombia": [
+   "/shots/bancolombia-1.jpg",
+   "/shots/bancolombia-2.jpg",
+   "/shots/bancolombia-3.jpg",
+   "/shots/bancolombia-4.jpg",
+   "/shots/bancolombia-5.jpg"
+  ],
+  "ueno-bank": [
+   "/shots/ueno-bank-1.jpg",
+   "/shots/ueno-bank-2.jpg",
+   "/shots/ueno-bank-3.jpg",
+   "/shots/ueno-bank-4.jpg",
+   "/shots/ueno-bank-5.jpg",
+   "/shots/ueno-bank-6.jpg",
+   "/shots/ueno-bank-7.jpg",
+   "/shots/ueno-bank-8.jpg"
+  ],
+  "prex": [
+   "/shots/prex-1.jpg",
+   "/shots/prex-2.jpg",
+   "/shots/prex-3.jpg",
+   "/shots/prex-4.jpg",
+   "/shots/prex-5.jpg",
+   "/shots/prex-6.jpg",
+   "/shots/prex-7.jpg"
+  ],
+  "green-dot": [
+   "/shots/green-dot-1.jpg",
+   "/shots/green-dot-2.jpg",
+   "/shots/green-dot-3.jpg",
+   "/shots/green-dot-4.jpg",
+   "/shots/green-dot-5.jpg",
+   "/shots/green-dot-6.jpg",
+   "/shots/green-dot-7.jpg",
+   "/shots/green-dot-8.jpg"
+  ],
+  "cuenta-dni": [
+   "/shots/cuenta-dni-1.jpg",
+   "/shots/cuenta-dni-2.jpg",
+   "/shots/cuenta-dni-3.jpg",
+   "/shots/cuenta-dni-4.jpg"
+  ],
+  "movii": [
+   "/shots/movii-1.jpg",
+   "/shots/movii-2.jpg",
+   "/shots/movii-3.jpg",
+   "/shots/movii-4.jpg",
+   "/shots/movii-5.jpg"
+  ],
+  "addi": [
+   "/shots/addi-1.jpg",
+   "/shots/addi-2.jpg",
+   "/shots/addi-3.jpg",
+   "/shots/addi-4.jpg",
+   "/shots/addi-5.jpg",
+   "/shots/addi-6.jpg",
+   "/shots/addi-7.jpg",
+   "/shots/addi-8.jpg",
+   "/shots/addi-9.jpg"
+  ],
+  "ligo": [
+   "/shots/ligo-1.jpg",
+   "/shots/ligo-2.jpg",
+   "/shots/ligo-3.jpg"
+  ],
+  "foxbit": [
+   "/shots/foxbit-1.jpg",
+   "/shots/foxbit-2.jpg",
+   "/shots/foxbit-3.jpg",
+   "/shots/foxbit-4.jpg",
+   "/shots/foxbit-5.jpg",
+   "/shots/foxbit-6.jpg",
+   "/shots/foxbit-7.jpg",
+   "/shots/foxbit-8.jpg",
+   "/shots/foxbit-9.jpg"
+  ],
+  "invertironline": [
+   "/shots/invertironline-1.jpg",
+   "/shots/invertironline-2.jpg",
+   "/shots/invertironline-3.jpg",
+   "/shots/invertironline-4.jpg",
+   "/shots/invertironline-5.jpg",
+   "/shots/invertironline-6.jpg",
+   "/shots/invertironline-7.jpg"
+  ],
+  "earnin": [
+   "/shots/earnin-1.jpg",
+   "/shots/earnin-2.jpg",
+   "/shots/earnin-3.jpg",
+   "/shots/earnin-4.jpg",
+   "/shots/earnin-5.jpg",
+   "/shots/earnin-6.jpg",
+   "/shots/earnin-7.jpg",
+   "/shots/earnin-8.jpg",
+   "/shots/earnin-9.jpg"
+  ],
+  "oportun": [
+   "/shots/oportun-1.jpg",
+   "/shots/oportun-2.jpg",
+   "/shots/oportun-3.jpg",
+   "/shots/oportun-4.jpg",
+   "/shots/oportun-5.jpg",
+   "/shots/oportun-6.jpg",
+   "/shots/oportun-7.jpg",
+   "/shots/oportun-8.jpg",
+   "/shots/oportun-9.jpg",
+   "/shots/oportun-10.jpg"
+  ],
+  "jar": [
+   "/shots/jar-1.jpg",
+   "/shots/jar-2.jpg",
+   "/shots/jar-3.jpg",
+   "/shots/jar-4.jpg",
+   "/shots/jar-5.jpg",
+   "/shots/jar-6.jpg"
+  ],
+  "gullak": [
+   "/shots/gullak-1.jpg",
+   "/shots/gullak-2.jpg",
+   "/shots/gullak-3.jpg"
+  ],
+  "wint-wealth": [
+   "/shots/wint-wealth-1.jpg",
+   "/shots/wint-wealth-2.jpg",
+   "/shots/wint-wealth-3.jpg",
+   "/shots/wint-wealth-4.jpg",
+   "/shots/wint-wealth-5.jpg",
+   "/shots/wint-wealth-6.jpg"
+  ],
+  "moneycontrol": [
+   "/shots/moneycontrol-1.jpg",
+   "/shots/moneycontrol-2.jpg",
+   "/shots/moneycontrol-3.jpg",
+   "/shots/moneycontrol-4.jpg",
+   "/shots/moneycontrol-5.jpg",
+   "/shots/moneycontrol-6.jpg",
+   "/shots/moneycontrol-7.jpg",
+   "/shots/moneycontrol-8.jpg",
+   "/shots/moneycontrol-9.jpg"
+  ],
+  "sensibull": [
+   "/shots/sensibull-1.jpg",
+   "/shots/sensibull-2.jpg",
+   "/shots/sensibull-3.jpg",
+   "/shots/sensibull-4.jpg",
+   "/shots/sensibull-5.jpg",
+   "/shots/sensibull-6.jpg",
+   "/shots/sensibull-7.jpg",
+   "/shots/sensibull-8.jpg",
+   "/shots/sensibull-9.jpg"
+  ],
+  "upstox": [
+   "/shots/upstox-1.jpg",
+   "/shots/upstox-2.jpg",
+   "/shots/upstox-3.jpg",
+   "/shots/upstox-4.jpg",
+   "/shots/upstox-5.jpg",
+   "/shots/upstox-6.jpg",
+   "/shots/upstox-7.jpg",
+   "/shots/upstox-8.jpg"
+  ],
+  "dhan": [
+   "/shots/dhan-1.jpg",
+   "/shots/dhan-2.jpg",
+   "/shots/dhan-3.jpg",
+   "/shots/dhan-4.jpg",
+   "/shots/dhan-5.jpg",
+   "/shots/dhan-6.jpg",
+   "/shots/dhan-7.jpg",
+   "/shots/dhan-8.jpg"
+  ],
+  "mycams": [
+   "/shots/mycams-1.jpg",
+   "/shots/mycams-2.jpg",
+   "/shots/mycams-3.jpg",
+   "/shots/mycams-4.jpg",
+   "/shots/mycams-5.jpg",
+   "/shots/mycams-6.jpg",
+   "/shots/mycams-7.jpg",
+   "/shots/mycams-8.jpg"
+  ],
+  "slice": [
+   "/shots/slice-1.jpg",
+   "/shots/slice-2.jpg",
+   "/shots/slice-3.jpg",
+   "/shots/slice-4.jpg",
+   "/shots/slice-5.jpg",
+   "/shots/slice-6.jpg",
+   "/shots/slice-7.jpg"
+  ],
+  "kreditbee": [
+   "/shots/kreditbee-1.jpg",
+   "/shots/kreditbee-2.jpg",
+   "/shots/kreditbee-3.jpg",
+   "/shots/kreditbee-4.jpg",
+   "/shots/kreditbee-5.jpg",
+   "/shots/kreditbee-6.jpg",
+   "/shots/kreditbee-7.jpg",
+   "/shots/kreditbee-8.jpg",
+   "/shots/kreditbee-9.jpg",
+   "/shots/kreditbee-10.jpg"
+  ],
+  "okcredit": [
+   "/shots/okcredit-1.jpg",
+   "/shots/okcredit-2.jpg",
+   "/shots/okcredit-3.jpg",
+   "/shots/okcredit-4.jpg",
+   "/shots/okcredit-5.jpg"
+  ],
+  "coindcx": [
+   "/shots/coindcx-1.jpg",
+   "/shots/coindcx-2.jpg",
+   "/shots/coindcx-3.jpg",
+   "/shots/coindcx-4.jpg",
+   "/shots/coindcx-5.jpg",
+   "/shots/coindcx-6.jpg",
+   "/shots/coindcx-7.jpg",
+   "/shots/coindcx-8.jpg"
+  ],
+  "flip": [
+   "/shots/flip-1.jpg",
+   "/shots/flip-2.jpg",
+   "/shots/flip-3.jpg",
+   "/shots/flip-4.jpg",
+   "/shots/flip-5.jpg",
+   "/shots/flip-6.jpg",
+   "/shots/flip-7.jpg",
+   "/shots/flip-8.jpg"
+  ],
+  "viettel-money": [
+   "/shots/viettel-money-1.jpg",
+   "/shots/viettel-money-2.jpg",
+   "/shots/viettel-money-3.jpg",
+   "/shots/viettel-money-4.jpg",
+   "/shots/viettel-money-5.jpg",
+   "/shots/viettel-money-6.jpg"
+  ],
+  "youtrip": [
+   "/shots/youtrip-1.jpg",
+   "/shots/youtrip-2.jpg",
+   "/shots/youtrip-3.jpg",
+   "/shots/youtrip-4.jpg",
+   "/shots/youtrip-5.jpg"
+  ],
+  "endowus": [
+   "/shots/endowus-1.jpg",
+   "/shots/endowus-2.jpg",
+   "/shots/endowus-3.jpg",
+   "/shots/endowus-4.jpg",
+   "/shots/endowus-5.jpg",
+   "/shots/endowus-6.jpg",
+   "/shots/endowus-7.jpg",
+   "/shots/endowus-8.jpg",
+   "/shots/endowus-9.jpg",
+   "/shots/endowus-10.jpg"
+  ],
+  "ajaib": [
+   "/shots/ajaib-1.jpg",
+   "/shots/ajaib-2.jpg",
+   "/shots/ajaib-3.jpg",
+   "/shots/ajaib-4.jpg",
+   "/shots/ajaib-5.jpg",
+   "/shots/ajaib-6.jpg",
+   "/shots/ajaib-7.jpg",
+   "/shots/ajaib-8.jpg",
+   "/shots/ajaib-9.jpg",
+   "/shots/ajaib-10.jpg"
+  ],
+  "bibit": [
+   "/shots/bibit-1.jpg",
+   "/shots/bibit-2.jpg",
+   "/shots/bibit-3.jpg",
+   "/shots/bibit-4.jpg",
+   "/shots/bibit-5.jpg",
+   "/shots/bibit-6.jpg",
+   "/shots/bibit-7.jpg"
+  ],
+  "stockbit": [
+   "/shots/stockbit-1.jpg",
+   "/shots/stockbit-2.jpg",
+   "/shots/stockbit-3.jpg",
+   "/shots/stockbit-4.jpg",
+   "/shots/stockbit-5.jpg",
+   "/shots/stockbit-6.jpg"
+  ],
+  "pluang": [
+   "/shots/pluang-1.jpg",
+   "/shots/pluang-2.jpg",
+   "/shots/pluang-3.jpg",
+   "/shots/pluang-4.jpg",
+   "/shots/pluang-5.jpg",
+   "/shots/pluang-6.jpg",
+   "/shots/pluang-7.jpg",
+   "/shots/pluang-8.jpg"
+  ],
+  "kredivo": [
+   "/shots/kredivo-1.jpg",
+   "/shots/kredivo-2.jpg",
+   "/shots/kredivo-3.jpg",
+   "/shots/kredivo-4.jpg",
+   "/shots/kredivo-5.jpg",
+   "/shots/kredivo-6.jpg"
+  ],
+  "akulaku": [
+   "/shots/akulaku-1.jpg",
+   "/shots/akulaku-2.jpg",
+   "/shots/akulaku-3.jpg",
+   "/shots/akulaku-4.jpg",
+   "/shots/akulaku-5.jpg"
+  ],
+  "atome": [
+   "/shots/atome-1.jpg",
+   "/shots/atome-2.jpg",
+   "/shots/atome-3.jpg",
+   "/shots/atome-4.jpg",
+   "/shots/atome-5.jpg",
+   "/shots/atome-6.jpg"
+  ],
+  "moneythunder": [
+   "/shots/moneythunder-1.jpg",
+   "/shots/moneythunder-2.jpg",
+   "/shots/moneythunder-3.jpg",
+   "/shots/moneythunder-4.jpg",
+   "/shots/moneythunder-5.jpg",
+   "/shots/moneythunder-6.jpg"
+  ],
+  "pdax": [
+   "/shots/pdax-1.jpg",
+   "/shots/pdax-2.jpg",
+   "/shots/pdax-3.jpg",
+   "/shots/pdax-4.jpg",
+   "/shots/pdax-5.jpg",
+   "/shots/pdax-6.jpg"
+  ],
+  "coins-ph": [
+   "/shots/coins-ph-1.jpg",
+   "/shots/coins-ph-2.jpg",
+   "/shots/coins-ph-3.jpg",
+   "/shots/coins-ph-4.jpg",
+   "/shots/coins-ph-5.jpg",
+   "/shots/coins-ph-6.jpg",
+   "/shots/coins-ph-7.jpg",
+   "/shots/coins-ph-8.jpg"
+  ],
+  "kyash": [
+   "/shots/kyash-1.jpg",
+   "/shots/kyash-2.jpg",
+   "/shots/kyash-3.jpg",
+   "/shots/kyash-4.jpg",
+   "/shots/kyash-5.jpg",
+   "/shots/kyash-6.jpg",
+   "/shots/kyash-7.jpg",
+   "/shots/kyash-8.jpg",
+   "/shots/kyash-9.jpg"
+  ],
+  "paidy": [
+   "/shots/paidy-1.jpg",
+   "/shots/paidy-2.jpg",
+   "/shots/paidy-3.jpg",
+   "/shots/paidy-4.jpg",
+   "/shots/paidy-5.jpg",
+   "/shots/paidy-6.jpg",
+   "/shots/paidy-7.jpg"
+  ],
+  "freee": [
+   "/shots/freee-1.jpg",
+   "/shots/freee-2.jpg",
+   "/shots/freee-3.jpg",
+   "/shots/freee-4.jpg",
+   "/shots/freee-5.jpg",
+   "/shots/freee-6.jpg",
+   "/shots/freee-7.jpg",
+   "/shots/freee-8.jpg",
+   "/shots/freee-9.jpg"
+  ],
+  "bakuraku": [
+   "/shots/bakuraku-1.jpg",
+   "/shots/bakuraku-2.jpg",
+   "/shots/bakuraku-3.jpg",
+   "/shots/bakuraku-4.jpg",
+   "/shots/bakuraku-5.jpg",
+   "/shots/bakuraku-6.jpg",
+   "/shots/bakuraku-7.jpg"
+  ],
+  "air-regi": [
+   "/shots/air-regi-1.jpg",
+   "/shots/air-regi-2.jpg",
+   "/shots/air-regi-3.jpg",
+   "/shots/air-regi-4.jpg",
+   "/shots/air-regi-5.jpg"
+  ],
+  "coincheck": [
+   "/shots/coincheck-1.jpg",
+   "/shots/coincheck-2.jpg",
+   "/shots/coincheck-3.jpg",
+   "/shots/coincheck-4.jpg",
+   "/shots/coincheck-5.jpg",
+   "/shots/coincheck-6.jpg",
+   "/shots/coincheck-7.jpg",
+   "/shots/coincheck-8.jpg"
+  ],
+  "bitflyer": [
+   "/shots/bitflyer-1.jpg",
+   "/shots/bitflyer-2.jpg",
+   "/shots/bitflyer-3.jpg",
+   "/shots/bitflyer-4.jpg",
+   "/shots/bitflyer-5.jpg",
+   "/shots/bitflyer-6.jpg",
+   "/shots/bitflyer-7.jpg"
+  ],
+  "bitbank": [
+   "/shots/bitbank-1.jpg",
+   "/shots/bitbank-2.jpg",
+   "/shots/bitbank-3.jpg",
+   "/shots/bitbank-4.jpg",
+   "/shots/bitbank-5.jpg",
+   "/shots/bitbank-6.jpg"
+  ],
+  "upbit": [
+   "/shots/upbit-1.jpg",
+   "/shots/upbit-2.jpg",
+   "/shots/upbit-3.jpg",
+   "/shots/upbit-4.jpg",
+   "/shots/upbit-5.jpg",
+   "/shots/upbit-6.jpg",
+   "/shots/upbit-7.jpg",
+   "/shots/upbit-8.jpg"
+  ],
+  "bithumb": [
+   "/shots/bithumb-1.jpg",
+   "/shots/bithumb-2.jpg",
+   "/shots/bithumb-3.jpg",
+   "/shots/bithumb-4.jpg",
+   "/shots/bithumb-5.jpg",
+   "/shots/bithumb-6.jpg",
+   "/shots/bithumb-7.jpg",
+   "/shots/bithumb-8.jpg"
+  ],
+  "bourse-direct": [
+   "/shots/bourse-direct-1.jpg",
+   "/shots/bourse-direct-2.jpg",
+   "/shots/bourse-direct-3.jpg",
+   "/shots/bourse-direct-4.jpg",
+   "/shots/bourse-direct-5.jpg",
+   "/shots/bourse-direct-6.jpg",
+   "/shots/bourse-direct-7.jpg"
+  ],
+  "edenred": [
+   "/shots/edenred-1.jpg",
+   "/shots/edenred-2.jpg",
+   "/shots/edenred-3.jpg",
+   "/shots/edenred-4.jpg",
+   "/shots/edenred-5.jpg"
+  ],
+  "dougs": [
+   "/shots/dougs-1.jpg",
+   "/shots/dougs-2.jpg",
+   "/shots/dougs-3.jpg",
+   "/shots/dougs-4.jpg",
+   "/shots/dougs-5.jpg",
+   "/shots/dougs-6.jpg",
+   "/shots/dougs-7.jpg"
+  ],
+  "myinvestor": [
+   "/shots/myinvestor-1.jpg",
+   "/shots/myinvestor-2.jpg",
+   "/shots/myinvestor-3.jpg",
+   "/shots/myinvestor-4.jpg",
+   "/shots/myinvestor-5.jpg",
+   "/shots/myinvestor-6.jpg",
+   "/shots/myinvestor-7.jpg",
+   "/shots/myinvestor-8.jpg",
+   "/shots/myinvestor-9.jpg"
+  ],
+  "bit2me": [
+   "/shots/bit2me-1.jpg",
+   "/shots/bit2me-2.jpg",
+   "/shots/bit2me-3.jpg",
+   "/shots/bit2me-4.jpg",
+   "/shots/bit2me-5.jpg",
+   "/shots/bit2me-6.jpg",
+   "/shots/bit2me-7.jpg",
+   "/shots/bit2me-8.jpg",
+   "/shots/bit2me-9.jpg"
+  ],
+  "buddy-unicredit": [
+   "/shots/buddy-unicredit-1.jpg",
+   "/shots/buddy-unicredit-2.jpg",
+   "/shots/buddy-unicredit-3.jpg",
+   "/shots/buddy-unicredit-4.jpg",
+   "/shots/buddy-unicredit-5.jpg",
+   "/shots/buddy-unicredit-6.jpg",
+   "/shots/buddy-unicredit-7.jpg",
+   "/shots/buddy-unicredit-8.jpg"
+  ],
+  "yap": [
+   "/shots/yap-1.jpg",
+   "/shots/yap-2.jpg",
+   "/shots/yap-3.jpg",
+   "/shots/yap-4.jpg",
+   "/shots/yap-5.jpg",
+   "/shots/yap-6.jpg"
+  ],
+  "young-platform": [
+   "/shots/young-platform-1.jpg",
+   "/shots/young-platform-2.jpg",
+   "/shots/young-platform-3.jpg",
+   "/shots/young-platform-4.jpg",
+   "/shots/young-platform-5.jpg",
+   "/shots/young-platform-6.jpg",
+   "/shots/young-platform-7.jpg"
+  ],
+  "activobank": [
+   "/shots/activobank-1.jpg",
+   "/shots/activobank-2.jpg",
+   "/shots/activobank-3.jpg",
+   "/shots/activobank-4.jpg",
+   "/shots/activobank-5.jpg",
+   "/shots/activobank-6.jpg",
+   "/shots/activobank-7.jpg",
+   "/shots/activobank-8.jpg"
+  ],
+  "tellow": [
+   "/shots/tellow-1.jpg",
+   "/shots/tellow-2.jpg",
+   "/shots/tellow-3.jpg",
+   "/shots/tellow-4.jpg",
+   "/shots/tellow-5.jpg",
+   "/shots/tellow-6.jpg",
+   "/shots/tellow-7.jpg",
+   "/shots/tellow-8.jpg"
+  ],
+  "bitvavo": [
+   "/shots/bitvavo-1.jpg",
+   "/shots/bitvavo-2.jpg",
+   "/shots/bitvavo-3.jpg",
+   "/shots/bitvavo-4.jpg",
+   "/shots/bitvavo-5.jpg",
+   "/shots/bitvavo-6.jpg",
+   "/shots/bitvavo-7.jpg"
+  ],
+  "aangifte-inkomstenbelasting-belastingdienst": [
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-1.jpg",
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-2.jpg",
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-3.jpg",
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-4.jpg",
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-5.jpg",
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-6.jpg",
+   "/shots/aangifte-inkomstenbelasting-belastingdienst-7.jpg"
+  ],
+  "bolero": [
+   "/shots/bolero-1.jpg",
+   "/shots/bolero-2.jpg",
+   "/shots/bolero-3.jpg",
+   "/shots/bolero-4.jpg",
+   "/shots/bolero-5.jpg",
+   "/shots/bolero-6.jpg",
+   "/shots/bolero-7.jpg"
+  ],
+  "nordnet": [
+   "/shots/nordnet-1.jpg",
+   "/shots/nordnet-2.jpg",
+   "/shots/nordnet-3.jpg",
+   "/shots/nordnet-4.jpg",
+   "/shots/nordnet-5.jpg",
+   "/shots/nordnet-6.jpg",
+   "/shots/nordnet-7.jpg",
+   "/shots/nordnet-8.jpg"
+  ],
+  "lysa": [
+   "/shots/lysa-1.jpg",
+   "/shots/lysa-2.jpg",
+   "/shots/lysa-3.jpg",
+   "/shots/lysa-4.jpg",
+   "/shots/lysa-5.jpg",
+   "/shots/lysa-6.jpg",
+   "/shots/lysa-7.jpg",
+   "/shots/lysa-8.jpg",
+   "/shots/lysa-9.jpg",
+   "/shots/lysa-10.jpg"
+  ],
+  "anyfin": [
+   "/shots/anyfin-1.jpg",
+   "/shots/anyfin-2.jpg",
+   "/shots/anyfin-3.jpg"
+  ],
+  "klarna": [
+   "/shots/klarna-1.jpg",
+   "/shots/klarna-2.jpg",
+   "/shots/klarna-3.jpg",
+   "/shots/klarna-4.jpg",
+   "/shots/klarna-5.jpg",
+   "/shots/klarna-6.jpg",
+   "/shots/klarna-7.jpg",
+   "/shots/klarna-8.jpg"
+  ],
+  "epassi": [
+   "/shots/epassi-1.jpg",
+   "/shots/epassi-2.jpg",
+   "/shots/epassi-3.jpg",
+   "/shots/epassi-4.jpg",
+   "/shots/epassi-5.jpg",
+   "/shots/epassi-6.jpg",
+   "/shots/epassi-7.jpg"
+  ],
+  "coinmotion": [
+   "/shots/coinmotion-1.jpg",
+   "/shots/coinmotion-2.jpg",
+   "/shots/coinmotion-3.jpg",
+   "/shots/coinmotion-4.jpg",
+   "/shots/coinmotion-5.jpg",
+   "/shots/coinmotion-6.jpg",
+   "/shots/coinmotion-7.jpg"
+  ],
+  "poweroffice-go": [
+   "/shots/poweroffice-go-1.jpg",
+   "/shots/poweroffice-go-2.jpg",
+   "/shots/poweroffice-go-3.jpg",
+   "/shots/poweroffice-go-4.jpg",
+   "/shots/poweroffice-go-5.jpg",
+   "/shots/poweroffice-go-6.jpg",
+   "/shots/poweroffice-go-7.jpg",
+   "/shots/poweroffice-go-8.jpg",
+   "/shots/poweroffice-go-9.jpg"
+  ],
+  "lemfi": [
+   "/shots/lemfi-1.jpg",
+   "/shots/lemfi-2.jpg",
+   "/shots/lemfi-3.jpg",
+   "/shots/lemfi-4.jpg",
+   "/shots/lemfi-5.jpg",
+   "/shots/lemfi-6.jpg"
+  ],
+  "telebirr": [
+   "/shots/telebirr-1.jpg",
+   "/shots/telebirr-2.jpg",
+   "/shots/telebirr-3.jpg",
+   "/shots/telebirr-4.jpg"
+  ],
+  "yassir": [
+   "/shots/yassir-1.jpg",
+   "/shots/yassir-2.jpg",
+   "/shots/yassir-3.jpg",
+   "/shots/yassir-4.jpg",
+   "/shots/yassir-5.jpg",
+   "/shots/yassir-6.jpg",
+   "/shots/yassir-7.jpg"
+  ],
+  "flouci": [
+   "/shots/flouci-1.jpg",
+   "/shots/flouci-2.jpg",
+   "/shots/flouci-3.jpg",
+   "/shots/flouci-4.jpg",
+   "/shots/flouci-5.jpg",
+   "/shots/flouci-6.jpg"
+  ],
+  "hubtel": [
+   "/shots/hubtel-1.jpg",
+   "/shots/hubtel-2.jpg",
+   "/shots/hubtel-3.jpg",
+   "/shots/hubtel-4.jpg",
+   "/shots/hubtel-5.jpg",
+   "/shots/hubtel-6.jpg",
+   "/shots/hubtel-7.jpg"
+  ],
+  "bit": [
+   "/shots/bit-1.jpg",
+   "/shots/bit-2.jpg",
+   "/shots/bit-3.jpg",
+   "/shots/bit-4.jpg",
+   "/shots/bit-5.jpg",
+   "/shots/bit-6.jpg",
+   "/shots/bit-7.jpg",
+   "/shots/bit-8.jpg",
+   "/shots/bit-9.jpg",
+   "/shots/bit-10.jpg"
+  ],
+  "djamo": [
+   "/shots/djamo-1.jpg",
+   "/shots/djamo-2.jpg",
+   "/shots/djamo-3.jpg",
+   "/shots/djamo-4.jpg",
+   "/shots/djamo-5.jpg"
+  ],
+  "raenest": [
+   "/shots/raenest-1.jpg",
+   "/shots/raenest-2.jpg",
+   "/shots/raenest-3.jpg",
+   "/shots/raenest-4.jpg",
+   "/shots/raenest-5.jpg",
+   "/shots/raenest-6.jpg",
+   "/shots/raenest-7.jpg",
+   "/shots/raenest-8.jpg"
+  ],
+  "tabby": [
+   "/shots/tabby-1.jpg",
+   "/shots/tabby-2.jpg",
+   "/shots/tabby-3.jpg",
+   "/shots/tabby-4.jpg",
+   "/shots/tabby-5.jpg",
+   "/shots/tabby-6.jpg",
+   "/shots/tabby-7.jpg"
+  ],
+  "tamara": [
+   "/shots/tamara-1.jpg",
+   "/shots/tamara-2.jpg",
+   "/shots/tamara-3.jpg",
+   "/shots/tamara-4.jpg"
+  ],
+  "valu": [
+   "/shots/valu-1.jpg",
+   "/shots/valu-2.jpg",
+   "/shots/valu-3.jpg",
+   "/shots/valu-4.jpg",
+   "/shots/valu-5.jpg"
+  ],
+  "halan": [
+   "/shots/halan-1.jpg",
+   "/shots/halan-2.jpg",
+   "/shots/halan-3.jpg",
+   "/shots/halan-4.jpg",
+   "/shots/halan-5.jpg",
+   "/shots/halan-6.jpg",
+   "/shots/halan-7.jpg"
+  ],
+  "tala": [
+   "/shots/tala-1.jpg",
+   "/shots/tala-2.jpg",
+   "/shots/tala-3.jpg",
+   "/shots/tala-4.jpg",
+   "/shots/tala-5.jpg",
+   "/shots/tala-6.jpg",
+   "/shots/tala-7.jpg",
+   "/shots/tala-8.jpg",
+   "/shots/tala-9.jpg",
+   "/shots/tala-10.jpg",
+   "/shots/tala-11.jpg",
+   "/shots/tala-12.jpg",
+   "/shots/tala-13.jpg",
+   "/shots/tala-14.jpg",
+   "/shots/tala-15.jpg"
+  ],
+  "thndr": [
+   "/shots/thndr-1.jpg",
+   "/shots/thndr-2.jpg",
+   "/shots/thndr-3.jpg",
+   "/shots/thndr-4.jpg",
+   "/shots/thndr-5.jpg",
+   "/shots/thndr-6.jpg"
+  ],
+  "cowrywise": [
+   "/shots/cowrywise-1.jpg",
+   "/shots/cowrywise-2.jpg",
+   "/shots/cowrywise-3.jpg",
+   "/shots/cowrywise-4.jpg",
+   "/shots/cowrywise-5.jpg",
+   "/shots/cowrywise-6.jpg",
+   "/shots/cowrywise-7.jpg",
+   "/shots/cowrywise-8.jpg",
+   "/shots/cowrywise-9.jpg",
+   "/shots/cowrywise-10.jpg"
+  ],
+  "franc": [
+   "/shots/franc-1.jpg",
+   "/shots/franc-2.jpg",
+   "/shots/franc-3.jpg",
+   "/shots/franc-4.jpg",
+   "/shots/franc-5.jpg",
+   "/shots/franc-6.jpg"
+  ],
+  "bitoasis": [
+   "/shots/bitoasis-1.jpg",
+   "/shots/bitoasis-2.jpg",
+   "/shots/bitoasis-3.jpg",
+   "/shots/bitoasis-4.jpg",
+   "/shots/bitoasis-5.jpg"
+  ],
+  "rain": [
+   "/shots/rain-1.jpg",
+   "/shots/rain-2.jpg",
+   "/shots/rain-3.jpg",
+   "/shots/rain-4.jpg",
+   "/shots/rain-5.jpg",
+   "/shots/rain-6.jpg"
+  ],
+  "luno": [
+   "/shots/luno-1.jpg",
+   "/shots/luno-2.jpg",
+   "/shots/luno-3.jpg",
+   "/shots/luno-4.jpg",
+   "/shots/luno-5.jpg",
+   "/shots/luno-6.jpg",
+   "/shots/luno-7.jpg"
+  ],
+  "yellow-card": [
+   "/shots/yellow-card-1.jpg",
+   "/shots/yellow-card-2.jpg",
+   "/shots/yellow-card-3.jpg",
+   "/shots/yellow-card-4.jpg",
+   "/shots/yellow-card-5.jpg",
+   "/shots/yellow-card-6.jpg",
+   "/shots/yellow-card-7.jpg",
+   "/shots/yellow-card-8.jpg"
+  ],
+  "busha": [
+   "/shots/busha-1.jpg",
+   "/shots/busha-2.jpg",
+   "/shots/busha-3.jpg",
+   "/shots/busha-4.jpg",
+   "/shots/busha-5.jpg",
+   "/shots/busha-6.jpg"
+  ],
+  "roqqu": [
+   "/shots/roqqu-1.jpg",
+   "/shots/roqqu-2.jpg",
+   "/shots/roqqu-3.jpg",
+   "/shots/roqqu-4.jpg",
+   "/shots/roqqu-5.jpg",
+   "/shots/roqqu-6.jpg",
+   "/shots/roqqu-7.jpg"
+  ],
+  "piggyvest": [
+   "/shots/piggyvest-1.jpg",
+   "/shots/piggyvest-2.jpg",
+   "/shots/piggyvest-3.jpg",
+   "/shots/piggyvest-4.jpg",
+   "/shots/piggyvest-5.jpg",
+   "/shots/piggyvest-6.jpg",
+   "/shots/piggyvest-7.jpg",
+   "/shots/piggyvest-8.jpg",
+   "/shots/piggyvest-9.jpg",
+   "/shots/piggyvest-10.jpg"
+  ],
+  "mts-bank": [
+   "/shots/mts-bank-1.jpg",
+   "/shots/mts-bank-2.jpg",
+   "/shots/mts-bank-3.jpg",
+   "/shots/mts-bank-4.jpg",
+   "/shots/mts-bank-5.jpg",
+   "/shots/mts-bank-6.jpg",
+   "/shots/mts-bank-7.jpg",
+   "/shots/mts-bank-8.jpg",
+   "/shots/mts-bank-9.jpg",
+   "/shots/mts-bank-10.jpg",
+   "/shots/mts-bank-11.jpg",
+   "/shots/mts-bank-12.jpg",
+   "/shots/mts-bank-13.jpg",
+   "/shots/mts-bank-14.jpg",
+   "/shots/mts-bank-15.jpg"
+  ],
+  "halyk-bank": [
+   "/shots/halyk-bank-1.jpg",
+   "/shots/halyk-bank-2.jpg",
+   "/shots/halyk-bank-3.jpg",
+   "/shots/halyk-bank-4.jpg",
+   "/shots/halyk-bank-5.jpg",
+   "/shots/halyk-bank-6.jpg",
+   "/shots/halyk-bank-7.jpg",
+   "/shots/halyk-bank-8.jpg"
+  ],
+  "jusan": [
+   "/shots/jusan-1.jpg",
+   "/shots/jusan-2.jpg",
+   "/shots/jusan-3.jpg",
+   "/shots/jusan-4.jpg",
+   "/shots/jusan-5.jpg"
+  ],
+  "fortebank": [
+   "/shots/fortebank-1.jpg",
+   "/shots/fortebank-2.jpg",
+   "/shots/fortebank-3.jpg",
+   "/shots/fortebank-4.jpg",
+   "/shots/fortebank-5.jpg",
+   "/shots/fortebank-6.jpg",
+   "/shots/fortebank-7.jpg",
+   "/shots/fortebank-8.jpg",
+   "/shots/fortebank-9.jpg",
+   "/shots/fortebank-10.jpg"
+  ],
+  "privat24": [
+   "/shots/privat24-1.jpg",
+   "/shots/privat24-2.jpg",
+   "/shots/privat24-3.jpg",
+   "/shots/privat24-4.jpg",
+   "/shots/privat24-5.jpg",
+   "/shots/privat24-6.jpg",
+   "/shots/privat24-7.jpg",
+   "/shots/privat24-8.jpg",
+   "/shots/privat24-9.jpg"
+  ],
+  "tbc-bank": [
+   "/shots/tbc-bank-1.jpg",
+   "/shots/tbc-bank-2.jpg",
+   "/shots/tbc-bank-3.jpg",
+   "/shots/tbc-bank-4.jpg",
+   "/shots/tbc-bank-5.jpg",
+   "/shots/tbc-bank-6.jpg",
+   "/shots/tbc-bank-7.jpg",
+   "/shots/tbc-bank-8.jpg",
+   "/shots/tbc-bank-9.jpg",
+   "/shots/tbc-bank-10.jpg"
+  ],
+  "bank-of-georgia": [
+   "/shots/bank-of-georgia-1.jpg",
+   "/shots/bank-of-georgia-2.jpg",
+   "/shots/bank-of-georgia-3.jpg",
+   "/shots/bank-of-georgia-4.jpg",
+   "/shots/bank-of-georgia-5.jpg",
+   "/shots/bank-of-georgia-6.jpg",
+   "/shots/bank-of-georgia-7.jpg",
+   "/shots/bank-of-georgia-8.jpg",
+   "/shots/bank-of-georgia-9.jpg",
+   "/shots/bank-of-georgia-10.jpg"
+  ],
+  "metatrader-5": [
+   "/shots/metatrader-5-1.jpg",
+   "/shots/metatrader-5-2.jpg",
+   "/shots/metatrader-5-3.jpg",
+   "/shots/metatrader-5-4.jpg",
+   "/shots/metatrader-5-5.jpg",
+   "/shots/metatrader-5-6.jpg"
+  ],
+  "trustee-plus": [
+   "/shots/trustee-plus-1.jpg",
+   "/shots/trustee-plus-2.jpg",
+   "/shots/trustee-plus-3.jpg",
+   "/shots/trustee-plus-4.jpg",
+   "/shots/trustee-plus-5.jpg",
+   "/shots/trustee-plus-6.jpg",
+   "/shots/trustee-plus-7.jpg",
+   "/shots/trustee-plus-8.jpg"
+  ],
+  "coinkeeper-2": [
+   "/shots/coinkeeper-2-1.jpg",
+   "/shots/coinkeeper-2-2.jpg",
+   "/shots/coinkeeper-2-3.jpg",
+   "/shots/coinkeeper-2-4.jpg",
+   "/shots/coinkeeper-2-5.jpg",
+   "/shots/coinkeeper-2-6.jpg",
+   "/shots/coinkeeper-2-7.jpg",
+   "/shots/coinkeeper-2-8.jpg",
+   "/shots/coinkeeper-2-9.jpg",
+   "/shots/coinkeeper-2-10.jpg"
+  ],
+  "drebedengi": [
+   "/shots/drebedengi-1.jpg",
+   "/shots/drebedengi-2.jpg",
+   "/shots/drebedengi-3.jpg",
+   "/shots/drebedengi-4.jpg"
+  ],
+  "moy-nalog": [
+   "/shots/moy-nalog-1.jpg",
+   "/shots/moy-nalog-2.jpg",
+   "/shots/moy-nalog-3.jpg",
+   "/shots/moy-nalog-4.jpg",
+   "/shots/moy-nalog-5.jpg"
+  ],
+  "nalogi-fl": [
+   "/shots/nalogi-fl-1.jpg",
+   "/shots/nalogi-fl-2.jpg",
+   "/shots/nalogi-fl-3.jpg",
+   "/shots/nalogi-fl-4.jpg",
+   "/shots/nalogi-fl-5.jpg",
+   "/shots/nalogi-fl-6.jpg"
+  ],
+  "yandeks-arenda": [
+   "/shots/yandeks-arenda-1.jpg",
+   "/shots/yandeks-arenda-2.jpg",
+   "/shots/yandeks-arenda-3.jpg",
+   "/shots/yandeks-arenda-4.jpg",
+   "/shots/yandeks-arenda-5.jpg",
+   "/shots/yandeks-arenda-6.jpg"
+  ],
+  "keeper-2": [
+   "/shots/keeper-2-1.jpg",
+   "/shots/keeper-2-2.jpg",
+   "/shots/keeper-2-3.jpg",
+   "/shots/keeper-2-4.jpg",
+   "/shots/keeper-2-5.jpg",
+   "/shots/keeper-2-6.jpg"
+  ],
+  "tripletex": [
+   "/shots/tripletex-1.jpg",
+   "/shots/tripletex-2.jpg",
+   "/shots/tripletex-3.jpg",
+   "/shots/tripletex-4.jpg",
+   "/shots/tripletex-5.jpg",
+   "/shots/tripletex-6.jpg"
+  ],
+  "bobby": [
+   "/shots/bobby-1.jpg",
+   "/shots/bobby-2.jpg",
+   "/shots/bobby-3.jpg",
+   "/shots/bobby-4.jpg",
+   "/shots/bobby-5.jpg"
+  ],
+  "donotpay": [
+   "/shots/donotpay-1.jpg",
+   "/shots/donotpay-2.jpg",
+   "/shots/donotpay-3.jpg",
+   "/shots/donotpay-4.jpg",
+   "/shots/donotpay-5.jpg"
+  ],
+  "timelybills": [
+   "/shots/timelybills-1.jpg",
+   "/shots/timelybills-2.jpg",
+   "/shots/timelybills-3.jpg",
+   "/shots/timelybills-4.jpg",
+   "/shots/timelybills-5.jpg",
+   "/shots/timelybills-6.jpg",
+   "/shots/timelybills-7.jpg",
+   "/shots/timelybills-8.jpg",
+   "/shots/timelybills-9.jpg",
+   "/shots/timelybills-10.jpg"
+  ],
+  "chronicle": [
+   "/shots/chronicle-1.jpg",
+   "/shots/chronicle-2.jpg",
+   "/shots/chronicle-3.jpg",
+   "/shots/chronicle-4.jpg",
+   "/shots/chronicle-5.jpg",
+   "/shots/chronicle-6.jpg",
+   "/shots/chronicle-7.jpg",
+   "/shots/chronicle-8.jpg",
+   "/shots/chronicle-9.jpg",
+   "/shots/chronicle-10.jpg"
+  ],
+  "feenko": [
+   "/shots/feenko-1.jpg",
+   "/shots/feenko-2.jpg",
+   "/shots/feenko-3.jpg",
+   "/shots/feenko-4.jpg",
+   "/shots/feenko-5.jpg"
+  ],
+  "payclear": [
+   "/shots/payclear-1.jpg",
+   "/shots/payclear-2.jpg",
+   "/shots/payclear-3.jpg",
+   "/shots/payclear-4.jpg",
+   "/shots/payclear-5.jpg",
+   "/shots/payclear-6.jpg",
+   "/shots/payclear-7.jpg"
+  ],
+  "turbotax": [
+   "/shots/turbotax-1.jpg",
+   "/shots/turbotax-2.jpg",
+   "/shots/turbotax-3.jpg",
+   "/shots/turbotax-4.jpg",
+   "/shots/turbotax-5.jpg",
+   "/shots/turbotax-6.jpg",
+   "/shots/turbotax-7.jpg",
+   "/shots/turbotax-8.jpg",
+   "/shots/turbotax-9.jpg"
+  ],
+  "h-r-block": [
+   "/shots/h-r-block-1.jpg",
+   "/shots/h-r-block-2.jpg",
+   "/shots/h-r-block-3.jpg",
+   "/shots/h-r-block-4.jpg",
+   "/shots/h-r-block-5.jpg",
+   "/shots/h-r-block-6.jpg",
+   "/shots/h-r-block-7.jpg",
+   "/shots/h-r-block-8.jpg",
+   "/shots/h-r-block-9.jpg"
+  ],
+  "taxact": [
+   "/shots/taxact-1.jpg",
+   "/shots/taxact-2.jpg",
+   "/shots/taxact-3.jpg",
+   "/shots/taxact-4.jpg"
+  ],
+  "taxslayer": [
+   "/shots/taxslayer-1.jpg",
+   "/shots/taxslayer-2.jpg",
+   "/shots/taxslayer-3.jpg",
+   "/shots/taxslayer-4.jpg",
+   "/shots/taxslayer-5.jpg"
+  ],
+  "taxcaddy": [
+   "/shots/taxcaddy-1.jpg",
+   "/shots/taxcaddy-2.jpg",
+   "/shots/taxcaddy-3.jpg",
+   "/shots/taxcaddy-4.jpg",
+   "/shots/taxcaddy-5.jpg",
+   "/shots/taxcaddy-6.jpg",
+   "/shots/taxcaddy-7.jpg",
+   "/shots/taxcaddy-8.jpg"
+  ],
+  "taxfix": [
+   "/shots/taxfix-1.jpg",
+   "/shots/taxfix-2.jpg",
+   "/shots/taxfix-3.jpg",
+   "/shots/taxfix-4.jpg",
+   "/shots/taxfix-5.jpg",
+   "/shots/taxfix-6.jpg",
+   "/shots/taxfix-7.jpg",
+   "/shots/taxfix-8.jpg",
+   "/shots/taxfix-9.jpg",
+   "/shots/taxfix-10.jpg"
+  ],
+  "steuerbot": [
+   "/shots/steuerbot-1.jpg",
+   "/shots/steuerbot-2.jpg",
+   "/shots/steuerbot-3.jpg",
+   "/shots/steuerbot-4.jpg",
+   "/shots/steuerbot-5.jpg"
+  ],
+  "taxbuddy": [
+   "/shots/taxbuddy-1.jpg",
+   "/shots/taxbuddy-2.jpg",
+   "/shots/taxbuddy-3.jpg",
+   "/shots/taxbuddy-4.jpg",
+   "/shots/taxbuddy-5.jpg"
+  ],
+  "eztax-in": [
+   "/shots/eztax-in-1.jpg",
+   "/shots/eztax-in-2.jpg",
+   "/shots/eztax-in-3.jpg",
+   "/shots/eztax-in-4.jpg",
+   "/shots/eztax-in-5.jpg",
+   "/shots/eztax-in-6.jpg",
+   "/shots/eztax-in-7.jpg",
+   "/shots/eztax-in-8.jpg",
+   "/shots/eztax-in-9.jpg",
+   "/shots/eztax-in-10.jpg",
+   "/shots/eztax-in-11.jpg",
+   "/shots/eztax-in-12.jpg",
+   "/shots/eztax-in-13.jpg",
+   "/shots/eztax-in-14.jpg",
+   "/shots/eztax-in-15.jpg"
+  ],
+  "interactive-brokers": [
+   "/shots/interactive-brokers-1.jpg",
+   "/shots/interactive-brokers-2.jpg",
+   "/shots/interactive-brokers-3.jpg",
+   "/shots/interactive-brokers-4.jpg",
+   "/shots/interactive-brokers-5.jpg",
+   "/shots/interactive-brokers-6.jpg",
+   "/shots/interactive-brokers-7.jpg"
+  ],
+  "fidelity-investments": [
+   "/shots/fidelity-investments-1.jpg",
+   "/shots/fidelity-investments-2.jpg",
+   "/shots/fidelity-investments-3.jpg",
+   "/shots/fidelity-investments-4.jpg",
+   "/shots/fidelity-investments-5.jpg",
+   "/shots/fidelity-investments-6.jpg",
+   "/shots/fidelity-investments-7.jpg",
+   "/shots/fidelity-investments-8.jpg"
+  ],
+  "etrade": [
+   "/shots/etrade-1.jpg",
+   "/shots/etrade-2.jpg",
+   "/shots/etrade-3.jpg",
+   "/shots/etrade-4.jpg",
+   "/shots/etrade-5.jpg",
+   "/shots/etrade-6.jpg",
+   "/shots/etrade-7.jpg"
+  ],
+  "merrill-edge": [
+   "/shots/merrill-edge-1.jpg",
+   "/shots/merrill-edge-2.jpg",
+   "/shots/merrill-edge-3.jpg",
+   "/shots/merrill-edge-4.jpg",
+   "/shots/merrill-edge-5.jpg",
+   "/shots/merrill-edge-6.jpg",
+   "/shots/merrill-edge-7.jpg"
+  ],
+  "webull": [
+   "/shots/webull-1.jpg",
+   "/shots/webull-2.jpg",
+   "/shots/webull-3.jpg",
+   "/shots/webull-4.jpg",
+   "/shots/webull-5.jpg",
+   "/shots/webull-6.jpg",
+   "/shots/webull-7.jpg",
+   "/shots/webull-8.jpg",
+   "/shots/webull-9.jpg",
+   "/shots/webull-10.jpg"
+  ],
+  "moomoo": [
+   "/shots/moomoo-1.jpg",
+   "/shots/moomoo-2.jpg",
+   "/shots/moomoo-3.jpg",
+   "/shots/moomoo-4.jpg",
+   "/shots/moomoo-5.jpg",
+   "/shots/moomoo-6.jpg",
+   "/shots/moomoo-7.jpg",
+   "/shots/moomoo-8.jpg",
+   "/shots/moomoo-9.jpg"
+  ],
+  "firstrade": [
+   "/shots/firstrade-1.jpg",
+   "/shots/firstrade-2.jpg",
+   "/shots/firstrade-3.jpg",
+   "/shots/firstrade-4.jpg",
+   "/shots/firstrade-5.jpg",
+   "/shots/firstrade-6.jpg",
+   "/shots/firstrade-7.jpg",
+   "/shots/firstrade-8.jpg",
+   "/shots/firstrade-9.jpg",
+   "/shots/firstrade-10.jpg"
+  ],
+  "tradestation": [
+   "/shots/tradestation-1.jpg",
+   "/shots/tradestation-2.jpg",
+   "/shots/tradestation-3.jpg",
+   "/shots/tradestation-4.jpg",
+   "/shots/tradestation-5.jpg",
+   "/shots/tradestation-6.jpg",
+   "/shots/tradestation-7.jpg",
+   "/shots/tradestation-8.jpg"
+  ],
+  "tastytrade": [
+   "/shots/tastytrade-1.jpg",
+   "/shots/tastytrade-2.jpg",
+   "/shots/tastytrade-3.jpg",
+   "/shots/tastytrade-4.jpg",
+   "/shots/tastytrade-5.jpg",
+   "/shots/tastytrade-6.jpg",
+   "/shots/tastytrade-7.jpg",
+   "/shots/tastytrade-8.jpg",
+   "/shots/tastytrade-9.jpg"
+  ],
+  "betterment": [
+   "/shots/betterment-1.jpg",
+   "/shots/betterment-2.jpg",
+   "/shots/betterment-3.jpg",
+   "/shots/betterment-4.jpg",
+   "/shots/betterment-5.jpg",
+   "/shots/betterment-6.jpg",
+   "/shots/betterment-7.jpg",
+   "/shots/betterment-8.jpg",
+   "/shots/betterment-9.jpg",
+   "/shots/betterment-10.jpg"
+  ],
+  "wealthfront": [
+   "/shots/wealthfront-1.jpg",
+   "/shots/wealthfront-2.jpg",
+   "/shots/wealthfront-3.jpg",
+   "/shots/wealthfront-4.jpg",
+   "/shots/wealthfront-5.jpg",
+   "/shots/wealthfront-6.jpg",
+   "/shots/wealthfront-7.jpg",
+   "/shots/wealthfront-8.jpg"
+  ],
+  "m1-finance": [
+   "/shots/m1-finance-1.jpg",
+   "/shots/m1-finance-2.jpg",
+   "/shots/m1-finance-3.jpg",
+   "/shots/m1-finance-4.jpg",
+   "/shots/m1-finance-5.jpg",
+   "/shots/m1-finance-6.jpg",
+   "/shots/m1-finance-7.jpg",
+   "/shots/m1-finance-8.jpg",
+   "/shots/m1-finance-9.jpg",
+   "/shots/m1-finance-10.jpg"
+  ],
+  "wealthnavi": [
+   "/shots/wealthnavi-1.jpg",
+   "/shots/wealthnavi-2.jpg",
+   "/shots/wealthnavi-3.jpg",
+   "/shots/wealthnavi-4.jpg",
+   "/shots/wealthnavi-5.jpg",
+   "/shots/wealthnavi-6.jpg"
+  ],
+  "trading-212": [
+   "/shots/trading-212-1.jpg",
+   "/shots/trading-212-2.jpg",
+   "/shots/trading-212-3.jpg",
+   "/shots/trading-212-4.jpg",
+   "/shots/trading-212-5.jpg",
+   "/shots/trading-212-6.jpg",
+   "/shots/trading-212-7.jpg"
+  ],
+  "trade-republic": [
+   "/shots/trade-republic-1.jpg",
+   "/shots/trade-republic-2.jpg",
+   "/shots/trade-republic-3.jpg",
+   "/shots/trade-republic-4.jpg",
+   "/shots/trade-republic-5.jpg",
+   "/shots/trade-republic-6.jpg"
+  ],
+  "scalable-capital": [
+   "/shots/scalable-capital-1.jpg",
+   "/shots/scalable-capital-2.jpg",
+   "/shots/scalable-capital-3.jpg",
+   "/shots/scalable-capital-4.jpg",
+   "/shots/scalable-capital-5.jpg",
+   "/shots/scalable-capital-6.jpg"
+  ],
+  "xtb": [
+   "/shots/xtb-1.jpg",
+   "/shots/xtb-2.jpg",
+   "/shots/xtb-3.jpg",
+   "/shots/xtb-4.jpg",
+   "/shots/xtb-5.jpg",
+   "/shots/xtb-6.jpg",
+   "/shots/xtb-7.jpg",
+   "/shots/xtb-8.jpg",
+   "/shots/xtb-9.jpg",
+   "/shots/xtb-10.jpg",
+   "/shots/xtb-11.jpg",
+   "/shots/xtb-12.jpg",
+   "/shots/xtb-13.jpg",
+   "/shots/xtb-14.jpg",
+   "/shots/xtb-15.jpg"
+  ],
+  "freedom24": [
+   "/shots/freedom24-1.jpg",
+   "/shots/freedom24-2.jpg",
+   "/shots/freedom24-3.jpg",
+   "/shots/freedom24-4.jpg",
+   "/shots/freedom24-5.jpg",
+   "/shots/freedom24-6.jpg",
+   "/shots/freedom24-7.jpg",
+   "/shots/freedom24-8.jpg"
+  ],
+  "plus500": [
+   "/shots/plus500-1.jpg",
+   "/shots/plus500-2.jpg",
+   "/shots/plus500-3.jpg",
+   "/shots/plus500-4.jpg",
+   "/shots/plus500-5.jpg",
+   "/shots/plus500-6.jpg",
+   "/shots/plus500-7.jpg",
+   "/shots/plus500-8.jpg",
+   "/shots/plus500-9.jpg",
+   "/shots/plus500-10.jpg"
+  ],
+  "ig": [
+   "/shots/ig-1.jpg",
+   "/shots/ig-2.jpg",
+   "/shots/ig-3.jpg",
+   "/shots/ig-4.jpg",
+   "/shots/ig-5.jpg",
+   "/shots/ig-6.jpg",
+   "/shots/ig-7.jpg",
+   "/shots/ig-8.jpg",
+   "/shots/ig-9.jpg"
+  ],
+  "oanda": [
+   "/shots/oanda-1.jpg",
+   "/shots/oanda-2.jpg",
+   "/shots/oanda-3.jpg",
+   "/shots/oanda-4.jpg",
+   "/shots/oanda-5.jpg",
+   "/shots/oanda-6.jpg",
+   "/shots/oanda-7.jpg",
+   "/shots/oanda-8.jpg"
+  ],
+  "forex-com": [
+   "/shots/forex-com-1.jpg",
+   "/shots/forex-com-2.jpg",
+   "/shots/forex-com-3.jpg",
+   "/shots/forex-com-4.jpg",
+   "/shots/forex-com-5.jpg",
+   "/shots/forex-com-6.jpg",
+   "/shots/forex-com-7.jpg",
+   "/shots/forex-com-8.jpg",
+   "/shots/forex-com-9.jpg"
+  ],
+  "saxo": [
+   "/shots/saxo-1.jpg",
+   "/shots/saxo-2.jpg",
+   "/shots/saxo-3.jpg"
+  ],
+  "swissquote": [
+   "/shots/swissquote-1.jpg",
+   "/shots/swissquote-2.jpg",
+   "/shots/swissquote-3.jpg",
+   "/shots/swissquote-4.jpg",
+   "/shots/swissquote-5.jpg",
+   "/shots/swissquote-6.jpg",
+   "/shots/swissquote-7.jpg",
+   "/shots/swissquote-8.jpg"
+  ],
+  "investengine": [
+   "/shots/investengine-1.jpg",
+   "/shots/investengine-2.jpg",
+   "/shots/investengine-3.jpg",
+   "/shots/investengine-4.jpg",
+   "/shots/investengine-5.jpg",
+   "/shots/investengine-6.jpg",
+   "/shots/investengine-7.jpg",
+   "/shots/investengine-8.jpg"
+  ],
+  "fyers": [
+   "/shots/fyers-1.jpg",
+   "/shots/fyers-2.jpg",
+   "/shots/fyers-3.jpg",
+   "/shots/fyers-4.jpg",
+   "/shots/fyers-5.jpg",
+   "/shots/fyers-6.jpg",
+   "/shots/fyers-7.jpg",
+   "/shots/fyers-8.jpg",
+   "/shots/fyers-9.jpg",
+   "/shots/fyers-10.jpg"
+  ],
+  "icici-direct": [
+   "/shots/icici-direct-1.jpg",
+   "/shots/icici-direct-2.jpg",
+   "/shots/icici-direct-3.jpg",
+   "/shots/icici-direct-4.jpg",
+   "/shots/icici-direct-5.jpg",
+   "/shots/icici-direct-6.jpg",
+   "/shots/icici-direct-7.jpg",
+   "/shots/icici-direct-8.jpg",
+   "/shots/icici-direct-9.jpg"
+  ],
+  "m-stock": [
+   "/shots/m-stock-1.jpg",
+   "/shots/m-stock-2.jpg",
+   "/shots/m-stock-3.jpg",
+   "/shots/m-stock-4.jpg",
+   "/shots/m-stock-5.jpg",
+   "/shots/m-stock-6.jpg",
+   "/shots/m-stock-7.jpg"
+  ],
+  "raiz-invest": [
+   "/shots/raiz-invest-1.jpg",
+   "/shots/raiz-invest-2.jpg",
+   "/shots/raiz-invest-3.jpg",
+   "/shots/raiz-invest-4.jpg",
+   "/shots/raiz-invest-5.jpg",
+   "/shots/raiz-invest-6.jpg",
+   "/shots/raiz-invest-7.jpg",
+   "/shots/raiz-invest-8.jpg",
+   "/shots/raiz-invest-9.jpg",
+   "/shots/raiz-invest-10.jpg"
+  ],
+  "rico": [
+   "/shots/rico-1.jpg",
+   "/shots/rico-2.jpg",
+   "/shots/rico-3.jpg",
+   "/shots/rico-4.jpg",
+   "/shots/rico-5.jpg",
+   "/shots/rico-6.jpg"
+  ],
+  "nutmeg": [
+   "/shots/nutmeg-1.jpg",
+   "/shots/nutmeg-2.jpg",
+   "/shots/nutmeg-3.jpg",
+   "/shots/nutmeg-4.jpg",
+   "/shots/nutmeg-5.jpg",
+   "/shots/nutmeg-6.jpg",
+   "/shots/nutmeg-7.jpg"
+  ],
+  "stocktwits": [
+   "/shots/stocktwits-1.jpg",
+   "/shots/stocktwits-2.jpg",
+   "/shots/stocktwits-3.jpg",
+   "/shots/stocktwits-4.jpg",
+   "/shots/stocktwits-5.jpg",
+   "/shots/stocktwits-6.jpg"
+  ],
+  "restaurant365": [
+   "/shots/restaurant365-1.jpg",
+   "/shots/restaurant365-2.jpg",
+   "/shots/restaurant365-3.jpg",
+   "/shots/restaurant365-4.jpg",
+   "/shots/restaurant365-5.jpg",
+   "/shots/restaurant365-6.jpg",
+   "/shots/restaurant365-7.jpg",
+   "/shots/restaurant365-8.jpg",
+   "/shots/restaurant365-9.jpg",
+   "/shots/restaurant365-10.jpg"
+  ],
+  "xtrachef-by-toast": [
+   "/shots/xtrachef-by-toast-1.jpg",
+   "/shots/xtrachef-by-toast-2.jpg",
+   "/shots/xtrachef-by-toast-3.jpg",
+   "/shots/xtrachef-by-toast-4.jpg",
+   "/shots/xtrachef-by-toast-5.jpg"
+  ],
+  "givelify": [
+   "/shots/givelify-1.jpg",
+   "/shots/givelify-2.jpg",
+   "/shots/givelify-3.jpg",
+   "/shots/givelify-4.jpg",
+   "/shots/givelify-5.jpg",
+   "/shots/givelify-6.jpg",
+   "/shots/givelify-7.jpg",
+   "/shots/givelify-8.jpg"
+  ],
+  "miter": [
+   "/shots/miter-1.jpg",
+   "/shots/miter-2.jpg",
+   "/shots/miter-3.jpg",
+   "/shots/miter-4.jpg",
+   "/shots/miter-5.jpg",
+   "/shots/miter-6.jpg",
+   "/shots/miter-7.jpg",
+   "/shots/miter-8.jpg",
+   "/shots/miter-9.jpg"
+  ],
+  "onbalance": [
+   "/shots/onbalance-1.jpg",
+   "/shots/onbalance-2.jpg",
+   "/shots/onbalance-3.jpg",
+   "/shots/onbalance-4.jpg",
+   "/shots/onbalance-5.jpg",
+   "/shots/onbalance-6.jpg",
+   "/shots/onbalance-7.jpg",
+   "/shots/onbalance-8.jpg"
+  ],
+  "finny": [
+   "/shots/finny-1.jpg",
+   "/shots/finny-2.jpg",
+   "/shots/finny-3.jpg",
+   "/shots/finny-4.jpg",
+   "/shots/finny-5.jpg",
+   "/shots/finny-6.jpg"
+  ],
+  "hunter-vault": [
+   "/shots/hunter-vault-1.jpg",
+   "/shots/hunter-vault-2.jpg",
+   "/shots/hunter-vault-3.jpg",
+   "/shots/hunter-vault-4.jpg",
+   "/shots/hunter-vault-5.jpg",
+   "/shots/hunter-vault-6.jpg",
+   "/shots/hunter-vault-7.jpg",
+   "/shots/hunter-vault-8.jpg",
+   "/shots/hunter-vault-9.jpg",
+   "/shots/hunter-vault-10.jpg"
+  ],
+  "pocketsmith": [
+   "/shots/pocketsmith-1.jpg",
+   "/shots/pocketsmith-2.jpg",
+   "/shots/pocketsmith-3.jpg",
+   "/shots/pocketsmith-4.jpg",
+   "/shots/pocketsmith-5.jpg",
+   "/shots/pocketsmith-6.jpg",
+   "/shots/pocketsmith-7.jpg",
+   "/shots/pocketsmith-8.jpg",
+   "/shots/pocketsmith-9.jpg",
+   "/shots/pocketsmith-10.jpg"
+  ],
+  "moneywiz": [
+   "/shots/moneywiz-1.jpg",
+   "/shots/moneywiz-2.jpg",
+   "/shots/moneywiz-3.jpg",
+   "/shots/moneywiz-4.jpg",
+   "/shots/moneywiz-5.jpg",
+   "/shots/moneywiz-6.jpg",
+   "/shots/moneywiz-7.jpg",
+   "/shots/moneywiz-8.jpg",
+   "/shots/moneywiz-9.jpg",
+   "/shots/moneywiz-10.jpg"
+  ],
+  "pennies": [
+   "/shots/pennies-1.jpg",
+   "/shots/pennies-2.jpg",
+   "/shots/pennies-3.jpg",
+   "/shots/pennies-4.jpg",
+   "/shots/pennies-5.jpg",
+   "/shots/pennies-6.jpg",
+   "/shots/pennies-7.jpg",
+   "/shots/pennies-8.jpg",
+   "/shots/pennies-9.jpg",
+   "/shots/pennies-10.jpg"
+  ],
+  "ynab": [
+   "/shots/ynab-1.jpg",
+   "/shots/ynab-2.jpg",
+   "/shots/ynab-3.jpg",
+   "/shots/ynab-4.jpg",
+   "/shots/ynab-5.jpg",
+   "/shots/ynab-6.jpg",
+   "/shots/ynab-7.jpg",
+   "/shots/ynab-8.jpg",
+   "/shots/ynab-9.jpg"
+  ],
+  "pocketguard": [
+   "/shots/pocketguard-1.jpg",
+   "/shots/pocketguard-2.jpg",
+   "/shots/pocketguard-3.jpg",
+   "/shots/pocketguard-4.jpg",
+   "/shots/pocketguard-5.jpg",
+   "/shots/pocketguard-6.jpg",
+   "/shots/pocketguard-7.jpg",
+   "/shots/pocketguard-8.jpg"
+  ],
+  "copilot-money": [
+   "/shots/copilot-money-1.jpg",
+   "/shots/copilot-money-2.jpg",
+   "/shots/copilot-money-3.jpg",
+   "/shots/copilot-money-4.jpg",
+   "/shots/copilot-money-5.jpg",
+   "/shots/copilot-money-6.jpg",
+   "/shots/copilot-money-7.jpg",
+   "/shots/copilot-money-8.jpg",
+   "/shots/copilot-money-9.jpg"
+  ],
+  "goodbudget": [
+   "/shots/goodbudget-1.jpg",
+   "/shots/goodbudget-2.jpg",
+   "/shots/goodbudget-3.jpg",
+   "/shots/goodbudget-4.jpg",
+   "/shots/goodbudget-5.jpg",
+   "/shots/goodbudget-6.jpg",
+   "/shots/goodbudget-7.jpg",
+   "/shots/goodbudget-8.jpg",
+   "/shots/goodbudget-9.jpg"
+  ],
+  "monefy": [
+   "/shots/monefy-1.jpg",
+   "/shots/monefy-2.jpg",
+   "/shots/monefy-3.jpg",
+   "/shots/monefy-4.jpg",
+   "/shots/monefy-5.jpg",
+   "/shots/monefy-6.jpg"
+  ],
+  "vento": [
+   "/shots/vento-1.jpg",
+   "/shots/vento-2.jpg",
+   "/shots/vento-3.jpg",
+   "/shots/vento-4.jpg",
+   "/shots/vento-5.jpg",
+   "/shots/vento-6.jpg",
+   "/shots/vento-7.jpg",
+   "/shots/vento-8.jpg"
+  ],
+  "monee": [
+   "/shots/monee-1.jpg",
+   "/shots/monee-2.jpg",
+   "/shots/monee-3.jpg",
+   "/shots/monee-4.jpg",
+   "/shots/monee-5.jpg",
+   "/shots/monee-6.jpg",
+   "/shots/monee-7.jpg",
+   "/shots/monee-8.jpg",
+   "/shots/monee-9.jpg",
+   "/shots/monee-10.jpg"
+  ],
+  "buckwheat": [
+   "/shots/buckwheat-1.jpg",
+   "/shots/buckwheat-2.jpg",
+   "/shots/buckwheat-3.jpg",
+   "/shots/buckwheat-4.jpg",
+   "/shots/buckwheat-5.jpg",
+   "/shots/buckwheat-6.jpg"
+  ],
+  "dengi-ok": [
+   "/shots/dengi-ok-1.jpg",
+   "/shots/dengi-ok-2.jpg",
+   "/shots/dengi-ok-3.jpg",
+   "/shots/dengi-ok-4.jpg",
+   "/shots/dengi-ok-5.jpg",
+   "/shots/dengi-ok-6.jpg",
+   "/shots/dengi-ok-7.jpg"
+  ],
+  "money-flow": [
+   "/shots/money-flow-1.jpg",
+   "/shots/money-flow-2.jpg",
+   "/shots/money-flow-3.jpg",
+   "/shots/money-flow-4.jpg",
+   "/shots/money-flow-5.jpg",
+   "/shots/money-flow-6.jpg"
+  ],
+  "koshelek-cost-track": [
+   "/shots/koshelek-cost-track-1.jpg",
+   "/shots/koshelek-cost-track-2.jpg",
+   "/shots/koshelek-cost-track-3.jpg"
+  ],
+  "money-lover": [
+   "/shots/money-lover-1.jpg",
+   "/shots/money-lover-2.jpg",
+   "/shots/money-lover-3.jpg",
+   "/shots/money-lover-4.jpg",
+   "/shots/money-lover-5.jpg",
+   "/shots/money-lover-6.jpg",
+   "/shots/money-lover-7.jpg",
+   "/shots/money-lover-8.jpg",
+   "/shots/money-lover-9.jpg",
+   "/shots/money-lover-10.jpg"
+  ],
+  "empower-personal-dashboard": [
+   "/shots/empower-personal-dashboard-1.jpg",
+   "/shots/empower-personal-dashboard-2.jpg",
+   "/shots/empower-personal-dashboard-3.jpg",
+   "/shots/empower-personal-dashboard-4.jpg",
+   "/shots/empower-personal-dashboard-5.jpg",
+   "/shots/empower-personal-dashboard-6.jpg",
+   "/shots/empower-personal-dashboard-7.jpg",
+   "/shots/empower-personal-dashboard-8.jpg"
+  ],
+  "origin": [
+   "/shots/origin-1.jpg",
+   "/shots/origin-2.jpg",
+   "/shots/origin-3.jpg",
+   "/shots/origin-4.jpg",
+   "/shots/origin-5.jpg",
+   "/shots/origin-6.jpg",
+   "/shots/origin-7.jpg",
+   "/shots/origin-8.jpg"
+  ],
+  "rocket-money": [
+   "/shots/rocket-money-1.jpg",
+   "/shots/rocket-money-2.jpg",
+   "/shots/rocket-money-3.jpg",
+   "/shots/rocket-money-4.jpg",
+   "/shots/rocket-money-5.jpg",
+   "/shots/rocket-money-6.jpg",
+   "/shots/rocket-money-7.jpg"
+  ],
+  "everydollar": [
+   "/shots/everydollar-1.jpg",
+   "/shots/everydollar-2.jpg",
+   "/shots/everydollar-3.jpg",
+   "/shots/everydollar-4.jpg",
+   "/shots/everydollar-5.jpg",
+   "/shots/everydollar-6.jpg",
+   "/shots/everydollar-7.jpg",
+   "/shots/everydollar-8.jpg",
+   "/shots/everydollar-9.jpg"
+  ],
+  "boldin": [
+   "/shots/boldin-1.jpg",
+   "/shots/boldin-2.jpg",
+   "/shots/boldin-3.jpg",
+   "/shots/boldin-4.jpg",
+   "/shots/boldin-5.jpg"
+  ]
+ }
+}
