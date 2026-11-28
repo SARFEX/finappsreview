@@ -2,19 +2,6 @@
   "slug": "top-best-finance-apps-for-freelancers",
   "apps": [
     {
-      "slug": "hledger",
-      "uxScore": 11,
-      "confirmed": [
-        "Forecast via --forecast and periodic rules works; enthusiast community around plain-text accounting",
-        "Free, open source, data stays in readable text files users control"
-      ],
-      "uxFailures": [
-        "Steep learning curve: some users walked away after two months of faffing"
-      ],
-      "redFlags": [],
-      "verdict": "Free, reliable forecaster for technical users; too manual and complex for mainstream personal finance. Score reflects mainstream freelancer usability, not power-user reliability."
-    },
-    {
       "slug": "onbalance",
       "uxScore": 13,
       "confirmed": [
@@ -31,6 +18,19 @@
       "verdict": "Simple offline tracker with working invite-based sharing under end-to-end encryption; held back by no web interface, non-CSV export and scarce independent praise."
     },
     {
+      "slug": "hledger",
+      "uxScore": 11,
+      "confirmed": [
+        "Forecast via --forecast and periodic rules works; enthusiast community around plain-text accounting",
+        "Free, open source, data stays in readable text files users control"
+      ],
+      "uxFailures": [
+        "Steep learning curve: some users walked away after two months of faffing"
+      ],
+      "redFlags": [],
+      "verdict": "Free, reliable forecaster for technical users; too manual and complex for mainstream personal finance. Score reflects mainstream freelancer usability, not power-user reliability."
+    },
+    {
       "slug": "fingrom",
       "uxScore": 7,
       "confirmed": [],
@@ -39,12 +39,63 @@
       "verdict": "No independent user feedback found; open-source cross-platform design remains unverified by real users. Unproven usability caps the score below evidenced rivals."
     },
     {
+      "slug": "abby",
+      "uxScore": 15,
+      "confirmed": [
+        "Fast compliant e-invoicing plus URSSAF tracking; Trustpilot 4.4/674, Capterra 4.7",
+        "Support generally responsive and open to feedback"
+      ],
+      "uxFailures": [
+        "Occasional support delays on urgent issues"
+      ],
+      "redFlags": [],
+      "verdict": "French freelancers largely happy: free basic invoicing plus compliance features work as promised; only minor support gripes."
+    },
+    {
+      "slug": "tiime",
+      "uxScore": 16,
+      "confirmed": [
+        "100% free invoicing confirmed by independent reviews; 4.8/5 Google, 760+ reviews",
+        "Support responsive; company answers 86% of negative Trustpilot reviews"
+      ],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "Very positive French user base: free invoicing and accounting genuinely work, negatives rare and actively answered."
+    },
+    {
+      "slug": "pocketsmith",
+      "uxScore": 14,
+      "confirmed": [
+        "Forecasting called vital for planning; users rely on it daily for years",
+        "Syncs accounts across several countries; automatic bank import is why users pay"
+      ],
+      "uxFailures": [
+        "Fiddly bank integrations and categorisation made some users give up",
+        "Mobile app severely stripped down, called useless; only one budget allowed"
+      ],
+      "redFlags": [],
+      "verdict": "Serious forecasting tool for engaged planners; weak mobile app and fiddly sync for everyone else."
+    },
+    {
       "slug": "myfin-budget",
       "uxScore": 10,
       "confirmed": [],
       "uxFailures": [],
       "redFlags": [],
       "verdict": "No independent user reviews found; open-source project mentions only, plus some self-hosting deployment friction."
+    },
+    {
+      "slug": "tellow",
+      "uxScore": 14,
+      "confirmed": [
+        "Simple invoicing and bookkeeping for ZZP'ers; 92% recommend, Trustpilot 4/5",
+        "Support actively answers most negative reviews"
+      ],
+      "uxFailures": [
+        "Occasional issues with payment/transaction processing"
+      ],
+      "redFlags": [],
+      "verdict": "Dutch freelancers mostly happy with free-tier invoicing and bank sync; sporadic transaction processing friction."
     },
     {
       "slug": "pohoda",
@@ -63,60 +114,16 @@
       "verdict": "Proven Czech desktop accounting praised for coverage, but slow paid support and annually shifting contract terms irritate loyal users."
     },
     {
-      "slug": "pocketsmith",
-      "uxScore": 14,
-      "confirmed": [
-        "Forecasting called vital for planning; users rely on it daily for years",
-        "Syncs accounts across several countries; automatic bank import is why users pay"
-      ],
-      "uxFailures": [
-        "Fiddly bank integrations and categorisation made some users give up",
-        "Mobile app severely stripped down, called useless; only one budget allowed"
-      ],
-      "redFlags": [],
-      "verdict": "Serious forecasting tool for engaged planners; weak mobile app and fiddly sync for everyone else."
-    },
-    {
-      "slug": "moneywiz",
-      "uxScore": 7,
-      "confirmed": [
-        "Bank connections work without a hitch when set up; multi-device sync near-instant",
-        "Deep feature set spans accounts, budgets, investments and reports"
-      ],
-      "uxFailures": [
-        "Sync breaks create duplicate transactions and categorization errors; one mistake can cost a weekend",
-        "Support described as horrible or nonexistent in recent App Store reviews",
-        "MoneyWiz 3 removed from App Store in 2025; 10-year users fear data future"
-      ],
-      "redFlags": [],
-      "verdict": "Powerful Apple-first manager with real sync strengths, but duplicates, weak support and a pulled predecessor app erode trust. Trust erosion from duplicates and a pulled predecessor caps the score."
-    },
-    {
       "slug": "zenmoney",
       "uxScore": 13,
       "confirmed": [
-        "Many users say it is the only app with trouble-free bank sync; support praised",
-        "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
+        "Many users say it is the only app with trouble-free bank sync; support praised"
       ],
       "uxFailures": [
         "Bank sync stops for some banks and categories get misdetected; RuStore update gap blocks sync"
       ],
       "redFlags": [],
-      "verdict": "Popular tracker with mostly reliable sync and good support; some banks break and stay broken."
-    },
-    {
-      "slug": "fina",
-      "uxScore": 13,
-      "confirmed": [
-        "Flexibility praised: users build fully personalized finance views, best-in-class customization",
-        "AskFina answers natural-language questions over your transaction data"
-      ],
-      "uxFailures": [
-        "Tracking loved but sticking to budget still hard; overspending continues",
-        "Financial-health overview incomplete; onboarding and polish gaps noted"
-      ],
-      "redFlags": [],
-      "verdict": "Genuinely flexible Notion-like tracker with useful AI queries; weaker at enforcing budgets than at analyzing them."
+      "verdict": "Tracker with mostly reliable sync and good support; some banks break and stay broken."
     },
     {
       "slug": "monarch-money",
@@ -134,6 +141,48 @@
         "Cost is the top recurring complaint at $100-200/yr"
       ],
       "verdict": "Strong Mint heir with real savings, but fragile bank connections exhaust users; expensive and hard to leave."
+    },
+    {
+      "slug": "bookipi",
+      "uxScore": 12,
+      "confirmed": [
+        "Quick professional invoices; recommended in trade subreddits as free option",
+        "Huge rating base: ~4.9 App Store (16K), 4.7 Google Play"
+      ],
+      "uxFailures": [
+        "Free plan capped at 3 invoices per 30 days; users outgrow it fast",
+        "UI updates called stupidly annoying and hard to use; users seek alternatives"
+      ],
+      "redFlags": [],
+      "verdict": "Works well for tiny volumes, but the 3-invoice monthly cap and disliked redesigns push users toward alternatives."
+    },
+    {
+      "slug": "avaza",
+      "uxScore": 15,
+      "confirmed": [
+        "All-in-one workflow confirmed: estimates, time tracking, expenses convert into invoices smoothly",
+        "Intuitive, easy to learn; several users call support excellent",
+        "Team time tracking praised; still shipping updates in 2025"
+      ],
+      "uxFailures": [
+        "Task tracking thinner than expected; some users switched or stalled"
+      ],
+      "redFlags": [],
+      "verdict": "Users confirm the time-tracking-to-invoice workflow works; complaints are weak tasks, no CRM, clunky mobile app."
+    },
+    {
+      "slug": "fina",
+      "uxScore": 13,
+      "confirmed": [
+        "Flexibility praised: users build fully personalized finance views, best-in-class customization",
+        "AskFina answers natural-language questions over your transaction data"
+      ],
+      "uxFailures": [
+        "Tracking loved but sticking to budget still hard; overspending continues",
+        "Financial-health overview incomplete; onboarding and polish gaps noted"
+      ],
+      "redFlags": [],
+      "verdict": "Genuinely flexible Notion-like tracker with useful AI queries; weaker at enforcing budgets than at analyzing them."
     }
   ],
   "gaps": []

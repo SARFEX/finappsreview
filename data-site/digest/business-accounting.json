@@ -878,7 +878,7 @@
   "appStoreRating": null,
   "googlePlayRating": null,
   "ratingsCount": null,
-  "yearLatestRelease": null,
+  "yearLatestRelease": 2026,
   "descriptionShort": "ERPNext is a free and open-source ERP from Frappe Technologies: general ledger, invoicing, purchasing, inventory, manufacturing, HR and CRM built on the Frappe Framework. Its audience is small and mid-size businesses. It stands out for having no license fees (GPL-3.0) — you pay only for hosting."
  },
  {
@@ -904,7 +904,7 @@
   "appStoreRating": null,
   "googlePlayRating": null,
   "ratingsCount": null,
-  "yearLatestRelease": null,
+  "yearLatestRelease": 2026,
   "descriptionShort": "Dolibarr is a free ERP/CRM for small businesses and freelancers: invoices, banking, inventory, orders, contacts and projects in a web interface that works out of the box. It stands out for easy installation and support for about 40 languages and multi-currency. It is distributed free under GPLv3+."
  },
  {
@@ -1212,7 +1212,8 @@
    "manualTransactions",
    "multiCurrency",
    "invoicing",
-   "taxEstimates"
+   "taxEstimates",
+   "offlineMode"
   ],
   "openSource": true,
   "status": "active",
@@ -3395,17 +3396,14 @@
   "pricingModel": "free",
   "priceDetails": "Free (open source, no subscriptions or paid plans)",
   "platforms": [
-   "windows",
-   "macos",
-   "linux"
+   "web"
   ],
   "features": [
    "invoicing",
    "manualTransactions",
    "multiCurrency",
    "reportsAndCharts",
-   "financialStatements",
-   "offlineMode"
+   "financialStatements"
   ],
   "openSource": true,
   "status": "active",
@@ -3413,7 +3411,7 @@
   "googlePlayRating": null,
   "ratingsCount": null,
   "yearLatestRelease": 2026,
-  "descriptionShort": "Frappe Books is a free, open-source desktop accounting app for freelancers and small businesses on Windows, macOS, and Linux. It offers double-entry bookkeeping, invoices and quotations, payments, inventory, and standard reports (P&L, balance sheet) — fully offline on a local database. It is developed by Frappe Technologies, the team behind ERPNext."
+  "descriptionShort": "Frappe Books is a free, open-source accounting app for freelancers and small businesses, rebuilt on the Frappe Framework as a self-hosted web app after the original Electron desktop edition reached end of life in 2026. It offers double-entry bookkeeping, invoices and quotations, payments, inventory, and standard reports (P&L, balance sheet). It is developed by Frappe Technologies, the team behind ERPNext."
  },
  {
   "slug": "bigcapital",
@@ -7963,14 +7961,15 @@
    "timeTracking",
    "reportsAndCharts",
    "financialStatements",
-   "multiCurrency"
+   "multiCurrency",
+   "offlineMode"
   ],
   "openSource": false,
   "status": "active",
   "appStoreRating": null,
   "googlePlayRating": null,
   "ratingsCount": null,
-  "yearLatestRelease": null,
+  "yearLatestRelease": 2026,
   "descriptionShort": "AccountEdge Pro is desktop accounting for small businesses in the US and Canada, running locally on Mac and Windows. It includes sales, purchases, banking, payroll, inventory and time tracking. Access to data away from the office is provided through the AccountEdge Connect and AccountEdge Hosted cloud add-ons."
  },
  {
@@ -8570,7 +8569,8 @@
    "reportsAndCharts",
    "multiCurrency",
    "taxFiling",
-   "sharedAccess"
+   "sharedAccess",
+   "offlineMode"
   ],
   "openSource": false,
   "status": "active",
@@ -9464,7 +9464,8 @@
    "reportsAndCharts",
    "financialStatements",
    "taxEstimates",
-   "multiCurrency"
+   "multiCurrency",
+   "offlineMode"
   ],
   "openSource": false,
   "status": "active",
@@ -9921,7 +9922,8 @@
    "invoicing",
    "multiCurrency",
    "reportsAndCharts",
-   "financialStatements"
+   "financialStatements",
+   "offlineMode"
   ],
   "openSource": true,
   "status": "active",
@@ -10499,7 +10501,7 @@
   "name": "onbalance",
   "category": "business-accounting",
   "pricingModel": "free",
-  "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0; JSON-LD site: offer price '0' USD)",
+  "priceDetails": "For free; without in-app purchases and advertising (App Store: Free, no In-App Purchases; Google Play: price 0)",
   "platforms": [
    "ios",
    "ipados",

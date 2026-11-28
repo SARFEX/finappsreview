@@ -1,0 +1,88 @@
+---
+// Фолбэк-аватар приложения: вместо img.app-logo (44×44, radius 10) на странице
+// приложения и логотипов списков (30×30, radius 7 / 22×22, radius 5), когда
+// иконка не скачана. Квадрат size×size, 1px var(--border), первая буква имени
+// в верхнем регистре на фоне из палитры из 8 приглушённых цветов (пары
+// светлая/тёмная тема в переменных --avatar-1…--avatar-8 ниже).
+// Цвет детерминированный: FNV-1a хеш slug по модулю 8 — один и тот же slug
+// даёт один и тот же цвет на всех страницах и при пересборках (без Math.random).
+interface Props {
+  name: string;
+  slug: string;
+  size?: number;
+  // false — когда буква значима (аватар 44×44 на странице приложения);
+  // декоративные аватары списков (22/30) остаются aria-hidden.
+  ariaHidden?: boolean;
+}
+
+const { name, slug, size = 44, ariaHidden = true } = Astro.props;
+
+// FNV-1a (32 бита). Math.imul — точное 32-битное целочисленное умножение,
+// >>> 0 удерживает беззнаковое значение; чистая функция от slug.
+function hashSlug(value: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < value.length; i++) {
+    h ^= value.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h >>> 0;
+}
+
+const firstChar = String(name ?? '').trim().charAt(0);
+const letter = (firstChar || '?').toUpperCase();
+const paletteIndex = (hashSlug(String(slug ?? '')) % 8) + 1; // 1…8 → --avatar-1…--avatar-8
+// Радиусы повторяют логотипы: 44 → 10px, 30 → 7px, 22 → 5px.
+const radius = size >= 40 ? 10 : size >= 28 ? 7 : 5;
+const fontSize = Math.round(size * 0.42 * 10) / 10; // ≈ 0.42 от size
+---
+
+<div
+  class="app-avatar"
+  style={`width:${size}px;height:${size}px;border-radius:${radius}px;font-size:${fontSize}px;background:var(--avatar-${paletteIndex});color:var(--avatar-letter);`}
+  aria-hidden={ariaHidden ? 'true' : null}
+>{letter}</div>
+
+<style>
+  /* Форма и рамка — те же, что у img.app-logo/.top-logo/.compare-logo
+     (см. global.css): 1px var(--border), квадрат, центрирование буквы. */
+  .app-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    user-select: none;
+  }
+
+  /* Палитра аватаров: 8 приглушённых пар (светлая тема — пастель L* 84–88,
+     тёмная — глубокие оттенки L* 25–33). Цвет буквы задаётся рядом с
+     переопределением темы: #26262b на светлой, #f4f4f5 на тёмной. Контраст
+     буквы проверен на всех 16 фонах (фактически 7.7:1–11.2:1, ≥ 4.5:1). */
+  :global(:root) {
+    --avatar-letter: #26262b;
+    --avatar-1: #ced9e8; /* blue   */
+    --avatar-2: #d3d0e7; /* indigo */
+    --avatar-3: #dfd1e5; /* violet */
+    --avatar-4: #e6d1d9; /* rose   */
+    --avatar-5: #e8d1c9; /* clay   */
+    --avatar-6: #e8ddc4; /* ochre  */
+    --avatar-7: #cde2e4; /* teal   */
+    --avatar-8: #d4dfd3; /* sage   */
+  }
+
+  :global([data-theme='dark']) {
+    --avatar-letter: #f4f4f5;
+    --avatar-1: #30415a;
+    --avatar-2: #3c375d;
+    --avatar-3: #4d3857;
+    --avatar-4: #573844;
+    --avatar-5: #56382e;
+    --avatar-6: #584b2d;
+    --avatar-7: #345255;
+    --avatar-8: #3e4d3d;
+  }
+</style>

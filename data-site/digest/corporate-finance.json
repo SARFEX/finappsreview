@@ -217,7 +217,8 @@
    "cashflowProjection",
    "aiAssistant",
    "sharedAccess",
-   "financialStatements"
+   "financialStatements",
+   "multiCurrency"
   ],
   "openSource": false,
   "status": "active",
@@ -361,7 +362,9 @@
    "financialStatements",
    "aiAssistant",
    "sharedAccess",
-   "autoCategorization"
+   "autoCategorization",
+   "taxEstimates",
+   "bankReconciliation"
   ],
   "openSource": false,
   "status": "active",
@@ -391,7 +394,8 @@
    "financialStatements",
    "aiAssistant",
    "sharedAccess",
-   "spendManagement"
+   "spendManagement",
+   "taxEstimates"
   ],
   "openSource": false,
   "status": "active",
@@ -643,7 +647,8 @@
    "aiAssistant",
    "sharedAccess",
    "autoCategorization",
-   "bankReconciliation"
+   "bankReconciliation",
+   "taxEstimates"
   ],
   "openSource": false,
   "status": "active",
@@ -679,7 +684,7 @@
   "appStoreRating": null,
   "googlePlayRating": null,
   "ratingsCount": null,
-  "yearLatestRelease": null,
+  "yearLatestRelease": 2026,
   "descriptionShort": "CCH Tagetik is a corporate performance management (CPM) platform from Wolters Kluwer: financial close and consolidation, extended planning, ESG and statutory reporting, corporate tax, and analytics with GenAI (Ask AI). It is available in the cloud or on-premise, multilingual and multicurrency. Pricing is quote-based."
  },
  {
@@ -697,7 +702,9 @@
    "financialStatements",
    "taxEstimates",
    "multiCurrency",
-   "aiAssistant"
+   "aiAssistant",
+   "bankReconciliation",
+   "cashflowProjection"
   ],
   "openSource": false,
   "status": "active",
@@ -724,7 +731,10 @@
    "reportsAndCharts",
    "cashflowProjection",
    "multiCurrency",
-   "aiAssistant"
+   "aiAssistant",
+   "taxEstimates",
+   "bankReconciliation",
+   "financialStatements"
   ],
   "openSource": false,
   "status": "active",
@@ -1228,7 +1238,7 @@
   "appStoreRating": null,
   "googlePlayRating": null,
   "ratingsCount": null,
-  "yearLatestRelease": null,
+  "yearLatestRelease": 2026,
   "descriptionShort": "A British SaaS for cash flow forecasting: daily synchronization with Xero and QuickBooks Online turns actuals into rolling forecasts — a 13-week view and monthly projections up to 3 years. Founded in 2012 in Edinburgh (Scotland). Plans start at roughly £99/month, with a 14-day free trial."
  },
  {
@@ -2123,7 +2133,8 @@
    "reportsAndCharts",
    "aiAssistant",
    "multiCurrency",
-   "offlineMode"
+   "offlineMode",
+   "financialStatements"
   ],
   "openSource": false,
   "status": "active",

@@ -27,6 +27,14 @@
       "verdict": "No independent user feedback found; open-source cross-platform design remains unverified by real users. Unproven usability caps the score below evidenced rivals."
     },
     {
+      "slug": "myfin-budget",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
+      "redFlags": [],
+      "verdict": "No independent user reviews found; open-source project mentions only, plus some self-hosting deployment friction."
+    },
+    {
       "slug": "pocketsmith",
       "uxScore": 14,
       "confirmed": [
@@ -41,12 +49,17 @@
       "verdict": "Serious forecasting tool for engaged planners; weak mobile app and fiddly sync for everyone else."
     },
     {
-      "slug": "myfin-budget",
-      "uxScore": 10,
-      "confirmed": [],
-      "uxFailures": [],
+      "slug": "zenmoney",
+      "uxScore": 13,
+      "confirmed": [
+        "Many users say it is the only app with trouble-free bank sync; support praised",
+        "Bank sync spans 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry"
+      ],
+      "uxFailures": [
+        "Bank sync stops for some banks and categories get misdetected; RuStore update gap blocks sync"
+      ],
       "redFlags": [],
-      "verdict": "No independent user reviews found; open-source project mentions only, plus some self-hosting deployment friction."
+      "verdict": "Popular tracker with mostly reliable sync and good support; some banks break and stay broken."
     },
     {
       "slug": "monarch-money",
@@ -66,17 +79,12 @@
       "verdict": "Strong Mint heir with real savings, but fragile bank connections exhaust users; expensive and hard to leave."
     },
     {
-      "slug": "zenmoney",
-      "uxScore": 13,
-      "confirmed": [
-        "Many users say it is the only app with trouble-free bank sync; support praised",
-        "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
-      ],
-      "uxFailures": [
-        "Bank sync stops for some banks and categories get misdetected; RuStore update gap blocks sync"
-      ],
+      "slug": "moneytool",
+      "uxScore": 10,
+      "confirmed": [],
+      "uxFailures": [],
       "redFlags": [],
-      "verdict": "Popular tracker with mostly reliable sync and good support; some banks break and stay broken."
+      "verdict": "Evidence is mostly developer self-promotion posts; no independent user reviews found."
     },
     {
       "slug": "cashflow-calendar",
@@ -85,6 +93,20 @@
       "uxFailures": [],
       "redFlags": [],
       "verdict": "Only developer content and store listings; no independent user feedback found."
+    },
+    {
+      "slug": "copilot-money",
+      "uxScore": 15,
+      "confirmed": [
+        "Best-in-class UI users call beautiful; design puts it on comparison shortlists",
+        "Users stay for years: 3+ years of use without a single problem"
+      ],
+      "uxFailures": [
+        "Category rules cannot be edited or deleted without contacting support",
+        "No transaction import, so old history cannot be loaded for accurate budgets"
+      ],
+      "redFlags": [],
+      "verdict": "Design-first app users love and keep; functionality lags the UI, import missing, rules locked behind support."
     }
   ],
   "gaps": []

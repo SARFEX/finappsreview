@@ -1,71 +1,87 @@
 {
  "slug": "top-best-mobile-cashflow-apps-solopreneurs",
  "title": "Best Mobile Cash-Flow Apps for Solopreneurs 2026",
- "description": "onbalance, Fingrom and PocketSmith lead the mobile cash-flow apps for solopreneurs in 2026: manual income and expense tracking with future-balance forecasts on the phone.",
- "intro": "A solopreneur runs the business from the phone: client payments land, expenses go out, and the only forecast that matters is whether the balance holds. This ranking covers mobile apps built for that loop.\n\nEvery ranked app projects cash flow from manually tracked income and expenses on iOS or Android. Purpose fit rewards multi-currency accounts, offline use and shared access for partners or small crews. Places follow the Total after the inclusion gates.",
+ "description": "onbalance, Fingrom and MyFin Budget lead the mobile cash-flow apps for solopreneurs in 2026: manual income and expense tracking with balance forecasts on the phone.",
+ "intro": "A solopreneur runs a one-person business, and the money question is brutally concrete: client payments arrive in irregular lumps, subscriptions and taxes leave on their own schedule, and everything hangs on whether the balance survives until the next invoice pays. The apps in this ranking draw that picture on the phone — manual income and expense tracking on iOS or Android feeding a projected balance that shows the coming weeks before they happen.\n\nThe bar for entry is the cash-flow core: a cashflow projection plus income and expense tracking on mobile. Depth breaks the ties between equal cores — manual transactions, offline mode, multi-currency accounts and invoicing — because a self-employed person's ledger lives on the phone, sometimes without signal, sometimes in more than one currency. Places follow the v3 Total, a 0–100 sum of purpose fit (up to 40 points), platforms, price, liveness and privacy, with a real-user UX audit (0–20) replacing the catalog's baseline UX score; documented failure patterns subtract points and verified red flags are reflected in the audit score.",
  "order": [
   "onbalance",
   "fingrom",
-  "pocketsmith",
   "myfin-budget",
-  "monarch-money",
+  "pocketsmith",
   "zenmoney",
-  "cashflow-calendar"
+  "monarch-money",
+  "moneytool",
+  "cashflow-calendar",
+  "copilot-money"
  ],
  "top3": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance leads because it is built for exactly this loop: manual income and expense entry on the phone, multi-currency accounts including crypto, offline use, shared organizations for partners or crews, and a future-balance forecast that flags cash shortfalls. It has no invoicing, reports or bank sync.",
+   "whyHere": "onbalance covers the whole cash-flow core on the phone and three of the four depth factors: manual income and expense entry, multi-currency accounts including crypto, offline mode and a future-balance forecast that flags cash shortfalls — completely free, with no ads or in-app purchases. It is offline-first with on-device end-to-end encryption and no external connections, and shared organizations let a partner or crew read the same ledger without breaking that encryption. Invoicing is the one depth factor missing, there is no bank sync by design, and there are no store ratings yet, so independent evidence is thinner than established rivals'.",
    "strengths": [
-    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+    "Manual income and expense entry across multi-currency accounts including crypto, with a future-balance forecast built from recurring bills",
     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI"
    ],
-   "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+   "lacked": "There is no invoicing — the one depth factor it does not cover — no reports or budgeting module and no web interface; export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
   },
   {
    "slug": "fingrom",
-   "whyHere": "Fingrom matches the cash-flow core with budgets, goals and recurring payments, free and open source across platforms. It has no shared access, and independent review evidence is still thin.",
+   "whyHere": "Fingrom pairs the full cash-flow core with three of the four depth factors — manual transactions, offline mode and multi-currency accounts including crypto — as a free, open-source app with the widest platform coverage here, from Windows, macOS and Linux to web, Android and iOS. Budgets, goals and recurring payments surround the forecast, with data stored locally and encrypted P2P sync between devices. Invoicing is absent, and no independent review base has surfaced yet, which caps its UX score below evidenced rivals.",
    "strengths": [
-    "Broad platform coverage with local data and encrypted P2P sync",
-    "CSV/QIF/OFX import and XLSX export documented"
+    "Covers manual transactions, offline mode and multi-currency accounts including crypto — three of the four depth factors",
+    "Broad platform coverage with local data and encrypted P2P sync; CSV/QIF/OFX import and XLSX export documented",
+    "Free with no ads and no limits; budgets, goals and recurring payments surround the cash-flow projection"
    ],
-   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
+   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only, and there is no invoicing or shared access."
   },
   {
-   "slug": "pocketsmith",
-   "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances and shared household access. Freemium pricing with paid tiers and bank-sync dependence hold it third.",
+   "slug": "myfin-budget",
+   "whyHere": "MyFin Budget takes third as the only free, self-hosted pick in the top three: an open-source (GPL-3.0) web platform with an Android client that covers the cash-flow core — income, expenses and a cashflow projection — plus manual transactions, offline mode and multi-currency accounts. It runs either in a cloud demo mode or on the user's own infrastructure, so the cost stays at zero and the data stays with the owner. The audit found no independent user reviews, so its UX score rests on card facts, and self-hosting brings deployment friction.",
    "strengths": [
-    "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
-    "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
-    "Real free tier (manual import, 2 accounts, 12 budgets, 6-month forecast) and paid tiers from $9.99/month billed annually, plus a public API and an MCP server"
+    "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
+    "Full core coverage — cashflow projection, income and expense tracking — with goals, investment tracking and reports also on the card",
+    "Android client alongside the web platform, with an offline mode"
    ],
-   "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
+   "lacked": "No independent user reviews found in the audit (the score rests on card facts), no bank sync by design, end-to-end encryption is absent from the card, and self-hosting brings deployment friction."
   }
  ],
  "apps": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance leads because it is built for exactly this loop: manual income and expense entry on the phone, multi-currency accounts including crypto, offline use, shared organizations for partners or crews, and a future-balance forecast that flags cash shortfalls. It has no invoicing, reports or bank sync.",
+   "whyHere": "onbalance covers the whole cash-flow core on the phone and three of the four depth factors: manual income and expense entry, multi-currency accounts including crypto, offline mode and a future-balance forecast that flags cash shortfalls — completely free, with no ads or in-app purchases. It is offline-first with on-device end-to-end encryption and no external connections, and shared organizations let a partner or crew read the same ledger without breaking that encryption. Invoicing is the one depth factor missing, there is no bank sync by design, and there are no store ratings yet, so independent evidence is thinner than established rivals'.",
    "strengths": [
-    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+    "Manual income and expense entry across multi-currency accounts including crypto, with a future-balance forecast built from recurring bills",
     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
+    "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI"
    ],
-   "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+   "lacked": "There is no invoicing — the one depth factor it does not cover — no reports or budgeting module and no web interface; export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
   },
   {
    "slug": "fingrom",
-   "whyHere": "Fingrom matches the cash-flow core with budgets, goals and recurring payments, free and open source across platforms. It has no shared access, and independent review evidence is still thin.",
+   "whyHere": "Fingrom pairs the full cash-flow core with three of the four depth factors — manual transactions, offline mode and multi-currency accounts including crypto — as a free, open-source app with the widest platform coverage here, from Windows, macOS and Linux to web, Android and iOS. Budgets, goals and recurring payments surround the forecast, with data stored locally and encrypted P2P sync between devices. Invoicing is absent, and no independent review base has surfaced yet, which caps its UX score below evidenced rivals.",
    "strengths": [
-    "Broad platform coverage with local data and encrypted P2P sync",
-    "CSV/QIF/OFX import and XLSX export documented"
+    "Covers manual transactions, offline mode and multi-currency accounts including crypto — three of the four depth factors",
+    "Broad platform coverage with local data and encrypted P2P sync; CSV/QIF/OFX import and XLSX export documented",
+    "Free with no ads and no limits; budgets, goals and recurring payments surround the cash-flow projection"
    ],
-   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only."
+   "lacked": "No independent user-review base yet, so usability and stability rest on official sources only, and there is no invoicing or shared access."
+  },
+  {
+   "slug": "myfin-budget",
+   "whyHere": "MyFin Budget takes third as the only free, self-hosted pick in the top three: an open-source (GPL-3.0) web platform with an Android client that covers the cash-flow core — income, expenses and a cashflow projection — plus manual transactions, offline mode and multi-currency accounts. It runs either in a cloud demo mode or on the user's own infrastructure, so the cost stays at zero and the data stays with the owner. The audit found no independent user reviews, so its UX score rests on card facts, and self-hosting brings deployment friction.",
+   "strengths": [
+    "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
+    "Full core coverage — cashflow projection, income and expense tracking — with goals, investment tracking and reports also on the card",
+    "Android client alongside the web platform, with an offline mode"
+   ],
+   "lacked": "No independent user reviews found in the audit (the score rests on card facts), no bank sync by design, end-to-end encryption is absent from the card, and self-hosting brings deployment friction."
   },
   {
    "slug": "pocketsmith",
-   "whyHere": "PocketSmith is the forecasting specialist with a calendar view of projected balances and shared household access. Freemium pricing with paid tiers and bank-sync dependence hold it third.",
+   "whyHere": "PocketSmith is the forecasting specialist: balances projected day by day up to 60 years ahead on a transactions calendar, with a real free tier and multi-country bank sync that audit users pay for. Under this top's criteria it covers the core plus two depth factors — manual transactions and multi-currency — but not offline mode or invoicing, and the stripped-down mobile app plus freemium pricing hold it fourth.",
    "strengths": [
     "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
     "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
@@ -74,18 +90,18 @@
    "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
   },
   {
-   "slug": "myfin-budget",
-   "whyHere": "MyFin Budget covers the mobile cash-flow core in a free web-and-Android package. Its depth set is narrower and the evidence base is thin.",
+   "slug": "zenmoney",
+   "whyHere": "Zenmoney automates the tracking side: bank sync across 3,300+ institutions worldwide, bank SMS parsing and quick manual entry, with budgets and category spending forecasts over the full asset picture — accounts, loans, deposits, investments and cryptocurrency. It covers the core plus manual transactions but none of the other depth factors, which places it fifth despite a strong audit record: users call it the only app with trouble-free bank sync and praise the support.",
    "strengths": [
-    "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
-    "Every criteria feature of this top covered, with goals also on the card, plus investment tracking, multi-currency and cashflow projection",
-    "Android client alongside the web platform, with an offline mode"
+    "Bank sync across 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry",
+    "Users call it the only app with trouble-free bank sync; support is praised",
+    "Full asset picture beyond cash flow: accounts, loans, deposits, investments and cryptocurrency, with budgets and spending forecasts by category"
    ],
-   "lacked": "No independent user reviews found in the audit (the score rests on card facts), no bank sync by design, end-to-end encryption is absent from the card, and self-hosting brings deployment friction."
+   "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, pricing is quoted in rubles and varies by platform and region, and there is no offline mode, multi-currency or invoicing depth."
   },
   {
    "slug": "monarch-money",
-   "whyHere": "Monarch Money gives solopreneurs business and personal cash in one dashboard with forecasting on higher tiers. Bank-sync dependence and cost place it in the lower half.",
+   "whyHere": "Monarch Money carries the widest suite here — budgets, goals, a net worth timeline, investments, crypto, subscription tracking and shared access, with an AI Assistant over your transactions, cash flow and net worth — and the strongest rating evidence: 4.89 on the App Store from 116,321 ratings. It covers the core and manual transactions but misses offline mode, multi-currency and invoicing, and the $99.99–$199.99/year subscription with fragile bank connections holds it sixth.",
    "strengths": [
     "Best-rated app here: 4.89 on the App Store from 116,321 ratings; audit users call it the Mint replacement that finally works and keep paying for it",
     "Full family finance picture: budgets, goals, net worth timeline, investments, crypto, subscription tracking and shared access, with an AI Assistant that answers questions over your transactions, cash flow and net worth",
@@ -94,50 +110,68 @@
    "lacked": "Bank connections break — constant reconnects, nightly 2FA texts and a Fidelity integration dead for over a year — data export is a horrendous task (a lock-in red flag), debt payoff is poorly integrated with the budget, and the $99.99-$199.99/year price is the audit's top complaint; the assistant explains and asks before changing anything, but it cannot move money or pay bills."
   },
   {
-   "slug": "zenmoney",
-   "whyHere": "ZenMoney tracks income and expenses on mobile with bank sync across 3,300+ institutions. Its forecast and sharing depth are narrower than the leaders.",
+   "slug": "moneytool",
+   "whyHere": "MoneyTool speaks the solopreneur's language — it is positioned around questions like \"how long could I live without income\" — and puts expenses, budgets, accounts, net worth and financial forecasts on one dashboard with no sign-up, no ads and no bank linking. It covers the cash-flow core, but none of the depth factors are on the card — manual transactions, offline mode, multi-currency and invoicing are all absent — and the audit found only developer self-promotion posts, no independent user reviews, which caps its UX score at 10/20.",
    "strengths": [
-    "Bank sync across 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry",
-    "Users call it the only app with trouble-free bank sync; support is praised",
-    "4.5 App Store and 4.2 Google Play across tens of thousands of ratings"
+    "Financial forecasts framed around survival questions like \"how long could I live without income\", alongside budgets, bills, goals and net worth",
+    "Privacy-first positioning: works with no sign-up, no ads and no bank linking",
+    "Modest pricing: basic functions free, then $1.99/month, $9.99/year or a one-time $24.99 lifetime purchase"
    ],
-   "lacked": "Sync stops for some banks and stays broken, categories get misdetected, a RuStore update gap blocks sync, and pricing is quoted in rubles and varies by platform and region."
+   "lacked": "The whole depth set — manual transactions, offline mode, multi-currency, invoicing — is absent from the card, there is no bank linking by design, and the evidence base is developer self-promotion posts rather than independent user reviews."
   },
   {
    "slug": "cashflow-calendar",
-   "whyHere": "Cashflow Calendar focuses on the calendar view of upcoming balances for mobile users. Its tracking depth is the narrowest in this ranking.",
+   "whyHere": "Cash Flow Calendar is built for irregular income: income and bills sit on calendar dates and the balance is projected forward day by day, with tight and negative days flagged 30, 60 or 90 days ahead. It covers the core plus manual transactions, with optional US bank connections via Plaid or fully manual entry, but no offline mode, multi-currency or invoicing — and a subscription price of $12/month or $108/year with no independent user feedback keeps it eighth.",
    "strengths": [
-    "Calendar view of upcoming balances built for mobile use",
-    "Manual income and expense entry with cash-flow projection"
+    "Calendar view of upcoming balances built for mobile use, with tight and negative days flagged in advance",
+    "Forecast horizon of 30, 60 or 90 days per the release history; manual entry works with or without optional US bank connections via Plaid"
    ],
-   "lacked": "Tracking depth is narrower than the leaders, with no shared access or offline depth in the catalog."
+   "lacked": "Tracking depth is narrower than the leaders — no offline mode, multi-currency or invoicing in the catalog — and the audit found only developer content and store listings (a 5.0 App Store rating from just 4 ratings), so there is no independent user voice."
+  },
+  {
+   "slug": "copilot-money",
+   "whyHere": "Copilot Money holds ninth place with one of the best UX scores here (15/20) because the formula weighs purpose coverage first — and this is not a cash-flow-first app: income tracking is absent from the card, and manual transactions are its only depth factor. What it does carry is a polished Apple-and-web suite — budgets, expenses, investments, net worth and an approval-gated AI assistant, with automatic sync from more than 16,000 banks — and users who stay for years: 3+ years of use without a single problem. For a solopreneur it works as a spending-side companion to a cash-flow tool, under a $9/month or $109/year subscription.",
+   "strengths": [
+    "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
+    "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
+    "4.8 App Store rating across 31,000 ratings"
+   ],
+   "lacked": "Income tracking is absent from the card — the reason its purpose score trails this ranking despite the 15/20 UX audit; category rules cannot be edited or deleted without contacting support, there is no transaction import for old history and no Android app, and offline mode, multi-currency and invoicing are all missing from a $9/month or $109/year subscription."
   }
  ],
  "faq": [
   {
    "q": "What is the best mobile cash-flow app for a solopreneur?",
-   "a": "onbalance leads this ranking: manual income and expense entry, multi-currency accounts, offline use and a future-balance forecast in one free app. Fingrom is the open-source alternative with budgets and goals."
+   "a": "onbalance leads this ranking: manual income and expense entry, multi-currency accounts, offline mode and a future-balance forecast in one free app with on-device end-to-end encryption. Fingrom is the free open-source alternative across desktop and mobile, and MyFin Budget is the free self-hosted pick with an Android client."
   },
   {
-   "q": "Can a small crew share one cash-flow view?",
-   "a": "Yes. onbalance shares organizations through invite links while keeping end-to-end encryption, and PocketSmith and Monarch Money offer household-style sharing. Shared access is scored as depth in this ranking."
+   "q": "Why are manual transactions a depth factor and not a core criterion?",
+   "a": "The core asks only for income tracking, expense tracking and a cash-flow projection; how transactions get into the app is scored as depth. Manual transactions, offline mode, multi-currency accounts and invoicing form the depth set, so an app that keeps a solopreneur's ledger complete without a bank connection outranks one that needs sync to be useful."
   },
   {
-   "q": "Do these apps replace invoicing software?",
-   "a": "No. These apps track and forecast cash flow; client invoicing is a separate job covered by the freelance invoicing ranking."
+   "q": "Which of these apps work without a bank connection?",
+   "a": "onbalance is offline-first by design with no bank sync at all, Fingrom and MyFin Budget keep data local or self-hosted, and MoneyTool works with no sign-up and no bank linking. Zenmoney sits at the other extreme with sync across 3,300+ institutions worldwide, and PocketSmith's free tier runs on manual import."
+  },
+  {
+   "q": "Do any of these apps send invoices to clients?",
+   "a": "No — invoicing is a depth factor here and none of the nine picks cover it, so client billing needs a separate tool; the freelance invoicing ranking covers that job. The wider suites (Monarch Money, Copilot Money) track spending and subscriptions but do not issue invoices either."
+  },
+  {
+   "q": "How is this ranking different from the personal cash-flow top?",
+   "a": "The forecast job is the same, but the pool and the depth set differ: this top is mobile-first and self-employed-focused — client money, irregular income — scoring manual transactions, offline mode, multi-currency and invoicing as depth, while the personal cash-flow ranking covers the same projection job with no business angle, and the freelancer finance ranking scores invoicing in depth across a wider platform pool."
   }
  ],
- "why": "The pool is mobile-first by design: cash-flow projection with manual income and expense entry on iOS or Android, scored on multi-currency support, offline use and shared access. onbalance leads because it is the only free pick that combines all three depth features with an offline-first forecast; its lacked note states the missing invoicing, reports and bank sync plainly. Desktop accounting suites are covered by the offline business ranking.",
+ "why": "The criteria keep the cash-flow core minimal — projection, income and expense tracking — and move manual transactions into depth alongside offline mode, multi-currency accounts and invoicing, because a self-employed person's money arrives from clients in irregular lumps, often across currencies, and the phone is where the ledger lives. This is the mobile, business-aware slice of the catalog's cashflowProjection flag: the personal cash-flow ranking covers the same forecasting job with no business angle, and the freelancer finance ranking widens the pool beyond mobile with invoicing in its depth set for client-billing workflows.",
  "criteriaFeatures": [
   "cashflowProjection",
   "incomeTracking",
-  "expenseTracking",
-  "manualTransactions"
+  "expenseTracking"
  ],
  "criteriaDepthFeatures": [
-  "multiCurrency",
+  "manualTransactions",
   "offlineMode",
-  "sharedAccess"
+  "multiCurrency",
+  "invoicing"
  ],
  "relatedTops": [
   {
@@ -150,5 +184,5 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-11-28"
 }
