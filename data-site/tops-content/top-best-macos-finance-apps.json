@@ -1,39 +1,29 @@
 {
  "slug": "top-best-macos-finance-apps",
- "title": "Best macOS Finance Apps 2026: Actual Budget MMEX",
- "description": "Actual Budget, Money Manager Ex and GnuCash lead the macOS finance apps of 2026, with Banktivity as the native Apple pick for Mac, iPhone and iPad.",
- "intro": "Mac finance software splits into native Apple applications and cross-platform desktop programs that also ship a Mac build. This ranking covers installed macOS applications; browser services that merely open on a Mac are covered elsewhere.\n\nEvery ranked app tracks expenses on macOS. Purpose fit rewards budgeting, reports and charts, and offline use with a local file. The candidate pool was checked against external 2026 Mac finance roundups so native names like Banktivity are judged beside the cross-platform leaders.",
+ "title": "Best macOS Finance Apps 2026: MMEX, GnuCash",
+ "description": "Money Manager Ex, GnuCash and hledger lead the macOS finance apps of 2026: desktop expense managers with investments, multi-currency books and offline files.",
+ "intro": "Mac finance software splits into native Apple applications and cross-platform desktop programs that also ship a Mac build. This ranking covers installed macOS applications; browser services that merely open on a Mac are covered elsewhere.\n\nEvery ranked app tracks expenses on macOS. Purpose fit rewards the desktop depth set: budgeting, reports and charts, offline work on a local file, investment tracking and multi-currency books — the coverage that separates desktop managers from phone-first trackers. The candidate pool was checked against external 2026 Mac finance roundups so native names like Banktivity stay in the field beside the cross-platform leaders.",
  "order": [
-  "actual-budget",
   "money-manager-ex",
   "gnucash",
-  "homebank-2",
   "hledger",
+  "actual-budget",
+  "homebank-2",
   "kmymoney",
   "skrooge",
+  "flow",
   "fingrom",
   "alzex-finance",
-  "flow",
   "moneyspire",
+  "koshelek-cost-track",
   "quicken-classic",
   "moneydance",
   "banktivity"
  ],
  "top3": [
   {
-   "slug": "actual-budget",
-   "whyHere": "Actual Budget leads on macOS as it does on Windows: free envelope budgeting with a local file and the strongest audit in the field. Phones get the web interface rather than native apps.",
-   "strengths": [
-    "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-    "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
-    "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
-    "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
-   ],
-   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
-  },
-  {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex is the free offline veteran for Mac users who want accounts, budgets and reports in one local file. Development moves slowly and the interface adds clicks.",
+   "whyHere": "Money Manager Ex tops the macOS field on Total: its card covers every depth feature — budgeting, reports and charts, offline mode, investment tracking and multi-currency — while the app stays free across five platforms. KMyMoney matches that depth but trails on platform count and a uxScore of 12/20 against 14/20.",
    "strengths": [
     "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
     "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
@@ -43,30 +33,30 @@
   },
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank connections run through HBCI/OFX DirectConnect in some countries plus statement import.",
+   "whyHere": "GnuCash covers the same five depth features and adds double-entry accounting with financial statements, yet lands second: its platform list counts four builds against Money Manager Ex's five, with uxScore 14/20 for both. The learning curve is the price of that depth.",
    "strengths": [
     "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
     "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
     "End-to-end small-business coverage: invoicing, reconciliation, budgets, investment tracking and native multi-currency"
    ],
    "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
+  },
+  {
+   "slug": "hledger",
+   "whyHere": "hledger covers four of the five depth features — reports and charts, offline use, investments and multi-currency — but the card lists no budgeting, which costs purpose points and leaves it third, half a point ahead of Actual Budget. The plain-text journal is the trade: books you can diff, version and back up yourself.",
+   "strengths": [
+    "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
+    "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
+    "Runs on Windows, macOS, Linux and the web, with a terminal UI (hledger-ui) and a web interface (hledger-web) on top of the CLI; multi-currency, investments and crypto supported",
+    "Enthusiast community around plain-text accounting keeps it current (2026 release)"
+   ],
+   "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
   }
  ],
  "apps": [
   {
-   "slug": "actual-budget",
-   "whyHere": "Actual Budget leads on macOS as it does on Windows: free envelope budgeting with a local file and the strongest audit in the field. Phones get the web interface rather than native apps.",
-   "strengths": [
-    "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-    "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
-    "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
-    "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
-   ],
-   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
-  },
-  {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex is the free offline veteran for Mac users who want accounts, budgets and reports in one local file. Development moves slowly and the interface adds clicks.",
+   "whyHere": "Money Manager Ex tops the macOS field on Total: its card covers every depth feature — budgeting, reports and charts, offline mode, investment tracking and multi-currency — while the app stays free across five platforms. KMyMoney matches that depth but trails on platform count and a uxScore of 12/20 against 14/20.",
    "strengths": [
     "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
     "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
@@ -76,7 +66,7 @@
   },
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash brings free double-entry accounting to macOS with invoicing, investments and multi-currency books. The learning curve is real, and bank connections run through HBCI/OFX DirectConnect in some countries plus statement import.",
+   "whyHere": "GnuCash covers the same five depth features and adds double-entry accounting with financial statements, yet lands second: its platform list counts four builds against Money Manager Ex's five, with uxScore 14/20 for both. The learning curve is the price of that depth.",
    "strengths": [
     "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
     "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
@@ -85,17 +75,8 @@
    "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
   },
   {
-   "slug": "homebank-2",
-   "whyHere": "HomeBank offers decades of personal accounting on macOS with strong OFX, QIF and CSV import. It has no mobile companion.",
-   "strengths": [
-    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
-    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
-   ],
-   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
-  },
-  {
    "slug": "hledger",
-   "whyHere": "hledger suits Mac users who want a plain-text ledger they can diff and version-control. Entry is manual in an editor or terminal.",
+   "whyHere": "hledger covers four of the five depth features — reports and charts, offline use, investments and multi-currency — but the card lists no budgeting, which costs purpose points and leaves it third, half a point ahead of Actual Budget. The plain-text journal is the trade: books you can diff, version and back up yourself.",
    "strengths": [
     "Free and open source (GPLv3+): the double-entry journal is a readable text file you own, version and back up yourself",
     "Forecast confirmed in the manual: --forecast generates future transactions from periodic rules, six months ahead by default and extendable to any period",
@@ -105,8 +86,28 @@
    "lacked": "The learning curve is steep — some users walked away after two months of faffing — and there is no bank sync and no mobile app, so it fits technical users rather than mainstream personal finance."
   },
   {
+   "slug": "actual-budget",
+   "whyHere": "On macOS Actual Budget gives up its podium: the depth set adds investment tracking and multi-currency, neither on its card, so three of five features covered leave purpose behind the full-coverage managers. Its 15/20 UX score and bank reconciliation as the strongest privacy-and-sync story in the field keep it fourth, and its envelope method still owns the budgeting depth.",
+   "strengths": [
+    "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
+    "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+    "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
+    "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
+   ],
+   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+  },
+  {
+   "slug": "homebank-2",
+   "whyHere": "HomeBank runs natively on macOS with four of five depth features — the card lists no investment tracking — and keeps its ledger in a local file with bank reconciliation on the side. A 15/20 UX audit is the joint-best here, but desktop-only delivery across three platforms and no multi-currency leave it fifth.",
+   "strengths": [
+    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
+    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+   ],
+   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+  },
+  {
    "slug": "kmymoney",
-   "whyHere": "KMyMoney covers budgets, reports and investments in a traditional desktop register on macOS. Its interface trails the leaders.",
+   "whyHere": "KMyMoney matches the full depth coverage — budgeting, reports, offline use, investments and multi-currency are all on its card — yet sits sixth: three platforms and a uxScore of 12/20 cost it against the wider and better-audited leaders.",
    "strengths": [
     "Budgets, reports and investment tracking in a traditional desktop register",
     "Free and open source with active KDE maintenance"
@@ -115,7 +116,7 @@
   },
   {
    "slug": "skrooge",
-   "whyHere": "Skrooge is the KDE option for Mac desktops with budgets, multi-currency accounts and reports. Independent feedback is sparse.",
+   "whyHere": "Skrooge covers four of five depth features — no investment tracking on the card — and ships only Linux and macOS builds, so the platform factor stays low. uxScore is 13/20 and independent feedback remains sparse, leaving it seventh.",
    "strengths": [
     "Free open source with budgets, reports and charts and multi-currency handling",
     "A long-term user calls it wonderful after 1.5 years and values reimbursement tracking",
@@ -124,8 +125,18 @@
    "lacked": "Independent feedback is scarce, the catalog lists no Windows build or mobile companion, and there is no investment tracking."
   },
   {
+   "slug": "flow",
+   "whyHere": "Flow records rather than plans: budgeting, reports and investments are all absent from its card, so only two of five depth features are covered and purpose is the lowest in the top ten. It still beats Fingrom on the Total tie-break because its uxScore is 13/20 against 7/20.",
+   "strengths": [
+    "No ads, no subscriptions, no account; fully offline with no trackers or analytics",
+    "Unlimited accounts and currencies, cryptocurrencies included, across Android, iOS, Linux and macOS",
+    "CSV and PDF export plus device backups keep the ledger portable"
+   ],
+   "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
+  },
+  {
    "slug": "fingrom",
-   "whyHere": "Fingrom is the modern free cross-platform entrant with budgets, goals and encrypted sync. Thin independent review evidence caps its UX score.",
+   "whyHere": "Fingrom brings its free, ad-less ledger to macOS inside a six-platform build: budgets, reports, offline mode and multi-currency accounts from the depth set, only investment tracking missing. With no independent reviews on record its uxScore of 7/20 drops it behind Flow on the tie-break.",
    "strengths": [
     "Broad platform coverage with local data and encrypted P2P sync",
     "CSV/QIF/OFX import and XLSX export documented"
@@ -134,7 +145,7 @@
   },
   {
    "slug": "alzex-finance",
-   "whyHere": "Alzex Finance spans macOS and mobile with budgets, multi-currency accounts and reports. Freemium pricing with paid tiers holds it in the lower half.",
+   "whyHere": "Alzex Finance keeps its free Home edition on macOS with budgeting, reports, offline mode and multi-currency — four of the five depth features, investment tracking absent from the card. Thin privacy marks (no open-source licence, partial export) and a 13/20 UX score put it tenth, ahead of Moneyspire on the tie-break.",
    "strengths": [
     "Debt and credit tracking is an official feature — borrow, lend and repay in any account and any currency — alongside budgets and categories with unlimited nesting",
     "Wide platform coverage: Windows, macOS, iOS and Android, plus a portable USB version, with sync across devices",
@@ -144,18 +155,8 @@
    "lacked": "No named snowball or avalanche scheduler — payoff runs through debt-and-loan records — and the free edition's boundary is undocumented: the catalog lists a free Home edition, but the live purchase page leads with a 30-day trial and licensing from $4/month. Independent store-rating evidence remains thin."
   },
   {
-   "slug": "flow",
-   "whyHere": "Flow is the mobile-first open-source tracker that also runs on macOS, fully offline with no tracking. It records rather than budgets, which caps its purpose fit.",
-   "strengths": [
-    "No ads, no subscriptions, no account; fully offline with no trackers or analytics",
-    "Unlimited accounts and currencies, cryptocurrencies included, across Android, iOS, Linux and macOS",
-    "CSV and PDF export plus device backups keep the ledger portable"
-   ],
-   "lacked": "It records rather than plans — no budgets or goals, no statement import — and its Play Store name collides with an unrelated closed-source app."
-  },
-  {
    "slug": "moneyspire",
-   "whyHere": "Moneyspire is the perpetual-license traditional pick with a native Mac client, budgets, bills and reports. Sync reliability limits its score.",
+   "whyHere": "Moneyspire is the macOS pick with the fullest depth card here: budgeting, reports, offline mode, investments and multi-currency, all on a one-time licence near $59.99 that costs less than a year of the subscriptions above. A 11/20 UX score and the paid entry behind a free field leave it eleventh.",
    "strengths": [
     "Perpetual licence without a subscription",
     "Budgets, bills, reports and investments across Mac, Windows and Linux"
@@ -163,8 +164,19 @@
    "lacked": "Sync reliability complaints recur, and online services need continued paid upgrades after the first year."
   },
   {
+   "slug": "koshelek-cost-track",
+   "whyHere": "Cost Track is the native-Mac entrant of this field: an Artezio expense tracker with list-style accounts, 150+ currencies with automatic conversion, spending charts and Dropbox sync for shared family budgets, rated 4.6 on the App Store across about 5,300 ratings. Twelfth place reflects partial depth coverage: the card lists no budgeting and no investment tracking, so only three of five depth features are covered, and the freemium tier caps free use at five lists of twenty entries.",
+   "strengths": [
+    "Native macOS client beside iPhone, iPad and Android, with Dropbox sync for shared family budgeting",
+    "150+ currencies with automatic conversion, plus charts and spending statistics",
+    "4.6 on the App Store across ~5,300 ratings; Apple featured the app among the best (2019)",
+    "Fully offline capable; the free tier allows five lists of twenty entries, the full version costs $12.99 one-time or from $1.99/month in the US store"
+   ],
+   "lacked": "No budgeting or investment tracking on the catalog card, and the free edition stops at five lists of twenty entries without Dropbox synchronization."
+  },
+  {
    "slug": "quicken-classic",
-   "whyHere": "Quicken Classic for Mac covers registers, budgets, investments and tax reports with a long history. Subscription cost, connection errors and Windows-led features keep it in the lower half.",
+   "whyHere": "Quicken Classic carries the deepest traditional register on macOS — all five depth features, net worth, goals and bill reminders — yet the annual subscription and a 12/20 UX score pull it below Cost Track, so it lands thirteenth.",
    "strengths": [
     "Deepest traditional register: investments, tax reports and bill tracking",
     "Local data file with decades of history support"
@@ -173,7 +185,7 @@
   },
   {
    "slug": "moneydance",
-   "whyHere": "Moneydance offers a one-time-license local file with budgeting and investments on macOS. A dated interface and weak mobile sync hold it back.",
+   "whyHere": "Moneydance covers all five depth features on a one-time licence, yet its latest release dates to 2025, which cuts the liveness factor, and uxScore is 11/20 — fourteenth place, one point behind Quicken Classic.",
    "strengths": [
     "One-time licence with a local data file",
     "Budgeting, investments and multi-currency accounts on Mac, Windows and Linux"
@@ -182,7 +194,7 @@
   },
   {
    "slug": "banktivity",
-   "whyHere": "Banktivity is the native Apple pick: Mac, iPhone and iPad apps with envelope budgeting, reports and Direct Access bank sync. Subscription tiers and connection reliability place it last despite the native fit.",
+   "whyHere": "Banktivity's card does carry investment tracking and multi-currency, giving it full depth coverage, but the UX audit sits at 10/20, only three platforms are supported and subscription tiers add cost — the lowest Total in the field, fifteenth.",
    "strengths": [
     "Native Mac, iPhone and iPad apps with envelope budgeting",
     "Direct Access bank sync with end-to-end encrypted cloud sync"
@@ -193,25 +205,27 @@
  "faq": [
   {
    "q": "What is the best native Mac finance app?",
-   "a": "Banktivity is the native Apple pick: built only for Mac, iPhone and iPad with envelope budgeting and Direct Access bank sync. It ranks below the free cross-platform leaders on price and connection reliability."
+   "a": "Banktivity is built only for Mac, iPhone and iPad and its card carries investment tracking and multi-currency, but a 10/20 UX audit, three supported platforms and subscription tiers give it the lowest Total here, so it ranks fifteenth. Cost Track is the freemium native-Mac alternative at twelfth."
   },
   {
    "q": "What is the best free finance app for macOS?",
-   "a": "Actual Budget, Money Manager Ex, GnuCash and HomeBank are free on macOS. Actual Budget leads for envelope budgeting; GnuCash is the deepest free accounting option."
+   "a": "Money Manager Ex, GnuCash, hledger, Actual Budget, HomeBank, KMyMoney, Skrooge, Flow and Fingrom are all free on macOS. Money Manager Ex leads because its card covers every depth feature, investments and multi-currency included; GnuCash adds double-entry accounting."
   },
   {
-   "q": "Does Quicken Classic for Mac match the Windows version?",
-   "a": "Quicken Classic for Mac is capable for registers, budgets and investments, but multi-currency, rental tools and some advanced reporting remain Windows-led. The Mac version ranks here on its real depth, not the Windows feature list."
+   "q": "Which macOS finance apps handle investments and multiple currencies?",
+   "a": "Per the catalog cards, Money Manager Ex, GnuCash, hledger, KMyMoney, Moneyspire, Quicken Classic, Moneydance and Banktivity combine investment tracking with multi-currency accounts. The free picks among them are Money Manager Ex, GnuCash, hledger and KMyMoney."
   }
  ],
- "why": "The pool combines the catalog’s macOS applications with the native Mac names external roundups consistently cite — Banktivity, Quicken Classic, Moneydance and Moneyspire. Free cross-platform tools lead on price and privacy factors; Banktivity is the strongest native Apple experience but subscription pricing and bank-connection reliability are reflected in its UX score. iOS apps that merely run on Apple Silicon Macs do not count as macOS applications here.",
+ "why": "The pool combines the catalog’s macOS applications with the native Mac names external roundups consistently cite — Banktivity, Quicken Classic, Moneydance and Moneyspire. The depth set now weights investment tracking and multi-currency books beside budgeting, reports and offline use, which lifts the full-coverage desktop managers Money Manager Ex, GnuCash and KMyMoney and drops Actual Budget to fourth because investments and multi-currency are missing from its card. Cost Track joins the field as the freemium expense tracker with a native Mac client. iOS apps that merely run on Apple Silicon Macs do not count as macOS applications here.",
  "criteriaFeatures": [
   "expenseTracking"
  ],
  "criteriaDepthFeatures": [
   "budgeting",
   "reportsAndCharts",
-  "offlineMode"
+  "offlineMode",
+  "investmentTracking",
+  "multiCurrency"
  ],
  "relatedTops": [
   {
@@ -224,7 +238,7 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-27",
+ "lastUpdated": "2026-11-28",
  "sources": [
   "https://machow2.com/best-personal-finance-software-mac/",
   "https://blog.rottenwifi.com/10-best-personal-finance-software-for-mac-in-2026/"

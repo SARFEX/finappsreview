@@ -150,3 +150,10 @@ onbalance проходит критериям: top-offline-business-accounting, 
 - tools/tops-v3-recompute.mjs: проверка «order = Total» по всем 32 топам — 0 нарушений.
 - Следы связи onbalance с каталогом: 0 в src и в собранных HTML (10 страниц с onbalance проверены).
 - Гейты: apply 32/32 · build 2490 · audit 0/0 · quality 0/15 info · uniqueness 0. Коммит 7225b2d (включая 1493 логотипа параллельной сессии, попавшие в git add -A).
+
+**2026-11-29, развод последних близнецов + упущенные кандидаты:**
+- Разные подходы в оценке: personal-cashflow — household-depth (goals/sharedAccess/offlineMode/multiCurrency); macos — depth с investmentTracking (№1 MMEX 92.5); windows — depth с financialStatements (№1 GnuCash 91.5); freelancers/solopreneurs — freelancer/business depth (см. выше).
+- Упущенные кандидаты найдены и введены: freelancers + accountable (#9, ux 15, Trustpilot 4.6/1100) + found (#16, ux 13, redFlag заморозка $30k — подтверждён 2 источниками); personal-cashflow + plans-theapp (#12, rating 5.0); macos + koshelek-cost-track (#12, 4.6/5300 — ux-фоллбэк формулы, псевдо-аудит запись не создавалась); windows пул исчерпан (персональных кандидатов нет, subtracker 44 балла отброшен).
+- Дифференциация whyHere: все 11 пар macos↔windows ниже 0.4; все 220 межтоповых пар ниже 0.5.
+- onbalance: #1 personal-cashflow (88.5), freelancers (81.5), solopreneurs (83.5) — по формуле; следов связи 0.
+- Гейты: apply 32/32 · recompute 32/32 · build 2490 · audit 0/0 · quality 0/15 info · uniqueness 0.
