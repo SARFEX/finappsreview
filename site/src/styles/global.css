@@ -92,13 +92,13 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   gap: 24px;
 }
 .logo {
-  font-weight: 800;
-  font-size: 17px;
-  letter-spacing: -0.02em;
-  color: var(--text);
+  flex: none;
+  width: min(200px, 48vw);
 }
-.logo span { color: var(--accent); }
-.logo:hover { text-decoration: none; }
+.logo img { display: block; width: 100%; height: auto; }
+.logo .logo-dark { display: none; }
+html[data-theme="dark"] .logo .logo-light { display: none; }
+html[data-theme="dark"] .logo .logo-dark { display: block; }
 .site-header nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
 .site-header nav a { color: var(--muted); font-size: 14px; }
 .site-header nav a:hover { color: var(--text); text-decoration: none; }

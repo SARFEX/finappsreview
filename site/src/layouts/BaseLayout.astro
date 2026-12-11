@@ -89,7 +89,10 @@ const breadcrumbJsonLd =
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="inner">
-        <a class="logo" href="/">{SITE.name.slice(0, 3)}<span>{SITE.name.slice(3)}</span></a>
+        <a class="logo" href="/" aria-label={SITE.name}>
+          <img class="logo-light" src="/brand/finappsreview-light.webp" width="600" height="128" alt="" />
+          <img class="logo-dark" src="/brand/finappsreview-dark.webp" width="600" height="128" alt="" />
+        </a>
         <nav aria-label="Main" id="site-nav">
           <a href="/">Home</a>
           <a href="/category/">Categories</a>
