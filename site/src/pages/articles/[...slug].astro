@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
 import { SITE } from '../../data/site-config';
+import { getHeroImage } from '../../data/hero-images';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -59,6 +61,10 @@ const keywords: string[] = Array.isArray(entry.data.keywords) ? entry.data.keywo
 // canonical от Astro.site — единый формат со слешем на конце (build.format = directory).
 const canonical = new URL(`/articles/${entry.id}/`, Astro.site).href;
 
+// Hero-иллюстрация шапки: null — записи в манифесте или файла картинки в
+// site/public ещё нет; тогда шапка без картинки, а JSON-LD — без image.
+const hero = getHeroImage('article', entry.id);
+
 // Разметка статьи для поисковых систем (schema.org Article + Open Graph).
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -70,6 +76,7 @@ const articleJsonLd = {
   mainEntityOfPage: canonical,
   author: { '@type': 'Organization', name: SITE.name },
   publisher: { '@type': 'Organization', name: SITE.name },
+  ...(hero ? { image: new URL(hero.src, Astro.site).href } : {}),
 };
 
 // Дата хранится строкой (обычно YYYY-MM-DD): форматируем по частям, без часовых
@@ -97,11 +104,16 @@ const dateLabel = formatDate(entry.data.date);
     <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
   </Fragment>
   <article>
-    <h1>{entry.data.title}</h1>
-    <p class="meta">
-      <time datetime={entry.data.date}>{dateLabel}</time>
-    </p>
-    <p class="lead">{entry.data.description}</p>
+    {/* Шапка: H1, дата и лид + hero-иллюстрация, если картинка готова. */}
+    <PageHero image={hero}>
+      <Fragment slot="heading">
+        <h1>{entry.data.title}</h1>
+        <p class="meta">
+          <time datetime={entry.data.date}>{dateLabel}</time>
+        </p>
+      </Fragment>
+      <p class="lead">{entry.data.description}</p>
+    </PageHero>
 
     <div class="article-body">
       <Content />

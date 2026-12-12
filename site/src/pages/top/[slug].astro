@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
 import logosManifest from '../../data/logos.json';
+import { getHeroImage } from '../../data/hero-images';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
@@ -103,6 +105,11 @@ const fmtDate = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number);
   return `${MONTHS[m - 1]} ${d}, ${y}`;
 };
+
+// Hero-иллюстрация шапки: null — записи в манифесте или файла картинки в
+// site/public ещё нет; тогда шапка без картинки, а JSON-LD — без image.
+const hero = getHeroImage('top', top.slug);
+
 const webPageJsonLd =
   top.lastUpdated || top.datePublished
     ? {
@@ -116,6 +123,7 @@ const webPageJsonLd =
         publisher: { '@type': 'Organization', name: SITE.name },
         ...(top.datePublished ? { datePublished: top.datePublished } : {}),
         ...(top.lastUpdated ? { dateModified: top.lastUpdated } : {}),
+        ...(hero ? { image: new URL(hero.src, Astro.site).href } : {}),
       }
     : null;
 
@@ -330,23 +338,28 @@ function isExternalHttp(href: string): boolean {
   </Fragment>
 
   <article>
-    <h1>{top.title}</h1>
-    {/* Свежесть + редакционный байлайн (YMYL): привязаны к сверке из пакета контента. */}
-    {top.lastUpdated && (
-      <p class="byline">
-        Last updated: <time datetime={top.lastUpdated}>{fmtDate(top.lastUpdated)}</time>
-        {' · '}Reviewed by the {SITE.name} editorial team
-      </p>
-    )}
-    {/* Лид: intro, если задан; description при этом остаётся в meta.
-        Intro может быть многабзацным (\n в data-site) — рендерим блоки отдельными <p>. */}
-    {top.intro
-      ? top.intro
-          .split('\n')
-          .map((s) => s.trim())
-          .filter(Boolean)
-          .map((para) => <p class="lead" set:html={renderRich(para)} />)
-      : <p class="lead">{top.description}</p>}
+    {/* Шапка: H1, подзаголовок и лид + hero-иллюстрация, если картинка готова. */}
+    <PageHero image={hero}>
+      <Fragment slot="heading">
+        <h1>{top.title}</h1>
+        {/* Свежесть + редакционный байлайн (YMYL): привязаны к сверке из пакета контента. */}
+        {top.lastUpdated && (
+          <p class="byline">
+            Last updated: <time datetime={top.lastUpdated}>{fmtDate(top.lastUpdated)}</time>
+            {' · '}Reviewed by the {SITE.name} editorial team
+          </p>
+        )}
+      </Fragment>
+      {/* Лид: intro, если задан; description при этом остаётся в meta.
+          Intro может быть многабзацным (\n в data-site) — рендерим блоки отдельными <p>. */}
+      {top.intro
+        ? top.intro
+            .split('\n')
+            .map((s) => s.trim())
+            .filter(Boolean)
+            .map((para) => <p class="lead" set:html={renderRich(para)} />)
+        : <p class="lead">{top.description}</p>}
+    </PageHero>
 
     {tableRows.length > 0 && (
       <div class="section">

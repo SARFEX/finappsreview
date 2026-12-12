@@ -1,0 +1,94 @@
+---
+// Шапка страницы топа и статьи — одинаково для обеих. На широком экране слева
+// H1 с подписью и лидом, справа hero-иллюстрация (около 45% ширины ряда,
+// выравнивание по верхнему краю текста). Ниже 900px — одна колонка: заголовок,
+// картинка, лид. Лид топов — это несколько абзацев, поэтому картинка после него
+// оказывалась за пределами первого экрана.
+//
+// Картинки нет (записи в манифесте или какого-то из двух файлов в site/public нет) —
+// выводится только содержимое слотов, в том же порядке: разметка и отступы
+// страницы остаются прежними.
+import HeroImage from './HeroImage.astro';
+import type { HeroImageRecord } from '../data/hero-images';
+
+interface Props {
+  // Запись data-site/hero-images.json; null — шапка без картинки.
+  image: HeroImageRecord | null;
+}
+
+const { image } = Astro.props;
+---
+
+{
+  image ? (
+    <header class="page-hero">
+      <div class="page-hero-text">
+        <div class="page-hero-heading">
+          <slot name="heading" />
+        </div>
+        <div class="page-hero-lead">
+          <slot />
+        </div>
+      </div>
+      <HeroImage image={image} />
+    </header>
+  ) : (
+    <>
+      <slot name="heading" />
+      <slot />
+    </>
+  )
+}
+
+<style>
+  /* 11:9 из ширины ряда — картинка занимает около 45%, gap — паддинг зоны из DESIGN.md. */
+  .page-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Колонка текста — grid-ячейка, она не пропускает поля: нижний отступ последнего
+     абзаца лида не схлопывается с отступом следующей секции и добавлял бы к нему
+     лишние пиксели. Снимаем его — после шапки работает прежний ритм страницы.
+     Содержимое приходит через слот страницы и не несёт scope этого компонента,
+     поэтому последняя часть селектора — в :global(). */
+  .page-hero-lead > :global(:last-child) {
+    margin-bottom: 0;
+  }
+
+  /* Узкий экран (ниже 900px): одна колонка. Колонка текста раскрывается, и
+     заголовок, картинка и лид становятся соседями сетки — order задаёт порядок. */
+  @media (max-width: 899.98px) {
+    .page-hero {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+    }
+
+    .page-hero-text {
+      display: contents;
+    }
+
+    /* Поля соседних grid-элементов не схлопываются: нижнее поле последнего
+       элемента заголовка (byline топа; h1, если её нет) добавлялось бы к
+       отступу картинки, и зазор под заголовком отличался бы у топов и статей.
+       Снимаем его — зазор до картинки задаёт только её отступ. */
+    .page-hero-heading > :global(:last-child) {
+      margin-bottom: 0;
+    }
+
+    .page-hero-heading {
+      order: 1;
+    }
+
+    .page-hero > :global(.hero-figure) {
+      order: 2;
+      margin: 18px 0 22px;
+    }
+
+    .page-hero-lead {
+      order: 3;
+    }
+  }
+</style>

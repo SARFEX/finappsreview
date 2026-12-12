@@ -1,0 +1,1134 @@
+{
+  "style": {
+    "concept": "Hero-иллюстрации FinAppsReview: мягкое 3d",
+    "rationale": "Одна объёмная сцена на страницу в цветах сайта. У каждой страницы два варианта одного сюжета — для светлой и для тёмной темы; на странице показывается тот, что соответствует html[data-theme]. Фон обоих приведён к фону страницы, поэтому рамки нет.",
+    "direction": "a",
+    "directions": {
+      "a": {
+        "name": "Мягкое 3D",
+        "note": "Матовые объекты со soft-светом; читается как мягкая, дружелюбная графика — та же порода, что скругления и мягкие тени интерфейса.",
+        "masterPrompt": {
+          "light": "Premium minimalist 3D illustration for a personal-finance website. Style: soft matte materials like fine clay, smooth rounded forms, gentle studio lighting with soft shadows and subtle ambient occlusion, slight depth of field, three-quarter isometric view, centered composition with generous negative space. Colors: the lime green (#65a30d) object named in the subject is the only coloured object; all other objects are white, off-white and light warm grey. Plain seamless light grey background (#f7f7f8). No text, no letters, no people, no logos. Elegant, refined, high-end fintech aesthetic, crisp clean edges, high detail.",
+          "dark": "Premium minimalist 3D illustration for a personal-finance website. Style: soft matte materials like fine clay, smooth rounded forms, soft studio lighting with gentle rim light and subtle ambient occlusion, slight depth of field, three-quarter isometric view, centered composition with generous negative space. Colors: the vivid lime green (#bef264) object named in the subject is the only coloured object; all other objects are charcoal and graphite grey with soft highlights. Plain seamless very dark background (#0f0f12), no vignette, no glow. No text, no letters, no people, no logos. Elegant, refined, high-end fintech aesthetic, crisp clean edges, high detail."
+        }
+      },
+      "c": {
+        "name": "Глянцевая 3D-графика",
+        "note": "Полированный металл и сатин; техничнее и контрастнее, ближе к «обложке финансового продукта».",
+        "masterPrompt": {
+          "light": "Modern premium 3D illustration for a personal-finance website. Style: smooth subtle gradients, soft diffused shadows, rounded geometric forms with polished metallic and satin surfaces, gentle studio light, generous negative space, centered composition, crisp clean finish. Colors: the lime green (#65a30d) object named in the subject is the only coloured object; all other objects are white, silver and slate grey. Plain light grey background (#f7f7f8). No text, no letters, no people, no logos. Sophisticated fintech style, high detail.",
+          "dark": "Modern premium 3D illustration for a personal-finance website. Style: smooth subtle gradients, soft diffused shadows, rounded geometric forms with polished metallic and satin surfaces, gentle studio light, generous negative space, centered composition, crisp clean finish. Colors: the vivid lime green (#bef264) object named in the subject is the only coloured object; all other objects are deep charcoal and slate grey with soft highlights. Plain very dark background (#0f0f12). No text, no letters, no people, no logos. Sophisticated fintech style, high detail."
+        }
+      }
+    },
+    "rules": [
+      "Материал и свет во всей серии одни и те же: гладкие объёмные объекты, мягкая студийная тень, трёхчетвертной ракурс, сцена в центре кадра с воздухом по краям.",
+      "Цветной объект в кадре ровно один — лаймовый, тот, что назван в сюжете; остальные объекты нейтральные. Второй насыщенный цвет (синий, красный, коричневый) — брак.",
+      "Фон совпадает с фоном страницы, без виньетки и свечения; на странице не должно быть видно прямоугольника картинки.",
+      "Без текста, букв, цифр, логотипов и людей.",
+      "Ничего не обрезано краем кадра; объекты не слипаются и не перекрывают друг друга так, что сюжет не читается.",
+      "Светлый и тёмный вариант одной страницы — одна и та же сцена: те же объекты в той же расстановке.",
+      "Сюжет понятен без подписи и соответствует теме страницы."
+    ],
+    "background": {
+      "light": "#f7f7f8",
+      "dark": "#0f0f12"
+    },
+    "palette": {
+      "accent": {
+        "light": "#65a30d",
+        "dark": "#bef264"
+      },
+      "allowedHue": [
+        62,
+        100
+      ],
+      "minAccentShare": 0.01,
+      "maxAccentShare": 0.35,
+      "maxStrayShare": 0.03
+    },
+    "size": {
+      "width": 1536,
+      "height": 1024
+    },
+    "params": {
+      "n": 1,
+      "size": "1536x1024",
+      "quality": "high",
+      "background": "opaque",
+      "image_detail": "high",
+      "output_format": "png",
+      "watermark": false,
+      "prompt_extend": true
+    }
+  },
+  "images": [
+    {
+      "kind": "top",
+      "slug": "top-offline-business-accounting",
+      "file": "img/tops/top-offline-business-accounting.webp",
+      "fileDark": "img/tops/top-offline-business-accounting.dark.webp",
+      "title": "Best Offline Business Accounting Apps 2026",
+      "subject": "a lime green ledger book standing upright in the centre, a calculator and a small safe beside it, symbolizing offline business accounting",
+      "alt": "Lime ledger book with a grey calculator and a grey safe.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:11:27",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 76746
+        },
+        "dark": {
+          "at": "2026-12-12T19:11:41",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 58864
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-free-offline-finance-trackers",
+      "file": "img/tops/top-free-offline-finance-trackers.webp",
+      "fileDark": "img/tops/top-free-offline-finance-trackers.dark.webp",
+      "title": "Best Free Offline Finance Tracker Apps in 2026",
+      "subject": "a lime green long paper receipt standing upright in the centre, a folder and a wallet beside it, symbolizing free offline expense tracking",
+      "alt": "Lime paper receipt with a grey folder and a grey wallet.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:11:44",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 49380
+        },
+        "light": {
+          "at": "2026-12-12T19:11:46",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 52624
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-offline-budget-trackers-freemium",
+      "file": "img/tops/top-offline-budget-trackers-freemium.webp",
+      "fileDark": "img/tops/top-offline-budget-trackers-freemium.dark.webp",
+      "title": "Best Offline Budget Tracker Apps 2026: Cashew",
+      "subject": "a lime green bar chart with three rising bars standing in the centre, a small safe and a smartphone beside it, symbolizing offline budget planning",
+      "alt": "Lime bar chart with three rising bars, a grey safe and a grey smartphone.",
+      "attempts": 3,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:11:29",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 29972
+        },
+        "dark": {
+          "at": "2026-12-12T21:16:58",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 29244
+        }
+      },
+      "hint": "Perfectly flat, even background across the whole frame: no floor plane, no pool of light, no gradient."
+    },
+    {
+      "kind": "top",
+      "slug": "top-net-worth-investment-trackers",
+      "file": "img/tops/top-net-worth-investment-trackers.webp",
+      "fileDark": "img/tops/top-net-worth-investment-trackers.dark.webp",
+      "title": "Best Net Worth Tracker Apps 2026: PocketSmith Copilot",
+      "subject": "a lime green banknote lying in the centre, a paper statement and a bar chart of three rising bars standing beside it, symbolizing net worth and investment tracking",
+      "alt": "Lime banknote with a grey paper statement and a grey bar chart of three rising bars.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:11:58",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 41628
+        },
+        "dark": {
+          "at": "2026-12-12T19:12:05",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 52602
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-crypto-tax-services",
+      "file": "img/tops/top-crypto-tax-services.webp",
+      "fileDark": "img/tops/top-crypto-tax-services.dark.webp",
+      "title": "Best Crypto Tax Software 2026: Recap, Koinly, Summ",
+      "subject": "a lime green hexagonal coin standing in the centre, a stack of paper documents and a rubber stamp beside it, symbolizing crypto tax reporting",
+      "alt": "Lime hexagonal coin with a stack of paper documents and a rubber stamp.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T18:52:32",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 40250
+        },
+        "dark": {
+          "at": "2026-12-12T18:52:33",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 64746
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-gamified-finance-apps",
+      "file": "img/tops/top-gamified-finance-apps.webp",
+      "fileDark": "img/tops/top-gamified-finance-apps.dark.webp",
+      "title": "Best Gamified Finance Apps 2026: Hunter Vault Gimi",
+      "subject": "a lime green gift box with a bow standing in the centre, a coin and a smartphone beside it, symbolizing gamified finance apps",
+      "alt": "Lime gift box with a grey coin and a grey smartphone.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:12:13",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 50670
+        },
+        "light": {
+          "at": "2026-12-12T19:12:24",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 44848
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-debt-payoff-apps-freemium",
+      "file": "img/tops/top-debt-payoff-apps-freemium.webp",
+      "fileDark": "img/tops/top-debt-payoff-apps-freemium.dark.webp",
+      "title": "Best Free Debt Payoff Apps 2026: Cashew Alzex",
+      "subject": "a lime green calculator standing in the centre, a heavy weight and a pencil beside it, symbolizing debt payoff planning",
+      "alt": "Lime calculator with a grey weight and a grey pencil.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:12:26",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 77716
+        },
+        "light": {
+          "at": "2026-12-12T19:12:27",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 56124
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-free-budgeting-with-goals",
+      "file": "img/tops/top-free-budgeting-with-goals.webp",
+      "fileDark": "img/tops/top-free-budgeting-with-goals.dark.webp",
+      "title": "Best Free Budgeting Apps with Goals 2026: Fingrom",
+      "subject": "a lime green round target with an arrow in the bullseye standing in the centre, a glass jar of coins and a small potted plant beside it, symbolizing savings goals",
+      "alt": "Lime target with a grey jar of coins and a grey potted plant.",
+      "attempts": 3,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T18:52:27",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 52232
+        },
+        "dark": {
+          "at": "2026-12-12T21:17:32",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 44416
+        }
+      },
+      "hint": "Perfectly flat, even background across the whole frame: no floor plane, no pool of light, no gradient."
+    },
+    {
+      "kind": "top",
+      "slug": "top-expense-report-scanners",
+      "file": "img/tops/top-expense-report-scanners.webp",
+      "fileDark": "img/tops/top-expense-report-scanners.dark.webp",
+      "title": "Best Receipt Scanner Apps 2026: Bakuraku Dext",
+      "subject": "a lime green smartphone standing upright in the centre, a paper receipt and a bar chart beside it, symbolizing expense report scanning",
+      "alt": "Lime smartphone with a grey paper receipt and a grey bar chart.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:12:30",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 30136
+        },
+        "dark": {
+          "at": "2026-12-12T19:12:37",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 28930
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-corporate-spend-management",
+      "file": "img/tops/top-corporate-spend-management.webp",
+      "fileDark": "img/tops/top-corporate-spend-management.dark.webp",
+      "title": "Best Corporate Spend Management 2026: Bakuraku Ramp",
+      "subject": "a lime green payment card standing upright in the centre, a padlock and a rubber stamp beside it, symbolizing corporate spend control",
+      "alt": "Lime blank payment card with a grey padlock and a grey rubber stamp.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:12:45",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 25898
+        },
+        "dark": {
+          "at": "2026-12-12T19:12:54",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 32880
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-hardware-wallets-staking",
+      "file": "img/tops/top-hardware-wallets-staking.webp",
+      "fileDark": "img/tops/top-hardware-wallets-staking.dark.webp",
+      "title": "Best Hardware Wallets for Staking 2026: Ledger OneKey",
+      "subject": "a lime green hardware wallet device standing in the centre, a key and a small potted plant beside it, symbolizing hardware wallets and staking",
+      "alt": "Lime hardware wallet with a grey key and a grey potted plant.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:12:54",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 38712
+        },
+        "light": {
+          "at": "2026-12-12T19:12:56",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 38336
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-free-trading-portfolio-analytics",
+      "file": "img/tops/top-free-trading-portfolio-analytics.webp",
+      "fileDark": "img/tops/top-free-trading-portfolio-analytics.dark.webp",
+      "title": "Best Free Trading Platforms with Analytics 2026",
+      "subject": "a lime green rising line chart with an arrow standing in the centre, an open laptop and a bar chart beside it, symbolizing portfolio analytics",
+      "alt": "Lime rising zigzag line chart with an arrowhead in the centre, a grey open laptop on the left and a grey bar chart on the right.",
+      "attempts": 4,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T21:44:33",
+          "generationId": null,
+          "source": "1774x887",
+          "bytes": 36740
+        },
+        "dark": {
+          "at": "2026-12-12T19:13:13",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 39554
+        }
+      },
+      "hint": "Objects stand side by side directly on the ground, with no podium and no base, and the whole scene fits entirely inside the frame with clear empty margins on the left and right."
+    },
+    {
+      "kind": "top",
+      "slug": "top-open-core-business-accounting",
+      "file": "img/tops/top-open-core-business-accounting.webp",
+      "fileDark": "img/tops/top-open-core-business-accounting.dark.webp",
+      "title": "Best Open-Source Accounting Software 2026",
+      "subject": "a lime green open ledger book lying open in the centre, a pencil and a key beside it, symbolizing open-core business accounting",
+      "alt": "Lime open ledger book with a grey pencil and a grey key.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:13:17",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 44810
+        },
+        "dark": {
+          "at": "2026-12-12T19:13:27",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 60566
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-subscription-trackers-offline",
+      "file": "img/tops/top-subscription-trackers-offline.webp",
+      "fileDark": "img/tops/top-subscription-trackers-offline.dark.webp",
+      "title": "Best Offline Subscription Trackers 2026: Bills io",
+      "subject": "a lime green round alarm clock standing in the centre, a paper envelope and a banknote beside it, symbolizing recurring subscription payments",
+      "alt": "Lime clock with a grey envelope and a grey banknote.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:13:25",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 49236
+        },
+        "light": {
+          "at": "2026-12-12T19:13:30",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 50210
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-freelance-invoicing-time-tracking",
+      "file": "img/tops/top-freelance-invoicing-time-tracking.webp",
+      "fileDark": "img/tops/top-freelance-invoicing-time-tracking.dark.webp",
+      "title": "Best Freelance Invoicing Apps 2026: Avaza Abby",
+      "subject": "a lime green sheet of paper with three stripes standing upright in the centre, a round clock and a stack of coins beside it, symbolizing freelance invoicing and time tracking",
+      "alt": "Lime striped invoice sheet with a grey clock and a grey stack of coins.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:13:30",
+          "generationId": null,
+          "source": "1254x1254",
+          "bytes": 27172
+        },
+        "dark": {
+          "at": "2026-12-12T19:13:45",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 31324
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-budgeting-apps",
+      "file": "img/tops/top-best-budgeting-apps.webp",
+      "fileDark": "img/tops/top-best-budgeting-apps.dark.webp",
+      "title": "Best Budgeting Apps 2026: Actual Budget Cashew Fingrom",
+      "subject": "a lime green stack of coins standing in the centre, a wallet and a calculator beside it, symbolizing budgeting apps",
+      "alt": "Lime stack of coins with a grey wallet and a grey calculator.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:13:52",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 58276
+        },
+        "dark": {
+          "at": "2026-12-12T19:13:57",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 52534
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-corporate-finance-tools",
+      "file": "img/tops/top-best-corporate-finance-tools.webp",
+      "fileDark": "img/tops/top-best-corporate-finance-tools.dark.webp",
+      "title": "Best Corporate Finance Tools 2026: Jedox Workday",
+      "subject": "a lime green bar chart with three rising bars standing in the centre, a sheet of paper with three stripes beside it, symbolizing corporate finance tools",
+      "alt": "Lime bar chart with a grey sheet of paper.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:13:57",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 30372
+        },
+        "dark": {
+          "at": "2026-12-12T19:14:01",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 37532
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-investment-tracking-apps",
+      "file": "img/tops/top-best-investment-tracking-apps.webp",
+      "fileDark": "img/tops/top-best-investment-tracking-apps.dark.webp",
+      "title": "Best Investment Tracking Apps 2026: StockAnalysis",
+      "subject": "a lime green pie chart standing upright in the centre, a magnifying glass and a bar chart beside it, symbolizing investment tracking",
+      "alt": "Lime pie chart with a grey magnifying glass and a grey bar chart.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:13:56",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 67810
+        },
+        "dark": {
+          "at": "2026-12-12T19:14:16",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 48764
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-payment-apps",
+      "file": "img/tops/top-best-payment-apps.webp",
+      "fileDark": "img/tops/top-best-payment-apps.dark.webp",
+      "title": "Best Payment Apps 2026: Apple Pay, RemitBee, Global66",
+      "subject": "a lime green coin floating between two smartphones facing each other, symbolizing instant money transfers",
+      "alt": "Lime coin in front of two grey smartphones with a gap between them.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:14:30",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 26360
+        },
+        "dark": {
+          "at": "2026-12-12T19:14:33",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 40516
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-tax-filing-apps",
+      "file": "img/tops/top-best-tax-filing-apps.webp",
+      "fileDark": "img/tops/top-best-tax-filing-apps.dark.webp",
+      "title": "Best Tax Filing Apps 2026: FreeTaxUSA H&R Block",
+      "subject": "a lime green sheet of paper with three stripes rising out of an open envelope in the centre, a cloud floating above beside it, symbolizing tax filing",
+      "alt": "Lime sheet of paper rising out of a grey envelope with a grey cloud above.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:14:29",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 30736
+        },
+        "dark": {
+          "at": "2026-12-12T19:14:31",
+          "generationId": null,
+          "source": "1254x1254",
+          "bytes": 34136
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-multiuser-finance-apps",
+      "file": "img/tops/top-best-multiuser-finance-apps.webp",
+      "fileDark": "img/tops/top-best-multiuser-finance-apps.dark.webp",
+      "title": "Best Budgeting Apps for Couples 2026: Actual Budget",
+      "subject": "a lime green folder standing upright in the centre, two keys lying beside it, one on each side, symbolizing shared access to family finances",
+      "alt": "Lime folder with a grey key on the left and a grey key on the right.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:14:31",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 30456
+        },
+        "dark": {
+          "at": "2026-12-12T19:14:45",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 43778
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-cashflow-forecast-apps",
+      "file": "img/tops/top-best-cashflow-forecast-apps.webp",
+      "fileDark": "img/tops/top-best-cashflow-forecast-apps.dark.webp",
+      "title": "Best Cash Flow Forecasting Apps 2026: PlanFact, Jedox",
+      "subject": "a lime green funnel standing in the centre, a briefcase and a stack of coins under its spout beside it, symbolizing cash flow forecasting",
+      "alt": "Lime funnel with its spout over a grey briefcase, a grey stack of coins and a loose grey coin beside it.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:15:06",
+          "generationId": null,
+          "source": "1312x1199",
+          "bytes": 27376
+        },
+        "light": {
+          "at": "2026-12-12T19:15:17",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 30062
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-bill-reminder-apps",
+      "file": "img/tops/top-best-bill-reminder-apps.webp",
+      "fileDark": "img/tops/top-best-bill-reminder-apps.dark.webp",
+      "title": "Best Bill Reminder Apps 2026: Billiant Wallos",
+      "subject": "a lime green bell standing in the centre, a paper envelope and a coin beside it, symbolizing bill reminders",
+      "alt": "Lime bell with a grey envelope and a grey coin.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:14:59",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 41350
+        },
+        "light": {
+          "at": "2026-12-12T19:15:13",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 40578
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-ai-finance-assistants",
+      "file": "img/tops/top-best-ai-finance-assistants.webp",
+      "fileDark": "img/tops/top-best-ai-finance-assistants.dark.webp",
+      "title": "Best AI Finance Assistants 2026: Kebo Copilot Outflow",
+      "subject": "a lime green speech bubble floating in the centre, a stack of coins and a bar chart beside it, symbolizing AI finance assistants",
+      "alt": "Lime speech bubble with a grey stack of coins and a grey bar chart.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:15:07",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 39698
+        },
+        "dark": {
+          "at": "2026-12-12T19:15:28",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 34806
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-retirement-planning-apps",
+      "file": "img/tops/top-best-retirement-planning-apps.webp",
+      "fileDark": "img/tops/top-best-retirement-planning-apps.dark.webp",
+      "title": "Best Retirement Planning Apps 2026: Fidelity Empower",
+      "subject": "a lime green glass jar of coins standing in the centre, a round clock and a bar chart beside it, symbolizing retirement planning",
+      "alt": "Lime jar of coins with a grey clock and a grey bar chart.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:15:32",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 58632
+        },
+        "dark": {
+          "at": "2026-12-12T19:15:46",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 70754
+        }
+      },
+      "hint": "Keep both themes as the same scene as the light render: only the jar of coins, the clock on the left and the bar chart on the right, with no loose coins lying on the ground in front of the jar."
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-credit-score-apps",
+      "file": "img/tops/top-best-credit-score-apps.webp",
+      "fileDark": "img/tops/top-best-credit-score-apps.dark.webp",
+      "title": "Best Credit Score Apps 2026: TotallyMoney ClearScore",
+      "subject": "a lime green round gauge dial with a pointer standing upright in the centre, a sheet of paper with three stripes and a magnifying glass beside it, symbolizing credit score monitoring",
+      "alt": "Lime gauge with a grey sheet of paper and a grey magnifying glass.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:15:38",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 46288
+        },
+        "dark": {
+          "at": "2026-12-12T19:16:12",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 75764
+        }
+      },
+      "hint": "Keep both themes as the same scene as the light render: the sheet of paper lies in front of the gauge on the left and the magnifying glass lies in front on the right with its handle pointing down-right, not mirrored or swapped in the dark render."
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-personal-cashflow-apps",
+      "file": "img/tops/top-best-personal-cashflow-apps.webp",
+      "fileDark": "img/tops/top-best-personal-cashflow-apps.dark.webp",
+      "title": "Best Personal Cash Flow Forecast Apps 2026",
+      "subject": "a lime green house-shaped coin bank standing in the centre, a coin dropping into its slot and a banknote lying beside it, symbolizing personal cash flow",
+      "alt": "Lime house-shaped coin bank with a grey coin above and a grey banknote below.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:15:55",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 30468
+        },
+        "dark": {
+          "at": "2026-12-12T19:16:01",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 34560
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-mobile-finance-apps",
+      "file": "img/tops/top-best-mobile-finance-apps.webp",
+      "fileDark": "img/tops/top-best-mobile-finance-apps.dark.webp",
+      "title": "Best Mobile Finance Apps 2026: MMEX onbalance",
+      "subject": "a lime green smartphone standing upright in the centre, a wallet and a round clock beside it, symbolizing mobile finance apps",
+      "alt": "Lime smartphone with a grey wallet and a grey clock.",
+      "attempts": 3,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:16:01",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 31826
+        },
+        "dark": {
+          "at": "2026-12-12T21:18:07",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 51674
+        }
+      },
+      "hint": "Perfectly flat, even background across the whole frame: no floor plane, no pool of light, no gradient."
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-windows-finance-apps",
+      "file": "img/tops/top-best-windows-finance-apps.webp",
+      "fileDark": "img/tops/top-best-windows-finance-apps.dark.webp",
+      "title": "Best Windows Finance Apps 2026: GnuCash, MMEX",
+      "subject": "a lime green desktop computer standing in the centre, a folder and a calculator beside it, symbolizing Windows finance software",
+      "alt": "Lime desktop computer with a grey folder and a grey calculator.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:16:14",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 35608
+        },
+        "dark": {
+          "at": "2026-12-12T19:16:33",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 46790
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-macos-finance-apps",
+      "file": "img/tops/top-best-macos-finance-apps.webp",
+      "fileDark": "img/tops/top-best-macos-finance-apps.dark.webp",
+      "title": "Best macOS Finance Apps 2026: MMEX, GnuCash",
+      "subject": "a lime green open laptop standing in the centre, a folder and a stack of banknotes beside it, symbolizing macOS finance apps",
+      "alt": "Lime laptop with a grey folder and a grey stack of banknotes.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:16:33",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 60052
+        },
+        "dark": {
+          "at": "2026-12-12T19:16:37",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 57178
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-finance-apps-for-freelancers",
+      "file": "img/tops/top-best-finance-apps-for-freelancers.webp",
+      "fileDark": "img/tops/top-best-finance-apps-for-freelancers.dark.webp",
+      "title": "Best Finance Apps for Freelancers 2026",
+      "subject": "a lime green briefcase standing upright in the centre, a sheet of paper with three stripes and a banknote beside it, symbolizing freelancer finances",
+      "alt": "Lime briefcase with a grey sheet of paper and a grey banknote.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:16:45",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 60766
+        },
+        "dark": {
+          "at": "2026-12-12T19:16:48",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 44496
+        }
+      }
+    },
+    {
+      "kind": "top",
+      "slug": "top-best-mobile-cashflow-apps-solopreneurs",
+      "file": "img/tops/top-best-mobile-cashflow-apps-solopreneurs.webp",
+      "fileDark": "img/tops/top-best-mobile-cashflow-apps-solopreneurs.dark.webp",
+      "title": "Best Mobile Cash-Flow Apps for Solopreneurs 2026",
+      "subject": "a lime green stack of coins standing in the centre, a smartphone and a briefcase beside it, symbolizing solopreneur cash flow",
+      "alt": "Lime stack of coins with a grey smartphone and a grey briefcase.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:17:05",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 40920
+        },
+        "dark": {
+          "at": "2026-12-12T19:17:12",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 48484
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "accountant-for-small-business",
+      "file": "img/articles/accountant-for-small-business.webp",
+      "fileDark": "img/articles/accountant-for-small-business.dark.webp",
+      "title": "How to Choose Accounting Software for a Small Business: Desktop, Cloud, or Open-Source",
+      "subject": "a lime green open ledger book lying open in the centre, a desktop computer and a cloud beside it, symbolizing an accountant for a small business",
+      "alt": "Lime open ledger book with a grey desktop computer and a grey cloud.",
+      "attempts": 4,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:42:21",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 49788
+        },
+        "light": {
+          "at": "2026-12-12T19:42:24",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 59728
+        }
+      },
+      "hint": "Objects large, together spanning about two thirds of the frame width, and entirely inside the frame with clear margins on every side; nothing touches the frame edge."
+    },
+    {
+      "kind": "article",
+      "slug": "best-apps-without-bank-sync",
+      "file": "img/articles/best-apps-without-bank-sync.webp",
+      "fileDark": "img/articles/best-apps-without-bank-sync.dark.webp",
+      "title": "Apps for tracking your finances without bank sync",
+      "subject": "a lime green pencil lying diagonally in the centre, a sheet of paper with three stripes and a small safe beside it, symbolizing finance apps without bank sync",
+      "alt": "Lime pencil with a grey sheet of paper and a grey safe.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:37:59",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 63304
+        },
+        "light": {
+          "at": "2026-12-12T19:38:00",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 36692
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "crypto-portfolio-tracking",
+      "file": "img/articles/crypto-portfolio-tracking.webp",
+      "fileDark": "img/articles/crypto-portfolio-tracking.dark.webp",
+      "title": "How to keep track of a crypto portfolio: trackers, wallets, and trade imports",
+      "subject": "a large lime green hexagonal coin standing upright in the centre, two smaller hexagonal coins beside it, one on each side, symbolizing crypto portfolio tracking",
+      "alt": "Lime hexagonal coin between two smaller grey hexagonal coins.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:37:58",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 41448
+        },
+        "dark": {
+          "at": "2026-12-12T19:38:02",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 42036
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "crypto-taxes-how-to-calculate",
+      "file": "img/articles/crypto-taxes-how-to-calculate.webp",
+      "fileDark": "img/articles/crypto-taxes-how-to-calculate.dark.webp",
+      "title": "Crypto Taxes: How Gains Are Calculated and How Tax Services Help",
+      "subject": "a lime green calculator standing in the centre, a hexagonal coin and a sheet of paper with three stripes beside it, symbolizing crypto tax calculation",
+      "alt": "Lime calculator with a grey hexagonal coin and a grey sheet of paper.",
+      "attempts": 3,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T21:18:42",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 48488
+        },
+        "light": {
+          "at": "2026-12-12T19:38:50",
+          "generationId": null,
+          "source": "1254x1254",
+          "bytes": 31648
+        }
+      },
+      "hint": "Perfectly flat, even background across the whole frame: no floor plane, no pool of light, no gradient."
+    },
+    {
+      "kind": "article",
+      "slug": "e2e-encryption-in-finance-apps",
+      "file": "img/articles/e2e-encryption-in-finance-apps.webp",
+      "fileDark": "img/articles/e2e-encryption-in-finance-apps.dark.webp",
+      "title": "End-to-End Encryption in Finance Apps: What It Actually Means and When It's Real",
+      "subject": "a lime green padlock standing in the centre, a smartphone and an open laptop beside it, symbolizing end-to-end encryption",
+      "alt": "Lime padlock with a grey smartphone and a grey laptop.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:38:42",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 46854
+        },
+        "light": {
+          "at": "2026-12-12T19:38:45",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 50320
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "envelope-budgeting-in-an-app",
+      "file": "img/articles/envelope-budgeting-in-an-app.webp",
+      "fileDark": "img/articles/envelope-budgeting-in-an-app.dark.webp",
+      "title": "Envelope Budgeting: How to Run It in an App",
+      "subject": "three paper envelopes standing upright side by side in a row across the centre, the larger envelope in the middle lime green and the two beside it plain, symbolizing envelope budgeting",
+      "alt": "Lime envelope in a row between two grey envelopes.",
+      "attempts": 4,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:47:17",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 18932
+        },
+        "light": {
+          "at": "2026-12-12T19:47:05",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 18832
+        }
+      },
+      "hint": "All three envelopes fully inside the frame with clear margins on the left and right, together spanning about half of the frame width."
+    },
+    {
+      "kind": "article",
+      "slug": "expense-splitting-with-friends",
+      "file": "img/articles/expense-splitting-with-friends.webp",
+      "fileDark": "img/articles/expense-splitting-with-friends.dark.webp",
+      "title": "How to Choose an App for Splitting Expenses with Friends and on a Trip",
+      "subject": "a lime green paper receipt torn in two halves standing upright with a gap between them in the centre, a coin lying below between the halves, symbolizing splitting expenses",
+      "alt": "Lime paper receipt torn into two halves with a grey coin below.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:39:06",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 32134
+        },
+        "dark": {
+          "at": "2026-12-12T19:39:12",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 63372
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "expense-tracker-how-to-choose",
+      "file": "img/articles/expense-tracker-how-to-choose.webp",
+      "fileDark": "img/articles/expense-tracker-how-to-choose.dark.webp",
+      "title": "How to Choose an Expense Tracker: a 10-Point Checklist",
+      "subject": "a lime green clipboard standing upright in the centre, a pencil and a magnifying glass beside it, symbolizing choosing an expense tracker",
+      "alt": "Lime clipboard with a grey pencil and a grey magnifying glass.",
+      "attempts": 2,
+      "generated": {
+        "dark": {
+          "at": "2026-12-12T19:39:16",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 44724
+        },
+        "light": {
+          "at": "2026-12-12T19:39:24",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 32122
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "freelancer-finance-tracking",
+      "file": "img/articles/freelancer-finance-tracking.webp",
+      "fileDark": "img/articles/freelancer-finance-tracking.dark.webp",
+      "title": "Freelance Finances: Where to Start with Bookkeeping",
+      "subject": "a lime green wallet standing upright in the centre, a second smaller wallet and a paper receipt beside it, symbolizing freelancer finance tracking",
+      "alt": "Lime wallet with a smaller grey wallet and a grey receipt.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:39:20",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 44458
+        },
+        "dark": {
+          "at": "2026-12-12T19:39:33",
+          "generationId": null,
+          "source": "1254x1254",
+          "bytes": 47216
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "invoicing-for-freelancers",
+      "file": "img/articles/invoicing-for-freelancers.webp",
+      "fileDark": "img/articles/invoicing-for-freelancers.dark.webp",
+      "title": "Invoices for Freelancers: How to Pick an Invoicing Service",
+      "subject": "a lime green rubber stamp standing in the centre, a sheet of paper with three stripes and a coin beside it, symbolizing freelancer invoicing",
+      "alt": "Lime rubber stamp with a grey invoice sheet and a grey coin.",
+      "attempts": 2,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:39:42",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 39810
+        },
+        "dark": {
+          "at": "2026-12-12T19:39:46",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 42446
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "slug": "local-vs-cloud-finance-storage",
+      "file": "img/articles/local-vs-cloud-finance-storage.webp",
+      "fileDark": "img/articles/local-vs-cloud-finance-storage.dark.webp",
+      "title": "Local or Cloud Storage: Where Should You Keep Your Financial Data?",
+      "subject": "a lime green folder standing upright in the centre, a small safe and a cloud beside it, symbolizing local versus cloud storage",
+      "alt": "Lime folder with a grey safe and a grey cloud.",
+      "attempts": 4,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:45:13",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 43706
+        },
+        "dark": {
+          "at": "2026-12-12T19:45:15",
+          "generationId": null,
+          "source": "1536x1024",
+          "bytes": 51744
+        }
+      },
+      "hint": "In the dark variant, put the cloud in the same place and at the same size as in the light one: resting on the ground in front of the folder's lower-right corner and slightly overlapping it."
+    },
+    {
+      "kind": "article",
+      "slug": "multi-currency-for-relocants",
+      "file": "img/articles/multi-currency-for-relocants.webp",
+      "fileDark": "img/articles/multi-currency-for-relocants.dark.webp",
+      "title": "Multi-Currency Accounting for Relocants: Managing Money Across Several Countries",
+      "subject": "three banknotes of three different sizes standing upright in a row across the centre, the largest banknote in the middle lime green and the other two plain, symbolizing multi-currency finances",
+      "alt": "Lime banknote in a row between two smaller grey banknotes.",
+      "attempts": 4,
+      "generated": {
+        "light": {
+          "at": "2026-12-12T19:45:40",
+          "generationId": null,
+          "source": "1672x941",
+          "bytes": 31806
+        },
+        "dark": {
+          "at": "2026-12-12T19:45:38",
+          "generationId": null,
+          "source": "1774x887",
+          "bytes": 38274
+        }
+      },
+      "hint": "Make the dark variant match the light one: the row of three banknotes compact and centred with clear empty space on both sides, the right grey banknote fully inside the frame with its right border visible, and the same plain circle emblems without extra dots."
+    }
+  ]
+}

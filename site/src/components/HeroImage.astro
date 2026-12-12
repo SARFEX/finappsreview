@@ -1,0 +1,70 @@
+---
+// Hero-иллюстрация страницы топа или статьи (data-site/hero-images.json, см.
+// data/hero-images.ts). Два варианта одного сюжета: для светлой и для тёмной темы
+// страницы, показывается тот, что соответствует html[data-theme]. Фон обоих
+// приведён к фону своей темы (tools/hero-images.mjs), поэтому рамки нет: на
+// странице не должно быть видно прямоугольника картинки.
+import type { HeroImageRecord } from '../data/hero-images';
+
+interface Props {
+  // Запись манифеста; null — записи или какого-то из двух файлов нет, figure не выводится.
+  image: HeroImageRecord | null;
+}
+
+const { image } = Astro.props;
+---
+
+{
+  image && (
+    <figure class="hero-figure">
+      <img
+        class="hero-img hero-img-light"
+        src={image.src}
+        width={image.width}
+        height={image.height}
+        alt={image.alt}
+        loading="eager"
+        decoding="async"
+        fetchpriority="high"
+      />
+      <img
+        class="hero-img hero-img-dark"
+        src={image.srcDark}
+        width={image.width}
+        height={image.height}
+        alt={image.alt}
+        decoding="async"
+      />
+    </figure>
+  )
+}
+
+<style>
+  /* Ширина — по колонке, высота — по пропорции width/height из манифеста. */
+  .hero-figure {
+    margin: 0;
+  }
+
+  .hero-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Тёмный вариант показан только в тёмной теме. Оба варианта грузятся сразу,
+     без loading="lazy": тему выбирает кнопка в шапке и выбор хранится в
+     localStorage (layouts/BaseLayout.astro), поэтому по разметке не известно,
+     какой вариант понадобится. Скрытая картинка скачивается зря, зато нужная
+     не ждёт первого layout, а переключение темы не оставляет шапку пустой. */
+  .hero-figure .hero-img-dark {
+    display: none;
+  }
+
+  html[data-theme='dark'] .hero-figure .hero-img-light {
+    display: none;
+  }
+
+  html[data-theme='dark'] .hero-figure .hero-img-dark {
+    display: block;
+  }
+</style>
