@@ -2,7 +2,7 @@
 // check-hero-images.mjs — детерминированная приёмка hero-иллюстраций
 // (data-site/hero-images.json → site/public/img/…), без участия модели.
 //
-//   node tools/check-hero-images.mjs [--kind top|article] [--slug a,b] [--dist site/dist]
+//   node tools/check-hero-images.mjs [--kind top|article|home] [--slug a,b] [--dist site/dist]
 //
 // По каждой записи манифеста и каждой теме (светлая — file, тёмная — fileDark):
 //  1) файл site/public/<file> существует, это WebP с размером style.size;
@@ -47,6 +47,8 @@ const SIDE_LABEL = { bottom: 'нижняя', left: 'левая', right: 'пра�
 const L_BRIGHT = 200;
 const L_DARK = 50;
 const THEMES = ['light', 'dark'];
+// Виды записей манифеста: без --kind проверяются все.
+const KINDS = { top: ['top'], article: ['article'], home: ['home'] };
 
 const flags = {};
 for (let i = 2; i < process.argv.length; i += 1) {
@@ -195,7 +197,7 @@ async function main() {
     dark: hexRgb(background.dark) ?? [15, 15, 18],
   };
 
-  const kinds = flags.kind === 'top' ? ['top'] : flags.kind === 'article' ? ['article'] : ['top', 'article'];
+  const kinds = Object.hasOwn(KINDS, flags.kind) ? KINDS[flags.kind] : ['top', 'article', 'home'];
   const only = new Set(list(flags.slug));
   const entries = manifest.images.filter((item) => kinds.includes(item.kind) && (only.size === 0 || only.has(item.slug)));
 
@@ -289,7 +291,9 @@ async function main() {
         dist.withoutImage.push(`${entry.kind}/${entry.slug}`);
         continue;
       }
-      const page = path.join(distDir, entry.kind === 'top' ? 'top' : 'articles', entry.slug, 'index.html');
+      // Топ собран в top/<slug>/, статья — в articles/<slug>/, главная — в корне dist.
+      const pageDir = entry.kind === 'home' ? [] : [entry.kind === 'top' ? 'top' : 'articles', entry.slug];
+      const page = path.join(distDir, ...pageDir, 'index.html');
       if (!fs.existsSync(page)) {
         dist.problems.push(`${rel(page)} не собрана`);
         continue;

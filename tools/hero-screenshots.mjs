@@ -3,9 +3,11 @@
 // теме, для визуальной приёмки hero-иллюстраций на странице. Браузер — headless
 // Chrome/Edge, без новых зависимостей; dist раздаёт встроенный статический сервер.
 //
-//   node tools/hero-screenshots.mjs --pages "top/<slug>,articles/<slug>"
+//   node tools/hero-screenshots.mjs --pages "/,top/<slug>,articles/<slug>"
 //        [--dist site/dist] [--out _tmp/hero-shots] [--themes light,dark]
 //        [--widths 1280,390] [--heights 800,844] [--per-sheet 3] [--browser <path>]
+//
+// Главная страница задаётся как «/»; прочие страницы — путь без краевых слэшей.
 //
 // Тема: страница ставит data-theme из localStorage/prefers-color-scheme; для
 // headless-снимка сервер при запросе с ?theme=light|dark добавляет в <head> строку,
@@ -57,6 +59,9 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': '
 // Окно Chrome не бывает уже 500 px (молча расширяется, а снимок обрезается), поэтому
 // мобильную ширину эмулируем iframe: /__frame?src=/top/<slug>/&theme=light&w=390&h=844.
 const MIN_WINDOW_WIDTH = 600;
+// Путь страницы на сайте и её имя в имени файла и на листе; «/» — главная.
+const pagePath = (page) => (page === '/' ? '' : `/${page}`);
+const pageName = (page) => (page === '/' ? 'home' : page.replace(/\//g, '--'));
 
 function serveDist(distDir) {
   const server = http.createServer((req, res) => {
@@ -143,7 +148,7 @@ function shot(browser, url, width, height, out) {
 async function main() {
   const flags = parseArgs(process.argv.slice(2));
   const pages = list(flags.pages);
-  if (pages.length === 0) throw new Error('нужен --pages "top/<slug>,articles/<slug>"');
+  if (pages.length === 0) throw new Error('нужен --pages "/,top/<slug>,articles/<slug>"');
   const distDir = path.resolve(root, flags.dist ?? path.join('site', 'dist'));
   if (!fs.existsSync(distDir)) throw new Error(`нет каталога ${flags.dist ?? 'site/dist'} — сначала соберите сайт`);
   const outDir = path.resolve(root, flags.out ?? path.join('_tmp', 'hero-shots'));
@@ -166,13 +171,13 @@ async function main() {
       const height = heights[Math.min(w, heights.length - 1)];
       for (const page of pages) {
         for (const theme of themes) {
-          const name = `${page.replace(/\//g, '--')}--${theme}--${width}.png`;
+          const name = `${pageName(page)}--${theme}--${width}.png`;
           const out = path.join(outDir, name);
           fs.rmSync(out, { force: true });
           const framed = width < MIN_WINDOW_WIDTH;
           const url = framed
-            ? `http://127.0.0.1:${port}/__frame?src=/${page}/&theme=${theme}&w=${width}&h=${height}`
-            : `http://127.0.0.1:${port}/${page}/?theme=${theme}`;
+            ? `http://127.0.0.1:${port}/__frame?src=${pagePath(page)}/&theme=${theme}&w=${width}&h=${height}`
+            : `http://127.0.0.1:${port}${pagePath(page)}/?theme=${theme}`;
           if (framed) {
             const raw = path.join(outDir, `.raw-${name}`);
             await shot(browser, url, MIN_WINDOW_WIDTH, height, raw);
@@ -196,7 +201,7 @@ async function main() {
       const items = slice.flatMap((page) =>
         themes.map((theme) => ({
           file: shots.find((s) => s.page === page && s.theme === theme && s.width === width).file,
-          label: `${page} · ${theme}`,
+          label: `${page === '/' ? 'home' : page} · ${theme}`,
         })),
       );
       const out = path.join(outDir, `pages-${width}-${Math.floor(i / perSheet) + 1}.png`);

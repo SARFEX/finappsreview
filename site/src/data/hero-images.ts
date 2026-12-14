@@ -1,6 +1,6 @@
-// Читает манифест hero-иллюстраций страниц топов и статей из data-site/ (каталог
-// лежит вне корня site/, поэтому файл читается через node:fs, а не импортируется
-// как модуль — тот же приём, что в curated.ts).
+// Читает манифест hero-иллюстраций страниц топов, статей и главной из data-site/
+// (каталог лежит вне корня site/, поэтому файл читается через node:fs, а не
+// импортируется как модуль — тот же приём, что в curated.ts).
 //
 // Манифест ведёт tools/hero-images.mjs: style.size — размер серии, images — по
 // записи на страницу (kind, slug, file, fileDark, alt). У каждой страницы два
@@ -11,7 +11,7 @@ import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export type HeroImageKind = 'top' | 'article';
+export type HeroImageKind = 'top' | 'article' | 'home';
 
 // Запись манифеста, готовая к разметке.
 export interface HeroImageRecord {
@@ -42,9 +42,9 @@ interface HeroImagesManifest {
 }
 
 const MANIFEST = 'data-site/hero-images.json';
-// Путь в манифесте — от site/public, вида img/tops/<slug>.webp или
-// img/tops/<slug>.dark.webp. Строгая маска защищает и URL картинки, и путь на
-// диске: путь с «..» или абсолютный не пройдёт.
+// Путь в манифесте — от site/public, вида img/tops/<slug>.webp,
+// img/articles/<slug>.dark.webp или img/home/home.webp. Строгая маска защищает
+// и URL картинки, и путь на диске: путь с «..» или абсолютный не пройдёт.
 const FILE_PATTERN = /^img\/[a-z0-9_-]+\/[a-z0-9_-]+(\.dark)?\.webp$/;
 
 // Ищет путь, поднимаясь от текущего модуля к корню проекта (до 6 уровней — так же,
@@ -85,7 +85,8 @@ function readManifest(): HeroImagesManifest | null {
   }
 }
 
-// Картинка страницы топа (kind="top") или статьи (kind="article").
+// Картинка страницы топа (kind="top"), статьи (kind="article") или главной
+// (kind="home").
 // null — записи нет в манифесте, запись некорректна либо какого-то из двух
 // вариантов ещё нет в site/public: страница строится без иллюстрации.
 export function getHeroImage(kind: HeroImageKind, slug: string): HeroImageRecord | null {

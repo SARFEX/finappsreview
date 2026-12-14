@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// hero-images.mjs — hero-иллюстрации страниц топов и статей (та же схема, что у
-// generate-og.mjs: данные в data-site/, результат в site/public/).
+// hero-images.mjs — hero-иллюстрации страниц топов, статей и главной (та же схема,
+// что у generate-og.mjs: данные в data-site/, результат в site/public/).
 //
 // Источник правды — манифест data-site/hero-images.json:
 //   style  — выбранное направление стиля (direction → directions[…]: мастер-промпт
@@ -20,8 +20,8 @@
 //        Существующий файл не перерисовывается без --force. Запись в манифесте
 //        обновляется (attempts, generated) под файловой блокировкой, поэтому
 //        разные картинки можно генерировать параллельно.
-//   node tools/hero-images.mjs generate --kind top|article [--force] [--concurrency 3]
-//        Всю серию топов (или статей: --kind article; без --kind — всё).
+//   node tools/hero-images.mjs generate --kind top|article|home [--force] [--concurrency 3]
+//        Всю серию топов (или статей: --kind article; главной: --kind home; без --kind — всё).
 //   node tools/hero-images.mjs record --patch '<json>'
 //        Вливает правки в записи манифеста: элементы images сливаются по kind+slug,
 //        прочие ключи верхнего уровня заменяются. Так пишутся уточнённый subject/hint

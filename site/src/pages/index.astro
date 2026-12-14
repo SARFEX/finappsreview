@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
 import { SITE } from '../data/site-config';
+import { getHeroImage } from '../data/hero-images';
 import { getCollection } from 'astro:content';
 import { CATEGORY_LABELS } from '../data/categories';
 import apps from '../data/apps.json';
@@ -53,6 +55,10 @@ const popularAlternatives = existsSync(altDir)
       .slice(0, 4)
   : [];
 
+// Hero-иллюстрация главной: null — записи в манифесте или файла картинки в
+// site/public ещё нет; тогда hero без картинки, как прежде.
+const hero = getHeroImage('home', 'home');
+
 const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -67,17 +73,22 @@ const websiteJsonLd = {
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
   </Fragment>
+  {/* Шапка: H1, лид и счётчики + hero-иллюстрация, если картинка готова. */}
   <section class="hero">
-    <h1>Catalog of <em>Finance Apps</em></h1>
-    <p class="lead">
-      A structured database of apps for personal finance, business, investments and taxes.
-      Each card follows a single 42-criterion standard: pricing, platforms, features, sync and security.
-    </p>
-    <div class="stats">
-      <div class="stat"><div class="num">{total}</div><div class="lbl">apps</div></div>
-      <div class="stat"><div class="num">{categories.length}</div><div class="lbl">categories</div></div>
-      <div class="stat"><div class="num">{openSource}</div><div class="lbl">open-source</div></div>
-    </div>
+    <PageHero image={hero}>
+      <Fragment slot="heading">
+        <h1>Catalog of <em>Finance Apps</em></h1>
+      </Fragment>
+      <p class="lead">
+        A structured database of apps for personal finance, business, investments and taxes.
+        Each card follows a single 42-criterion standard: pricing, platforms, features, sync and security.
+      </p>
+      <div class="stats">
+        <div class="stat"><div class="num">{total}</div><div class="lbl">apps</div></div>
+        <div class="stat"><div class="num">{categories.length}</div><div class="lbl">categories</div></div>
+        <div class="stat"><div class="num">{openSource}</div><div class="lbl">open-source</div></div>
+      </div>
+    </PageHero>
   </section>
 
   <h2>Categories</h2>
