@@ -5,7 +5,7 @@
  * slug из data-site/opinions/. Сверяет запечённый HTML с данными:
  *  - блок «What users say» присутствует;
  *  - quote-card count == min(opinions, 6);
- *  - JSON-LD SoftwareApplication содержит review-массив;
+ *  - на всех карточках JSON-LD SoftwareApplication не содержит review и aggregateRating;
  *  - все ссылки в pc-src/q-open — https и существуют в opinions.url;
  * Отчёт: data-site/opinions-render-report.json. Exit 1 при проблемах.
  */
@@ -19,6 +19,22 @@ const dir = path.join(root, "data-site", "opinions");
 const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
 const problems = [];
 let checked = 0, totalQuotes = 0;
+
+// Оценки из магазинов бывают и у приложений без блока «What users say».
+const appDir = path.join(root, "site", "dist", "app");
+for (const entry of fs.readdirSync(appDir, { withFileTypes: true })) {
+  if (!entry.isDirectory()) continue;
+  const html = fs.readFileSync(path.join(appDir, entry.name, "index.html"), "utf8");
+  const scripts = html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi);
+  const apps = Array.from(scripts, ([, body]) => JSON.parse(body))
+    .filter((item) => item["@type"] === "SoftwareApplication");
+  if (!apps.length) problems.push(`${entry.name}: нет SoftwareApplication в JSON-LD`);
+  for (const app of apps) {
+    for (const field of ["review", "aggregateRating"]) {
+      if (field in app) problems.push(`${entry.name}: сторонние данные ${field} в JSON-LD`);
+    }
+  }
+}
 
 for (const f of files) {
   const tag = f.replace(".json", "");
@@ -35,7 +51,6 @@ for (const f of files) {
   const expectQuotes = Math.min(pkg.opinions.length, 6);
   const gotQuotes = (section.match(/class="quote-card/g) || []).length;
   if (gotQuotes !== expectQuotes) problems.push(`${tag}: quote-card ${gotQuotes}, ожидалось ${expectQuotes}`);
-  if (!html.includes('"review"')) problems.push(`${tag}: нет Review в JSON-LD`);
   // ссылки внутри блока: все https и присутствуют в данных этого приложения
   const urlSet = new Set(pkg.opinions.map((o) => o.url));
   const hrefs = [...section.matchAll(/href="(https:[^"]+)"/g)].map((m) => m[1]);

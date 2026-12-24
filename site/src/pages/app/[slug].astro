@@ -178,6 +178,7 @@ const topLinks = getTops()
 // Статьи-гайды, затрагивающие это приложение (обратная перелинковка из статей).
 const guides = APP_GUIDES[app.slug] ?? [];
 
+// По правилам Google не включаем в JSON-LD оценки и отзывы с других площадок.
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
@@ -188,33 +189,6 @@ const jsonld = {
   description: app.descriptionShort,
   ...(app.developer ? { author: { '@type': 'Organization', name: app.developer } } : {}),
   ...(app.openSource === true && app.license ? { license: app.license } : {}),
-  // AggregateRating валиден для Google только при наличии ratingCount/reviewCount:
-  // без счётчика оценок разметку не эмитим вовсе (ratingValue остаётся текстом на странице).
-  ...(typeof app.appStoreRating === 'number' &&
-  typeof app.ratingsCount === 'number' &&
-  app.ratingsCount > 0
-    ? {
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: app.appStoreRating,
-          bestRating: 5,
-          ratingCount: app.ratingsCount,
-        },
-      }
-    : {}),
-  // Review: реальные дословные цитаты пользователей из базы мнений (data-site/opinions).
-  // Только верифицированные цитаты с реальным источником; без автора — автором указывается платформа.
-  ...(usersSay && usersSay.opinions.length > 0
-    ? {
-        review: usersSay.opinions.slice(0, 6).map((o) => ({
-          '@type': 'Review',
-          reviewBody: o.quote,
-          ...(o.author ? { author: { '@type': 'Person', name: o.author } } : { author: { '@type': 'Organization', name: platName(o.platform) } }),
-          ...(o.date ? { datePublished: o.date } : {}),
-          url: o.url,
-        })),
-      }
-    : {}),
 };
 ---
 <BaseLayout
