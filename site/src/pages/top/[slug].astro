@@ -818,6 +818,9 @@ function isExternalHttp(href: string): boolean {
       margin-bottom: 0;
     }
 
+    /* A URL path can include long words without line breaks. */
+    .sources-list a { overflow-wrap: anywhere; }
+
     /* Related tops и источники */
     .related-list,
     .sources-list,
