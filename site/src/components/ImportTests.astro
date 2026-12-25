@@ -1,0 +1,75 @@
+---
+import type { ImportTest } from '../data/curated';
+
+interface Props {
+  slug: string;
+  name: string;
+  test: ImportTest;
+}
+
+const { slug, name, test } = Astro.props;
+const folder = `/field-tests/${slug}/`;
+const date = new Date(test.date).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+---
+
+<section class="section import-tests" id="import-tests" aria-labelledby="import-title">
+  <h2 id="import-title">Statement import tests</h2>
+  <p class="muted">{name} {test.version} · <time datetime={test.date}>{date}</time></p>
+  <p>{test.method}</p>
+  {test.cases.map((item) => (
+    <div class="test-case">
+      <h3>{item.question}</h3>
+      <p>{item.setup}</p>
+      <table aria-label={item.question}>
+        <thead>
+          <tr><th scope="col">Import</th><th scope="col">What happened</th><th scope="col">Balance</th></tr>
+        </thead>
+        <tbody>
+          {item.results.map((r) => (
+            <tr>
+              <th scope="row">{r.setting}</th>
+              <td>
+                {r.observed}
+                <div class="evidence">
+                  <a href={folder + r.preview} aria-label={`Import preview for ${r.setting}`}>Preview</a>
+                  <a href={folder + r.ledger} aria-label={`Ledger for ${r.setting}`}>Ledger</a>
+                </div>
+              </td>
+              <td>{r.balance}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p>{item.takeaway}</p>
+      {item.repeat && <p>{item.repeat}</p>}
+      <a class="sample" href={folder + item.sample} download>{item.download}</a>
+    </div>
+  ))}
+</section>
+
+<style>
+  .import-tests { scroll-margin-top: 84px; }
+  .test-case { margin-top: 22px; max-width: 860px; }
+  h3 { font-size: 17px; margin-bottom: 6px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+    text-align: left;
+    background: var(--surface);
+  }
+  th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  thead th { color: var(--muted); background: var(--surface-2); }
+  th:first-child { width: 28%; }
+  th:last-child, td:last-child { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+  td:last-child { font-weight: 600; }
+  .evidence { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 4px; font-size: 13px; }
+  .sample { font-size: 14px; font-weight: 600; }
+  a { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 520px) {
+    table { font-size: 13px; }
+    th, td { padding: 8px 5px; overflow-wrap: anywhere; }
+    .evidence { line-height: 2; }
+  }
+</style>

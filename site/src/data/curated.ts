@@ -99,6 +99,25 @@ export function getCompareGroups(): CompareGroup[] {
   return readDataSiteJson<CompareGroup[]>('compare-groups.json');
 }
 
+export interface ImportTest {
+  date: string;
+  version: string;
+  method: string;
+  cases: {
+    question: string;
+    setup: string;
+    results: { setting: string; observed: string; balance: string; preview: string; ledger: string }[];
+    takeaway: string;
+    repeat?: string;
+    sample: string;
+    download: string;
+  }[];
+}
+
+export function getImportTests(): Partial<Record<string, ImportTest>> {
+  return readDataSiteJson('import-tests.json');
+}
+
 export function getTops(): TopEntry[] {
   return readDataSiteJson<TopEntry[]>('tops.json');
 }

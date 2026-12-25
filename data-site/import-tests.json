@@ -1,0 +1,32 @@
+{
+  "actual-budget": {
+    "date": "2026-12-25",
+    "version": "26.12.0",
+    "method": "We used browser automation in a local copy of the web app in Chromium with US English settings. We started each run with an empty budget and a $0 account. All transactions were fictional. We connected no bank or sync server.",
+    "cases": [
+      {
+        "question": "Why did four imported rows leave the balance $100 too high?",
+        "setup": "Our CSV had separate Debit and Credit columns. Salary and a refund added $1,220. Groceries ($85.20) and lunch ($14.80) should have brought the balance down to $1,120.",
+        "results": [
+          { "setting": "Suggested mapping", "observed": "Both expenses went into Notes and counted as $0.", "balance": "$1,220.00", "preview": "default-preview.png", "ledger": "default-result.png" },
+          { "setting": "Separate columns", "observed": "Both expenses reduced the balance.", "balance": "$1,120.00", "preview": "split-preview.png", "ledger": "split-result.png" }
+        ],
+        "takeaway": "Check the amounts in the preview even when the row count is right. For this file, select “Split amount into separate inflow/outflow columns”, clear Notes, map Debit to Outflow and Credit to Inflow. Check for −85.20 and −14.80 before you import.",
+        "sample": "bank.csv",
+        "download": "Download the four transactions (CSV)"
+      },
+      {
+        "question": "Can a new payment look like a duplicate?",
+        "setup": "We recorded four $4.50 purchases at the same café on the same day. With three already in the account, we imported the fourth payment on its own. We left “Merge with existing transactions” on.",
+        "results": [
+          { "setting": "CSV without IDs", "observed": "Actual offered to add zero transactions.", "balance": "$974.50", "preview": "csv-new.png", "ledger": "csv-new-result.png" },
+          { "setting": "OFX with a new ID", "observed": "Actual added the fourth payment.", "balance": "$970.00", "preview": "ofx-new.png", "ledger": "ofx-new-result.png" }
+        ],
+        "takeaway": "Importing the full statement brought both balances to $970.00. If your bank provides stable transaction IDs in OFX, they can help distinguish identical payments. With CSV, compare the count of repeated charges and the closing balance against your statement.",
+        "repeat": "Use a separate empty budget for each format. Import A, A again, B, C and D in that order. B overlaps A. The table shows the balance after C. D contains the full statement.",
+        "sample": "statements.zip",
+        "download": "Download all eight CSV and OFX files (ZIP)"
+      }
+    ]
+  }
+}

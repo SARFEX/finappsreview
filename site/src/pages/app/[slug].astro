@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ImportTests from '../../components/ImportTests.astro';
 import logosManifest from '../../data/logos.json';
 import opinionsData from '../../data/opinions.json';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
@@ -8,10 +9,11 @@ import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT, SITE } from '../../data/si
 import { getSimilarApps } from '../../data/related';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
-import { getComparePairs, getTops } from '../../data/curated';
+import { getComparePairs, getTops, getImportTests } from '../../data/curated';
 import { isListed } from '../../data/top-membership.mjs';
 
 export function getStaticPaths() {
+  const importTests = getImportTests();
   // Дизамбигуация <title>: у 15 имён в каталоге по два разных продукта, и без
   // различителя их заголовки полностью совпадают (keeper и keeper-2 и т.п.).
   // Для неуникальных имён добавляем разработчика, а если разработчик в группе
@@ -34,11 +36,11 @@ export function getStaticPaths() {
   };
   return apps.map((app) => ({
     params: { slug: app.slug },
-    props: { app, titleName: titleName(app) },
+    props: { app, titleName: titleName(app), importTest: importTests[app.slug] },
   }));
 }
 
-const { app, titleName } = Astro.props;
+const { app, titleName, importTest } = Astro.props;
 const logoManifest = logosManifest.has;
 const logoPath = "/logos/" + app.slug + ".png";
 const hasLogo = Boolean(logoManifest[app.slug]);
@@ -256,6 +258,8 @@ const jsonld = {
         .filter(Boolean)
         .map((para) => <p>{para}</p>)}
     </div>
+
+    {importTest && <ImportTests slug={app.slug} name={app.name} test={importTest} />}
 
     {usersSay && (
       <div class="section users-say">
