@@ -41,7 +41,7 @@ YNAB is subscription-based at $14.99/month or $109/year after a 34-day trial, wi
 
 ### Self-hosted options
 
-- **[Actual Budget](/app/actual-budget/)** — free open source with genuine envelope budgeting: your own server via Docker, or managed hosting around $1.5/month. Device sync is end-to-end encrypted; an official YNAB4 import makes migrating off a paid subscription an evening's work.
+- **[Actual Budget](/app/actual-budget/)** is free to use locally. For device sync you can host your own server or pay for hosting. End-to-end encryption for the synced budget is optional. Actual also provides a YNAB4 importer.
 - **[Budget Board](/app/budget-board/)** — self-hosted web app via Docker Compose: category budgets with rollovers, goals, CSV import. Not strict envelope mechanics, but the closest analogue.
 - **[Firefly III](/app/firefly-iii/)** — a self-hosted finance manager with budgets; no strict envelope mechanics, but flexible auto-categorization rules.
 

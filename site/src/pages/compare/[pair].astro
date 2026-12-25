@@ -6,8 +6,11 @@ import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
 import { getComparePairs, getCompareGroups, getTops } from '../../data/curated';
+import { linksComparison } from '../../data/top-membership.mjs';
 
 export function getStaticPaths() {
+  const tops = getTops();
+  const groups = new Map(getCompareGroups().map((group) => [group.top, group]));
   const bySlug = new Map(apps.map((a) => [a.slug, a]));
   return getComparePairs().flatMap((pair) => {
     const appA = bySlug.get(pair.aSlug);
@@ -19,6 +22,9 @@ export function getStaticPaths() {
         props: {
           appA,
           appB,
+          pairTops: tops
+            .filter((top) => linksComparison(top, appA, appB, groups.get(top.slug)))
+            .map(({ slug, title }) => ({ slug, title })),
           why: pair.why,
           verdict: typeof pair.verdict === 'string' && pair.verdict.trim() !== '' ? pair.verdict : null,
           keyDifferences: Array.isArray(pair.keyDifferences) ? pair.keyDifferences : [],
@@ -42,7 +48,7 @@ export function getStaticPaths() {
 
 const logoManifest = logosManifest.has;
 const logoFor = (slug) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
-const { appA, appB, why, verdict, keyDifferences, pickAIf, pickBIf, description, faq } = Astro.props;
+const { appA, appB, pairTops, why, verdict, keyDifferences, pickAIf, pickBIf, description, faq } = Astro.props;
 
 const isDefined = (v: unknown) =>
   v !== null && v !== undefined && v !== 'unknown' && !(Array.isArray(v) && v.length === 0);
@@ -112,15 +118,6 @@ const rows: Row[] = [
 const siteA = websiteOf(appA);
 const siteB = websiteOf(appB);
 
-// --- Связь пары с топами (кластер топ↔пары): пары, входящие в редакционные
-// топы из data-site/compare-groups.json. Рендерим строку «Оба приложения
-// в топе …» со ссылками на страницы топов; у пар вне топов строки нет.
-const pairKey = [appA.slug, appB.slug].sort().join('|');
-const pairTops = getCompareGroups()
-  .filter((g) => g.pairs.some((p) => [p.a, p.b].sort().join('|') === pairKey))
-  .map((g) => getTops().find((t) => t.slug === g.top))
-  .filter((t) => Boolean(t)) as { slug: string; title: string }[];
-
 const pageJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -181,7 +178,7 @@ const faqJsonLd =
 
     {pairTops.length > 0 && (
       <p class="muted top-note">
-        Both apps are featured in the {SITE.name} round-up{pairTops.length > 1 ? 's' : ''}:{' '}
+        Both apps appear in{' '}
         {pairTops.map((t, i) => (
           <>
             {i > 0 && ' · '}

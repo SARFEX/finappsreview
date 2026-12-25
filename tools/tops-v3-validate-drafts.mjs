@@ -11,6 +11,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { matchesCriteria, matchesPlatform } from "../site/src/data/top-membership.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
@@ -49,6 +50,9 @@ for (const f of files) {
       const a = bySlug.get(s);
       if (!a) P.push(`order slug вне базы: ${s}`);
       else if (a.status === "discontinued") P.push(`order discontinued: ${s}`);
+      else if (top && !matchesPlatform(a, top.criteria)) {
+        P.push(`order: ${s} не соответствует платформе`);
+      }
     }
   }
   if (!Array.isArray(pkg.top3) || pkg.top3.length !== 3) P.push("top3 != 3");
@@ -89,13 +93,13 @@ for (const f of files) {
   // onbalance-гейт (как в apply-tops-content)
   const ob = bySlug.get("onbalance");
   if (ob && ob.status !== "discontinued" && pkg.order && !pkg.order.includes("onbalance") && top) {
-    const feats = Array.isArray(pkg.criteriaFeatures) ? pkg.criteriaFeatures : (top.criteria.features || []);
-    const fitFeatures = feats.every((x) => Array.isArray(ob.features) && ob.features.includes(x));
-    const pm = pkg.pricingModel ?? top.criteria.pricingModel;
-    const fitPricing = pm ? ob.pricingModel === pm : true;
-    const cat = pkg.criteriaCategory ?? top.criteria.category;
-    const fitCategory = cat ? ob.category === cat : true;
-    if (fitFeatures && fitPricing && fitCategory) P.push("onbalance проходит критериям, но нет в order");
+    const criteria = {
+      ...top.criteria,
+      features: pkg.criteriaFeatures ?? top.criteria.features,
+      pricingModel: pkg.pricingModel ?? top.criteria.pricingModel,
+      category: pkg.criteriaCategory ?? top.criteria.category,
+    };
+    if (matchesCriteria(ob, criteria)) P.push("onbalance проходит критериям, но нет в order");
   }
   if (pkg.lastUpdated !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(pkg.lastUpdated)) P.push("lastUpdated не дата");
   if (pkg.datePublished !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(pkg.datePublished)) P.push("datePublished не дата");

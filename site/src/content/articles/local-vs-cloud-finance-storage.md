@@ -11,7 +11,7 @@ Where do your expenses end up when you log them? Two trackers with identical int
 
 - **Local.** The database lives in a file on your device; the network matters about as much as it does to a calculator. [GnuCash](/app/gnucash/), released in 1998, keeps its books entirely in local files; [hledger](/app/hledger/) stores transactions in a text file you can put under git. The developer can't sell your data, lose it, or hand it over on request.
 - **Cloud.** Your device is just an interface, and every entry goes to the company's servers. [CountAbout](/app/countabout/) states openly that data is stored in the developer's cloud. Upside: access from any device. Downside: dependence on someone else's infrastructure and decisions.
-- **Both.** The database is local by default, sync is opt-in. [Actual Budget](/app/actual-budget/) keeps the budget on your device and encrypts sync end-to-end; [Monefy](/app/monefy/) works offline and syncs through your own Google Drive or Dropbox, not the developer's servers.
+- **Both.** The database is local by default, sync is opt-in. [Actual Budget](/app/actual-budget/) keeps a local budget and offers optional end-to-end encryption for synced files. [Monefy](/app/monefy/) works offline and syncs through your own Google Drive or Dropbox, not the developer's servers.
 
 ### A two-minute check
 
@@ -43,11 +43,11 @@ Ordinary encryption protects the channel and the disks, but the service holds a 
 - losing the passphrase means losing the data: inconvenient, but that's what no escape hatch looks like;
 - the mechanics are documented in a whitepaper or verifiable in the source code.
 
-Among verifiable examples: Actual Budget encrypts budget sync end-to-end, and onbalance stores data on the device and syncs it with end-to-end encryption — per the developer, no one can read it, including their team. A service promising both "complete privacy" and "recovery via SMS" is making at most one true statement.
+Among verifiable examples: Actual Budget lets you enable end-to-end encryption for budget sync, and onbalance stores data on the device and syncs it with end-to-end encryption — per the developer, no one can read it, including their team. A service promising both "complete privacy" and "recovery via SMS" is making at most one true statement.
 
 ## Self-hosted and open source: total control, at the price of maintenance
 
-The logical endpoint of local storage is your own server. [Firefly III](/app/firefly-iii/) (AGPL-3.0, in development since 2014) installs via Docker on a home NAS or VPS and keeps everything in your own database; LedgerSMB covers small-business accounting. Actual Budget can go on your own sync server, or managed hosting at roughly $1.5 a month.
+The logical endpoint of local storage is your own server. [Firefly III](/app/firefly-iii/) (AGPL-3.0, in development since 2014) installs via Docker on a home NAS or VPS and keeps everything in your own database; LedgerSMB covers small-business accounting. Actual Budget offers a choice of running your own sync server or paying for hosting. A bank feed can carry a separate fee.
 
 What you get: independence from any provider, direct access to the database, and — thanks to the open-source license — survivability: if the company folds, the code goes into a fork. What you pay: security updates, backups, HTTPS, external access. A server untouched for two years isn't "full control" — it's a hole holding your finances.
 

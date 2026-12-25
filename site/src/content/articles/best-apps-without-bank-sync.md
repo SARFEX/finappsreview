@@ -33,7 +33,7 @@ Minimalist phone apps where a transaction takes a couple of taps. An example is 
 ### Desktop and self-hosted programs
 
 - **[Buckets](/app/buckets-2/)** — budgeting with manual transactions and an offline mode, on Windows, macOS, Linux and mobile platforms.
-- **[Actual Budget](/app/actual-budget/)** — budgeting with data on your own server; bank sync is optional and enabled separately, and without it the system is purely manual.
+- **[Actual Budget](/app/actual-budget/)** lets you import a CSV, QIF, OFX, QFX or CAMT statement or enter purchases by hand. Both options work without linking a bank.
 - **[Firefly III](/app/firefly-iii/)** — a self-hosted finance manager: installs on your own server or home NAS, access can be limited to the local network, transactions are entered by hand.
 
 ### Plain-text accounting

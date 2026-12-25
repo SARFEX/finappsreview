@@ -96,7 +96,7 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
   ],
 
   // Инвойсинг
-  'harvest': [
+  'avaza': [
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
   'square-invoices': [
@@ -112,9 +112,6 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
   'paymo': [
-    { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
-  ],
-  'toptracker': [
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
   'fakturownia': [

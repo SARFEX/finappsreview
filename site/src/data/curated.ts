@@ -31,6 +31,7 @@ export interface ComparePair {
 }
 
 export interface TopCriteria {
+  platforms?: string[];
   features?: string[];
   depthFeatures?: string[];
   pricingModel?: string;
@@ -66,15 +67,6 @@ export interface TopEntry {
   datePublished?: string;
 }
 
-// Минимальный набор полей приложения каталога, нужный для фильтрации по критериям.
-export interface AppLike {
-  slug: string;
-  name: string;
-  category?: string;
-  pricingModel?: string;
-  features?: string[];
-}
-
 // Ищет файл в data-site/, поднимаясь от текущего модуля к корню проекта.
 function dataSiteUrl(file: string): URL {
   let dir = new URL('.', import.meta.url);
@@ -94,10 +86,8 @@ export function getComparePairs(): ComparePair[] {
   return readDataSiteJson<ComparePair[]>('compare-pairs.json');
 }
 
-// Группы попарных сравнений внутри топов (tools/build-compare-groups.mjs):
-// список приложений группы с карточками фактов и все пары группы. Используется
-// для перелинковки кластера топ↔пары: блок пар на странице топа и строка
-// «оба приложения в топе» на странице пары.
+// Редакционные группы задают только тематическую связь. Фактический состав
+// рейтинга и дополнительного списка проверяет linksComparison.
 export interface CompareGroup {
   top: string;
   groupSize: number;
@@ -178,18 +168,4 @@ export function renderRich(text: string): string {
     /\[([^\]]+)\]\((\/[^)\s]*)\)/g,
     (_m, label: string, href: string) => `<a href="${href}">${label}</a>`,
   );
-}
-
-// Критерии топа: все перечисленные features присутствуют у приложения,
-// pricingModel и category (если заданы) совпадают.
-export function matchesCriteria(app: AppLike, criteria: TopCriteria): boolean {
-  if (Array.isArray(criteria.features) && criteria.features.length > 0) {
-    const features = Array.isArray(app.features) ? app.features : [];
-    for (const f of criteria.features) {
-      if (!features.includes(f)) return false;
-    }
-  }
-  if (criteria.pricingModel && app.pricingModel !== criteria.pricingModel) return false;
-  if (criteria.category && app.category !== criteria.category) return false;
-  return true;
 }

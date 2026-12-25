@@ -5,8 +5,8 @@
  *   1. Карточки-дубли одного продукта (по нормализованному имени).
  *   2. Подозрительные статусы: discontinued при релизе >= 2024 (противоречие).
  *   3. Топы: приложения с status='discontinued' в подборке (проблема),
- *      повтор slug'а внутри одного топа (проблема), order ссылается на
- *      не подошедший slug (предупреждение).
+ *      повтор slug'а внутри одного топа (проблема), проверка обязательных
+ *      функций и платформ для всех записей order.
  *   4. Пары сравнений: aSlug === bSlug (проблема), пара и её реверс
  *      одновременно (проблема), slug вне базы (проблема).
  *
@@ -15,6 +15,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { matchesCriteria, isListed } from "../site/src/data/top-membership.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
@@ -50,19 +51,12 @@ for (const a of apps) {
 // --- 3. топы ---
 const tops = JSON.parse(fs.readFileSync(path.join(root, "data-site", "tops.json"), "utf8"));
 const bySlug = new Map(apps.map((a) => [a.slug, a]));
-const topCriteria = (top, app) => {
-  const feats = Array.isArray(top.criteria.features) ? top.criteria.features : [];
-  if (feats.some((f) => !(Array.isArray(app.features) && app.features.includes(f)))) return false;
-  if (top.criteria.pricingModel && app.pricingModel !== top.criteria.pricingModel) return false;
-  if (top.criteria.category && app.category !== top.criteria.category) return false;
-  return true;
-};
 for (const top of tops) {
-  const matched = apps.filter((a) => a.status !== "discontinued" && topCriteria(top, a));
+  const matched = apps.filter((a) => a.status !== "discontinued" && matchesCriteria(a, top.criteria));
   const slugs = matched.map((a) => a.slug);
   const dup = slugs.filter((s, i) => slugs.indexOf(s) !== i);
   if (dup.length > 0) problems.push(`топ ${top.slug}: повтор slug в подборке: ${[...new Set(dup)].join(", ")}`);
-  const disc = topsInTop(apps, top);
+  const disc = apps.filter((a) => a.status === "discontinued" && matchesCriteria(a, top.criteria)).map((a) => a.slug);
   if (disc.length > 0) {
     warnings.push(`топ ${top.slug}: discontinued-карточки исключены фильтром топов: ${disc.join(", ")}`);
   }
@@ -70,18 +64,9 @@ for (const top of tops) {
     const orderDup = top.order.filter((s, i) => top.order.indexOf(s) !== i);
     if (orderDup.length > 0) problems.push(`топ ${top.slug}: повтор slug в order: ${[...new Set(orderDup)].join(", ")}`);
     for (const s of top.order) {
-      if (!bySlug.has(s)) problems.push(`топ ${top.slug}: order ссылается на несуществующий slug ${s}`);
+      if (!isListed(bySlug.get(s), top)) problems.push(`топ ${top.slug}: приложение ${s} отсутствует, закрыто или не соответствует обязательным критериям`);
     }
   }
-}
-function topsInTop(all, top) {
-  const feats = Array.isArray(top.criteria.features) ? top.criteria.features : [];
-  return all
-    .filter((a) => a.status === "discontinued")
-    .filter((a) => feats.every((f) => Array.isArray(a.features) && a.features.includes(f)))
-    .filter((a) => (!top.criteria.pricingModel || a.pricingModel === top.criteria.pricingModel))
-    .filter((a) => (!top.criteria.category || a.category === top.criteria.category))
-    .map((a) => a.slug);
 }
 
 // --- 4. пары сравнений ---
@@ -91,6 +76,7 @@ for (const p of pairs) {
   const key = `${p.aSlug}|${p.bSlug}`;
   const rev = `${p.bSlug}|${p.aSlug}`;
   if (p.aSlug === p.bSlug) problems.push(`пара сравнивает приложение с самим собой: ${p.aSlug}`);
+  if (seenPairs.has(key)) problems.push(`дубликат пары: ${key}`);
   if (seenPairs.has(rev)) problems.push(`пара и её реверс обе существуют: ${key}`);
   seenPairs.add(key);
   if (!bySlug.has(p.aSlug)) problems.push(`пара ${key}: aSlug не в базе`);

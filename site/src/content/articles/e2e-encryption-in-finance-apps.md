@@ -29,7 +29,7 @@ A real scheme is described in detail: where the key is generated, what encrypts 
 
 ### Open source
 
-[Actual Budget](/app/actual-budget/) (MIT) encrypts budget sync end-to-end; the code is open — read the scheme, run your own sync server. [rotki](/app/rotki/) (AGPL-3.0) stores a crypto portfolio locally, encrypted. Open code shows the opposite too: [Budget Zen](/app/budget-zen/) honestly did e2e, but development stopped in February 2025, the repository archived — check whether the project is alive.
+[Actual Budget](/app/actual-budget/) (MIT) offers optional end-to-end encryption for synced budget files. This setting leaves bank connection tokens on the server and the local copy of your data outside its protection. [rotki](/app/rotki/) (AGPL-3.0) stores a crypto portfolio locally, encrypted. Open code shows the opposite too: [Budget Zen](/app/budget-zen/) honestly did e2e, but development stopped in February 2025, the repository archived — check whether the project is alive.
 
 ### Audits: who, when, what
 

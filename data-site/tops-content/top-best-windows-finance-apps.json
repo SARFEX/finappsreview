@@ -39,14 +39,14 @@
   },
   {
    "slug": "actual-budget",
-   "whyHere": "Actual Budget holds the podium on audit strength alone: its card lists no financial statements and no multi-currency, so only three of five depth features are covered and purpose drops below the full-coverage ledgers. Its top-banded uxScore of 15/20 and the strongest privacy factor in the field keep it third.",
+   "whyHere": "The Windows installer includes a local server, so you can start an envelope budget and reconcile statements on a single PC. Actual earns points for budgeting, reports and offline use. The catalog does not confirm multi-currency books or financial statements.",
    "strengths": [
-    "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-    "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+    "Local storage and optional end-to-end encryption for synced budget files",
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens."
   }
  ],
  "apps": [
@@ -72,14 +72,14 @@
   },
   {
    "slug": "actual-budget",
-   "whyHere": "Actual Budget holds the podium on audit strength alone: its card lists no financial statements and no multi-currency, so only three of five depth features are covered and purpose drops below the full-coverage ledgers. Its top-banded uxScore of 15/20 and the strongest privacy factor in the field keep it third.",
+   "whyHere": "The Windows installer includes a local server, so you can start an envelope budget and reconcile statements on a single PC. Actual earns points for budgeting, reports and offline use. The catalog does not confirm multi-currency books or financial statements.",
    "strengths": [
-    "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-    "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+    "Local storage and optional end-to-end encryption for synced budget files",
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens."
   },
   {
    "slug": "homebank-2",
@@ -194,10 +194,14 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-28",
+ "lastUpdated": "2026-12-25",
  "sources": [
   "https://wonderful.money/best-budgeting-apps-for-windows-mac-and-ipad",
-  "https://www.stillwareltd.com/blog/microsoft-money-alternatives/"
+  "https://www.stillwareltd.com/blog/microsoft-money-alternatives/",
+  "https://actualbudget.org/docs/advanced/bank-sync/",
+  "https://actualbudget.org/docs/advanced/bank-sync/gocardless/",
+  "https://actualbudget.org/docs/getting-started/sync/",
+  "https://actualbudget.org/docs/install/desktop-app/"
  ],
  "criteriaCategory": "personal-finance"
 }

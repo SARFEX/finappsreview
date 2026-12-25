@@ -38,6 +38,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { matchesCriteria, matchesPlatform } from "../site/src/data/top-membership.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
@@ -133,14 +134,7 @@ function scoreApp(app, criteria) {
 }
 
 function onbalanceFits(top, ob) {
-  if (!ob || ob.status === "discontinued") return false;
-  const feats = Array.isArray(top.criteria.features) ? top.criteria.features : [];
-  const fitFeatures = feats.every((f) => Array.isArray(ob.features) && ob.features.includes(f));
-  const pm = top.criteria.pricingModel;
-  const fitPricing = pm ? ob.pricingModel === pm : true;
-  const cat = top.criteria.category;
-  const fitCategory = cat ? ob.category === cat : true;
-  return fitFeatures && fitPricing && fitCategory;
+  return Boolean(ob && ob.status !== "discontinued" && matchesCriteria(ob, top.criteria));
 }
 
 function card(app, matched) {
@@ -173,7 +167,7 @@ const result = tops.map((top) => {
   const feats = Array.isArray(criteria.features) ? criteria.features : [];
 
   const eligible = apps.filter((a) => {
-    if (a.status === "discontinued") return false;
+    if (a.status === "discontinued" || !matchesPlatform(a, criteria)) return false;
     if (criteria.category && a.category !== criteria.category) return false;
     if (criteria.pricingModel && a.pricingModel !== criteria.pricingModel) return false;
     if (!criteria.category) {
@@ -195,7 +189,7 @@ const result = tops.map((top) => {
   const push = (slug, matched, breakdown, preScore) => {
     if (seen.has(slug)) return;
     const a = bySlug.get(slug);
-    if (!a || a.status === "discontinued") return;
+    if (!a || a.status === "discontinued" || !matchesPlatform(a, criteria)) return;
     seen.add(slug);
     picked.push({ slug, preScore, breakdown, card: card(a, matched) });
   };

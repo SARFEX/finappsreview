@@ -71,10 +71,15 @@ const faqOf = (t) =>
     ? { faq: t.faq.map((item) => ({ q: String(item.q).trim(), a: String(item.a).trim() })) }
     : {};
 
+// Some hand-linked groups reuse published comparisons whose editorial source
+// is a legacy package. Verify those references after validating the texts.
+const missingPackages = [];
+const validatedLegacy = new Set();
+
 // --- пакеты групп ---
 for (const g of groups) {
   const file = path.join(textsDir, `${g.top}.json`);
-  if (!fs.existsSync(file)) { problems.push(`${g.top}: нет пакета ${g.top}.json`); continue; }
+  if (!fs.existsSync(file)) { missingPackages.push(g); continue; }
   let pkg;
   try { pkg = JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { problems.push(`${g.top}: пакет не JSON (${e.message})`); continue; }
   if (pkg.top !== g.top) problems.push(`${g.top}: в пакете top=${pkg.top}`);
@@ -123,6 +128,11 @@ for (const lf of legacyFiles) {
     if (!validText(k, t, "legacy")) continue;
     report.replaced += 1;
     const prev = finalByKey.get(k);
+    if (prev.aSlug !== t.a || prev.bSlug !== t.b) {
+      problems.push(`legacy: перепутаны стороны сравнения ${k}`);
+      continue;
+    }
+    validatedLegacy.add(k);
     finalByKey.set(k, { ...prev,
       why: String(t.why).trim(), verdict: String(t.verdict).trim(),
       keyDifferences: (t.keyDifferences || []).map((x) => String(x).trim()),
@@ -133,8 +143,17 @@ for (const lf of legacyFiles) {
   }
 }
 
+for (const g of missingPackages) {
+  const missing = g.pairs.filter(p => !validatedLegacy.has(keyOf(p.a, p.b)));
+  if (missing.length) {
+    problems.push(`${g.top}: нет пакета и не найден текст для ${missing.map(p => keyOf(p.a, p.b)).join(", ")}`);
+  } else {
+    report.processedTops += 1;
+  }
+}
+
 if (problems.length === 0) {
-  fs.writeFileSync(pairsPath, JSON.stringify([...finalByKey.values()], null, 1), "utf8");
+  fs.writeFileSync(pairsPath, JSON.stringify([...finalByKey.values()], null, 1) + "\n", "utf8");
 }
 
 report.totalPairs = finalByKey.size;

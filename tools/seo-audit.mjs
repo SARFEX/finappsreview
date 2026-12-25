@@ -4,13 +4,13 @@
  * Проверяет каждую страницу и агрегаты:
  *  - title/description: наличие, длины, уникальность (дубли = проблема);
  *  - h1: ровно один на страницу;
- *  - canonical: наличие и совпадение с finapp.review;
+ *  - canonical: наличие и совпадение с finapps.review;
  *  - og:title/og:image, twitter:card;
  *  - JSON-LD: ожидаемые типы по шаблону (SoftwareApplication/ItemList/FAQPage/Breadcrumb);
  *  - картинки: alt, вес (png/jpg > 300 КБ — проблема);
  *  - тонкие страницы (<80 слов видимого текста — риск thin content);
  *  - sitemap-покрытие vs dist; robots.txt; favicon; 404;
- *  - внутренние ссылки без trailing slash.
+ *  - битые внутренние ссылки, trailing slash, достижимость с главной.
  * Отчёт: site/seo-audit-report.json. Exit 1 при critical.
  */
 import fs from "node:fs";
@@ -33,8 +33,8 @@ const walk = (d, cb) => {
 // --- собрать страницы ---
 const pages = [];
 walk(DIST, (p, st) => {
-  if (!p.endsWith("index.html")) return;
-  const rel = path.relative(DIST, p).replace(/\\/g, "/").replace(/\/index\.html$/, "/");
+  if (path.basename(p) !== "index.html") return;
+  const rel = path.relative(DIST, p).replace(/\\/g, "/").replace(/index\.html$/, "");
   const html = fs.readFileSync(p, "utf8");
   pages.push({ rel, html, size: st.size, redirect: /http-equiv="refresh"/i.test(html) });
 });
@@ -70,7 +70,6 @@ for (const { rel, html } of pages) {
   }
   if (h1s !== 1) critical.push(`${rel}: h1 на странице ${h1s} шт (нужно 1)`);
   if (!canon) critical.push(`${rel}: нет canonical`);
-  else if (!canon.includes(DOMAIN) && !rel.endsWith("pages.dev/")) { /* превью-сборка — допустимо */ }
   if (!/property="og:title"/.test(html)) warnings.push(`${rel}: нет og:title`);
   const isTop = rel.startsWith("top/") && rel !== "top/";
   const isApp = rel.startsWith("app/") && rel !== "app/";
@@ -86,7 +85,8 @@ for (const { rel, html } of pages) {
 }
 
 // --- дубли ссылок: canonical не на свой URL? ---
-for (const { rel, html } of pages) {
+for (const { rel, html, redirect } of pages) {
+  if (redirect) continue;
   const canon = meta(html, /<link rel="canonical" href="([^"]*)"/);
   if (canon) {
     const expected = `https://${DOMAIN}/${rel}`;
@@ -109,10 +109,12 @@ if (!fs.existsSync(smPath)) critical.push("нет sitemap-0.xml");
 else {
   const sm = fs.readFileSync(smPath, "utf8");
   const smUrls = (sm.match(/<loc>([^<]*)<\/loc>/g) || []).map((x) => x.replace(/<\/?loc>/g, ""));
-  const htmlUrls = pages.filter((p) => !p.redirect && p.rel !== "" && p.rel !== "index.html").map((p) => `https://${DOMAIN}/${p.rel}`);
+  const htmlUrls = pages.filter((p) => !p.redirect).map((p) => `https://${DOMAIN}/${p.rel}`);
   const missing = htmlUrls.filter((u) => !smUrls.includes(u));
   if (missing.length > 0) critical.push(`sitemap не покрывает ${missing.length} страниц: ${missing.slice(0, 3).join(", ")}`);
-  if (smUrls.length > pages.length) warnings.push(`sitemap URLs (${smUrls.length}) больше страниц (${pages.length}) — проверь редиректы-страницы`);
+  const extra = smUrls.filter((url) => !htmlUrls.includes(url));
+  if (extra.length) critical.push(`sitemap содержит лишние URL: ${extra.length}: ${extra.slice(0, 3).join(", ")}`);
+  if (new Set(smUrls).size !== smUrls.length) critical.push("повторные URL в sitemap");
 }
 
 // --- robots.txt ---
@@ -124,28 +126,35 @@ else {
   if (!r.includes("Sitemap:")) warnings.push("robots.txt без Sitemap-строки");
 }
 
-// --- trailing slash внутренних ссылок (выборка) ---
-const sample = pages.filter((p) => p.rel.startsWith("app/")).slice(0, 200);
-for (const { rel, html } of sample) {
-  const bad = (html.match(/href="(\/(?:app|category|top|compare|articles)\/[^"\/]*)"/g) || []).filter((x) => !x.endsWith('/"'));
-  if (bad.length > 0) { warnings.push(`${rel}: внутренние ссылки без trailing slash (${bad.length} шт): ${bad[0]}`); break; }
-}
-
-// --- внутренние ссылки: страницы без входящих ссылок (orphans, кроме известных) ---
-const inLinks = new Map();
-for (const { rel, html } of pages) {
-  for (const m of html.matchAll(/href="(\/(?:app|top|compare|alternatives|category|articles)\/[^"\/]+\/)"/g)) {
-    const k = m[1];
-    inLinks.set(k, (inLinks.get(k) || 0) + 1);
+// Обходим ссылки из <a>, включая разделы и главную. Редиректы и файлы
+// допустимы как адреса, но не участвуют в графе канонических страниц.
+const origin = `https://${DOMAIN}`;
+const redirects = new Set(pages.filter(p => p.redirect).map(p => "/" + p.rel));
+const links = new Map(pages.filter(p => !p.redirect).map(p => ["/" + p.rel, new Set()]));
+for (const { rel, html, redirect } of pages) {
+  if (redirect) continue;
+  const source = "/" + rel;
+  for (const match of html.matchAll(/<a\b[^>]*?\shref=["']([^"']*)["']/gi)) {
+    const url = URL.parse(match[1], origin + source);
+    if (!url || url.origin !== origin) continue;
+    let target = url.pathname;
+    if (!target.endsWith("/") && (links.has(target + "/") || redirects.has(target + "/"))) {
+      warnings.push(`${source}: ссылка без trailing slash: ${target}`);
+      target += "/";
+    }
+    if (links.has(target)) links.get(source).add(target);
+    else if (redirects.has(target)) warnings.push(`${source}: ссылка на редирект: ${target}`);
+    else if (!fs.statSync(path.join(DIST, target), { throwIfNoEntry: false })?.isFile()) {
+      critical.push(`${source}: битая внутренняя ссылка: ${target}`);
+    }
   }
 }
-const orphans = [];
-for (const { rel } of pages) {
-  const url = `/${rel}`;
-  if (rel === "" ) continue;
-  if (!inLinks.has(url) && rel !== "404/") orphans.push(url);
+const reachable = new Set(["/"]);
+for (const url of reachable) {
+  for (const target of links.get(url) ?? []) reachable.add(target);
 }
-if (orphans.length > 0) warnings.push(`страниц без внутренних входящих ссылок: ${orphans.length}: ${orphans.slice(0, 6).join(", ")}`);
+const orphans = [...links.keys()].filter(url => !reachable.has(url) && url !== "/404/");
+if (orphans.length > 0) warnings.push(`недоступны по ссылкам с главной: ${orphans.length}: ${orphans.slice(0, 6).join(", ")}`);
 
 // --- og:image наличие на топах и приложениях ---
 for (const { rel, html } of pages) {

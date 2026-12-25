@@ -147,29 +147,29 @@
   {
    "a": "ynab",
    "b": "actual-budget",
-   "why": "One costs $14.99 monthly or $109 yearly and the other is free open-source software you can host on your own server — that single fact shapes the whole YNAB-versus-Actual-Budget decision. YNAB automates: bank connections, auto-categorization, goals and a debt payoff plan inside the four-rule zero-based method, while Actual's community-built card lists none of those, offering envelope budgeting, a local-first database, end-to-end encrypted budget files and optional managed sync at roughly $1.50 monthly on Fly.io. YNAB holds 4.8 on the App Store and 4.6 on Google Play across roughly 25,400 ratings, while Actual's card has no store scores to compare.",
-   "verdict": "YNAB wins for people who want automation, method coaching and polished mobile apps for $109 a year; Actual Budget wins for self-hosters and privacy-minded users who will trade setup work for a zero subscription and data on their own server.",
+   "why": "Both apps can import a bank statement without a live bank connection. The difference is who handles setup. YNAB includes hosted sync and connections to selected banks in its subscription. Actual Budget stores your working file locally. You can use it free on one device, run a server for sharing and add a bank provider separately.",
+   "verdict": "YNAB suits someone who wants a managed budget on phone and laptop. Actual Budget suits someone who wants to keep a local copy and choose between file imports and a separate bank connection.",
    "keyDifferences": [
-    "Cost: free open source (or about $1.50 monthly for managed sync hosting) versus $109 per year",
-    "Automation: YNAB lists auto-categorization, goals and debt payoff; Actual's card lists none of them",
-    "Data: Actual runs local-first with end-to-end encrypted budget files; YNAB is a managed cloud service",
-    "Source: Actual is community-maintained open source; YNAB is closed"
+    "YNAB costs $109 a year or $14.99 a month before tax. Actual Budget has no software fee, but hosting and bank feeds can add costs.",
+    "YNAB handles device sync. For shared budgets in Actual, you choose where the sync server runs.",
+    "YNAB supports QFX, OFX and QIF imports on iOS. Actual also imports those formats, CSV and CAMT.",
+    "Actual offers optional end-to-end encryption for synced budgets. Bank provider tokens are stored separately on the server."
    ],
-   "pickAIf": "you want bank connections, auto-categorization and goals without touching a server.",
-   "pickBIf": "you can run a sync server and want envelope budgeting with no subscription at all.",
-   "description": "YNAB vs Actual Budget: a $109-a-year subscription with auto-categorization and goals against free open-source envelope budgeting hosted on your own server.",
+   "pickAIf": "you want mobile budgeting, targets and supported bank connections managed under one subscription.",
+   "pickBIf": "you prefer a local envelope budget and are happy to import files or configure your own connection.",
+   "description": "YNAB vs Actual Budget. Compare the $109 annual subscription with local envelope budgeting, file imports, optional server costs and paid bank connections.",
    "faq": [
     {
-     "q": "Can I get YNAB-style budgeting for free?",
-     "a": "Yes — Actual Budget is free open-source envelope budgeting, local-first, with the only cost being sync-server hosting (about $1.50/month managed on Fly.io). YNAB charges $14.99/month or $109/year after a 34-day trial."
+     "q": "Can I budget without a subscription?",
+     "a": "Yes. Actual Budget lets you use envelopes, enter transactions and import files on one device at no charge. YNAB has a 34-day trial followed by a paid plan."
     },
     {
      "q": "Where does my data live?",
-     "a": "Actual Budget: the database lives on your device, syncing through your own or a third-party server. YNAB is a cloud service with real-time sync between web and mobile apps."
+     "a": "YNAB syncs your plan through its cloud service. Actual keeps a local copy and can sync it through a server you choose. You can enable end-to-end encryption for the synced budget."
     },
     {
-     "q": "Which connects to banks?",
-     "a": "YNAB offers bank connections as part of its subscription. Actual Budget's catalog record lists reconciliation and manual entry — no automated bank feeds."
+     "q": "Can both apps connect to my bank?",
+     "a": "Both offer bank connections. YNAB supports selected institutions in the US, Canada, UK and EU. Actual uses providers such as SimpleFIN Bridge in North America or Enable Banking in Europe. Check your bank first. SimpleFIN charges $15 per year plus tax on the annual plan."
     }
    ]
   },

@@ -9,6 +9,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { isListed } from "../site/src/data/top-membership.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
@@ -35,20 +36,12 @@ const miniCard = (a) => ({
   descriptionShort: a.descriptionShort || "",
 });
 
-const topCriteria = (top, app) => {
-  const f = top.criteria.features || [];
-  if (f.some((x) => !(Array.isArray(app.features) && app.features.includes(x)))) return false;
-  if (top.criteria.pricingModel && app.pricingModel !== top.criteria.pricingModel) return false;
-  if (top.criteria.category && app.category !== top.criteria.category) return false;
-  return true;
-};
-
 const groups = [];
 let newPairs = 0;
 for (const t of tops) {
-  const groupApps = apps.filter((a) => a.status !== "discontinued" && topCriteria(t, a));
+  const groupApps = apps.filter((a) => isListed(a, t));
   const slugs = new Set([
-    ...(t.order || []).filter((s) => bySlug.has(s) && bySlug.get(s).status !== "discontinued"),
+    ...(t.order || []).filter((s) => isListed(bySlug.get(s), t)),
     ...groupApps.map((a) => a.slug),
   ]);
   const list = [...slugs].slice(0, LIMIT > 0 ? LIMIT : slugs.size);

@@ -43,7 +43,7 @@ Don't confuse acceptance with bookkeeping: a link solves "how do I get the money
 
 ## Hours into invoices: when a tracker matters more than templates
 
-For hourly work, a "time tracker → invoice" pipeline saves an hour of arithmetic a week. In [Harvest](/app/harvest/), the tracker is free for 1 user and 2 projects, then $9 per user per month; tracked hours become an invoice at billable rates, paid via Stripe and PayPal. Toggl Track works the same way (Starter is $9 per user), and Paymo covers tasks, time, and invoicing. Twenty-five hours at $50 become a $1,250 invoice broken down by task.
+If you bill by the hour, check how the app handles nonbillable time. Log 25 hours of client work at $50 an hour and one hour of admin. The draft invoice should show $1,250, with the admin hour still visible on your timesheet. Try this in [Avaza](/app/avaza/) or compare [invoicing apps with time tracking](/top/top-freelance-invoicing-time-tracking/).
 
 On fixed-price work a paid tracker is overkill, but monthly timesheets still show a project's real cost.
 
@@ -66,6 +66,6 @@ Free in invoicing is rarely a gift — usually limits that surface by month two 
 - **The service's branding on your invoice.** Removing someone else's logo takes a subscription — on a client-facing document, that's not a detail.
 - **A cut of every payment.** Square Invoices isn't free out of generosity: it earns the fee on every online payment. Fair if you take cards anyway — not a zero price.
 
-Exceptions: [Invoice Ninja](/app/invoice-ninja/) self-hosts free on your own server with no limits (open source), and [TopTracker](/app/toptracker/) from Toptal is free — timesheets and invoices. For most, a free plan covers about 10 invoices a month; beyond that, a paid one — from $7 at Invoice Simple to $23 at [FreshBooks](/app/freshbooks/) Lite — costs less than an hour of your work.
+You can also host [Invoice Ninja](/app/invoice-ninja/) yourself. Include hosting, backups and the time you spend on updates when comparing its cost with a subscription to a service like [FreshBooks](/app/freshbooks/).
 
 The order: write down how and in what currency your clients pay; check tax fields and multi-currency on a draft invoice; calculate the fee on your average invoice; confirm reminders run on their own. Price is the last filter, not the first.

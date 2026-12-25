@@ -65,6 +65,6 @@ Irregular income makes "will the money last?" a two-unknown problem: when the ne
 - **An emergency fund.** Three months of normal expenses is the minimum; with two or three major clients, six is better. Not a "rainy day cushion" but a working buffer covering subscriptions and taxes in a month with no payments.
 - **A cash flow forecast.** Upcoming payments—rent, subscriptions, taxes, expected advances—listed two to three months out. Watch the future balance, not the current one: the account goes negative not today but on the 14th, when the annual subscription renews.
 
-A spreadsheet can forecast, but an app is handier: you enter a future transaction and the balance on that date recalculates itself—apps with [cash flow forecasting](/category/financial-planning/) plot future balances and show a cash gap weeks ahead. Full accounting packages offer this too, but bundled with reporting you don't need yet.
+A spreadsheet can forecast, but an app is handier: you enter a future transaction and the balance on that date recalculates itself—apps with [cash flow forecasting](/top/top-best-cashflow-forecast-apps/) plot future balances and show a cash gap weeks ahead. Full accounting packages offer this too, but bundled with reporting you don't need yet.
 
 Start small: open a business card, pick an app matching your obligations, and put the first percentage into your tax reserve this month. Three actions for one evening—a drained account on the last day of the month costs considerably more.

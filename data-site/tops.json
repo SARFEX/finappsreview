@@ -2912,7 +2912,7 @@
    ]
   },
   "why": "This top covers apps whose primary job is turning income into a spending plan, ordered by the v3 Total with a 0–20 UX rating measured in the real-user audit standing in for the catalog estimate: purpose fit can add up to 40 of those points, refined per this category around genuine budgeting, expense tracking and savings goals, while the pool's platform, price, maintenance and privacy marks complete the base. Mandatory features act as gates, depth features (goals and reports) make purpose scoring continuous, and apps filed in a neighboring catalog category (Copilot Money and EveryDollar sit in personal finance) are not disqualified for that reason alone. Auditor-confirmed failures and red flags — unrequested charges, opaque monetization, wiped records — are reflected in UX scores and surface in 'lacked' notes; external roundups informed the candidate pool only and never added a point. Two candidates were excluded outright on audit-documented failures: Quicken Simplifi (a connection reset wiped most of a user's history, and the renewal price jumps about 50% after the promo year) and CoinKeeper (card sync drops connections, and ads run in the paid tier). Free and open-source tools earn their positions through price and privacy factors rather than promotion.",
-  "intro": "A budgeting app turns scattered income and spending into a plan you can follow: it records every expense, splits money into budgets or envelopes, and keeps savings goals visible until they are funded. The right choice depends on how hands-on you want to be — automatic bank sync versus deliberate manual entry, one safe-to-spend number versus allocating every dollar, a free core versus a paid method with a support team behind it.\n\nHow entries are scored: the v3 weights add up per app, and in this category the heaviest share belongs to purpose fit — genuine budgeting, expense tracking and savings goals together decide as many as 40 of those points — while device support, pricing candor, ongoing maintenance and privacy fill out the rest. Because a budget lives or dies in daily use, a fifth of every total score is set by a UX audit assembled from real user reviews, which logged what holds up, what breaks, and warning signs such as unexpected charges or transaction history that disappears.\n\nRead the order as a Total taken as the baseline, not as a popularity list: purpose weights are refined per this category, and audit-documented red flags are reflected in the UX audit score — a core that works and pricing that tells the truth still lift an app, while failures the audit documented are written into its 'lacked' note. The feature card acts as a weighting factor, not a hard gate: purpose scoring runs continuously, and an app from a neighboring catalog category is not disqualified. External roundups informed candidates only and added no points; services whose trust problems outweigh their feature lists were excluded outright, and the remaining picks close the list with a caution attached, so you can weigh both sides before installing anything.",
+  "intro": "Start with the way you want to enter spending. You can type amounts yourself, upload a statement or connect a bank. A free app can still cost money if you choose a paid bank feed. Check whether the app supports your bank, file format and devices before switching.\n\nEvery ranked app supports budgeting and expense tracking. Goals and reports earn extra purpose points. We also score cost, platform coverage, user experience, maintenance and privacy. The table shows where each app gains or loses ground.",
   "order": [
    "actual-budget",
    "cashew",
@@ -2935,14 +2935,14 @@
   "top3": [
    {
     "slug": "actual-budget",
-    "whyHere": "Actual Budget combines the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and a joint-highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users), with purpose fit narrowed by the missing goals depth feature. It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
+    "whyHere": "Actual Budget earns full points for price and privacy under this rubric. You can allocate money to envelopes and reconcile a statement on your computer without paying for a bank connection. The catalog credits reports but gives no extra points for a separate savings goals feature. Actual scores 15 out of 20 on ease of use.",
     "strengths": [
-     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
-     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
+     "Import CSV, OFX, QFX, QIF or CAMT files without sharing bank credentials",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens. For example, SimpleFIN Bridge in North America costs $15 a year plus applicable tax."
    },
    {
     "slug": "cashew",
@@ -2966,15 +2966,15 @@
   "faq": [
    {
     "q": "What is the best free budgeting app in 2026?",
-    "a": "Actual Budget leads this ranking by Total: a completely free, open-source envelope system that runs local-first with end-to-end encryption, with the only cost being your own sync server or about $1.50/month for managed hosting. Cashew is second with the largest current review base, and Fingrom third — a free, open-source tracker across many platforms whose independent review base is still thin."
+    "a": "Actual Budget leads our ranking. Its local envelope budget works without a subscription. Extra costs depend on whether you pay for server hosting or choose a paid bank feed. Cashew and Fingrom come next."
    },
    {
     "q": "Which budgeting app works without connecting my bank?",
-    "a": "Several entries in this top never touch bank logins: Goodbudget's free tier builds envelopes on manual entry, Koody takes manual transactions or PDF/CSV statement imports, XPENC works offline with no mandatory accounts, and Today's Budget computes one spend-today number without any connection. Actual Budget supports bank sync but works fully without it. Manual entry is slower, but the audit shows users value the discipline — and none of these apps can break through the fragile bank connectors that generate the most common complaint in this ranking."
+    "a": "Actual Budget accepts statement files and manual entries without a bank connection. Cashew can import CSV files, but you may need to copy transactions into its template first. For YNAB on iPhone, the File Import menu accepts QFX, OFX and QIF."
    },
    {
     "q": "How much do the best budgeting apps cost?",
-    "a": "The range runs from $0 to $109 per year. Actual Budget is free beyond roughly $1.50/month managed hosting; Goodbudget, TimelyBills and Koody all have usable free cores with paid upgrades priced per app; EveryDollar has a free tier. The subscription-only picks are YNAB ($14.99/month or $109/year), Copilot Money ($9/month or $109/year, a limited offer instead of $119/year) and Monarch Money ($14.99 monthly, $99.99 on the annual plan, Plus at $199.99/year). One-time purchase options exist too: Today's Budget sells a $49.99 lifetime license alongside its subscription."
+    "a": "You can start for free with Actual Budget or Goodbudget. YNAB charges $14.99 monthly, or $109 if you pay for a year up front, plus applicable tax. Monarch Money lists its Core plan at $99.99 a year and Plus at $199.99. For Actual Budget, include any hosting costs and the cost of a bank feed if you choose one."
    },
    {
     "q": "What budgeting app do real users recommend?",
@@ -2985,7 +2985,7 @@
     "a": "Pay when the paid layer matches the job you want done. YNAB's $109/year buys a taught zero-based method whose users report real debt payoff; Monarch Money attaches budgets to a net worth timeline, investments and crypto; Copilot Money sells the most praised interface in the audit with long-term stability. But the audit also shows where subscriptions disappoint: Monarch's fragile bank connections, and EveryDollar's unreliable sync with deleted accounts. Trial first (YNAB offers 34 days, Monarch 7, Copilot 1 month), and prefer the free tiers of Actual Budget or Goodbudget if a subscription would only buy features you will not use."
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-25",
   "datePublished": "2026-11-11",
   "relatedTops": [
    {
@@ -3004,14 +3004,14 @@
   "apps": [
    {
     "slug": "actual-budget",
-    "whyHere": "Actual Budget combines the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with end-to-end encryption, confirmed on the official site) and a joint-highest UX score of the audit (15/20, confirmed daily driver for ex-YNAB users), with purpose fit narrowed by the missing goals depth feature. It beats Goodbudget on cost model — fully free versus freemium — while Goodbudget covers the goals feature Actual lacks. Bank sync exists and is officially built in via GoCardless (EU/UK) and SimpleFin (US/Canada), but its setup is the audit's one documented friction point.",
+    "whyHere": "Actual Budget earns full points for price and privacy under this rubric. You can allocate money to envelopes and reconcile a statement on your computer without paying for a bank connection. The catalog credits reports but gives no extra points for a separate savings goals feature. Actual scores 15 out of 20 on ease of use.",
     "strengths": [
-     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
-     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
+     "Import CSV, OFX, QFX, QIF or CAMT files without sharing bank credentials",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature on the card (only budgeting and expense tracking match this top's criteria), bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens. For example, SimpleFIN Bridge in North America costs $15 a year plus applicable tax."
    },
    {
     "slug": "cashew",
@@ -3080,13 +3080,13 @@
    },
    {
     "slug": "ynab",
-    "whyHere": "Full marks on purpose fit (budgeting, expense tracking, goals, plus a debt payoff plan and shared access) and the audit's strongest outcome evidence — users report $70k of debt paid off in three years — at a UX score of 14/20. Pricing and the 34-day no-credit-card trial were re-confirmed on the vendor's own site in November 2026. Its price factor trails Goodbudget's: a $109/year subscription with no free plan and a documented history of price hikes, plus a learning curve that the audit says repels newcomers. It stays above Copilot Money because its method depth and confirmed results outweigh Copilot's thinner feature set.",
+    "whyHere": "YNAB earns full purpose points for budgeting, expense tracking, goals and reports. You plan with the balance you have today. If your pay varies, you can assign each payment to the bills due before the next one. The subscription lowers its price score, and the review sample highlights a learning curve.",
     "strengths": [
-     "Zero-based four-rule method taught in the vendor's own guides; audit-confirmed real results ($70k debt paid off in 3 years, loyalty since 2014, fabulous support)",
+     "Assign each incoming payment to priorities, even if the date and amount vary",
      "Real-time sync between web and mobile (iOS 4.8/25,400 ratings, Android 4.6), bank connections, target-based goals, debt payoff plan, spending reports and shared access",
      "34-day trial that requires no credit card, confirmed on the official pricing data"
     ],
-    "lacked": "No free plan outside the 34-day trial, repeated price hikes ($50 in 2016 to $109 in 2025) that users flag every year, a steep learning curve that churns even tech-savvy beginners, and audit-documented bank-sync limits (Amex users told to avoid YNAB, variable income unsupported)."
+    "lacked": "There is no permanent free plan. Direct Import covers selected banks in the US, Canada, UK and EU. YNAB helps allocate money already received, so anyone who needs a projection of future earnings will need another way to forecast."
    },
    {
     "slug": "monarch-money",
@@ -4081,14 +4081,14 @@
   "top3": [
    {
     "slug": "actual-budget",
-    "whyHere": "The Total is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with optional end-to-end encryption) and the audit's highest UX score (15/20). The sharing model is exactly what this top is about: partners run one envelope budget file that syncs between their devices through your own server or managed hosting, and the audit confirms it as a daily-driver setup for ex-YNAB users, with easy Docker deployment and a smooth YNAB import. Bank sync exists (card: yes, via SimpleFin/GoCardless) but its setup is the audit's one documented friction point.",
+    "whyHere": "A couple can share one envelope budget through an Actual server. It keeps local copies and offers optional end-to-end encryption for the synced file. A server configured with OpenID can grant or revoke individual access to a budget. These options help explain the full privacy score and the high placement for shared finances.",
     "strengths": [
-     "Completely free, open-source envelope budgeting (MIT, ~30,000 GitHub stars): costs are limited to your own sync server or ~$1.50/month managed hosting",
-     "Couples confirmed sharing one synced budget file; local-first database with optional end-to-end encryption — the strongest privacy factor in the top",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
      "Audit-confirmed reliability: easy Docker deployment, smooth YNAB budget import, daily driver for ex-YNAB users (uxScore 15/20)",
      "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No native mobile apps (phones get the web interface), bank-sync setup via SimpleFin/GoCardless trips users up, and there are no per-user permissions — partners share one budget file with full mutual visibility, so self-hosting or managed hosting is part of the deal."
+    "lacked": "Individual user management requires an OpenID provider. Anyone sharing a budget should agree on what goes in that file. Hosting and an optional bank data provider can add costs."
    },
    {
     "slug": "monee",
@@ -4114,11 +4114,11 @@
   "faq": [
    {
     "q": "Do both partners need their own subscription?",
-    "a": "No. YNAB's YNAB Together covers up to six people on one subscription with separate logins, Monarch Money adds unlimited partner or household members at no extra cost, and the free picks need no subscription at all: Actual Budget, Monee, onbalance and Tricount cost nothing, and Splid's Plus unlock is a one-time purchase rather than a second subscription."
+    "a": "No. YNAB Together covers up to six people with separate logins. You can also share an Actual Budget file without buying another license. The server and optional bank connections may cost extra. Check what each person will be able to see before you share a budget."
    },
    {
     "q": "What is the best free budgeting app for couples?",
-    "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free, open-source, end-to-end encrypted, synced through your own or a hosted server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. onbalance is the privacy-first alternative: a free shared ledger where organization invite links preserve end-to-end encryption, so even the vendor cannot read your data. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
+    "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free software with optional end-to-end encryption and a choice of sync server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. onbalance is the privacy-first alternative: a free shared ledger where organization invite links preserve end-to-end encryption, so even the vendor cannot read your data. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
    },
    {
     "q": "Shared budget or expense-splitting app — which does a couple need?",
@@ -4126,26 +4126,26 @@
    },
    {
     "q": "Is it safe to share a budgeting app with your partner?",
-    "a": "The privacy-first options avoid bank connections entirely: Actual Budget keeps the budget file on your own devices and can encrypt sync end-to-end, and onbalance works offline with on-device encryption. The subscription picks YNAB and Monarch Money connect to banks through aggregation services — convenient, but the audit documents broken connections and repeated reconnects at Monarch, so weigh how much automation you want against how much data flows through a third party."
+    "a": "You can skip bank connections with either option. Actual Budget keeps the budget file on your own devices and can encrypt sync end-to-end, and onbalance works offline with on-device encryption. The subscription picks YNAB and Monarch Money connect to banks through aggregation services — convenient, but the audit documents broken connections and repeated reconnects at Monarch, so weigh how much automation you want against how much data flows through a third party."
    },
    {
     "q": "What if an app claims shared access but reviews say otherwise?",
     "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored; it now sits third: the sharing is documented in the store listings and preserves end-to-end encryption, so the vendor cannot read the ledger, while its independent evidence base remains thinner than the two leaders'. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-25",
   "datePublished": "2026-11-11",
   "apps": [
    {
     "slug": "actual-budget",
-    "whyHere": "The Total is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with optional end-to-end encryption) and the audit's highest UX score (15/20). The sharing model is exactly what this top is about: partners run one envelope budget file that syncs between their devices through your own server or managed hosting, and the audit confirms it as a daily-driver setup for ex-YNAB users, with easy Docker deployment and a smooth YNAB import. Bank sync exists (card: yes, via SimpleFin/GoCardless) but its setup is the audit's one documented friction point.",
+    "whyHere": "A couple can share one envelope budget through an Actual server. It keeps local copies and offers optional end-to-end encryption for the synced file. A server configured with OpenID can grant or revoke individual access to a budget. These options help explain the full privacy score and the high placement for shared finances.",
     "strengths": [
-     "Completely free, open-source envelope budgeting (MIT, ~30,000 GitHub stars): costs are limited to your own sync server or ~$1.50/month managed hosting",
-     "Couples confirmed sharing one synced budget file; local-first database with optional end-to-end encryption — the strongest privacy factor in the top",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
      "Audit-confirmed reliability: easy Docker deployment, smooth YNAB budget import, daily driver for ex-YNAB users (uxScore 15/20)",
      "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No native mobile apps (phones get the web interface), bank-sync setup via SimpleFin/GoCardless trips users up, and there are no per-user permissions — partners share one budget file with full mutual visibility, so self-hosting or managed hosting is part of the deal."
+    "lacked": "Individual user management requires an OpenID provider. Anyone sharing a budget should agree on what goes in that file. Hosting and an optional bank data provider can add costs."
    },
    {
     "slug": "monee",
@@ -5533,6 +5533,10 @@
     "offlineMode",
     "multiCurrency",
     "cashflowProjection"
+   ],
+   "platforms": [
+    "ios",
+    "android"
    ]
   },
   "why": "The pool was filtered to mobile trackers: income and expense tracking with manual entry on iOS or Android, then scored on offline use, multi-currency support and cash-flow projection. Bank-sync-first budgeting suites are covered by the budgeting ranking; here the question is how well the phone itself handles the daily tracking loop. onbalance ranks on that loop — free, offline-first, with a future-balance forecast — while its lacked note states the missing budgeting, reports and bank sync plainly.",
@@ -5725,7 +5729,10 @@
     "financialStatements",
     "multiCurrency"
    ],
-   "category": "personal-finance"
+   "category": "personal-finance",
+   "platforms": [
+    "windows"
+   ]
   },
   "why": "The pool was built from the catalog’s Windows applications and cross-checked against external 2026 Windows finance roundups, which is why Quicken Classic, Moneydance and Moneyspire sit beside the open-source leaders. Adding financial statements to the depth set puts GnuCash first: its card covers every depth feature on a free licence, while Moneyspire and Quicken Classic share that full coverage only behind paid licences. Actual Budget stays third because statements and multi-currency are absent from its card. Web-only services are excluded by the desktop gate and covered by the budgeting ranking.",
   "intro": "Windows finance software still means an installed program and a data file you own. This ranking covers desktop applications that run natively on Windows — not browser services that merely open in Edge.\n\nEvery ranked app tracks expenses on Windows. Purpose fit rewards the classic ledger depth set: budgeting, reports and charts, offline use with a local file, financial statements and multi-currency accounts. Places follow the Total after the inclusion gates, and the candidate pool was checked against external Windows finance roundups so long-standing desktop names are not missing.",
@@ -5765,14 +5772,14 @@
    },
    {
     "slug": "actual-budget",
-    "whyHere": "Actual Budget holds the podium on audit strength alone: its card lists no financial statements and no multi-currency, so only three of five depth features are covered and purpose drops below the full-coverage ledgers. Its top-banded uxScore of 15/20 and the strongest privacy factor in the field keep it third.",
+    "whyHere": "The Windows installer includes a local server, so you can start an envelope budget and reconcile statements on a single PC. Actual earns points for budgeting, reports and offline use. The catalog does not confirm multi-currency books or financial statements.",
     "strengths": [
-     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens."
    }
   ],
   "faq": [
@@ -5812,14 +5819,14 @@
    },
    {
     "slug": "actual-budget",
-    "whyHere": "Actual Budget holds the podium on audit strength alone: its card lists no financial statements and no multi-currency, so only three of five depth features are covered and purpose drops below the full-coverage ledgers. Its top-banded uxScore of 15/20 and the strongest privacy factor in the field keep it third.",
+    "whyHere": "The Windows installer includes a local server, so you can start an envelope budget and reconcile statements on a single PC. Actual earns points for budgeting, reports and offline use. The catalog does not confirm multi-currency books or financial statements.",
     "strengths": [
-     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens."
    },
    {
     "slug": "homebank-2",
@@ -5908,7 +5915,7 @@
     "note": "Budgeting across platforms"
    }
   ],
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-25",
   "datePublished": "2026-11-27"
  },
  {
@@ -5927,7 +5934,10 @@
     "investmentTracking",
     "multiCurrency"
    ],
-   "category": "personal-finance"
+   "category": "personal-finance",
+   "platforms": [
+    "macos"
+   ]
   },
   "why": "The pool combines the catalog’s macOS applications with the native Mac names external roundups consistently cite — Banktivity, Quicken Classic, Moneydance and Moneyspire. The depth set now weights investment tracking and multi-currency books beside budgeting, reports and offline use, which lifts the full-coverage desktop managers Money Manager Ex, GnuCash and KMyMoney and drops Actual Budget to fourth because investments and multi-currency are missing from its card. Cost Track joins the field as the freemium expense tracker with a native Mac client. iOS apps that merely run on Apple Silicon Macs do not count as macOS applications here.",
   "intro": "Mac finance software splits into native Apple applications and cross-platform desktop programs that also ship a Mac build. This ranking covers installed macOS applications; browser services that merely open on a Mac are covered elsewhere.\n\nEvery ranked app tracks expenses on macOS. Purpose fit rewards the desktop depth set: budgeting, reports and charts, offline work on a local file, investment tracking and multi-currency books — the coverage that separates desktop managers from phone-first trackers. The candidate pool was checked against external 2026 Mac finance roundups so native names like Banktivity stay in the field beside the cross-platform leaders.",
@@ -6029,14 +6039,14 @@
    },
    {
     "slug": "actual-budget",
-    "whyHere": "On macOS Actual Budget gives up its podium: the depth set adds investment tracking and multi-currency, neither on its card, so three of five features covered leave purpose behind the full-coverage managers. Its 15/20 UX score and bank reconciliation as the strongest privacy-and-sync story in the field keep it fourth, and its envelope method still owns the budgeting depth.",
+    "whyHere": "The Mac desktop app includes a local server and supports budgeting, reports and offline work. Investment tracking and multi-currency books are absent from the catalog record, which lowers the purpose score compared with the leading desktop ledgers.",
     "strengths": [
-     "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-     "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+     "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+     "Local storage and optional end-to-end encryption for synced budget files",
      "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
      "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
     ],
-    "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+    "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens."
    },
    {
     "slug": "homebank-2",
@@ -6154,7 +6164,7 @@
     "note": "Budgeting across platforms"
    }
   ],
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-25",
   "datePublished": "2026-11-27"
  },
  {
@@ -6176,25 +6186,25 @@
     "multiCurrency"
    ]
   },
-  "why": "A freelancer's money problem is irregular income, client money and taxes, so the core criteria demand income tracking, expense tracking and manual transactions, while depth rewards cash-flow projection, invoicing, client payments, tax estimates and multi-currency. Cash-flow projection stays a depth factor because the full forecasting workup is the subject of the personal cash-flow ranking, and invoicing-first toolkits are ranked in the freelance invoicing and time tracking top. The 2026 rebuild widens the field: Accountable brings German and Belgian tax machinery into the invoicing tier, and Found enters as a banking-first app — its card misses manual transactions, so the formula drops it to the last line despite some of the strongest store ratings here. That split keeps this page about running the freelancer's money, not about billing or forecasting as disciplines.",
-  "intro": "Freelance money does not behave like a salary: client payments land in irregular lumps, business and personal spending share one balance, and tax bills fall due whether or not an invoice has been paid. The job of a freelancer finance app is therefore sharper than everyday budgeting — record income when it arrives, record expenses when they happen, keep manual control over every entry, and make the resulting balance legible.\n\nThe criteria mirror that job. The core screen requires income tracking, expense tracking and manual transactions. Depth points reward what client money actually needs: cash-flow projection, invoicing, client payment support, tax estimates and multi-currency accounts. A full forecasting workup is ranked separately in the personal cash-flow top, and invoicing-first toolkits have their own freelance invoicing and time tracking ranking, so each intent keeps a shortlist built for it.\n\nEvery ranked app carries a Total from 0 to 100: purpose fit out of 40 plus platforms, price, a real-user UX audit weighted at 20, liveness and privacy. The UX audit reads confirmed praise, failures and red flags from real reviews of each app, so a feature list alone never decides a place. The field now stretches from plain ledgers through invoicing and tax suites to banking-first apps, and the formula puts them all on one scale: partial coverage of the core lowers purpose fit, and with it the place.",
+  "why": "A freelancer's money problem is irregular income, client money and taxes, so the core criteria demand income tracking, expense tracking and manual transactions, while depth rewards cash-flow projection, invoicing, client payments, tax estimates and multi-currency. Cash-flow projection stays a depth factor because the full forecasting workup is the subject of the personal cash-flow ranking, and invoicing-first toolkits are ranked in the freelance invoicing and time tracking top. For example, an invoice issued in June might only be paid in July. Avaza lets you separate the two dates, while Found lets you record cash collected outside your account.",
+  "intro": "Freelance money does not behave like a salary: client payments land in irregular lumps, business and personal spending share one balance, and tax bills fall due whether or not an invoice has been paid. The job of a freelancer finance app is therefore sharper than everyday budgeting — record income when it arrives, record expenses when they happen, keep manual control over every entry, and make the resulting balance legible.\n\nThe criteria mirror that job. The core screen requires income tracking, expense tracking and manual transactions. Depth points reward what client money actually needs: cash-flow projection, invoicing, client payment support, tax estimates and multi-currency accounts. A full forecasting workup is ranked separately in the personal cash-flow top, and invoicing-first toolkits have their own freelance invoicing and time tracking ranking, so each intent keeps a shortlist built for it.\n\nEvery ranked app carries a Total from 0 to 100: purpose fit out of 40 plus platforms, price, a real-user UX audit weighted at 20, liveness and privacy. The UX audit reads confirmed praise, failures and red flags from real reviews of each app, so a feature list alone never decides a place.",
   "order": [
    "onbalance",
    "hledger",
    "fingrom",
    "abby",
    "tiime",
+   "avaza",
+   "bookipi",
    "pocketsmith",
    "myfin-budget",
    "tellow",
    "accountable",
    "pohoda",
+   "found",
    "zenmoney",
    "monarch-money",
-   "bookipi",
-   "avaza",
-   "fina",
-   "found"
+   "fina"
   ],
   "top3": [
    {
@@ -6287,7 +6297,7 @@
    },
    {
     "slug": "abby",
-    "whyHere": "Abby is the highest-placed invoicing-first app here because its feature list reaches past billing: tax estimates and tax filing sit alongside invoicing and client payments, giving it three of the five depth factors — a purpose score matched only by POHODA. The core trio of income, expense and manual tracking is complete. It misses the podium behind Fingrom by half a point of Total: Fingrom's free price and privacy-friendly six-platform build outweigh Abby's stronger purpose fit, while Abby gives up offline mode and multi-currency.",
+    "whyHere": "Abby combines invoicing and client payments with tax estimates. Those three features give it the same purpose score as Bookipi and POHODA. It finishes half a point behind Fingrom overall. Freelancers in France who do their own billing may prefer Abby despite its narrower platform support.",
     "strengths": [
      "Depth where client money concentrates: invoicing, client payments and tax estimates cover three of the five depth factors, with URSSAF declarations built for French micro-entrepreneurs",
      "Real-user audit is strong: fast compliant e-invoicing on a government-recognized platform ahead of the 2026 reform, Trustpilot 4.4 from 674 reviews and Capterra 4.7",
@@ -6297,7 +6307,7 @@
    },
    {
     "slug": "tiime",
-    "whyHere": "Tiime pairs the complete core trio with free invoicing and client-payment support, and its UX audit of 16 is the best in this ranking — independent reviews confirm the invoicing and accounting are genuinely 100% free, and the company answers 86% of negative Trustpilot reviews. It lands one place behind Abby because tax estimates and tax filing are missing from its depth coverage, and cash-flow projection and multi-currency are absent as well.",
+    "whyHere": "Tiime includes free invoicing and client payments. It ties Avaza and Bookipi on the overall score and takes the highest of those three places thanks to its UX score of 16 out of 20. It suits freelancers who already have a separate way to estimate tax.",
     "strengths": [
      "Best UX audit in the top: 4.8/5 on Google from 760+ reviews, negatives rare and actively answered",
      "Invoicing and electronic invoices are free, as is the professional account (bank account conditions apply), and it is a government-recognized platform (PDP) for e-invoicing",
@@ -6306,8 +6316,28 @@
     "lacked": "The depth set stops at invoicing and client payments — no cash-flow projection, tax estimates or multi-currency — so future balances and set-aside-for-taxes views need another tool, and the professional account is tied to the French banking ecosystem."
    },
    {
+    "slug": "avaza",
+    "whyHere": "Avaza turns time and expenses into client invoices. Its Revenue by Month report can show invoices by issue date or cash by payment date, so you can see whether a busy month has actually brought in cash. The report excludes sales tax. At 77 points, Avaza sits between Tiime and Bookipi on the UX tie-break.",
+    "strengths": [
+     "All-in-one workflow confirmed by users: estimates, time tracking and expenses convert into invoices smoothly, with a client portal",
+     "Intuitive and easy to learn; several users call support excellent, and the latest release is 2026",
+     "Free plan available; paid tiers cost $11.95–$47.95/month with additional users at $2–7/month"
+    ],
+    "lacked": "Finance reports require administrator or finance manager access. Revenue by Month shows payments on invoices, so it may not cover all your household income. The mobile app also drew usability complaints in the review sample."
+   },
+   {
+    "slug": "bookipi",
+    "whyHere": "Bookipi combines invoicing, client payments and tax estimates with an income and expense calendar. In the mobile Cash flow view you can review paid invoices and log other income by hand. It scores well for fit but trails Tiime and Avaza on ease of use at the same total score.",
+    "strengths": [
+     "Depth where freelancers bill: invoicing, client payments and tax estimates, with GST support and Tap to Pay on mobile",
+     "Huge rating base: about 4.9 on the App Store from 16K ratings and 4.7 on Google Play; recommended in trade subreddits as a free option",
+     "Free plan covers tiny volumes; the subscription costs $12.99/month or $129.99/year and adds AI document tools"
+    ],
+    "lacked": "Mobile and web store expense data separately. You cannot generate a combined income and expense report across them. The free invoice limit is another constraint if you bill frequently."
+   },
+   {
     "slug": "pocketsmith",
-    "whyHere": "PocketSmith is the forecasting specialist, now sixth: the calendar of projected daily balances up to 60 years ahead covers cash-flow projection and multi-currency depth, but invoicing and client payments are absent from its feature set, which is what lets Abby and Tiime place higher despite weaker forecasting. The UX audit of 14 confirms engaged planners rely on it daily for years, while fiddly bank integrations and a stripped-down mobile app hold it back from the top three.",
+    "whyHere": "PocketSmith specializes in forecasting. Its calendar projects daily balances up to 60 years ahead and supports multiple currencies. It has no invoicing or client payments listed. The UX audit also found complaints about bank connections and the limited mobile app.",
     "strengths": [
      "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
      "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
@@ -6317,7 +6347,7 @@
    },
    {
     "slug": "myfin-budget",
-    "whyHere": "MyFin Budget remains the free open-source all-rounder: the core trio is complete, cash-flow projection, multi-currency and offline mode come from the depth list, and it runs self-hosted or in a cloud demo mode with an Android client. Seventh place is the cost of an empty audit: no independent user reviews were found, so its UX score of 10 rests on card facts — half a point behind PocketSmith's evidence-backed 14.",
+    "whyHere": "MyFin Budget is a free, open-source option for tracking irregular payments in multiple currencies and projecting cash flow. It can run on your own server and has an Android client. We found too few independent reviews to judge long-term reliability, so its UX score rests on documented features.",
     "strengths": [
      "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
      "Every criteria feature of this top covered, with goals also on the card, plus investment tracking, multi-currency and cashflow projection",
@@ -6327,7 +6357,7 @@
    },
    {
     "slug": "tellow",
-    "whyHere": "Tellow is the Dutch counterpart of Abby and Tiime: invoices, quotations, receipt scanning and automatic bank connections for ZZP'ers, with the core trio complete and invoicing plus client payments as depth. It sits eighth, between MyFin Budget and Accountable: the UX audit of 14 is solid and users recommend it 92%, but the free plan is basic, electronic VAT filing starts on paid tiers, and cash-flow projection and multi-currency are absent from the depth set.",
+    "whyHere": "Tellow is the Dutch counterpart of Abby and Tiime: invoices, quotations, receipt scanning and automatic bank connections for ZZP'ers, with the core trio complete and invoicing plus client payments as depth. For freelancers in the Netherlands, electronic VAT filing may justify a paid plan. The catalog does not list forecasting or multi-currency support.",
     "strengths": [
      "Free tier includes a payment account with a Dutch IBAN and basic accounting, with invoicing, quotations and receipt scanning",
      "Users recommend it 92% on Trustpilot (4/5), and support actively answers most negative reviews",
@@ -6337,7 +6367,7 @@
    },
    {
     "slug": "accountable",
-    "whyHere": "Accountable is the mobile tax companion for German and Belgian self-employed: the core trio of income, expense and manual tracking is complete, and invoicing plus tax estimates cover two of the five depth factors. Ninth place is the coverage trade-off: no cash-flow projection, client payments or multi-currency, iOS and Android only, and the paid tiers that unlock tax filing cost about €20–30 a month.",
+    "whyHere": "Accountable is the mobile tax companion for German and Belgian self-employed: the core trio of income, expense and manual tracking is complete, and invoicing plus tax estimates cover two of the five depth factors. Its focus on local tax filing leaves gaps for anyone who also needs cash-flow forecasts or multiple currencies.",
     "strengths": [
      "Core criteria complete, with invoicing and tax estimates as depth: EÜR, USt-Voranmeldung and the income tax return are filed directly from the app in Germany and Belgium",
      "Real-user audit lands at 15/20: Trustpilot 4.6 across 1,100+ reviews, support answers within 24 hours, and freelancers report it replaced an accountant entirely",
@@ -6347,7 +6377,7 @@
    },
    {
     "slug": "pohoda",
-    "whyHere": "POHODA is the full desktop ledger: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows. Its purpose score matches Abby's — invoicing and multi-currency join cash-flow projection for three of five depth factors — but tenth place shows the trade-offs: a single platform, one-time licenses priced for the Czech and Slovak market, and a UX audit of 13 capped by support complaints from VIP-contract holders.",
+    "whyHere": "POHODA is the full desktop ledger: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows. Its purpose score matches Abby's — invoicing and multi-currency join cash-flow projection for three of five depth factors — but the other factors limit its overall score, including a single platform, one-time licenses priced for the Czech and Slovak market, and a UX audit of 13 capped by support complaints from VIP-contract holders.",
     "strengths": [
      "One program covers bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows",
      "One-time licenses per workstation (Mini from 2,980 Kč excl. VAT as of 1 September 2026); serves everyone from VAT non-payers to large firms per users",
@@ -6356,8 +6386,18 @@
     "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
    },
    {
+    "slug": "found",
+    "whyHere": "Found suits US freelancers who want a business account with expense categorization, invoicing and tax estimates. You can manually record cash payments and expenses paid with another card. Those entries update the books without transferring funds. At 72 points it ties POHODA on total and UX but has a lower purpose score.",
+    "strengths": [
+     "Free business banking with automatic expense tracking, invoicing and tax estimation tools; paid Plus and Pro tiers ($35–$80/month) add interest on balances and extended features",
+     "4.79 on the App Store across 18,600 ratings and 4.7 on Google Play, with a 2026 release — evidence few picks here match",
+     "Audit users confirm the money side: paying themselves with a 1099 for proof of income and depositing checks made out to the business name"
+    ],
+    "lacked": "A manual entry does not change the bank balance. You still need to reconcile cash and purchases made elsewhere. The review sample includes complaints about frozen accounts, which affected the UX score."
+   },
+   {
     "slug": "zenmoney",
-    "whyHere": "Zenmoney automates the core instead of billing: bank sync across 3,300+ institutions worldwide with bank SMS parsing on the device and quick manual entry covers income and expense tracking with little typing. Eleventh place reflects the depth gap — cash-flow projection is its only depth factor, with no invoicing, client payments, tax estimates or multi-currency — and the audit records banks whose sync breaks and stays broken.",
+    "whyHere": "Zenmoney automates the core instead of billing: bank sync across 3,300+ institutions worldwide with bank SMS parsing on the device and quick manual entry covers income and expense tracking with little typing. Cash-flow projection is the only one of the five depth features listed. Check support for your bank before relying on automatic imports.",
     "strengths": [
      "Bank sync reaches 3,300+ institutions worldwide, and bank SMS parsing runs on the device, so little typing is needed",
      "Users call it the only app with trouble-free bank sync; support is praised",
@@ -6367,7 +6407,7 @@
    },
    {
     "slug": "monarch-money",
-    "whyHere": "Monarch Money is the household-grade option: budgets, goals, net worth, investments and an AI assistant over your cash flow, with the core trio complete and cash-flow projection as its single depth factor. Twelfth place is arithmetic: the $99.99–$199.99/year subscription scores lowest on price, invoicing and client payments are absent, and it ties Bookipi on Total while keeping the higher place on the purpose tie-break, because Bookipi lacks income tracking entirely.",
+    "whyHere": "Monarch Money brings household budgets, goals, net worth and investments together. For a freelancer it offers a cash-flow view, but the subscription costs more than a basic ledger and the catalog lists no invoicing or client payments.",
     "strengths": [
      "Best-rated app here: 4.89 on the App Store from 116,321 ratings; audit users call it the Mint replacement that finally works and keep paying for it",
      "Full family finance picture: budgets, goals, net worth timeline, investments, crypto, subscription tracking and shared access, with an AI Assistant that answers questions over your transactions, cash flow and net worth",
@@ -6376,44 +6416,14 @@
     "lacked": "Bank connections break — constant reconnects, nightly 2FA texts and a Fidelity integration dead for over a year — data export is a horrendous task (a lock-in red flag), debt payoff is poorly integrated with the budget, and the $99.99-$199.99/year price is the audit's top complaint; the assistant explains and asks before changing anything, but it cannot move money or pay bills."
    },
    {
-    "slug": "bookipi",
-    "whyHere": "Bookipi is an invoicing and estimates app first: invoices, estimates, GST and card payments including Tap to Pay, with tax estimates joining invoicing and client payments for three of the five depth factors. The catch is the core — income tracking is missing from its feature set, giving it the lowest purpose score among the invoicing apps here — so it ties Monarch Money on Total and drops below it on the purpose tie-break. Users confirm quick professional invoices, but the free plan caps at 3 invoices per 30 days.",
-    "strengths": [
-     "Depth where freelancers bill: invoicing, client payments and tax estimates, with GST support and Tap to Pay on mobile",
-     "Huge rating base: about 4.9 on the App Store from 16K ratings and 4.7 on Google Play; recommended in trade subreddits as a free option",
-     "Free plan covers tiny volumes; the subscription costs $12.99/month or $129.99/year and adds AI document tools"
-    ],
-    "lacked": "No income tracking among its features, the free plan's 3-invoice-per-30-days cap runs out fast, UI updates are called stupidly annoying and hard to use, and there is no cash-flow projection or multi-currency support."
-   },
-   {
-    "slug": "avaza",
-    "whyHere": "Avaza runs the client-work pipeline — time tracking, expenses, quotes, projects and invoicing with a client portal — and the audit confirms estimates, tracked time and expenses convert into invoices smoothly, with support called excellent. It places fourteenth because it is built around work rather than money: income tracking is missing from its feature set and cash-flow projection and multi-currency are absent, so it ties Fina on Total and wins only on the UX tie-break, 15 against 13.",
-    "strengths": [
-     "All-in-one workflow confirmed by users: estimates, time tracking and expenses convert into invoices smoothly, with a client portal",
-     "Intuitive and easy to learn; several users call support excellent, and the latest release is 2026",
-     "Free plan available; paid tiers cost $11.95–$47.95/month with additional users at $2–7/month"
-    ],
-    "lacked": "No income tracking, cash-flow projection or multi-currency support, task tracking is thinner than expected — some users switched or stalled — and the mobile app is clunky per the audit verdict."
-   },
-   {
     "slug": "fina",
-    "whyHere": "Fina lands fifteenth on an exact Total tie with Avaza: flexible, AI-assisted tracking with cash-flow projection and multi-currency in depth, but web-only, last released in 2025, and its UX audit of 13 trails Avaza's 15, which decides the tie. For freelancers who would rather build their own views and query them with AskFina, it remains a capable free start.",
+    "whyHere": "Fina lets freelancers build their own views and ask questions about recurring costs and payments in multiple currencies. It is a web-only choice. The limited platform coverage and older release date weigh against it in this ranking.",
     "strengths": [
      "AskFina answers natural-language questions over your transaction data; the AI handles categorization and analysis on a structure you build yourself",
      "Best-in-class customization per the audit: modular categories, blocks and templates for fully personalized finance views",
      "Manual entry is free; Premium ~$12/month or $99/year and Business ~$25/month or $240/year add bank connections, plus budgets, multi-currency and cash-flow projection"
     ],
     "lacked": "Web-only with no mobile app and no store ratings at all, the last recorded release was 2025, and the audit notes that sticking to a budget remains hard — the tracking is loved, the enforcement is not."
-   },
-   {
-    "slug": "found",
-    "whyHere": "Found is the banking-first entry: a US business account for the self-employed with automatic expense tracking, invoicing and tax estimation tools on a free base plan, and store evidence few here match — 4.79 on the App Store across 18,600 ratings. The formula still places it sixteenth: manual transactions are missing from the card, so core coverage is two of three and purpose fit is the lowest in the field, because banking, not bookkeeping, is the product.",
-    "strengths": [
-     "Free business banking with automatic expense tracking, invoicing and tax estimation tools; paid Plus and Pro tiers ($35–$80/month) add interest on balances and extended features",
-     "4.79 on the App Store across 18,600 ratings and 4.7 on Google Play, with a 2026 release — evidence few picks here match",
-     "Audit users confirm the money side: paying themselves with a 1099 for proof of income and depositing checks made out to the business name"
-    ],
-    "lacked": "No manual transactions on the card, so core coverage is two of three — the lowest purpose fit here — and cash-flow projection, client payments and multi-currency are absent. Independent reports describe sudden account freezes and closures with funds held for months, which caps the UX audit at 13."
    }
   ],
   "relatedTops": [
@@ -6426,7 +6436,7 @@
     "note": "Personal cash-flow forecasting"
    }
   ],
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-25",
   "datePublished": "2026-11-27"
  },
  {
@@ -6445,20 +6455,24 @@
     "offlineMode",
     "multiCurrency",
     "invoicing"
+   ],
+   "platforms": [
+    "ios",
+    "android"
    ]
   },
   "why": "The criteria keep the cash-flow core minimal — projection, income and expense tracking — and move manual transactions into depth alongside offline mode, multi-currency accounts and invoicing, because a self-employed person's money arrives from clients in irregular lumps, often across currencies, and the phone is where the ledger lives. This is the mobile, business-aware slice of the catalog's cashflowProjection flag: the personal cash-flow ranking covers the same forecasting job with no business angle, and the freelancer finance ranking widens the pool beyond mobile with invoicing in its depth set for client-billing workflows.",
-  "intro": "A solopreneur runs a one-person business, and the money question is brutally concrete: client payments arrive in irregular lumps, subscriptions and taxes leave on their own schedule, and everything hangs on whether the balance survives until the next invoice pays. The apps in this ranking draw that picture on the phone — manual income and expense tracking on iOS or Android feeding a projected balance that shows the coming weeks before they happen.\n\nThe bar for entry is the cash-flow core: a cashflow projection plus income and expense tracking on mobile. Depth breaks the ties between equal cores — manual transactions, offline mode, multi-currency accounts and invoicing — because a self-employed person's ledger lives on the phone, sometimes without signal, sometimes in more than one currency. Places follow the v3 Total, a 0–100 sum of purpose fit (up to 40 points), platforms, price, liveness and privacy, with a real-user UX audit (0–20) replacing the catalog's baseline UX score; documented failure patterns subtract points and verified red flags are reflected in the audit score.",
+  "intro": "When a client pays late, you need to know whether the money on hand will cover upcoming bills. These apps help track income and expenses and project cash flow on iOS or Android. Some emphasize manual entry while others rely on bank feeds.\n\nThe four additional features we score are manual transactions, offline use, multi-currency support and invoicing. For a business that bills clients directly, check whether you will still need a separate invoicing tool.",
   "order": [
    "onbalance",
    "fingrom",
    "myfin-budget",
    "pocketsmith",
+   "copilot-money",
    "zenmoney",
    "monarch-money",
    "moneytool",
-   "cashflow-calendar",
-   "copilot-money"
+   "cashflow-calendar"
   ],
   "top3": [
    {
@@ -6558,8 +6572,18 @@
     "lacked": "Fiddly bank integrations and categorisation made some users give up, and the mobile app is severely stripped down — users call it useless."
    },
    {
+    "slug": "copilot-money",
+    "whyHere": "On iPhone, Copilot Money’s Cash Flow tab shows income, spending and net income by period. You can drill down to the transactions behind a change. Of the four additional features scored here, the catalog confirms manual entry. Copilot ties Zenmoney on 72 points and edges ahead on UX, with 15 out of 20 against 13.",
+    "strengths": [
+     "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
+     "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
+     "4.8 App Store rating across 31,000 ratings"
+    ],
+    "lacked": "There is no Android app. The catalog does not confirm offline mode, multi-currency accounts or invoicing. A breakdown of past income is useful for reconciliation but does not tell you when a client will pay."
+   },
+   {
     "slug": "zenmoney",
-    "whyHere": "Zenmoney automates the tracking side: bank sync across 3,300+ institutions worldwide, bank SMS parsing and quick manual entry, with budgets and category spending forecasts over the full asset picture — accounts, loans, deposits, investments and cryptocurrency. It covers the core plus manual transactions but none of the other depth factors, which places it fifth despite a strong audit record: users call it the only app with trouble-free bank sync and praise the support.",
+    "whyHere": "Zenmoney automates the tracking side: bank sync across 3,300+ institutions worldwide, bank SMS parsing and quick manual entry, with budgets and category spending forecasts over the full asset picture — accounts, loans, deposits, investments and cryptocurrency. It matches Copilot Money on purpose fit but scores two points lower on UX.",
     "strengths": [
      "Bank sync across 3,300+ institutions worldwide, with bank SMS parsing and quick manual entry",
      "Users call it the only app with trouble-free bank sync; support is praised",
@@ -6569,7 +6593,7 @@
    },
    {
     "slug": "monarch-money",
-    "whyHere": "Monarch Money carries the widest suite here — budgets, goals, a net worth timeline, investments, crypto, subscription tracking and shared access, with an AI Assistant over your transactions, cash flow and net worth — and the strongest rating evidence: 4.89 on the App Store from 116,321 ratings. It covers the core and manual transactions but misses offline mode, multi-currency and invoicing, and the $99.99–$199.99/year subscription with fragile bank connections holds it sixth.",
+    "whyHere": "Monarch Money carries the widest suite here — budgets, goals, a net worth timeline, investments, crypto, subscription tracking and shared access, with an AI Assistant over your transactions, cash flow and net worth — and the strongest rating evidence: 4.89 on the App Store from 116,321 ratings. Its subscription price and reports of unreliable connections weigh against it.",
     "strengths": [
      "Best-rated app here: 4.89 on the App Store from 116,321 ratings; audit users call it the Mint replacement that finally works and keep paying for it",
      "Full family finance picture: budgets, goals, net worth timeline, investments, crypto, subscription tracking and shared access, with an AI Assistant that answers questions over your transactions, cash flow and net worth",
@@ -6589,22 +6613,12 @@
    },
    {
     "slug": "cashflow-calendar",
-    "whyHere": "Cash Flow Calendar is built for irregular income: income and bills sit on calendar dates and the balance is projected forward day by day, with tight and negative days flagged 30, 60 or 90 days ahead. It covers the core plus manual transactions, with optional US bank connections via Plaid or fully manual entry, but no offline mode, multi-currency or invoicing — and a subscription price of $12/month or $108/year with no independent user feedback keeps it eighth.",
+    "whyHere": "Cash Flow Calendar is built for irregular income: income and bills sit on calendar dates and the balance is projected forward day by day, with tight and negative days flagged 30, 60 or 90 days ahead. It offers optional US bank connections via Plaid and manual entry. The subscription costs $12 a month or $108 a year.",
     "strengths": [
      "Calendar view of upcoming balances built for mobile use, with tight and negative days flagged in advance",
      "Forecast horizon of 30, 60 or 90 days per the release history; manual entry works with or without optional US bank connections via Plaid"
     ],
     "lacked": "Tracking depth is narrower than the leaders — no offline mode, multi-currency or invoicing in the catalog — and the audit found only developer content and store listings (a 5.0 App Store rating from just 4 ratings), so there is no independent user voice."
-   },
-   {
-    "slug": "copilot-money",
-    "whyHere": "Copilot Money holds ninth place with one of the best UX scores here (15/20) because the formula weighs purpose coverage first — and this is not a cash-flow-first app: income tracking is absent from the card, and manual transactions are its only depth factor. What it does carry is a polished Apple-and-web suite — budgets, expenses, investments, net worth and an approval-gated AI assistant, with automatic sync from more than 16,000 banks — and users who stay for years: 3+ years of use without a single problem. For a solopreneur it works as a spending-side companion to a cash-flow tool, under a $9/month or $109/year subscription.",
-    "strengths": [
-     "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
-     "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
-     "4.8 App Store rating across 31,000 ratings"
-    ],
-    "lacked": "Income tracking is absent from the card — the reason its purpose score trails this ranking despite the 15/20 UX audit; category rules cannot be edited or deleted without contacting support, there is no transaction import for old history and no Android app, and offline mode, multi-currency and invoicing are all missing from a $9/month or $109/year subscription."
    }
   ],
   "relatedTops": [
@@ -6617,7 +6631,7 @@
     "note": "Offline business accounting"
    }
   ],
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-25",
   "datePublished": "2026-11-27"
  }
 ]

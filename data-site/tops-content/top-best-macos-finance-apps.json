@@ -87,14 +87,14 @@
   },
   {
    "slug": "actual-budget",
-   "whyHere": "On macOS Actual Budget gives up its podium: the depth set adds investment tracking and multi-currency, neither on its card, so three of five features covered leave purpose behind the full-coverage managers. Its 15/20 UX score and bank reconciliation as the strongest privacy-and-sync story in the field keep it fourth, and its envelope method still owns the budgeting depth.",
+   "whyHere": "The Mac desktop app includes a local server and supports budgeting, reports and offline work. Investment tracking and multi-currency books are absent from the catalog record, which lowers the purpose score compared with the leading desktop ledgers.",
    "strengths": [
-    "Completely free, open-source envelope budgeting: costs are limited to your own sync server or ~$1.50/month managed hosting (Fly.io)",
-    "Local-first database on the user's device with end-to-end encryption — the strongest privacy factor in the top",
+    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+    "Local storage and optional end-to-end encryption for synced budget files",
     "Audit-confirmed: praised as the free local-first YNAB replacement, easy Docker deployment, smooth YNAB budget import, uxScore 15/20",
     "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No goals feature, bank-sync setup via SimpleFin/GoCardless trips users up, and self-hosting or managed hosting adds setup work no other top-3 pick requires."
+   "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens."
   },
   {
    "slug": "homebank-2",
@@ -238,10 +238,14 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-28",
+ "lastUpdated": "2026-12-25",
  "sources": [
   "https://machow2.com/best-personal-finance-software-mac/",
-  "https://blog.rottenwifi.com/10-best-personal-finance-software-for-mac-in-2026/"
+  "https://blog.rottenwifi.com/10-best-personal-finance-software-for-mac-in-2026/",
+  "https://actualbudget.org/docs/advanced/bank-sync/",
+  "https://actualbudget.org/docs/advanced/bank-sync/gocardless/",
+  "https://actualbudget.org/docs/getting-started/sync/",
+  "https://actualbudget.org/docs/install/desktop-app/"
  ],
  "criteriaCategory": "personal-finance"
 }

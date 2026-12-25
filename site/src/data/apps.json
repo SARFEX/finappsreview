@@ -13419,7 +13419,7 @@
   "website": "https://found.com",
   "category": "payments",
   "descriptionShort": "Found is a US business banking product for the self-employed, freelancers and solo entrepreneurs. It combines a business account with automatic expense tracking, invoicing and tax estimation tools. The base plan is free, while paid subscriptions add interest on balances and extended features.",
-  "descriptionLong": "Found (Indie Technologies Inc., San Francisco) is built for people who work for themselves: a free business account (banking services via Lead Bank, FDIC) with a debit card, automatic expense categorization, invoicing, payment acceptance and tax tools, including automatically setting aside a share of income for taxes and tax estimation. The app runs on iOS and Android.\n\nPaid subscriptions Found Plus ($35/month or $315/year; 1.50% APY on balances up to $20,000) and Found Pro ($80/month or $720/year; 2.50% APY) add yields and extended capabilities. Instant transfers in the app are paid (a 3.1% fee), and free ATM withdrawals are limited (fee reimbursements up to $550). The service does not file tax returns and is designed for a single entrepreneur rather than teams or large businesses.",
+  "descriptionLong": "Found (Indie Technologies Inc., San Francisco) is built for people who work for themselves: a free business account (banking services via Lead Bank, FDIC) with a debit card, automatic expense categorization, invoicing, payment acceptance and tax tools, including automatically setting aside a share of income for taxes and tax estimation. The app runs on iOS and Android.\n\nPaid subscriptions Found Plus ($35/month or $315/year; 1.50% APY on balances up to $20,000) and Found Pro ($80/month or $720/year; 2.50% APY) add yields and extended capabilities. Instant transfers in the app are paid (a 3.1% fee), and free ATM withdrawals are limited (fee reimbursements up to $550). The service does not file tax returns and is designed for a single entrepreneur rather than teams or large businesses.\n\nYou can log cash income or a purchase made with another card as a manual entry. This updates the bookkeeping records without moving money in the Found account.",
   "pricingModel": "freemium",
   "priceDetails": "Found - free; Found Plus - 35 USD/month or 315 USD/year; Found Pro – 80 USD/month or 720 USD/year",
   "openSource": false,
@@ -13445,7 +13445,8 @@
    "expenseTracking",
    "incomeTracking",
    "invoicing",
-   "taxEstimates"
+   "taxEstimates",
+   "manualTransactions"
   ],
   "cashflowForecast": "unknown",
   "e2eEncryption": "unknown",
@@ -40903,7 +40904,7 @@
   "website": "https://www.avaza.com",
   "category": "invoicing",
   "descriptionShort": "Avaza is a cloud toolkit for freelancers and service teams from Sydney: time tracking, expenses, quotes, projects, and invoicing with a client portal. It runs in the browser and mobile apps, with a free plan and payment for active users.",
-  "descriptionLong": "Avaza brings together timesheets (with approvals), expense tracking, resource scheduling, chat, and invoicing: tracked time and expenses convert into invoices, clients get access to a portal, and managers see project budgets and reports. A role model separates administrators, finance users, timesheet/expense users, and schedulable resources; additional users can be added for a fixed fee.\nThe product is proprietary SaaS with nothing to install: everything runs through the browser, with mobile apps for iPhone/iPad and Android. Plans are Free ($0), Startup $11.95, Basic $23.95, and Business $47.95 per month (USD); the free plan is limited to 5 active projects and 5 invoices per month. Its strength is the breadth of features for a moderate price; its limitations are the service-business orientation and the lack of full desktop clients.",
+  "descriptionLong": "Avaza brings together timesheets (with approvals), expense tracking, resource scheduling, chat, and invoicing: tracked time and expenses convert into invoices, clients get access to a portal, and managers see project budgets and reports. A role model separates administrators, finance users, timesheet/expense users, and schedulable resources; additional users can be added for a fixed fee.\nThe product is proprietary SaaS with nothing to install: everything runs through the browser, with mobile apps for iPhone/iPad and Android. Plans are Free ($0), Startup $11.95, Basic $23.95, and Business $47.95 per month (USD); the free plan is limited to 5 active projects and 5 invoices per month. Its strength is the breadth of features for a moderate price; its limitations are the service-business orientation and the lack of full desktop clients.\n\nThe Revenue by Month report can show payments applied to invoices by payment date with tax excluded. This lets a finance manager distinguish cash collected from amounts billed.",
   "pricingModel": "freemium",
   "priceDetails": "Free $0; Startup $11.95/month; Basic $23.95/month; Business $47.95/month (USD; additional users $2–7/month)",
   "openSource": false,
@@ -40935,7 +40936,8 @@
    "reportsAndCharts",
    "sharedAccess",
    "spendManagement",
-   "expenseReports"
+   "expenseReports",
+   "incomeTracking"
   ],
   "cashflowForecast": "partly",
   "e2eEncryption": "unknown",
@@ -48549,7 +48551,7 @@
   "website": "https://bookipi.com",
   "category": "invoicing",
   "descriptionShort": "Bookipi is an Australian invoicing and estimates app for mobile and web, aimed at small businesses and freelancers. It supports GST and card payments, including Tap to Pay. The company is adding AI tools: website, contract and business document generators.",
-  "descriptionLong": "Bookipi lets you create and send invoices and proposals in a minute, take payments by card and in person via Tap to Pay (BookiPay), track expenses, and use AI to generate contracts and even websites. The app was built with Australian small business in mind (GST support) but is used in more than 150 countries (per Google Play). It runs on a freemium model: free usage is limited to a few documents per month (~3 invoices per 30 days), with a mobile subscription at $12.99/month or $129.99/year (plus 10% GST for Australian users).\nThe company launched in 2018 in Sydney ('out of a café'); the first app version shipped in August 2018 (per the App Store). In 2026 the Google Play listing claims 2.5+ million businesses. From March 17, 2025, the mobile app moved from a free plan to a subscription model (confirmed by spring 2025 reviews). The latest iOS version is 1.4.85 (October 2026).",
+  "descriptionLong": "Bookipi lets you create and send invoices and proposals in a minute, take payments by card and in person via Tap to Pay (BookiPay), track expenses, and use AI to generate contracts and even websites. The app was built with Australian small business in mind (GST support) but is used in more than 150 countries (per Google Play). It runs on a freemium model: free usage is limited to a few documents per month (~3 invoices per 30 days), with a mobile subscription at $12.99/month or $129.99/year (plus 10% GST for Australian users).\nThe company launched in 2018 in Sydney ('out of a café'); the first app version shipped in August 2018 (per the App Store). In 2026 the Google Play listing claims 2.5+ million businesses. From March 17, 2025, the mobile app moved from a free plan to a subscription model (confirmed by spring 2025 reviews). The latest iOS version is 1.4.85 (October 2026).\n\nIn the mobile app, Cash flow lists manual income, paid invoices and expenses. The mobile and web apps store expense data separately.",
   "pricingModel": "freemium",
   "priceDetails": "Free (limit ~3 invoices/30 days); subscription $12.99/month or $129.99/year (in Australia +10% GST)",
   "openSource": false,
@@ -48578,7 +48580,8 @@
    "clientPayments",
    "taxEstimates",
    "manualTransactions",
-   "timeTracking"
+   "timeTracking",
+   "incomeTracking"
   ],
   "cashflowForecast": "unknown",
   "e2eEncryption": "no",
@@ -136569,10 +136572,10 @@
   "slug": "actual-budget",
   "website": "https://actualbudget.org",
   "category": "budgeting",
-  "descriptionShort": "Actual Budget is a free open-source app with envelope budgeting and a local-first approach: the database lives on the user's device, not on someone else's server. Syncing between devices runs through your own or a third-party server, and budget files are encrypted end-to-end. It is maintained by the community.",
-  "descriptionLong": "Actual Budget grew out of a project by James Long (announced in 2017, open-sourced in 2022) and is now community-maintained (repo actualbudget/actual, ~30K stars, MIT license). Installation options: local apps for Windows, macOS and Linux, self-hosting via Docker, or managed hosting on Fly.io (about $1.50/month). Features: envelope budgets, account and transaction tracking, reconciliation against statements, reports and charts, and offline use with later sync. Optional bank import is supported through GoCardless (UK/EU) and SimpleFIN (US/Canada), manual import of CSV, QIF, OFX, QFX and CAMT files, official import from YNAB4, and a public API. Budget data sync is end-to-end encrypted; a known limitation is that bank sync tokens are stored on the server without e2e encryption. The interface is English with community translations (Weblate); this is a tool for people willing to learn the envelope method and possibly self-hosting, not a \"connect your bank and forget it\" app.",
+  "descriptionShort": "Actual Budget is a free, open-source envelope budgeting app. You can keep the budget on one device and import statements offline. Syncing devices requires a server, and connecting a bank may involve a separate fee.",
+  "descriptionLong": "Actual Budget stores a working copy on your device. The Windows, macOS and Linux desktop apps include a local server. To use the same budget on several devices, run a reachable server or pay for hosting. You can turn on end-to-end encryption for synced budget files. It does not protect the local database or the bank connection tokens stored on the server.\n\nYou can enter transactions by hand or import CSV, QIF, OFX, QFX and CAMT statements. Bank sync is optional. SimpleFIN Bridge covers participating North American banks and Enable Banking supports European banks. GoCardless stopped accepting new Bank Account Data accounts in July 2025. Scheduled updates run only while Actual is open.\n\nThe community maintains Actual under the MIT license. It also includes reports, reconciliation, shared budgets and a public API.",
   "pricingModel": "free",
-  "priceDetails": "Completely free (open source); costs - only your own synchronization server hosting or managed hosting ~$1.50/month (Fly.io)",
+  "priceDetails": "Free software. Hosting may cost extra. Optional SimpleFIN Bridge costs $1.50 per month or $15 per year, plus applicable tax.",
   "openSource": true,
   "license": "MIT",
   "sourceUrl": "https://github.com/actualbudget/actual",
@@ -136580,7 +136583,7 @@
   "developerCountry": null,
   "yearCreated": 2017,
   "yearLatestRelease": 2026,
-  "latestVersion": "26.11.0",
+  "latestVersion": "26.12.0",
   "status": "active",
   "audience": [
    "individual"
@@ -136608,8 +136611,11 @@
   "multiUser": "shared",
   "bankSync": "yes",
   "integrations": [
-   "GoCardless",
-   "SimpleFIN"
+   "SimpleFIN Bridge",
+   "Enable Banking",
+   "GoCardless (existing accounts)",
+   "Akahu",
+   "Pluggy.ai"
   ],
   "dataExport": "yes",
   "api": "yes",
@@ -137262,8 +137268,8 @@
   "slug": "ynab",
   "website": "https://www.ynab.com",
   "category": "budgeting",
-  "descriptionShort": "YNAB (You Need A Budget) is a zero-based budgeting service where every dollar gets a job: its four-rule method has been elevated into a whole philosophy. It offers real-time sync between the web version and mobile apps, bank connections and reports. It is popular with people on irregular incomes, including freelancers.",
-  "descriptionLong": "YNAB works on zero-based budgeting methodology (the YNAB rules: give every dollar a job, embrace your true expenses, roll with the punches, age your money) — the company was founded by Jesse Mecham in 2004 and teaches the method through the app, books and classes. There is a web version plus iOS and Android apps with real-time sync; features include automatic transaction downloads from banks, manual entry, goals, credit cards and loans (including payoff planning), auto-categorization, shared budgets and detailed reports. There is an open REST API (developers.ynab.com) and data export.\nThe model is a subscription with no free tier: $14.99/month or $109/year, with a 34-day trial. Main limitations: a high price relative to freemium competitors, a noticeable learning curve due to the strict methodology, and the fact that the service deliberately does not forecast future income — it only plans the money you already have.",
+  "descriptionShort": "YNAB is a subscription budgeting app for the web, iOS and Android. You assign money you already have to spending and saving priorities, including when your pay varies from month to month.",
+  "descriptionLong": "YNAB uses zero-based budgeting. Give the money in your accounts a job, then adjust the plan as new income arrives. With irregular income, you decide what the latest payment must cover until the next one comes in. YNAB does not depend on a forecast of your future pay.\n\nThe service syncs devices, supports manual entry, goals, loan payoff planning, shared budgets and reports, and offers a REST API. Direct Import works with selected banks in the US, Canada, UK and EU. You can also import a file without linking a bank. The web app supports CSV, and the iOS app accepts QFX, OFX and QIF files.\n\nAfter the 34-day trial, a subscription costs $14.99 per month or $109 per year before applicable taxes. The method takes practice, particularly if you are used to planning with next month’s expected salary.",
   "pricingModel": "subscription",
   "priceDetails": "$14.99/month or $109/year; trial period 34 days",
   "openSource": false,
@@ -137326,7 +137332,7 @@
    "CSV",
    "OFX",
    "QIF",
-   "Excel"
+   "QFX"
   ],
   "pricingUrl": "https://www.ynab.com/pricing",
   "minRequirements": null,
@@ -137415,7 +137421,7 @@
   "website": "https://copilot.money",
   "category": "personal-finance",
   "descriptionShort": "A personal finance assistant for Apple platforms and the web: budgets, transactions, investments and net worth with automatic syncing from more than 16,000 banks and financial institutions. It stands out for its built-in AI assistant that cleans up transactions, watches trends and suggests budget changes, but only acts with the user's approval. Sold as a single subscription with no plan tiers.",
-  "descriptionLong": "Copilot Money automatically pulls in transactions from banks, cards, brokerage and crypto accounts (Chase, American Express, Fidelity, Schwab, Vanguard, Coinbase, Wealthfront and others), categorizes and fixes transactions on its own, and supports tags, Amazon and Venmo purchase breakdowns, subscription tracking and net worth. The key feature is the \"Money Assistant\": an AI agent with customizable \"personalities\" that analyzes accounts, proposes scenarios (such as an earlier retirement with extra IRA contributions), and watches the budget, asking for confirmation before any action. Data is said to be encrypted in transit and at rest; the data is not sold and is not used for advertising or for training external AI models.\nThe app runs on iPhone, iPad, Mac and the web (the web version launched in 2025); the iOS version publicly launched in January 2020. The model is a single subscription with no tiers. Household sharing (up to 3 people) is announced as \"coming soon,\" and bank connections are US-focused. Limitations: closed source, no public API, and limited functionality for users outside the US with local banks.",
+  "descriptionLong": "Copilot Money automatically pulls in transactions from banks, cards, brokerage and crypto accounts (Chase, American Express, Fidelity, Schwab, Vanguard, Coinbase, Wealthfront and others), categorizes and fixes transactions on its own, and supports tags, Amazon and Venmo purchase breakdowns, subscription tracking and net worth. The key feature is the \"Money Assistant\": an AI agent with customizable \"personalities\" that analyzes accounts, proposes scenarios (such as an earlier retirement with extra IRA contributions), and watches the budget, asking for confirmation before any action. Data is said to be encrypted in transit and at rest; the data is not sold and is not used for advertising or for training external AI models.\nThe app runs on iPhone, iPad, Mac and the web (the web version launched in 2025); the iOS version publicly launched in January 2020. The model is a single subscription with no tiers. Household sharing (up to 3 people) is announced as \"coming soon,\" and bank connections are US-focused. Limitations: closed source, no public API, and limited functionality for users outside the US with local banks.\n\nThe Cash Flow tab on iPhone, iPad and Mac shows income, spending and net income for a selected period, down to individual transactions.",
   "pricingModel": "subscription",
   "priceDetails": "Single subscription: $9/month or $109/year instead of $119 (copilot.money/pricing, limited offer); the App Store card shows subscription products of $18/month and $109/year; trial period 1 month (according to the App Store)",
   "openSource": false,
@@ -137447,7 +137453,8 @@
    "autoCategorization",
    "reportsAndCharts",
    "aiAssistant",
-   "cashflowProjection"
+   "cashflowProjection",
+   "incomeTracking"
   ],
   "cashflowForecast": "partly",
   "e2eEncryption": "no",

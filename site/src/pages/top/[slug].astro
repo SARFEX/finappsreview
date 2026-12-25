@@ -6,72 +6,51 @@ import { getHeroImage } from '../../data/hero-images';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
-import { getTops, getTopSources, getTopUxScores, getComparePairs, getCompareGroups, matchesCriteria, renderRich } from '../../data/curated';
+import { getTops, getTopSources, getTopUxScores, getComparePairs, getCompareGroups, renderRich } from '../../data/curated';
+import { isListed, linksComparison } from '../../data/top-membership.mjs';
 
 type AppRecord = (typeof apps)[number];
 
 export function getStaticPaths() {
-  const findApp = (slug: string) => apps.find((a) => a.slug === slug);
+  const bySlug = new Map(apps.map((a) => [a.slug, a]));
+  const pairs = getComparePairs();
+  const groups = getCompareGroups();
   return getTops().map((top) => {
-    // В топы не попадают снятые с выпуска приложения (status='discontinued').
-    const matched = apps
-      .filter((app) => app.status !== 'discontinued')
-      .filter((app) => matchesCriteria(app, top.criteria));
-    const order = Array.isArray(top.order)
-      ? top.order.filter((slug, i, arr) => arr.indexOf(slug) === i)
-      : null;
-    let list = matched;
-    if (order) {
-      // Единый список: весь редакционный order (пик Top 3 гарантированно первые
-      // три позиции — их сверяет apply-tops-content), затем подошедшие по
-      // критериям, не вошедшие в order, — в конец без ранга.
-      const ordered = order.map((slug) => findApp(slug)).filter(Boolean) as AppRecord[];
-      const rest = matched.filter((a) => !order.includes(a.slug));
-      list = [...ordered, ...rest];
-    }
+    const order = top.order ?? null;
+    // A bad ranked entry must be corrected at source. Silently skipping it
+    // would change the podium, position numbers and structured data.
+    const ranked = (order ?? []).map((slug) => {
+      const app = bySlug.get(slug);
+      if (!app || !isListed(app, top)) throw new Error(`${top.slug}: invalid ranked app ${slug}`);
+      return app;
+    });
+    const extra = apps.filter((app) => !order?.includes(app.slug) && isListed(app, top));
+    const group = groups.find((g) => g.top === top.slug);
+    const groupPairs = pairs.flatMap(({ aSlug, bSlug }) => {
+      const a = bySlug.get(aSlug);
+      const b = bySlug.get(bSlug);
+      if (!a || !b || !linksComparison(top, a, b, group)) return [];
+      return [{ href: `/compare/${aSlug}-vs-${bSlug}/`, a: a.name, b: b.name }];
+    });
     return {
       params: { slug: top.slug },
-      props: { top, list, order },
+      props: { top, order, cut: order ? ranked : extra, tail: order ? extra : [], groupPairs },
     };
   });
 }
 
-const { top, list, order } = Astro.props;
+const { top, order, cut, tail, groupPairs } = Astro.props;
 const logoManifest = logosManifest.has;
 const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
 const tops = getTops();
 const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
 const topSources = getTopSources(top.slug);
 
-// Редакционный срез (order) и «хвост» — подошедшие по критериям приложения вне
-// редакционного порядка. Срез — основное содержимое страницы; хвост сворачивается
-// в блок «Full catalog match» в конце (анти-размытие длинных списков).
-const cut = order ? list.filter((a) => order.includes(a.slug)) : list;
-const tail = order ? list.filter((a) => !order.includes(a.slug)) : [];
-
-// --- Пары группы (кластер топ↔пары): все пары этого топа из
-// data-site/compare-groups.json, у которых есть влитая страница сравнения в
-// data-site/compare-pairs.json. Ссылки ведут на реальные URL страниц пар
-// (aSlug-bSlug могут быть не отсортированы — берём слаги из compare-pairs).
-const appBySlug = new Map(apps.map((a) => [a.slug, a]));
-const pairPageByKey = new Map(
-  getComparePairs().map((p) => [[p.aSlug, p.bSlug].sort().join('|'), p] as const),
-);
-const group = getCompareGroups().find((g) => g.top === top.slug);
-const groupPairs = (group?.pairs ?? [])
-  .map((p) => pairPageByKey.get([p.a, p.b].sort().join('|')))
-  .filter((p) => Boolean(p))
-  .map((p) => {
-    const pair = p!;
-    return {
-      href: `/compare/${pair.aSlug}-vs-${pair.bSlug}/`,
-      a: appBySlug.get(pair.aSlug),
-      b: appBySlug.get(pair.bSlug),
-    };
-  })
-  .filter((p) => Boolean(p.a) && Boolean(p.b));
-
 const criteriaLines: string[] = [];
+if (top.criteria.platforms?.length) {
+  const names = top.criteria.platforms.map((p) => PLATFORM_LABELS[p] ?? p);
+  criteriaLines.push(`Requires an app for ${names.join(' or ')}. Browser access alone does not qualify.`);
+}
 if (Array.isArray(top.criteria.features) && top.criteria.features.length > 0) {
   criteriaLines.push(
     `Required features: ${top.criteria.features.map((f) => FEATURE_LABELS[f] ?? f).join(', ')}.`,
@@ -461,7 +440,7 @@ function isExternalHttp(href: string): boolean {
       <h2>Apps ({cut.length})</h2>
       <p class="muted">
         {order
-          ? 'Ranked by the editors — every entry carries its own reasoning. Apps that match the criteria but sit outside the editorial order are collapsed into the block at the end of the page.'
+          ? 'Each ranked app has an explanation of its position and trade-offs.'
           : 'This is a selection by formal criteria, not an editorial ranking: apps are listed in catalog order, without ranks.'}
       </p>
       {cut.length > 0 ? (
@@ -527,9 +506,7 @@ function isExternalHttp(href: string): boolean {
             {tail.length === 1 ? 'meets' : 'meet'} the formal catalog criteria
           </summary>
           <p class="muted">
-            These apps match the formal catalog criteria but sit outside the editorial ranking; core-fit and
-            adoptability gates can still keep an app out of the ranked list. They are listed for completeness,
-            without ranks or editorial cards.
+            These apps match the catalog filters. They have no rank and may not meet all the editorial requirements for this list.
           </p>
           <ul class="tail-list">
             {tail.map((app) => (
@@ -547,13 +524,12 @@ function isExternalHttp(href: string): boolean {
       <div class="section">
         <h2>Head-to-head comparisons</h2>
         <p class="muted">
-          Every pair of apps in this list has a dedicated comparison page: pricing, platforms, key
-          differences and who each option fits.
+          Compare selected apps from this page by price, platform and features.
         </p>
         <ul class="pair-list">
           {groupPairs.map(({ href, a, b }) => (
             <li>
-              <a href={href}>{a!.name} vs {b!.name}</a>
+              <a href={href}>{a} vs {b}</a>
             </li>
           ))}
         </ul>
@@ -596,8 +572,7 @@ function isExternalHttp(href: string): boolean {
       <div class="section">
         <h2>Sources</h2>
         <p class="muted">
-          Prices, features and platform claims on this page were verified against these official listings and
-          documentation pages.
+          Check the sources below for details on the features, pricing and reviews discussed here.
         </p>
         <ul class="sources-list">
           {sourceItems.map(({ href, label, external }) => (

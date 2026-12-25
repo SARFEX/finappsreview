@@ -21,6 +21,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { matchesCriteria, meetsRequirements } from "../site/src/data/top-membership.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
@@ -66,6 +67,9 @@ for (const f of files) {
     const app = bySlug.get(s);
     if (!app) problems.push(`${tag}: order содержит slug вне базы: ${s}`);
     else if (app.status === "discontinued") problems.push(`${tag}: order содержит discontinued: ${s}`);
+    else if (!meetsRequirements(app, { ...top.criteria, features: pkg.criteriaFeatures ?? top.criteria.features })) {
+      problems.push(`${tag}: ${s} не соответствует обязательным функциям или платформе`);
+    }
   }
   if (!Array.isArray(pkg.top3) || pkg.top3.length !== 3) {
     problems.push(`${tag}: top3 должен содержать ровно 3 позиции`);
@@ -131,11 +135,13 @@ for (const f of files) {
   // onbalance обязан присутствовать там, где подходит по критериям
   const ob = bySlug.get("onbalance");
   if (ob && ob.status !== "discontinued" && !pkg.order.includes("onbalance")) {
-    const feats = Array.isArray(pkg.criteriaFeatures) ? pkg.criteriaFeatures : (top.criteria.features || []);
-    const fitFeatures = feats.every((x) => Array.isArray(ob.features) && ob.features.includes(x));
-    const fitPricing = !pkg.pricingModel && !top.criteria.pricingModel ? true : (pkg.pricingModel ?? top.criteria.pricingModel) === ob.pricingModel;
-    const fitCategory = (pkg.criteriaCategory ?? top.criteria.category) ? (pkg.criteriaCategory ?? top.criteria.category) === ob.category : true;
-    if (fitFeatures && fitPricing && fitCategory) {
+    const criteria = {
+      ...top.criteria,
+      features: pkg.criteriaFeatures ?? top.criteria.features,
+      pricingModel: pkg.pricingModel ?? top.criteria.pricingModel,
+      category: pkg.criteriaCategory ?? top.criteria.category,
+    };
+    if (matchesCriteria(ob, criteria)) {
       problems.push(`${tag}: onbalance удовлетворяет критериям топа, но отсутствует в order — добавьте на реальное место`);
     }
   }

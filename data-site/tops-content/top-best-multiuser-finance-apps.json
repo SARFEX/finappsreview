@@ -22,14 +22,14 @@
  "top3": [
   {
    "slug": "actual-budget",
-   "whyHere": "The Total is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with optional end-to-end encryption) and the audit's highest UX score (15/20). The sharing model is exactly what this top is about: partners run one envelope budget file that syncs between their devices through your own server or managed hosting, and the audit confirms it as a daily-driver setup for ex-YNAB users, with easy Docker deployment and a smooth YNAB import. Bank sync exists (card: yes, via SimpleFin/GoCardless) but its setup is the audit's one documented friction point.",
+   "whyHere": "A couple can share one envelope budget through an Actual server. It keeps local copies and offers optional end-to-end encryption for the synced file. A server configured with OpenID can grant or revoke individual access to a budget. These options help explain the full privacy score and the high placement for shared finances.",
    "strengths": [
-    "Completely free, open-source envelope budgeting (MIT, ~30,000 GitHub stars): costs are limited to your own sync server or ~$1.50/month managed hosting",
-    "Couples confirmed sharing one synced budget file; local-first database with optional end-to-end encryption — the strongest privacy factor in the top",
+    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+    "Local storage and optional end-to-end encryption for synced budget files",
     "Audit-confirmed reliability: easy Docker deployment, smooth YNAB budget import, daily driver for ex-YNAB users (uxScore 15/20)",
     "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No native mobile apps (phones get the web interface), bank-sync setup via SimpleFin/GoCardless trips users up, and there are no per-user permissions — partners share one budget file with full mutual visibility, so self-hosting or managed hosting is part of the deal."
+   "lacked": "Individual user management requires an OpenID provider. Anyone sharing a budget should agree on what goes in that file. Hosting and an optional bank data provider can add costs."
   },
   {
    "slug": "monee",
@@ -55,14 +55,14 @@
  "apps": [
   {
    "slug": "actual-budget",
-   "whyHere": "The Total is driven by the maximum price factor (completely free, open source), the best privacy factor in the top (5/5 — local-first data with optional end-to-end encryption) and the audit's highest UX score (15/20). The sharing model is exactly what this top is about: partners run one envelope budget file that syncs between their devices through your own server or managed hosting, and the audit confirms it as a daily-driver setup for ex-YNAB users, with easy Docker deployment and a smooth YNAB import. Bank sync exists (card: yes, via SimpleFin/GoCardless) but its setup is the audit's one documented friction point.",
+   "whyHere": "A couple can share one envelope budget through an Actual server. It keeps local copies and offers optional end-to-end encryption for the synced file. A server configured with OpenID can grant or revoke individual access to a budget. These options help explain the full privacy score and the high placement for shared finances.",
    "strengths": [
-    "Completely free, open-source envelope budgeting (MIT, ~30,000 GitHub stars): costs are limited to your own sync server or ~$1.50/month managed hosting",
-    "Couples confirmed sharing one synced budget file; local-first database with optional end-to-end encryption — the strongest privacy factor in the top",
+    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
+    "Local storage and optional end-to-end encryption for synced budget files",
     "Audit-confirmed reliability: easy Docker deployment, smooth YNAB budget import, daily driver for ex-YNAB users (uxScore 15/20)",
     "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
    ],
-   "lacked": "No native mobile apps (phones get the web interface), bank-sync setup via SimpleFin/GoCardless trips users up, and there are no per-user permissions — partners share one budget file with full mutual visibility, so self-hosting or managed hosting is part of the deal."
+   "lacked": "Individual user management requires an OpenID provider. Anyone sharing a budget should agree on what goes in that file. Hosting and an optional bank data provider can add costs."
   },
   {
    "slug": "monee",
@@ -183,11 +183,11 @@
  "faq": [
   {
    "q": "Do both partners need their own subscription?",
-   "a": "No. YNAB's YNAB Together covers up to six people on one subscription with separate logins, Monarch Money adds unlimited partner or household members at no extra cost, and the free picks need no subscription at all: Actual Budget, Monee, onbalance and Tricount cost nothing, and Splid's Plus unlock is a one-time purchase rather than a second subscription."
+   "a": "No. YNAB Together covers up to six people with separate logins. You can also share an Actual Budget file without buying another license. The server and optional bank connections may cost extra. Check what each person will be able to see before you share a budget."
   },
   {
    "q": "What is the best free budgeting app for couples?",
-   "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free, open-source, end-to-end encrypted, synced through your own or a hosted server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. onbalance is the privacy-first alternative: a free shared ledger where organization invite links preserve end-to-end encryption, so even the vendor cannot read your data. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
+   "a": "Actual Budget if you want a full envelope budget the two of you maintain together — free software with optional end-to-end encryption and a choice of sync server. Monee is the install-and-go alternative: a free shared household budget with chat-style quick entry, no ads and no sign-up. onbalance is the privacy-first alternative: a free shared ledger where organization invite links preserve end-to-end encryption, so even the vendor cannot read your data. For couples who keep separate accounts and just need to settle who owes whom, Tricount and Splid are free splitters."
   },
   {
    "q": "Shared budget or expense-splitting app — which does a couple need?",
@@ -195,7 +195,7 @@
   },
   {
    "q": "Is it safe to share a budgeting app with your partner?",
-   "a": "The privacy-first options avoid bank connections entirely: Actual Budget keeps the budget file on your own devices and can encrypt sync end-to-end, and onbalance works offline with on-device encryption. The subscription picks YNAB and Monarch Money connect to banks through aggregation services — convenient, but the audit documents broken connections and repeated reconnects at Monarch, so weigh how much automation you want against how much data flows through a third party."
+   "a": "You can skip bank connections with either option. Actual Budget keeps the budget file on your own devices and can encrypt sync end-to-end, and onbalance works offline with on-device encryption. The subscription picks YNAB and Monarch Money connect to banks through aggregation services — convenient, but the audit documents broken connections and repeated reconnects at Monarch, so weigh how much automation you want against how much data flows through a third party."
   },
   {
    "q": "What if an app claims shared access but reviews say otherwise?",
@@ -217,7 +217,11 @@
   "https://onbalance.app",
   "https://www.ynab.com",
   "https://support.ynab.com/en_us/ynab-together-B1nS78Cki",
-  "https://www.monarch.com"
+  "https://www.monarch.com",
+  "https://actualbudget.org/docs/advanced/bank-sync/",
+  "https://actualbudget.org/docs/advanced/bank-sync/gocardless/",
+  "https://actualbudget.org/docs/getting-started/sync/",
+  "https://actualbudget.org/docs/config/multi-user/"
  ],
  "relatedTops": [
   {
@@ -234,5 +238,5 @@
   }
  ],
  "datePublished": "2026-11-11",
- "lastUpdated": "2026-11-27"
+ "lastUpdated": "2026-12-25"
 }
