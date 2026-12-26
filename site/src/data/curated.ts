@@ -103,14 +103,23 @@ export interface ImportTest {
   date: string;
   version: string;
   method: string;
+  runs: {
+    label: string;
+    // Saved account balance after A, A again, B, C, D, in US cents.
+    cents: [number, number, number, number, number];
+    // One terminal capture can cover all five steps.
+    screens: [string] | [string, string, string, string, string];
+  }[];
   cases: {
     question: string;
     setup: string;
-    results: { setting: string; observed: string; balance: string; preview: string; ledger: string }[];
+    original?: string;
+    sequence?: boolean;
+    results: { setting: string; observed: string; balance: string; preview?: string; ledger: string }[];
     takeaway: string;
     repeat?: string;
-    sample: string;
-    download: string;
+    sample?: string;
+    download?: string;
   }[];
 }
 

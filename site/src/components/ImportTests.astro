@@ -10,16 +10,31 @@ interface Props {
 const { slug, name, test } = Astro.props;
 const folder = `/field-tests/${slug}/`;
 const date = new Date(test.date).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+const comparison = '/top/top-best-budgeting-apps/#statement-imports';
 ---
 
 <section class="section import-tests" id="import-tests" aria-labelledby="import-title">
   <h2 id="import-title">Statement import tests</h2>
   <p class="muted">{name} {test.version} · <time datetime={test.date}>{date}</time></p>
   <p>{test.method}</p>
+  <p class="jump"><a href={comparison}>Compare balances across eight apps</a></p>
   {test.cases.map((item) => (
     <div class="test-case">
       <h3>{item.question}</h3>
       <p>{item.setup}</p>
+      {item.original && (
+        <a class="preview" href={folder + item.original}>View the original CSV in {name}</a>
+      )}
+      {item.sequence && (
+        <details>
+          <summary>What was in files A to D?</summary>
+          <p>
+            Start at zero. A contains four transactions ($959.25). Repeat A, then load the
+            overlapping export B ($974.50). C adds a fourth $4.50 café purchase ($970).
+            D lists all eight transactions. The expected final balance is $970.
+          </p>
+        </details>
+      )}
       <table aria-label={item.question}>
         <thead>
           <tr><th scope="col">Import</th><th scope="col">What happened</th><th scope="col">Balance</th></tr>
@@ -30,27 +45,54 @@ const date = new Date(test.date).toLocaleDateString('en-US', { dateStyle: 'long'
               <th scope="row">{r.setting}</th>
               <td>
                 {r.observed}
-                <div class="evidence">
-                  <a href={folder + r.preview} aria-label={`Import preview for ${r.setting}`}>Preview</a>
-                  <a href={folder + r.ledger} aria-label={`Ledger for ${r.setting}`}>Ledger</a>
-                </div>
+                {r.preview && item.results.length > 1 && (
+                  <a class="preview" href={folder + r.preview} aria-label={`View import details for ${r.setting}`}>
+                    Import details
+                  </a>
+                )}
               </td>
               <td>{r.balance}</td>
             </tr>
           ))}
         </tbody>
       </table>
+      <div class="evidence">
+        {item.results.length === 1 && item.results[0].preview && (
+          <a href={folder + item.results[0].preview}>
+            <figure>
+              <img
+                loading="lazy" decoding="async"
+                src={folder + item.results[0].preview}
+                alt={`${name} import settings for ${item.results[0].setting}`}
+              />
+              <figcaption>Column mapping</figcaption>
+            </figure>
+          </a>
+        )}
+        {item.results.map((r) => (
+          <a href={folder + r.ledger}>
+            <figure>
+              <img loading="lazy" decoding="async" src={folder + r.ledger} alt={`${name} · ${r.observed}`} />
+              <figcaption>{r.setting} · {r.balance}</figcaption>
+            </figure>
+          </a>
+        ))}
+      </div>
       <p>{item.takeaway}</p>
       {item.repeat && <p>{item.repeat}</p>}
-      <a class="sample" href={folder + item.sample} download>{item.download}</a>
+      {item.sample && <a class="sample" href={folder + item.sample} download>{item.download}</a>}
     </div>
   ))}
+  <p class="kit">
+    <a href="/field-tests/statement-tests.zip" download>Get the full test kit (ZIP)</a>
+    <span class="muted">CSV, OFX, app-specific files, instructions and results. Use an empty test account.</span>
+  </p>
 </section>
 
 <style>
-  .import-tests { scroll-margin-top: 84px; }
-  .test-case { margin-top: 22px; max-width: 860px; }
-  h3 { font-size: 17px; margin-bottom: 6px; }
+  .import-tests { scroll-margin-top: 84px; max-width: 860px; }
+  .test-case { margin-top: 24px; }
+  h3 { font-size: 18px; margin-bottom: 6px; }
   table {
     width: 100%;
     border-collapse: collapse;
@@ -61,15 +103,34 @@ const date = new Date(test.date).toLocaleDateString('en-US', { dateStyle: 'long'
   }
   th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
   thead th { color: var(--muted); background: var(--surface-2); }
-  th:first-child { width: 28%; }
+  th:first-child { width: 25%; }
   th:last-child, td:last-child { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
   td:last-child { font-weight: 600; }
-  .evidence { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 4px; font-size: 13px; }
-  .sample { font-size: 14px; font-weight: 600; }
+  .preview { display: block; width: fit-content; margin-top: 4px; font-size: 13px; }
+  .evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 14px; margin: 16px 0; }
+  figure { margin: 0; min-width: 0; }
+  details { font-size: 14px; margin: 10px 0; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+  .evidence a { display: block; }
+  figure img {
+    display: block;
+    width: 100%;
+    height: clamp(148px, 23vw, 208px);
+    object-fit: contain;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    cursor: zoom-in;
+  }
+  .evidence a:hover img { border-color: var(--accent); }
+  figcaption { margin-top: 6px; font-size: 13px; }
+  .sample, .jump, .kit a { font-size: 14px; font-weight: 600; }
+  .kit { display: grid; gap: 4px; padding: 14px 16px; background: var(--accent-soft); border-radius: var(--radius-sm); font-size: 14px; }
+  .import-tests .kit { margin-top: 20px; }
   a { text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 520px) {
     table { font-size: 13px; }
     th, td { padding: 8px 5px; overflow-wrap: anywhere; }
-    .evidence { line-height: 2; }
+    figure img { height: clamp(180px, 59vw, 240px); }
   }
 </style>

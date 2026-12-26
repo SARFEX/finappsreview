@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ImportComparison from '../../components/ImportComparison.astro';
 import PageHero from '../../components/PageHero.astro';
 import logosManifest from '../../data/logos.json';
 import { getHeroImage } from '../../data/hero-images';
@@ -45,6 +46,7 @@ const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png"
 const tops = getTops();
 const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
 const topSources = getTopSources(top.slug);
+const showImportTests = top.slug === 'top-best-budgeting-apps';
 
 const criteriaLines: string[] = [];
 if (top.criteria.platforms?.length) {
@@ -340,6 +342,12 @@ function isExternalHttp(href: string): boolean {
         : <p class="lead">{top.description}</p>}
     </PageHero>
 
+    {showImportTests && (
+      <p class="import-link">
+        <a href="#statement-imports">Compare statement imports in eight apps</a> · Test files and screenshots
+      </p>
+    )}
+
     {tableRows.length > 0 && (
       <div class="section">
         <h2>{scoreHeading}</h2>
@@ -520,6 +528,8 @@ function isExternalHttp(href: string): boolean {
       )}
     </div>
 
+    {showImportTests && <ImportComparison />}
+
     {groupPairs.length > 0 && (
       <div class="section">
         <h2>Head-to-head comparisons</h2>
@@ -586,6 +596,8 @@ function isExternalHttp(href: string): boolean {
   </article>
 
   <style>
+    .import-link { font-size: 15px; color: var(--muted); }
+    .import-link a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
     .byline {
       margin: -4px 0 14px;
       color: var(--muted);
