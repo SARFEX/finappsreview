@@ -11,7 +11,7 @@ const total = apps.length;
 ---
 <BaseLayout
   title={`About the Project and Methodology | ${SITE.name}`}
-  description={`Who runs ${SITE.name}, how app data is collected, and how comparisons and curated lists are built.`}
+  description={`How ${SITE.name} compiles app profiles, handles missing information and calculates scores for finance app rankings.`}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
     { name: 'About', href: '/about/' },
@@ -20,72 +20,85 @@ const total = apps.length;
   <article>
     <h1>About the Project and Methodology</h1>
     <p class="lead">
-      {SITE.name} is a structured catalog of finance apps ({total} app cards, {pairs.length} comparisons, {tops.length} curated lists).
-      This page explains how the data, comparisons, and curated lists are built.
+      {SITE.name} covers {total} finance apps, {pairs.length} comparisons and {tops.length} rankings.
+      The catalog draws on public information. An app profile does not imply a hands-on test.
     </p>
 
     <div class="section">
-      <h2>Data</h2>
+      <h2>What the profiles document</h2>
       <p>
-        App cards are compiled from public sources: developer websites, app stores,
-        documentation, and public pricing pages. Every card follows a single standard
-        (pricing, platforms, features, bank sync, security). Catalog data passes automated
-        quality checks, and comparison and list texts pass uniqueness checks. Data goes stale: prices and terms
-        can change, so verify them on official websites before purchasing. We link official websites
-        explicitly and mark those links as nofollow.
+        Sources include product websites, pricing pages, documentation, public code repositories and
+        app stores. We use automated tools to compile and check the catalog. An omitted feature means
+        we have no entry for it. It may still be available in the app.
+      </p>
+      <p>
+        Store ratings are snapshots that can vary by country and date. Where a profile includes user
+        feedback, the links lead to third-party reviews or discussions. The selected comments illustrate
+        individual experiences. They cannot establish how common a problem is.
       </p>
     </div>
 
     <div class="section">
-      <h2>How comparisons are built</h2>
+      <h2 id="comparisons">How comparisons work</h2>
       <p>
-        "X vs Y" pairs are put together by the editorial team based on thematic proximity: a pair contains apps that
-        users realistically choose between (similar category, price, or use case). The table is generated
-        automatically from the app cards; each pair has an editorial comment on "why this pair"
-        and, where written, a "who it suits" verdict. The order of participants in a pair (left and right column)
-        is technical: it does not express editorial preference and is not a ranking position.
-        Pair placement is neither bought nor sold.
+        Each comparison table uses the same records as the two app profiles. Features listed for just
+        one app reflect differences in the recorded data. Some comparisons cover different ways of
+        handling a task, such as tracking a payment manually or issuing an invoice. Column order does
+        not indicate a recommendation.
       </p>
     </div>
 
     <div class="section">
       <h2 id="how-curated-lists-are-built">How curated lists are built</h2>
       <p>
-        A curated list starts as a catalog filter by formal criteria (required features, pricing model,
-        category), listed on the list's page. Apps first pass inclusion gates: mandatory features, core fit
-        for the list's job, safe adoptability and no systemic UX failure. Ranked apps are then ordered by a
-        0–100 Total: fit for the list's purpose (40 points, including depth features where a list defines
-        them), platform coverage (10), pricing and accessibility (15), user experience (20), project
-        liveness (10), and privacy and data ownership (5). Places follow the Total, highest first; equal
-        totals are ordered by the UX audit, then purpose fit.
+        Each ranking starts with a task. Apps must support its required features and any specified
+        platform. We exclude discontinued products and consider whether issues such as recurring data
+        loss prevent use for that task. Other published roundups can help identify candidates but
+        contribute no points. Matching the catalog filters alone does not guarantee a place.
       </p>
+      <p>These six factors determine the score out of 100.</p>
+      <ul>
+        <li><strong>Purpose fit, 40 points.</strong> When extra features are listed, 28 points cover
+          required features and up to 12 reflect the share of extra features present. Otherwise the
+          required features account for all 40.</li>
+        <li><strong>Platform support, 10 points.</strong> One through four recorded platforms earn
+          3, 5, 7 and 9 points respectively. Five or more earn 10.</li>
+        <li><strong>Price, 15 points.</strong> Free earns 15, freemium 11, open-core 10, one-time
+          purchase 9, subscription 6 and free trial 5. Unknown pricing earns zero.
+          This measures the pricing model. Transaction fees and total cost can differ.</li>
+        <li><strong>User experience, 20 points.</strong> Review assessments consider reported strengths,
+          recurring failures and gaps in the available evidence. A red flag requires at least two
+          independent reports. Evidence varies by product. The table marks estimates used when a
+          separate assessment is missing.</li>
+        <li><strong>Release activity, 10 points.</strong> For the 2026 lists, the latest recorded release
+          earns 10 points for 2026, 7 for 2025, 4 for 2024 and 2 for earlier years.
+          A missing year earns 5.</li>
+        <li><strong>Privacy and control, 5 points.</strong> Open source and end-to-end encryption earn
+          1.5 points each. Data export and offline use earn 1 point each. This score reflects recorded
+          features and cannot establish the security of an app.</li>
+      </ul>
       <p>
-        The user-experience factor comes from an audit of real user reviews: documented failures and red
-        flags are reflected in the UX score and in each entry's notes, and an app with systemic failures —
-        data loss, a broken core feature, a dead product — is excluded from the list before scoring. A red
-        flag counts only when at least two independent reports support it. Roundups from other sites are
-        used only to discover candidates and never enter the score. The top entries of each list are
-        fact-checked against official websites. Ranked lists show position numbers and the score table with
-        purpose fit and liveness visible; apps that match the criteria but are not ranked are listed at the
-        end of the page without ranks.
+        The tables rescale each factor to 10 for comparison. Totals use the original points.
+        Higher totals rank first. Ties go to the higher user experience score, then purpose fit.
+        Bonus details describe individual features and do not add to the total.
       </p>
     </div>
 
     <div class="section">
-      <h2>Conflicts of interest and advertising</h2>
+      <h2>Placements and links</h2>
       <p>
-        Placements in comparisons and curated lists are not for sale. Links to app official websites are nofollow,
-        with no affiliate tags or tracking parameters. If and when the project adds advertising or
-        affiliate programs, it will be marked on the pages and disclosed here.
+        Placements in comparisons and rankings are not for sale. We mark links to app providers with
+        <code>nofollow</code>. Check the plan, country and billing period on the provider’s site before
+        signing up.
       </p>
     </div>
 
     <div class="section">
-      <h2>Errors and updates</h2>
+      <h2>Report an error</h2>
       <p>
-        Data is human work, and mistakes happen. If you are the developer of a listed app or
-        spot an inaccuracy in a card, comparison, or curated list, let us know — the data will be verified and
-        updated; the date of last verification against official sources is treated as the update date.
+        You can <a href="https://github.com/SARFEX/finappsreview/issues" rel="nofollow noopener">report a correction on GitHub</a>.
+        Include the page URL, the field in question and a public source. Keep account numbers, balances
+        and other personal financial details out of public reports.
       </p>
     </div>
   </article>

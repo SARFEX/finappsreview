@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Sources from '../../components/Sources.astro';
 import logosManifest from '../../data/logos.json';
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
-import { getAlternatives, renderRich } from '../../data/curated';
+import { getAlternatives, getSources, renderRich } from '../../data/curated';
 
 export function getStaticPaths() {
   // Файла data-site/alternatives.json нет или он пуст — getAlternatives()
@@ -68,7 +69,7 @@ const faqJsonLd =
     : null;
 ---
 <BaseLayout
-  title={`${page.title} | ${SITE.name}`}
+  title={page.title}
   description={page.description}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
@@ -86,7 +87,7 @@ const faqJsonLd =
     {page.intro && <p class="lead"><Fragment set:html={renderRich(page.intro)} /></p>}
     {targetApp && (
       <p class="muted">
-        See the full review: <a href={`/app/${targetApp.slug}/`}>{targetApp.name}</a>.
+        View app profile: <a href={`/app/${targetApp.slug}/`}>{targetApp.name}</a>.
       </p>
     )}
 
@@ -127,16 +128,25 @@ const faqJsonLd =
         </div>
       </div>
     )}
+    <Sources urls={getSources('alternatives', page.urlKey)} />
   </article>
 
   <p class="muted disclaimer">
-    This alternatives list was compiled by the {SITE.name} editorial team from public data; the order of
-    alternatives expresses no preference and is not a ranking. See the <a href="/about/">about the project</a> section for the methodology.
-    Data is collected from public sources and may become outdated;
-    verify prices and terms on official websites.
+    These alternatives are listed with their intended uses. Their order does not indicate a ranking.
+    <a href="/about/">About {SITE.name}</a>.
   </p>
 
   <style>
+    /* The full blurb only exists on this page. Never truncate it like a link preview. */
+    .app-card .desc {
+      display: block;
+      overflow: visible;
+      overflow-wrap: anywhere;
+    }
+    .app-card .chip {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
     .app-card .name a {
       color: var(--text);
       text-decoration: none;

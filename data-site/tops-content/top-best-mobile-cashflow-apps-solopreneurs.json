@@ -2,7 +2,7 @@
  "slug": "top-best-mobile-cashflow-apps-solopreneurs",
  "title": "Best Mobile Cash-Flow Apps for Solopreneurs 2026",
  "description": "onbalance, Fingrom and MyFin Budget lead the mobile cash-flow apps for solopreneurs in 2026: manual income and expense tracking with balance forecasts on the phone.",
- "intro": "A solopreneur runs a one-person business, and the money question is brutally concrete: client payments arrive in irregular lumps, subscriptions and taxes leave on their own schedule, and everything hangs on whether the balance survives until the next invoice pays. The apps in this ranking draw that picture on the phone — manual income and expense tracking on iOS or Android feeding a projected balance that shows the coming weeks before they happen.\n\nThe bar for entry is the cash-flow core: a cashflow projection plus income and expense tracking on mobile. Depth breaks the ties between equal cores — manual transactions, offline mode, multi-currency accounts and invoicing — because a self-employed person's ledger lives on the phone, sometimes without signal, sometimes in more than one currency. Places follow the v3 Total, a 0–100 sum of purpose fit (up to 40 points), platforms, price, liveness and privacy, with a real-user UX audit (0–20) replacing the catalog's baseline UX score; documented failure patterns subtract points and verified red flags are reflected in the audit score.",
+ "intro": "If a client pays a week late, can you still cover the bills due on Friday? These mobile apps track income and expenses and project a future balance. Look for manual entry if your bank feed only shows payments after they settle.\n\nThe ranking covers iOS and Android. The platform column in the score table rewards the number of supported platforms. Check the app profile for your specific phone.",
  "order": [
   "onbalance",
   "fingrom",
@@ -11,8 +11,7 @@
   "zenmoney",
   "monarch-money",
   "moneytool",
-  "cashflow-calendar",
-  "copilot-money"
+  "cashflow-calendar"
  ],
  "top3": [
   {
@@ -127,16 +126,6 @@
     "Forecast horizon of 30, 60 or 90 days per the release history; manual entry works with or without optional US bank connections via Plaid"
    ],
    "lacked": "Tracking depth is narrower than the leaders — no offline mode, multi-currency or invoicing in the catalog — and the audit found only developer content and store listings (a 5.0 App Store rating from just 4 ratings), so there is no independent user voice."
-  },
-  {
-   "slug": "copilot-money",
-   "whyHere": "Copilot Money holds ninth place with one of the best UX scores here (15/20) because the formula weighs purpose coverage first — and this is not a cash-flow-first app: income tracking is absent from the card, and manual transactions are its only depth factor. What it does carry is a polished Apple-and-web suite — budgets, expenses, investments, net worth and an approval-gated AI assistant, with automatic sync from more than 16,000 banks — and users who stay for years: 3+ years of use without a single problem. For a solopreneur it works as a spending-side companion to a cash-flow tool, under a $9/month or $109/year subscription.",
-   "strengths": [
-    "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
-    "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
-    "4.8 App Store rating across 31,000 ratings"
-   ],
-   "lacked": "Income tracking is absent from the card — the reason its purpose score trails this ranking despite the 15/20 UX audit; category rules cannot be edited or deleted without contacting support, there is no transaction import for old history and no Android app, and offline mode, multi-currency and invoicing are all missing from a $9/month or $109/year subscription."
   }
  ],
  "faq": [
@@ -154,14 +143,14 @@
   },
   {
    "q": "Do any of these apps send invoices to clients?",
-   "a": "No — invoicing is a depth factor here and none of the nine picks cover it, so client billing needs a separate tool; the freelance invoicing ranking covers that job. The wider suites (Monarch Money, Copilot Money) track spending and subscriptions but do not issue invoices either."
+   "a": "None of the ranked apps lists invoicing in the catalog. For billing clients, compare [invoicing tools with time tracking](/top/top-freelance-invoicing-time-tracking/)."
   },
   {
-   "q": "How is this ranking different from the personal cash-flow top?",
-   "a": "The forecast job is the same, but the pool and the depth set differ: this top is mobile-first and self-employed-focused — client money, irregular income — scoring manual transactions, offline mode, multi-currency and invoicing as depth, while the personal cash-flow ranking covers the same projection job with no business angle, and the freelancer finance ranking scores invoicing in depth across a wider platform pool."
+   "q": "How does this list differ from the personal cash-flow ranking?",
+   "a": "Here an app needs a mobile version, income and expense tracking and a projected balance. The [personal cash-flow list](/top/top-best-personal-cashflow-apps/) also considers desktop tools and rewards goals and shared access."
   }
  ],
- "why": "The criteria keep the cash-flow core minimal — projection, income and expense tracking — and move manual transactions into depth alongside offline mode, multi-currency accounts and invoicing, because a self-employed person's money arrives from clients in irregular lumps, often across currencies, and the phone is where the ledger lives. This is the mobile, business-aware slice of the catalog's cashflowProjection flag: the personal cash-flow ranking covers the same forecasting job with no business angle, and the freelancer finance ranking widens the pool beyond mobile with invoicing in its depth set for client-billing workflows.",
+ "why": "We excluded Copilot Money because the catalog lists expense tracking and cash-flow projections but lacks a separate income tracking entry. For desktop tools, see the [personal cash-flow ranking](/top/top-best-personal-cashflow-apps/).",
  "criteriaFeatures": [
   "cashflowProjection",
   "incomeTracking",
@@ -184,5 +173,9 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-28"
+ "lastUpdated": "2026-12-29",
+ "criteriaAnyPlatform": [
+  "ios",
+  "android"
+ ]
 }

@@ -51,8 +51,9 @@ export function getSimilarApps(
       for (const f of features) if (currentFeatures.has(f)) sharedFeatures++;
       let sharedPlatforms = 0;
       for (const p of platforms) if (currentPlatforms.has(p)) sharedPlatforms++;
-      return { app: a, score: sharedFeatures * 2 + sharedPlatforms };
+      return { app: a, sharedFeatures, score: sharedFeatures * 2 + sharedPlatforms };
     })
+    .filter(({ sharedFeatures }) => sharedFeatures > 0)
     .sort(
       (x, y) =>
         y.score - x.score ||

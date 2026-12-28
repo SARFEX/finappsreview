@@ -13,8 +13,10 @@ interface Props {
   // og:image выводим twitter:card summary_large_image; абсолютный URL собирается
   // из Astro.site, как и canonical.
   ogImage?: string;
+  notFound?: boolean;
 }
-const { title, description, breadcrumbs, ogType, ogImage } = Astro.props;
+const { title, description, breadcrumbs, ogType, ogImage, notFound } = Astro.props;
+const isPreview = Astro.site?.hostname.endsWith('.pages.dev');
 
 // Meta description режем по границе слова: жёсткий slice(0, 300) обрывал текст
 // посередине слова (у части карточек descriptionShort длиннее 300 символов).
@@ -52,7 +54,7 @@ const breadcrumbJsonLd =
     <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f0f12" media="(prefers-color-scheme: dark)" />
     {/* Превью на *.pages.dev — вне индекса; продакшн — без ограничений. */}
-    {Astro.site?.hostname.endsWith('.pages.dev') && <meta name="robots" content="noindex, nofollow" />}
+    {(isPreview || notFound) && <meta name="robots" content={isPreview ? 'noindex, nofollow' : 'noindex'} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -73,12 +75,12 @@ const breadcrumbJsonLd =
       })();
     </script>
     {description && <meta name="description" content={metaDescription} />}
-    <link rel="canonical" href={canonical} />
+    {!notFound && <link rel="canonical" href={canonical} />}
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
     {description && <meta property="og:description" content={metaDescription} />}
     <meta property="og:type" content={ogType ?? 'website'} />
-    <meta property="og:url" content={canonical} />
+    {!notFound && <meta property="og:url" content={canonical} />}
     {ogImage && <meta property="og:image" content={new URL(ogImage, Astro.site).href} />}
     {ogImage && <meta name="twitter:card" content="summary_large_image" />}
     {ogImage && <meta name="twitter:image" content={new URL(ogImage, Astro.site).href} />}
@@ -97,7 +99,7 @@ const breadcrumbJsonLd =
           <a href="/">Home</a>
           <a href="/category/">Categories</a>
           <a href="/compare/">Comparisons</a>
-          <a href="/top/">Tops</a>
+          <a href="/top/">Rankings</a>
           <a href="/alternatives/">Alternatives</a>
           <a href="/articles/">Articles</a>
         </nav>
@@ -154,10 +156,8 @@ const breadcrumbJsonLd =
     </main>
     <footer class="site-footer">
       <p>
-        {SITE.name} — an independent catalog of finance apps. Data is collected from public sources; check
-        prices on official websites before purchasing. Editorial rankings reflect the authors' judgment; column
-        order in comparison tables is not a preference.
-        <a href="/about/">About the project and methodology</a>.
+        {SITE.name} uses public information about finance apps. Check current prices and terms with the provider.
+        <a href="/about/">How we compare and rank apps</a>.
       </p>
     </footer>
   </body>

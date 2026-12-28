@@ -227,7 +227,7 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   gap: 14px;
 }
 
@@ -431,7 +431,7 @@ dl.facts dd { margin: 0; overflow-wrap: anywhere; }
 .pc-src .ext { display: inline-flex; }
 .pc-src .ext svg { width: 10px; height: 10px; }
 .quotes-title { margin-top: 22px; }
-.quote-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.quote-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 12px; }
 .quote-card { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-2); padding: 13px 15px 11px; }
 .q-head { display: flex; align-items: center; gap: 7px; margin-bottom: 8px; }
 .q-plat { display: inline-flex; width: 16px; height: 16px; color: var(--muted); }

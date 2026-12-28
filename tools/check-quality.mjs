@@ -13,6 +13,7 @@
  * Отчёт: data-quality-report.json. Код возврата: 0 — нет проблем; 1 — есть.
  */
 import fs from "node:fs";
+import { isEligible, matchesCriteria } from "../site/src/data/ranking-criteria.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -50,15 +51,8 @@ for (const a of apps) {
 // --- 3. топы ---
 const tops = JSON.parse(fs.readFileSync(path.join(root, "data-site", "tops.json"), "utf8"));
 const bySlug = new Map(apps.map((a) => [a.slug, a]));
-const topCriteria = (top, app) => {
-  const feats = Array.isArray(top.criteria.features) ? top.criteria.features : [];
-  if (feats.some((f) => !(Array.isArray(app.features) && app.features.includes(f)))) return false;
-  if (top.criteria.pricingModel && app.pricingModel !== top.criteria.pricingModel) return false;
-  if (top.criteria.category && app.category !== top.criteria.category) return false;
-  return true;
-};
 for (const top of tops) {
-  const matched = apps.filter((a) => a.status !== "discontinued" && topCriteria(top, a));
+  const matched = apps.filter((a) => matchesCriteria(a, top.criteria));
   const slugs = matched.map((a) => a.slug);
   const dup = slugs.filter((s, i) => slugs.indexOf(s) !== i);
   if (dup.length > 0) problems.push(`топ ${top.slug}: повтор slug в подборке: ${[...new Set(dup)].join(", ")}`);
@@ -71,6 +65,7 @@ for (const top of tops) {
     if (orderDup.length > 0) problems.push(`топ ${top.slug}: повтор slug в order: ${[...new Set(orderDup)].join(", ")}`);
     for (const s of top.order) {
       if (!bySlug.has(s)) problems.push(`топ ${top.slug}: order ссылается на несуществующий slug ${s}`);
+      else if (!isEligible(bySlug.get(s), top.criteria)) problems.push(`топ ${top.slug}: ${s} не проходит обязательные критерии или закрыт`);
     }
   }
 }

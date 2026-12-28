@@ -181,18 +181,16 @@ const tops = getTops().map((top) => {
 });
 ---
 <BaseLayout
-  title={`Finance App Tops | ${SITE.name}`}
-  description={`Editorially curated finance app lists: ${tops.length} tops, each scoped by job, pricing model and category.`}
+  title={`Finance App Rankings | ${SITE.name}`}
+  description={`Editorially curated finance app lists: ${tops.length} rankings, each scoped by job, pricing model and category.`}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
     { name: 'Tops', href: '/top/' },
   ]}
 >
-  <h1>Finance App Tops</h1>
+  <h1>Finance App Rankings</h1>
   <p class="lead">
-    {tops.length} curated lists. Each card explains the scope of the list and
-    how it differs from nearby lists; open a list for the ranking and
-    trade-offs.
+    Browse {tops.length} rankings by task or device. Each list shows how the apps scored and where they fall short.
   </p>
   <div class="grid">
     {tops.map((t) => (

@@ -10,31 +10,31 @@ export interface ArticleGuide {
 
 export const CATEGORY_GUIDES: Record<string, ArticleGuide[]> = {
   'budgeting': [
+    { slug: 'best-apps-without-bank-sync', title: 'Apps for Tracking Your Finances Without Bank Sync' },
     { slug: 'envelope-budgeting-in-an-app', title: 'Envelope Budgeting: How to Run It in an App' },
   ],
   'invoicing': [
+    { slug: 'freelancer-finance-tracking', title: 'Freelance Finances: Where to Start with Bookkeeping' },
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
   'crypto': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
     { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
   ],
   'taxes': [
     { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'expense-management': [
     { slug: 'expense-splitting-with-friends', title: 'How to Choose an App for Splitting Expenses with Friends and on a Trip' },
   ],
   'business-accounting': [
-    { slug: 'accountant-for-small-business', title: 'How to Choose Accounting Software for a Small Business: Desktop, Cloud, or Open-Source' },
+    { slug: 'accountant-for-small-business', title: 'How to Choose Accounting Software for a Small Business' },
   ],
   'personal-finance': [
+    { slug: 'best-apps-without-bank-sync', title: 'Apps for Tracking Your Finances Without Bank Sync' },
     { slug: 'expense-tracker-how-to-choose', title: 'How to Choose an Expense Tracker: a 10-Point Checklist' },
     { slug: 'local-vs-cloud-finance-storage', title: 'Local or Cloud Storage: Where Should You Keep Your Financial Data?' },
-  ],
-  'financial-planning': [
-    { slug: 'freelancer-finance-tracking', title: 'Freelance Finances: Where to Start with Bookkeeping' },
   ],
 };
 
@@ -49,7 +49,7 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
     { slug: 'best-apps-without-bank-sync', title: 'Apps for Tracking Your Finances Without Bank Sync' },
   ],
   'gnucash': [
-    { slug: 'accountant-for-small-business', title: 'How to Choose Accounting Software for a Small Business: Desktop, Cloud, or Open-Source' },
+    { slug: 'accountant-for-small-business', title: 'How to Choose Accounting Software for a Small Business' },
     { slug: 'local-vs-cloud-finance-storage', title: 'Local or Cloud Storage: Where Should You Keep Your Financial Data?' },
   ],
   'hledger': [
@@ -60,16 +60,16 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
     { slug: 'local-vs-cloud-finance-storage', title: 'Local or Cloud Storage: Where Should You Keep Your Financial Data?' },
   ],
   'vento': [
-    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps: What It Actually Means and When It\'s Real' },
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
   ],
   'subtle': [
-    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps: What It Actually Means and When It\'s Real' },
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
   ],
   'rebills': [
-    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps: What It Actually Means and When It\'s Real' },
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
   ],
   'budget-zen': [
-    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps: What It Actually Means and When It\'s Real' },
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
   ],
 
   // Бюджетирование
@@ -84,6 +84,7 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
     { slug: 'local-vs-cloud-finance-storage', title: 'Local or Cloud Storage: Where Should You Keep Your Financial Data?' },
   ],
   'actual-budget': [
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
     { slug: 'envelope-budgeting-in-an-app', title: 'Envelope Budgeting: How to Run It in an App' },
     { slug: 'local-vs-cloud-finance-storage', title: 'Local or Cloud Storage: Where Should You Keep Your Financial Data?' },
   ],
@@ -96,9 +97,6 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
   ],
 
   // Инвойсинг
-  'harvest': [
-    { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
-  ],
   'square-invoices': [
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
@@ -108,13 +106,7 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
   'invoice-ninja': [
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
-  'toggl-track': [
-    { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
-  ],
   'paymo': [
-    { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
-  ],
-  'toptracker': [
     { slug: 'invoicing-for-freelancers', title: 'Invoices for Freelancers: How to Pick an Invoicing Service' },
   ],
   'fakturownia': [
@@ -137,54 +129,47 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
 
   // Криптопортфель и налоги
   'coinstats': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'delta': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'zerion': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'ledger-live-2': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'rotki': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
-    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps: What It Actually Means and When It\'s Real' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
   ],
   'recap': [
     { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
-    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps: What It Actually Means and When It\'s Real' },
+    { slug: 'e2e-encryption-in-finance-apps', title: 'End-to-End Encryption in Finance Apps and Account Recovery' },
   ],
   'koinly': [
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
-    { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'coinpanda': [
     { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
   ],
   'blockpit': [
     { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
-    { slug: 'crypto-portfolio-tracking', title: 'How to Keep Track of a Crypto Portfolio: Trackers, Wallets, and Trade Imports' },
+    { slug: 'crypto-portfolio-tracking', title: 'How to Track a Crypto Portfolio Across Wallets and Exchanges' },
   ],
   'waltio': [
-    { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
-  ],
-  'ledgible': [
-    { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
-  ],
-  'divly': [
     { slug: 'crypto-taxes-how-to-calculate', title: 'Crypto Taxes: How Gains Are Calculated and How Tax Services Help' },
   ],
 
   // Мультивалютность
   'wise': [
-    { slug: 'multi-currency-for-relocants', title: 'Multi-Currency Accounting for Relocants: Managing Money Across Several Countries' },
+    { slug: 'multi-currency-for-relocants', title: 'How to Track Spending Across Currencies After Moving Abroad' },
   ],
   'coinkeeper-2': [
-    { slug: 'multi-currency-for-relocants', title: 'Multi-Currency Accounting for Relocants: Managing Money Across Several Countries' },
+    { slug: 'multi-currency-for-relocants', title: 'How to Track Spending Across Currencies After Moving Abroad' },
   ],
   'money-manager-ex': [
-    { slug: 'multi-currency-for-relocants', title: 'Multi-Currency Accounting for Relocants: Managing Money Across Several Countries' },
+    { slug: 'multi-currency-for-relocants', title: 'How to Track Spending Across Currencies After Moving Abroad' },
   ],
 };

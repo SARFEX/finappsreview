@@ -9,12 +9,13 @@ const bySlug = new Map(apps.map((a) => [a.slug, a]));
 const pairs = getComparePairs().flatMap((pair) => {
   const appA = bySlug.get(pair.aSlug);
   const appB = bySlug.get(pair.bSlug);
-  return appA && appB ? [{ appA, appB, why: pair.why }] : [];
-});
+  return appA && appB ? [{ appA, appB, summary: pair.description ?? pair.why }] : [];
+}).sort((a, b) => a.appA.name.localeCompare(b.appA.name, 'en')
+  || a.appB.name.localeCompare(b.appB.name, 'en'));
 ---
 <BaseLayout
   title={`Finance App Comparisons | ${SITE.name}`}
-  description={`${pairs.length} pairs of finance apps face to face: pricing, platforms, features, status, and open source. Choose based on facts.`}
+  description={`${pairs.length} side-by-side comparisons of finance apps. Check pricing, platform support, features and licensing before choosing an app.`}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
     { name: 'Comparisons', href: '/compare/' },
@@ -22,14 +23,13 @@ const pairs = getComparePairs().flatMap((pair) => {
 >
   <h1>Finance App Comparisons</h1>
   <p class="lead">
-    {pairs.length} app pairs in an "X vs Y" format: a table of key criteria,
-    who each participant suits, and links to full comparisons.
+    Compare prices, platforms and features across {pairs.length} pairs of finance apps.
   </p>
   <div class="grid">
     {pairs.map((p) => (
       <a class="card app-card" href={`/compare/${p.appA.slug}-vs-${p.appB.slug}/`}>
         <span class="name">{p.appA.name} vs {p.appB.name}</span>
-        <span class="desc">{p.why}</span>
+        <span class="desc">{p.summary}</span>
       </a>
     ))}
   </div>

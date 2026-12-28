@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { writeFile } from 'node:fs/promises';
 
 // Реальный домен задаётся переменной окружения SITE_URL и попадает в sitemap,
 // canonical и robots.txt (генерируется в src/pages/robots.txt.ts из того же значения).
@@ -9,16 +10,12 @@ import sitemap from '@astrojs/sitemap';
 // scripts/check-dist-domain.mjs не даст задеплоить артефакт с заглушкой или
 // localhost-каноникалами.
 //
-// Прямой `astro build`/`astro dev` без SITE_URL (проверочные сборки, локальная
-// разработка) получает заведомо неживой fallback http://localhost:4321 вместо
-// домена-заглушки: каноникалы очевидно нерабочие, а не «чужой домен», и такой
-// артефакт перехватывается check-dist-domain.mjs.
+// Прямой astro dev без SITE_URL использует основной домен.
 const siteUrl = process.env.SITE_URL ?? 'https://finapps.review';
 
 // 301-редиректы со старых (транслитерированных) слагов статей на английские.
-// В статической сборке Astro генерирует для каждого старого URL HTML-страницу
-// с meta-refresh; на хостинге с серверной конфигурацией эти же пары
-// «путь → путь» стоит продублировать настоящими 301-правилами.
+// Cloudflare Workers читает _redirects из dist. HTML остаётся запасным
+// вариантом для предпросмотра и других статических серверов.
 const legacyArticleSlugs = {
   'e2e-shifrovanie-v-finance-prilozheniyah': 'e2e-encryption-in-finance-apps',
   'invoicing-dlya-freelansera-kak-vybrat-servis': 'invoicing-for-freelancers',
@@ -34,6 +31,26 @@ const legacyArticleSlugs = {
   'uchet-finansov-freelansera': 'freelancer-finance-tracking',
 };
 
+const redirects = Object.fromEntries(
+  Object.entries(legacyArticleSlugs).map(([from, to]) => [
+    `/articles/${from}`,
+    `/articles/${to}/`,
+  ]),
+);
+
+const cloudflareRedirects = {
+  name: 'legacy-article-redirects',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      const rules = Object.entries(redirects).flatMap(([from, to]) => [
+        `${from} ${to} 301`,
+        `${from}/ ${to} 301`,
+      ]);
+      await writeFile(new URL('_redirects', dir), rules.join('\n') + '\n');
+    },
+  },
+};
+
 export default defineConfig({
   site: siteUrl,
   trailingSlash: 'always',
@@ -41,11 +58,6 @@ export default defineConfig({
   // Cloudflare отдавал устаревший файл после деплоя (hover-фикс не доходил
   // до посетителей). Inline CSS обновляется вместе с HTML.
   build: { format: 'directory', inlineStylesheets: 'always' },
-  integrations: [sitemap()],
-  redirects: Object.fromEntries(
-    Object.entries(legacyArticleSlugs).map(([from, to]) => [
-      `/articles/${from}`,
-      `/articles/${to}`,
-    ]),
-  ),
+  integrations: [sitemap(), cloudflareRedirects],
+  redirects,
 });

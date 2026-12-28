@@ -14,11 +14,11 @@
  *  - top3 — ровно первые 3 из order; order уникален, 5..25;
  *  - whyHere ≥ 40 символов, strengths/lacked непустые; title 10..70; description 70..170;
  *    intro ≥ 120; faq 3..6 (q ≥ 15, a ≥ 40), если задан;
- *  - onbalance: если удовлетворяет критериям топа (features/pricing/category) и жив —
- *    обязан быть в order (требование владельца каталога);
+ *  - для всех позиций проверяются обязательные функции и платформы подборки;
  *  - features (если обновлены) — только ключи из site/src/data/categories.ts FEATURE_LABELS.
  */
 import fs from "node:fs";
+import { isEligible } from "../site/src/data/ranking-criteria.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -62,10 +62,14 @@ for (const f of files) {
     continue;
   }
   if (new Set(pkg.order).size !== pkg.order.length) problems.push(`${tag}: дубликаты в order`);
+  const required = {
+    features: pkg.criteriaFeatures ?? top.criteria.features,
+    anyPlatform: pkg.criteriaAnyPlatform ?? top.criteria.anyPlatform,
+  };
   for (const s of pkg.order) {
     const app = bySlug.get(s);
     if (!app) problems.push(`${tag}: order содержит slug вне базы: ${s}`);
-    else if (app.status === "discontinued") problems.push(`${tag}: order содержит discontinued: ${s}`);
+    else if (!isEligible(app, required)) problems.push(`${tag}: ${s} не проходит обязательные критерии или закрыт`);
   }
   if (!Array.isArray(pkg.top3) || pkg.top3.length !== 3) {
     problems.push(`${tag}: top3 должен содержать ровно 3 позиции`);
@@ -128,17 +132,6 @@ for (const f of files) {
       problems.push(`${tag}: ${df} должен быть датой в формате YYYY-MM-DD (сейчас: ${pkg[df]})`);
     }
   }
-  // onbalance обязан присутствовать там, где подходит по критериям
-  const ob = bySlug.get("onbalance");
-  if (ob && ob.status !== "discontinued" && !pkg.order.includes("onbalance")) {
-    const feats = Array.isArray(pkg.criteriaFeatures) ? pkg.criteriaFeatures : (top.criteria.features || []);
-    const fitFeatures = feats.every((x) => Array.isArray(ob.features) && ob.features.includes(x));
-    const fitPricing = !pkg.pricingModel && !top.criteria.pricingModel ? true : (pkg.pricingModel ?? top.criteria.pricingModel) === ob.pricingModel;
-    const fitCategory = (pkg.criteriaCategory ?? top.criteria.category) ? (pkg.criteriaCategory ?? top.criteria.category) === ob.category : true;
-    if (fitFeatures && fitPricing && fitCategory) {
-      problems.push(`${tag}: onbalance удовлетворяет критериям топа, но отсутствует в order — добавьте на реальное место`);
-    }
-  }
   if (problems.some((p) => p.startsWith(`${tag}:`))) continue;
   applied.push(tag);
 }
@@ -156,6 +149,7 @@ for (const f of files) {
   if (pkg.faq) top.faq = pkg.faq;
   if (pkg.why) top.why = pkg.why;
   if (pkg.criteriaFeatures) top.criteria.features = pkg.criteriaFeatures;
+  if (pkg.criteriaAnyPlatform) top.criteria.anyPlatform = pkg.criteriaAnyPlatform;
   if (pkg.criteriaDepthFeatures) top.criteria.depthFeatures = pkg.criteriaDepthFeatures;
   if (pkg.pricingModel) top.criteria.pricingModel = pkg.pricingModel;
   if (pkg.criteriaCategory) top.criteria.category = pkg.criteriaCategory;

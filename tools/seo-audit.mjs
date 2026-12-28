@@ -4,7 +4,7 @@
  * Проверяет каждую страницу и агрегаты:
  *  - title/description: наличие, длины, уникальность (дубли = проблема);
  *  - h1: ровно один на страницу;
- *  - canonical: наличие и совпадение с finapp.review;
+ *  - canonical: наличие и совпадение с finapps.review;
  *  - og:title/og:image, twitter:card;
  *  - JSON-LD: ожидаемые типы по шаблону (SoftwareApplication/ItemList/FAQPage/Breadcrumb);
  *  - картинки: alt, вес (png/jpg > 300 КБ — проблема);
@@ -17,7 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const DIST = "site/dist";
-const DOMAIN = "finapps.review";
+const ORIGIN = "https://finapps.review";
 const critical = [], warnings = [];
 const stats = { pages: 0, noindex: 0 };
 
@@ -33,8 +33,8 @@ const walk = (d, cb) => {
 // --- собрать страницы ---
 const pages = [];
 walk(DIST, (p, st) => {
-  if (!p.endsWith("index.html")) return;
-  const rel = path.relative(DIST, p).replace(/\\/g, "/").replace(/\/index\.html$/, "/");
+  if (path.basename(p) !== "index.html") return;
+  const rel = path.relative(DIST, p).replace(/\\/g, "/").replace(/index\.html$/, "");
   const html = fs.readFileSync(p, "utf8");
   pages.push({ rel, html, size: st.size, redirect: /http-equiv="refresh"/i.test(html) });
 });
@@ -45,16 +45,19 @@ const strip = (h) => h.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<styl
 const words = (s) => (s.match(/[a-zA-Z']+/g) || []).length;
 
 const titleMap = new Map(), descMap = new Map();
-const pageMeta = [];
+const contentPages = pages.filter((p) => !p.redirect);
+const paths = new Set(contentPages.map((p) => "/" + p.rel));
 
-for (const { rel, html } of pages) {
-  if (/http-equiv="refresh"/i.test(html)) continue; // legacy redirect-страницы — вне SEO-мета
-  const title = meta(html, /<title>([^<]*)<\/title>/);
+for (const { rel, html } of contentPages) {
+  const title = meta(html, /<title>([^<]*)<\/title>/)?.replaceAll("&amp;", "&");
   const desc = meta(html, /<meta name="description" content="([^"]*)"/);
   const canon = meta(html, /<link rel="canonical" href="([^"]*)"/);
   const h1s = (html.match(/<h1[\s>]/g) || []).length;
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
-  if (noindex) stats.noindex += 1;
+  if (noindex) {
+    stats.noindex += 1;
+    critical.push(`/${rel}: noindex на основной странице`);
+  }
 
   if (!title || title.length < 15) critical.push(`${rel}: title отсутствует или <15 симв`);
   else if (title.length > 70) warnings.push(`${rel}: title ${title.length} симв (>70): «${title.slice(0, 60)}…»`);
@@ -69,28 +72,41 @@ for (const { rel, html } of pages) {
     else descMap.set(desc, rel);
   }
   if (h1s !== 1) critical.push(`${rel}: h1 на странице ${h1s} шт (нужно 1)`);
-  if (!canon) critical.push(`${rel}: нет canonical`);
-  else if (!canon.includes(DOMAIN) && !rel.endsWith("pages.dev/")) { /* превью-сборка — допустимо */ }
+  if (canon !== `${ORIGIN}/${rel}` || (html.match(/<link rel="canonical"/g) || []).length !== 1) {
+    critical.push(`/${rel}: неверный или не единственный canonical: ${canon}`);
+  }
   if (!/property="og:title"/.test(html)) warnings.push(`${rel}: нет og:title`);
   const isTop = rel.startsWith("top/") && rel !== "top/";
   const isApp = rel.startsWith("app/") && rel !== "app/";
-  if (isApp && !html.includes("SoftwareApplication")) critical.push(`${rel}: нет JSON-LD SoftwareApplication`);
-  if (isTop && !html.includes("ItemList")) warnings.push(`${rel}: нет JSON-LD ItemList`);
+  const schemas = [];
+  for (const [, raw] of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+    try { schemas.push(JSON.parse(raw)); }
+    catch { critical.push(`/${rel}: ошибка JSON-LD`); }
+  }
+  if (isApp) {
+    const app = schemas.find((s) => s?.["@type"] === "SoftwareApplication");
+    if (app?.url !== canon) critical.push(`/${rel}: нет SoftwareApplication с каноническим URL`);
+    if (app?.review || app?.aggregateRating) critical.push(`/${rel}: сторонние отзывы в JSON-LD`);
+  }
+  if (isTop && !schemas.some((s) => s?.["@type"] === "ItemList")) warnings.push(`${rel}: нет JSON-LD ItemList`);
   // тонкий контент: считаем слова вне тегов
   const wc = words(strip(html));
   if (wc < 80) warnings.push(`${rel}: тонкая страница — ${wc} слов`);
   // картинки без alt
   const imgs = html.match(/<img[^>]*>/g) || [];
   for (const img of imgs) if (!/alt=/.test(img)) warnings.push(`${rel}: <img> без alt: ${img.slice(0, 60)}`);
-  pageMeta.push({ rel, title, desc, wc });
 }
 
-// --- дубли ссылок: canonical не на свой URL? ---
-for (const { rel, html } of pages) {
-  const canon = meta(html, /<link rel="canonical" href="([^"]*)"/);
-  if (canon) {
-    const expected = `https://${DOMAIN}/${rel}`;
-    if (canon !== expected && !canon.includes("pages.dev")) warnings.push(`${rel}: canonical ${canon} ≠ ${expected}`);
+// Astro fallback and Cloudflare rules must both point directly to the final URL.
+const rulesPath = path.join(DIST, "_redirects");
+const rules = new Set(fs.existsSync(rulesPath) ? fs.readFileSync(rulesPath, "utf8").split(/\r?\n/) : []);
+for (const { rel, html } of pages.filter((p) => p.redirect)) {
+  const target = meta(html, /http-equiv="refresh" content="0;url=([^"]+)"/i);
+  if (!paths.has(target) || !html.includes(`rel="canonical" href="${ORIGIN}${target}"`)) {
+    critical.push(`/${rel}: неверная цель редиректа ${target}`);
+  }
+  for (const from of ["/" + rel, "/" + rel.slice(0, -1)]) {
+    if (!rules.has(`${from} ${target} 301`)) critical.push(`Нет 301: ${from} → ${target}`);
   }
 }
 
@@ -104,16 +120,22 @@ if (!fs.existsSync(path.join(DIST, "favicon.ico")) && !fs.existsSync(path.join(D
 if (!fs.existsSync(path.join(DIST, "404.html")) && !fs.existsSync(path.join(DIST, "404/index.html"))) warnings.push("нет 404-страницы в dist");
 
 // --- sitemap vs dist ---
-const smPath = path.join(DIST, "sitemap-0.xml");
-if (!fs.existsSync(smPath)) critical.push("нет sitemap-0.xml");
-else {
-  const sm = fs.readFileSync(smPath, "utf8");
-  const smUrls = (sm.match(/<loc>([^<]*)<\/loc>/g) || []).map((x) => x.replace(/<\/?loc>/g, ""));
-  const htmlUrls = pages.filter((p) => !p.redirect && p.rel !== "" && p.rel !== "index.html").map((p) => `https://${DOMAIN}/${p.rel}`);
-  const missing = htmlUrls.filter((u) => !smUrls.includes(u));
-  if (missing.length > 0) critical.push(`sitemap не покрывает ${missing.length} страниц: ${missing.slice(0, 3).join(", ")}`);
-  if (smUrls.length > pages.length) warnings.push(`sitemap URLs (${smUrls.length}) больше страниц (${pages.length}) — проверь редиректы-страницы`);
-}
+const locations = (url) => {
+  const parsed = new URL(url, ORIGIN);
+  const file = path.join(DIST, parsed.pathname);
+  if (parsed.origin !== ORIGIN || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+    critical.push(`Карта сайта недоступна: ${url}`);
+    return [];
+  }
+  return [...fs.readFileSync(file, "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+};
+const sitemap = ORIGIN + "/sitemap-index.xml";
+const smUrls = locations(sitemap).flatMap(locations);
+const actual = new Set(smUrls);
+const expected = new Set([...paths].map((p) => ORIGIN + p));
+if (actual.size !== smUrls.length) critical.push("В sitemap дубли URL");
+for (const u of expected) if (!actual.has(u)) critical.push(`Нет в sitemap: ${u}`);
+for (const u of actual) if (!expected.has(u)) critical.push(`Лишний URL в sitemap: ${u}`);
 
 // --- robots.txt ---
 const robotsPath = path.join(DIST, "robots.txt");
@@ -121,31 +143,30 @@ if (!fs.existsSync(robotsPath)) critical.push("нет robots.txt");
 else {
   const r = fs.readFileSync(robotsPath, "utf8");
   if (/Disallow: \//.test(r)) critical.push("robots.txt ЗАКРЫВАЕТ сайт целиком (превью-режим?)");
-  if (!r.includes("Sitemap:")) warnings.push("robots.txt без Sitemap-строки");
+  if (!r.split(/\r?\n/).includes(`Sitemap: ${sitemap}`)) critical.push("robots.txt: неверная ссылка на sitemap");
 }
 
-// --- trailing slash внутренних ссылок (выборка) ---
-const sample = pages.filter((p) => p.rel.startsWith("app/")).slice(0, 200);
-for (const { rel, html } of sample) {
-  const bad = (html.match(/href="(\/(?:app|category|top|compare|articles)\/[^"\/]*)"/g) || []).filter((x) => !x.endsWith('/"'));
-  if (bad.length > 0) { warnings.push(`${rel}: внутренние ссылки без trailing slash (${bad.length} шт): ${bad[0]}`); break; }
-}
-
-// --- внутренние ссылки: страницы без входящих ссылок (orphans, кроме известных) ---
-const inLinks = new Map();
-for (const { rel, html } of pages) {
-  for (const m of html.matchAll(/href="(\/(?:app|top|compare|alternatives|category|articles)\/[^"\/]+\/)"/g)) {
-    const k = m[1];
-    inLinks.set(k, (inLinks.get(k) || 0) + 1);
+// Follow ordinary HTML links from the home page. Ignore self-links and legacy redirects.
+const outgoing = new Map();
+for (const { rel, html } of contentPages) {
+  const source = "/" + rel;
+  const links = new Set();
+  for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
+    const target = new URL(href, ORIGIN + source);
+    if (target.origin !== ORIGIN || target.pathname === source) continue;
+    if (paths.has(target.pathname)) links.add(target.pathname);
+    else if (!fs.statSync(path.join(DIST, target.pathname), { throwIfNoEntry: false })?.isFile()) {
+      critical.push(`${source}: битая или неканоническая ссылка ${href}`);
+    }
   }
+  outgoing.set(source, links);
 }
-const orphans = [];
-for (const { rel } of pages) {
-  const url = `/${rel}`;
-  if (rel === "" ) continue;
-  if (!inLinks.has(url) && rel !== "404/") orphans.push(url);
+const reached = new Set(["/"]);
+for (const page of reached) {
+  for (const dest of outgoing.get(page) ?? []) reached.add(dest);
 }
-if (orphans.length > 0) warnings.push(`страниц без внутренних входящих ссылок: ${orphans.length}: ${orphans.slice(0, 6).join(", ")}`);
+const orphans = [...paths].filter((p) => !reached.has(p));
+if (orphans.length) warnings.push(`Недоступны с главной: ${orphans.length}: ${orphans.slice(0, 6).join(", ")}`);
 
 // --- og:image наличие на топах и приложениях ---
 for (const { rel, html } of pages) {
@@ -154,6 +175,9 @@ for (const { rel, html } of pages) {
 
 const report = {
   pages: pages.length,
+  canonicalPages: paths.size,
+  sitemapUrls: smUrls.length,
+  redirects: pages.length - paths.size,
   criticalCount: critical.length,
   warningCount: warnings.length,
   uniqueTitles: titleMap.size,

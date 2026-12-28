@@ -1,76 +1,37 @@
 ---
-title: "Multi-Currency Accounting for Relocants: Managing Money Across Several Countries"
-description: "A practical guide: accounts in two or three currencies, conversion rates, transfer fees, and apps that can bring a multi-currency history together without confusion."
+title: "How to Track Spending Across Currencies After Moving Abroad"
+description: "Record a transfer between two currencies, separate exchange fees from spending and explain why a balance changes even when you make no purchases."
 date: "2026-11-07"
+updated: "2026-12-29"
 keywords: ["multi-currency accounting", "expat finances", "accounting in two currencies", "multi-currency app", "relocation finances"]
 ---
 
-After a move, money splits into three layers: a salary in your new country's currency, savings in the old one, and rent paid sometimes here, sometimes there. Two banks, two cards, cash in an envelope — and no single number for "how much do I have?"
+Your old bank debits $1,005. Your new account receives €920. A budget app records a large purchase in one country and a paycheck in the other. The balances look right, yet the monthly report is wrong. The missing detail is that you own both accounts.
 
-## Base currency: how to choose it and why you can't change it retroactively
+## Enter both sides of the transfer
 
-The base currency is what you sum everything else in. The rule: pick the currency of your future expenses, not your past income. Test yourself: what will your big obligations be in three to five years — rent, school, taxes, a mortgage? Planning to stay, take the new country's currency; keeping a return open, take the more predictable of your two.
+Consider a hypothetical quote of €0.92 per dollar with a $5 fee charged separately. Keep the two account balances in their original currencies and choose a reporting currency for the combined view.
 
-You can't change it retroactively: the app recalculates the whole history under new rules, and a "two-year" report becomes a mix of two incomparable scales — you can't tell "spent more" from "the rate went up." If a change is needed, fix a transition date: old reports stay in the old currency, new ones start from scratch.
+| Statement entry | Amount | How to record it |
+| --- | ---: | --- |
+| Outgoing principal | −$1,000 | Transfer from the dollar account |
+| Incoming principal | +€920 | Linked transfer into the euro account |
+| Provider fee | −$5 | Fee paid from the dollar account |
 
-## Conversion rates: transaction date or report date
+The amount converted was $1,000. The full cost was $1,005. If the statement combines them, split the debit once. Recording a second fee on top of $1,005 would overstate the debit by $5.
 
-An example. You bought a laptop for $1,200 in January at a rate of 100 — that's 120,000. In March the rate dropped to 92: at the report-date rate, the same laptop "costs" 110,400. That's 9,600 on one purchase.
+For a real payment, save the quote, the amount actually debited and the amount received. For example, [Wise](/app/wise/) shows the fee and recipient amount on its <a href="https://wise.com/gb/pricing/send-money" rel="nofollow noopener">UK transfer pricing page</a>. Compare offers for the same total debit and payout currency. A provider can quote a different rate even when the stated fee is lower.
 
-Both approaches are valid:
+## Why the total changes on a quiet day
 
-- **Expenses and income** — at the transaction-date rate: what the purchase cost back then.
-- **Balances and net worth** — at the report-date rate: what everything is worth today.
+Assume you still hold the whole €920. At €0.92 per dollar, the dollar value is $1,000. If the reporting rate moves to €0.95 per dollar, the same balance displays as $968.42. That $31.58 change in the dollar view came from the exchange rate. You still have €920 available.
 
-Keep the gap between the two — the exchange revaluation — as a separate line, not inside expenses: a euro account can "get cheaper" in your base currency without money moving, and mixed with spending that produces a fake overspend. Also, bank and official rates diverge by 1–3% — pick one source and stick to it, or months aren't comparable.
+Check whether the app updates the value of today’s balances, recalculates past purchases, or does both. To test it, save a sample purchase with a known rate, change the reporting rate in a test budget and reopen the earlier month.
 
-## Hidden fees on cross-border transfers
+## Three checks before switching apps
 
-A transfer rarely costs "one number":
+1. **Transfers.** Can you specify the exact amount received and a separate charge, even if the transfer settles a day later?
+2. **Card payments.** Can you keep the original receipt amount and the final amount on your statement together, including any refund?
+3. **Export.** Does the file preserve both currency codes, both amounts and a way to match the two sides of the transfer?
 
-- **Sending fee** on SWIFT — usually €15–40, plus correspondent banks adding €10–25, and the receiving bank may charge for crediting.
-- **Conversion spread.** Banks often convert through the dollar twice, losing 1.5–3% per exchange — it never shows as a "fee" on the receipt; it's just eaten.
-
-Hence the two-amounts rule: you sent €5,000, €4,955 arrived, and that €45 is the real price. Record it in a "transfer fees" category — over a year it adds up to €200–400.
-
-And a structural rule: a transfer between your own accounts is not an expense but an internal movement. If expenses jumped after a "Europe → home" transfer, the accounting is set up wrong.
-
-## Multi-currency apps: mobile trackers and desktop systems
-
-### Mobile trackers
-
-For fast entry, look at trackers with full multi-currency support — [CoinKeeper](/app/coinkeeper-2/), for example, keeps accounts in different currencies. Check that the rate is fixed at the transaction, not merely recalculated "at the current rate" — or the previous section won't work.
-
-### Desktop and self-hosted
-
-- **[Money Manager Ex](/app/money-manager-ex/)** — free and open source: accounts in different currencies, data encrypted and stored locally.
-- **[hledger](/app/hledger/)** — double-entry accounting in a plain text file: any currencies, balances with one command, the rate right in the entry. Steeper learning curve, but the file outlives any service.
-- **[Firefly III](/app/firefly-iii/)** — self-hosted manager storing transactions in different currencies; runs on your own server.
-
-### Accounting without bank connections
-
-A relocant often has bank connections in neither country — and no wish to hand them over anyway. Then offline accounting with manual entry works: [GnuCash](/app/gnucash/), for instance, keeps multi-currency accounts and runs offline, with rates you set yourself.
-
-Separately, [Wise](/app/wise/): local account details and mid-market exchange in 40+ currencies. It doesn't replace accounting, but it's one more account, with a transparent fee instead of a spread.
-
-## Cards and accounts from several countries in one system
-
-Three techniques that turn a zoo of accounts into a readable system:
-
-- **Name accounts by role, not by bank:** "Everyday spending (EUR)", "Reserve (USD)", "Back home". A bank name means nothing in a year; a role always does.
-- **Create an "In transit" account.** A transfer takes 2–5 days; without it your report has a hole: money left one account, hasn't arrived in the other.
-- **Cash is an account too.** The envelope in your suitcase is an account in that currency, transactions recorded like any others. Part of a relocant's "lost" money lives here.
-
-Once a month, reconcile: app totals against bank balances and cash. Fifteen minutes that catch missed transactions and charges that aren't yours.
-
-## Reserves in different currencies: diversifying emergency funds
-
-A fund in one currency while living in two countries is an all-or-nothing bet. Three tiers work better:
-
-1. **Operational:** 3–6 months of expenses in your everyday currency. Liquidity beats yield — reachable within a day.
-2. **Buffer:** 6–12 months in another currency — a hedge against devaluation and a second relocation.
-3. **Long-term:** money you don't touch under any scenario.
-
-Two cautions. Diversification is not speculation: moving everything into the "profitable" currency after a spike means selling low and buying high. Fix the currency mix in advance and revisit it when plans change, not when the news does. And count your funds in the base currency: "€5,000" is both 400,000 and 300,000 depending on the year, so the "enough for N months" plan is recalculated with every rate move.
-
-The order is simple: pick a base currency, set up accounts by role, fix rate rules and a fee category — then ten minutes of entry a week.
+Start with the [personal finance catalog](/category/personal-finance/) and compare one month of sample entries. For shared travel costs, agree on a [settlement currency for the group](/articles/expense-splitting-with-friends/) separately.

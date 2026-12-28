@@ -5,10 +5,11 @@
  * Проверяет data-site/tops-v3-drafts/*.json: slug в базе и не discontinued,
  * order 5..25 без дубликатов, top3 = первые 3, apps покрывают order,
  * длины title/description/intro/faq/whyHere/strengths/lacked,
- * criteriaFeatures — валидные ключи FEATURE_LABELS, onbalance-гейт,
+ * criteriaFeatures — валидные ключи FEATURE_LABELS, обязательные функции и платформы,
  * top3-слаги = order[0..2].
  */
 import fs from "node:fs";
+import { isEligible } from "../site/src/data/ranking-criteria.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -86,16 +87,15 @@ for (const f of files) {
     if (pkg.order) for (const s of pkg.order) if (!appSlugs.has(s)) P.push(`нет apps-блока для ${s}`);
     if (new Set(pkg.apps.map((a) => a.slug)).size !== pkg.apps.length) P.push("дубликаты в apps");
   }
-  // onbalance-гейт (как в apply-tops-content)
-  const ob = bySlug.get("onbalance");
-  if (ob && ob.status !== "discontinued" && pkg.order && !pkg.order.includes("onbalance") && top) {
-    const feats = Array.isArray(pkg.criteriaFeatures) ? pkg.criteriaFeatures : (top.criteria.features || []);
-    const fitFeatures = feats.every((x) => Array.isArray(ob.features) && ob.features.includes(x));
-    const pm = pkg.pricingModel ?? top.criteria.pricingModel;
-    const fitPricing = pm ? ob.pricingModel === pm : true;
-    const cat = pkg.criteriaCategory ?? top.criteria.category;
-    const fitCategory = cat ? ob.category === cat : true;
-    if (fitFeatures && fitPricing && fitCategory) P.push("onbalance проходит критериям, но нет в order");
+  if (top && Array.isArray(pkg.order)) {
+    const required = {
+      features: pkg.criteriaFeatures ?? top.criteria.features,
+      anyPlatform: pkg.criteriaAnyPlatform ?? top.criteria.anyPlatform,
+    };
+    for (const slug of pkg.order) {
+      const app = bySlug.get(slug);
+      if (app && !isEligible(app, required)) P.push(`${slug} не проходит обязательные критерии или закрыт`);
+    }
   }
   if (pkg.lastUpdated !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(pkg.lastUpdated)) P.push("lastUpdated не дата");
   if (pkg.datePublished !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(pkg.datePublished)) P.push("datePublished не дата");

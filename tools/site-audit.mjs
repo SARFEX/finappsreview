@@ -92,26 +92,15 @@ for (const c of cats) {
   if (metaDescription(html).length < 20) problems.push(`${rel}: пустая meta description`);
 }
 
-// --- 3. целостность ссылок с главной и категорий ---
-const homeRel = "/";
-if (!pageExists(homeRel)) {
-  problems.push("нет главной страницы");
-} else {
-  const html = fs.readFileSync(pagePath(homeRel), "utf8");
-  checkLinks(html, "главная");
-}
-for (const c of cats) {
-  const rel = `/category/${c}`;
-  if (pageExists(rel)) {
-    checkLinks(fs.readFileSync(pagePath(rel), "utf8"), rel);
-  }
-}
-function checkLinks(html, where) {
-  const hrefs = [...html.matchAll(/href="(\/(?:app|category|compare|top|articles)\/[^"#]+)"/g)].map((m) =>
-    m[1].replace(/\/$/, ""),
-  );
-  for (const h of new Set(hrefs)) {
-    if (!pageExists(h)) problems.push(`битая ссылка на «${where}»: ${h}`);
+// --- 3. Проверка всех страниц, в том числе статей и альтернатив ---
+if (!pageExists("/")) problems.push("нет главной страницы");
+for (const file of fs.readdirSync(dist, { recursive: true })) {
+  if (!file.endsWith(".html")) continue;
+  const html = fs.readFileSync(path.join(dist, file), "utf8");
+  const targets = new Set([...html.matchAll(/<(?:a|img|script)\b[^>]*\b(?:href|src)="(\/(?!\/)[^"?#]*)/g)].map((m) => m[1]));
+  for (const target of targets) {
+    const resolved = target.endsWith("/") ? pagePath(target) : path.join(dist, target);
+    if (!fs.statSync(resolved, { throwIfNoEntry: false })?.isFile()) problems.push(`битая ссылка на «${file}»: ${target}`);
   }
 }
 
@@ -133,6 +122,7 @@ function checkList(file, buildRel) {
 }
 
 const compareStats = checkList("compare-pairs.json", (p) => `/compare/${p.aSlug}-vs-${p.bSlug}`);
+const alternativeStats = checkList("alternatives.json", (a) => `/alternatives/${a.urlKey}`);
 const topStats = checkList("tops.json", (t) => `/top/${t.slug}`);
 const expectArticles = fs.existsSync(path.join(dataSite, "expect-articles.flag"));
 const articleStats = expectArticles
@@ -167,6 +157,7 @@ const summary = {
   categories: cats.length,
   compare: compareStats,
   top: topStats,
+  alternatives: alternativeStats,
   articles: articleStats,
   problems,
   warnings,
@@ -178,6 +169,7 @@ console.log(JSON.stringify({
   appPages: appPages.length,
   compare: compareStats,
   top: topStats,
+  alternatives: alternativeStats,
   articles: articleStats,
 }));
 for (const p of problems) console.error("PROBLEM: " + p);

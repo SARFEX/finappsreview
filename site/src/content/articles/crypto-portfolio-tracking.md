@@ -1,67 +1,37 @@
 ---
-title: "How to keep track of a crypto portfolio: trackers, wallets, and trade imports"
-description: "Ways to pull all your crypto into one report: portfolio trackers with exchange API connections, non-custodial wallets, self-hosted analytics, and preparing your data for taxes."
+title: "How to Track a Crypto Portfolio Across Wallets and Exchanges"
+description: "Reconcile an exchange withdrawal with a wallet deposit, identify a duplicate CSV import and check fees before relying on a portfolio total."
 date: "2026-11-07"
+updated: "2026-12-29"
 keywords: ["crypto portfolio tracking","crypto portfolio tracker","portfolio tracker crypto","cryptocurrency accounting","crypto portfolio app"]
 ---
 
-A crypto portfolio rarely lives in one place: part on exchanges, part in a non-custodial wallet, part in a DeFi protocol, something bought for cash that never showed up anywhere. Tracking cryptocurrency is a data-aggregation problem; the [crypto category](/category/crypto/) collects the tools, and there are three approaches: a cloud tracker with automatic connections, the wallet as source of truth, and local analytics on your own hardware.
+An exchange shows a withdrawal of 0.400 units. A wallet shows a deposit of 0.398. A tracker labels the first as a sale and the second as income. Before you trust the gain on the dashboard, find out whether those two entries describe one transfer.
 
-## The fragmentation problem: exchanges, wallets, DeFi, and off-chain trades
+## Follow one transfer across two accounts
 
-Four sources mean four formats and four blind spots:
+Suppose you hold 1.000 unit of an asset on an exchange and nothing in a wallet. You move part of it to your own wallet. In this example the exchange deducts a fee of 0.002 from the amount sent, in the same asset.
 
-- **Exchange accounts.** History comes via API or CSV export, in each exchange's own format and retention window.
-- **Non-custodial wallets.** Everything on-chain is visible from a public address.
-- **DeFi positions.** Pool liquidity or lending collateral isn't a "balance" but a share in a smart contract.
-- **Off-chain operations.** P2P purchases, service payments, transfers between your own addresses — no API knows them; unlabeled self-transfers get double-counted in the portfolio and the tax base.
+| Account | Before | Change | After |
+| --- | ---: | ---: | ---: |
+| Exchange | 1.000 | −0.400 | 0.600 |
+| Wallet | 0.000 | +0.398 | 0.398 |
+| Total units held | 1.000 | −0.002 | 0.998 |
 
-## Portfolio trackers: exchange API keys and the risk of them leaking
+Match the asset, network, transaction identifier and timestamps on both sides. Check the exchange statement to see whether it includes the fee in the amount debited. If the fee was paid separately in a different asset, reconcile that balance independently. A matching amount alone cannot identify the recipient.
 
-The fastest way to assemble one report is a tracker with automatic connections: [CoinStats](/app/coinstats/) aggregates 1,000+ exchanges, wallets, and DeFi protocols via API keys and public addresses; [Delta](/app/delta/) goes broader still — crypto, stocks, and ETFs in one app, part of eToro since 2019.
+## Choose a way to import records
 
-Connection security comes down to a few rules:
+**CSV files** suit a one-time reconciliation. Save the original privately and note the first and last timestamp and time zone. Before appending another file, check its first row against the last imported trade. Some exports include both ends of a date range.
 
-- **Read-only only.** No trading or withdrawal rights: a leaked key exposes your history but can't move your assets.
-- **Short lifespan.** IP restrictions, rotation every few months; a key issued "forever" is a password you've forgotten.
-- **Know where the key lives.** In a cloud tracker, keys sit on the service's servers — your history's safety depends on someone else's infrastructure.
+**Exchange connections** can bring in later activity automatically. Check which history the connection returns and whether it covers deposits, fees and withdrawals as well as trades. For a tracker, limit access to the read permissions it needs. Never grant trading or withdrawal permissions to display a balance. See <a href="https://support.kraken.com/articles/api-key-security" rel="nofollow noopener">Kraken’s guidance on API permissions</a> for one exchange’s controls.
 
-A tracker is a business too: Accointing, after a couple of resales, shut down on January 31, 2024; users migrated to Blockpit, exporting history to XLS. A cloud history lives as long as the service — check export options early.
+**Public wallet addresses** can help track activity on supported networks. They cannot tell you what price you paid on an exchange before moving assets to that wallet. Sharing several addresses with one service can also associate them with the same account. A tracker should never need your wallet recovery phrase to display public transactions.
 
-## Non-custodial wallets as the source of truth
+## Diagnose the discrepancy before changing the records
 
-The wallet is the only place you physically hold the keys, so its data is the most trustworthy. Many wallets go beyond a plain balance: [Zerion](/app/zerion/) indexes assets, NFTs, DeFi positions, and transaction history by address — even addresses that aren't yours; [Ledger Wallet](/app/ledger-live-2/) builds a portfolio across dozens of networks alongside the hardware wallet.
+- **0.600 units shown.** Check whether the wallet address and network are included and whether the deposit has appeared.
+- **1.396 units shown.** Search for two copies of the 0.398 deposit, perhaps one imported manually and one through an automatic connection.
+- **0.998 units shown but the gain looks wrong.** Trace the original purchase back to the exchange. A current balance can match even when acquisition history is missing.
 
-A wallet sees honestly everything on-chain for your addresses, rewards and swaps included. What it doesn't know:
-
-- exchange balances and trades — those live off the blockchain;
-- the cost basis of purchases from another venue — trade-date prices must be pulled in separately;
-- links between your own addresses: a transfer from wallet A to B looks like a sale to an outsider.
-
-So the wallet is the source of truth about *what you own*, not *how much you've earned*.
-
-## Self-hosted analytics for privacy-minded users
-
-Whoever won't hand API keys to a cloud should track locally. [rotki](/app/rotki/) is an open-source desktop app (AGPLv3): it connects exchanges, wallets, and blockchains, stores data encrypted on your device, and produces profit-and-loss reports fit for tax accounting. The base version is free; higher limits cost from €25 a month. History stays yours even if the project shuts down.
-
-A separate niche is off-chain operations that appear in no API: a cash purchase, a payment to a freelancer, a transfer between your own accounts. They fit best where you keep the rest of your budget — an offline-first app with no external integrations such as [onbalance](/app/onbalance/): several currencies including cryptocurrencies, works offline. Not a tracker replacement — just where manual trades don't get lost.
-
-## Staking, farming, and derivatives: income beyond spot
-
-Spot is the easy part. Everything else surfaces at tax time:
-
-- **Staking.** Each payout is a transaction with a date and a value; two or three positions mean hundreds of lines a year. Ledger Wallet warns rewards through its built-in providers aren't guaranteed — reconcile them by hand.
-- **Liquidity pools and farming.** Pool entry and exit, accumulated fees, impermanent loss: "exited the position" isn't "sold," and classification depends on the jurisdiction.
-- **Derivatives.** Funding, liquidations, expirations — flows that don't exist in spot history.
-
-Awaken automates this, classifying swaps, staking, liquidity pools, yield farming, and NFT sales, with FIFO/LIFO/HIFO and average cost — the user's job is not to lose the data stream.
-
-## Preparing your trade history for tax calculations ahead of time
-
-Crypto tax calculations don't break on arithmetic; they break on holes in the history. Three steps before the year ends:
-
-1. **Gather every source into one service early.** [Koinly](/app/koinly/) imports from 800+ exchanges and wallets, generating reports for 100+ countries; CoinTracker covers 500+ integrations and reconciles form 1099-DA. Free tiers of both give tracking and a tax preview — pay last minute, but import the history months ahead.
-2. **Export a CSV from every venue and keep a copy.** An exchange can leave the market, cut API access, or paywall exports — and years of data go with it. A CSV copy under the 3-2-1 rule beats any loss.
-3. **Label internal transfers.** Matching self-transfers separates a real report from a doubled tax base: cloud services do it for you; in local tracking, rotki and your own hands.
-
-On pricing: Koinly's paid plans run $49–$179 per tax year; Blockpit sells a one-time license with country templates prepared with KPMG. Holes in the history first, the bill second — the worst order.
+Use these checks to compare [portfolio tools](/category/crypto/) with a small sample. If you also need a filing report, review the [separate guide to crypto tax calculations](/articles/crypto-taxes-how-to-calculate/). The balance check above counts units only and makes no assumption about tax treatment.

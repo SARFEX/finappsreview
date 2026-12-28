@@ -24,18 +24,17 @@
  * Внешние топы/подборки в скоре НЕ участвуют (риск продажности) — только
  * как источник кандидатов для ресёрчеров в workflow.
  *
- * Фильтр входа: status !== 'discontinued'; при заданном criteria.category —
- * совпадение категории; при заданном criteria.pricingModel — совпадение модели.
- * Для топов без категории — пересечение с criteria.features ≥ 1.
- *
- * Выход (≤20 кандидатов на топ: топ-16 по preScore + действующие order +
- * onbalance, если проходит критериям):
+ * Фильтр: обязательные функции и платформы, статус, категория и цена.
+ * Действующие позиции с подходящими функциями и платформами перепроверяем
+ * и за пределами целевой категории и цены.
+ * Выход (до 20 кандидатов на топ):
  *   data-site/tops-v3-candidates/<slug>.json — полные карточки кандидатов топа
  *   data-site/tops-v3-candidates-slim.json   — компактный индекс (slug/preScore)
  *
  * Параметры: --pool-size 16
  */
 import fs from "node:fs";
+import { isEligible } from "../site/src/data/ranking-criteria.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -132,17 +131,6 @@ function scoreApp(app, criteria) {
   return { preScore, breakdown, matched };
 }
 
-function onbalanceFits(top, ob) {
-  if (!ob || ob.status === "discontinued") return false;
-  const feats = Array.isArray(top.criteria.features) ? top.criteria.features : [];
-  const fitFeatures = feats.every((f) => Array.isArray(ob.features) && ob.features.includes(f));
-  const pm = top.criteria.pricingModel;
-  const fitPricing = pm ? ob.pricingModel === pm : true;
-  const cat = top.criteria.category;
-  const fitCategory = cat ? ob.category === cat : true;
-  return fitFeatures && fitPricing && fitCategory;
-}
-
 function card(app, matched) {
   const desc = (app.descriptionShort || "").replace(/\s+/g, " ").trim();
   return {
@@ -166,22 +154,14 @@ function card(app, matched) {
 }
 
 const bySlug = new Map(apps.map((a) => [a.slug, a]));
-const onbalance = bySlug.get("onbalance");
 
 const result = tops.map((top) => {
   const criteria = top.criteria || {};
-  const feats = Array.isArray(criteria.features) ? criteria.features : [];
-
-  const eligible = apps.filter((a) => {
-    if (a.status === "discontinued") return false;
-    if (criteria.category && a.category !== criteria.category) return false;
-    if (criteria.pricingModel && a.pricingModel !== criteria.pricingModel) return false;
-    if (!criteria.category) {
-      const appFeats = Array.isArray(a.features) ? a.features : [];
-      if (feats.length > 0 && !feats.some((f) => appFeats.includes(f))) return false;
-    }
-    return true;
-  });
+  const eligible = apps.filter((a) =>
+    isEligible(a, criteria)
+    && (!criteria.category || a.category === criteria.category)
+    && (!criteria.pricingModel || a.pricingModel === criteria.pricingModel),
+  );
 
   const scored = eligible.map((a) => {
     const { preScore, breakdown, matched } = scoreApp(a, criteria);
@@ -195,7 +175,7 @@ const result = tops.map((top) => {
   const push = (slug, matched, breakdown, preScore) => {
     if (seen.has(slug)) return;
     const a = bySlug.get(slug);
-    if (!a || a.status === "discontinued") return;
+    if (!a || !isEligible(a, criteria)) return;
     seen.add(slug);
     picked.push({ slug, preScore, breakdown, card: card(a, matched) });
   };
@@ -205,17 +185,6 @@ const result = tops.map((top) => {
     const s = scored.find((x) => x.a.slug === slug);
     push(slug, s ? s.matched : [], s ? s.breakdown : null, s ? s.preScore : null);
   }
-  const obFits = onbalanceFits(top, onbalance);
-  if (obFits) {
-    const s = scored.find((x) => x.a.slug === "onbalance");
-    const feats2 = Array.isArray(criteria.features) ? criteria.features : [];
-    push(
-      "onbalance",
-      onbalance && Array.isArray(onbalance.features) ? feats2.filter((f) => onbalance.features.includes(f)) : [],
-      s ? s.breakdown : null,
-      s ? s.preScore : null,
-    );
-  }
   // кандидатов без прескора (incumbent вне фильтров) ставим в конец списка
   picked.sort((x, y) => (y.preScore ?? -1) - (x.preScore ?? -1));
 
@@ -224,7 +193,6 @@ const result = tops.map((top) => {
     title: top.title,
     criteria: criteria,
     incumbents,
-    onbalanceFits: obFits,
     eligibleCount: eligible.length,
     candidates: picked.slice(0, 20),
   };
@@ -242,7 +210,6 @@ for (const r of result) {
         title: r.title,
         criteria: r.criteria,
         incumbents: r.incumbents,
-        onbalanceFits: r.onbalanceFits,
         eligibleCount: r.eligibleCount,
         candidates: r.candidates,
       },
@@ -254,13 +221,12 @@ for (const r of result) {
   slim.push({
     slug: r.slug,
     title: r.title,
-    onbalanceFits: r.onbalanceFits,
     incumbents: r.incumbents,
     candidates: r.candidates.map((c) => ({ slug: c.slug, preScore: c.preScore, breakdown: c.breakdown })),
   });
 }
 fs.writeFileSync(path.join(root, OUT_INDEX), JSON.stringify(slim, null, 1), "utf8");
 
-const totals = result.map((r) => `${r.slug}: ${r.candidates.length}/${r.eligibleCount}${r.onbalanceFits ? " (+ob)" : ""}`);
+const totals = result.map((r) => `${r.slug}: ${r.candidates.length}/${r.eligibleCount}`);
 console.log(JSON.stringify({ tops: result.length, outDir: OUT_DIR, index: OUT_INDEX }));
 console.log(totals.join("\n"));

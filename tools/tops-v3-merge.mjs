@@ -3,7 +3,7 @@
  * tops-v3-merge.mjs — мержит пул предотбора с кандидатами ресёрчеров.
  * Вход:  data-site/tops-v3-candidates-slim.json (детерминированный шортлист)
  *        data-site/tops-v3-research/<slug>.json  (кандидаты из внешних подборок)
- * Выход: data-site/tops-v3-pool/<slug>.json — {slug, title, onbalanceFits,
+ * Выход: data-site/tops-v3-pool/<slug>.json — {slug, title,
  *        incumbents, pool: [{slug, preScore, breakdown, source}]} (≤21 позиция)
  */
 import fs from "node:fs";
@@ -41,7 +41,7 @@ for (const t of slim) {
   fs.writeFileSync(
     path.join(outDir, `${t.slug}.json`),
     JSON.stringify(
-      { slug: t.slug, title: t.title, onbalanceFits: t.onbalanceFits, incumbents: t.incumbents, pool },
+      { slug: t.slug, title: t.title, incumbents: t.incumbents, pool },
       null,
       1,
     ),

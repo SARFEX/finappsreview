@@ -1,62 +1,35 @@
 ---
 title: "Local or Cloud Storage: Where Should You Keep Your Financial Data?"
-description: "We compare three approaches — data stored only on your device, the developer's cloud, and self-hosted: the risks, the convenience, backups, and what happens when a service shuts down."
+description: "Follow a sample expense through a device change, an accidental deletion and a canceled subscription. Find out what a backup or export can restore."
 date: "2026-11-07"
+updated: "2026-12-29"
 keywords: ["local data storage", "offline finance app", "self-hosted finance", "financial data security", "cloud finance risks"]
 ---
 
-Where do your expenses end up when you log them? Two trackers with identical interfaces can store data on your phone, on the developer's servers, or in a git repository. That shapes more than privacy: it decides what happens to your history three years out — and when the service shuts down.
+Imagine replacing your phone on the last day of the month. Your balance reappears after sign-in, but your receipt photos and the split between household and business expenses are missing. Those details are worth checking before you commit to an app.
 
-## Three storage models: local, cloud, both
+## Find the working copy
 
-- **Local.** The database lives in a file on your device; the network matters about as much as it does to a calculator. [GnuCash](/app/gnucash/), released in 1998, keeps its books entirely in local files; [hledger](/app/hledger/) stores transactions in a text file you can put under git. The developer can't sell your data, lose it, or hand it over on request.
-- **Cloud.** Your device is just an interface, and every entry goes to the company's servers. [CountAbout](/app/countabout/) states openly that data is stored in the developer's cloud. Upside: access from any device. Downside: dependence on someone else's infrastructure and decisions.
-- **Both.** The database is local by default, sync is opt-in. [Actual Budget](/app/actual-budget/) keeps the budget on your device and encrypts sync end-to-end; [Monefy](/app/monefy/) works offline and syncs through your own Google Drive or Dropbox, not the developer's servers.
+| Setup | Where to look | What to check before switching devices |
+| --- | --- | --- |
+| Local file | The folder you chose for the budget | Can you restore the file and its attachments on another device? |
+| Hosted account | The provider’s app or website | Which history can you download if you cancel? |
+| Local copy with sync | The device and the selected sync service | What happens to edits made while offline? |
+| Self-hosted service | The server you operate and any local copies | Who backs up the server and when was a restore last tested? |
 
-### A two-minute check
+Some apps fit several rows. [hledger](/app/hledger/) uses a <a href="https://hledger.org/" rel="nofollow noopener">plain-text journal</a>. A journal on a laptop and a journal in a synchronized folder have different sharing risks. Keep personal statements and budget files out of public repositories and shared work folders.
 
-Turn on airplane mode: if the app keeps working, some data is definitely local. Then look for export: if you can't dump a CSV or a database file, the history belongs to the service, not you.
+[Actual Budget](/app/actual-budget/) stores a local copy and can sync changes to a server. Its <a href="https://actualbudget.org/docs/getting-started/sync/" rel="nofollow noopener">documentation</a> describes optional protection for synced budgets. Check the [recovery requirements](/articles/e2e-encryption-in-finance-apps/) before discarding an old device.
 
-## The risks of the cloud
+## Test a restore with a disposable budget
 
-- **Leaks.** Your spending history is a detailed map of your life: where you get treatment, who you send money to, what you do on Fridays. It interests more people than just attackers, and cloud security is entirely its owner's problem.
-- **Monetization.** A free service has to earn money somehow, and the model can change: ads, "analytics" partnerships, sharing statistics. The terms may already allow it — reread the third-party data clause.
-- **Shutdown.** The cautionary tale is Mint: the largest personal finance service in the US, owned by Intuit, shut down in 2024, and millions of users had to migrate. Some managed to export their history; others didn't.
-- **New owners or new terms.** The startup gets acquired, pricing gets reworked, features get cut for a subscription. Nobody to appeal to: moving without an export means starting over.
+1. Create a test account with $200. Add one $30 purchase split into $20 for groceries and $10 for household supplies. Attach a blank test receipt and add a recurring reminder.
+2. Save the app’s backup and a CSV export if it offers both. Keep a separate copy in a private location you can still reach if the device fails.
+3. Restore the backup in a separate test profile. Check the $170 balance, both categories, the attachment and the reminder. Avoid importing a test backup into your live budget.
+4. Open the export separately. Record what you could move to a different app. A CSV with one $30 row may be enough for a spending report while losing the category split.
 
-## The risks of local storage: no backup, no data
+## When sync and backup differ
 
-The flip side of control is responsibility. A local file can't be "restored with a call to support": if your phone drowns, the history goes with it. The minimum worth doing:
+Sync can carry a mistaken deletion to every device. In the test profile, check for a trash folder, older versions or a dated backup. Find out how long the service keeps them. For a household budget, also check who can restore a version and whether other members can still see the history after leaving the group.
 
-- automatic export: dump a CSV or database file to your own cloud drive weekly;
-- for text formats (hledger, Beancount), a git repository: change history plus a free copy on GitHub or GitLab;
-- the 3-2-1 rule: three copies, two types of media, one outside your home;
-- disk encryption (FileVault, BitLocker): a file with your complete financial history on a stolen laptop is worse than any cloud breach.
-
-Five minutes a month against three lost years — the trade is obvious.
-
-## End-to-end encryption: when the developer really can't read your data
-
-Ordinary encryption protects the channel and the disks, but the service holds a key: in a breach, through an error, or under a court order, the contents can be read. With end-to-end encryption (E2EE), the key exists only on your side: the server holds ciphertext useless without your passphrase. Honest E2EE looks like this:
-
-- the passphrase is required on sign-in from a new device and can't be recovered "via SMS" or email — otherwise there's a back door;
-- losing the passphrase means losing the data: inconvenient, but that's what no escape hatch looks like;
-- the mechanics are documented in a whitepaper or verifiable in the source code.
-
-Among verifiable examples: Actual Budget encrypts budget sync end-to-end, and onbalance stores data on the device and syncs it with end-to-end encryption — per the developer, no one can read it, including their team. A service promising both "complete privacy" and "recovery via SMS" is making at most one true statement.
-
-## Self-hosted and open source: total control, at the price of maintenance
-
-The logical endpoint of local storage is your own server. [Firefly III](/app/firefly-iii/) (AGPL-3.0, in development since 2014) installs via Docker on a home NAS or VPS and keeps everything in your own database; LedgerSMB covers small-business accounting. Actual Budget can go on your own sync server, or managed hosting at roughly $1.5 a month.
-
-What you get: independence from any provider, direct access to the database, and — thanks to the open-source license — survivability: if the company folds, the code goes into a fork. What you pay: security updates, backups, HTTPS, external access. A server untouched for two years isn't "full control" — it's a hole holding your finances.
-
-## Hybrid setups: a local-first app with optional sync
-
-The practical compromise is the local-first pattern: the database on the device, full offline operation, sync as an option.
-
-- **[Buckets](/app/buckets-2/)** stores budgets locally and syncs through a self-hostable relay server; one-time $64 license, no subscription.
-- **Actual Budget**: your data, your server, bank import optional.
-- **[onbalance](/app/onbalance/)**: offline-first cash-flow planning with no bank connections, and end-to-end encrypted sync.
-
-The short version: decide what matters more — zero maintenance (a cloud with honest E2EE and export) or full control (local-first or self-hosted, with backup discipline). Exactly one option is bad: a cloud with no export, where years of history depend on someone else's business plan.
+If you only want to avoid connecting a bank, [manual-entry apps](/articles/best-apps-without-bank-sync/) offer more storage options than you might expect.

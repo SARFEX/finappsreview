@@ -1,71 +1,46 @@
 ---
 title: "Invoices for Freelancers: How to Pick an Invoicing Service"
-description: "What actually matters in an invoicing service for a solo professional: templates and currency, payment reminders, getting paid via a link, and time tracking that turns hours into an invoice."
+description: "Test an invoicing app with a sample client, a timesheet and a partial payment. Compare card fees, plan limits and the amount that reaches your account."
 date: "2026-11-07"
+updated: "2026-12-29"
 keywords: ["invoicing service","freelance invoicing","invoice for freelancers","time tracking and invoicing","accept client payments"]
 ---
 
-An invoice is a freelancer's main accounting document — and the thing most likely to slow down your money: companies won't pay without a number, date, and details. The catalog lists 148 invoicing services out of 2,216 apps, all gathered in the [invoicing category](/category/invoicing/). Below, five filters separate a working tool from a storefront.
+A good way to compare [invoicing services](/category/invoicing/) is to send yourself a draft invoice. Use a test client and no real payment details. Look at the PDF your client receives, then follow the payment back to the amount you expect to see in your bank account.
 
-## When an invoice is mandatory: companies and foreign clients
+## Check the invoice your client will receive
 
-A private individual usually doesn't need one — a contract and a transfer will do. It becomes mandatory when a company pays you: accountants need a document, without one the payment sits in approval limbo. A foreign client adds three requirements:
+Ask the client which company name, billing address, purchase order number and payment terms belong on the invoice. The person approving the work and the person processing the invoice may need different details.
 
-- **The client's currency.** An invoice in EUR or USD, not a rough conversion.
-- **Tax fields that follow their rules.** VAT or GST, with the rate on a separate line — otherwise the invoice comes back for rework.
-- **Your full details.** Name, address, tax number.
+Invoice rules vary by jurisdiction and transaction. For example, the <a href="https://taxation-customs.ec.europa.eu/taxation/vat/vat-businesses/invoicing_en" rel="nofollow noopener">European Commission’s VAT invoicing guide</a> covers most business sales and some sales to consumers, along with exceptions and national requirements. Check which rules apply before setting a default tax rate.
 
-Special case: no legal entity, but the client needs an invoice from a company. Abillio issues VAT-compliant invoices from its own EU company for 5% of each payout; Xolo Go works through Estonian e-Residency for 5.9% per payment. Cheaper than opening a company at first, but the fee grows with turnover.
+- Set an invoice number, issue date and due date. Export a PDF and check that all three survive.
+- If you bill abroad, use the client’s currency. Check whether the app also records the exchange rate and the amount in your bookkeeping currency.
+- Add the tax identifiers and tax treatment your transaction requires. Try a second client with different settings to see whether the app saves them separately.
 
-## The baseline: templates, details, multi-currency, tax fields
+## Calculate the cost of getting paid
 
-### What even the cheapest service should do
+The fee for accepting a card can exceed the subscription price. For example, <a href="https://www.waveapps.com/pricing" rel="nofollow noopener">Wave’s US Starter pricing</a> lists 2.9% plus $0.60 for a standard credit card transaction. Other cards and plans can have different rates.
 
-- **A template with your details.** Enter your information once; an invoice then takes a minute.
-- **Recurring invoices.** A retainer or subscription should go out on its own.
-- **Multi-currency.** Invoice in the client's currency, keep your books in yours, rate as of the invoice date.
-- **Tax fields.** A configurable rate on a separate line.
+| Invoice | Percentage fee | Fixed fee | Total fee | Net payment |
+| --- | --- | --- | --- | --- |
+| $100 | $2.90 | $0.60 | $3.50 | $96.50 |
+| $2,000 | $58.00 | $0.60 | $58.60 | $1,941.40 |
 
-Test before you buy: draft an invoice in the client's currency with 20% tax and 14-day terms — missing tax fields or a single exchange rate show up before you pay.
+Ten $100 payments at this rate cost $35. One $1,000 payment costs $29.60. The $5.40 difference comes from paying the fixed fee nine extra times. Use the number of payments you actually receive when comparing [Wave](/app/wave/) with [Square Invoices](/app/square-invoices/) or another processor. Check minimum fees, currency conversion and payout delays separately.
 
-## Getting paid by link: the fee matters more than "free"
+## Turn a timesheet into a draft
 
-A "Pay" button in an email is the fastest path for the client, but "free" almost always means a fee on every payment — and the spread is wide. Per the catalog: [Square Invoices](/app/square-invoices/) charges about 2.9% + $0.30 for online card payments and 1% for ACH bank transfers, [Wave](/app/wave/) is 2.9% + $0.60, and Due is 2.7%.
+If you bill hourly, try [Paymo](/app/paymo/) or another [time tracking and invoicing tool](/top/top-freelance-invoicing-time-tracking/). Log 25 billable hours at $50 and one non-billable hour. The draft should total $1,250 before tax. Check that the non-billable hour stays in the project record and that a second invoice doesn't pick up the same time again.
 
-On a typical invoice: $100 at "2.9% + $0.60" costs $3.49 (an effective 3.5%), a transfer at 1% costs $1.00. On a large invoice the fixed fee barely shows ($2,000 → $58.60 versus $54 at Due); on small ones it bites hardest — card by link for small clients, transfer for large ones.
+For fixed-price projects, try invoicing a deposit and a final installment. Check whether each invoice shows what the client still owes.
 
-Before subscribing:
+## Test partial payments and reminders
 
-- **Where does the money land?** Into the provider's account first, then out to yours — check the timeline and cost. Cards settle in 1–3 business days; transfers take longer.
-- **Can you accept payment outside the built-in provider?** If every payment goes through the service's acquirer, you pay its fee forever.
+Record a $400 payment against a $1,250 invoice. The next reminder should request $850. Mark the remainder paid and confirm the reminders stop. If a client pays by bank transfer, make sure you can record it without charging the client again.
 
-Don't confuse acceptance with bookkeeping: a link solves "how do I get the money." Tracked manually, an incoming payment is one line with a date and the forecast stays honest.
+## Check your busiest month against the plan limits
 
-## Hours into invoices: when a tracker matters more than templates
+Count clients, invoices, recurring schedules and people who need access. A plan with room for five clients may still be too small if you send each client several invoices. Compare the limits on [Fakturownia](/app/fakturownia/), [FreshBooks](/app/freshbooks/) or [Invoice Ninja](/app/invoice-ninja/) against your own numbers.
 
-For hourly work, a "time tracker → invoice" pipeline saves an hour of arithmetic a week. In [Harvest](/app/harvest/), the tracker is free for 1 user and 2 projects, then $9 per user per month; tracked hours become an invoice at billable rates, paid via Stripe and PayPal. Toggl Track works the same way (Starter is $9 per user), and Paymo covers tasks, time, and invoicing. Twenty-five hours at $50 become a $1,250 invoice broken down by task.
-
-On fixed-price work a paid tracker is overkill, but monthly timesheets still show a project's real cost.
-
-## Reminders: let the service nag, not you
-
-Late payment is the norm: many companies pay only after the second email. Look at the reminders block, not template design:
-
-- an automatic reminder a few days before the due date;
-- an email on overdue, then repeats at a set interval;
-- a late-fee field — if your contract specifies one.
-
-Service reminders are impersonal and land softer. Most services handle the basics: Billomat builds payment reminders into its plans, Blinksale into the base feature set. A "sent to paid" report shows which clients need new terms: 50% upfront or a shorter deadline.
-
-## Free plans: how invoicing services actually make money
-
-Free in invoicing is rarely a gift — usually limits that surface by month two or three:
-
-- **Invoice limits.** [Fakturownia](/app/fakturownia/) allows 3 invoices per month, Zervant 5 clients and 5 invoices, Bookipi around 3 per 30 days. A "5 invoices" cap burns through in two weeks.
-- **Stripped-down payment acceptance.** Invoicely's free tier offers PayPal only, up to 5 invoices and 3 clients per month.
-- **The service's branding on your invoice.** Removing someone else's logo takes a subscription — on a client-facing document, that's not a detail.
-- **A cut of every payment.** Square Invoices isn't free out of generosity: it earns the fee on every online payment. Fair if you take cards anyway — not a zero price.
-
-Exceptions: [Invoice Ninja](/app/invoice-ninja/) self-hosts free on your own server with no limits (open source), and [TopTracker](/app/toptracker/) from Toptal is free — timesheets and invoices. For most, a free plan covers about 10 invoices a month; beyond that, a paid one — from $7 at Invoice Simple to $23 at [FreshBooks](/app/freshbooks/) Lite — costs less than an hour of your work.
-
-The order: write down how and in what currency your clients pay; check tax fields and multi-currency on a draft invoice; calculate the fee on your average invoice; confirm reminders run on their own. Price is the last filter, not the first.
+Before importing live records, export your test invoice, client list and payment history. Make sure the files contain the dates, currency, fees and outstanding amount you would need to move to a different service.

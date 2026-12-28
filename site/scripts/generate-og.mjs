@@ -3,9 +3,8 @@
 // site/public/og/<slug>.png; шаблон топа ссылается на них через og:image,
 // twitter:image и twitter:card summary_large_image (см. BaseLayout.astro).
 //
-// Запускается автоматически перед сборкой (npm run build). sharp — транзитивная
-// зависимость astro (libvips с librsvg/pango), текст рендерится без сторонних
-// шрифтов: используется системный fallback DejaVu Sans.
+// Запускается автоматически перед сборкой (npm run build). sharp рендерит
+// SVG с системным шрифтом DejaVu Sans.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -65,15 +64,18 @@ function svgFor(top) {
   const lineTsps = lines
     .map((l, i) => `<tspan x="${MARGIN}" dy="${i === 0 ? 0 : lineHeight}">${escapeXml(l)}</tspan>`)
     .join('');
-  const updated = top.lastUpdated ? `Reviewed ${top.lastUpdated}` : 'Independent finance app catalog';
+  const details = [
+    top.order?.length && `${top.order.length} apps ranked`,
+    top.lastUpdated && `Updated ${top.lastUpdated}`,
+  ].filter(Boolean).join(' · ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
   <rect width="${W}" height="${H}" fill="#0F172A"/>
   <rect x="0" y="0" width="${W}" height="10" fill="#38BDF8"/>
   <text x="${MARGIN}" y="120" font-family="${FONT}" font-size="40" font-weight="700" fill="#38BDF8">FinAppsReview</text>
-  <text x="${MARGIN}" y="172" font-family="${FONT}" font-size="26" fill="#94A3B8">Top · offline and online finance apps</text>
+  <text x="${MARGIN}" y="172" font-family="${FONT}" font-size="26" fill="#94A3B8">Finance app rankings</text>
   <text x="${MARGIN}" y="${titleY}" font-family="${FONT}" font-size="${size}" font-weight="700" fill="#F8FAFC">${lineTsps}</text>
   <rect x="${MARGIN}" y="${titleY + titleBlockH + 18}" width="120" height="6" fill="#38BDF8"/>
-  <text x="${MARGIN}" y="${H - 72}" font-family="${FONT}" font-size="26" fill="#94A3B8">${escapeXml(updated)} · manual-entry, privacy-first picks</text>
+  <text x="${MARGIN}" y="${H - 72}" font-family="${FONT}" font-size="26" fill="#94A3B8">${escapeXml(details)}</text>
 </svg>`;
 }
 

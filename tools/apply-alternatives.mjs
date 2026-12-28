@@ -10,8 +10,6 @@
  *  - target из data-site/alternatives-targets.json, urlKey уникален и в [a-z0-9-];
  *  - alternatives: 6..12 slug'ов живой базы, без targetSlug, без дубликатов;
  *  - blurb ≥ 60 символов, bestFor ≥ 15; title 15..70; description 70..170; intro ≥ 200;
- *  - onbalance: для «личных» целей (карточка цели в budgeting/personal-finance или
- *    Mint) обязан быть среди альтернатив;
  *  - faq 3..6 (q ≥ 15, a ≥ 40), если задан.
  */
 import fs from "node:fs";
@@ -71,13 +69,6 @@ for (const f of files) {
       if (!item.q || item.q.length < 15) problems.push(`${tag}: вопрос faq слишком короткий`);
       if (!item.a || item.a.length < 40) problems.push(`${tag}: ответ faq слишком короткий`);
     }
-  }
-  // onbalance обязан быть среди альтернатив «личных» целей
-  const ob = bySlug.get("onbalance");
-  const targetCard = pkg.targetSlug ? bySlug.get(pkg.targetSlug) : null;
-  const personalTarget = (targetCard && ["budgeting", "personal-finance"].includes(targetCard.category || "")) || pkg.targetName === "Mint";
-  if (ob && ob.status !== "discontinued" && personalTarget && !slugs.includes("onbalance")) {
-    problems.push(`${tag}: цель — личные финансы/бюджетинг, onbalance (бесплатный офлайн-трекер) должен быть среди альтернатив на честном месте`);
   }
   if (problems.some((p) => p.startsWith(`${tag}:`))) continue;
   applied.push(tag);

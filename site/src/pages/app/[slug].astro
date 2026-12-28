@@ -2,13 +2,14 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import logosManifest from '../../data/logos.json';
 import opinionsData from '../../data/opinions.json';
-import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
+import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS, STATUS_LABELS } from '../../data/categories';
 import { APP_GUIDES } from '../../data/article-guides';
-import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT, SITE } from '../../data/site-config';
+import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT } from '../../data/site-config';
 import { getSimilarApps } from '../../data/related';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
-import { getComparePairs, getTops, matchesCriteria } from '../../data/curated';
+import { getComparePairs, getTops } from '../../data/curated';
+import { matchesCriteria } from '../../data/ranking-criteria.mjs';
 
 export function getStaticPaths() {
   // Дизамбигуация <title>: у 15 имён в каталоге по два разных продукта, и без
@@ -69,10 +70,16 @@ const USER_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColo
 const CAL_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/></svg>";
 const MSG_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>";
 
+const sourceLinks = [
+  { label: 'Pricing', href: app.pricingUrl },
+  { label: 'Source code', href: app.sourceUrl },
+].filter(({ href }) => href && href !== app.website && /^https?:\/\//.test(href));
+
 const appStoreUrl = typeof app.appStoreUrl === 'string' ? app.appStoreUrl : null;
 const urlPlatform = new Map<string, string>();
 for (const o of (opinionsData[app.slug]?.opinions ?? [])) urlPlatform.set(o.url, o.platform);
-const googlePlayUrl = typeof app.googlePlayUrl === 'string' ? app.googlePlayUrl : null;const appScreenshots = Array.isArray(app.appScreenshots) ? app.appScreenshots.slice(0, 3) : [];
+const googlePlayUrl = typeof app.googlePlayUrl === 'string' ? app.googlePlayUrl : null;
+const appScreenshots = Array.isArray(app.appScreenshots) ? app.appScreenshots.slice(0, 3) : [];
 const usersSay = (opinionsData as Record<string, { verdict: string; pros: { text: string; urls: string[] }[]; cons: { text: string; urls: string[] }[]; opinions: { platform: string; url: string; author?: string; date?: string; quote: string; sentiment: string }[] } | undefined>)[app.slug] ?? null;
 const categoryKey = app.category || 'unknown';
 const categoryLabel = CATEGORY_LABELS[categoryKey] ?? categoryKey;
@@ -128,7 +135,7 @@ const facts: [string, string | null][] = [
   ['Latest version', show(app.latestVersion)],
   ['Year of latest release', isDefined(app.yearLatestRelease) ? String(app.yearLatestRelease) : null],
   ['Status', app.status && app.status !== 'unknown' ? (STATUS_LABELS[app.status] ?? app.status) : null],
-  ['Pricing model', show(app.pricingModel)],
+  ['Pricing model', show(app.pricingModel) && (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel)],
   ['Pricing', show(app.priceDetails)],
   ['Open source', openSourceLabel(app)],
   ['License', show(app.license)],
@@ -145,7 +152,7 @@ const facts: [string, string | null][] = [
   ['Regions', regions.length ? regions.join(', ') : null],
   ['Integrations', integrations.length ? integrations.join(', ') : null],
   ['Import formats', Array.isArray(app.importFormats) && app.importFormats.length ? app.importFormats.join(', ') : null],
-  ['Data storage', show(app.dataStorage)],
+  ['Data storage', app.dataStorage === 'both' ? 'Local and cloud' : show(app.dataStorage)],
   ['Data monetization', show(app.dataMonetization)],
 ];
 
@@ -184,41 +191,15 @@ const jsonld = {
   name: app.name,
   applicationCategory: categoryLabel,
   operatingSystem: platforms.length ? platforms.map((p) => PLATFORM_LABELS[p] ?? p).join(', ') : undefined,
-  url: `/app/${app.slug}/`,
+  url: new URL(`/app/${app.slug}/`, Astro.site).href,
   description: app.descriptionShort,
   ...(app.developer ? { author: { '@type': 'Organization', name: app.developer } } : {}),
   ...(app.openSource === true && app.license ? { license: app.license } : {}),
-  // AggregateRating валиден для Google только при наличии ratingCount/reviewCount:
-  // без счётчика оценок разметку не эмитим вовсе (ratingValue остаётся текстом на странице).
-  ...(typeof app.appStoreRating === 'number' &&
-  typeof app.ratingsCount === 'number' &&
-  app.ratingsCount > 0
-    ? {
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: app.appStoreRating,
-          bestRating: 5,
-          ratingCount: app.ratingsCount,
-        },
-      }
-    : {}),
-  // Review: реальные дословные цитаты пользователей из базы мнений (data-site/opinions).
-  // Только верифицированные цитаты с реальным источником; без автора — автором указывается платформа.
-  ...(usersSay && usersSay.opinions.length > 0
-    ? {
-        review: usersSay.opinions.slice(0, 6).map((o) => ({
-          '@type': 'Review',
-          reviewBody: o.quote,
-          ...(o.author ? { author: { '@type': 'Person', name: o.author } } : { author: { '@type': 'Organization', name: platName(o.platform) } }),
-          ...(o.date ? { datePublished: o.date } : {}),
-          url: o.url,
-        })),
-      }
-    : {}),
+  // Цитаты и оценки из других сервисов не являются отзывами, собранными каталогом.
 };
 ---
 <BaseLayout
-  title={`${titleName} — overview, pricing, platforms | ${SITE.name}`}
+  title={`${titleName} — ${app.status === 'discontinued' ? 'discontinued app' : show(app.priceDetails) ? 'pricing and features' : 'features and platforms'}`}
   description={app.descriptionShort}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
@@ -242,7 +223,10 @@ const jsonld = {
     </div>
     {isDefined(app.website) && app.website !== 'unknown' && (
       <p class="site-link">
-        Official website <a href={app.website} rel="nofollow noopener" target="_blank">{new URL(String(app.website)).hostname.replace(/^www./, "")} ↗</a>
+        Official website <a href={app.website} rel="nofollow noopener" target="_blank">{new URL(String(app.website)).hostname.replace(/^www\./, "")} ↗</a>
+        {sourceLinks.map(({ label, href }) => (
+          <>{' · '}<a href={href} rel="nofollow noopener" target="_blank">{label} ↗</a></>
+        ))}
       </p>
     )}
 
@@ -275,7 +259,7 @@ const jsonld = {
     </div>
 
     <div class="section">
-      <h2>Detailed</h2>
+      <h2>How it works</h2>
       {/* descriptionLong разбит \n на смысловые блоки («Plans:», «Limitations:»);
           раньше их склеивал white-space: pre-line — теперь каждый блок отдельный <p>. */}
       {String(app.descriptionLong ?? '')
@@ -347,12 +331,12 @@ const jsonld = {
               <div class="q-head">
                 <span class="q-plat" set:html={platIcon(o.platform)} />
                 <span class="q-platname">{platName(o.platform)}</span>
-                <span class={"pill s-" + o.sentiment} set:html={sentIcon(o.sentiment) + "<i>" + o.sentiment + "</i>"} />
+                <span class={"pill s-" + o.sentiment}><Fragment set:html={sentIcon(o.sentiment)} /><i>{o.sentiment}</i></span>
               </div>
               <blockquote class="quote-text">{o.quote}</blockquote>
               <div class="q-foot">
-                {o.author && <span class="q-meta" set:html={USER_ICON + "<i>" + o.author + "</i>"} />}
-                {o.date && <span class="q-meta" set:html={CAL_ICON + "<i>" + o.date + "</i>"} />}
+                {o.author && <span class="q-meta"><Fragment set:html={USER_ICON} /><i>{o.author}</i></span>}
+                {o.date && <span class="q-meta"><Fragment set:html={CAL_ICON} /><i>{o.date}</i></span>}
                 <a class="q-open" href={o.url} rel="nofollow noopener" target="_blank">
                   original
                   <span class="ext" set:html={EXT_ICON} />
@@ -362,8 +346,8 @@ const jsonld = {
           ))}
         </div>
         <p class="muted users-note">
-          Quotes are verbatim from public reviews and forum posts (collected November 2026), sources linked —
-          wording is unedited, including non-English. The lists above summarize those quotes.
+          These excerpts come from public reviews and forum posts. The summaries describe this sample.
+          Follow the source links to read the original comments in context.
         </p>
       </div>
     )}
@@ -414,7 +398,7 @@ const jsonld = {
 
     {topLinks.length > 0 && (
       <div class="section">
-        <h2>Tops featuring {app.name}</h2>
+        <h2>Rankings featuring {app.name}</h2>
         <ul class="crosslinks">
           {topLinks.map((l) => (
             <li><a href={l.href}>{l.label}</a></li>
@@ -426,7 +410,7 @@ const jsonld = {
     {similarApps.length > 0 && (
       <div class="section">
         <h2>Related apps</h2>
-        <p class="muted">Other “{categoryLabel}” apps with overlapping features:</p>
+        <p class="muted">Other apps with similar features in {categoryLabel}</p>
         <ul class="crosslinks">
           {similarApps.map((s) => (
             <li><a href={`/app/${s.slug}/`}>{s.name}</a></li>

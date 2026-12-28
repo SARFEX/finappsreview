@@ -1,89 +1,36 @@
 ---
 title: "How to Choose an App for Splitting Expenses with Friends and on a Trip"
-description: "Splitwise, Tricount and alternatives: offline or cloud, shared bills or shares, how 'who owes whom' is calculated, and what to pick for a trip with several currencies."
+description: "Work through an uneven dinner bill, a taxi ride and a refund. Check offline entry, currency conversion and how much each friend should pay at settlement."
 date: "2026-11-07"
+updated: "2026-12-29"
 keywords: ["splitting expenses with friends","shared expense app","splitwise alternatives","travel expenses","shared trip budget"]
 ---
 
-A personal tracker fails when five sit at one table and one picks up the bill: "how much did I spend" becomes "who owes whom how much." Our 2,216-app database has [a dedicated category — expense-management](/category/expense-management/), group settlements. Six decision points follow.
+Three friends share dinner, but only two take a taxi. One person gets a refund the next morning. A useful [expense-sharing app](/category/expense-management/) should let everyone trace the final balance back to those three entries.
 
-## Start with the scenario
+## Work through a bill with unequal shares
 
-The mechanics are universal; the fit isn't.
+Alex pays $90 for dinner. Alex and Bea each owe $35 for their meals, and Cam owes $20. Bea pays $24 for a taxi shared with Cam. The restaurant then refunds $6 to Alex for an item on Bea’s order. The group has spent $108 in total.
 
-- **A trip (3–14 days).** Dozens of small payments, people pay in turns, the reckoning on the last evening. Log on the spot: by day three, half are gone.
-- **Shared rent.** The same amounts monthly — rent, utilities, internet. Recurring expenses and reminders matter, not input speed.
-- **A couple.** One long-running balance, months in plus for one, minus for the other — honesty is often enough.
-- **Evening bills.** One-off "just for today" groups: dinner, tickets, a taxi. Nobody installs an app for one calculation.
+| Person | Paid after refund | Share of costs | Settlement |
+| --- | ---: | ---: | --- |
+| Alex | $84 | $35 | Receives $49 |
+| Bea | $24 | $41 | Pays $17 |
+| Cam | $0 | $32 | Pays $32 |
 
-The takeaway: [Splitwise](/app/splitwise/) covers the first two with recurring expenses and reminders, Tricount the fourth with join-by-link participation and no installation.
+Bea’s share is $35 less the $6 refund plus $12 for the taxi. Alex has no share of the taxi. If the app divides the refund evenly or includes Alex in the ride, the group total may still be right while the individual balances are wrong.
 
-## Offline or cloud
+Try entering the refund as a correction to dinner. See if the other participants can tell why the balance changed. If the app simplifies debts, Bea and Cam can each settle directly with Alex.
 
-### Cloud: everyone sees the balance, but you need a network
+## What to check before a trip
 
-Cloud services show the balance to everyone at once; everyone logs their own spending. The price: on a train without roaming, the entry won't go through.
+[Splitwise](/app/splitwise/) lists currency conversion among its <a href="https://www.splitwise.com/pro" rel="nofollow noopener">Pro features</a> and describes using current rates. [Tricount](/app/tricount/) lists offline use and currency conversion on its <a href="https://tricount.com/" rel="nofollow noopener">product page</a>. Test the options everyone in your group can use on their chosen plan.
 
-### Offline: written to the device, synced later
+- **Offline entry.** Record the taxi in airplane mode. Reconnect and confirm that a second person sees it exactly once.
+- **Joining the group.** Send a test invitation to a participant who has no account. Check what they can see and edit before sharing real receipts.
+- **Currency choice.** Agree on a settlement currency and a rate date. If a €50 bill cost the payer $55 plus a $1 fee, decide whether to share $55 or $56. Avoid counting the fee twice.
+- **Payment confirmation.** Check whether marking a debt as settled only updates the ledger or also initiates a payment. Confirm receipt before closing the group.
 
-Tricount works offline and catches up once connected. One record-keeper is fine; if everyone logs their own, check how entries sync.
+## When the group shares a home
 
-Before a trip, verify:
-
-- whether an offline-saved expense stays local or disappears;
-- whether a participant can see the balance without installing;
-- who may change and delete other people's entries.
-
-If the goal is shared money managed offline, without banks or the cloud, that's a different class of app. Our catalog has the offline tracker [Monefy](/app/monefy/) with manual entry — but it's single-user and doesn't calculate "who owes whom."
-
-## Settlement logic: uneven shares, refunds, and offsetting
-
-Every expense stores the payer and the shares; a balance is what you paid minus what falls to you. Final transfers are minimized: six pairwise debts in a foursome become one or two.
-
-### What to check
-
-- **Uneven shares.** Percentages and fractions ("⅔ and ⅓") are everywhere; what matters is excluding a participant from an expense — A skipped the wine, B left before dessert.
-- **Refunds.** "We returned the deposit to the landlord" is a minus for all co-owners, not income. Check how negative expenses are displayed.
-- **Offsetting.** You pay for dinner, your friend for the taxi. Within one group the app sees the mutual debt on its own; separate groups don't offset — one group for the whole trip, not per day.
-
-### The morning-after problem
-
-Arguments "the next morning" are the biggest friendship-killer in group accounting. Log the expense at payment, even as a draft, and reconcile totals the next day.
-
-## Multi-currency on trips: rates, fees, settlement currency
-
-You spend in euros and keep the balance in rubles. Three questions:
-
-1. **Which rate** — the day of the expense (honest) or of settlement (favorable to one of you).
-2. **Whether the fee is counted** — a card abroad typically takes 2–3% for conversion; over five people and two weeks, that's real money.
-3. **The settlement currency** — a balance "in EUR" and a transfer "in RUB" can diverge after you agree on the sum.
-
-Splitwise supports multi-currency expenses, but automatic conversion requires paid Pro; Tricount claims multi-currency conversion in the free version. Either way, enter the amount from the receipt, not a mental conversion — otherwise the balance will drift.
-
-## Closing debts: cash, P2P, and the "settled" mark
-
-- **In cash.** Mark the settlement and make sure the recipient confirms it — otherwise the balance comes back a month later as an argument.
-- **Via P2P.** Splitwise sends settlements through PayPal and Venmo — in Russia and the CIS they don't work. Tricount sends payment requests with reminders and is linked to the [bunq](/app/bunq/) card; treat it as a bonus, not a criterion.
-- **The final evening.** Transfers are already minimized — don't rescue it with repayments outside the tracker: that's how phantom debts come back.
-
-## When a group app beats a regular tracker — and vice versa
-
-A group app is for several payers, debts that live for days or weeks, and the result "who owes whom how much." Splitwise and Tricount have no budgets and no full personal-finance picture: they're about settlements, a deliberate limitation.
-
-A regular tracker is more convenient when:
-
-- you're the only payer and expect one reimbursement (a business trip is easier to record as a debt in a note);
-- a couple has a shared budget and no mutual debts: the remainder for the month matters, not "who owes whom";
-- you need tracking offline and long-term, without the cloud — offline trackers with manual entry (Monefy again, or [GnuCash](/app/gnucash/)) fit better, but not groups.
-
-A sensible setup: the trip in a group app, the group closed once settled, personal spending in your own tracker with budgets.
-
-## Checklist before you install
-
-1. Does the scenario match the app's strength?
-2. Does an entry survive without internet?
-3. Do uneven shares and participant exclusion work?
-4. Is multi-currency free or behind a subscription?
-5. Do both sides mark the debt as settled?
-
-If the first four answers are "yes," run your next trip through it. A settlement app is only proven with real money.
+Repeat the test with rent and utilities. Add a roommate halfway through the billing period and see whether the app can exclude them from earlier bills. Before a roommate leaves, save a copy of the balances and check that past payments remain visible.

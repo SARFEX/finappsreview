@@ -33,6 +33,7 @@ export interface ComparePair {
 export interface TopCriteria {
   features?: string[];
   depthFeatures?: string[];
+  anyPlatform?: string[];
   pricingModel?: string;
   category?: string;
 }
@@ -66,15 +67,6 @@ export interface TopEntry {
   datePublished?: string;
 }
 
-// Минимальный набор полей приложения каталога, нужный для фильтрации по критериям.
-export interface AppLike {
-  slug: string;
-  name: string;
-  category?: string;
-  pricingModel?: string;
-  features?: string[];
-}
-
 // Ищет файл в data-site/, поднимаясь от текущего модуля к корню проекта.
 function dataSiteUrl(file: string): URL {
   let dir = new URL('.', import.meta.url);
@@ -92,21 +84,6 @@ function readDataSiteJson<T>(file: string): T {
 
 export function getComparePairs(): ComparePair[] {
   return readDataSiteJson<ComparePair[]>('compare-pairs.json');
-}
-
-// Группы попарных сравнений внутри топов (tools/build-compare-groups.mjs):
-// список приложений группы с карточками фактов и все пары группы. Используется
-// для перелинковки кластера топ↔пары: блок пар на странице топа и строка
-// «оба приложения в топе» на странице пары.
-export interface CompareGroup {
-  top: string;
-  groupSize: number;
-  cards: { slug: string; name: string; [key: string]: unknown }[];
-  pairs: { a: string; b: string }[];
-}
-
-export function getCompareGroups(): CompareGroup[] {
-  return readDataSiteJson<CompareGroup[]>('compare-groups.json');
 }
 
 export function getTops(): TopEntry[] {
@@ -130,15 +107,17 @@ export function getTopUxScores(slug: string): Record<string, number> {
   }
 }
 
-// Источники топа (официальные страницы, по которым сверялись цены и факты).
-// Пишутся tools/apply-tops-content.mjs в data-site/tops-sources/<slug>.json.
-export function getTopSources(slug: string): string[] {
+// Older lists may not have a source file. Do not silently hide malformed data.
+export function getSources(kind: 'tops' | 'alternatives', slug: string): string[] {
+  const file = `${kind}-sources/${slug}.json`;
+  let url: URL;
   try {
-    const data = readDataSiteJson<{ slug: string; sources: string[] }>(`tops-sources/${slug}.json`);
-    return Array.isArray(data.sources) ? data.sources : [];
+    url = dataSiteUrl(file);
   } catch {
     return [];
   }
+  const { sources } = JSON.parse(readFileSync(url, 'utf8')) as { sources: string[] };
+  return [...new Set(sources)].filter((link) => /^https?:\/\//i.test(link));
 }
 
 // Страницы «X alternatives»: редакционные списки альтернатив для конкретного
@@ -178,18 +157,4 @@ export function renderRich(text: string): string {
     /\[([^\]]+)\]\((\/[^)\s]*)\)/g,
     (_m, label: string, href: string) => `<a href="${href}">${label}</a>`,
   );
-}
-
-// Критерии топа: все перечисленные features присутствуют у приложения,
-// pricingModel и category (если заданы) совпадают.
-export function matchesCriteria(app: AppLike, criteria: TopCriteria): boolean {
-  if (Array.isArray(criteria.features) && criteria.features.length > 0) {
-    const features = Array.isArray(app.features) ? app.features : [];
-    for (const f of criteria.features) {
-      if (!features.includes(f)) return false;
-    }
-  }
-  if (criteria.pricingModel && app.pricingModel !== criteria.pricingModel) return false;
-  if (criteria.category && app.category !== criteria.category) return false;
-  return true;
 }

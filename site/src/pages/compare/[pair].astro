@@ -2,10 +2,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import logosManifest from "../../data/logos.json";
 import { FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
-import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
-import { getComparePairs, getCompareGroups, getTops } from '../../data/curated';
+import { getComparePairs, getTops } from '../../data/curated';
 
 export function getStaticPaths() {
   const bySlug = new Map(apps.map((a) => [a.slug, a]));
@@ -63,11 +62,9 @@ const statusOf = (app: typeof appA) =>
 
 const openSourceOf = (app: typeof appA) => openSourceLabel(app);
 
-const ratingOf = (app: typeof appA) => {
-  if (typeof app.appStoreRating !== 'number') return 'Not enough public ratings';
-  const count = typeof app.ratingsCount === 'number' ? ` · ${app.ratingsCount.toLocaleString('en-US')} ratings` : '';
-  return `${app.appStoreRating.toFixed(1)}/5${count} (App Store)`;
-};
+// ratingsCount охватывает несколько магазинов. Его нельзя приписать App Store.
+const ratingOf = (rating: unknown) =>
+  typeof rating === 'number' ? `${rating}/5` : null;
 
 const factRow = (app: typeof appA, key: string) =>
   isDefined((app as Record<string, unknown>)[key])
@@ -94,10 +91,10 @@ const uniqueA = [...fsA].filter((f) => !fsB.has(f)).map((f) => FEATURE_LABELS[f]
 const uniqueB = [...fsB].filter((f) => !fsA.has(f)).map((f) => FEATURE_LABELS[f] ?? f);
 const sharedFeatures = [...fsA].filter((f) => fsB.has(f)).map((f) => FEATURE_LABELS[f] ?? f);
 
-const rows: Row[] = [
+const rows: Row[] = ([
   { label: 'Pricing', a: text(appA.priceDetails), b: text(appB.priceDetails) },
   { label: 'Platforms', a: text(platformLabels(appA)), b: text(platformLabels(appB)) },
-  { label: 'Features', a: null, b: null, chipsA: uniqueA, chipsB: uniqueB },
+  { label: 'Distinct features', a: null, b: null, chipsA: uniqueA, chipsB: uniqueB },
   { label: 'Shared features', a: null, b: null, shared: sharedFeatures },
   { label: 'Bank sync', a: factRow(appA, 'bankSync'), b: factRow(appB, 'bankSync') },
   { label: 'Data storage', a: factRow(appA, 'dataStorage'), b: factRow(appB, 'dataStorage') },
@@ -106,20 +103,16 @@ const rows: Row[] = [
   { label: 'Multi-user', a: factRow(appA, 'multiUser'), b: factRow(appB, 'multiUser') },
   { label: 'Status', a: statusOf(appA), b: statusOf(appB) },
   { label: 'Open source', a: openSourceOf(appA), b: openSourceOf(appB) },
-  { label: 'Rating', a: ratingOf(appA), b: ratingOf(appB) },
-];
+  { label: 'App Store rating', a: ratingOf(appA.appStoreRating), b: ratingOf(appB.appStoreRating) },
+  { label: 'Google Play rating', a: ratingOf(appA.googlePlayRating), b: ratingOf(appB.googlePlayRating) },
+] as Row[]).filter((row) => row.a || row.b || row.chipsA?.length || row.chipsB?.length || row.shared?.length);
 
 const siteA = websiteOf(appA);
 const siteB = websiteOf(appB);
 
-// --- Связь пары с топами (кластер топ↔пары): пары, входящие в редакционные
-// топы из data-site/compare-groups.json. Рендерим строку «Оба приложения
-// в топе …» со ссылками на страницы топов; у пар вне топов строки нет.
-const pairKey = [appA.slug, appB.slug].sort().join('|');
-const pairTops = getCompareGroups()
-  .filter((g) => g.pairs.some((p) => [p.a, p.b].sort().join('|') === pairKey))
-  .map((g) => getTops().find((t) => t.slug === g.top))
-  .filter((t) => Boolean(t)) as { slug: string; title: string }[];
+const pairTops = getTops().filter((top) =>
+  top.order?.includes(appA.slug) && top.order.includes(appB.slug),
+);
 
 const pageJsonLd = {
   '@context': 'https://schema.org',
@@ -148,7 +141,7 @@ const faqJsonLd =
     : null;
 ---
 <BaseLayout
-  title={`${appA.name} vs ${appB.name} — comparison | ${SITE.name}`}
+  title={`${appA.name} vs ${appB.name} — comparison`}
   description={description ?? `${appA.name} vs ${appB.name}: ${why}`}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
@@ -170,18 +163,18 @@ const faqJsonLd =
       <p class="site-link">
         Official websites:{' '}
         {siteA && (
-          <a href={siteA} rel="nofollow noopener" target="_blank">{new URL(siteA).hostname.replace(/^www./, "")}</a>
+          <a href={siteA} rel="nofollow noopener" target="_blank">{new URL(siteA).hostname.replace(/^www\./, "")}</a>
         )}
         {siteA && siteB && ' · '}
         {siteB && (
-          <a href={siteB} rel="nofollow noopener" target="_blank">{new URL(siteB).hostname.replace(/^www./, "")}</a>
+          <a href={siteB} rel="nofollow noopener" target="_blank">{new URL(siteB).hostname.replace(/^www\./, "")}</a>
         )}
       </p>
     )}
 
     {pairTops.length > 0 && (
       <p class="muted top-note">
-        Both apps are featured in the {SITE.name} round-up{pairTops.length > 1 ? 's' : ''}:{' '}
+        Both apps are ranked in{' '}
         {pairTops.map((t, i) => (
           <>
             {i > 0 && ' · '}
@@ -205,6 +198,10 @@ const faqJsonLd =
 
     <div class="section">
       <h2>Comparison</h2>
+      <p class="muted">
+        A dash means the catalog has no entry for that field. Feature lists may be incomplete.
+        Store ratings can change and vary by region.
+      </p>
       <div class="table-scroll">
       <table class="compare-table">
         <thead>
@@ -227,7 +224,7 @@ const faqJsonLd =
                   <div class="tag-list">
                     {row.shared.map((f) => <span class="chip">{f}</span>)}
                   </div>
-                ) : row.chipsA ? (
+                ) : row.chipsA?.length ? (
                   <div class="tag-list">
                     {row.chipsA.map((f) => <span class="chip accent">{f}</span>)}
                   </div>
@@ -237,7 +234,7 @@ const faqJsonLd =
               </td>
               {!row.shared && (
                 <td>
-                  {row.chipsB ? (
+                  {row.chipsB?.length ? (
                     <div class="tag-list">
                       {row.chipsB.map((f) => <span class="chip accent">{f}</span>)}
                     </div>
@@ -276,17 +273,15 @@ const faqJsonLd =
       </div>
     )}
     <p class="muted">
-      See the full reviews: {' '}
+      View app profiles: {' '}
       <a href={`/app/${appA.slug}/`}>{appA.name}</a> and{' '}
       <a href={`/app/${appB.slug}/`}>{appB.name}</a>.
     </p>
   </article>
 
   <p class="muted disclaimer">
-    This comparison was compiled by the {SITE.name} editorial team from public data; the order of participants
-    expresses no preference and is not a ranking. See the <a href="/about/">about the project</a> section for the methodology.
-    Links to official websites are nofollow. Data is collected from public sources and may become outdated;
-    verify prices and terms on official websites.
+    The table uses the same data as the app profiles. Column order does not indicate a preference.
+    <a href="/about/#comparisons">How comparisons work</a>.
   </p>
 
   <style>

@@ -10,6 +10,7 @@ const articles = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.string(),
+    updated: z.string().date().optional(),
     keywords: z.array(z.string()),
   }),
 });

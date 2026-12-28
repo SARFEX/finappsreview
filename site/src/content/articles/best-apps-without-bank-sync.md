@@ -1,73 +1,39 @@
 ---
-title: "Apps for tracking your finances without bank sync"
-description: "A roundup of apps that don't require bank connections: every transaction is entered by hand, and the data stays with you. For anyone who'd rather not share banking details with aggregators."
+title: "Apps for Tracking Your Finances Without Bank Sync"
+description: "Of 114 manual-entry apps with no bank sync in our sample, 49 list local storage only. Compare storage options and try a simple balance check."
 date: "2026-11-07"
+updated: "2026-12-29"
 keywords: ["app without bank linking", "expense tracking without bank sync", "manual transaction entry", "private finance tracking", "offline expense tracker"]
 ---
 
-Most financial aggregators work the same way: you give the service access to your account, it pulls in transactions and sorts them into categories. The price is handing your transaction history, balances and cards to a third party. There's a whole class of apps that need no bank sync at all: everything is entered by hand, and data never leaves your device or your own server.
+You can type every transaction by hand and still send a copy to the cloud. A bank connection controls how transactions get **in**. Storage and device sync determine where they go next.
 
-## Why skip bank synchronization
+## What we found in 114 app profiles
 
-- **Privacy.** An aggregator sees your entire statement: where you buy medication, how much you spend on restaurants, who you pay and when. That data sits on someone else's servers and can feed scoring and advertising partnerships.
-- **Security.** To pull transactions, a service needs your bank login or a long-lived token. If the aggregator's database leaks, dozens of banks are compromised at once.
-- **Support for your bank.** Open banking providers don't cover every institution: regional, newly founded or restructuring banks often drop off the list. Manual entry works with any account — a card or cash in an envelope.
+On December 29, 2026, we counted 177 active apps in [personal finance](/category/personal-finance/) and [budgeting](/category/budgeting/) tagged for manual entry. Of these, 52 also list bank sync, 11 lack a definite answer and 114 explicitly list no bank sync. Here is how those 114 break down.
 
-## How manual entry actually works
+| Storage listed in the catalog | Apps | Also tagged for offline use |
+| --- | ---: | ---: |
+| Local only | 49 | 34 |
+| Cloud only | 32 | 2 |
+| Both local and cloud | 27 | 17 |
+| Unknown | 6 | 0 |
+| **Total** | **114** | **53** |
 
-The main argument against it is "it takes forever." In practice a transaction takes 3–5 seconds: amount, category, done. What cuts typing down:
+If your goal is to keep a budget on one device, start with the 49 local entries. Check the app’s settings and your phone’s backup policy too. An offline tag means you may be able to work without a connection. Changes could still sync later.
 
-- **Templates.** A saved transaction ("coffee, 250 rubles, dining out") comes back with one tap.
-- **Recurring payments.** Rent, subscriptions, salary — enter once, and they land in the plan automatically.
-- **Quick entry.** Many trackers let you stop at the amount and assign the category later, during a weekly review.
-- **Reminders.** An evening push — "want to log today's expenses?" — keeps your records fresh.
+**How to reproduce the count.** In the <a href="https://github.com/SARFEX/finappsreview/blob/e7244d6eeac8421fd600b75a7931b0fe2512b029/database/apps.json" rel="nofollow noopener">catalog snapshot</a>, select active records in the two categories with <code>manualTransactions</code> in their feature list. Keep only <code>bankSync</code> equal to <code>no</code>, group by <code>dataStorage</code> and count the <code>offlineMode</code> tag within each group. Missing tags leave capabilities unconfirmed. These figures describe catalog records, with no device testing.
 
-A side effect helps: you physically touch every purchase. The "pain of paying" that contactless payment strips away comes back, and impulse buys drop noticeably.
+## Two ways to enter expenses by hand
 
-## What kinds of bank-free apps exist
+**On a phone.** [Monefy](/app/monefy/) lets you enter an amount and assign a category. Its <a href="https://apps.apple.com/us/app/monefy-bills-money-tracker/id1212024409" rel="nofollow noopener">iOS listing</a> describes optional sync through a personal Google Drive or Dropbox account. Check whether anyone else has access to that account before enabling it.
 
-### Lightweight mobile trackers
+**In a file.** [hledger](/app/hledger/) records transactions in a plain-text journal. Its <a href="https://hledger.org/" rel="nofollow noopener">documentation</a> shows both manual entry and imports. You choose where the file lives. A journal saved inside a shared folder can expose its contents to everyone with access.
 
-Minimalist phone apps where a transaction takes a couple of taps. An example is [Monefy](/app/monefy/) on Android and iOS: income or expense, an amount, fully offline. For people who want to know "how much is left until payday," not build a capital model.
+## Try a balance check before moving your history
 
-### Desktop and self-hosted programs
+Create two sample accounts with $100 in checking and $10 in cash. Withdraw $20 from checking, buy lunch for $8 in cash and enter a $3 card fee. You should finish with $77 in checking and $22 in cash. Total spending is $11.
 
-- **[Buckets](/app/buckets-2/)** — budgeting with manual transactions and an offline mode, on Windows, macOS, Linux and mobile platforms.
-- **[Actual Budget](/app/actual-budget/)** — budgeting with data on your own server; bank sync is optional and enabled separately, and without it the system is purely manual.
-- **[Firefly III](/app/firefly-iii/)** — a self-hosted finance manager: installs on your own server or home NAS, access can be limited to the local network, transactions are entered by hand.
+If the app reports $31 spent, it has counted the withdrawal as an expense. Look for a transfer option. If you also import statements, try importing the withdrawal and check whether it appears twice. Then export the records and see if you can still tell the transfer from the fee.
 
-### Plain-text accounting
-
-[hledger](/app/hledger/) and Ledger CLI keep your books in a text file using double-entry principles. The file lives in a git repository: full change history, sync over any private channel, reports with one command. The learning curve is steeper than a mobile tracker's, but it's the most private, durable option — your data outlives any service and platform.
-
-## Multi-currency and offline mode
-
-In manual apps, multi-currency is often more honest than in bank-connected ones: you control the rates.
-
-- Entry in the transaction's currency: spent €45 in Berlin — record €45, converted at the rate on that date or by hand.
-- Totals in a base currency with the rate fixed: you see the original amount and its equivalent.
-- Full multi-currency: hledger keeps accounts in any currencies and computes balances for each, Firefly III stores transactions in different currencies, and onbalance supports several currencies, including crypto.
-
-Offline mode follows directly from having no bank connections: the app doesn't need the internet to work. On a plane, in the subway, with roaming off — tracking continues, and sync catches up later; in plain-text setups it may not exist at all.
-
-## Small business tracking without bank connections
-
-For a freelancer or micro-business, bank sync is often pointless: money moves in cash, card-to-card transfers, through marketplaces — the "bank" is the phone. What matters instead of automatic imports:
-
-- separate tracking by direction — personal money and each project kept apart;
-- cash flow planning: not "how much did I spend," but "will there be enough for rent in three weeks";
-- fast entry from a client: amount, project, done.
-
-onbalance is built around this scenario: an [offline-first app](/app/onbalance/) with no external integrations or bank connections, where a transaction is a single amount or attached to a project, and the cash-flow forecast visualizes future balances and flags cash shortfalls early.
-
-## How to automate manual entry without quitting after a week
-
-Manual tracking doesn't die from inconvenience but from perfectionism. What works:
-
-- **A 2-minute daily norm.** Log transactions in the evening from receipts or a push reminder, without chasing the perfect category.
-- **A weekly review.** Once a week, 10 minutes: fill gaps, fix categories, check the balance against reality.
-- **The large-amounts rule.** If logging every trifle feels tedious, record anything above a rough 300-ruble threshold, and capture recurring small expenses with a template like "coffee ≈ 5,000 rubles a month."
-- **A CSV statement as a compromise.** Once a month, download a bank statement as CSV and import it manually — that's not standing account access, and the data flows only from you.
-- **A goal instead of statistics.** "Stay inside the budget until month's end" is a clear motivator; "tracking for the sake of tracking" is not.
-
-After a month you'll hold the full picture of your income and spending — and no third-party service has touched your bank. The data belongs to you, not to an aggregator.
+For a second device, review the [storage and backup checklist](/articles/local-vs-cloud-finance-storage/) before switching sync on.

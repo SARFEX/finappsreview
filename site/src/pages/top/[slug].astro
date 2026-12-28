@@ -1,12 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Sources from '../../components/Sources.astro';
 import PageHero from '../../components/PageHero.astro';
 import logosManifest from '../../data/logos.json';
 import { getHeroImage } from '../../data/hero-images';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
-import { getTops, getTopSources, getTopUxScores, getComparePairs, getCompareGroups, matchesCriteria, renderRich } from '../../data/curated';
+import { getTops, getSources, getTopUxScores, getComparePairs, renderRich } from '../../data/curated';
+import { isEligible, matchesCriteria } from '../../data/ranking-criteria.mjs';
 
 type AppRecord = (typeof apps)[number];
 
@@ -15,7 +17,6 @@ export function getStaticPaths() {
   return getTops().map((top) => {
     // В топы не попадают снятые с выпуска приложения (status='discontinued').
     const matched = apps
-      .filter((app) => app.status !== 'discontinued')
       .filter((app) => matchesCriteria(app, top.criteria));
     const order = Array.isArray(top.order)
       ? top.order.filter((slug, i, arr) => arr.indexOf(slug) === i)
@@ -25,7 +26,13 @@ export function getStaticPaths() {
       // Единый список: весь редакционный order (пик Top 3 гарантированно первые
       // три позиции — их сверяет apply-tops-content), затем подошедшие по
       // критериям, не вошедшие в order, — в конец без ранга.
-      const ordered = order.map((slug) => findApp(slug)).filter(Boolean) as AppRecord[];
+      const ordered = order.map((slug) => {
+        const app = findApp(slug);
+        if (!app || !isEligible(app, top.criteria)) {
+          throw new Error(`${top.slug}: ${slug} does not meet the ranking requirements`);
+        }
+        return app;
+      });
       const rest = matched.filter((a) => !order.includes(a.slug));
       list = [...ordered, ...rest];
     }
@@ -41,7 +48,7 @@ const logoManifest = logosManifest.has;
 const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
 const tops = getTops();
 const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
-const topSources = getTopSources(top.slug);
+const topSources = getSources('tops', top.slug);
 
 // Редакционный срез (order) и «хвост» — подошедшие по критериям приложения вне
 // редакционного порядка. Срез — основное содержимое страницы; хвост сворачивается
@@ -49,27 +56,16 @@ const topSources = getTopSources(top.slug);
 const cut = order ? list.filter((a) => order.includes(a.slug)) : list;
 const tail = order ? list.filter((a) => !order.includes(a.slug)) : [];
 
-// --- Пары группы (кластер топ↔пары): все пары этого топа из
-// data-site/compare-groups.json, у которых есть влитая страница сравнения в
-// data-site/compare-pairs.json. Ссылки ведут на реальные URL страниц пар
-// (aSlug-bSlug могут быть не отсортированы — берём слаги из compare-pairs).
+// Derive both directions of the links from the current ranking and live comparison pages.
 const appBySlug = new Map(apps.map((a) => [a.slug, a]));
-const pairPageByKey = new Map(
-  getComparePairs().map((p) => [[p.aSlug, p.bSlug].sort().join('|'), p] as const),
-);
-const group = getCompareGroups().find((g) => g.top === top.slug);
-const groupPairs = (group?.pairs ?? [])
-  .map((p) => pairPageByKey.get([p.a, p.b].sort().join('|')))
-  .filter((p) => Boolean(p))
-  .map((p) => {
-    const pair = p!;
-    return {
-      href: `/compare/${pair.aSlug}-vs-${pair.bSlug}/`,
-      a: appBySlug.get(pair.aSlug),
-      b: appBySlug.get(pair.bSlug),
-    };
-  })
-  .filter((p) => Boolean(p.a) && Boolean(p.b));
+const rankedSlugs = new Set(cut.map((app) => app.slug));
+const groupPairs = getComparePairs()
+  .filter((pair) => rankedSlugs.has(pair.aSlug) && rankedSlugs.has(pair.bSlug))
+  .map(({ aSlug, bSlug }) => ({
+    href: `/compare/${aSlug}-vs-${bSlug}/`,
+    a: appBySlug.get(aSlug),
+    b: appBySlug.get(bSlug),
+  }));
 
 const criteriaLines: string[] = [];
 if (Array.isArray(top.criteria.features) && top.criteria.features.length > 0) {
@@ -79,8 +75,11 @@ if (Array.isArray(top.criteria.features) && top.criteria.features.length > 0) {
 }
 if (Array.isArray(top.criteria.depthFeatures) && top.criteria.depthFeatures.length > 0) {
   criteriaLines.push(
-    `Depth features counted in purpose fit: ${top.criteria.depthFeatures.map((f: string) => FEATURE_LABELS[f] ?? f).join(', ')}.`,
+    `Additional features that improve the score: ${top.criteria.depthFeatures.map((f: string) => FEATURE_LABELS[f] ?? f).join(', ')}.`,
   );
+}
+if (top.criteria.anyPlatform?.length) {
+  criteriaLines.push(`Required platform: ${top.criteria.anyPlatform.map((p: string) => PLATFORM_LABELS[p] ?? p).join(' or ')}.`);
 }
 if (top.criteria.pricingModel) {
   criteriaLines.push(
@@ -89,7 +88,7 @@ if (top.criteria.pricingModel) {
 }
 if (top.criteria.category) {
   criteriaLines.push(
-    `Target catalog category: ${CATEGORY_LABELS[top.criteria.category] ?? top.criteria.category}.`,
+    `Target category: ${CATEGORY_LABELS[top.criteria.category] ?? top.criteria.category}.`,
   );
 }
 
@@ -171,30 +170,6 @@ const tableRows = cut.map((app, i) => ({
 // ломает парсер Astro (CompilerError про Fragment shorthand).
 const isTop3Row = (rank: number | null) => rank !== null && rank <= 3;
 
-// Единая структура всех топ-страниц: GEO-заголовок из названия топа и его
-// критериев, answer-first лид с подиумом, прозрачная таблица скоринга.
-const scoreBase = (top.title.split(':')[0] ?? top.title)
-  .replace(/\b20\d{2}\b/g, '')
-  .replace(/\bin\b\s*$/i, '')
-  .replace(/\s+/g, ' ')
-  .trim();
-const criteriaLabels = (Array.isArray(top.criteria.features) ? top.criteria.features : []).map(
-  (f: string) => FEATURE_LABELS[f] ?? f,
-);
-const criteriaPhrase =
-  criteriaLabels.length > 0
-    ? criteriaLabels
-        .map((label, i) =>
-          i === criteriaLabels.length - 1 && criteriaLabels.length > 1 ? `and ${label}` : label,
-        )
-        .join(criteriaLabels.length > 2 ? ', ' : ' ')
-    : 'Platforms, Price, User Experience and Privacy';
-const scoreHeading = `${scoreBase} Ranked by ${criteriaPhrase}`;
-const podiumNames = tableRows.slice(0, 3).map((r) => r.app.name);
-const scoreLead =
-  podiumNames.length === 3
-    ? `${podiumNames[0]} leads this ranking, with ${podiumNames[1]} and ${podiumNames[2]} behind it. Apps are scored on purpose fit, platforms, price, real-user experience, liveness and privacy against this top’s criteria: ${criteriaLabels.length > 0 ? criteriaLabels.map((l) => l.toLowerCase()).join(', ') : 'the formal criteria below'}.`
-    : 'Apps are scored on purpose fit, platforms, price, real-user experience, liveness and privacy.';
 const uxScores = getTopUxScores(top.slug);
 const PRICE_SCORE: Record<string, number> = {
   free: 15,
@@ -286,48 +261,15 @@ const scoreFor = (app: AppRecord) => {
 const fmtScore = (n: number) => n.toFixed(1);
 const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }));
 
-const sourcesByHost = new Map<string, number>();
-for (const u of topSources) {
-  try {
-    const h = new URL(u).hostname.replace(/^www\./, '');
-    sourcesByHost.set(h, (sourcesByHost.get(h) ?? 0) + 1);
-  } catch { /* некорректный URL — покажем как есть */ }
-}
-const sourceItems = topSources.map((u) => {
-  try {
-    const parsed = new URL(u);
-    let label = parsed.hostname.replace(/^www\./, '');
-    // Одинаковые хосты различаем путем, чтобы список не выглядел задвоенным.
-    if ((sourcesByHost.get(label) ?? 0) > 1 && parsed.pathname.replace(/\/$/, '')) {
-      label += parsed.pathname.replace(/\/$/, '');
-    }
-    return { href: u, label, external: isExternalHttp(u) };
-  } catch {
-    return { href: u, label: u, external: false };
-  }
-});
 
-// Внешние http(s)-ссылки (блок Sources, сайты вендоров) — rel="nofollow noopener",
-// как обещано на /about/ и как сделано в карточках приложений и сравнениях.
-// Внутренние ссылки (/app/, /compare/, /top/) не трогаем.
-function isExternalHttp(href: string): boolean {
-  try {
-    const siteHost = Astro.site ? new URL(Astro.site).hostname : null;
-    const parsed = new URL(href, Astro.site ?? undefined);
-    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return false;
-    return siteHost === null ? true : parsed.hostname !== siteHost;
-  } catch {
-    return false;
-  }
-}
 ---
 <BaseLayout
-  title={`${top.title} | ${SITE.name}`}
+  title={top.title}
   description={top.description}
   ogImage={`/og/${top.slug}.png`}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
-    { name: 'Tops', href: '/top/' },
+    { name: 'Rankings', href: '/top/' },
     { name: top.title, href: `/top/${top.slug}/` },
   ]}
 >
@@ -346,7 +288,7 @@ function isExternalHttp(href: string): boolean {
         {top.lastUpdated && (
           <p class="byline">
             Last updated: <time datetime={top.lastUpdated}>{fmtDate(top.lastUpdated)}</time>
-            {' · '}Reviewed by the {SITE.name} editorial team
+            {' · '}<a href="/about/#how-curated-lists-are-built">How we rank apps</a>
           </p>
         )}
       </Fragment>
@@ -363,16 +305,18 @@ function isExternalHttp(href: string): boolean {
 
     {tableRows.length > 0 && (
       <div class="section">
-        <h2>{scoreHeading}</h2>
-        <p class="lead">{scoreLead}</p>
+        <h2>Scores for {scoreRows.length} apps</h2>
         <p class="muted">
-          Each criterion is shown on a 0–10 scale. The total keeps the methodology weights: purpose fit 40,
-          platforms 10, price 15, real-user UX audit 20, liveness 10 and privacy 5. Ranked apps first pass the
-          inclusion gates for this top: mandatory features, core fit and safe adoptability. Places then follow
-          the total, highest first; equal totals are ordered by the UX audit, then purpose fit. Bonus points are shown separately for extra signals such as open source,
-          local storage, end-to-end encryption, shared access and data export; click a Bonus score to see which
-          signals earned it. Bonus points explain added value without changing the rank.
+          Each factor is shown out of 10. The weighted total is out of 100. Purpose fit accounts for 40 points,
+          user experience for 20, price for 15, platforms and release activity for 10 each, and privacy for 5.
+          Select a bonus to see the extra features. Bonuses do not affect the total.
         </p>
+        {scoreRows.some(({ app }) => uxScores[app.slug] === undefined) && (
+          <p class="muted">
+            * No separate review assessment was recorded. The UX estimate uses available store ratings,
+            or a baseline of 4 out of 10 when ratings are missing.
+          </p>
+        )}
         <div class="table-scroll">
             <table class="score-table">
               <thead>
@@ -381,8 +325,8 @@ function isExternalHttp(href: string): boolean {
                   <th>Purpose fit</th>
                   <th>Platforms</th>
                   <th>Price</th>
-                  <th>UX audit</th>
-                  <th>Liveness</th>
+                  <th>UX</th>
+                  <th>Release activity</th>
                   <th>Privacy</th>
                   <th>Bonus</th>
                   <th>Total</th>
@@ -404,7 +348,7 @@ function isExternalHttp(href: string): boolean {
                       <td>{fmtScore(score.purpose)}</td>
                       <td>{fmtScore(score.platforms)}</td>
                       <td>{fmtScore(score.price)}</td>
-                      <td>{fmtScore(score.ux)}</td>
+                      <td>{fmtScore(score.ux)}{uxScores[app.slug] === undefined && '*'}</td>
                       <td>{fmtScore(score.liveness)}</td>
                       <td>{fmtScore(score.privacy)}</td>
                       <td class="bonus-cell">
@@ -436,9 +380,8 @@ function isExternalHttp(href: string): boolean {
       {criteriaLines.length > 0 ? (
         <>
           <p class="muted">
-            Ranked apps must pass this top’s core-fit and adoptability gates; where required features are
-            listed, ranked apps cover them. The target pricing model and catalog category frame the pool and
-            scoring.
+            All ranked apps meet the required features and platform rules. We also consider apps
+            outside the target category or pricing model if they meet those requirements.
           </p>
           <ul>
             {criteriaLines.map((line) => <li>{line}</li>)}
@@ -449,21 +392,13 @@ function isExternalHttp(href: string): boolean {
       )}
       {top.why && (
         <p>
-          <strong>Why this top.</strong> <Fragment set:html={renderRich(top.why)} />
+          <Fragment set:html={renderRich(top.why)} />
         </p>
       )}
-      <p class="muted">
-        How curated lists like this one are compiled: <a href="/about/#how-curated-lists-are-built">catalog methodology</a>.
-      </p>
     </div>
 
     <div class="section">
-      <h2>Apps ({cut.length})</h2>
-      <p class="muted">
-        {order
-          ? 'Ranked by the editors — every entry carries its own reasoning. Apps that match the criteria but sit outside the editorial order are collapsed into the block at the end of the page.'
-          : 'This is a selection by formal criteria, not an editorial ranking: apps are listed in catalog order, without ranks.'}
-      </p>
+      <h2>Where each app works well and falls short</h2>
       {cut.length > 0 ? (
         <ol class="top-list">
           {cut.map((app, i) => {
@@ -523,19 +458,15 @@ function isExternalHttp(href: string): boolean {
       {tail.length > 0 && (
         <details class="tail-details">
           <summary>
-            Full catalog match: {tail.length} more {tail.length === 1 ? 'app' : 'apps'} that{' '}
-            {tail.length === 1 ? 'meets' : 'meet'} the formal catalog criteria
+            Other apps matching the catalog filters ({tail.length})
           </summary>
           <p class="muted">
-            These apps match the formal catalog criteria but sit outside the editorial ranking; core-fit and
-            adoptability gates can still keep an app out of the ranked list. They are listed for completeness,
-            without ranks or editorial cards.
+            These apps match the filters above. They are unranked and may lack a full assessment.
           </p>
           <ul class="tail-list">
             {tail.map((app) => (
               <li>
                 <a href={`/app/${app.slug}/`}>{app.name}</a>
-                <span class="tail-desc">{app.descriptionShort}</span>
               </li>
             ))}
           </ul>
@@ -546,10 +477,6 @@ function isExternalHttp(href: string): boolean {
     {groupPairs.length > 0 && (
       <div class="section">
         <h2>Head-to-head comparisons</h2>
-        <p class="muted">
-          Every pair of apps in this list has a dedicated comparison page: pricing, platforms, key
-          differences and who each option fits.
-        </p>
         <ul class="pair-list">
           {groupPairs.map(({ href, a, b }) => (
             <li>
@@ -576,7 +503,7 @@ function isExternalHttp(href: string): boolean {
 
     {top.relatedTops && top.relatedTops.length > 0 && (
       <div class="section">
-        <h2>Related tops</h2>
+        <h2>Related rankings</h2>
         <ul class="related-list">
           {top.relatedTops.map((rt) => {
             const t = tops.find((x) => x.slug === rt.slug);
@@ -592,22 +519,7 @@ function isExternalHttp(href: string): boolean {
       </div>
     )}
 
-    {topSources.length > 0 && (
-      <div class="section">
-        <h2>Sources</h2>
-        <p class="muted">
-          Prices, features and platform claims on this page were verified against these official listings and
-          documentation pages.
-        </p>
-        <ul class="sources-list">
-          {sourceItems.map(({ href, label, external }) => (
-            <li>
-              <a href={href} rel={external ? 'nofollow noopener' : null} target={external ? '_blank' : null}>{label}</a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    )}
+    <Sources urls={topSources} />
   </article>
 
   <style>
@@ -775,10 +687,6 @@ function isExternalHttp(href: string): boolean {
       gap: 8px;
       font-size: 14px;
     }
-    .tail-list .tail-desc {
-      display: block;
-      color: var(--muted);
-    }
 
     /* Сводная таблица */
     .table-scroll {
@@ -845,7 +753,6 @@ function isExternalHttp(href: string): boolean {
 
     /* Related tops и источники */
     .related-list,
-    .sources-list,
     .pair-list {
       margin: 10px 0 0;
       padding-left: 18px;

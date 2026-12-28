@@ -6,7 +6,9 @@
  *
  * Входы:
  *  - data-site/compare-groups.json — группы попарных сравнений топов;
- *  - data-site/compare-texts/<top>.json — пакеты групп (полное покрытие группы);
+ *  - data-site/compare-texts/<top>.json — пакеты групп (полное покрытие группы).
+ *    Группа без пакета допустима только при полном покрытии проверенными
+ *    текстами существующих пар из compare-legacy-texts-*.json;
  *  - data-site/compare-legacy-texts-*.json — переработанные наследие-пары
  *    (замена только существующих записей, добавление запрещено).
  *
@@ -71,10 +73,14 @@ const faqOf = (t) =>
     ? { faq: t.faq.map((item) => ({ q: String(item.q).trim(), a: String(item.a).trim() })) }
     : {};
 
+// Некоторые группы целиком состоят из пар из старых пакетов. Проверяем
+// такое покрытие после валидации самих текстов, а не по наличию страниц.
+const groupsWithoutPackage = [];
+const validatedLegacy = new Set();
 // --- пакеты групп ---
 for (const g of groups) {
   const file = path.join(textsDir, `${g.top}.json`);
-  if (!fs.existsSync(file)) { problems.push(`${g.top}: нет пакета ${g.top}.json`); continue; }
+  if (!fs.existsSync(file)) { groupsWithoutPackage.push(g); continue; }
   let pkg;
   try { pkg = JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { problems.push(`${g.top}: пакет не JSON (${e.message})`); continue; }
   if (pkg.top !== g.top) problems.push(`${g.top}: в пакете top=${pkg.top}`);
@@ -121,6 +127,7 @@ for (const lf of legacyFiles) {
     if (!finalByKey.has(k)) { problems.push(`legacy: пары ${k} нет в базе сравнений — добавление запрещено`); continue; }
     if (!bySlug.has(t.a) || !bySlug.has(t.b)) { problems.push(`legacy: слаг вне базы в паре ${k}`); continue; }
     if (!validText(k, t, "legacy")) continue;
+    validatedLegacy.add(k);
     report.replaced += 1;
     const prev = finalByKey.get(k);
     finalByKey.set(k, { ...prev,
@@ -130,6 +137,15 @@ for (const lf of legacyFiles) {
       ...(t.description !== undefined ? { description: String(t.description).trim() } : {}),
       ...(Array.isArray(t.faq) ? faqOf(t) : {}),
     });
+  }
+}
+
+for (const g of groupsWithoutPackage) {
+  const missing = g.pairs.map(({ a, b }) => keyOf(a, b)).filter((k) => !validatedLegacy.has(k));
+  if (!g.pairs.length || missing.length) {
+    problems.push(`${g.top}: нет пакета ${g.top}.json, не покрыты пары: ${missing.join(", ")}`);
+  } else {
+    report.processedTops += 1;
   }
 }
 
