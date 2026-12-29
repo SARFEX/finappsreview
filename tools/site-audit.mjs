@@ -79,6 +79,32 @@ for (const app of apps) {
   if (expectEnglish && CYR.test(desc)) problems.push(`${rel}: meta description содержит кириллицу`);
 }
 
+// File checks below strip fragments. Verify that every field test can be reached
+// from the comparison, and that each result still links back to the evidence.
+const importTests = readJson(path.join(dataSite, "import-tests.json"));
+const comparison = "/top/top-best-budgeting-apps/";
+const table = pageExists(comparison) ? fs.readFileSync(pagePath(comparison), "utf8") : "";
+if (!table.includes('id="statement-imports"')) problems.push("нет таблицы импорта выписок");
+for (const [slug, test] of Object.entries(importTests)) {
+  const url = `/app/${slug}/`;
+  const card = pageExists(url) ? fs.readFileSync(pagePath(url), "utf8") : "";
+  if (!card.includes('id="import-tests"') || !table.includes(`href="${url}#import-tests"`) ||
+      !card.includes(`href="${comparison}#statement-imports"`)) {
+    problems.push(`${slug}: нарушена связь между таблицей и тестами импорта`);
+  }
+  for (const run of test.runs) {
+    if (run.cents.length !== 5 || !run.cents.every(Number.isSafeInteger) ||
+        ![1, 5].includes(run.screens.length)) {
+      problems.push(`${slug}: проверьте пять остатков и снимки для ${run.label}`);
+    }
+    for (const screen of run.screens) {
+      if (!table.includes(`href="/field-tests/${slug}/${screen}"`)) {
+        problems.push(`${slug}: нет ссылки на результат ${screen}`);
+      }
+    }
+  }
+}
+
 // --- 2. страницы категорий ---
 const cats = [...new Set(apps.map((a) => a.category || "unknown"))];
 for (const c of cats) {

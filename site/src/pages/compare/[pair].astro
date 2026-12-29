@@ -4,6 +4,7 @@ import logosManifest from "../../data/logos.json";
 import { FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
+import { areRankedTogether } from '../../data/ranking-criteria.mjs';
 import { getComparePairs, getTops } from '../../data/curated';
 
 export function getStaticPaths() {
@@ -111,7 +112,7 @@ const siteA = websiteOf(appA);
 const siteB = websiteOf(appB);
 
 const pairTops = getTops().filter((top) =>
-  top.order?.includes(appA.slug) && top.order.includes(appB.slug),
+  areRankedTogether(top, appA.slug, appB.slug),
 );
 
 const pageJsonLd = {

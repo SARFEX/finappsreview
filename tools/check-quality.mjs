@@ -86,6 +86,7 @@ for (const p of pairs) {
   const key = `${p.aSlug}|${p.bSlug}`;
   const rev = `${p.bSlug}|${p.aSlug}`;
   if (p.aSlug === p.bSlug) problems.push(`пара сравнивает приложение с самим собой: ${p.aSlug}`);
+  if (seenPairs.has(key)) problems.push(`дубликат пары: ${key}`);
   if (seenPairs.has(rev)) problems.push(`пара и её реверс обе существуют: ${key}`);
   seenPairs.add(key);
   if (!bySlug.has(p.aSlug)) problems.push(`пара ${key}: aSlug не в базе`);

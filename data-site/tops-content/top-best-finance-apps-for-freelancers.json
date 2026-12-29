@@ -9,11 +9,14 @@
   "fingrom",
   "abby",
   "tiime",
+  "avaza",
+  "bookipi",
   "pocketsmith",
   "myfin-budget",
   "tellow",
   "accountable",
   "pohoda",
+  "found",
   "zenmoney",
   "monarch-money",
   "fina"
@@ -87,7 +90,7 @@
   },
   {
    "slug": "abby",
-   "whyHere": "Abby is the highest-placed invoicing-first app here because its feature list reaches past billing: tax estimates and tax filing sit alongside invoicing and client payments, giving it three of the five depth factors — a purpose score matched only by POHODA. The core trio of income, expense and manual tracking is complete. It misses the podium behind Fingrom by half a point of Total: Fingrom's free price and privacy-friendly six-platform build outweigh Abby's stronger purpose fit, while Abby gives up offline mode and multi-currency.",
+   "whyHere": "Abby combines invoicing and client payments with tax estimates. Those three features give it the same purpose score as Bookipi and POHODA. It finishes half a point behind Fingrom overall. Freelancers in France who do their own billing may prefer Abby despite its narrower platform support.",
    "strengths": [
     "Depth where client money concentrates: invoicing, client payments and tax estimates cover three of the five depth factors, with URSSAF declarations built for French micro-entrepreneurs",
     "Real-user audit is strong: fast compliant e-invoicing on a government-recognized platform ahead of the 2026 reform, Trustpilot 4.4 from 674 reviews and Capterra 4.7",
@@ -97,7 +100,7 @@
   },
   {
    "slug": "tiime",
-   "whyHere": "Tiime pairs the complete core trio with free invoicing and client-payment support, and its UX audit of 16 is the best in this ranking — independent reviews confirm the invoicing and accounting are genuinely 100% free, and the company answers 86% of negative Trustpilot reviews. It lands one place behind Abby because tax estimates and tax filing are missing from its depth coverage, and cash-flow projection and multi-currency are absent as well.",
+   "whyHere": "Tiime includes free invoicing and client payments. It ties Avaza and Bookipi on the overall score and takes the highest of those three places thanks to its UX score of 16 out of 20. It suits freelancers who already have a separate way to estimate tax.",
    "strengths": [
     "Best UX audit in the top: 4.8/5 on Google from 760+ reviews, negatives rare and actively answered",
     "Invoicing and electronic invoices are free, as is the professional account (bank account conditions apply), and it is a government-recognized platform (PDP) for e-invoicing",
@@ -106,8 +109,28 @@
    "lacked": "The depth set stops at invoicing and client payments — no cash-flow projection, tax estimates or multi-currency — so future balances and set-aside-for-taxes views need another tool, and the professional account is tied to the French banking ecosystem."
   },
   {
+   "slug": "avaza",
+   "whyHere": "Avaza turns time and expenses into client invoices. Its Revenue by Month report can show invoices by issue date or cash by payment date, so you can see whether a busy month has actually brought in cash. The report excludes sales tax. At 77 points, Avaza sits between Tiime and Bookipi on the UX tie-break.",
+   "strengths": [
+    "Turn tracked time and project expenses into client invoices",
+    "Compare amounts billed with payments received in the Revenue by Month report",
+    "Group receipts by customer and see revenue before sales tax"
+   ],
+   "lacked": "Access to finance reports depends on your role. Payments shown in the report are linked to invoices, so check how you will record cash received outside the invoicing workflow."
+  },
+  {
+   "slug": "bookipi",
+   "whyHere": "Bookipi combines invoicing, client payments and tax estimates with an income and expense calendar. In the mobile Cash flow view you can review paid invoices and log other income by hand. It scores well for fit but trails Tiime and Avaza on ease of use at the same total score.",
+   "strengths": [
+    "View income, paid invoices and expenses in a calendar on your phone",
+    "Add income and expenses by hand and look up individual transactions",
+    "Create invoices and accept client payments in the same app"
+   ],
+   "lacked": "Mobile and web expenses are stored separately. You can view the transactions on mobile, but the mobile Cash Flow screen does not generate an income and expense report."
+  },
+  {
    "slug": "pocketsmith",
-   "whyHere": "PocketSmith is the forecasting specialist, now sixth: the calendar of projected daily balances up to 60 years ahead covers cash-flow projection and multi-currency depth, but invoicing and client payments are absent from its feature set, which is what lets Abby and Tiime place higher despite weaker forecasting. The UX audit of 14 confirms engaged planners rely on it daily for years, while fiddly bank integrations and a stripped-down mobile app hold it back from the top three.",
+   "whyHere": "PocketSmith specializes in forecasting. Its calendar projects daily balances up to 60 years ahead and supports multiple currencies. It has no invoicing or client payments listed. The UX audit also found complaints about bank connections and the limited mobile app.",
    "strengths": [
     "Balances projected day by day up to 60 years ahead on a transactions calendar — no other pick here states a longer horizon",
     "Users in the audit rely on the forecasting daily, for years; multi-country bank sync is the reason they pay",
@@ -117,7 +140,7 @@
   },
   {
    "slug": "myfin-budget",
-   "whyHere": "MyFin Budget remains the free open-source all-rounder: the core trio is complete, cash-flow projection, multi-currency and offline mode come from the depth list, and it runs self-hosted or in a cloud demo mode with an Android client. Seventh place is the cost of an empty audit: no independent user reviews were found, so its UX score of 10 rests on card facts — half a point behind PocketSmith's evidence-backed 14.",
+   "whyHere": "MyFin Budget is a free, open-source option for tracking irregular payments in multiple currencies and projecting cash flow. It can run on your own server and has an Android client. We found too few independent reviews to judge long-term reliability, so its UX score rests on documented features.",
    "strengths": [
     "Free and open source (GPL-3.0): runs in a cloud demo mode or on the user's own infrastructure",
     "Every criteria feature of this top covered, with goals also on the card, plus investment tracking, multi-currency and cashflow projection",
@@ -127,7 +150,7 @@
   },
   {
    "slug": "tellow",
-   "whyHere": "Tellow is the Dutch counterpart of Abby and Tiime: invoices, quotations, receipt scanning and automatic bank connections for ZZP'ers, with the core trio complete and invoicing plus client payments as depth. It sits eighth, between MyFin Budget and Accountable: the UX audit of 14 is solid and users recommend it 92%, but the free plan is basic, electronic VAT filing starts on paid tiers, and cash-flow projection and multi-currency are absent from the depth set.",
+   "whyHere": "Tellow is the Dutch counterpart of Abby and Tiime: invoices, quotations, receipt scanning and automatic bank connections for ZZP'ers, with the core trio complete and invoicing plus client payments as depth. For freelancers in the Netherlands, electronic VAT filing may justify a paid plan. The catalog does not list forecasting or multi-currency support.",
    "strengths": [
     "Free tier includes a payment account with a Dutch IBAN and basic accounting, with invoicing, quotations and receipt scanning",
     "Users recommend it 92% on Trustpilot (4/5), and support actively answers most negative reviews",
@@ -137,7 +160,7 @@
   },
   {
    "slug": "accountable",
-   "whyHere": "Accountable is the mobile tax companion for German and Belgian self-employed: the core trio of income, expense and manual tracking is complete, and invoicing plus tax estimates cover two of the five depth factors. Ninth place is the coverage trade-off: no cash-flow projection, client payments or multi-currency, iOS and Android only, and the paid tiers that unlock tax filing cost about €20–30 a month.",
+   "whyHere": "Accountable is the mobile tax companion for German and Belgian self-employed: the core trio of income, expense and manual tracking is complete, and invoicing plus tax estimates cover two of the five depth factors. Its focus on local tax filing leaves gaps for anyone who also needs cash-flow forecasts or multiple currencies.",
    "strengths": [
     "Core criteria complete, with invoicing and tax estimates as depth: EÜR, USt-Voranmeldung and the income tax return are filed directly from the app in Germany and Belgium",
     "Real-user audit lands at 15/20: Trustpilot 4.6 across 1,100+ reviews, support answers within 24 hours, and freelancers report it replaced an accountant entirely",
@@ -147,7 +170,7 @@
   },
   {
    "slug": "pohoda",
-   "whyHere": "POHODA is the full desktop ledger: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows. Its purpose score matches Abby's — invoicing and multi-currency join cash-flow projection for three of five depth factors — but tenth place shows the trade-offs: a single platform, one-time licenses priced for the Czech and Slovak market, and a UX audit of 13 capped by support complaints from VIP-contract holders.",
+   "whyHere": "POHODA is the full desktop ledger: bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows. Its purpose score matches Abby's — invoicing and multi-currency join cash-flow projection for three of five depth factors — but the other factors limit its overall score, including a single platform, one-time licenses priced for the Czech and Slovak market, and a UX audit of 13 capped by support complaints from VIP-contract holders.",
    "strengths": [
     "One program covers bookkeeping, tax records, inventory, invoicing, payroll, bank reconciliation and cash-flow projection, fully offline on Windows",
     "One-time licenses per workstation (Mini from 2,980 Kč excl. VAT as of 1 September 2026); serves everyone from VAT non-payers to large firms per users",
@@ -156,8 +179,18 @@
    "lacked": "Support is unreachable even with paid VIP contracts, and contract and licence terms change annually mid-year, which loyal users find irritating."
   },
   {
+   "slug": "found",
+   "whyHere": "Found suits US freelancers who want a business account with expense categorization, invoicing and tax estimates. You can manually record cash payments and expenses paid with another card. Those entries update the books without transferring funds. At 72 points it ties POHODA on total and UX but has a lower purpose score.",
+   "strengths": [
+    "Record an expense paid with another card or a payment received in cash",
+    "Track deductible expenses and estimate taxes alongside invoicing",
+    "Keep manual bookkeeping entries separate from actual transfers"
+   ],
+   "lacked": "Found is a US business banking product. Manual entries change the books without moving funds, so reconcile the entries against cash and accounts held elsewhere."
+  },
+  {
    "slug": "zenmoney",
-   "whyHere": "Zenmoney automates the core instead of billing: bank sync across 3,300+ institutions worldwide with bank SMS parsing on the device and quick manual entry covers income and expense tracking with little typing. Eleventh place reflects the depth gap — cash-flow projection is its only depth factor, with no invoicing, client payments, tax estimates or multi-currency — and the audit records banks whose sync breaks and stays broken.",
+   "whyHere": "Zenmoney automates the core instead of billing: bank sync across 3,300+ institutions worldwide with bank SMS parsing on the device and quick manual entry covers income and expense tracking with little typing. Cash-flow projection is the only one of the five depth features listed. Check support for your bank before relying on automatic imports.",
    "strengths": [
     "Bank sync reaches 3,300+ institutions worldwide, and bank SMS parsing runs on the device, so little typing is needed",
     "Users call it the only app with trouble-free bank sync; support is praised",
@@ -193,7 +226,7 @@
   },
   {
    "q": "Do I need invoicing inside my freelancer finance app?",
-   "a": "You can use a separate billing service. Abby, Tiime, Tellow and Accountable include invoicing. With onbalance or hledger, you need a separate way to send invoices."
+   "a": "You can use a separate billing service. Abby, Tiime, Avaza, Bookipi, Found, Tellow and Accountable include invoicing. With onbalance or hledger, you need a separate way to send invoices."
   },
   {
    "q": "Which freelancer finance apps in this ranking are free?",
@@ -208,7 +241,7 @@
    "a": "Enter an expense for one project, record a partial payment and leave the rest unpaid. Check whether you can find both amounts a month later without counting the unpaid balance as cash."
   }
  ],
- "why": "Bookipi and Avaza lack the income tracking tag in our catalog. Found lacks manual entry. We excluded all three from this ranking. For tools that turn billable hours into invoices, see [invoicing apps for freelancers](/top/top-freelance-invoicing-time-tracking/).",
+ "why": "We count a payment when it arrives. Avaza can group collected payments by date, Bookipi shows income and expenses in its mobile Cash Flow view, and Found lets you record cash payments by hand. For billing clients by the hour, see [invoicing apps for freelancers](/top/top-freelance-invoicing-time-tracking/).",
  "criteriaFeatures": [
   "incomeTracking",
   "expenseTracking",
@@ -232,5 +265,10 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-12-29"
+ "lastUpdated": "2026-12-29",
+ "sources": [
+  "https://support.avaza.com/revenue-by-month/",
+  "https://bookipi.com/guides/invoice-mobile-app/how-to-view-a-list-of-transactions-in-cashflow/",
+  "https://found.com/help/bookkeeping/manual-transactions-vs-regular-transactions"
+ ]
 }

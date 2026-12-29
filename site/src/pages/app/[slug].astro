@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ImportTests from '../../components/ImportTests.astro';
 import logosManifest from '../../data/logos.json';
 import opinionsData from '../../data/opinions.json';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS, STATUS_LABELS } from '../../data/categories';
@@ -8,10 +9,11 @@ import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT } from '../../data/site-con
 import { getSimilarApps } from '../../data/related';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
-import { getComparePairs, getTops } from '../../data/curated';
-import { matchesCriteria } from '../../data/ranking-criteria.mjs';
+import { getComparePairs, getTops, getImportTests } from '../../data/curated';
+import { isListed } from '../../data/ranking-criteria.mjs';
 
 export function getStaticPaths() {
+  const importTests = getImportTests();
   // Дизамбигуация <title>: у 15 имён в каталоге по два разных продукта, и без
   // различителя их заголовки полностью совпадают (keeper и keeper-2 и т.п.).
   // Для неуникальных имён добавляем разработчика, а если разработчик в группе
@@ -34,11 +36,11 @@ export function getStaticPaths() {
   };
   return apps.map((app) => ({
     params: { slug: app.slug },
-    props: { app, titleName: titleName(app) },
+    props: { app, titleName: titleName(app), importTest: importTests[app.slug] },
   }));
 }
 
-const { app, titleName } = Astro.props;
+const { app, titleName, importTest } = Astro.props;
 const logoManifest = logosManifest.has;
 const logoPath = "/logos/" + app.slug + ".png";
 const hasLogo = Boolean(logoManifest[app.slug]);
@@ -169,17 +171,14 @@ const compareLinks = getComparePairs()
   })
   .filter((l) => l !== null);
 const topLinks = getTops()
-  // В топах участвуют не только приложения, прошедшие формальный фильтр: редакционный
-  // order может включать «вне критериев». Такие топы тоже дают обратную ссылку —
-  // иначе карточка приложения молчит о месте в списке.
-  .filter((t) => matchesCriteria(app, t.criteria) || (Array.isArray(t.order) && t.order.includes(app.slug)))
+  .filter((t) => isListed(app, t))
   .map((t) => {
     // Позиция в топе — как её показывает страница топа: номер в едином
     // ранжированном списке (логика повторяет getStaticPaths top/[slug].astro).
     const order = Array.isArray(t.order) ? t.order : [];
     const pos = order.indexOf(app.slug);
     const shortTitle = t.title.split(":")[0].trim();
-    const label = pos >= 0 ? `#${pos + 1} in ${shortTitle}` : shortTitle;
+    const label = pos >= 0 ? `#${pos + 1} in ${shortTitle}` : `${shortTitle} (unranked)`;
     return { href: `/top/${t.slug}/`, title: t.title, label };
   });
 // Статьи-гайды, затрагивающие это приложение (обратная перелинковка из статей).
@@ -268,6 +267,8 @@ const jsonld = {
         .filter(Boolean)
         .map((para) => <p>{para}</p>)}
     </div>
+
+    {importTest && <ImportTests slug={app.slug} name={app.name} test={importTest} />}
 
     {usersSay && (
       <div class="section users-say">
@@ -398,7 +399,7 @@ const jsonld = {
 
     {topLinks.length > 0 && (
       <div class="section">
-        <h2>Rankings featuring {app.name}</h2>
+        <h2>Lists that include {app.name}</h2>
         <ul class="crosslinks">
           {topLinks.map((l) => (
             <li><a href={l.href}>{l.label}</a></li>
@@ -410,10 +411,14 @@ const jsonld = {
     {similarApps.length > 0 && (
       <div class="section">
         <h2>Related apps</h2>
-        <p class="muted">Other apps with similar features in {categoryLabel}</p>
         <ul class="crosslinks">
           {similarApps.map((s) => (
-            <li><a href={`/app/${s.slug}/`}>{s.name}</a></li>
+            <li>
+              <a href={`/app/${s.slug}/`}>{s.name}</a>
+              <span class="muted">
+                {' · '}{[s.region, ...s.shared.slice(0, 2).map(f => FEATURE_LABELS[f] ?? f)].filter(Boolean).join(' · ')}
+              </span>
+            </li>
           ))}
         </ul>
       </div>

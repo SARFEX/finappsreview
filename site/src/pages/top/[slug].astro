@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ImportComparison from '../../components/ImportComparison.astro';
 import Sources from '../../components/Sources.astro';
 import PageHero from '../../components/PageHero.astro';
 import logosManifest from '../../data/logos.json';
@@ -8,7 +9,7 @@ import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS 
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
 import { getTops, getSources, getTopUxScores, getComparePairs, renderRich } from '../../data/curated';
-import { isEligible, matchesCriteria } from '../../data/ranking-criteria.mjs';
+import { isEligible, matchesCriteria, areRankedTogether } from '../../data/ranking-criteria.mjs';
 
 type AppRecord = (typeof apps)[number];
 
@@ -48,6 +49,7 @@ const logoManifest = logosManifest.has;
 const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
 const tops = getTops();
 const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
+const showImportTests = top.slug === 'top-best-budgeting-apps';
 const topSources = getSources('tops', top.slug);
 
 // Редакционный срез (order) и «хвост» — подошедшие по критериям приложения вне
@@ -58,9 +60,8 @@ const tail = order ? list.filter((a) => !order.includes(a.slug)) : [];
 
 // Derive both directions of the links from the current ranking and live comparison pages.
 const appBySlug = new Map(apps.map((a) => [a.slug, a]));
-const rankedSlugs = new Set(cut.map((app) => app.slug));
 const groupPairs = getComparePairs()
-  .filter((pair) => rankedSlugs.has(pair.aSlug) && rankedSlugs.has(pair.bSlug))
+  .filter((pair) => areRankedTogether(top, pair.aSlug, pair.bSlug))
   .map(({ aSlug, bSlug }) => ({
     href: `/compare/${aSlug}-vs-${bSlug}/`,
     a: appBySlug.get(aSlug),
@@ -303,6 +304,12 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
         : <p class="lead">{top.description}</p>}
     </PageHero>
 
+    {showImportTests && (
+      <p class="import-link">
+        <a href="#statement-imports">Compare statement imports in eight apps</a> · Test files and screenshots
+      </p>
+    )}
+
     {tableRows.length > 0 && (
       <div class="section">
         <h2>Scores for {scoreRows.length} apps</h2>
@@ -474,6 +481,8 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
       )}
     </div>
 
+    {showImportTests && <ImportComparison />}
+
     {groupPairs.length > 0 && (
       <div class="section">
         <h2>Head-to-head comparisons</h2>
@@ -523,6 +532,8 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
   </article>
 
   <style>
+    .import-link { font-size: 15px; color: var(--muted); }
+    .import-link a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
     .byline {
       margin: -4px 0 14px;
       color: var(--muted);

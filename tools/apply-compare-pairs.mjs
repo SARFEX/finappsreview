@@ -127,9 +127,13 @@ for (const lf of legacyFiles) {
     if (!finalByKey.has(k)) { problems.push(`legacy: пары ${k} нет в базе сравнений — добавление запрещено`); continue; }
     if (!bySlug.has(t.a) || !bySlug.has(t.b)) { problems.push(`legacy: слаг вне базы в паре ${k}`); continue; }
     if (!validText(k, t, "legacy")) continue;
+    const prev = finalByKey.get(k);
+    if (prev.aSlug !== t.a || prev.bSlug !== t.b) {
+      problems.push(`legacy: перепутаны стороны сравнения ${k}`);
+      continue;
+    }
     validatedLegacy.add(k);
     report.replaced += 1;
-    const prev = finalByKey.get(k);
     finalByKey.set(k, { ...prev,
       why: String(t.why).trim(), verdict: String(t.verdict).trim(),
       keyDifferences: (t.keyDifferences || []).map((x) => String(x).trim()),
@@ -150,7 +154,7 @@ for (const g of groupsWithoutPackage) {
 }
 
 if (problems.length === 0) {
-  fs.writeFileSync(pairsPath, JSON.stringify([...finalByKey.values()], null, 1), "utf8");
+  fs.writeFileSync(pairsPath, JSON.stringify([...finalByKey.values()], null, 1) + "\n", "utf8");
 }
 
 report.totalPairs = finalByKey.size;

@@ -86,6 +86,34 @@ export function getComparePairs(): ComparePair[] {
   return readDataSiteJson<ComparePair[]>('compare-pairs.json');
 }
 
+export interface ImportTest {
+  date: string;
+  version: string;
+  method: string;
+  runs: {
+    label: string;
+    // Saved account balance after A, A again, B, C, D, in US cents.
+    cents: [number, number, number, number, number];
+    // One terminal capture can cover all five steps.
+    screens: [string] | [string, string, string, string, string];
+  }[];
+  cases: {
+    question: string;
+    setup: string;
+    original?: string;
+    sequence?: boolean;
+    results: { setting: string; observed: string; balance: string; preview?: string; ledger: string }[];
+    takeaway: string;
+    repeat?: string;
+    sample?: string;
+    download?: string;
+  }[];
+}
+
+export function getImportTests(): Partial<Record<string, ImportTest>> {
+  return readDataSiteJson('import-tests.json');
+}
+
 export function getTops(): TopEntry[] {
   return readDataSiteJson<TopEntry[]>('tops.json');
 }

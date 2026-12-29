@@ -84,9 +84,9 @@ for (const { rel, html } of contentPages) {
     catch { critical.push(`/${rel}: ошибка JSON-LD`); }
   }
   if (isApp) {
-    const app = schemas.find((s) => s?.["@type"] === "SoftwareApplication");
-    if (app?.url !== canon) critical.push(`/${rel}: нет SoftwareApplication с каноническим URL`);
-    if (app?.review || app?.aggregateRating) critical.push(`/${rel}: сторонние отзывы в JSON-LD`);
+    const apps = schemas.filter((s) => s?.["@type"] === "SoftwareApplication");
+    if (apps.length !== 1 || apps[0].url !== canon) critical.push(`/${rel}: ожидается один SoftwareApplication с каноническим URL`);
+    if (apps.some((app) => "review" in app || "aggregateRating" in app)) critical.push(`/${rel}: сторонние отзывы в JSON-LD`);
   }
   if (isTop && !schemas.some((s) => s?.["@type"] === "ItemList")) warnings.push(`${rel}: нет JSON-LD ItemList`);
   // тонкий контент: считаем слова вне тегов

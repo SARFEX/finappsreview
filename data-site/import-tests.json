@@ -1,0 +1,666 @@
+{
+  "actual-budget": {
+    "date": "2026-12-25",
+    "version": "26.12.0",
+    "method": "We used browser automation in a local copy of the web app in Chromium with US English settings. We started each run with an empty budget and a $0 account. All transactions were fictional. We connected no bank or sync server.",
+    "cases": [
+      {
+        "question": "Why did four imported rows leave the balance $100 too high?",
+        "setup": "Our CSV had separate Debit and Credit columns. Salary and a refund added $1,220. Groceries ($85.20) and lunch ($14.80) should have brought the balance down to $1,120.",
+        "results": [
+          {
+            "setting": "Suggested mapping",
+            "observed": "Both expense amounts went into Notes. Each row contributed $0.",
+            "balance": "$1,220.00",
+            "preview": "default-preview.png",
+            "ledger": "default-result.png"
+          },
+          {
+            "setting": "Separate columns",
+            "observed": "Both expenses reduced the balance.",
+            "balance": "$1,120.00",
+            "preview": "split-preview.png",
+            "ledger": "split-result.png"
+          }
+        ],
+        "takeaway": "Check the amounts in the preview even when the row count is right. For this file, select “Split amount into separate inflow/outflow columns”, clear Notes, map Debit to Outflow and Credit to Inflow. Check for −85.20 and −14.80 before you import.",
+        "sample": "bank.csv",
+        "download": "Download the four transactions (CSV)"
+      },
+      {
+        "question": "Can a new payment look like a duplicate?",
+        "setup": "We recorded four $4.50 purchases at the same café on the same day. With three already in the account, we imported the fourth payment on its own. We left “Merge with existing transactions” on.",
+        "results": [
+          {
+            "setting": "CSV without IDs",
+            "observed": "Actual offered to add zero transactions.",
+            "balance": "$974.50",
+            "preview": "csv-new.png",
+            "ledger": "csv-new-result.png"
+          },
+          {
+            "setting": "OFX with a new ID",
+            "observed": "Actual added the fourth payment.",
+            "balance": "$970.00",
+            "preview": "ofx-new.png",
+            "ledger": "ofx-new-result.png"
+          }
+        ],
+        "takeaway": "Importing the full statement brought both balances to $970.00. If your bank provides stable transaction IDs in OFX, they can help distinguish identical payments. With CSV, compare the count of repeated charges and the closing balance against your statement.",
+        "repeat": "Start each format in a separate empty budget. Import A, A again, B, C and D in order. B overlaps A. The table above shows the balance after C. D contains the full statement.",
+        "sample": "statements.zip",
+        "download": "Download all eight CSV and OFX files (ZIP)"
+      }
+    ],
+    "runs": [
+      {
+        "label": "CSV",
+        "cents": [
+          95925,
+          95925,
+          97450,
+          97450,
+          97000
+        ],
+        "screens": [
+          "csv-a-result.png",
+          "csv-aa-result.png",
+          "csv-b-result.png",
+          "csv-new-result.png",
+          "csv-d-result.png"
+        ]
+      },
+      {
+        "label": "OFX",
+        "cents": [
+          95925,
+          95925,
+          97450,
+          97000,
+          97000
+        ],
+        "screens": [
+          "ofx-a-result.png",
+          "ofx-aa-result.png",
+          "ofx-b-result.png",
+          "ofx-new-result.png",
+          "ofx-d-result.png"
+        ]
+      }
+    ]
+  },
+  "cashew": {
+    "date": "2026-12-26",
+    "version": "6.7.2",
+    "method": "We tested the web app in Chromium with a fresh local budget for each run. We used fictional USD transactions and left bank sync off.",
+    "cases": [
+      {
+        "question": "How do you enter a file with separate debits and credits?",
+        "setup": "Our bank CSV put income in Credit and spending in Debit. The import screen let us select one column for Amount. We subtracted Debit from Credit, treating blanks as zero, used Payee as Title and filled Category with Other.",
+        "results": [
+          {
+            "setting": "Prepared CSV",
+            "observed": "Cashew recorded $1,220 in deposits and $100 in expenses across four rows.",
+            "balance": "$1,120.00",
+            "preview": "prepared.png",
+            "ledger": "bank-transactions.png"
+          }
+        ],
+        "takeaway": "Check the signs before importing. In our file, groceries became −85.20 and the refund became +20.00. A single positive Amount column for all four rows would lose that distinction.",
+        "original": "original.png"
+      },
+      {
+        "question": "What if last week’s file is uploaded twice?",
+        "setup": "The first four rows left $959.25. We submitted that same file again, then added the overlapping file, the single café payment and the complete statement. We also imported the complete statement once into a separate empty budget.",
+        "results": [
+          {
+            "setting": "A again",
+            "observed": "The second upload added four more transactions, including another $1,000 payroll deposit.",
+            "balance": "$1,918.50",
+            "preview": "aa-setup.png",
+            "ledger": "aa-ledger.png"
+          },
+          {
+            "setting": "After all five uploads",
+            "observed": "The account showed 23 transactions. The statement had eight.",
+            "balance": "$2,858.50",
+            "preview": "d-home.png",
+            "ledger": "d-ledger.png"
+          },
+          {
+            "setting": "D alone",
+            "observed": "All eight rows were present, including four identical café purchases.",
+            "balance": "$970.00",
+            "preview": "clean-home.png",
+            "ledger": "clean-ledger.png"
+          }
+        ],
+        "takeaway": "If you imported part of the month already, check the last transaction in the account before submitting another file. Remove rows already recorded and keep each distinct purchase.",
+        "sequence": true
+      }
+    ],
+    "runs": [
+      {
+        "label": "Prepared CSV",
+        "cents": [
+          95925,
+          191850,
+          189300,
+          188850,
+          285850
+        ],
+        "screens": [
+          "a-ledger.png",
+          "aa-ledger.png",
+          "b-ledger.png",
+          "c-ledger.png",
+          "d-ledger.png"
+        ]
+      }
+    ]
+  },
+  "fingrom": {
+    "date": "2026-12-26",
+    "version": "8.8.1",
+    "method": "We ran the web release locally in Chromium. We opened each USD account at zero before the first transaction and used a fresh account for each format.",
+    "cases": [
+      {
+        "question": "Which field tells Fingrom that a refund is income?",
+        "setup": "We combined Debit and Credit into a positive Amount column and supplied a separate Type. We mapped spending to Bill, income to Invoice, Payee to Description and the category to Other.",
+        "results": [
+          {
+            "setting": "Amount and Type",
+            "observed": "The account received the salary and refund. Groceries and lunch reduced the balance by $100.",
+            "balance": "$1,120.00",
+            "preview": "prepared.png",
+            "ledger": "bank-home.png"
+          }
+        ],
+        "takeaway": "Check one payment and one refund before importing the rest of your history. A positive number alone does not tell this mapping which way the money moved.",
+        "original": "original.png"
+      },
+      {
+        "question": "Can Fingrom recognize a repeat in a CSV?",
+        "setup": "We imported A twice, then B, C and D. First we used CSV without IDs. Next we added one column with the same stable IDs used in the OFX files and mapped it to Unique Transaction Identifier. Each run began with $959.25 after A.",
+        "results": [
+          {
+            "setting": "CSV without IDs",
+            "observed": "Repeating A doubled the balance to $1,918.50. After D, the list included repeated rail and market charges.",
+            "balance": "$2,858.50",
+            "preview": "csv-aa-home.png",
+            "ledger": "csv-d-home.png"
+          },
+          {
+            "setting": "CSV with IDs",
+            "observed": "Fingrom skipped all four rows on the repeat, added three from B and one from C, then skipped all eight from D.",
+            "balance": "$970.00",
+            "preview": "id-a-setup.png",
+            "ledger": "id-d-home.png"
+          },
+          {
+            "setting": "OFX sequence",
+            "observed": "The repeated A left $959.25. Fingrom accepted the new café purchase in C and the final D left the balance unchanged.",
+            "balance": "$970.00",
+            "preview": "ofx-c-receipt.png",
+            "ledger": "ofx-d-home.png"
+          },
+          {
+            "setting": "CSV without IDs, D alone",
+            "observed": "A single upload to an empty account preserved all four $4.50 purchases.",
+            "balance": "$970.00",
+            "preview": "csv-clean-setup.png",
+            "ledger": "csv-clean-home.png"
+          }
+        ],
+        "takeaway": "If your bank exports a stable transaction ID, map it to Unique Transaction Identifier. A row number that starts over in each file can refer to a different purchase next time. Without IDs, check for overlap before you import.",
+        "sequence": true
+      },
+      {
+        "question": "Is it enough for the CSV to contain an ID?",
+        "setup": "We repeated exactly the same six-column file in two fresh accounts. In one we left ID on Ignore. In the other we assigned ID to Unique Transaction Identifier. Both accounts had $959.25 before the repeat.",
+        "results": [
+          {
+            "setting": "ID ignored",
+            "observed": "Fingrom added the rows again. Payroll appeared twice in the total.",
+            "balance": "$1,918.50",
+            "preview": "ignored-aa-setup.png",
+            "ledger": "ignored-aa-home.png"
+          },
+          {
+            "setting": "ID mapped",
+            "observed": "Fingrom reported four rows already present and zero imported.",
+            "balance": "$959.25",
+            "preview": "id-aa-setup.png",
+            "ledger": "id-aa-receipt.png"
+          }
+        ],
+        "takeaway": "To check this with the kit, use fin-id-statement-a.csv twice in each account. Choose the same ID mapping on both uploads within each account."
+      }
+    ],
+    "runs": [
+      {
+        "label": "CSV without IDs",
+        "cents": [
+          95925,
+          191850,
+          189300,
+          188850,
+          285850
+        ],
+        "screens": [
+          "csv-a-home.png",
+          "csv-aa-home.png",
+          "csv-b-home.png",
+          "csv-c-home.png",
+          "csv-d-home.png"
+        ]
+      },
+      {
+        "label": "CSV with IDs",
+        "cents": [
+          95925,
+          95925,
+          97450,
+          97000,
+          97000
+        ],
+        "screens": [
+          "id-a-home.png",
+          "id-aa-home.png",
+          "id-b-home.png",
+          "id-c-home.png",
+          "id-d-home.png"
+        ]
+      },
+      {
+        "label": "OFX",
+        "cents": [
+          95925,
+          95925,
+          97450,
+          97000,
+          97000
+        ],
+        "screens": [
+          "ofx-a-home.png",
+          "ofx-aa-home.png",
+          "ofx-b-home.png",
+          "ofx-c-home.png",
+          "ofx-d-home.png"
+        ]
+      }
+    ]
+  },
+  "myfin-budget": {
+    "date": "2026-12-26",
+    "version": "10.12.0",
+    "method": "We ran the web app with MyFin API 5.8.0 and MariaDB 11.8 locally. We pasted CSV text through the clipboard in Chromium, starting each test with an empty USD current account. We confirmed the saved totals in the database. After an initial database conflict, we repeated the entire test with fresh accounts and READ COMMITTED isolation.",
+    "cases": [
+      {
+        "question": "Can you paste separate Debit and Credit columns?",
+        "setup": "We copied the four rows with their header. MyFin recognized the date format, Debit and Credit. We changed the Payee column from Ignore to Description and selected the Bank account.",
+        "results": [
+          {
+            "setting": "Pasted CSV",
+            "observed": "The four saved transactions left $1,120 in Bank, including the $20 refund.",
+            "balance": "$1,120.00",
+            "preview": "bank-setup.png",
+            "ledger": "bank-result.png"
+          }
+        ],
+        "takeaway": "Read the proposed account balance before you confirm. For this file the two expenses should reduce $1,220 to $1,120.",
+        "original": "original.png"
+      },
+      {
+        "question": "Can the confirmation screen catch a repeated paste?",
+        "setup": "We used a new account named Statement. The confirmation dialog showed the number of selected rows and the proposed balance. We accepted the selected rows each time. For a control we pasted D once into another empty account.",
+        "results": [
+          {
+            "setting": "A again",
+            "observed": "The dialog proposed four more rows. Confirming them doubled the balance.",
+            "balance": "$1,918.50",
+            "preview": "aa-confirm.png",
+            "ledger": "aa-result.png"
+          },
+          {
+            "setting": "After D",
+            "observed": "The Statement account held 23 rows after the five pastes.",
+            "balance": "$2,858.50",
+            "preview": "d-confirm.png",
+            "ledger": "d-result.png"
+          },
+          {
+            "setting": "D alone",
+            "observed": "The Single import account held the eight intended transactions.",
+            "balance": "$970.00",
+            "preview": "clean-confirm.png",
+            "ledger": "clean-result.png"
+          }
+        ],
+        "takeaway": "Compare the balance for the account named in the dialog with your statement. If an identical paste proposes another deposit, cancel it. The toolbar shows totals across accounts.",
+        "sequence": true
+      }
+    ],
+    "runs": [
+      {
+        "label": "CSV via clipboard",
+        "cents": [
+          95925,
+          191850,
+          189300,
+          188850,
+          285850
+        ],
+        "screens": [
+          "a-result.png",
+          "aa-result.png",
+          "b-result.png",
+          "c-result.png",
+          "d-result.png"
+        ]
+      }
+    ]
+  },
+  "homebank-2": {
+    "date": "2026-12-26",
+    "version": "5.8.6",
+    "method": "We used the Linux desktop app with empty USD accounts. The screenshots use a decimal comma. We kept the proposed row selections for the five imports and tested a manual correction separately.",
+    "cases": [
+      {
+        "question": "What did we change in the bank CSV?",
+        "setup": "The Next button stayed disabled for the original CSV. We used HomeBank’s semicolon layout without a header. We placed the date first, payee fourth, signed amount sixth and category seventh. We used 0 for the payment type and left the number, memo and tags empty.",
+        "results": [
+          {
+            "setting": "HomeBank layout",
+            "observed": "All four rows were selected. The Today column showed $1,120 after applying the import.",
+            "balance": "$1,120.00",
+            "preview": "bank-layout.png",
+            "ledger": "bank-repeat-result.png"
+          }
+        ],
+        "takeaway": "Choose the destination account and confirm the date order. Check that the red expenses are $85.20 and $14.80 before applying the import.",
+        "original": "original.png"
+      },
+      {
+        "question": "Which café purchases did the suggested selection leave out?",
+        "setup": "Four purchases at Station Cafe each cost $4.50 on December 2. The CSV preview struck out one of the first two, even with an empty account. We kept the suggested selections through D in both formats.",
+        "results": [
+          {
+            "setting": "CSV after D",
+            "observed": "Only one café charge counted. The balance was $13.50 above the statement.",
+            "balance": "$983.50",
+            "preview": "a-setup.png",
+            "ledger": "d-result.png"
+          },
+          {
+            "setting": "OFX after D",
+            "observed": "Both initial purchases counted. The later two were left out, a $9 difference.",
+            "balance": "$979.00",
+            "preview": "ofx-c-setup.png",
+            "ledger": "ofx-d-result.png"
+          },
+          {
+            "setting": "CSV after review",
+            "observed": "We reopened D and selected only the three missing café charges.",
+            "balance": "$970.00",
+            "preview": "repair-selected.png",
+            "ledger": "repair-result.png"
+          }
+        ],
+        "takeaway": "Count the repeated amounts on your bank statement before accepting the selection. Check the possible duplicate panel, then select only the missing transactions. Selecting every row would also repeat payroll.",
+        "sequence": true
+      }
+    ],
+    "runs": [
+      {
+        "label": "Prepared CSV",
+        "cents": [
+          96375,
+          96375,
+          98350,
+          98350,
+          98350
+        ],
+        "screens": [
+          "a-result.png",
+          "aa-result.png",
+          "b-result.png",
+          "c-result.png",
+          "d-result.png"
+        ]
+      },
+      {
+        "label": "OFX",
+        "cents": [
+          95925,
+          95925,
+          97900,
+          97900,
+          97900
+        ],
+        "screens": [
+          "ofx-a-result.png",
+          "ofx-aa-result.png",
+          "ofx-b-result.png",
+          "ofx-c-result.png",
+          "ofx-d-result.png"
+        ]
+      }
+    ]
+  },
+  "kmymoney": {
+    "date": "2026-12-26",
+    "version": "5.1.3",
+    "method": "We tested the Linux desktop version with new USD checking accounts. We used the banking CSV wizard and the OFX importer. We read the saved account total after each import.",
+    "cases": [
+      {
+        "question": "Can the banking wizard read separate debit and credit columns?",
+        "setup": "We set the first data row to line 2, assigned Date to column 1 and Payee to column 2, then chose the Debit/credit tab. Columns 3 and 4 carried the debits and credits.",
+        "results": [
+          {
+            "setting": "Debit/credit tab",
+            "observed": "Both payments and both deposits appeared in the ledger. We left categories unassigned.",
+            "balance": "$1,120.00",
+            "preview": "mapping2.png",
+            "ledger": "bank-ledger.png"
+          }
+        ],
+        "takeaway": "Check the Payment and Deposit columns in the ledger after the first import. Salary should be a deposit and lunch should be a payment."
+      },
+      {
+        "question": "Does a one-row statement add the fourth café purchase?",
+        "setup": "We imported A, repeated it and then imported B. Both accounts stood at $974.50 with three café charges. C contained just the fourth one. We used a signed Amount column for these CSV files.",
+        "results": [
+          {
+            "setting": "CSV after C",
+            "observed": "The preview showed −$4.50. The balance stayed at $974.50 after import.",
+            "balance": "$974.50",
+            "preview": "c-preview.png",
+            "ledger": "c-result.png"
+          },
+          {
+            "setting": "OFX after C",
+            "observed": "The transaction had its own ID. The account fell by $4.50.",
+            "balance": "$970.00",
+            "preview": "ofx-c-result.png",
+            "ledger": "ofx-c-home.png"
+          }
+        ],
+        "takeaway": "The complete statement D brought the CSV account to $970 too. When one late payment looks identical to a previous one, compare the count on the full statement before adding it by hand.",
+        "sequence": true
+      }
+    ],
+    "runs": [
+      {
+        "label": "CSV",
+        "cents": [
+          95925,
+          95925,
+          97450,
+          97450,
+          97000
+        ],
+        "screens": [
+          "a-result.png",
+          "aa-result.png",
+          "b-result.png",
+          "c-result.png",
+          "d-result.png"
+        ]
+      },
+      {
+        "label": "OFX",
+        "cents": [
+          95925,
+          95925,
+          97450,
+          97000,
+          97000
+        ],
+        "screens": [
+          "ofx-a-home.png",
+          "ofx-aa-home.png",
+          "ofx-b-home.png",
+          "ofx-c-home.png",
+          "ofx-d-home.png"
+        ]
+      }
+    ]
+  },
+  "hledger": {
+    "date": "2026-12-26",
+    "version": "1.32.3",
+    "method": "We ran hledger import on Linux with an empty journal for each run. Our rules post to assets:bank and equity:opening. We read the bank posting balance in dollars. The screenshots show terminal output.",
+    "cases": [
+      {
+        "question": "Which rule maps both columns to the bank account?",
+        "setup": "We imported the original bank.csv using bank.rules. The fields line assigns Debit to amount-out and Credit to amount-in. The first line is skipped because it contains the header.",
+        "results": [
+          {
+            "setting": "Bank register",
+            "observed": "The running total fell after groceries and lunch, then rose by $20 after the refund.",
+            "balance": "$1,120.00",
+            "ledger": "bank.png"
+          }
+        ],
+        "takeaway": "Check the register for assets:bank. A report that includes the offsetting equity account will show a net total of zero."
+      },
+      {
+        "question": "Does renaming the export affect an incremental import?",
+        "setup": "We used feed.rules in both runs. First we replaced feed.csv at each step and kept its .latest.feed.csv state file. Then we started over and used statement-a.csv twice, followed by the separate B, C and D filenames.",
+        "results": [
+          {
+            "setting": "Same path",
+            "observed": "After A, two later café rows dated December 2 never entered the journal. The balance finished $9 high.",
+            "balance": "$979.00",
+            "ledger": "same.png"
+          },
+          {
+            "setting": "Separate paths",
+            "observed": "The second A added nothing. B, C and D each added all their rows, leaving 19 entries.",
+            "balance": "$1,899.25",
+            "ledger": "distinct.png"
+          },
+          {
+            "setting": "D alone",
+            "observed": "A one-time import of D into a new journal added all eight transactions.",
+            "balance": "$970.00",
+            "ledger": "clean.png"
+          }
+        ],
+        "takeaway": "Use a consistent path for a chronological feed and check for late postings dated before its latest import. Run import with --dry-run before applying an overlapping export under a new name.",
+        "sequence": true
+      }
+    ],
+    "runs": [
+      {
+        "label": "CSV, same path",
+        "cents": [
+          95925,
+          95925,
+          97900,
+          97900,
+          97900
+        ],
+        "screens": [
+          "same.png"
+        ]
+      },
+      {
+        "label": "CSV, separate paths",
+        "cents": [
+          95925,
+          95925,
+          93375,
+          92925,
+          189925
+        ],
+        "screens": [
+          "distinct.png"
+        ]
+      }
+    ]
+  },
+  "paisa": {
+    "date": "2026-12-26",
+    "version": "0.8.2",
+    "method": "We used the local web interface with Ledger 3.3.2 on Linux, USD and two empty journals. We created custom templates, copied the generated entries into the editor and saved main.ledger. This is a manual workflow. Each paste adds the rows you choose to include.",
+    "runs": [
+      {
+        "label": "CSV, manual append",
+        "cents": [
+          95925,
+          191850,
+          189300,
+          188850,
+          285850
+        ],
+        "screens": [
+          "a-result.png",
+          "aa-result.png",
+          "b-result.png",
+          "c-result.png",
+          "d-result.png"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "question": "Can a template handle separate debit and credit columns?",
+        "setup": "In the Import screen we loaded bank.csv and used the split template in the kit. It reads the date and payee from A and B. It makes column C negative for a debit and uses D for a credit. The date check skips the header.",
+        "results": [
+          {
+            "setting": "Split template",
+            "observed": "The editor showed four entries, with the $20 refund increasing the bank balance.",
+            "balance": "$1,120.00",
+            "preview": "bank-setup.png",
+            "ledger": "bank-result.png"
+          }
+        ],
+        "takeaway": "Check the line for Assets:Bank. The zero at the bottom includes Equity:Other, which holds the offsetting postings for our test."
+      },
+      {
+        "question": "What does pasting the entire export add to the journal?",
+        "setup": "We opened the signed CSV files in sequence, using the same template each time. We copied the entire output into the editor and appended it to our test journal. This deliberately includes the overlapping rows.",
+        "sequence": true,
+        "results": [
+          {
+            "setting": "A again",
+            "observed": "The second paste included a second copy of payroll and both café charges.",
+            "balance": "$1,918.50",
+            "preview": "aa-setup.png",
+            "ledger": "aa-result.png"
+          },
+          {
+            "setting": "After D",
+            "observed": "The saved journal contained 23 bank postings for eight distinct transactions.",
+            "balance": "$2,858.50",
+            "preview": "d-setup.png",
+            "ledger": "d-result.png"
+          }
+        ],
+        "takeaway": "Compare the generated entries with your journal before pasting. Keep new purchases even when they look alike. These totals measure the effect of appending every row with our template. We did not test automatic matching."
+      }
+    ]
+  }
+}

@@ -9,7 +9,7 @@
   "alternatives": [
     {
       "slug": "actual-budget",
-      "blurb": "The closest free analog to YNAB's method: open-source envelope budgeting where every dollar is assigned before it is spent. Local-first — the database lives on your device, sync between your devices runs through your own server or optional managed hosting (about $1.50/month), and budget files are encrypted end-to-end. Runs in a browser or as a desktop app on Windows, macOS and Linux, with optional bank imports via GoCardless or SimpleFIN. No subscription at all.",
+      "blurb": "In Actual Budget you assign available money to envelopes. The desktop app works locally without a subscription. Optional device sync uses a server you choose. You can turn on end-to-end encryption for the synced file. Bank data providers such as SimpleFIN Bridge may charge separately.",
       "bestFor": "YNAB's envelope method for free, with local-first privacy"
     },
     {
@@ -71,11 +71,11 @@
   "faq": [
     {
       "q": "Is there a truly free YNAB alternative with the same method?",
-      "a": "Yes. Actual Budget is a free, open-source envelope budgeting app — the same \"give every dollar a job\" principle as YNAB, with local-first storage, optional sync through your own server and managed hosting at about $1.50/month if you don't want to self-host. [EveryDollar](/alternatives/everydollar/) and Goodbudget also have genuinely useful free tiers, though their free versions rely on manual entry."
+      "a": "Yes. Actual Budget is a free, open-source envelope budgeting app — the same \"give every dollar a job\" principle as YNAB, with local-first storage, optional sync through your own server or paid hosting. A live bank feed can cost extra. [EveryDollar](/alternatives/everydollar/) and Goodbudget also have genuinely useful free tiers, though their free versions rely on manual entry."
     },
     {
       "q": "Which YNAB alternatives work offline or without bank connections?",
-      "a": "onbalance is fully offline and free: manual entry, on-device end-to-end encryption, no ads, no in-app purchases and no bank connections, on iOS/iPadOS and Android. Actual Budget is local-first and works without bank sync (GoCardless/SimpleFIN imports are optional), Buckets keeps data on your desktop, Goodbudget's free plan is manual-entry, and Firefly III runs entirely on your own server."
+      "a": "onbalance is fully offline and free: manual entry, on-device end-to-end encryption, no ads, no in-app purchases and no bank connections, on iOS/iPadOS and Android. Actual Budget is local-first and works without bank sync, Buckets keeps data on your desktop, Goodbudget's free plan is manual-entry, and Firefly III runs entirely on your own server."
     },
     {
       "q": "What is cheaper than YNAB — and what costs the same or more?",
@@ -83,7 +83,7 @@
     },
     {
       "q": "Which YNAB alternatives have automatic bank sync?",
-      "a": "Monarch Money, Quicken Simplifi and PocketGuard sync bank feeds automatically, Copilot Money does so on iPhone, iPad, Mac and web (no Android app), and PocketSmith covers the US, Canada, the UK, Australia and New Zealand. Goodbudget reserves automatic US bank sync for its paid Premium plan, EveryDollar requires Premium for bank linking, while Actual Budget (optional GoCardless/SimpleFIN imports), onbalance and Buckets stay manual-first."
+      "a": "Monarch Money, Quicken Simplifi and PocketGuard sync bank feeds automatically, Copilot Money does so on iPhone, iPad, Mac and web (no Android app), and PocketSmith covers the US, Canada, the UK, Australia and New Zealand. Goodbudget reserves automatic US bank sync for its paid Premium plan, EveryDollar requires Premium for bank linking, while Actual Budget, onbalance and Buckets stay manual-first."
     },
     {
       "q": "Is YNAB still worth using in 2026, or is it shutting down?",

@@ -59,7 +59,7 @@
    },
    {
     "slug": "actual-budget",
-    "blurb": "A free, open-source envelope budgeter in the YNAB mold, but local-first: your budget file lives on your device or your own server, with optional end-to-end-encrypted sync. Desktop apps for Windows, macOS and Linux plus any browser; no native mobile apps. Bank sync is optional and goes through third-party bridges (SimpleFIN, about $15/year for US and Canadian banks; GoCardless in the EU/UK), or a managed host such as PikaPods for a few dollars a month.",
+    "blurb": "Actual Budget gives you a local envelope budget on Windows, macOS, Linux and the web. File imports work without a bank connection. If you want automatic updates, check support through SimpleFIN Bridge in North America or Enable Banking in Europe. Hosting a shared budget and connecting a bank are separate decisions.",
     "bestFor": "Self-hosters who want a free envelope budget that keeps data local"
    },
    {
@@ -71,7 +71,7 @@
   "faq": [
    {
     "q": "Are there free Copilot Money alternatives?",
-    "a": "Yes — four credible ones. Empower Personal Dashboard is a free dashboard for net worth, budgets and investment analytics; Rocket Money has a free tier for subscription and bill tracking; Actual Budget is a free open-source envelope budgeter (its only optional cost is sync hosting); and onbalance is a free offline cash-flow planner with no ads or in-app purchases. PocketGuard and PocketSmith also have usable free tiers with limits. Copilot Money itself has no free plan — only a 1-month free trial."
+    "a": "Yes — four credible ones. Empower Personal Dashboard is a free dashboard for net worth, budgets and investment analytics; Rocket Money has a free tier for subscription and bill tracking; Actual Budget is a free open-source envelope budgeter (optional hosting or bank feeds may cost extra); and onbalance is a free offline cash-flow planner with no ads or in-app purchases. PocketGuard and PocketSmith also have usable free tiers with limits. Copilot Money itself has no free plan — only a 1-month free trial."
    },
    {
     "q": "What is the best Copilot Money alternative for Android?",
@@ -79,7 +79,7 @@
    },
    {
     "q": "Which Copilot Money alternatives work outside the US?",
-    "a": "Copilot Money syncs 16,000+ institutions, all of them US banks. For other countries, PocketSmith is the strongest fit: multi-currency accounts and bank feeds in the US, UK, Canada, Australia and New Zealand, with forecasts up to 60 years. MoneyWiz and onbalance both handle multiple currencies (onbalance fully offline), and Actual Budget is currency-agnostic with manual entries plus GoCardless bank sync in the EU/UK. Monarch, Simplifi, Origin and Rocket Money are built around US banks."
+    "a": "Copilot Money syncs 16,000+ institutions, all of them US banks. For other countries, PocketSmith is the strongest fit: multi-currency accounts and bank feeds in the US, UK, Canada, Australia and New Zealand, with forecasts up to 60 years. MoneyWiz and onbalance both handle multiple currencies (onbalance fully offline), and Actual Budget supports manual entries and bank connections via Enable Banking for participating European banks. Monarch, Simplifi, Origin and Rocket Money are built around US banks."
    },
    {
     "q": "How much do Copilot Money alternatives cost per year?",
@@ -395,7 +395,7 @@
    },
    {
     "slug": "actual-budget",
-    "blurb": "Completely free, open-source envelope budgeting: local-first files, end-to-end encrypted sync, self-hosting or managed hosting from about $1.50/month, manual entry and file imports, bank sync via SimpleFIN/GoCardless. Answers Monarch's price, API and privacy complaints at once.",
+    "blurb": "Actual Budget stores your envelope budget on your device. You can enter purchases or load a statement for free. Syncing devices needs a server, with optional end-to-end encryption for the budget. A bank feed may cost extra.",
     "bestFor": "Privacy-minded budgeters who want it free and self-owned"
    },
    {
@@ -442,7 +442,7 @@
   "faq": [
    {
     "q": "Are there free alternatives to Monarch Money?",
-    "a": "Yes. Actual Budget is fully free and open source (its only optional cost is sync hosting from about $1.50/month), Empower Personal Dashboard is free, and onbalance is free with no ads or in-app purchases. EveryDollar, Goodbudget and PocketSmith all have usable free tiers, though limits apply; PocketGuard retired its free plan — new users get a 7-day trial, then a paid subscription. Monarch itself has no free plan, only a 7-day trial."
+    "a": "Yes. Actual Budget is fully free and open source (hosting and bank feeds can add costs), Empower Personal Dashboard is free, and onbalance is free with no ads or in-app purchases. EveryDollar, Goodbudget and PocketSmith all have usable free tiers, though limits apply; PocketGuard retired its free plan — new users get a 7-day trial, then a paid subscription. Monarch itself has no free plan, only a 7-day trial."
    },
    {
     "q": "Can I move my Monarch Money data to another app?",
@@ -603,7 +603,7 @@
    },
    {
     "slug": "actual-budget",
-    "blurb": "A free open-source envelope budgeter in the YNAB mold, but local-first: the database lives on your device or your own server, with end-to-end encryption. Desktop apps for Windows, macOS and Linux (no native mobile apps); bank sync runs through the third-party SimpleFIN bridge (~$15/year for US and Canadian banks) or GoCardless in the EU/UK.",
+    "blurb": "The free desktop app keeps a local budget on Windows, macOS or Linux. You can import statements or configure a bank provider. SimpleFIN Bridge costs $15 a year plus tax for supported North American banks. In Europe, check Enable Banking for your bank.",
     "bestFor": "Privacy-minded self-hosters: a free envelope budget on their own server"
    },
    {
@@ -628,7 +628,7 @@
    },
    {
     "q": "Are there desktop offline Quicken alternatives without a subscription?",
-    "a": "Actual Budget: free, open-source, running on Windows, macOS and Linux with a local database and end-to-end encryption — nothing is paid unless you add bank sync. Tiller keeps your data inside your own Google Sheets or Excel files (web, Windows, macOS) rather than a vendor database. Desktop programs like Moneydance, Moneyspire or Banktivity are not in our catalog's database, so they are not covered on this page."
+    "a": "Actual Budget: free, open-source, running on Windows, macOS and Linux with a local database and optional end-to-end encryption for synced budgets. Hosting or a bank provider may cost extra. Tiller keeps your data inside your own Google Sheets or Excel files (web, Windows, macOS) rather than a vendor database. Desktop programs like Moneydance, Moneyspire or Banktivity are not in our catalog's database, so they are not covered on this page."
    },
    {
     "q": "What is cheaper than Simplifi after renewal?",
@@ -690,7 +690,7 @@
    },
    {
     "slug": "actual-budget",
-    "blurb": "Free, open-source envelope budgeting with a local-first design: your budget file lives on your device, sync between devices runs through your own server or paid managed hosting (about $1–2/month on the PikaPods host), and budget files are encrypted end-to-end. Runs in the browser plus Windows, macOS and Linux desktop builds, maintained by the community — the deepest free budgeting alternative to Rocket Money's paid tiers, at the cost of a DIY setup.",
+    "blurb": "Actual Budget is a community-maintained envelope budget for desktop and web. You can import statements free of charge, choose a server for device sync and switch on end-to-end encryption for the synced file. Hosting and bank connections may cost extra.",
     "bestFor": "A fully free, open-source envelope budget that you own"
    },
    {
@@ -732,7 +732,7 @@
    },
    {
     "q": "Is there an offline Rocket Money alternative?",
-    "a": "Yes. onbalance works fully offline: manual entry, end-to-end encryption on the device, no bank connections, ads or in-app purchases. Actual Budget is local-first and open source — your budget file lives on your device, with optional encrypted sync through your own server or managed hosting (about $1–2/month on PikaPods). Bobby keeps its subscription data on the device or in iCloud, and Tiller stores your data in your own spreadsheets rather than a vendor's database."
+    "a": "Yes. onbalance works fully offline: manual entry, end-to-end encryption on the device, no bank connections, ads or in-app purchases. Actual Budget is local-first and open source — your budget file lives on your device, with optional encrypted sync through your own server or managed hosting. Bobby keeps its subscription data on the device or in iCloud, and Tiller stores your data in your own spreadsheets rather than a vendor's database."
    }
   ]
  },
@@ -1030,7 +1030,7 @@
   "alternatives": [
    {
     "slug": "actual-budget",
-    "blurb": "The closest free analog to YNAB's method: open-source envelope budgeting where every dollar is assigned before it is spent. Local-first — the database lives on your device, sync between your devices runs through your own server or optional managed hosting (about $1.50/month), and budget files are encrypted end-to-end. Runs in a browser or as a desktop app on Windows, macOS and Linux, with optional bank imports via GoCardless or SimpleFIN. No subscription at all.",
+    "blurb": "In Actual Budget you assign available money to envelopes. The desktop app works locally without a subscription. Optional device sync uses a server you choose. You can turn on end-to-end encryption for the synced file. Bank data providers such as SimpleFIN Bridge may charge separately.",
     "bestFor": "YNAB's envelope method for free, with local-first privacy"
    },
    {
@@ -1092,11 +1092,11 @@
   "faq": [
    {
     "q": "Is there a truly free YNAB alternative with the same method?",
-    "a": "Yes. Actual Budget is a free, open-source envelope budgeting app — the same \"give every dollar a job\" principle as YNAB, with local-first storage, optional sync through your own server and managed hosting at about $1.50/month if you don't want to self-host. [EveryDollar](/alternatives/everydollar/) and Goodbudget also have genuinely useful free tiers, though their free versions rely on manual entry."
+    "a": "Yes. Actual Budget is a free, open-source envelope budgeting app — the same \"give every dollar a job\" principle as YNAB, with local-first storage, optional sync through your own server or paid hosting. A live bank feed can cost extra. [EveryDollar](/alternatives/everydollar/) and Goodbudget also have genuinely useful free tiers, though their free versions rely on manual entry."
    },
    {
     "q": "Which YNAB alternatives work offline or without bank connections?",
-    "a": "onbalance is fully offline and free: manual entry, on-device end-to-end encryption, no ads, no in-app purchases and no bank connections, on iOS/iPadOS and Android. Actual Budget is local-first and works without bank sync (GoCardless/SimpleFIN imports are optional), Buckets keeps data on your desktop, Goodbudget's free plan is manual-entry, and Firefly III runs entirely on your own server."
+    "a": "onbalance is fully offline and free: manual entry, on-device end-to-end encryption, no ads, no in-app purchases and no bank connections, on iOS/iPadOS and Android. Actual Budget is local-first and works without bank sync, Buckets keeps data on your desktop, Goodbudget's free plan is manual-entry, and Firefly III runs entirely on your own server."
    },
    {
     "q": "What is cheaper than YNAB — and what costs the same or more?",
@@ -1104,7 +1104,7 @@
    },
    {
     "q": "Which YNAB alternatives have automatic bank sync?",
-    "a": "Monarch Money, Quicken Simplifi and PocketGuard sync bank feeds automatically, Copilot Money does so on iPhone, iPad, Mac and web (no Android app), and PocketSmith covers the US, Canada, the UK, Australia and New Zealand. Goodbudget reserves automatic US bank sync for its paid Premium plan, EveryDollar requires Premium for bank linking, while Actual Budget (optional GoCardless/SimpleFIN imports), onbalance and Buckets stay manual-first."
+    "a": "Monarch Money, Quicken Simplifi and PocketGuard sync bank feeds automatically, Copilot Money does so on iPhone, iPad, Mac and web (no Android app), and PocketSmith covers the US, Canada, the UK, Australia and New Zealand. Goodbudget reserves automatic US bank sync for its paid Premium plan, EveryDollar requires Premium for bank linking, while Actual Budget, onbalance and Buckets stay manual-first."
    },
    {
     "q": "Is YNAB still worth using in 2026, or is it shutting down?",

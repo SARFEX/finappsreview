@@ -203,29 +203,28 @@
   {
    "a": "firefly-iii",
    "b": "actual-budget",
-   "why": "Neither app charges anything, so choose Firefly III for a self-hosted double-entry web application and Actual Budget for local-first envelope budgeting with encrypted sync. Deployment differs: Firefly III runs on your own server via Docker as a web app; Actual Budget ships for web plus Windows, macOS and Linux, keeps the database on your device and offers managed hosting near $1.50/month on Fly.io. Method and extras: Actual Budget implements envelope (YNAB-style) budgeting, encrypts budget files end-to-end and supports shared access; Firefly III builds on double-entry records with piggy-bank goals, recurring transactions, auto-categorization rules and bank reconciliation. Both are open source and community-maintained without subscriptions.",
+   "why": "Firefly III is a self-hosted web ledger with double-entry accounting and rules for recurring transactions. Actual Budget starts with a local envelope budget that works on a single computer. Both can reconcile accounts and import statements. To share your Actual budget across devices, you can add a sync server and enable end-to-end encryption for the budget.",
    "verdict": "Self-hosters comfortable with Docker who want rule-based auto-categorization, recurring transactions and double-entry reports under full control fit Firefly III; envelope budgeters who want a local database, encrypted multi-device sync and a desktop app fit Actual Budget.",
    "keyDifferences": [
-    "Method: Firefly III tracks money on double-entry principles; Actual Budget implements envelope, YNAB-style budgeting",
-    "Hosting: Firefly III is a self-hosted web app via Docker; Actual Budget is local-first with desktop builds and managed hosting near $1.50/month",
-    "Sync: Actual Budget encrypts budget files end-to-end and lists shared access; Firefly III stays entirely on your own server with no ads or tracking",
-    "Features: Firefly III adds piggy-bank goals, recurring transactions and bank reconciliation; Actual Budget adds offline mode"
+    "Firefly III organizes finances around double-entry accounts. Actual assigns available money to envelopes.",
+    "Firefly III runs as a web application on your server. Actual also offers desktop builds with a bundled local server.",
+    "Firefly III uses a separate Data Importer. Actual includes file import and offers optional connections through bank data providers."
    ],
    "pickAIf": "You can run Docker, want rule-based auto-categorization, piggy-bank goals and double-entry reporting on your own server.",
-   "pickBIf": "You prefer envelope budgeting on a local database with encrypted sync across desktop devices and a cheap managed option.",
+   "pickBIf": "you want to start with a local desktop budget and decide later whether to sync devices.",
    "description": "Firefly III vs Actual Budget: self-hosted double-entry web app against local-first envelope budgeting — Docker versus desktop installs, encryption and sync.",
    "faq": [
     {
-     "q": "Both are free and open source — what differs?",
-     "a": "Deployment and method: Firefly III is a self-hosted personal finance manager (Docker on your own server) with double-entry books, budgets and piggy-bank goals. Actual Budget is local-first envelope budgeting — the database lives on your device, syncing through your own or managed hosting at about $1.50/month on Fly.io."
+     "q": "How do the free apps differ?",
+     "a": "Firefly III focuses on double-entry accounting, budgets and savings goals. Actual Budget focuses on assigning money to envelopes and lets you start with a local desktop file."
     },
     {
-     "q": "Which is easier to self-host?",
-     "a": "Actual Budget — a managed option exists at roughly $1.50/month if you skip running a server. Firefly III always requires your own server or Docker host, though the software itself is free."
+     "q": "Do I need a separate server?",
+     "a": "Firefly III needs a host for its web application. The Actual desktop app bundles a server. Running a shared budget across devices may involve paying for hosting."
     },
     {
-     "q": "Which has bank reconciliation?",
-     "a": "Both list bank reconciliation among their features. Neither automates bank feeds in their catalog records — imports and manual entry carry the data in."
+     "q": "Which supports bank reconciliation?",
+     "a": "Both support reconciliation. Importing transactions is a separate step. Firefly III has a Data Importer, and Actual lets you load statements or set up optional bank sync."
     }
    ]
   },
