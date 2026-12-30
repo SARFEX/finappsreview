@@ -24,14 +24,14 @@
  "top3": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising, and it has no store ratings yet.",
+   "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising.",
    "strengths": [
     "Core criteria fully covered: manual income and expense entry in one ledger, usable from the first launch without importing anything",
     "Depth signals beyond the core: multi-currency accounts including crypto, offline mode, and a future-balance forecast built from recurring bills",
     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member"
    ],
-   "lacked": "There is no invoicing and no client-payment support, so billing happens in a separate tool; the missing modules extend to reports, budgets and a web interface. Export exists but not as CSV, bank sync is absent by design, forced re-logins recur in user reports, and with no store ratings yet independent praise is scarce — astroturf-like patterns in Reddit quotes mean the audit evidence base is thinner than established rivals'."
+   "lacked": "You need a separate tool for invoices and client payments. There is no bank feed or web interface. In September 2026 the developer confirmed a text export and said it was not CSV."
   },
   {
    "slug": "hledger",
@@ -58,14 +58,14 @@
  "apps": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising, and it has no store ratings yet.",
+   "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising.",
    "strengths": [
     "Core criteria fully covered: manual income and expense entry in one ledger, usable from the first launch without importing anything",
     "Depth signals beyond the core: multi-currency accounts including crypto, offline mode, and a future-balance forecast built from recurring bills",
     "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
     "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member"
    ],
-   "lacked": "There is no invoicing and no client-payment support, so billing happens in a separate tool; the missing modules extend to reports, budgets and a web interface. Export exists but not as CSV, bank sync is absent by design, forced re-logins recur in user reports, and with no store ratings yet independent praise is scarce — astroturf-like patterns in Reddit quotes mean the audit evidence base is thinner than established rivals'."
+   "lacked": "You need a separate tool for invoices and client payments. There is no bank feed or web interface. In September 2026 the developer confirmed a text export and said it was not CSV."
   },
   {
    "slug": "hledger",
@@ -265,10 +265,13 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-12-29",
+ "lastUpdated": "2026-12-30",
  "sources": [
   "https://support.avaza.com/revenue-by-month/",
   "https://bookipi.com/guides/invoice-mobile-app/how-to-view-a-list-of-transactions-in-cashflow/",
-  "https://found.com/help/bookkeeping/manual-transactions-vs-regular-transactions"
+  "https://found.com/help/bookkeeping/manual-transactions-vs-regular-transactions",
+  "https://apps.apple.com/us/app/onbalance-cash-flow-tracker/id6748141364",
+  "https://apps.apple.com/ru/app/id6748141364?see-all=reviews",
+  "https://onbalance.app/blog/whitepaper/"
  ]
 }

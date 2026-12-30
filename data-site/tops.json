@@ -73,7 +73,7 @@
    },
    {
     "q": "Will these apps work with no internet connection?",
-    "a": "Yes. GnuCash, Manager, Blueseer and POHODA work from local files or databases on Windows, macOS and Linux, TallyPrime works from a local Windows install, and onbalance records offline on the phone, though forced re-logins periodically interrupt offline use. Apps that need a vendor cloud for the ledger do not hold a rank on this page."
+    "a": "Yes. GnuCash, Manager, Blueseer and POHODA work from local files or databases on Windows, macOS and Linux, TallyPrime works from a local Windows install, and onbalance records offline on the phone, though one user reported being asked to sign in again every few days. Apps that need a vendor cloud for the ledger do not hold a rank on this page."
    },
    {
     "q": "Do offline accounting apps connect to banks?",
@@ -147,13 +147,13 @@
    },
    {
     "slug": "onbalance",
-    "whyHere": "The mobile pick: for freelancers, solopreneurs and micro-businesses it is the strongest mobile option in this ranking — a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. Its Total is lower because purpose fit counts the missing invoicing, statements and reports depth features. It sits below the full desktop ledgers for one reason: there is no invoicing, no financial statements and no reports module, so a business that must issue invoices or file statements needs a desktop suite above it; the audit also logged forced re-logins that undercut the offline promise and an export that is not the CSV users expect.",
+    "whyHere": "The mobile pick: for freelancers, solopreneurs and micro-businesses it is the strongest mobile option in this ranking — a completely free app for iOS/iPadOS and Android with no ads or in-app purchases, where every transaction is typed by hand and the ledger stays on the device under end-to-end encryption, with future-balance forecasting across multiple ventures and currencies. Its Total is lower because purpose fit counts the missing invoicing, statements and reports depth features. It sits below the full desktop ledgers for one reason: there is no invoicing, no financial statements and no reports module, so a business that must issue invoices or file statements needs a desktop suite above it. A user on vas3k.club reported having to sign in again every few days.",
     "strengths": [
      "Completely free with no ads or in-app purchases; offline-first with on-device end-to-end encryption",
      "Simple, fast manual tracking with future-balance forecasting that flags cash-flow gaps, valued by audited users",
      "Full data export available anytime; multi-currency covering fiat and crypto on iOS/iPadOS and Android"
     ],
-    "lacked": "No invoicing, financial statements or reports — a cash-flow tracker, not a full ledger; forced re-logins undermine the offline claim, and export is not the CSV users expect."
+    "lacked": "No invoicing, financial statements or reports. The developer confirmed text export in September 2026. Check the format with your accountant before relying on it."
    },
    {
     "slug": "busy",
@@ -190,7 +190,7 @@
     "note": "personal finance trackers that work offline on a subscription"
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-08"
  },
  {
@@ -370,7 +370,7 @@
      "Works fully offline with manual multi-currency tracking",
      "End-to-end encryption keeps data unreadable to the vendor"
     ],
-    "lacked": "No reports and charts module, no bank sync or web version, and no store ratings yet. Forced re-logins also recur in user reports."
+    "lacked": "No bank feed, reports dashboard or web interface. One reviewer reported being signed out every few days, which can interrupt offline use."
    },
    {
     "slug": "money-manager-expense-budget",
@@ -417,7 +417,7 @@
     "note": "the paid counterpart: subscription trackers that also work offline"
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-08"
  },
  {
@@ -671,7 +671,7 @@
     "strengths": [
      "Best-in-class native UI on iPhone, iPad, Mac and web; users stay for years and call it still the best (UX audit 14/20)",
      "Daily net worth and investment tracking from 16,000+ banks and financial institutions with auto-categorization, subscription detection and cashflow projection",
-     "4.8 stars across 31,000 App Store ratings; one plan at $9/month or $109/year under the limited-time offer on copilot.money/pricing (down from $119)"
+     "A household of up to three can track combined net worth with separate logins. The web offer is $18/month billed monthly or $109/year paid upfront."
     ],
     "lacked": "No fractional ownership or liability split, so co-owned homes and mortgages throw off the net worth total; no transaction import, and categorization rules are editable only via support."
    },
@@ -725,7 +725,7 @@
     "strengths": [
      "Best-in-class native UI on iPhone, iPad, Mac and web; users stay for years and call it still the best (UX audit 14/20)",
      "Daily net worth and investment tracking from 16,000+ banks and financial institutions with auto-categorization, subscription detection and cashflow projection",
-     "4.8 stars across 31,000 App Store ratings; one plan at $9/month or $109/year under the limited-time offer on copilot.money/pricing (down from $119)"
+     "A household of up to three can track combined net worth with separate logins. The web offer is $18/month billed monthly or $109/year paid upfront."
     ],
     "lacked": "No fractional ownership or liability split, so co-owned homes and mortgages throw off the net worth total; no transaction import, and categorization rules are editable only via support."
    },
@@ -761,13 +761,13 @@
    },
    {
     "slug": "quicken-simplifi",
-    "whyHere": "Quicken Simplifi is the budget-first net worth tracker that won the r/Fire mega-thread where a user tried every net worth tracking app: it tracks accounts, investments, property, other assets and liabilities with multiple currencies, syncing with more than 14,000 banks and investment platforms (76/100). The audit rates it a solid workhorse since the Mint shutdown — it forecasts upcoming spending and was rated above YNAB and Monarch by its users — at $3.99/month for the first year when ordered directly from Quicken (offer valid through November 29, 2026). The price of cheapness shows in connections: Vanguard and TIAA unresolved for months, some banks never connect, and one user lost most historical data resetting connections.",
+    "whyHere": "Simplifi lets you see what a purchase would do to your cash balance alongside your investments and debts. You can connect accounts from more than 14,000 institutions and check projected balances up to a year ahead. A contributor to r/Fire preferred it after comparing several trackers. Other reviewers reported persistent problems with Vanguard and TIAA connections.",
     "strengths": [
      "Winner of the r/Fire 'I tried every net worth tracking app' mega-thread; tracks accounts, investments, property, other assets and liabilities, multiple currencies",
      "Solid workhorse since Mint shutdown; forecasts upcoming spending; rated above YNAB and Monarch by users (UX audit 13/20)",
-     "$3.99/month for the first year via Quicken (offer through November 29, 2026); 4.54 stars across 11,958 App Store ratings; web, iOS and Android"
+     "Web, iOS and Android access. Quicken lists a regular rate of $6.99 per month with annual billing."
     ],
-    "lacked": "Connections break constantly — Vanguard and TIAA went unresolved for months and some banks never connect — one user lost most historical data resetting connections, and Canadian banks are not as advertised."
+    "lacked": "Check support for each institution you use. One reviewer reported losing most of their transaction history when resetting a connection."
    },
    {
     "slug": "kubera",
@@ -794,7 +794,7 @@
     "note": "subscription trackers that also work offline"
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-08"
  },
  {
@@ -1635,7 +1635,7 @@
    },
    {
     "slug": "sparkreceipt",
-    "whyHere": "SparkReceipt carries the highest pre-score in the pool and genuinely fast bulk scanning — small businesses on Trustpilot confirm bulk intake speed, and one bookkeeper called it amazing for clearing an overwhelming invoice backlog. It drops down the order on the audit's evidence: bookkeepers report line-item extraction is missing or inaccurate, scanning quality falls short of what was advertised, uploads fail on roughly 1 in 50-100 receipts with full scanning outages, and there is no free tier — a 7-day trial, then a single Elite plan billed at $199.98/year.",
+    "whyHere": "SparkReceipt stands out for fast bulk scanning — small businesses on Trustpilot confirm bulk intake speed, and one bookkeeper called it amazing for clearing an overwhelming invoice backlog. It drops down the order on the audit's evidence: bookkeepers report line-item extraction is missing or inaccurate, scanning quality falls short of what was advertised, uploads fail on roughly 1 in 50-100 receipts with full scanning outages, and there is no free tier — a 7-day trial, then a single Elite plan billed at $199.98/year.",
     "strengths": [
      "Fast bulk receipt scanning praised by small business users on Trustpilot",
      "Handled a bookkeeper's overwhelming invoice backlog — called amazing",
@@ -2985,7 +2985,7 @@
     "a": "Pay when the paid layer matches the job you want done. YNAB's $109/year buys a taught zero-based method whose users report real debt payoff; Monarch Money attaches budgets to a net worth timeline, investments and crypto; Copilot Money sells the most praised interface in the audit with long-term stability. But the audit also shows where subscriptions disappoint: Monarch's fragile bank connections, and EveryDollar's unreliable sync with deleted accounts. Trial first (YNAB offers 34 days, Monarch 7, Copilot 1 month), and prefer the free tiers of Actual Budget or Goodbudget if a subscription would only buy features you will not use."
    }
   ],
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-11",
   "relatedTops": [
    {
@@ -3144,7 +3144,7 @@
     "strengths": [
      "Interface consistently praised in the audit across native iPhone, iPad and Mac apps, with a web client and automatic syncing from more than 16,000 banks",
      "Long-term stability confirmed by users: 3+ years without a single problem, and the app retains its users",
-     "AI assistant that cleans up transactions and suggests budget changes, in a single subscription with no plan tiers: $9/month or $109/year (limited offer, instead of $119/year), with a 1-month trial",
+     "The assistant suggests budget changes for you to approve. The subscription covers up to three household members at $18/month billed monthly or $109/year paid upfront.",
      "4.8 stars across 31,000 App Store ratings, with investment tracking and net worth on the card"
     ],
     "lacked": "There is no Android app (Apple platforms plus the web only), the audit finds no statement (CSV) import — transactions arrive via bank sync or manual entry — categorization rules can only be edited via support, and payees must be adjusted one by one."
@@ -4102,13 +4102,13 @@
    },
    {
     "slug": "onbalance",
-    "whyHere": "The price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links, documented in the store listings since version 2.0.0: several people can use one ledger while end-to-end encryption is preserved for every member, so the vendor's servers never hold readable data — a combination only Actual Budget matches in this ranking. The independent evidence base is thinner than the two leaders': the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes.",
+    "whyHere": "The price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links, documented in the store listings since version 2.0.0: several people can use one ledger while end-to-end encryption is preserved for every member, so the vendor's servers never hold readable data — a combination only Actual Budget matches in this ranking. The independent evidence base is thinner than the two leaders': the UX audit scores it 11/20, independent praise is scarce and some Reddit posts show signs of promotion.",
     "strengths": [
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+     "Offline-first with on-device end-to-end encryption, no automatic bank connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'. Forced re-logins also recur in user reports."
+    "lacked": "No web interface or bank sync. Membership requires an invitation and approval. The sample of independent reviews is small, and a reviewer reported repeated sign-outs."
    }
   ],
   "faq": [
@@ -4133,7 +4133,7 @@
     "a": "The audit separates a documented feature from a confirmed one, and this ranking carries a correction on exactly that point. onbalance was initially scored down because a reviewer asked for partner invites, which read as a missing invite flow; re-checking showed organization invite links do exist and sharing preserves end-to-end encryption, so the app was re-scored; it now sits third: the sharing is documented in the store listings and preserves end-to-end encryption, so the vendor cannot read the ledger, while its independent evidence base remains thinner than the two leaders'. A single review asking for a feature is a signal to verify, not proof of absence — the 'lacked' notes record what the audit could not confirm, and they are corrected when the evidence changes."
    }
   ],
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-11",
   "apps": [
    {
@@ -4159,13 +4159,13 @@
    },
    {
     "slug": "onbalance",
-    "whyHere": "The price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links, documented in the store listings since version 2.0.0: several people can use one ledger while end-to-end encryption is preserved for every member, so the vendor's servers never hold readable data — a combination only Actual Budget matches in this ranking. The independent evidence base is thinner than the two leaders': the UX audit scores it 11/20, there are no store ratings yet, and independent praise is scarce, with astroturf-like patterns in Reddit quotes.",
+    "whyHere": "The price factor is maxed (completely free, no ads or in-app purchases) and the privacy factor is near the top — data stays on the device under end-to-end encryption, with no bank connections or external integrations by design. Sharing runs through organization invite links, documented in the store listings since version 2.0.0: several people can use one ledger while end-to-end encryption is preserved for every member, so the vendor's servers never hold readable data — a combination only Actual Budget matches in this ranking. The independent evidence base is thinner than the two leaders': the UX audit scores it 11/20, independent praise is scarce and some Reddit posts show signs of promotion.",
     "strengths": [
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+     "Offline-first with on-device end-to-end encryption, no automatic bank connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no web interface and no bank sync (the latter by design), export exists but not as CSV, and there are no store ratings yet; independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than the leaders'. Forced re-logins also recur in user reports."
+    "lacked": "No web interface or bank sync. Membership requires an invitation and approval. The sample of independent reviews is small, and a reviewer reported repeated sign-outs."
    },
    {
     "slug": "tricount",
@@ -4572,7 +4572,7 @@
     "a": "The UX audit excludes apps whose core experience systematically fails. Wallet by BudgetBakers' paid bank sync is described by users as 'genuinely unusable', and its planned-payment (bill) reminders go missing or duplicate on iOS — the exact feature this page is about. Bluevine's audit documents sudden, unexplained business-account closures and frozen funds, which makes it risky as a primary account. MODO fails at checkout, with QR generation breaking and support unresponsive — including a rejected-payment debit held for nearly a month."
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-11",
   "apps": [
    {
@@ -4685,13 +4685,13 @@
    },
    {
     "slug": "quicken-simplifi",
-    "whyHere": "Quicken Simplifi carries the best audited UX of the bank-synced entries (13/20): users since the Mint shutdown call it 'not flashy but super solid', and its spending plan forecasts upcoming bills — rated above YNAB and Monarch — with recurring bills running as grouped reminders 'so you never miss a payment' and Bill Connect keeping them updated. It syncs more than 14,000 banks and investment platforms and is the cheapest paid entry: $3.99/month for the first year when ordered directly from Quicken (offer recorded as valid through November 29, 2026, 11:59 PT), with no free plan or trial — a 30-day money-back guarantee stands in. The audit's red flag lands on renewals: the price jumps roughly 50% after the promo year, one user's refund bounced between Google and Quicken, and resetting broken connections cost another user most of their historical data.",
+    "whyHere": "Simplifi groups recurring bills and uses Bill Connect to update payment details. The Spending Plan subtracts bills and savings goals from expected income. You can then check whether making a payment early would leave enough for rent. Its user experience score of 13/20 is the highest among the bank-connected picks. Reviewers also reported trouble reconnecting accounts and getting refunds.",
     "strengths": [
      "Recurring bills as grouped reminders fed by a spending plan that forecasts upcoming bills — rated above YNAB and Monarch",
-     "Cheapest bank-synced entry: $3.99/month for the first year (offer valid through November 29, 2026), with 14,000+ connected institutions",
+     "Quicken lists more than 14,000 financial institutions and a cash flow forecast of up to 12 months.",
      "13/20 audited UX: 'not flashy but super solid' per Mint-era migrants"
     ],
-    "lacked": "Connections to some banks break and stay broken (Vanguard, TIAA unresolved for 6+ months; Canadian banks not working as advertised), a connection reset wiped most of one user's history, and renewal jumps about 50% after the promo year with refunds bounced between Google and Quicken."
+    "lacked": "Some users reported prolonged problems connecting Vanguard or TIAA. One reported losing transaction history after a reset. Check the annual renewal price before relying on a first-year discount."
    },
    {
     "slug": "rocket-money",
@@ -4764,9 +4764,9 @@
      "Beta MCP support links your Copilot data to ChatGPT, Claude, Cursor and Codex per the vendor's help center, so answers come from your own accounts rather than generic AI knowledge",
      "Budgets, transactions, investments, net worth and subscription tracking with auto-sync from 16,000+ banks on iPhone, iPad, Mac and the web",
      "A 4.8 store rating on the App Store from 31,000 ratings, with audit users reporting 3+ years of trouble-free daily use",
-     "One subscription, no tiers and no AI credits: $109/year billed yearly (normally $119, limited-time offer) with a 1-month free trial per the App Store, which also lists a $18.00 monthly option"
+     "The subscription includes the assistant with no separate AI credits. Web pricing is $18/month billed monthly or $109/year paid upfront."
     ],
-    "lacked": "There is no transaction import per user reports — you cannot bring history in to build accurate budgets — categorization rules can only be edited or deleted via support, the Money Assistant itself is currently iPhone-only per the App Store listing, and the $109 site price is a limited-time offer while App Store monthly billing runs $18.00."
+    "lacked": "There is no transaction import per user reports — you cannot bring history in to build accurate budgets — categorization rules can only be edited or deleted via support, and the $109 annual rate is a limited-time offer."
    },
    {
     "slug": "hunter-vault",
@@ -4793,14 +4793,14 @@
    },
    {
     "q": "How much do AI finance assistants cost?",
-    "a": "The spread is wide: Finny Pro is $3.49/month or $24.99/year, Kebo Plus is €3.99/month or €34.99/year, Fina Premium is about $12/month or $99/year, Copilot Money is $109/year (about $9/month, a limited-time offer normally priced at $119), MoneyWiz Premium is $59.99/year, and Monarch runs about $99.99/year after its intro offer. Rocket Money's Rowan assistant sits in Premium+ at $15/month, and its bill negotiation takes a commission on savings. One-off prices are the safest bet in this niche: the subscription picks carry the audit's priciest complaints."
+    "a": "The spread is wide: Finny Pro is $3.49/month or $24.99/year, Kebo Plus is €3.99/month or €34.99/year, Fina Premium is about $12/month or $99/year, Copilot Money is $18/month or a promotional $109/year, MoneyWiz Premium is $59.99/year, and Monarch runs about $99.99/year after its intro offer. Rocket Money's Rowan assistant sits in Premium+ at $15/month, and its bill negotiation takes a commission on savings. One-off prices are the safest bet in this niche: the subscription picks carry the audit's priciest complaints."
    },
    {
     "q": "Is the AI in these apps real or just marketing?",
     "a": "Genuinely mixed, which is why this ranking scores AI substance separately. Copilot's Money Assistant (GA, approval-gated, beta MCP-connected), Fina's AskFina natural-language queries and Finny's receipt and voice extraction are real assistants. At the other extreme, marketing-thin AI was removed from the ranking, Monarch's AI Assistant answers natural-language questions over your spending, cash flow and net worth, MoneyWiz's WizAI answers questions over your own records on credits, and Rocket Money's Rowan is a real text-message assistant locked in the $15/month Premium+ tier — while KeboWise AI reportedly confuses income with expenses. The v3 methodology deliberately discounts AI that only marketing supports and weighs what users actually report."
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-11",
   "relatedTops": [
    {
@@ -4831,9 +4831,9 @@
      "Beta MCP support links your Copilot data to ChatGPT, Claude, Cursor and Codex per the vendor's help center, so answers come from your own accounts rather than generic AI knowledge",
      "Budgets, transactions, investments, net worth and subscription tracking with auto-sync from 16,000+ banks on iPhone, iPad, Mac and the web",
      "A 4.8 store rating on the App Store from 31,000 ratings, with audit users reporting 3+ years of trouble-free daily use",
-     "One subscription, no tiers and no AI credits: $109/year billed yearly (normally $119, limited-time offer) with a 1-month free trial per the App Store, which also lists a $18.00 monthly option"
+     "The subscription includes the assistant with no separate AI credits. Web pricing is $18/month billed monthly or $109/year paid upfront."
     ],
-    "lacked": "There is no transaction import per user reports — you cannot bring history in to build accurate budgets — categorization rules can only be edited or deleted via support, the Money Assistant itself is currently iPhone-only per the App Store listing, and the $109 site price is a limited-time offer while App Store monthly billing runs $18.00."
+    "lacked": "There is no transaction import per user reports — you cannot bring history in to build accurate budgets — categorization rules can only be edited or deleted via support, and the $109 annual rate is a limited-time offer."
    },
    {
     "slug": "hunter-vault",
@@ -5306,7 +5306,7 @@
     "multiCurrency"
    ]
   },
-  "why": "This top takes the consumer side of the catalog's cash-flow projection flag and re-ranks it on the v3 methodology: purpose fit worth up to 40 points decides the Total together with platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the baseline UX score. The 2026 rebuild adds a household-shaped depth set — goals, shared access, offline mode and multi-currency — which separates this page from the solopreneurs ranking with its business depth of manual transactions and invoicing. onbalance keeps first place as the strongest audited pick (16/20): free, offline-first, end-to-end encrypted, with three of the four depth factors. MoneyWiz jumps to fourth on the only full depth coverage in the field, held in check by the broken bank sync recorded in its audit; Copilot Money and Zenmoney sink toward the bottom because their cards carry none of the household factors, and Plans enters last on a single App Store rating. The mid-table still favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails, ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
+  "why": "This top takes the consumer side of the catalog's cash-flow projection flag and re-ranks it on the v3 methodology: purpose fit worth up to 40 points decides the Total together with platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the baseline UX score. The 2026 rebuild adds a household-shaped depth set — goals, shared access, offline mode and multi-currency — which separates this page from the solopreneurs ranking with its business depth of manual transactions and invoicing. onbalance keeps first place as the strongest audited pick (16/20): free, offline-first, end-to-end encrypted, with three of the four depth factors. MoneyWiz jumps to fourth on the only full depth coverage in the field, held in check by the broken bank sync recorded in its audit; Copilot Money earns points for shared access following its December household update. Zenmoney covers none of the four household features, and Plans ranks last with one App Store rating. The mid-table still favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails, ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
   "intro": "A personal cash flow forecast answers the question a budget rarely does: not where the money went, but whether your balance survives the coming weeks — paydays, rent, bills and the gaps between them. The apps in this ranking draw exactly that picture: a dated projection of your future balance, built from income, recurring bills and plans you enter by hand or sync from banks and brokers.\n\nThe 2026 rebuild scores a household-shaped depth set on top of the forecast core: goals, shared access, offline mode and multi-currency — saving targets, a partner's view of the ledger, travel currencies and a forecast that works without a connection. That is the deliberate contrast with the solopreneurs cash-flow ranking, whose depth set is business-shaped (manual transactions, offline mode, multi-currency and invoicing), and with the freelancers ranking, which weighs client money and taxes instead.\n\nEvery candidate carries the catalog's cash-flow projection feature and is rescored 0–100 on the v3 methodology: purpose fit worth up to 40 points, plus platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the catalog's baseline UX score. Documented failure patterns subtract points, verified red flags are reflected in the UX audit score, and outside roundups do not influence the order.",
   "order": [
    "onbalance",
@@ -5316,23 +5316,23 @@
    "pocketsmith",
    "foreseenly",
    "monarch-money",
+   "copilot-money",
    "calendarbudget",
    "moneytool",
-   "copilot-money",
    "zenmoney",
    "plans-theapp"
   ],
   "top3": [
    {
     "slug": "onbalance",
-    "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design keeps the whole forecast on the device under end-to-end encryption. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+    "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design lets you update the forecast offline and sync encrypted changes. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
     "strengths": [
      "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
      "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-     "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+     "Offline-first manual entry with on-device end-to-end encryption; the site promises no automatic bank connections and a full data export anytime",
      "Household depth three of four: multi-currency tracking across fiat and crypto, offline mode and shared access for partners and teammates"
     ],
-    "lacked": "Long-term users report forced re-logins every few days; there is no bank synchronization by design and no web interface or API — iOS, iPadOS and Android only — and goal tracking is absent from the card. No store ratings yet, so independent evidence is thinner than the established forecasters'."
+    "lacked": "There is no automatic bank feed or web interface. If you skip an expense, the projected balance will be too high. Goal tracking is not documented."
    },
    {
     "slug": "hledger",
@@ -5379,20 +5379,20 @@
    },
    {
     "q": "How safe is my financial data in these apps?",
-    "a": "Onbalance encrypts records on the device with end-to-end encryption and works offline, so the ledger never has to leave your phone; hledger and Fingrom keep data in local or self-hosted files you control. Bank-synced picks — Monarch Money, Copilot Money and Zenmoney — trade some of that privacy for automation."
+    "a": "onbalance works offline. Its security whitepaper says that the server relays encrypted changes when devices sync. Invited organization members can read the shared ledger. hledger uses files you control. If you prefer automatic imports, check which bank connection provider receives your account data."
    }
   ],
   "apps": [
    {
     "slug": "onbalance",
-    "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design keeps the whole forecast on the device under end-to-end encryption. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+    "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design lets you update the forecast offline and sync encrypted changes. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
     "strengths": [
      "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
      "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-     "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+     "Offline-first manual entry with on-device end-to-end encryption; the site promises no automatic bank connections and a full data export anytime",
      "Household depth three of four: multi-currency tracking across fiat and crypto, offline mode and shared access for partners and teammates"
     ],
-    "lacked": "Long-term users report forced re-logins every few days; there is no bank synchronization by design and no web interface or API — iOS, iPadOS and Android only — and goal tracking is absent from the card. No store ratings yet, so independent evidence is thinner than the established forecasters'."
+    "lacked": "There is no automatic bank feed or web interface. If you skip an expense, the projected balance will be too high. Goal tracking is not documented."
    },
    {
     "slug": "hledger",
@@ -5456,8 +5456,18 @@
     "lacked": "Bank connections break constantly — a Fidelity link has been dead for over a year, with nightly 2FA texts and endless reconnections — debt payoff is poorly integrated with the budget, and leaving is hard: exporting your data is, in one Trustpilot reviewer's words, a horrendous task."
    },
    {
+    "slug": "copilot-money",
+    "whyHere": "Copilot for Households launched on December 2, 2026. Up to three people can edit a shared budget using separate logins. This adds one of the four household features in this ranking. The Cash Flow tab shows income, spending and net income for a selected period. Check whether that view covers the future dates you need before subscribing. The advertised price is $18/month or $109/year.",
+    "strengths": [
+     "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
+     "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
+     "4.8 App Store rating across 31,000 ratings"
+    ],
+    "lacked": "No Android app. The catalog does not document offline mode, goals or multi-currency support. Every household member can see the shared transactions."
+   },
+   {
     "slug": "calendarbudget",
-    "whyHere": "CalendarBudget climbs three places to eighth under household scoring: goals and shared access sit on the card beside the day-by-day calendar forecast, so you see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year; offline mode and multi-currency are absent from the card, and the rating base is small.",
+    "whyHere": "CalendarBudget combines goals and shared access with a day-by-day forecast. You can see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year; offline mode and multi-currency are absent from the card, and the rating base is small.",
     "strengths": [
      "Goals and shared access on the card, with the day-by-day future balance showing how today's purchase changes next month's balance",
      "Confirmed easy to adopt: extremely functional, no steep learning curve",
@@ -5467,23 +5477,13 @@
    },
    {
     "slug": "moneytool",
-    "whyHere": "MoneyTool slips to ninth, losing the Total tie with CalendarBudget on the UX tie-break (10 against 14): its card covers only goals of the four household depth factors. It stays a private personal-finance dashboard — expenses, budgets, accounts, net worth and financial forecasts in one view, working with no sign-up, no ads and no bank linking — with a lifetime option at $24.99 beside $1.99/month and $9.99/year tiers.",
+    "whyHere": "MoneyTool ties CalendarBudget on total points. CalendarBudget ranks higher on user experience (14 against 10). Of the four extra household features, MoneyTool covers goals. It stays a private personal-finance dashboard — expenses, budgets, accounts, net worth and financial forecasts in one view, working with no sign-up, no ads and no bank linking — with a lifetime option at $24.99 beside $1.99/month and $9.99/year tiers.",
     "strengths": [
      "Goals join cash-flow projection on the card, with forecasts, budgets, bills and net worth in one dashboard",
      "Privacy-first positioning: no sign-up, no ads, no bank linking",
      "Lifetime purchase at $24.99 alongside $1.99/month and $9.99/year subscriptions"
     ],
     "lacked": "Shared access, offline mode and multi-currency are absent from the card, and the audit found no independent user reviews — the evidence base is mostly developer self-promotion posts."
-   },
-   {
-    "slug": "copilot-money",
-    "whyHere": "Copilot Money falls to tenth under household scoring: none of the four depth factors — goals, shared access, offline mode, multi-currency — is on its card, so purpose fit drops despite a glowing audit (15/20): users call the UI best-in-class and stay for 3+ years without a single problem. It remains the design-first Apple pick — budgets, transactions, investments and net worth synced from more than 16,000 banks on iPhone, iPad, Mac and the web, with an approval-gated AI assistant — paid-only at $9/month or $109/year on the current site offer.",
-    "strengths": [
-     "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
-     "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
-     "4.8 App Store rating across 31,000 ratings"
-    ],
-    "lacked": "Category rules cannot be edited or deleted without contacting support and there is no transaction import, so old history cannot seed budgets and forecasts; there is no Android app, and goals, shared access, offline mode and multi-currency are all absent from the card."
    },
    {
     "slug": "zenmoney",
@@ -5515,7 +5515,7 @@
     "note": "the wider budgeting picture around the forecast"
    }
   ],
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-27"
  },
  {
@@ -5570,9 +5570,9 @@
     "strengths": [
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+     "Offline-first with on-device end-to-end encryption, no automatic bank connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+    "lacked": "No web version or automatic bank import. A user on vas3k.club reported repeated sign-outs. Check the exported text file against your accountant’s requirements."
    },
    {
     "slug": "flow",
@@ -5616,9 +5616,9 @@
     "strengths": [
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
+     "Offline-first with on-device end-to-end encryption, no automatic bank connections, no tracking and no AI, plus cash-flow forecasting from recurring bills"
     ],
-    "lacked": "There is no invoicing, no reports or budgeting module, no web interface and no bank sync (the latter by design); export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+    "lacked": "No web version or automatic bank import. A user on vas3k.club reported repeated sign-outs. Check the exported text file against your accountant’s requirements."
    },
    {
     "slug": "flow",
@@ -5710,7 +5710,7 @@
     "note": "Free offline trackers"
    }
   ],
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-27"
  },
  {
@@ -6209,14 +6209,14 @@
   "top3": [
    {
     "slug": "onbalance",
-    "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising, and it has no store ratings yet.",
+    "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising.",
     "strengths": [
      "Core criteria fully covered: manual income and expense entry in one ledger, usable from the first launch without importing anything",
      "Depth signals beyond the core: multi-currency accounts including crypto, offline mode, and a future-balance forecast built from recurring bills",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member"
     ],
-    "lacked": "There is no invoicing and no client-payment support, so billing happens in a separate tool; the missing modules extend to reports, budgets and a web interface. Export exists but not as CSV, bank sync is absent by design, forced re-logins recur in user reports, and with no store ratings yet independent praise is scarce — astroturf-like patterns in Reddit quotes mean the audit evidence base is thinner than established rivals'."
+    "lacked": "You need a separate tool for invoices and client payments. There is no bank feed or web interface. In September 2026 the developer confirmed a text export and said it was not CSV."
    },
    {
     "slug": "hledger",
@@ -6265,14 +6265,14 @@
   "apps": [
    {
     "slug": "onbalance",
-    "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising, and it has no store ratings yet.",
+    "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising.",
     "strengths": [
      "Core criteria fully covered: manual income and expense entry in one ledger, usable from the first launch without importing anything",
      "Depth signals beyond the core: multi-currency accounts including crypto, offline mode, and a future-balance forecast built from recurring bills",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member"
     ],
-    "lacked": "There is no invoicing and no client-payment support, so billing happens in a separate tool; the missing modules extend to reports, budgets and a web interface. Export exists but not as CSV, bank sync is absent by design, forced re-logins recur in user reports, and with no store ratings yet independent praise is scarce — astroturf-like patterns in Reddit quotes mean the audit evidence base is thinner than established rivals'."
+    "lacked": "You need a separate tool for invoices and client payments. There is no bank feed or web interface. In September 2026 the developer confirmed a text export and said it was not CSV."
    },
    {
     "slug": "hledger",
@@ -6436,7 +6436,7 @@
     "note": "Personal cash-flow forecasting"
    }
   ],
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-27"
  },
  {
@@ -6476,14 +6476,14 @@
   "top3": [
    {
     "slug": "onbalance",
-    "whyHere": "onbalance covers the whole cash-flow core on the phone and three of the four depth factors: manual income and expense entry, multi-currency accounts including crypto, offline mode and a future-balance forecast that flags cash shortfalls — completely free, with no ads or in-app purchases. It is offline-first with on-device end-to-end encryption and no external connections, and shared organizations let a partner or crew read the same ledger without breaking that encryption. Invoicing is the one depth factor missing, there is no bank sync by design, and there are no store ratings yet, so independent evidence is thinner than established rivals'.",
+    "whyHere": "onbalance covers the whole cash-flow core on the phone and three of the four depth factors: manual income and expense entry, multi-currency accounts including crypto, offline mode and a future-balance forecast that flags cash shortfalls — completely free, with no ads or in-app purchases. It is offline-first with on-device end-to-end encryption and no automatic bank connections, and shared organizations let a partner or crew read the same ledger without breaking that encryption. Invoicing is the one depth factor missing, there is no bank sync by design, and the independent review sample is small.",
     "strengths": [
      "Manual income and expense entry across multi-currency accounts including crypto, with a future-balance forecast built from recurring bills",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI"
+     "Offline-first with on-device end-to-end encryption, no automatic bank connections, no tracking and no AI"
     ],
-    "lacked": "There is no invoicing — the one depth factor it does not cover — no reports or budgeting module and no web interface; export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+    "lacked": "Invoicing is missing. There is no web dashboard or automatic bank import. For a spreadsheet workflow, verify the export format before relying on it."
    },
    {
     "slug": "fingrom",
@@ -6531,14 +6531,14 @@
   "apps": [
    {
     "slug": "onbalance",
-    "whyHere": "onbalance covers the whole cash-flow core on the phone and three of the four depth factors: manual income and expense entry, multi-currency accounts including crypto, offline mode and a future-balance forecast that flags cash shortfalls — completely free, with no ads or in-app purchases. It is offline-first with on-device end-to-end encryption and no external connections, and shared organizations let a partner or crew read the same ledger without breaking that encryption. Invoicing is the one depth factor missing, there is no bank sync by design, and there are no store ratings yet, so independent evidence is thinner than established rivals'.",
+    "whyHere": "onbalance covers the whole cash-flow core on the phone and three of the four depth factors: manual income and expense entry, multi-currency accounts including crypto, offline mode and a future-balance forecast that flags cash shortfalls — completely free, with no ads or in-app purchases. It is offline-first with on-device end-to-end encryption and no automatic bank connections, and shared organizations let a partner or crew read the same ledger without breaking that encryption. Invoicing is the one depth factor missing, there is no bank sync by design, and the independent review sample is small.",
     "strengths": [
      "Manual income and expense entry across multi-currency accounts including crypto, with a future-balance forecast built from recurring bills",
      "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
      "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member — sharing without giving a server readable data",
-     "Offline-first with on-device end-to-end encryption, no external connections, no tracking and no AI"
+     "Offline-first with on-device end-to-end encryption, no automatic bank connections, no tracking and no AI"
     ],
-    "lacked": "There is no invoicing — the one depth factor it does not cover — no reports or budgeting module and no web interface; export exists but not as CSV, forced re-logins recur in user reports, and there are no store ratings yet — independent praise is scarce, with astroturf-like patterns in Reddit quotes, so the audit evidence base is thinner than established rivals'."
+    "lacked": "Invoicing is missing. There is no web dashboard or automatic bank import. For a spreadsheet workflow, verify the export format before relying on it."
    },
    {
     "slug": "fingrom",
@@ -6620,7 +6620,7 @@
     "note": "Offline business accounting"
    }
   ],
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "datePublished": "2026-11-27"
  }
 ]

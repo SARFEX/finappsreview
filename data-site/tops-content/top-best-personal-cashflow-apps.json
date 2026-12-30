@@ -11,23 +11,23 @@
   "pocketsmith",
   "foreseenly",
   "monarch-money",
+  "copilot-money",
   "calendarbudget",
   "moneytool",
-  "copilot-money",
   "zenmoney",
   "plans-theapp"
  ],
  "top3": [
   {
    "slug": "onbalance",
-   "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design keeps the whole forecast on the device under end-to-end encryption. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+   "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design lets you update the forecast offline and sync encrypted changes. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
    "strengths": [
     "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
     "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+    "Offline-first manual entry with on-device end-to-end encryption; the site promises no automatic bank connections and a full data export anytime",
     "Household depth three of four: multi-currency tracking across fiat and crypto, offline mode and shared access for partners and teammates"
    ],
-   "lacked": "Long-term users report forced re-logins every few days; there is no bank synchronization by design and no web interface or API — iOS, iPadOS and Android only — and goal tracking is absent from the card. No store ratings yet, so independent evidence is thinner than the established forecasters'."
+   "lacked": "There is no automatic bank feed or web interface. If you skip an expense, the projected balance will be too high. Goal tracking is not documented."
   },
   {
    "slug": "hledger",
@@ -54,14 +54,14 @@
  "apps": [
   {
    "slug": "onbalance",
-   "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design keeps the whole forecast on the device under end-to-end encryption. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
+   "whyHere": "Onbalance holds first place: its 16/20 UX score is the highest in this top, and the free, offline-first design lets you update the forecast offline and sync encrypted changes. The household depth column is nearly full — shared access for partners and teammates, offline mode and multi-currency across fiat and crypto all sit on the card, with only goal tracking missing — and the balance forecast built from recurring bills and income is what users rely on to plan ahead. Nothing here is bank-linked: the site promises a full data export anytime, so the forecast stays only as current as your last entries.",
    "strengths": [
     "Highest UX score in this top (16/20): users choose it for the simple, no-bloat interface and a working balance forecast from recurring bills and income",
     "Completely free — no in-app purchases, no ads — on iOS, iPadOS and Android, with a 2026 release",
-    "Offline-first manual entry with on-device end-to-end encryption; the site promises no external connections and a full data export anytime",
+    "Offline-first manual entry with on-device end-to-end encryption; the site promises no automatic bank connections and a full data export anytime",
     "Household depth three of four: multi-currency tracking across fiat and crypto, offline mode and shared access for partners and teammates"
    ],
-   "lacked": "Long-term users report forced re-logins every few days; there is no bank synchronization by design and no web interface or API — iOS, iPadOS and Android only — and goal tracking is absent from the card. No store ratings yet, so independent evidence is thinner than the established forecasters'."
+   "lacked": "There is no automatic bank feed or web interface. If you skip an expense, the projected balance will be too high. Goal tracking is not documented."
   },
   {
    "slug": "hledger",
@@ -125,8 +125,18 @@
    "lacked": "Bank connections break constantly — a Fidelity link has been dead for over a year, with nightly 2FA texts and endless reconnections — debt payoff is poorly integrated with the budget, and leaving is hard: exporting your data is, in one Trustpilot reviewer's words, a horrendous task."
   },
   {
+   "slug": "copilot-money",
+   "whyHere": "Copilot for Households launched on December 2, 2026. Up to three people can edit a shared budget using separate logins. This adds one of the four household features in this ranking. The Cash Flow tab shows income, spending and net income for a selected period. Check whether that view covers the future dates you need before subscribing. The advertised price is $18/month or $109/year.",
+   "strengths": [
+    "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
+    "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
+    "4.8 App Store rating across 31,000 ratings"
+   ],
+   "lacked": "No Android app. The catalog does not document offline mode, goals or multi-currency support. Every household member can see the shared transactions."
+  },
+  {
    "slug": "calendarbudget",
-   "whyHere": "CalendarBudget climbs three places to eighth under household scoring: goals and shared access sit on the card beside the day-by-day calendar forecast, so you see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year; offline mode and multi-currency are absent from the card, and the rating base is small.",
+   "whyHere": "CalendarBudget combines goals and shared access with a day-by-day forecast. You can see how today's purchase changes next month's balance. The audit confirms it is extremely functional and easy to use with no steep learning curve, and the product has run in the browser and on iOS and Android since 2008. A 30-day trial precedes $11.99/month or $89.99/year; offline mode and multi-currency are absent from the card, and the rating base is small.",
    "strengths": [
     "Goals and shared access on the card, with the day-by-day future balance showing how today's purchase changes next month's balance",
     "Confirmed easy to adopt: extremely functional, no steep learning curve",
@@ -136,23 +146,13 @@
   },
   {
    "slug": "moneytool",
-   "whyHere": "MoneyTool slips to ninth, losing the Total tie with CalendarBudget on the UX tie-break (10 against 14): its card covers only goals of the four household depth factors. It stays a private personal-finance dashboard — expenses, budgets, accounts, net worth and financial forecasts in one view, working with no sign-up, no ads and no bank linking — with a lifetime option at $24.99 beside $1.99/month and $9.99/year tiers.",
+   "whyHere": "MoneyTool ties CalendarBudget on total points. CalendarBudget ranks higher on user experience (14 against 10). Of the four extra household features, MoneyTool covers goals. It stays a private personal-finance dashboard — expenses, budgets, accounts, net worth and financial forecasts in one view, working with no sign-up, no ads and no bank linking — with a lifetime option at $24.99 beside $1.99/month and $9.99/year tiers.",
    "strengths": [
     "Goals join cash-flow projection on the card, with forecasts, budgets, bills and net worth in one dashboard",
     "Privacy-first positioning: no sign-up, no ads, no bank linking",
     "Lifetime purchase at $24.99 alongside $1.99/month and $9.99/year subscriptions"
    ],
    "lacked": "Shared access, offline mode and multi-currency are absent from the card, and the audit found no independent user reviews — the evidence base is mostly developer self-promotion posts."
-  },
-  {
-   "slug": "copilot-money",
-   "whyHere": "Copilot Money falls to tenth under household scoring: none of the four depth factors — goals, shared access, offline mode, multi-currency — is on its card, so purpose fit drops despite a glowing audit (15/20): users call the UI best-in-class and stay for 3+ years without a single problem. It remains the design-first Apple pick — budgets, transactions, investments and net worth synced from more than 16,000 banks on iPhone, iPad, Mac and the web, with an approval-gated AI assistant — paid-only at $9/month or $109/year on the current site offer.",
-   "strengths": [
-    "Best-in-class UI in users' words; people stay for years — 3+ years of use without a single problem",
-    "Automatic sync from 16,000+ banks across iPhone, iPad, Mac and the web, with an approval-gated AI assistant",
-    "4.8 App Store rating across 31,000 ratings"
-   ],
-   "lacked": "Category rules cannot be edited or deleted without contacting support and there is no transaction import, so old history cannot seed budgets and forecasts; there is no Android app, and goals, shared access, offline mode and multi-currency are all absent from the card."
   },
   {
    "slug": "zenmoney",
@@ -197,10 +197,10 @@
   },
   {
    "q": "How safe is my financial data in these apps?",
-   "a": "Onbalance encrypts records on the device with end-to-end encryption and works offline, so the ledger never has to leave your phone; hledger and Fingrom keep data in local or self-hosted files you control. Bank-synced picks — Monarch Money, Copilot Money and Zenmoney — trade some of that privacy for automation."
+   "a": "onbalance works offline. Its security whitepaper says that the server relays encrypted changes when devices sync. Invited organization members can read the shared ledger. hledger uses files you control. If you prefer automatic imports, check which bank connection provider receives your account data."
   }
  ],
- "why": "This top takes the consumer side of the catalog's cash-flow projection flag and re-ranks it on the v3 methodology: purpose fit worth up to 40 points decides the Total together with platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the baseline UX score. The 2026 rebuild adds a household-shaped depth set — goals, shared access, offline mode and multi-currency — which separates this page from the solopreneurs ranking with its business depth of manual transactions and invoicing. onbalance keeps first place as the strongest audited pick (16/20): free, offline-first, end-to-end encrypted, with three of the four depth factors. MoneyWiz jumps to fourth on the only full depth coverage in the field, held in check by the broken bank sync recorded in its audit; Copilot Money and Zenmoney sink toward the bottom because their cards carry none of the household factors, and Plans enters last on a single App Store rating. The mid-table still favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails, ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
+ "why": "This top takes the consumer side of the catalog's cash-flow projection flag and re-ranks it on the v3 methodology: purpose fit worth up to 40 points decides the Total together with platforms, price, liveness and privacy, while a real-user UX audit (0–20) replaces the baseline UX score. The 2026 rebuild adds a household-shaped depth set — goals, shared access, offline mode and multi-currency — which separates this page from the solopreneurs ranking with its business depth of manual transactions and invoicing. onbalance keeps first place as the strongest audited pick (16/20): free, offline-first, end-to-end encrypted, with three of the four depth factors. MoneyWiz jumps to fourth on the only full depth coverage in the field, held in check by the broken bank sync recorded in its audit; Copilot Money earns points for shared access following its December household update. Zenmoney covers none of the four household features, and Plans ranks last with one App Store rating. The mid-table still favors apps whose forecasts real users vouch for: Moneybox and Toshl drop off after their audit trails, ProjectionLab falls off on its documented price-hike red flag, and Monarch Money stays but is held down by a Fidelity sync dead for over a year.",
  "criteriaFeatures": [
   "cashflowProjection"
  ],
@@ -218,7 +218,12 @@
   "https://github.com/lyskouski/app-finance",
   "https://hledger.org",
   "https://hledger.org/hledger.html",
-  "https://www.pocketsmith.com"
+  "https://www.pocketsmith.com",
+  "https://apps.apple.com/us/app/onbalance-cash-flow-tracker/id6748141364",
+  "https://apps.apple.com/ru/app/id6748141364?see-all=reviews",
+  "https://onbalance.app/blog/whitepaper/",
+  "https://www.copilot.money/#pricing",
+  "https://www.copilot.money/dispatch/copilot-for-households"
  ],
  "relatedTops": [
   {
@@ -231,5 +236,5 @@
   }
  ],
  "datePublished": "2026-11-27",
- "lastUpdated": "2026-11-28"
+ "lastUpdated": "2026-12-30"
 }

@@ -5,7 +5,7 @@
   "targetName": "Quicken / Quicken Simplifi",
   "title": "Quicken / Quicken Simplifi Alternatives: 11 Live Apps for 2026",
   "description": "Free and paid Quicken / Quicken Simplifi alternatives for 2026: Monarch, YNAB, Copilot, CountAbout, Tiller and free offline trackers — prices and platforms compared.",
-  "intro": "Who this page is for: users of Quicken Classic and Quicken Simplifi shopping for a replacement. Simplifi itself is alive — unlike [Mint](/alternatives/mint/), which Intuit shut down on March 23, 2024 — but people leave for concrete reasons: the renewal jump from $3.99/month in the first year to $6.99/month after (about +75%, with the current first-year offer running through November 29, 2026), Quicken Classic no longer sold as a one-time purchase, and recurring user reports on Quicken's forums and Reddit of bank downloads breaking after updates, a desktop license tied to one computer, Windows and Mac releases that behave differently, and older versions losing online services. The Quicken / Quicken Simplifi alternatives below are 11 live apps from our catalog (the all-index.json index, 2,169 records; Moneydance, Moneyspire and Banktivity are not in the database, so they are not listed). Prices and platforms were checked against each app's official site on November 8, 2026. Highlights: direct Quicken history import (CountAbout, PocketSmith), spreadsheet control (Tiller), free options (Empower, [Rocket Money](/alternatives/rocket-money/), Actual Budget, onbalance) and offline, local-first picks (onbalance, Actual Budget).",
+  "intro": "Moving from Quicken Classic or Simplifi? Before you cancel, decide which records you need to bring along. CountAbout and PocketSmith support importing Quicken history. Tiller puts your data in a spreadsheet. Actual Budget can keep your budget on your computer. The 11 picks below cover these different ways of switching, including free options and tools that connect to banks. For desktop software sold with a one-time licence, also compare [Moneydance](/app/moneydance/) and [Moneyspire](/app/moneyspire/). [Banktivity](/app/banktivity/) is a subscription option for Apple devices.",
   "alternatives": [
     {
       "slug": "monarch-money",
@@ -14,13 +14,13 @@
     },
     {
       "slug": "ynab",
-      "blurb": "The standard in zero-based budgeting that Simplifi doesn't practice: every dollar gets a job. $14.99/month or $109/year after a 34-day free trial, and one subscription covers up to six people. No investments or net worth — it is purely a budget, which also keeps it simpler than Simplifi.",
+      "blurb": "YNAB asks you to assign the money you have to categories before you spend. Simplifi can also accommodate zero-based budgeting, but its Spending Plan starts from expected income and upcoming bills. YNAB costs $14.99/month or $109/year after a 34-day trial and covers up to six people.",
       "bestFor": "Users who want a disciplined zero-based budget above all else"
     },
     {
       "slug": "copilot-money",
-      "blurb": "The most polished option for the Apple ecosystem — iPhone, iPad, Mac and web, with no Android app: an AI assistant that learns from your categorization fixes, subscription tracking, investments and net worth, syncing with 16,000+ banks. copilot.money lists $9/month or $109/year (a limited offer) after a 1-month trial, while the App Store card shows subscription products of $18/month and $109/year.",
-      "bestFor": "Apple users willing to pay for interface polish"
+      "blurb": "If you use Simplifi to spot recurring charges and follow your investments, Copilot covers both jobs. It offers a native Mac app and a web version. Before you leave Quicken Classic, check which historical records you can move. Copilot lists $18/month or a promotional $109/year.",
+      "bestFor": "Mac users who want to follow subscriptions and net worth"
     },
     {
       "slug": "countabout",
@@ -74,15 +74,15 @@
     },
     {
       "q": "Are there desktop offline Quicken alternatives without a subscription?",
-      "a": "Actual Budget: free, open-source, running on Windows, macOS and Linux with a local database and optional end-to-end encryption for synced budgets. Hosting or a bank provider may cost extra. Tiller keeps your data inside your own Google Sheets or Excel files (web, Windows, macOS) rather than a vendor database. Desktop programs like Moneydance, Moneyspire or Banktivity are not in our catalog's database, so they are not covered on this page."
+      "a": "[Actual Budget](/app/actual-budget/) runs locally on Windows, macOS and Linux. It is free to use, although hosting and bank connections may cost extra. [Moneydance](/app/moneydance/) and [Moneyspire](/app/moneyspire/) offer one-time desktop licences. Check what happens to automated downloads and updates when the included service period ends. [Banktivity](/app/banktivity/) uses a subscription."
     },
     {
       "q": "What is cheaper than Simplifi after renewal?",
-      "a": "Simplifi renews at $6.99/month after the first year's $3.99 — about a 75% jump. Cheaper paid options: CountAbout at $19.99–54.99/year, Tiller at $99/year, Monarch at $99.99/year, Lunch Money at $100/year and YNAB at $109/year. Fully free: onbalance, Actual Budget, Empower Personal Dashboard and Rocket Money's free tier."
+      "a": "Quicken lists Simplifi’s regular rate as $6.99 per month, billed annually. That works out to about $84 a year. CountAbout’s $19.99–$54.99 annual plans cost less. Tiller at $99 per year and YNAB at $109 per year cost more. Actual Budget can run locally for free. Check your renewal notice before deciding."
     },
     {
       "q": "Which replacements work on both Android and iOS?",
-      "a": "Monarch Money, YNAB, CountAbout, PocketSmith, Lunch Money and Rocket Money ship on web, iOS and Android; onbalance runs on iOS/iPadOS and Android. Copilot Money is Apple-only — iPhone, iPad, Mac and web, no Android — and Actual Budget and Tiller have no native mobile apps."
+      "a": "Monarch Money, YNAB, CountAbout, PocketSmith, Lunch Money and Rocket Money ship on web, iOS and Android; onbalance runs on iOS/iPadOS and Android. Copilot Money works on iPhone, iPad, Mac and the web, and Actual Budget and Tiller have no native mobile apps."
     }
   ],
   "sources": [
@@ -90,7 +90,7 @@
     "https://www.quicken.com/compare",
     "https://monarch.com/pricing",
     "https://www.ynab.com/pricing",
-    "https://copilot.money/pricing",
+    "https://www.copilot.money/#pricing",
     "https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651",
     "https://countabout.com/pricing",
     "https://countabout.com/quicken-alternative",
@@ -113,6 +113,7 @@
     "https://www.reddit.com/r/personalfinance/comments/1w2qm73/quicken_alternatives",
     "https://www.reddit.com/r/simplifimoney/comments/1j146iw/less_expensive_simplifi_alternative",
     "https://www.reddit.com/r/MonarchMoney/comments/1o5ky72/comparing_and_switching_from_simplifi_to_monarch",
-    "https://www.reddit.com/r/MonarchMoney/comments/1htesqg/monarch_simplifi_copilot_or_ynab"
+    "https://www.reddit.com/r/MonarchMoney/comments/1htesqg/monarch_simplifi_copilot_or_ynab",
+    "https://www.quicken.com/products/simplifi/"
   ]
 }

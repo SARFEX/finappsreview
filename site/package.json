@@ -7,13 +7,15 @@
     "sync": "node scripts/sync-data.mjs",
     "dev": "astro dev",
     "build": "npm run sync && node scripts/generate-og.mjs && node scripts/check-site-url.mjs && astro build",
-    "postbuild": "node scripts/normalize-images.mjs && node scripts/check-dist-domain.mjs && node scripts/check-og-images.mjs",
-    "check:seo": "cd .. && node tools/site-audit.mjs && node tools/seo-audit.mjs && node tools/check-quality.mjs && node tools/check-uniqueness.mjs && node tools/tops-v3-recompute.mjs && node tools/check-opinions.mjs && node tools/check-opinions-render.mjs && node --experimental-strip-types --test tools/recommendations.test.mjs",
+    "postbuild": "node scripts/normalize-images.mjs && node scripts/check-dist-domain.mjs && node scripts/check-og-images.mjs && npm run check:editorial",
+    "check:editorial": "node scripts/check-editorial.mjs",
+    "check:seo": "npm run check:editorial && cd .. && node tools/site-audit.mjs && node tools/seo-audit.mjs && node tools/check-quality.mjs && node tools/check-uniqueness.mjs && node tools/tops-v3-recompute.mjs && node tools/check-opinions.mjs && node tools/check-opinions-render.mjs && node --experimental-strip-types --test tools/recommendations.test.mjs site/scripts/editorial-rules.test.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.0",
     "astro": "^5.0.0",
+    "parse5": "^8.1.0",
     "sharp": "^0.34.5"
   }
 }

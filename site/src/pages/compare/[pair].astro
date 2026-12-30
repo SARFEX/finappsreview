@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import logosManifest from "../../data/logos.json";
 import { FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
 import apps from '../../data/apps.json';
+import pricing from '../../../../data-site/verified-pricing.json';
 import { openSourceLabel } from '../../data/licenses';
 import { areRankedTogether } from '../../data/ranking-criteria.mjs';
 import { getComparePairs, getTops } from '../../data/curated';
@@ -110,6 +111,12 @@ const rows: Row[] = ([
 
 const siteA = websiteOf(appA);
 const siteB = websiteOf(appB);
+const priceRefs = [appA, appB].flatMap(app => {
+  const ref = pricing[app.slug as keyof typeof pricing];
+  if (!ref) return [];
+  const checkedLabel = new Date(ref.checked).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+  return [{ name: app.name, ...ref, checkedLabel }];
+});
 
 const pairTops = getTops().filter((top) =>
   areRankedTogether(top, appA.slug, appB.slug),
@@ -249,6 +256,12 @@ const faqJsonLd =
         </tbody>
       </table>
       </div>
+      {priceRefs.map(ref => (
+        <p class="muted">
+          <a href={ref.source} rel="nofollow noopener" target="_blank">{ref.name} pricing</a>
+          {' '}({ref.currency}) checked on <time datetime={ref.checked} style="white-space: nowrap">{ref.checkedLabel}</time>.
+        </p>
+      ))}
     </div>
 
     {(verdict || pickAIf || pickBIf) && (

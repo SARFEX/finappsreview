@@ -91,10 +91,10 @@
   {
    "a": "copilot-money",
    "b": "kubera",
-   "why": "Apple users who want budgets kept for them should pick Copilot Money; households documenting trusts, real estate and company stakes on one web sheet need Kubera. Copilot sells a single subscription — $9/month or $109/year under its current offer, with $18/month also shown on the App Store — spanning iOS, iPadOS, macOS and web, with automatic syncing from more than 16,000 banks. Kubera is web-only and prices Essentials at $250/year and Black at $2,500/year for multiple persons, trusts and entities, with a 14-day trial. Copilot brings an approval-gated AI assistant, auto-categorization and a 4.8 App Store rating; Kubera answers with international accounts, any currency and no asset commissions.",
+   "why": "Copilot Money is built for day-to-day budgeting on Apple devices and the web. You can connect US accounts, review suggested categories and share a household with two other people. The price is $18/month or a promotional $109/year. Kubera is the better fit for a household tracking trusts, real estate and company stakes across currencies. Its web plans start at $250/year for Essentials and $2,500/year for Black.",
    "verdict": "Copilot Money serves Apple-first users who value an AI assistant that tidies transactions and suggests budget changes only with their approval. Kubera serves households that keep trusts, entities or assets across countries and want one private, ad-free web balance sheet.",
    "keyDifferences": [
-    "Copilot is one plan at $9/month or $109/year; Kubera sells Essentials ($250/year) and Black ($2,500/year)",
+    "Copilot costs $18/month or a promotional $109/year. Kubera Essentials costs $250/year and Black costs $2,500/year.",
     "Copilot runs on iOS, iPadOS, macOS and web; Kubera has no mobile or desktop apps",
     "Copilot's AI assistant and auto-categorization are missing from Kubera's feature list",
     "Trials: Copilot offers one month and Kubera 14 days; Copilot holds a 4.8 App Store rating"
@@ -105,7 +105,7 @@
    "faq": [
     {
      "q": "Which costs more, Kubera or Copilot Money?",
-     "a": "Kubera: Essentials runs $250/year and Black $2,500/year. Copilot charges a single subscription — $9/month or $109/year under the current limited offer, with the App Store card showing $18/month alongside the $109/year — and a 1-month trial."
+     "a": "Kubera costs more on annual billing. Essentials costs $250/year and Black costs $2,500/year. Copilot charges $109 upfront for the annual offer or $18 for each month paid separately."
     },
     {
      "q": "Which platforms do they support?",
@@ -178,11 +178,11 @@
   {
    "a": "copilot-money",
    "b": "monarch-money",
-   "why": "Both subscriptions land near $100 a year, so the choice rests on features: Copilot Money for its AI assistant and macOS app, Monarch Money for Android support and broader household tools. Copilot charges $9/month or $109/year — the App Store card also lists $18/month — with a one-month trial and a 4.8 rating. Monarch tiers Core at $14.99 monthly or $99.99 yearly, with Plus at $199.99/year (annual only), 7 trial days and a 4.89 rating. Copilot's unique ground is its approval-gated AI assistant and a macOS app; Monarch counters with income tracking, goals, bill reminders, portfolio analytics, crypto support and shared access.",
+   "why": "Both services support households. Copilot lets up to three people share accounts, transactions and budgets using separate logins. Its native Mac app and assistant suit Apple users. Choose Monarch if someone needs Android, or you want shared goals and bill reminders. Copilot’s web offer is $18/month or $109/year. Monarch Core costs $14.99/month or $99.99/year, and Monarch Plus costs $199.99/year.",
    "verdict": "Apple-centric users align with Copilot Money's single untiered plan and its AI assistant that cleans transactions only on approval. Households on mixed devices, especially with Android phones, align with Monarch's goals, bill reminders and shared access.",
    "keyDifferences": [
-    "Copilot sells a single $9/month or $109/year plan; Monarch splits Core ($99.99/year) and Plus ($199.99/year)",
-    "Copilot includes an AI assistant that acts only with user approval; Monarch has no AI feature",
+    "Copilot offers one plan at $18/month or $109/year. Monarch offers Core at $99.99/year and Plus at $199.99/year.",
+    "The Copilot subscription includes Money Assistant. Monarch groups shared budgets, investment tracking and bill reminders into Core and Plus plans.",
     "Copilot covers iOS, iPadOS, macOS and web; Monarch covers web, iOS, iPadOS and Android",
     "Trials and ratings: Copilot gets 1 month and 4.8; Monarch gets 7 days and 4.89"
    ],
@@ -192,15 +192,15 @@
    "faq": [
     {
      "q": "Which subscription is cheaper?",
-     "a": "Copilot under its current offer: $9/month or $109/year (the App Store card shows $18/month and $109/year). Monarch's Core is $14.99/month or $99.99/year, with Plus at $199.99/year annual-only."
+     "a": "Monarch Core is cheaper at $14.99/month or $99.99/year. Copilot costs $18/month or $109/year on the advertised promotion. Monarch Plus is $199.99/year."
     },
     {
      "q": "Which works outside Apple devices?",
      "a": "Monarch — web, iOS, Android and iPadOS. Copilot Money covers iOS, iPadOS, macOS and the web, so Android users have one option here."
     },
     {
-     "q": "Do both use AI features?",
-     "a": "Copilot ships a built-in AI assistant with auto-categorization and cash-flow projection. Monarch relies on automatic account syncing and auto-categorization rather than an assistant persona."
+     "q": "Can two people use the same subscription?",
+     "a": "Yes. Copilot for Households supports a subscriber and two guests with separate logins. Monarch also lets household members work on a joint budget. If one person uses Android, Monarch has a native app for that phone."
     }
    ]
   },
@@ -225,7 +225,7 @@
     },
     {
      "q": "Which one connects to my bank?",
-     "a": "Empower links financial accounts automatically. onbalance has no external connections by design — every transaction is entered by hand and stored encrypted on the device."
+     "a": "Empower imports transactions from linked accounts. With onbalance you enter transactions by hand. You can work offline and sync encrypted changes across devices."
     },
     {
      "q": "Which tracks investments?",
@@ -236,10 +236,10 @@
   {
    "a": "copilot-money",
    "b": "empower-personal-dashboard",
-   "why": "Copilot Money charges $109 a year for budgeting tools Empower Personal Dashboard does not have, but Empower is free and answers with retirement planning. Copilot's single subscription ($9/month, or $109/year under its current offer; the App Store lists $18/month) covers iOS, iPadOS, macOS and web, syncing from over 16,000 banks and rated 4.8. Empower costs nothing, earns through wealth-management consulting, and links US banks and brokers into net worth, portfolio analytics and retirement planning on web, iOS and Android. Only Copilot ships an approval-gated AI assistant, auto-categorization and subscription tracking; only Empower plans for retirement.",
+   "why": "Empower Personal Dashboard is free and focuses on retirement planning and portfolio analysis. Copilot suits people who want a spending plan and help categorizing expenses. It runs on iPhone, iPad, Mac and the web and connects to more than 16,000 institutions. Copilot’s web offer is $18/month or $109/year. Empower earns money through wealth management services.",
    "verdict": "Copilot Money targets Apple users who consider budgets, subscription tracking and an AI assistant worth a yearly fee. Empower targets cost-sensitive US investors focused on portfolio and retirement analysis rather than day-to-day budget management.",
    "keyDifferences": [
-    "Copilot costs $9/month or $109/year; Empower is free and monetizes via wealth-management consulting",
+    "Copilot costs $18/month or a promotional $109/year. Empower offers a free dashboard and paid wealth management services.",
     "Copilot includes an AI assistant, auto-categorization and subscription tracking; Empower adds retirement planning",
     "Copilot also runs on macOS and iPadOS; Empower offers Android, which Copilot lacks",
     "Copilot syncs 16,000+ banks and holds a 4.8 rating; Empower publishes no store rating"
@@ -250,7 +250,7 @@
    "faq": [
     {
      "q": "Copilot Money or Empower — which costs nothing?",
-     "a": "Empower's dashboard is free and earns through wealth-management consulting. Copilot is a straight subscription: $9/month or $109/year on the limited offer, 1-month trial per the App Store."
+     "a": "Empower Personal Dashboard is free. Copilot Money costs $18 for a month or $109 upfront for the promotional year."
     },
     {
      "q": "Which has an AI assistant?",
@@ -265,10 +265,10 @@
   {
    "a": "copilot-money",
    "b": "onbalance",
-   "why": "If automation is what you pay for, Copilot Money syncs more than 16,000 banks and drafts budgets with an AI assistant; onbalance is for solopreneurs who enter transactions by hand and keep data on the device. Copilot runs $9/month or $109/year as a single plan on iOS, iPadOS, macOS and web, with a one-month trial and a 4.8 App Store rating. onbalance is free of ads and in-app purchases on iOS, iPadOS and Android, runs entirely offline and protects records with end-to-end encryption that never hands data to outside parties. Copilot's list centers on budgeting, auto-categorization and cash-flow projection; onbalance pairs income and expense tracking with crypto, multiple currencies and shared access.",
+   "why": "Copilot Money syncs transactions from US financial institutions and suggests changes to your budget. It runs on iPhone, iPad, Mac and the web. The advertised price is $18/month or $109/year. With onbalance you enter transactions by hand, can record them offline and can forecast shortfalls from recurring bills. The free app runs on iOS, iPadOS and Android. Both services support sharing. Check whether you need automatic imports or an offline ledger before paying.",
    "verdict": "Copilot Money suits Apple users glad to pay for automatic syncing, AI-assisted budgets and cross-device polish. onbalance suits solopreneurs and small business owners who value offline access, encryption and a zero price over any automation.",
    "keyDifferences": [
-    "Copilot is a subscription at $9/month or $109/year; onbalance is free with no ads or purchases",
+    "Copilot costs $18/month or a promotional $109/year. onbalance is free and uses manual transaction entry.",
     "Copilot syncs 16,000+ banks automatically; onbalance is manual-entry and works offline",
     "Copilot adds an AI assistant and macOS support; onbalance adds end-to-end encryption and Android",
     "Copilot holds a 4.8 App Store rating; onbalance has no published store rating"
@@ -279,15 +279,15 @@
    "faq": [
     {
      "q": "How does a free app compare with a paid AI assistant?",
-     "a": "Different products: Copilot Money budgets, tracks investments and net worth, and answers through a built-in AI assistant for $9/month or $109/year. onbalance records what you type — free, offline, end-to-end encrypted — with cash-flow projection but no AI layer."
+     "a": "Copilot Money charges $18 monthly or $109 upfront for the promotional year. Its subscription includes automatic imports and an assistant. onbalance is free and uses the income and expenses you enter to forecast your balance."
     },
     {
      "q": "Does onbalance sync with banks like Copilot does?",
-     "a": "No. Copilot pulls automatically from more than 16,000 banks and institutions; onbalance refuses external connections by design, so nothing enters the ledger except your own entries."
+     "a": "No. Copilot pulls transactions from connected financial institutions. With onbalance you and invited organization members enter transactions manually. The app can sync those entries across devices."
     },
     {
      "q": "Which platforms do they share?",
-     "a": "iOS. Copilot adds iPadOS, macOS and web; onbalance adds iPadOS and Android. A Windows or Linux user gets neither natively — Copilot's web build is the closest."
+     "a": "Both run on iPhone and iPad. Copilot also has a Mac app and a web version. onbalance offers Android, and its iPad app can run on a Mac with Apple silicon."
     }
    ]
   }

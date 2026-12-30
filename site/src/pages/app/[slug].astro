@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ImportTests from '../../components/ImportTests.astro';
 import logosManifest from '../../data/logos.json';
 import opinionsData from '../../data/opinions.json';
+import profileSources from '../../../../data-site/profile-sources.json';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS, STATUS_LABELS } from '../../data/categories';
 import { APP_GUIDES } from '../../data/article-guides';
 import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT } from '../../data/site-config';
@@ -75,6 +76,7 @@ const MSG_ICON = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor
 const sourceLinks = [
   { label: 'Pricing', href: app.pricingUrl },
   { label: 'Source code', href: app.sourceUrl },
+  ...(profileSources[app.slug as keyof typeof profileSources] ?? []),
 ].filter(({ href }) => href && href !== app.website && /^https?:\/\//.test(href));
 
 const appStoreUrl = typeof app.appStoreUrl === 'string' ? app.appStoreUrl : null;
