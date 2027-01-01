@@ -1,6 +1,7 @@
 // Синхронизирует данные в src/data — единый источник для сборки:
 //  1) database/apps.json -> src/data/apps.json
 //  2) data-site/opinions/<slug>.json -> агрегат src/data/opinions.json (карта slug -> пакет мнений)
+import { syncLogos } from "../../tools/logo-manifest.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -36,3 +37,5 @@ if (fs.existsSync(opinionsDir)) {
 }
 fs.writeFileSync(opinionsOut, JSON.stringify(agg, null, 0), "utf8");
 console.log(`sync: opinions aggregate -> ${opinionsOut} (${Object.keys(agg).length} apps)`);
+
+console.log("sync: app logos", syncLogos().length);

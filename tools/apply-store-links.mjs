@@ -6,6 +6,7 @@
  * logoUrl скачивается в site/public/logos/<slug>.png, если логотипа нет.
  * Отчёт: data-site/store-links-report.json
  */
+import { syncLogos } from "./logo-manifest.mjs";
 import fs from "node:fs";
 import https from "node:https";
 import path from "node:path";
@@ -73,10 +74,7 @@ for (const f of files) {
   }
 }
 
-// манифест логотипов обновить
-const dir = path.join(root, "site", "public", "logos");
-const logos = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".png")).map((f) => f.replace(/\.png$/, "")) : [];
-fs.writeFileSync(path.join(root, "site", "src", "data", "logos.json"), JSON.stringify({ has: Object.fromEntries(logos.map((s) => [s, 1])) }, null, 0), "utf8");
+const logos = syncLogos();
 
 if (!dry) fs.writeFileSync(appsPath, JSON.stringify(apps, null, 1), "utf8");
 report.total = apps.length;

@@ -1,0 +1,31 @@
+---
+import manifest from '../data/logos.json';
+import AppAvatar from './AppAvatar.astro';
+
+interface Props {
+  app: { slug: string; name: string };
+  size: number;
+  eager?: boolean;
+}
+
+const { app, size, eager = false } = Astro.props;
+// These marks are white on transparent backgrounds in the source files.
+const inverted = ['addepar', 'mliuz', 'agexpert'].includes(app.slug);
+---
+
+{Object.hasOwn(manifest.has, app.slug)
+  ? <img class:list={['app-logo', { inverted }]} src={'/logos/' + app.slug + '.png'}
+      width={size} height={size} alt="" decoding="async" loading={eager ? 'eager' : 'lazy'} />
+  : <AppAvatar name={app.name} slug={app.slug} size={size} />}
+
+<style>
+  .app-logo {
+    flex: none;
+    object-fit: contain;
+    border-radius: 23%;
+    border: 1px solid var(--border);
+    background: var(--logo-light);
+    padding: 2px;
+  }
+  .inverted { background: var(--logo-dark); }
+</style>

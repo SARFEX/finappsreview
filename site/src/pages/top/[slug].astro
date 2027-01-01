@@ -6,7 +6,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ImportComparison from '../../components/ImportComparison.astro';
 import Sources from '../../components/Sources.astro';
 import PageHero from '../../components/PageHero.astro';
-import logosManifest from '../../data/logos.json';
+import AppIcon from '../../components/AppIcon.astro';
 import { getHeroImage } from '../../data/hero-images';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { SITE } from '../../data/site-config';
@@ -48,8 +48,6 @@ export function getStaticPaths() {
 }
 
 const { top, list, order } = Astro.props;
-const logoManifest = logosManifest.has;
-const logoFor = (slug: string) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
 const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
 const showImportTests = top.slug === 'top-best-budgeting-apps';
 const topSources = getSources('tops', top.slug);
@@ -336,13 +334,12 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
               </thead>
               <tbody>
                 {scoreRows.map(({ app, rank, score }) => {
-                  const logo = logoFor(app.slug);
                   const isTop3 = isTop3Row(rank);
                   return (
                     <tr class={isTop3 ? 'glance-top' : undefined}>
                       <td>
                         <span class="table-app">
-                          {logo && <img class="table-logo" src={logo} alt="" width="22" height="22" loading="lazy" />}
+                          <AppIcon app={app} size={22} />
                           {rank !== null && <span class="table-rank">{rank}. </span>}
                           <a href={`/app/${app.slug}/`}>{app.name}</a>
                         </span>
@@ -418,7 +415,7 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
               <li class="card app-card top-item">
                 {order && <span class="rank">{i + 1}</span>}
                 <div class="top-item-head">
-                  {logoFor(app.slug) && <img class="top-logo" src={logoFor(app.slug)} alt="" width="30" height="30" loading="lazy" />}
+                  <AppIcon app={app} size={30} />
                   <h3 class="name"><a href={`/app/${app.slug}/`}>{app.name}</a></h3>
                   {whyBadge && <span class="chip accent">{whyBadge}</span>}
                   {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
@@ -711,15 +708,6 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
     /* Топ-3 строки сводной таблицы + логотип в первой колонке */
     .table-scroll tr.glance-top td { background: var(--accent-soft); }
     .table-app { display: inline-flex; align-items: center; gap: 7px; }
-    .table-logo {
-      width: 22px;
-      height: 22px;
-      border-radius: 5px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      object-fit: contain;
-      flex: 0 0 auto;
-    }
 
     /* Редакционные карточки вне критериев */
     .editorial-extras {

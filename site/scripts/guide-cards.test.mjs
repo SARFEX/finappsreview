@@ -52,6 +52,71 @@ function cards(route, doc = parse(read('../dist' + route + 'index.html'))) {
   return result;
 }
 
+const logoIndex = JSON.parse(read('../src/data/logos.json')).has;
+function checkAppIcon(node, slug) {
+  const images = find(node, n => hasClass(n, 'app-logo'));
+  const avatars = find(node, n => hasClass(n, 'app-avatar'));
+  assert.equal(images.length + avatars.length, 1, slug);
+  if (Object.hasOwn(logoIndex, slug)) {
+    assert.equal(images.length, 1, slug);
+    assert.equal(attr(images[0], 'src'), '/logos/' + slug + '.png', slug);
+    assert.equal(attr(images[0], 'alt'), '', slug);
+  } else {
+    assert.equal(avatars.length, 1, slug);
+    assert.equal(attr(avatars[0], 'aria-hidden'), 'true', slug);
+    assert.ok(text(avatars[0]).length, slug);
+  }
+}
+
+test('listed logos resolve to decodable PNGs and exclude hosts and old placeholders', async () => {
+  for (const slug of ['expense-manager', 'expenseowl', 'opentaxsolver', 'fathom', 'fileyourtaxes-com', 'flow']) {
+    assert.ok(!Object.hasOwn(logoIndex, slug), slug);
+  }
+  for (const slug of Object.keys(logoIndex)) {
+    assert.ok(names.has(slug), slug);
+    const image = sharp(readFileSync(new URL('../dist/logos/' + slug + '.png', import.meta.url)));
+    assert.equal((await image.metadata()).format, 'png', slug);
+    const alpha = await image.ensureAlpha().extractChannel('alpha').raw().toBuffer();
+    assert.ok(alpha.some(value => value > 0), slug);
+  }
+});
+
+test('category cards, feature shortcuts and filter values agree with the catalog', () => {
+  const bySlug = new Map(apps.map(app => [app.slug, app]));
+  for (const id of new Set(apps.map(app => app.category || 'unknown'))) {
+    const doc = parse(read('../dist/category/' + id + '/index.html'));
+    const form = find(doc, n => n.tagName === 'form' && attr(n, 'id') === 'filters')[0];
+    assert.ok(form, id);
+    assert.deepEqual(find(form, n => n.tagName === 'select').map(n => attr(n, 'name')),
+      ['feature', 'region', 'platform', 'pricing'], id);
+    const tiles = find(doc, n => hasClass(n, 'app-card'));
+    const tasks = find(form, n => attr(n, 'data-task'));
+    assert.equal(tasks.length, 3, id);
+    for (const task of tasks) {
+      const feature = attr(task, 'data-task');
+      const matches = tiles.filter(n => attr(n, 'data-features').split(' ').includes(feature));
+      assert.ok(matches.length > 0, id + ' ' + feature);
+      assert.equal(Number(find(task, n => n.tagName === 'span').map(text).join('')), matches.length, feature);
+    }
+    for (const tile of tiles) {
+      const slug = attr(tile, 'href').split('/')[2];
+      const app = bySlug.get(slug);
+      checkAppIcon(tile, slug);
+      assert.equal(attr(tile, 'hidden'), undefined, slug);
+      assert.equal(attr(tile, 'data-pricing'), app.pricingModel, slug);
+      assert.equal(attr(tile, 'data-platforms'), app.platforms.join(' '), slug);
+      assert.equal(attr(tile, 'data-os'), app.openSource === true ? '1' : '0', slug);
+      assert.equal(attr(tile, 'data-features'), (app.features ?? []).join(' '), slug);
+      for (const tag of find(tile, n => attr(n, 'data-feature'))) {
+        assert.ok(app.features.includes(attr(tag, 'data-feature')), slug);
+      }
+      if (app.regions?.length === 1 && app.regions[0] === 'globally') {
+        assert.equal(attr(tile, 'data-regions'), 'Global', slug);
+      }
+    }
+  }
+});
+
 test('home and directory share category links, counts, labels and icons', async () => {
   const groups = new Map();
   for (const app of apps) {
@@ -139,7 +204,10 @@ test('profiles show matching guides and distinguish ranked places from unranked 
       return ['/top/' + top.slug + '/', position ? '#' + position : 'Unranked'];
     }));
     const actual = new Map();
-    const links = cards('/app/' + app.slug + '/');
+    const route = '/app/' + app.slug + '/';
+    const doc = parse(read('../dist' + route + 'index.html'));
+    checkAppIcon(find(doc, n => hasClass(n, 'app-head-left'))[0], app.slug);
+    const links = cards(route, doc);
     checkPairs(links, pairs.filter(p => p.aSlug === app.slug || p.bSlug === app.slug), app.slug);
     checkLogoCards(links, alternatives.filter(a => a.targetSlug === app.slug), '/alternatives/', app.slug);
     for (const [url, link] of links) {

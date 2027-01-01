@@ -35,6 +35,7 @@
  *
  * Запуск: node tools/fetch-all-logos.mjs [--limit=N] [--only=slug1,slug2]
  */
+import { syncLogos } from "./logo-manifest.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import http from "node:http";
@@ -439,15 +440,7 @@ for (const [slug, src] of Object.entries(results)) {
   else allFailed.push(slug);
 }
 
-// перегенерация манифеста — как в apply-store-links.mjs / fetch-top-logos.mjs
-const logos = fs.existsSync(logosDir)
-  ? fs.readdirSync(logosDir).filter((f) => f.endsWith(".png")).map((f) => f.replace(/\.png$/, ""))
-  : [];
-fs.writeFileSync(
-  path.join(root, "site", "src", "data", "logos.json"),
-  JSON.stringify({ has: Object.fromEntries(logos.map((s) => [s, 1])) }, null, 0),
-  "utf8",
-);
+const logos = syncLogos();
 
 const logosRemaining = apps.filter((a) => !fs.existsSync(path.join(logosDir, a.slug + ".png"))).length;
 
@@ -460,7 +453,7 @@ const allDownloaded = Object.values(results).filter(Boolean).length;
 
 console.log(`Обработано в этом прогоне: ${processed}; скачано: ${downloaded}; неудач: ${failed.length}`);
 console.log("Источники (всего, с учётом чекпоинта):", JSON.stringify(allPerSource));
-console.log(`Файлов в site/public/logos: ${logos.length}; манифест перегенерирован; осталось без иконки: ${logosRemaining}`);
+console.log(`Логотипов в манифесте: ${logos.length}; манифест перегенерирован; осталось без иконки: ${logosRemaining}`);
 const summary = {
   targets: everProcessed + neverProcessed,
   logosDownloaded: allDownloaded,

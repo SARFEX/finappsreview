@@ -1,0 +1,168 @@
+---
+import { FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../data/categories';
+import type apps from '../data/apps.json';
+import type { categoryContent } from '../data/category-content';
+
+interface Props {
+  list: typeof apps;
+  markets: string[][];
+  tasks: (typeof categoryContent)[string]['tasks'];
+}
+const { list, markets, tasks } = Astro.props;
+
+function counts(values: string[][]) {
+  const result = new Map<string, number>();
+  for (const row of values) {
+    for (const key of new Set(row)) result.set(key, (result.get(key) ?? 0) + 1);
+  }
+  return result;
+}
+
+const features = counts(list.map(app => app.features ?? []));
+const regions = counts(markets);
+const platforms = counts(list.map(app => app.platforms));
+const prices = counts(list.map(app => [app.pricingModel]));
+const desktopCount = list.filter(app => app.platforms.some(key => ['windows', 'macos', 'linux'].includes(key))).length;
+const openSource = list.filter(app => app.openSource === true).length;
+const globalLabels = new Set(['Global', 'Global with restrictions', 'International coverage', 'Not listed']);
+const names = (keys: Map<string, number>, labels?: Record<string, string>) =>
+  [...keys.keys()].map(value => ({ value, label: labels?.[value] ?? value, count: keys.get(value) }))
+    .sort((a, b) => a.label.localeCompare(b.label, 'en'));
+const regionOptions = names(regions);
+const countries = regionOptions.filter(({ value }) => !globalLabels.has(value));
+const other = regionOptions.filter(({ value }) => globalLabels.has(value));
+---
+
+<form id="filters" role="search" aria-label="Find apps in this category" hidden>
+  <div class="tasks" role="group" aria-label="Browse by task">
+    {tasks.map(([key, title]) => (
+      <button type="button" data-task={key} aria-pressed="false">{title} <span>{features.get(key)}</span></button>
+    ))}
+  </div>
+  <div class="fields">
+    <label class="search">
+      App name
+      <span class="search-field">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.8" /><path d="m16 16 5 5" />
+        </svg>
+        <input type="search" name="q" placeholder="Search by name" autocomplete="off" maxlength="100" />
+      </span>
+    </label>
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="advanced">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M2 7h4m6 0h10M2 17h10m6 0h4"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/>
+      </svg>
+      Filters<span></span>
+    </button>
+    <div id="advanced">
+      <label>Feature
+        <select name="feature">
+          <option value="">All features</option>
+          {names(features, FEATURE_LABELS).map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+        </select>
+      </label>
+      <label>Country or region
+        <select name="region" aria-describedby="filter-help">
+          <option value="">All regions</option>
+          {countries.map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+          {other.length > 0 && <optgroup label="Other listings">
+            {other.map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+          </optgroup>}
+        </select>
+      </label>
+      <label>Platform
+        <select name="platform">
+          <option value="">All platforms</option>
+          {desktopCount > 0 && <option value="desktop">Desktop ({desktopCount})</option>}
+          {names(platforms, PLATFORM_LABELS).map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+        </select>
+      </label>
+      <label>Pricing
+        <select name="pricing">
+          <option value="">All pricing</option>
+          {names(prices, PRICING_MODEL_LABELS).map(({ value, label, count }) => <option value={value}>{value === 'unknown' ? 'Not listed' : label} ({count})</option>)}
+        </select>
+      </label>
+    </div>
+  </div>
+  <p id="filter-help">Country filters match explicit listings only. Check global listings separately. Free apps may charge transaction fees.</p>
+  <div class="results">
+    <span role="status" id="shownCount">{list.length} apps</span>
+    {openSource > 0 && <label class="check"><input type="checkbox" name="os" value="1" />Open source ({openSource})</label>}
+    <button class="clear" type="reset" disabled>Reset</button>
+  </div>
+  <div class="empty" hidden>
+    <b>No apps match these filters.</b> Try a shorter name or remove a filter.
+  </div>
+</form>
+
+<script>
+  import { initCategoryFilters } from '../client/category-filters';
+  initCategoryFilters();
+</script>
+
+<style>
+  form { margin: 0 0 14px; }
+  .tasks, .results { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .tasks { margin: 0 0 18px; }
+  button, select, input { font: inherit; color: var(--text); }
+  button, select, .check, .check input { cursor: pointer; }
+  button, select, input[type="search"] {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background-color: var(--surface);
+  }
+  button:hover, select:hover, input:hover { border-color: var(--accent-line); }
+  :is(button, input, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tasks button { padding: 7px 12px; font-size: 13px; font-weight: 500; }
+  .tasks button span { margin-left: 5px; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .tasks button[aria-pressed="true"] { border-color: var(--accent-line); color: var(--accent); background: var(--accent-soft); }
+  .toggle { display: none; }
+  #advanced { display: contents; }
+  .fields { display: grid; grid-template-columns: 1.4fr 1.2fr 1.1fr 1fr 1fr; gap: 10px; }
+  label { min-width: 0; font-size: 12.5px; font-weight: 600; }
+  .search-field { display: block; position: relative; }
+  .search-field svg { position: absolute; top: 50%; left: 12px; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  select, input[type="search"] {
+    width: 100%; display: block; height: 42px; margin-top: 5px; padding: 0 8px;
+    font-size: 14px; font-weight: 400; text-overflow: ellipsis;
+  }
+  input[type="search"] { padding-left: 37px; }
+  input::placeholder { color: var(--muted); }
+  #filter-help { margin: 8px 0 12px; color: var(--muted); font-size: 12px; }
+  .results { border-top: 1px solid var(--border); padding-top: 12px; }
+  #shownCount { font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .check { display: flex; gap: 7px; align-items: center; margin-left: auto; font-size: 13px; font-weight: 500; }
+  .check input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+  .clear { padding: 6px 12px; font-size: 13px; font-weight: 600; }
+  #shownCount + .clear { margin-left: auto; }
+  .clear:disabled { color: var(--muted); cursor: default; border-color: transparent; background: transparent; }
+  .empty { margin-top: 12px; background: var(--surface); padding: 18px; border-radius: var(--radius); }
+  @media (max-width: 940px) {
+    .fields { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .search { grid-column: 1 / -1; }
+  }
+  @media (max-width: 640px) {
+    .fields { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+    .search { grid-column: auto; }
+    .toggle {
+      display: flex; gap: 5px; align-items: center; justify-content: center; align-self: end;
+      height: 42px; padding: 0 10px; font-size: 13px; font-weight: 600;
+    }
+    .toggle span:empty { display: none; }
+    .toggle[aria-expanded="true"] { color: var(--accent); border-color: var(--accent-line); }
+    #advanced { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .toggle[aria-expanded="false"] + #advanced,
+    .fields:has(.toggle[aria-expanded="false"]) + #filter-help { display: none; }
+    .fields { margin-bottom: 10px; }
+    .results { border: 0; padding: 0; }
+    .tasks { gap: 6px; margin-bottom: 12px; }
+    .tasks button { font-size: 12px; padding: 7px 9px; }
+    select, input[type="search"] { font-size: 16px; }
+    .results { gap: 6px; }
+    .clear { padding: 7px 9px; }
+    .check { font-size: 12px; }
+    #shownCount { font-size: 13px; }
+  }
+</style>

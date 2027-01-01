@@ -1,0 +1,68 @@
+---
+import AppIcon from './AppIcon.astro';
+import { FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../data/categories';
+import type apps from '../data/apps.json';
+
+interface Props {
+  app: (typeof apps)[number];
+  regions: string[];
+  priority: string[];
+}
+
+const { app, regions, priority } = Astro.props;
+const features = app.features ?? [];
+const highlights = [...new Set([...priority.filter(key => features.includes(key)), ...features])]
+  .filter(key => FEATURE_LABELS[key]).slice(0, 2);
+const platforms = app.platforms.map(key => PLATFORM_LABELS[key]).join(' · ');
+const pricing = app.pricingModel === 'unknown' ? 'Price not listed' : PRICING_MODEL_LABELS[app.pricingModel];
+---
+<a
+  class="card app-card"
+  href={'/app/' + app.slug + '/'}
+  aria-labelledby={'name-' + app.slug}
+  data-pricing={app.pricingModel}
+  data-platforms={app.platforms.join(' ')}
+  data-features={features.join(' ')}
+  data-regions={regions.join('|')}
+  data-os={app.openSource === true ? '1' : '0'}
+>
+  <span class="identity">
+    <AppIcon app={app} size={42} />
+    <span>
+      <span class="name" id={'name-' + app.slug}>{app.name}</span>
+      <span class="platforms">{platforms}</span>
+    </span>
+  </span>
+  <span class="desc">{app.descriptionShort}</span>
+  <span class="details">
+    {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}
+    <span class:list={['price', { known: app.pricingModel !== 'unknown' }]}>{pricing}</span>
+    {app.openSource === true && <span>Open source</span>}
+    {highlights.length > 0 && <span class="features">{highlights.map(key => <span data-feature={key}>{FEATURE_LABELS[key]}</span>)}</span>}
+  </span>
+</a>
+
+<style>
+  .app-card[hidden] { display: none; }
+  .app-card { gap: 12px; min-width: 0; overflow-wrap: anywhere; }
+  .identity { display: flex; align-items: center; gap: 12px; }
+  .name { display: block; font-size: 16px; line-height: 1.3; }
+  .platforms { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 10px;
+    margin-top: auto;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--muted);
+  }
+  .price { font-weight: 600; }
+  .known { background: var(--accent-soft); color: var(--accent); padding: 3px 7px; border-radius: 6px; }
+  .features [data-feature] + [data-feature]::before { content: ' · '; white-space: pre; }
+  @media (max-width: 600px) {
+    .app-card { padding: 14px; gap: 9px; }
+    .desc { font-size: 13px; line-height: 1.45; -webkit-line-clamp: 2; }
+  }
+</style>

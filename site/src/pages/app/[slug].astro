@@ -5,7 +5,7 @@ import { comparisonCards } from '../../data/comparison-cards';
 import { alternativesFor } from '../../data/alternative-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ImportTests from '../../components/ImportTests.astro';
-import logosManifest from '../../data/logos.json';
+import AppIcon from '../../components/AppIcon.astro';
 import opinionsData from '../../data/opinions.json';
 import profileSources from '../../../../data-site/profile-sources.json';
 import { CATEGORY_LABELS, FEATURE_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS, STATUS_LABELS } from '../../data/categories';
@@ -46,9 +46,6 @@ export function getStaticPaths() {
 }
 
 const { app, titleName, importTest } = Astro.props;
-const logoManifest = logosManifest.has;
-const logoPath = "/logos/" + app.slug + ".png";
-const hasLogo = Boolean(logoManifest[app.slug]);
 const PLAT_ICON: Record<string, string> = {
   reddit: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="13" r="8"/><circle cx="16.5" cy="6.5" r="1.6"/><path d="M15.7 6.8 14.9 3l-3.4.8a.9.9 0 1 0 .2 1.7l2.6-.6.7 3" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="9" cy="13" r="1.2" fill="#fff"/><circle cx="15" cy="13" r="1.2" fill="#fff"/><path d="M8.5 16c1.8 1.6 5.2 1.6 7 0" fill="none" stroke="#fff" stroke-width="1.3"/></svg>',
   appstore: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.86-3.08.35-1.09-.5-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.99-.2 1.95-.86 3.11-.81 1.43.11 2.5.65 3.19 1.68-2.9 1.76-2.44 5.61.44 6.72-.6 1.61-1.37 3.2-2.82 4.58zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>',
@@ -207,7 +204,7 @@ const jsonld = {
   <article>
     <div class="app-header">
       <div class="app-head-left">
-        {hasLogo && <img class="app-logo" src={logoPath} alt={app.name + " logo"} width="44" height="44" loading="lazy" />}
+        <AppIcon app={app} size={44} eager />
         <h1>{app.name}</h1>
       </div>
       {app.status === 'discontinued' && <span class="badge-discontinued">Discontinued</span>}

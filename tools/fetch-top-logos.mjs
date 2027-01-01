@@ -13,8 +13,6 @@
  *   3. https://www.google.com/s2/favicons?domain=<domain>&sz=128 (PNG, надёжен);
  *   4. https://icons.duckduckgo.com/ip3/<domain>.ico;
  *   5. https://<domain>/favicon.ico (ICO, конвертируется sharp'ом);
- *   6. Буквенная заглушка (fallback): 128×128, accent-soft фон, первая буква имени —
- *      чтобы каждое приложение в топе имело картинку.
  *
  * Все результаты нормализуются sharp'ом: вписаны в 128×128 без апскейла,
  * прозрачный фон, PNG. Манифест site/src/data/logos.json перегенерируется
@@ -22,6 +20,7 @@
  *
  * Запуск: node tools/fetch-top-logos.mjs [--dry] [--force] [--refetch=slug1,slug2]
  */
+import { syncLogos } from "./logo-manifest.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import http from "node:http";
@@ -138,16 +137,6 @@ async function saveNormalized(buf, out) {
   return true;
 }
 
-// буквенная заглушка: accent-soft фон + первая буква имени акцентом
-function letterAvatar(name, out) {
-  const letter = (name ?? "?").trim().charAt(0).toUpperCase();
-  const svg = `<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
-  <rect width="128" height="128" rx="20" fill="rgba(77,124,15,0.10)" stroke="rgba(77,124,15,0.40)" stroke-width="3"/>
-  <text x="64" y="88" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="68" font-weight="700" fill="#4d7c0f" text-anchor="middle">${letter}</text>
-</svg>`;
-  return sharp(Buffer.from(svg)).png().toFile(out);
-}
-
 async function fdroidIcon(pkg, out) {
   // страница пакета содержит <img class="package-icon" src="https://f-droid.org/repo/<pkg>/.../icon_*.png">
   const page = await get(`https://f-droid.org/en/packages/${pkg}/`, 0, 15000);
@@ -235,39 +224,18 @@ async function fetchOne(slug) {
     if (await accept(`favicon.ico:${host}`, await get(`https://${host}/favicon.ico`))) return;
   }
 
-  // 6. буквенная заглушка — каждое приложение в топе должно иметь картинку
-  if (!dry) {
-    try {
-      await letterAvatar(app.name, out);
-      report.ok.push(`${slug}: letter-avatar`);
-      report.sources["letter-avatar"] = (report.sources["letter-avatar"] ?? 0) + 1;
-      return;
-    } catch (e) {
-      report.failed.push(`${slug}: letter-avatar не удался (${e.message})`);
-      return;
-    }
-  }
-  report.failed.push(`${slug}: источников нет (dry)`);
+  // Initials are rendered by AppAvatar and must not enter the logo manifest.
+  report.failed.push(slug);
 }
 
 for (let i = 0; i < targets.length; i += CONCURRENCY) {
   await Promise.all(targets.slice(i, i + CONCURRENCY).map(fetchOne));
 }
 
-// перегенерация манифеста — как в apply-store-links.mjs
-const logos = fs.existsSync(logosDir)
-  ? fs.readdirSync(logosDir).filter((f) => f.endsWith(".png")).map((f) => f.replace(/\.png$/, ""))
-  : [];
-fs.writeFileSync(
-  path.join(root, "site", "src", "data", "logos.json"),
-  JSON.stringify({ has: Object.fromEntries(logos.map((s) => [s, 1])) }, null, 0),
-  "utf8",
-);
+syncLogos();
 
 console.log(`Скачано: ${report.ok.length}; не удалось: ${report.failed.length}`);
 console.log("Источники:", JSON.stringify(report.sources));
-const real = report.ok.filter((x) => !x.includes("letter-avatar") && !x.includes("уже есть"));
-console.log(`Реальных иконок: ${real.length}; заглушек: ${report.sources["letter-avatar"] ?? 0}`);
 if (report.failed.length) {
   console.log("Не удалось:");
   for (const f of report.failed) console.log("  -", f);

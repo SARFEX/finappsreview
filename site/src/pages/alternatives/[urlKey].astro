@@ -1,10 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import AppAvatar from '../../components/AppAvatar.astro';
+import AppIcon from '../../components/AppIcon.astro';
 import LogoHeading from '../../components/LogoHeading.astro';
 import { alternativeImage } from '../../data/guide-images.mjs';
 import Sources from '../../components/Sources.astro';
-import logosManifest from '../../data/logos.json';
 import { SITE } from '../../data/site-config';
 import apps from '../../data/apps.json';
 import { getAlternatives, getSources, renderRich } from '../../data/curated';
@@ -102,11 +101,7 @@ const faqJsonLd =
             <li>
               <a class="card option" href={`/app/${alt.slug}/`} aria-labelledby={'option-' + alt.slug}>
                 <div class="option-title">
-                  {Object.hasOwn(logosManifest.has, alt.slug) ? (
-                    <img src={`/logos/${alt.slug}.png`} alt="" width="42" height="42" loading="lazy" decoding="async" />
-                  ) : (
-                    <AppAvatar name={alt.name} slug={alt.slug} size={42} />
-                  )}
+                  <AppIcon app={alt} size={42} />
                   <h3 id={'option-' + alt.slug}>{alt.name}</h3>
                   <span class="arrow" aria-hidden="true">→</span>
                 </div>
@@ -160,14 +155,6 @@ const faqJsonLd =
       overflow-wrap: anywhere;
     }
     .option-title { display: flex; align-items: center; gap: 12px; }
-    .option-title img {
-      flex: none;
-      object-fit: contain;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 2px;
-    }
     .option-title h3 { margin: 0; color: var(--text); line-height: 1.3; }
     .arrow { color: var(--accent); margin-left: auto; font-size: 19px; }
     .option p { margin: 8px 0 0; }

@@ -6,6 +6,8 @@
 
 :root {
   --bg: #f7f7f8;
+  --logo-light: #fff;
+  --logo-dark: #26262b;
   --surface: #ffffff;
   --surface-2: #fafafa;
   --border: #e4e4e7;
@@ -253,8 +255,8 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
   margin-bottom: 6px;
 }
 .app-header .site-link { font-size: 14px; }
-.app-head-left { display: flex; align-items: center; gap: 14px; }
-.app-logo { width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); object-fit: contain; padding: 3px; }
+.app-head-left { display: flex; align-items: center; gap: 14px; min-width: 0; max-width: 100%; }
+.app-head-left h1 { margin: 0; overflow-wrap: anywhere; }
 .store-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
 .store-badges a {
   display: inline-flex; align-items: center; gap: 7px;
@@ -297,11 +299,7 @@ h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 700; }
     max-height: 460px;
   }
 }
-.card .thumb { width: 22px; height: 22px; border-radius: 5px; border: 1px solid var(--border); object-fit: contain; background: var(--surface); flex: 0 0 auto; }
-.app-card .name-row { display: flex; align-items: center; gap: 8px; }
 .compare-logo { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); object-fit: contain; padding: 2px; vertical-align: middle; margin-right: 8px; }
-/* логотип в списках топов и альтернатив (30×30, как compare-logo) */
-.top-logo { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); object-fit: contain; padding: 2px; flex: 0 0 auto; align-self: center; }
 
 dl.facts {
   display: grid;
