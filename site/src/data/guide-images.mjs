@@ -8,3 +8,7 @@ export function cardImageUrl(src, width) {
 export function comparisonImage(pair) {
   return '/img/compare/' + pair + '.webp';
 }
+
+export function alternativeImage(slug) {
+  return '/img/alternatives/' + slug + '.webp';
+}

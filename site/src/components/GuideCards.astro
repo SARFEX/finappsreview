@@ -1,9 +1,9 @@
 ---
-import { cardImageUrl, cardWidths, comparisonImage } from '../data/guide-images.mjs';
+import { alternativeImage, cardImageUrl, cardWidths, comparisonImage } from '../data/guide-images.mjs';
 import { getHeroImage } from '../data/hero-images';
 
 interface Props {
-  kind: 'top' | 'article' | 'compare';
+  kind: 'top' | 'article' | 'compare' | 'alternatives';
   items: {
     slug: string;
     title: string;
@@ -32,14 +32,15 @@ const formatDate = (date: string) => new Date(date).toLocaleDateString('en-US', 
 ---
 <ul class:list={['guide-grid', { compact, quartet }]}>
   {items.map(item => {
-    const image = kind === 'compare' ? null : getHeroImage(kind, item.slug);
-    const comparison = kind === 'compare';
+    const image = kind === 'top' || kind === 'article' ? getHeroImage(kind, item.slug) : null;
+    const cover = kind === 'compare' ? comparisonImage(item.slug)
+      : kind === 'alternatives' ? alternativeImage(item.slug) : null;
     return (
       <li>
-        <a class:list={['card', 'guide-card', { illustrated: image || comparison }]} href={prefix + item.slug + '/'}>
-          {comparison && (
-            <span class="art paired">
-              <img src={comparisonImage(item.slug)} width="480" height="224" alt="" loading="lazy" decoding="async" />
+        <a class:list={['card', 'guide-card', { illustrated: image || cover }]} href={prefix + item.slug + '/'}>
+          {cover && (
+            <span class:list={['art', 'logos', { alternatives: kind === 'alternatives' }]}>
+              <img src={cover} width="480" height="224" alt="" loading="lazy" decoding="async" />
             </span>
           )}
           {image && (
@@ -109,7 +110,7 @@ const formatDate = (date: string) => new Date(date).toLocaleDateString('en-US', 
     border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
     background: var(--bg);
   }
-  .paired { aspect-ratio: 2.65; }
+  .logos { aspect-ratio: 2.65; }
   .art img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .art .dark, html[data-theme="dark"] .art .light { display: none; }
   html[data-theme="dark"] .art .dark { display: block; }
@@ -154,6 +155,9 @@ const formatDate = (date: string) => new Date(date).toLocaleDateString('en-US', 
   .compact .guide-heading { padding: 0; grid-column: auto; }
   .compact .guide-title { font-size: 15px; }
   .compact .arrow { grid-column: -2; margin: 0; }
+  @media (min-width: 640px) {
+    .guide-grid:not(.compact) .art.alternatives { padding-block: 6px; }
+  }
   @media (max-width: 929px) {
     .guide-grid, .guide-grid.quartet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }

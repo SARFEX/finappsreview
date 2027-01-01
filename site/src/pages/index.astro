@@ -9,7 +9,7 @@ import { getHeroImage } from '../data/hero-images';
 import { getCollection } from 'astro:content';
 import { CATEGORY_LABELS } from '../data/categories';
 import apps from '../data/apps.json';
-import { getAlternatives } from '../data/curated';
+import { alternativeCards } from '../data/alternative-cards';
 const total = apps.length;
 
 const byCategory = new Map<string, number>();
@@ -51,8 +51,8 @@ const featuredTops = [
   'top-free-offline-finance-trackers',
 ].map(rankingCard);
 
-const featuredAlternatives = getAlternatives()
-  .filter((a) => ['ynab', 'mint', 'quickbooks', 'monarch-money'].includes(a.urlKey));
+const featuredAlternatives = alternativeCards
+  .filter((a) => ['ynab', 'mint', 'quickbooks', 'monarch-money'].includes(a.slug));
 
 // Hero-иллюстрация главной: null — записи в манифесте или файла картинки в
 // site/public ещё нет; тогда hero без картинки, как прежде.
@@ -118,15 +118,8 @@ const websiteJsonLd = {
 
   {featuredAlternatives.length > 0 && (
     <>
-      <h2>Alternative apps</h2>
-      <div class="grid">
-        {featuredAlternatives.map((a) => (
-          <a class="card app-card" href={`/alternatives/${a.urlKey}/`}>
-            <span class="name">{a.targetName} alternatives</span>
-            <span class="desc">{a.description}</span>
-          </a>
-        ))}
-      </div>
+      <h2>Finance app alternatives</h2>
+      <GuideCards kind="alternatives" items={featuredAlternatives} />
       <p class="more"><a href="/alternatives/">All alternatives →</a></p>
     </>
   )}

@@ -2,6 +2,7 @@
 import GuideCards from '../../components/GuideCards.astro';
 import { rankingCard, rankings } from '../../data/ranking-cards';
 import { comparisonCards } from '../../data/comparison-cards';
+import { alternativesFor } from '../../data/alternative-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ImportTests from '../../components/ImportTests.astro';
 import logosManifest from '../../data/logos.json';
@@ -167,6 +168,7 @@ const factsShown = facts.filter(([, v]) => v !== null);
 
 // Обратная перелинковка: сравнения и подборки, где участвует приложение.
 const compareLinks = comparisonCards.filter(p => p.aSlug === app.slug || p.bSlug === app.slug);
+const alternativeLinks = alternativesFor(app.slug);
 const topLinks = rankings
   .filter((t) => isListed(app, t))
   .map((t) => {
@@ -378,6 +380,13 @@ const jsonld = {
       <div class="section">
         <h2>Data quality notes</h2>
         <p class="muted">{app.verificationNotes}</p>
+      </div>
+    )}
+
+    {alternativeLinks.length > 0 && (
+      <div class="section">
+        <h2>Considering a switch?</h2>
+        <GuideCards kind="alternatives" items={alternativeLinks} compact />
       </div>
     )}
 

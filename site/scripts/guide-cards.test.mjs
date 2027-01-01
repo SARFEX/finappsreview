@@ -20,6 +20,13 @@ const pairs = data('compare-pairs').map(({ aSlug, bSlug }) => {
     image: '/img/compare/' + slug + '.webp',
   };
 });
+const previews = data('alternative-cards');
+const alternatives = data('alternatives').map(({ urlKey, targetSlug, targetName, alternatives: options }) => ({
+  urlKey, targetSlug, options,
+  title: targetName + ' alternatives',
+  href: '/alternatives/' + urlKey + '/',
+  image: '/img/alternatives/' + urlKey + '.webp',
+}));
 const routes = new Map(data('hero-images').images.map(img =>
   [(img.kind === 'top' ? '/top/' : '/articles/') + img.slug + '/', img]));
 const articles = readdirSync(new URL('../src/content/articles/', import.meta.url))
@@ -37,8 +44,7 @@ function find(root, matches) {
   visit(root);
   return found;
 }
-function cards(route) {
-  const doc = parse(read('../dist' + route + 'index.html'));
+function cards(route, doc = parse(read('../dist' + route + 'index.html'))) {
   const links = find(doc, node => node.tagName === 'a' && hasClass(node, 'guide-card'));
   const result = new Map(links.map(link => [attr(link, 'href'), link]));
   assert.equal(result.size, links.length, 'Duplicate card on ' + route);
@@ -88,7 +94,7 @@ test('ranking directory structured data follows the visible cards in order', () 
     [...links].map(([href, link]) => [href, find(link, n => n.tagName === 'h3').map(text).join('')]));
 });
 
-test('app cards distinguish ranked places from unranked catalog matches', () => {
+test('profiles show matching guides and distinguish ranked places from unranked apps', () => {
   for (const app of apps) {
     const expected = new Map(tops.filter(top => isListed(app, top)).map(top => {
       const position = top.order.indexOf(app.slug) + 1;
@@ -97,6 +103,7 @@ test('app cards distinguish ranked places from unranked catalog matches', () => 
     const actual = new Map();
     const links = cards('/app/' + app.slug + '/');
     checkPairs(links, pairs.filter(p => p.aSlug === app.slug || p.bSlug === app.slug), app.slug);
+    checkLogoCards(links, alternatives.filter(a => a.targetSlug === app.slug), '/alternatives/', app.slug);
     for (const [url, link] of links) {
       if (url.startsWith('/top/')) actual.set(url, find(link, n => hasClass(n, 'place')).map(text).join(''));
     }
@@ -105,7 +112,11 @@ test('app cards distinguish ranked places from unranked catalog matches', () => 
 });
 
 function checkPairs(links, expected, route) {
-  const actual = [...links.keys()].filter(href => href.startsWith('/compare/'));
+  checkLogoCards(links, expected, '/compare/', route);
+}
+
+function checkLogoCards(links, expected, prefix, route = prefix) {
+  const actual = [...links.keys()].filter(href => href.startsWith(prefix));
   assert.deepEqual(new Set(actual), new Set(expected.map(p => p.href)), route);
   for (const { href, title, image } of expected) {
     const link = links.get(href);
@@ -126,6 +137,7 @@ test('comparison directory, profiles and ranking cards use the table order for b
   }
   for (const { href, aSlug, bSlug, image } of pairs) {
     const doc = parse(read('../dist' + href + 'index.html'));
+    checkLogoCards(cards(href, doc), alternatives.filter(a => [aSlug, bSlug].includes(a.targetSlug)), '/alternatives/', href);
     const logos = find(doc, n => hasClass(n, 'compare-logo')).map(n => attr(n, 'src'));
     assert.deepEqual(logos, ['/logos/' + aSlug + '.png', '/logos/' + bSlug + '.png'], href);
     assert.ok(find(doc, n => n.tagName === 'img' && attr(n, 'src') === image).length, href);
@@ -148,9 +160,69 @@ test('each comparison has its own WebP with two nonempty, distinct logo panels',
   }
 });
 
+test('alternatives on the home page and in the directory lead to complete, unranked lists', () => {
+  const links = cards('/alternatives/');
+  checkLogoCards(links, alternatives, '/alternatives/');
+  const featured = ['ynab', 'mint', 'quickbooks', 'monarch-money'];
+  checkLogoCards(cards('/'), alternatives.filter(a => featured.includes(a.urlKey)), '/alternatives/', '/');
+  const summaries = new Set();
+  for (const { href, title, image, targetSlug, urlKey, options } of alternatives) {
+    const link = links.get(href);
+    const summary = find(link, n => hasClass(n, 'summary')).map(text).join('');
+    assert.equal(summary, previews[urlKey].description, href);
+    assert.ok(summary && !summaries.has(summary), href);
+    summaries.add(summary);
+
+    const doc = parse(read('../dist' + href + 'index.html'));
+    assert.equal(find(doc, n => n.tagName === 'h1').map(text).join(''), title, href);
+    assert.equal(find(doc, n => n.tagName === 'img' && attr(n, 'src') === image).length, 1, href);
+    const profile = '/app/' + (targetSlug ?? urlKey) + '/';
+    assert.equal(find(doc, n => attr(n, 'href') === profile).length > 0, Boolean(targetSlug), href);
+
+    const visible = find(doc, n => n.tagName === 'a' && hasClass(n, 'option'));
+    const expected = options.map(({ slug }) => ['/app/' + slug + '/', names.get(slug)]);
+    assert.deepEqual(visible.map(a => [attr(a, 'href'), find(a, n => n.tagName === 'h3').map(text).join('')]), expected, href);
+    for (const [i, a] of visible.entries()) {
+      const copy = find(a, n => n.tagName === 'p').map(text);
+      assert.deepEqual(copy, [options[i].bestFor, options[i].blurb].filter(Boolean), href);
+    }
+    const list = find(doc, n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json')
+      .map(node => JSON.parse(text(node))).find(data => data['@type'] === 'ItemList');
+    assert.equal(new URL(list.image).pathname, image, href);
+    assert.equal(list.numberOfItems, visible.length, href);
+    assert.deepEqual(list.itemListElement.map(item => [new URL(item.url).pathname, item.name]), expected, href);
+  }
+});
+
+test('each alternatives cover shows the source and three apps from that specific guide', async () => {
+  // Compare small RGB samples after compositing over white to allow for WebP compression.
+  const sample = image => image.resize(16, 16)
+    .flatten({ background: 'white' }).raw().toBuffer();
+  const tiles = [[28, 36, 144], [267, 15, 82], [267, 123, 82], [377, 69, 82]];
+  for (const { urlKey, targetSlug, image, options } of alternatives) {
+    const examples = previews[urlKey].examples;
+    const slugs = [targetSlug ?? urlKey, ...examples];
+    assert.equal(new Set(slugs).size, tiles.length, image);
+    assert.ok(examples.every(s => options.some(o => o.slug === s)), image);
+    const file = readFileSync(new URL('../dist' + image, import.meta.url));
+    const meta = await sharp(file).metadata();
+    assert.deepEqual([meta.format, meta.width, meta.height], ['webp', 480, 224], image);
+    for (const [i, [left, top, size]] of tiles.entries()) {
+      const src = readFileSync(new URL('../dist/logos/' + slugs[i] + '.png', import.meta.url));
+      // Fit to the real tile first. At 16px, rounding a non-square logo's
+      // margins directly can move the artwork by a whole sample pixel.
+      const fitted = await sharp(src).resize(size, size, { fit: 'contain', background: 'white' }).png().toBuffer();
+      const expected = await sample(sharp(fitted));
+      const actual = await sample(sharp(file).extract({ left, top, width: size, height: size }));
+      const error = actual.reduce((sum, v, j) => sum + Math.abs(v - expected[j]), 0) / actual.length;
+      assert.ok(error < 15, image + ' logo mismatch: ' + slugs[i] + ' (' + error + ')');
+    }
+  }
+});
+
 test('home, ranking and article cards lead to other published guides', () => {
   const pages = [...articles, ...tops.map(t => '/top/' + t.slug + '/')];
-  const targets = new Set([...pages, ...pairs.map(p => p.href)]);
+  const targets = new Set([...pages, ...pairs.map(p => p.href), ...alternatives.map(a => a.href)]);
   for (const route of ['/', ...pages]) {
     const links = cards(route);
     assert.ok(links.size > 0, route);
