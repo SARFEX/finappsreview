@@ -1,9 +1,9 @@
 ---
-import { cardImageUrl, cardWidths } from '../data/guide-images.mjs';
+import { cardImageUrl, cardWidths, comparisonImage } from '../data/guide-images.mjs';
 import { getHeroImage } from '../data/hero-images';
 
 interface Props {
-  kind: 'top' | 'article';
+  kind: 'top' | 'article' | 'compare';
   items: {
     slug: string;
     title: string;
@@ -18,7 +18,7 @@ interface Props {
 
 const { items, kind, compact = false, heading = 'h3' } = Astro.props;
 const Heading = compact ? 'span' : heading;
-const prefix = kind === 'top' ? '/top/' : '/articles/';
+const prefix = kind === 'article' ? '/articles/' : '/' + kind + '/';
 // Keep sizing independent of display:none on the inactive theme. Otherwise
 // switching themes can make the browser request the largest thumbnail twice.
 const quartet = !compact && items.length === 4;
@@ -32,10 +32,16 @@ const formatDate = (date: string) => new Date(date).toLocaleDateString('en-US', 
 ---
 <ul class:list={['guide-grid', { compact, quartet }]}>
   {items.map(item => {
-    const image = getHeroImage(kind, item.slug);
+    const image = kind === 'compare' ? null : getHeroImage(kind, item.slug);
+    const comparison = kind === 'compare';
     return (
       <li>
-        <a class:list={['card', 'guide-card', { illustrated: image }]} href={prefix + item.slug + '/'}>
+        <a class:list={['card', 'guide-card', { illustrated: image || comparison }]} href={prefix + item.slug + '/'}>
+          {comparison && (
+            <span class="art paired">
+              <img src={comparisonImage(item.slug)} width="480" height="224" alt="" loading="lazy" decoding="async" />
+            </span>
+          )}
           {image && (
             <span class="art">
               {[image.src, image.srcDark].map((src, index) => (
@@ -103,6 +109,7 @@ const formatDate = (date: string) => new Date(date).toLocaleDateString('en-US', 
     border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
     background: var(--bg);
   }
+  .paired { aspect-ratio: 2.65; }
   .art img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .art .dark, html[data-theme="dark"] .art .light { display: none; }
   html[data-theme="dark"] .art .dark { display: block; }

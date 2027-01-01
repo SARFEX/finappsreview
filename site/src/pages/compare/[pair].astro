@@ -8,6 +8,7 @@ import apps from '../../data/apps.json';
 import pricing from '../../../../data-site/verified-pricing.json';
 import { openSourceLabel } from '../../data/licenses';
 import { areRankedTogether } from '../../data/ranking-criteria.mjs';
+import { comparisonImage } from '../../data/guide-images.mjs';
 import { getComparePairs } from '../../data/curated';
 
 export function getStaticPaths() {
@@ -124,7 +125,9 @@ const pairTops = rankings.filter((top) =>
   areRankedTogether(top, appA.slug, appB.slug),
 );
 
+const cover = comparisonImage(Astro.params.pair!);
 const pageJsonLd = {
+  image: new URL(cover, Astro.site).href,
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: `${appA.name} vs ${appB.name} — comparison`,
@@ -165,9 +168,10 @@ const faqJsonLd =
   </Fragment>
 
   <article>
-    <div class="app-header">
+    <header class="pair-heading">
+      <img src={cover} alt="" width="480" height="224" decoding="async" />
       <h1>{appA.name} vs {appB.name}</h1>
-    </div>
+    </header>
     {why && <p class="lead">{why}</p>}
     {(siteA || siteB) && (
       <p class="site-link">
@@ -294,6 +298,18 @@ const faqJsonLd =
   </p>
 
   <style>
+    .pair-heading {
+      display: flex;
+      align-items: center;
+      gap: clamp(12px, 2vw, 22px);
+      margin-bottom: 16px;
+    }
+    .pair-heading img { width: clamp(96px, 20vw, 170px); height: auto; }
+    .pair-heading h1 { margin: 0; overflow-wrap: anywhere; }
+    @media (max-width: 639px) {
+      .pair-heading { flex-direction: column; align-items: start; gap: 8px; }
+      .pair-heading img { width: 124px; }
+    }
     .compare-table {
       width: 100%;
       border-collapse: collapse;

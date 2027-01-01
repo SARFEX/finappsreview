@@ -1,6 +1,7 @@
 ---
 import GuideCards from '../components/GuideCards.astro';
 import { rankingCard } from '../data/ranking-cards';
+import { comparisonCards } from '../data/comparison-cards';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { SITE } from '../data/site-config';
@@ -8,7 +9,7 @@ import { getHeroImage } from '../data/hero-images';
 import { getCollection } from 'astro:content';
 import { CATEGORY_LABELS } from '../data/categories';
 import apps from '../data/apps.json';
-import { getAlternatives, getComparePairs } from '../data/curated';
+import { getAlternatives } from '../data/curated';
 const total = apps.length;
 
 const byCategory = new Map<string, number>();
@@ -33,15 +34,13 @@ const latestArticles = (await getCollection('articles'))
   .slice(0, 3);
 
 // По одному примеру для разных задач. Порядок в файле не отражает популярность.
-const bySlug = new Map(apps.map((app) => [app.slug, app.name]));
-const pairs = getComparePairs();
 const featuredPairs = [
   ['ynab', 'monarch-money'],
   ['wave', 'quickbooks-solopreneur'],
   ['splitwise', 'tricount'],
 ].map(([a, b]) => {
-  const pair = pairs.find((p) => p.aSlug === a && p.bSlug === b);
-  if (!pair || !bySlug.has(a) || !bySlug.has(b)) throw new Error(`Missing featured pair: ${a}, ${b}`);
+  const pair = comparisonCards.find((p) => p.aSlug === a && p.bSlug === b);
+  if (!pair) throw new Error(`Missing featured pair: ${a}, ${b}`);
   return pair;
 });
 
@@ -112,14 +111,7 @@ const websiteJsonLd = {
   {featuredPairs.length > 0 && (
     <>
       <h2>Featured comparisons</h2>
-      <div class="grid">
-        {featuredPairs.map((p) => (
-          <a class="card app-card" href={`/compare/${p.aSlug}-vs-${p.bSlug}/`}>
-            <span class="name">{bySlug.get(p.aSlug)} vs {bySlug.get(p.bSlug)}</span>
-            <span class="desc">{p.description ?? p.why}</span>
-          </a>
-        ))}
-      </div>
+      <GuideCards kind="compare" items={featuredPairs} />
       <p class="more"><a href="/compare/">All comparisons →</a></p>
     </>
   )}

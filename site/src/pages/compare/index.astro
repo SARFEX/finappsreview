@@ -1,36 +1,73 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { SITE } from '../../data/site-config';
-import apps from '../../data/apps.json';
-import { getComparePairs } from '../../data/curated';
+import GuideCards from '../../components/GuideCards.astro';
+import { comparisonCards } from '../../data/comparison-cards';
 
-const bySlug = new Map(apps.map((a) => [a.slug, a]));
-
-const pairs = getComparePairs().flatMap((pair) => {
-  const appA = bySlug.get(pair.aSlug);
-  const appB = bySlug.get(pair.bSlug);
-  return appA && appB ? [{ appA, appB, summary: pair.description ?? pair.why }] : [];
-}).sort((a, b) => a.appA.name.localeCompare(b.appA.name, 'en')
-  || a.appB.name.localeCompare(b.appB.name, 'en'));
+const pairs = [...comparisonCards].sort((a, b) => a.title.localeCompare(b.title, 'en'));
 ---
 <BaseLayout
-  title={`Finance App Comparisons | ${SITE.name}`}
-  description={`${pairs.length} side-by-side comparisons of finance apps. Check pricing, platform support, features and licensing before choosing an app.`}
+  title="Finance App Comparisons"
+  description="Compare finance apps side by side. Check prices, free plan limits, platform support and features before moving your budget or business accounts."
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
     { name: 'Comparisons', href: '/compare/' },
   ]}
 >
-  <h1>Finance App Comparisons</h1>
+  <h1>Finance App <em>Comparisons</em></h1>
   <p class="lead">
-    Compare prices, platforms and features across {pairs.length} pairs of finance apps.
+    Compare prices, supported devices and features across {pairs.length} pairs of finance apps.
   </p>
-  <div class="grid">
-    {pairs.map((p) => (
-      <a class="card app-card" href={`/compare/${p.appA.slug}-vs-${p.appB.slug}/`}>
-        <span class="name">{p.appA.name} vs {p.appB.name}</span>
-        <span class="desc">{p.summary}</span>
-      </a>
-    ))}
+  <div id="pair-search" hidden>
+    <input type="search" aria-label="Search comparisons by app name" placeholder="Search by app name" autocomplete="off" />
+    <span role="status" class="muted"></span>
   </div>
+  <GuideCards kind="compare" items={pairs} heading="h2" />
 </BaseLayout>
+
+<script>
+  // Keep the entire directory accessible as plain links without JavaScript.
+  const search = document.querySelector<HTMLElement>('#pair-search')!;
+  const input = search.querySelector('input')!;
+  const count = search.querySelector('span')!;
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('main .guide-grid > li'), el => ({
+    el, title: el.querySelector('.guide-title')!.textContent!.toLowerCase(),
+  }));
+  function filter() {
+    const words = input.value.toLowerCase().trim().split(/\s+/);
+    let shown = 0;
+    for (const { el, title } of cards) {
+      el.hidden = !words.every(word => title.includes(word));
+      if (!el.hidden) shown++;
+    }
+    count.textContent = !input.value.trim() ? '' :
+      shown ? shown + ' of ' + cards.length : 'No matches. Try one app name.';
+  }
+  input.addEventListener('input', filter);
+  filter();
+  search.hidden = false;
+</script>
+
+<style>
+  #pair-search:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 8px 14px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+  input {
+    width: min(100%, 400px);
+    padding: 10px 14px;
+    min-height: 44px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    font: inherit;
+    background: var(--surface);
+    color: var(--text);
+  }
+  input:focus { border-color: var(--accent); }
+  @media (max-width: 639px) {
+    input { flex: 1; min-width: 185px; font-size: 16px; }
+  }
+</style>

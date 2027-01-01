@@ -1,6 +1,7 @@
 ---
 import GuideCards from '../../components/GuideCards.astro';
 import { rankingCard, rankings } from '../../data/ranking-cards';
+import { comparisonCards } from '../../data/comparison-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ImportTests from '../../components/ImportTests.astro';
 import logosManifest from '../../data/logos.json';
@@ -12,7 +13,7 @@ import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT } from '../../data/site-con
 import { getSimilarApps } from '../../data/related';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
-import { getComparePairs, getImportTests } from '../../data/curated';
+import { getImportTests } from '../../data/curated';
 import { isListed } from '../../data/ranking-criteria.mjs';
 
 export function getStaticPaths() {
@@ -165,15 +166,7 @@ const facts: [string, string | null][] = [
 const factsShown = facts.filter(([, v]) => v !== null);
 
 // Обратная перелинковка: сравнения и подборки, где участвует приложение.
-const bySlug = new Map(apps.map((a) => [a.slug, a]));
-const compareLinks = getComparePairs()
-  .filter((p) => p.aSlug === app.slug || p.bSlug === app.slug)
-  .map((p) => {
-    const otherSlug = p.aSlug === app.slug ? p.bSlug : p.aSlug;
-    const other = bySlug.get(otherSlug);
-    return other ? { href: `/compare/${p.aSlug}-vs-${p.bSlug}/`, otherName: other.name } : null;
-  })
-  .filter((l) => l !== null);
+const compareLinks = comparisonCards.filter(p => p.aSlug === app.slug || p.bSlug === app.slug);
 const topLinks = rankings
   .filter((t) => isListed(app, t))
   .map((t) => {
@@ -391,11 +384,7 @@ const jsonld = {
     {compareLinks.length > 0 && (
       <div class="section">
         <h2>Comparisons involving {app.name}</h2>
-        <ul class="crosslinks">
-          {compareLinks.map((l) => (
-            <li><a href={l.href}>{app.name} vs {l.otherName}</a></li>
-          ))}
-        </ul>
+        <GuideCards kind="compare" items={compareLinks} compact />
       </div>
     )}
 
