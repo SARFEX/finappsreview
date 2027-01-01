@@ -12,7 +12,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   'invoicing': 'Invoicing',
   'expense-management': 'Expense management',
   'financial-planning': 'Financial planning',
-  'unknown': 'Uncategorized',
+  'unknown': 'Other finance apps',
 };
 
 export const FEATURE_LABELS: Record<string, string> = {

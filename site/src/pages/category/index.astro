@@ -1,16 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { CATEGORY_LABELS } from '../../data/categories';
+import CategoryCards from '../../components/CategoryCards.astro';
 import apps from '../../data/apps.json';
-
-const byCategory = new Map<string, number>();
-for (const app of apps) {
-  const c = app.category || 'unknown';
-  byCategory.set(c, (byCategory.get(c) || 0) + 1);
-}
-const cats = [...byCategory.entries()]
-  .map(([id, count]) => ({ id, count, label: CATEGORY_LABELS[id] ?? id }))
-  .sort((a, b) => b.count - a.count);
 ---
 <BaseLayout
   title="Categories — finance apps by niche"
@@ -21,12 +12,5 @@ const cats = [...byCategory.entries()]
   <p class="lead">
     Choose a category to filter {apps.length} finance apps by platform, pricing model or open-source availability. The numbers include discontinued apps, which are marked on their profiles.
   </p>
-  <div class="grid">
-    {cats.map((c) => (
-      <a class="card cat-card" href={`/category/${c.id}/`}>
-        <span class="name">{c.label}</span>
-        <span class="count">{c.count}</span>
-      </a>
-    ))}
-  </div>
+  <CategoryCards />
 </BaseLayout>

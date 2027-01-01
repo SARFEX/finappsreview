@@ -52,6 +52,44 @@ function cards(route, doc = parse(read('../dist' + route + 'index.html'))) {
   return result;
 }
 
+test('home and directory share category links, counts, labels and icons', async () => {
+  const groups = new Map();
+  for (const app of apps) {
+    const id = app.category || 'unknown';
+    if (!groups.has(id)) groups.set(id, []);
+    groups.get(id).push('/app/' + app.slug + '/');
+  }
+
+  const expected = [];
+  for (const [id, profiles] of groups) {
+    const href = '/category/' + id + '/';
+    const doc = parse(read('../dist' + href + 'index.html'));
+    const label = find(doc, n => n.tagName === 'h1').map(text).join('');
+    assert.ok(label, href);
+    if (id === 'unknown') assert.equal(label, 'Other finance apps');
+    const visible = find(doc, n => n.tagName === 'a' && hasClass(n, 'app-card'));
+    assert.deepEqual(visible.map(a => attr(a, 'href')).sort(), profiles.sort(), href);
+
+    const image = '/img/categories/' + id + '.webp';
+    const meta = await sharp(readFileSync(new URL('../dist' + image, import.meta.url))).metadata();
+    assert.equal(meta.format, 'webp', image);
+    assert.ok(meta.width === meta.height && meta.width >= 108, image);
+    expected.push({ href, label, count: profiles.length, image });
+  }
+  expected.sort((a, b) => b.count - a.count);
+  for (const route of ['/', '/category/']) {
+    const doc = parse(read('../dist' + route + 'index.html'));
+    const links = find(doc, n => n.tagName === 'a' && hasClass(n, 'cat-card'));
+    assert.deepEqual(links.map(a => attr(a, 'href')), expected.map(c => c.href), route);
+    for (const [i, link] of links.entries()) {
+      const { href, label, count, image } = expected[i];
+      assert.equal(find(link, n => hasClass(n, 'name')).map(text).join(''), label, href);
+      assert.equal(find(link, n => hasClass(n, 'count')).map(text).join(''), count + (count === 1 ? ' app' : ' apps'), href);
+      assert.deepEqual(find(link, n => n.tagName === 'img').map(img => attr(img, 'src')), [image], href);
+    }
+  }
+});
+
 test('directories show every guide once with its own summary and both responsive covers', () => {
   for (const [section, urls] of [
     ['/top/', tops.map(t => '/top/' + t.slug + '/')],

@@ -18,6 +18,7 @@
   --radius: 12px;
   --radius-sm: 8px;
   --maxw: 1080px;
+  --shadow-icon: 0 3px 2px rgb(34 35 25 / 10%);
   --shadow-card: 0 6px 16px -6px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.06);
   --shadow-lift: 0 12px 28px -8px rgba(0, 0, 0, 0.18);
   --badge-danger: #b91c1c;
@@ -342,17 +343,6 @@ dl.facts dd { margin: 0; overflow-wrap: anywhere; }
 
 .section { margin-top: 30px; }
 .section p { margin: 8px 0; }
-
-.cat-card { display: flex; justify-content: space-between; align-items: center; }
-.cat-card .count {
-  color: var(--muted);
-  font-size: 13.5px;
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 2px 10px;
-  font-variant-numeric: tabular-nums;
-}
 
 /* ---------- герой главной ---------- */
 .hero { padding: 34px 0 10px; }

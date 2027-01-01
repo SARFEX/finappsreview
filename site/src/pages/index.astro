@@ -1,4 +1,5 @@
 ---
+import CategoryCards from '../components/CategoryCards.astro';
 import GuideCards from '../components/GuideCards.astro';
 import { rankingCard } from '../data/ranking-cards';
 import { comparisonCards } from '../data/comparison-cards';
@@ -7,23 +8,10 @@ import PageHero from '../components/PageHero.astro';
 import { SITE } from '../data/site-config';
 import { getHeroImage } from '../data/hero-images';
 import { getCollection } from 'astro:content';
-import { CATEGORY_LABELS } from '../data/categories';
+import { categories } from '../data/category-groups';
 import apps from '../data/apps.json';
 import { alternativeCards } from '../data/alternative-cards';
 const total = apps.length;
-
-const byCategory = new Map<string, number>();
-for (const app of apps) {
-  const c = app.category || 'unknown';
-  byCategory.set(c, (byCategory.get(c) || 0) + 1);
-}
-const categories = [...byCategory.entries()]
-  .sort((a, b) => b[1] - a[1])
-  .map(([key, count]) => ({
-    key,
-    label: CATEGORY_LABELS[key] ?? key,
-    count,
-  }));
 
 const openSource = apps.filter((a) => a.openSource === true).length;
 
@@ -91,14 +79,7 @@ const websiteJsonLd = {
   </section>
 
   <h2>Categories</h2>
-  <div class="grid">
-    {categories.map((c) => (
-      <a class="card cat-card" href={`/category/${c.key}/`}>
-        <span>{c.label}</span>
-        <span class="count">{c.count}</span>
-      </a>
-    ))}
-  </div>
+  <CategoryCards />
 
   {featuredTops.length > 0 && (
     <>

@@ -3,30 +3,28 @@ import GuideCards from '../../components/GuideCards.astro';
 import { rankingCard, rankings } from '../../data/ranking-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import logosManifest from "../../data/logos.json";
-import { CATEGORY_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
+import { categories } from '../../data/category-groups';
+import { PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { CATEGORY_GUIDES } from '../../data/article-guides';
-import apps from '../../data/apps.json';
+import type apps from '../../data/apps.json';
 
 export function getStaticPaths() {
-  const byCategory = new Map<string, typeof apps>();
-  for (const app of apps) {
-    const c = app.category || 'unknown';
-    if (!byCategory.has(c)) byCategory.set(c, []);
-    byCategory.get(c)!.push(app);
-  }
-  return [...byCategory.entries()].map(([key, list]) => ({
-    params: { id: key },
-    props: {
-      list: list.sort((a, b) => a.name.localeCompare(b.name, 'en')),
-    },
+  return categories.map(({ id, label, list }) => ({
+    params: { id },
+    props: { label, list: [...list].sort((a, b) => a.name.localeCompare(b.name, 'en')) },
   }));
 }
 
-const { list } = Astro.props;
+const { label, list } = Astro.props;
 const logoManifest = logosManifest.has;
 const logoFor = (slug) => logoManifest[slug] ? "/logos/" + slug + ".png" : null;
 const key = Astro.params.id as string;
-const label = CATEGORY_LABELS[key] ?? key;
+const isOther = key === 'unknown';
+const title = isOther ? `${label} (${list.length})` : `${label} — finance apps (${list.length})`;
+const description = isOther
+  ? `Explore ${list.length} finance apps for payroll, home financing and personal loans. Compare pricing, platforms and features.`
+  : `Apps in the “${label}” category: ${list.length} in total. Compare pricing, platforms and features.`;
+
 // Статьи-гайды по категории (обратная перелинковка из статей).
 const guides = CATEGORY_GUIDES[key] ?? [];
 
@@ -68,15 +66,17 @@ const priceOf = (app: (typeof apps)[number]) =>
   app.pricingModel ? (PRICING_MODEL_LABELS[app.pricingModel] ?? app.pricingModel) : null;
 ---
 <BaseLayout
-  title={`${label} — finance apps (${list.length})`}
-  description={`Apps in the “${label}” category: ${list.length} in total. Compare pricing, platforms and features.`}
+  title={title}
+  description={description}
   breadcrumbs={[
     { name: 'Catalog', href: '/' },
     { name: label, href: `/category/${key}/` },
   ]}
 >
   <h1>{label}</h1>
-  <p class="lead">{list.length} apps in the “{label}” category. Select an app to see its pricing, features and sources.</p>
+  <p class="lead">
+    {isOther ? description : `${list.length} apps in the “${label}” category. Select an app to see its pricing, features and sources.`}
+  </p>
 
   {/* Фильтры: ценообразование, платформа и open-source — vanilla JS, данные в data-атрибутах карточек. */}
   <div class="filters" role="group" aria-label="Filter apps">
