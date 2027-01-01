@@ -8506,10 +8506,10 @@
   "slug": "cointracking",
   "website": "https://cointracking.info",
   "category": "taxes",
-  "descriptionShort": "CoinTracking is the oldest (since 2013) German crypto trade accounting and tax calculation service: it connects to 110+ exchanges, supports dozens of profit calculation methods, and produces tax reports for many countries. There is a free tier for up to 200 trades and paid Pro, Expert, and Unlimited plans.",
-  "descriptionLong": "CoinTracking (Germany) has operated since 2013 as a cloud web service with mobile apps and a multilingual interface. Transactions are imported via API from 110+ exchanges, from files, and manually; the service maintains a portfolio, analytics, and extensive reports, generating tax documents (including for Germany and the US — Form 8949) with a choice of accounting methods (FIFO/LIFO and others). The pricing lineup: Free for up to 200 trades; Pro (roughly $10/month, up to 3,500 trades on the annual plan); Expert and Unlimited for active traders (up to ~$55/month per reviewers, with annual billing and promo-code discounts available). It is an accounting and tax-preparation tool, not a self-filing service; it suits both individual investors and accountants working with clients.",
+  "descriptionShort": "CoinTracking imports crypto trades from exchanges and wallets to track your portfolio and calculate gains. You can view the portfolio for free. Tax reports require a paid plan.",
+  "descriptionLong": "CoinTracking imports trades by file or API and lets you enter missing transactions manually. It supports multiple cost basis methods, including FIFO and LIFO. Check the rules that apply in your jurisdiction before exporting a report.\n\nThe seven-day trial allows unlimited imports. Starter covers up to 200 transactions and Pro covers up to 3,500. Count transfers and trades across all your wallets before choosing a plan. You still need to file your return separately.",
   "pricingModel": "freemium",
-  "priceDetails": "Free - up to 200 transactions; Pro — ~$10/month (up to 3,500 transactions on the annual plan); Expert and Unlimited - from ~$30–55/month depending on the volume; There is an annual fee and discounts",
+  "priceDetails": "Free portfolio view. Annual US prices for tax reports start at $49/year for Starter (200 transactions) and $169/year for Pro (3,500 transactions). (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -8574,7 +8574,7 @@
    "API",
    "Excel"
   ],
-  "pricingUrl": "https://cointracking.info/prices.php",
+  "pricingUrl": "https://cointracking.info/pricing",
   "minRequirements": null
  },
  {
@@ -9589,7 +9589,7 @@
   "descriptionShort": "Recap is a UK crypto tax calculator and portfolio tracker built around HMRC compliance. It stands out for client-side zero-knowledge encryption: data is encrypted on the user's device, and only the user holds the keys. It produces reports ready for Self Assessment filing (SA108).",
   "descriptionLong": "Recap calculates capital gains tax and income tax under UK rules (bed and breakfasting, share pooling, the 30-day rules) and supports DeFi, staking, mining, margin trades, and NFTs. Data is pulled in via API sync with exchanges (Coinbase, Kraken, Binance), support for on-chain networks (Ethereum, BNB Chain, Polygon), and CSV import; the site names anywhere from 31 to 350+ supported connections. The portfolio is tracked in real time in pounds, and reports export to PDF and are accessible to an accountant. It is a web service: no mobile apps are mentioned on the site.\nThe key differentiator is privacy: client-side (zero-knowledge) encryption means the service cannot read the user's data. Tax calculators and getting started are free; paid annual plans are Basic £119/year (up to 5,000 transactions), Pro £219/year (unlimited transactions, CSV export, loss harvesting), and Company £349/year excluding VAT (reporting for corporate crypto treasuries). The developer is based in the UK; no public data on user numbers is available.",
   "pricingModel": "freemium",
-  "priceDetails": "Free start (calculators, no map); Basic £119/year; Pro £219/year; Company £349/year (excluding VAT); annual fee, 30 days return",
+  "priceDetails": "Free imports and annual net gain or loss calculations. UK reports cost £119/year for Basic or £219/year for Pro, including VAT. Company costs £349/year before VAT. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -29624,7 +29624,7 @@
  {
   "name": "Fina",
   "slug": "fina",
-  "website": "https://fina.money",
+  "website": "https://www.fina.money/",
   "category": "personal-finance",
   "descriptionShort": "A flexible, modular finance tracker (\"Notion for finance\") from Fina Labs (Austin, Texas): customizable categories and blocks, templates, and an AI assistant for categorization and analysis. Manual entry is free; bank connections are on the paid tiers.",
   "descriptionLong": "Fina Money is a personal and business finance tracker from Fina Labs (founded in 2023 in Austin, Texas, by Sean Chao and Xiao Hu), publicly launched in August 2025 and positioned as a flexible alternative to the shuttered Mint. The builder lets you assemble your own finance pages from customizable categories, metrics, and blocks, using ready-made and community-created templates; AI helps categorize transactions, build rules, analyze cash flow and financial health, and answer questions about your data. The free tier covers all features with manual entry but no bank connections; the Premium tier (~$12/month or $99/year) unlocks unlimited bank connections, and the Business tier (~$25/month or $240/year) targets freelancers and small businesses. The product is young and web-centric; the audience is former Mint users and flexible-setup enthusiasts; the mobile apps are less mature than the web version.",
@@ -30902,7 +30902,7 @@
   "descriptionShort": "Homey is a family chores and allowance app: parents assign mandatory 'responsibilities' and paid 'jobs,' kids earn money and manage goal-based piggy banks. Earnings can be tracked as IOUs (cash) or transferred to a child's bank account in the US. Core features are free; extras are subscription-based.",
   "descriptionLong": "Homey, from HomeyLabs (Memphis, Tennessee; first appeared in the App Store around 2015, public launch in April 2017) splits household tasks into unpaid responsibilities and paid jobs, teaching kids 'delayed gratification' and saving: kids set up savings jars with financial goals and save toward them. Premium/Unlimited adds multiple piggy banks per child, wallet deposits and withdrawals, customizable permissions, and — US only — linking a bank account for real allowance transfers. Data syncs across the whole family's devices. Limitations: bank transfers are US-only, the interface is English-only, the free tier is limited to three family members; the app should not be confused with Athom's Homey smart home product.",
   "pricingModel": "freemium",
-  "priceDetails": "Free (up to 3 family accounts); Premium/Unlimited $4.99/month or $49.99/year",
+  "priceDetails": "Free for up to three family accounts. A subscription adds more controls and savings features. Check the current offer in your app store. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -30954,7 +30954,7 @@
    "help-center"
   ],
   "importFormats": [],
-  "pricingUrl": "https://www.homeyapp.net/faq",
+  "pricingUrl": "https://www.homeyapp.net/homey-faq/",
   "minRequirements": null
  },
  {
@@ -40906,9 +40906,9 @@
   "website": "https://www.avaza.com",
   "category": "invoicing",
   "descriptionShort": "Avaza is a cloud toolkit for freelancers and service teams from Sydney: time tracking, expenses, quotes, projects, and invoicing with a client portal. It runs in the browser and mobile apps, with a free plan and payment for active users.",
-  "descriptionLong": "Avaza brings together timesheets (with approvals), expense tracking, resource scheduling, chat, and invoicing: tracked time and expenses convert into invoices, clients get access to a portal, and managers see project budgets and reports. A role model separates administrators, finance users, timesheet/expense users, and schedulable resources; additional users can be added for a fixed fee.\nThe product is proprietary SaaS with nothing to install: everything runs through the browser, with mobile apps for iPhone/iPad and Android. Plans are Free ($0), Startup $11.95, Basic $23.95, and Business $47.95 per month (USD); the free plan is limited to 5 active projects and 5 invoices per month. Its strength is the breadth of features for a moderate price; its limitations are the service-business orientation and the lack of full desktop clients.\n\nThe Revenue by Month report can show payments applied to invoices by payment date with tax excluded. This lets a finance manager distinguish cash collected from amounts billed.",
+  "descriptionLong": "Avaza brings together timesheets (with approvals), expense tracking, resource scheduling, chat, and invoicing: tracked time and expenses convert into invoices, clients get access to a portal, and managers see project budgets and reports. A role model separates administrators, finance users, timesheet/expense users, and schedulable resources; additional users can be added for a fixed fee.\nThe product is proprietary SaaS with nothing to install: everything runs through the browser, with mobile apps for iPhone/iPad and Android. Plans are Free ($0), Startup $11.95, Basic $23.95, and Business $47.95 per month (USD); the free plan is limited to 5 active projects and a monthly allowance of 5 invoices and bills. Its strength is the breadth of features for a moderate price; its limitations are the service-business orientation and the lack of full desktop clients.\n\nThe Revenue by Month report can show payments applied to invoices by payment date with tax excluded. This lets a finance manager distinguish cash collected from amounts billed.",
   "pricingModel": "freemium",
-  "priceDetails": "Free $0; Startup $11.95/month; Basic $23.95/month; Business $47.95/month (USD; additional users $2–7/month)",
+  "priceDetails": "The free plan includes 10 customers, 5 active projects and a monthly allowance of 5 invoices and bills. Monthly billing starts at $11.95 for Startup, $23.95 for Basic and $47.95 for Business. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -40975,7 +40975,7 @@
   "importFormats": [
    "CSV"
   ],
-  "pricingUrl": "https://www.avaza.com/pricing",
+  "pricingUrl": "https://www.avaza.com/pricing/",
   "minRequirements": null,
   "appStoreUrl": "https://apps.apple.com/us/app/avaza-unified-team-work/id982114564",
   "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.avaza.avazats"
@@ -41628,9 +41628,9 @@
   "website": "https://dext.com",
   "category": "expense-management",
   "descriptionShort": "Dext (formerly Receipt Bank) is a receipt and invoice capture and digitization service: documents are photographed or emailed in, the data is extracted, and it flows automatically into accounting systems. Its main users are accounting and bookkeeping firms and their small business clients.",
-  "descriptionLong": "Dext Prepare collects source documents (receipts, invoices, bank statements) via mobile app, email inbox, file upload, and integrations; OCR/AI extracts the supplier, amounts, VAT, and dates with a claimed 99%+ accuracy, after which the cleaned data flows into Xero, QuickBooks, Sage, and other systems. It runs as a subscription cloud: plans for businesses (from ~$31.50/month for 5 users) and per-client plans for accounting practices (~$17–26 per client/month, minimum 10 clients), with monthly document limits. The company was founded in 2010 in the UK as Receipt Bank and rebranded to Dext in 2020–2021; it claims more than 2 billion processed documents and 450+ employees. Its strengths are extraction quality and deep integration with the accounting stack; its limitation is that it is a document pipeline, not full bookkeeping — reporting, banking, and payments remain in the accounting system.",
+  "descriptionLong": "Dext Prepare collects source documents (receipts, invoices, bank statements) via mobile app, email inbox, file upload, and integrations; OCR/AI extracts the supplier, amounts, VAT, and dates with a claimed 99%+ accuracy, after which the cleaned data flows into Xero, QuickBooks, Sage, and other systems. Dext bills businesses by document allowance and number of users. Plans for bookkeeping firms are priced per client and start at ten clients. The company was founded in 2010 in the UK as Receipt Bank and rebranded to Dext in 2020–2021; it claims more than 2 billion processed documents and 450+ employees. Its strengths are extraction quality and deep integration with the accounting stack; its limitation is that it is a document pipeline, not full bookkeeping — reporting, banking, and payments remain in the accounting system.",
   "pricingModel": "subscription",
-  "priceDetails": "Business plans from ~$31.50/month (5 users, 250 documents/month); plans for accounting practices ~$17.70–$25.64 per client/month (minimum 10 clients); If you pay annually, get a discount of up to 20%.",
+  "priceDetails": "The US business plan with 5 users and 250 documents per month costs $302.50 billed annually ($25.21/month before tax). (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -41704,7 +41704,7 @@
    "JPEG",
    "OFX"
   ],
-  "pricingUrl": "https://dext.com/pricing",
+  "pricingUrl": "https://dext.com/us/business/pricing",
   "minRequirements": null
  },
  {
@@ -46581,10 +46581,10 @@
   "slug": "portfolio-visualizer",
   "website": "https://www.portfoliovisualizer.com",
   "category": "investments",
-  "descriptionShort": "Portfolio Visualizer is an online suite of quantitative portfolio-analysis tools: backtesting of mutual funds, ETFs and stocks, factor regression analysis (Fama-French-style models), Monte Carlo simulation, optimization and tactical asset allocation. It serves self-directed retail investors and advisors, and stands out for the depth of its analytics and its free base tier.",
-  "descriptionLong": "The tool was launched around 2014 by Tuomo Lampinen; the site ran under Silicon Cloud Technologies LLC, which was acquired by SRL Global (London). Capabilities include portfolio backtesting with rebalancing and cash flows, factor regression, Monte Carlo simulations for retirement planning, optimization and tactical asset allocation models. The model is freemium: a free account with limits (notably, a backtest history of about 10 years, which frustrated users), with paid Pro plans at about $30/month for full access. It runs in the browser. Limitations: the interface is technically dense and requires an understanding of statistics; it is not built for real-time trading.",
+  "descriptionShort": "Portfolio Visualizer lets you backtest a mix of stocks and funds, compare rebalancing strategies and simulate withdrawals in retirement. The free tier supports up to 15 assets.",
+  "descriptionLong": "Enter a portfolio of funds or stocks and choose a time period. You can model cash flows, change the rebalancing schedule, compare results with a benchmark or run a Monte Carlo simulation. The results are hypothetical.\n\nThe free backtest has limited history and excludes the current month to date. Basic and Pro raise the limit to 150 assets. Basic lets you save 50 portfolio models for personal or educational use. Pro allows 150 saved models and commercial use. Both paid prices are monthly equivalents billed annually.",
   "pricingModel": "freemium",
-  "priceDetails": "Free (limited history ~10 years); paid plans around $30/month (Pro)",
+  "priceDetails": "Free for personal and educational use with limited history. With annual billing, Basic costs $30/month and Pro costs $55/month. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -46630,7 +46630,7 @@
   "certifications": null,
   "supportChannels": null,
   "importFormats": [],
-  "pricingUrl": "https://www.portfoliovisualizer.com/subscription",
+  "pricingUrl": "https://www.portfoliovisualizer.com/pricing",
   "minRequirements": null
  },
  {
@@ -108174,16 +108174,16 @@
   "slug": "manager",
   "website": "https://www.manager.io",
   "category": "business-accounting",
-  "descriptionShort": "Manager is a free double-entry desktop accounting app for Windows, macOS and Linux with no limits on time, data volume or ads. A free self-hosted server edition and a cloud edition by subscription (flat $59/month) are optionally available. Dozens of interface languages are supported, including Russian.",
-  "descriptionLong": "Manager.io (developer NL Technologies Pty Ltd, Sydney, author Lubos Hasko) offers three editions: a free Desktop edition (all features, offline, a single file format across operating systems), Server — a one-time purchase (~$199) for self-hosting on your own server with no monthly payments (12 months of updates and support included) — and a subscription-based Cloud edition. The project publishes source code on GitHub (the Manager-io/Manager repository; the license in the repo is marked \"Other\", not a standard OSI license), with regular releases (the latest version 26.8.4.3664, August 2026). Strengths: free, offline mode, no lock-in and multilingual support; limitations: no automatic bank synchronization, and community support instead of personal support in the free version.",
+  "descriptionShort": "Manager is a double-entry accounting program for Windows, macOS and Linux. You can keep your books offline on one computer, run your own server or pay for a hosted workspace.",
+  "descriptionLong": "The free Desktop edition keeps the books on your computer. You can use it for invoices, bank and cash accounts, inventory, payslips and reports. Back up the business file before moving to another computer or edition.\n\nFor shared access, Manager offers its Server edition for Windows, macOS and Linux. You handle installation, updates, access controls and backups. Manager Cloud hosts the software for a flat monthly fee. The developer publishes the source under the Functional Source License (FSL-1.1-Apache-2.0).",
   "pricingModel": "freemium",
-  "priceDetails": "Desktop — free with no time, usage or ad limits; Server — free self-hosted edition, source (FSL-1.1-Apache-2.0) and free ManagerServer builds for Windows/macOS/Linux are published in the official GitHub repository; the paid one-time Server model is no longer offered on manager.io; Cloud — one flat plan $59/month with unlimited users and businesses, 14-day free trial",
+  "priceDetails": "Free Desktop edition. You can host the Server edition yourself without monthly fees. Manager Cloud costs $59/month for unlimited users and businesses after a 14-day trial. (Checked January 1, 2027.)",
   "openSource": false,
   "license": "Other / NOASSERTION (custom license in the repository; server code is source-available under FSL-1.1-Apache-2.0, not an OSI open-source license)",
   "sourceUrl": "https://github.com/Manager-io/Manager",
   "sourceAvailable": true,
   "sourceAvailableLicense": "FSL-1.1-Apache-2.0",
-  "developer": "NL Technologies Pty Ltd",
+  "developer": "NGSoftware Pty Ltd",
   "developerCountry": "Australia",
   "yearCreated": 2010,
   "yearLatestRelease": 2026,
@@ -108243,7 +108243,7 @@
    "help-center"
   ],
   "importFormats": [],
-  "pricingUrl": "https://www.manager.io/server",
+  "pricingUrl": "https://www.manager.cloud/",
   "minRequirements": null
  },
  {
@@ -116951,9 +116951,9 @@
   "website": "https://billsio.com/",
   "category": "budgeting",
   "descriptionShort": "Bills io is a recurring bills and subscriptions tracker with no bank connection: every payment is entered manually and displayed in a calendar a month ahead. It's positioned as a privacy-first solution for personal and family finances.",
-  "descriptionLong": "The app organizes monthly bills, annual renewals, loans, and insurance into a forward-looking payment calendar; you add obligations, schedules, and paid marks yourself. The premium tier adds shared groups for couples and households (due dates, expected amounts, responsibility assignment) and income planning. It runs on iPhone, iPad, Mac, and Apple Vision (recent versions require iOS/iPadOS/macOS 26), syncs via iCloud (CloudKit), and per its privacy label the developer collects no data. Nothing syncs with banks — a privacy plus and an automation minus. Released in 2020 by Studio Ember LLC (USA) and still maintained; the interface is available in English and Spanish.",
+  "descriptionLong": "Enter the bills you pay, set their due dates and mark them paid yourself. The Apple app uses iCloud to sync across devices and can send reminders without a bank connection. Its US store listing offers monthly, annual and lifetime in-app purchases.\n\nOn the web, each private group can track bills in US dollars for free. The paid group plan adds household sharing, assignments, multiple currencies and income planning. Check which version you plan to use before buying a subscription.",
   "pricingModel": "freemium",
-  "priceDetails": "Free (Personal); Premium $0.99/month, $9.99/year or $39.99 lifetime",
+  "priceDetails": "Personal is free. The US App Store lists Premium at $0.99/month, $9.99/year or $39.99 for lifetime access. The web service lists shared groups at $2.99/month or $29/year per group. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -117009,8 +117009,9 @@
    "email"
   ],
   "importFormats": [],
-  "pricingUrl": null,
-  "minRequirements": "iOS/iPadOS 26.0+; macOS 26.0+; visionOS 26.0+ (for current version 4.x)"
+  "pricingUrl": "https://billsio.com/#pricing",
+  "minRequirements": "iOS/iPadOS 26.0+; macOS 26.0+; visionOS 26.0+ (for current version 4.x)",
+  "appStoreUrl": "https://apps.apple.com/us/app/bills-io-subscription-tracker/id1499730119"
  },
  {
   "name": "Reoccur: Subscriptions & Bills",
@@ -142616,7 +142617,7 @@
   "descriptionShort": "A paid web net worth dashboard: it gathers bank and brokerage accounts, crypto, real estate, cars, company stakes and debts into one personal balance sheet. It supports international accounts and any currencies, with fiat and crypto side by side. Positioned as a private, ad-free alternative to Mint.",
   "descriptionLong": "Kubera (founded in 2019 by the founders of Webyog and Newton) is a \"personal balance sheet\": the service aggregates the user's assets and liabilities — bank and brokerage accounts, stocks, bonds, crypto, alternative and private investments, real estate, cars, trusts and LLCs, debts — and updates a unified net worth picture daily. It stands out for supporting international banks and brokers and working with any currency: fiat and crypto assets are displayed side by side, making Kubera popular with people whose wealth is spread across countries and asset types, including as an alternative to the discontinued Mint. The model is a flat annual subscription: Essentials at $250/year for a household, and Kubera Black at $2,500/year for family structures with trusts and multiple people; no AUM fees, no ads, no data selling. It works only as a web service in the browser — there are no native mobile apps; bank sync is available for some institutions, with rare assets entered manually.",
   "pricingModel": "subscription",
-  "priceDetails": "Kubera Essentials $250/year (household); Kubera Black $2,500/year (family structures: multiple persons, trusts, entities); no commission on assets; 14-day trial period",
+  "priceDetails": "Essentials costs $250/year for two users and two portfolios. Black costs $2,500/year. The 14-day trial starts on Black. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -142659,7 +142660,7 @@
   "certifications": null,
   "supportChannels": null,
   "importFormats": [],
-  "pricingUrl": "https://www.kubera.com/pricing",
+  "pricingUrl": "https://www.kubera.com/#price",
   "minRequirements": null
  },
  {
@@ -143468,9 +143469,9 @@
   "website": "https://rocketmoney.com",
   "category": "personal-finance",
   "descriptionShort": "Rocket Money (formerly Truebill) is a subscription and bill control service: it finds recurring charges, helps cancel subscriptions and negotiates bills down. It also tracks budgets and spending across connected accounts. It has more than 10 million users and operates mainly in the US.",
-  "descriptionLong": "The service was founded in 2015 as Truebill (Y Combinator) and renamed Rocket Money in 2022 after being folded into the Rocket Companies ecosystem. The core of the product is automatic subscription detection across linked bank accounts: viewing is free, while cancellation via \"concierge\" and bill negotiation sit behind the paid Premium tier, whose price the user sets themselves (pay-what-you-want). There are also custom budgets, spending and net worth tracking. Apps are available on iOS and Android plus the web; bank syncing is essential to the core value proposition, and the market is primarily the US.",
+  "descriptionLong": "Rocket Money detects recurring charges in linked accounts. Review the list against your statements before canceling a service, since a recurring payment can also be a regular purchase. The free plan includes spending reviews, subscription tracking and bill reminders.\n\nPremium adds custom budget categories, savings goals and help canceling subscriptions. Its price varies by platform and the amount you select. Premium+ adds the Rowan assistant and bill negotiation. Since November 2, 2026, new bill negotiations require Premium+ and carry no additional success fee. Requests submitted earlier may still follow the old fee arrangement.",
   "pricingModel": "freemium",
-  "priceDetails": "Free; Premium - price at the user's choice (pay-what-you-want); bill negotiation — commission on the amount saved",
+  "priceDetails": "Free bill reminders and subscription tracking. Premium uses a sliding price scale. Premium+ costs $15/month plus tax and includes bill negotiation. (Checked January 1, 2027.)",
   "openSource": false,
   "license": null,
   "sourceUrl": null,
@@ -143528,7 +143529,7 @@
    "social-media"
   ],
   "importFormats": [],
-  "pricingUrl": "https://rocketmoney.com/premium",
+  "pricingUrl": "https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost",
   "minRequirements": null,
   "appStoreUrl": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675",
   "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.truebill",

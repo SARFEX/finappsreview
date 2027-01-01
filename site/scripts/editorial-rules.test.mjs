@@ -92,6 +92,9 @@ test('the verified facts must agree with the catalog, links and feature flags', 
   get('onbalance').multiUser = null;
   get('invoice-home').priceDetails = '$1000 in invoices per month';
   get('quicken-simplifi').pricingUrl = null;
+  get('portfolio-visualizer').priceDetails = 'Pro costs $30/month';
+  get('cointracking').priceDetails = 'Free tax reports for 200 transactions';
+  get('rocket-money').priceDetails = 'Bill negotiation for a commission';
   for (const app of fixture) assert.ok(checkFacts(fixture).some(issue => issue.startsWith(app.slug)));
 });
 

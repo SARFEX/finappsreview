@@ -23,6 +23,21 @@ export function checkFacts(apps) {
     }
   }
   const cp = bySlug.get('copilot-money')?.priceDetails ?? '';
+  const pv = pricing['portfolio-visualizer'];
+  const ct = pricing.cointracking;
+  const rocket = pricing['rocket-money'];
+  const required = {
+    'portfolio-visualizer': ['annual billing', 'Basic costs ' + usd(pv.basicMonthlyBilledAnnually) + '/month',
+      'Pro costs ' + usd(pv.proMonthlyBilledAnnually) + '/month'],
+    cointracking: [usd(ct.starterAnnual) + '/year for Starter', usd(ct.proAnnual) + '/year for Pro'],
+    'rocket-money': ['Premium+ costs ' + usd(rocket.premiumPlusMonthly) + '/month', 'bill negotiation'],
+  };
+  for (const [slug, terms] of Object.entries(required)) {
+    const details = bySlug.get(slug)?.priceDetails ?? '';
+    if (![...terms, dateLabel(pricing[slug])].every(term => details.includes(term))) {
+      issues.push(slug + ': проверьте название тарифа, цену и период оплаты');
+    }
+  }
   if (!cp.includes(usd(copilot.monthly) + '/month') || !cp.includes(usd(copilot.annualOffer) + '/year') ||
       !cp.includes(dateLabel(copilot)) || !cp.includes(usd(copilot.annualRegular)) || !cp.includes(usd(equivalent))) {
     issues.push('copilot-money: сверить оба тарифа с проверкой от ' + copilot.checked);
