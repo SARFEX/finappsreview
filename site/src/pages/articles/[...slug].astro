@@ -1,5 +1,8 @@
 ---
+import GuideCards from '../../components/GuideCards.astro';
+import { rankingCard } from '../../data/ranking-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { RELATED_READING } from '../../data/article-guides';
 import PageHero from '../../components/PageHero.astro';
 import { SITE } from '../../data/site-config';
 import { getHeroImage } from '../../data/hero-images';
@@ -8,55 +11,23 @@ import { getCollection, render } from 'astro:content';
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
 
-  // Перелинковка «Читайте также»: статьи с максимальной похожестью keywords.
-  // 12 записей → 66 пар, считается один раз на сборке за O(n²).
-  // Точное пересечение keywords даёт 0 пар, поэтому сравниваем по словам
-  // внутри ключевых фраз (токены без служебных слов); точные совпадения
-  // фразы получают большой вес впрок — на случай будущих статей.
-  const STOP_WORDS = new Set(['a', 'an', 'and', 'or', 'of', 'the', 'to', 'in', 'on', 'with', 'for', 'how', 'app', 'apps', 'finance', 'financial']);
-  const tokens = (kws: string[]) => {
-    const out = new Set<string>();
-    for (const k of kws) {
-      for (const w of k.toLowerCase().match(/[a-zа-яё0-9]+/g) ?? []) {
-        if (!STOP_WORDS.has(w)) out.add(w);
-      }
-    }
-    return out;
-  };
-  const kwMap = articles.map((a) => ({
-    id: a.id,
-    title: a.data.title,
-    exact: new Set<string>(Array.isArray(a.data.keywords) ? a.data.keywords : []),
-    words: tokens(Array.isArray(a.data.keywords) ? a.data.keywords : []),
-  }));
-  const relatedMap = new Map<string, { id: string; title: string; score: number }[]>();
-  for (const a of kwMap) {
-    relatedMap.set(
-      a.id,
-      kwMap
-        .filter((b) => b.id !== a.id)
-        .map((b) => {
-          let score = 0;
-          for (const k of a.exact) if (b.exact.has(k)) score += 10;
-          for (const w of a.words) if (b.words.has(w)) score += 1;
-          return { id: b.id, title: b.title, score };
-        })
-        .filter((c) => c.score > 0)
-        .sort((x, y) => y.score - x.score)
-        .slice(0, 3),
-    );
-  }
-
-  return articles.map((entry) => ({
-    params: { slug: entry.id },
-    props: { entry, related: relatedMap.get(entry.id) ?? [] },
-  }));
+  const titles = new Map(articles.map(entry => [entry.id, entry.data.title]));
+  return articles.map(entry => {
+    const links = RELATED_READING[entry.id];
+    const related = (links?.guides ?? []).map(slug => {
+      const title = titles.get(slug);
+      if (!title || entry.id === slug) throw new Error('Invalid related guide for ' + entry.id + ': ' + slug);
+      return { slug, title };
+    });
+    return {
+      params: { slug: entry.id },
+      props: { entry, related, rankings: (links?.rankings ?? []).map(rankingCard) },
+    };
+  });
 }
 
-const { entry, related } = Astro.props;
+const { entry, related, rankings } = Astro.props;
 const { Content } = await render(entry);
-
-const keywords: string[] = Array.isArray(entry.data.keywords) ? entry.data.keywords : [];
 
 // canonical от Astro.site — единый формат со слешем на конце (build.format = directory).
 const canonical = new URL(`/articles/${entry.id}/`, Astro.site).href;
@@ -122,14 +93,17 @@ const dateLabel = formatDate(entry.data.date);
       <Content />
     </div>
 
+    {rankings.length > 0 && (
+      <div class="section">
+        <h2>Related rankings</h2>
+        <GuideCards kind="top" items={rankings} compact />
+      </div>
+    )}
+
     {related.length > 0 && (
       <div class="section">
-        <h2>See also</h2>
-        <ul class="crosslinks">
-          {related.map((r) => (
-            <li><a href={`/articles/${r.id}/`}>{r.title}</a></li>
-          ))}
-        </ul>
+        <h2>Related guides</h2>
+        <GuideCards kind="article" items={related} compact />
       </div>
     )}
 
@@ -168,11 +142,6 @@ const dateLabel = formatDate(entry.data.date);
   .article-body :global(img) {
     max-width: 100%;
     height: auto;
-  }
-  .crosslinks {
-    margin: 8px 0 0;
-    padding-left: 20px;
-    line-height: 1.9;
   }
   .back-link {
     margin-top: 16px;

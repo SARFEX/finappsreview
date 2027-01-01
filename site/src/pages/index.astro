@@ -1,4 +1,6 @@
 ---
+import GuideCards from '../components/GuideCards.astro';
+import { rankingCard } from '../data/ranking-cards';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { SITE } from '../data/site-config';
@@ -6,7 +8,7 @@ import { getHeroImage } from '../data/hero-images';
 import { getCollection } from 'astro:content';
 import { CATEGORY_LABELS } from '../data/categories';
 import apps from '../data/apps.json';
-import { getAlternatives, getComparePairs, getTops } from '../data/curated';
+import { getAlternatives, getComparePairs } from '../data/curated';
 const total = apps.length;
 
 const byCategory = new Map<string, number>();
@@ -44,10 +46,11 @@ const featuredPairs = [
 });
 
 // Избранные топы: фиксированная редакционная тройка (категорийный, фичевый, тематический).
-const topBySlug = new Map(getTops().map((t) => [t.slug, t]));
-const featuredTops = ['top-best-budgeting-apps', 'top-best-cashflow-forecast-apps', 'top-free-offline-finance-trackers']
-  .map((s) => topBySlug.get(s))
-  .filter(Boolean);
+const featuredTops = [
+  'top-best-budgeting-apps',
+  'top-best-cashflow-forecast-apps',
+  'top-free-offline-finance-trackers',
+].map(rankingCard);
 
 const featuredAlternatives = getAlternatives()
   .filter((a) => ['ynab', 'mint', 'quickbooks', 'monarch-money'].includes(a.urlKey));
@@ -101,14 +104,7 @@ const websiteJsonLd = {
   {featuredTops.length > 0 && (
     <>
       <h2>Featured rankings</h2>
-      <div class="grid">
-        {featuredTops.map((top) => (
-          <a class="card app-card" href={`/top/${top!.slug}/`}>
-            <span class="name">{top!.title}</span>
-            <span class="desc">{top!.description}</span>
-          </a>
-        ))}
-      </div>
+      <GuideCards kind="top" items={featuredTops} />
       <p class="more"><a href="/top/">All rankings →</a></p>
     </>
   )}
@@ -146,14 +142,9 @@ const websiteJsonLd = {
   {latestArticles.length > 0 && (
     <>
       <h2>Articles</h2>
-      <div class="grid">
-        {latestArticles.map((entry) => (
-          <a class="card app-card" href={`/articles/${entry.id}/`}>
-            <span class="name">{entry.data.title}</span>
-            <span class="desc">{entry.data.description}</span>
-          </a>
-        ))}
-      </div>
+      <GuideCards kind="article" items={latestArticles.map(({ id, data }) => ({
+        slug: id, title: data.title, description: data.description,
+      }))} />
       <p><a href="/articles/">All articles →</a></p>
     </>
   )}

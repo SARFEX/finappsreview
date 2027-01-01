@@ -1,4 +1,6 @@
 ---
+import GuideCards from '../../components/GuideCards.astro';
+import { rankingCard, rankings } from '../../data/ranking-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import logosManifest from "../../data/logos.json";
 import { FEATURE_LABELS, PLATFORM_LABELS, STATUS_LABELS } from '../../data/categories';
@@ -6,7 +8,7 @@ import apps from '../../data/apps.json';
 import pricing from '../../../../data-site/verified-pricing.json';
 import { openSourceLabel } from '../../data/licenses';
 import { areRankedTogether } from '../../data/ranking-criteria.mjs';
-import { getComparePairs, getTops } from '../../data/curated';
+import { getComparePairs } from '../../data/curated';
 
 export function getStaticPaths() {
   const bySlug = new Map(apps.map((a) => [a.slug, a]));
@@ -118,7 +120,7 @@ const priceRefs = [appA, appB].flatMap(app => {
   return [{ name: app.name, ...ref, checkedLabel }];
 });
 
-const pairTops = getTops().filter((top) =>
+const pairTops = rankings.filter((top) =>
   areRankedTogether(top, appA.slug, appB.slug),
 );
 
@@ -177,19 +179,6 @@ const faqJsonLd =
         {siteB && (
           <a href={siteB} rel="nofollow noopener" target="_blank">{new URL(siteB).hostname.replace(/^www\./, "")}</a>
         )}
-      </p>
-    )}
-
-    {pairTops.length > 0 && (
-      <p class="muted top-note">
-        Both apps are ranked in{' '}
-        {pairTops.map((t, i) => (
-          <>
-            {i > 0 && ' · '}
-            <a href={`/top/${t.slug}/`}>{t.title}</a>
-          </>
-        ))}
-        .
       </p>
     )}
 
@@ -284,6 +273,12 @@ const faqJsonLd =
             </div>
           ))}
         </div>
+      </div>
+    )}
+    {pairTops.length > 0 && (
+      <div class="section">
+        <h2>Rankings featuring both apps</h2>
+        <GuideCards kind="top" items={pairTops.map(t => rankingCard(t.slug))} compact />
       </div>
     )}
     <p class="muted">

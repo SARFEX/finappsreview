@@ -173,3 +173,55 @@ export const APP_GUIDES: Record<string, ArticleGuide[]> = {
     { slug: 'multi-currency-for-relocants', title: 'How to Track Spending Across Currencies After Moving Abroad' },
   ],
 };
+
+// Follow-up questions for each worked example. Avoid repeating its inline links.
+export const RELATED_READING: Record<string, { rankings: string[]; guides: string[] }> = {
+  'accountant-for-small-business': {
+    rankings: ['top-offline-business-accounting', 'top-open-core-business-accounting'],
+    guides: ['freelancer-finance-tracking', 'invoicing-for-freelancers'],
+  },
+  'best-apps-without-bank-sync': {
+    rankings: ['top-free-offline-finance-trackers', 'top-offline-budget-trackers-freemium'],
+    guides: ['expense-tracker-how-to-choose', 'e2e-encryption-in-finance-apps'],
+  },
+  'crypto-portfolio-tracking': {
+    rankings: ['top-crypto-tax-services'],
+    guides: ['multi-currency-for-relocants', 'local-vs-cloud-finance-storage'],
+  },
+  'crypto-taxes-how-to-calculate': {
+    rankings: ['top-best-tax-filing-apps'],
+    guides: ['crypto-portfolio-tracking'],
+  },
+  'e2e-encryption-in-finance-apps': {
+    rankings: [],
+    guides: ['best-apps-without-bank-sync', 'expense-tracker-how-to-choose'],
+  },
+  'envelope-budgeting-in-an-app': {
+    rankings: ['top-best-budgeting-apps', 'top-free-budgeting-with-goals'],
+    guides: ['expense-tracker-how-to-choose', 'expense-splitting-with-friends'],
+  },
+  'expense-splitting-with-friends': {
+    rankings: ['top-best-multiuser-finance-apps', 'top-best-payment-apps'],
+    guides: ['multi-currency-for-relocants', 'expense-tracker-how-to-choose'],
+  },
+  'expense-tracker-how-to-choose': {
+    rankings: ['top-best-mobile-finance-apps', 'top-free-offline-finance-trackers'],
+    guides: ['multi-currency-for-relocants', 'expense-splitting-with-friends'],
+  },
+  'freelancer-finance-tracking': {
+    rankings: ['top-best-finance-apps-for-freelancers', 'top-freelance-invoicing-time-tracking'],
+    guides: ['accountant-for-small-business', 'expense-tracker-how-to-choose'],
+  },
+  'invoicing-for-freelancers': {
+    rankings: ['top-best-finance-apps-for-freelancers'],
+    guides: ['freelancer-finance-tracking', 'accountant-for-small-business'],
+  },
+  'local-vs-cloud-finance-storage': {
+    rankings: ['top-free-offline-finance-trackers'],
+    guides: ['expense-tracker-how-to-choose', 'accountant-for-small-business'],
+  },
+  'multi-currency-for-relocants': {
+    rankings: ['top-offline-budget-trackers-freemium', 'top-best-payment-apps'],
+    guides: ['expense-tracker-how-to-choose', 'freelancer-finance-tracking'],
+  },
+};

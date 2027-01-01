@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { buildGuideImages } from './scripts/build-guide-images.mjs';
 import { writeFile } from 'node:fs/promises';
 
 // Реальный домен задаётся переменной окружения SITE_URL и попадает в sitemap,
@@ -58,6 +59,9 @@ export default defineConfig({
   // Cloudflare отдавал устаревший файл после деплоя (hover-фикс не доходил
   // до посетителей). Inline CSS обновляется вместе с HTML.
   build: { format: 'directory', inlineStylesheets: 'always' },
-  integrations: [sitemap(), cloudflareRedirects],
+  integrations: [
+    sitemap(), cloudflareRedirects,
+    { name: 'guide-images', hooks: { 'astro:build:done': ({ dir }) => buildGuideImages(dir) } },
+  ],
   redirects,
 });

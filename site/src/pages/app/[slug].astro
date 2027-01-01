@@ -1,4 +1,6 @@
 ---
+import GuideCards from '../../components/GuideCards.astro';
+import { rankingCard, rankings } from '../../data/ranking-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ImportTests from '../../components/ImportTests.astro';
 import logosManifest from '../../data/logos.json';
@@ -10,7 +12,7 @@ import { SIMILAR_APPS_CATEGORIES, SIMILAR_APPS_COUNT } from '../../data/site-con
 import { getSimilarApps } from '../../data/related';
 import apps from '../../data/apps.json';
 import { openSourceLabel } from '../../data/licenses';
-import { getComparePairs, getTops, getImportTests } from '../../data/curated';
+import { getComparePairs, getImportTests } from '../../data/curated';
 import { isListed } from '../../data/ranking-criteria.mjs';
 
 export function getStaticPaths() {
@@ -172,16 +174,14 @@ const compareLinks = getComparePairs()
     return other ? { href: `/compare/${p.aSlug}-vs-${p.bSlug}/`, otherName: other.name } : null;
   })
   .filter((l) => l !== null);
-const topLinks = getTops()
+const topLinks = rankings
   .filter((t) => isListed(app, t))
   .map((t) => {
     // Позиция в топе — как её показывает страница топа: номер в едином
     // ранжированном списке (логика повторяет getStaticPaths top/[slug].astro).
     const order = Array.isArray(t.order) ? t.order : [];
     const pos = order.indexOf(app.slug);
-    const shortTitle = t.title.split(":")[0].trim();
-    const label = pos >= 0 ? `#${pos + 1} in ${shortTitle}` : `${shortTitle} (unranked)`;
-    return { href: `/top/${t.slug}/`, title: t.title, label };
+    return { ...rankingCard(t.slug), rank: pos >= 0 ? pos + 1 : null };
   });
 // Статьи-гайды, затрагивающие это приложение (обратная перелинковка из статей).
 const guides = APP_GUIDES[app.slug] ?? [];
@@ -401,12 +401,8 @@ const jsonld = {
 
     {topLinks.length > 0 && (
       <div class="section">
-        <h2>Lists that include {app.name}</h2>
-        <ul class="crosslinks">
-          {topLinks.map((l) => (
-            <li><a href={l.href}>{l.label}</a></li>
-          ))}
-        </ul>
+        <h2>Rankings that include {app.name}</h2>
+        <GuideCards kind="top" items={topLinks} compact />
       </div>
     )}
 
@@ -429,11 +425,7 @@ const jsonld = {
     {guides.length > 0 && (
       <div class="section">
         <h2>Related articles</h2>
-        <ul class="crosslinks">
-          {guides.map((g) => (
-            <li><a href={`/articles/${g.slug}/`}>Guide: {g.title}</a></li>
-          ))}
-        </ul>
+        <GuideCards kind="article" items={guides} compact />
       </div>
     )}
 

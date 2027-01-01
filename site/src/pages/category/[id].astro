@@ -1,10 +1,11 @@
 ---
+import GuideCards from '../../components/GuideCards.astro';
+import { rankingCard, rankings } from '../../data/ranking-cards';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import logosManifest from "../../data/logos.json";
 import { CATEGORY_LABELS, PLATFORM_LABELS, PRICING_MODEL_LABELS } from '../../data/categories';
 import { CATEGORY_GUIDES } from '../../data/article-guides';
 import apps from '../../data/apps.json';
-import { getTops } from '../../data/curated';
 
 export function getStaticPaths() {
   const byCategory = new Map<string, typeof apps>();
@@ -33,7 +34,7 @@ const guides = CATEGORY_GUIDES[key] ?? [];
 // минимум два приложения этой категории. Перелинковка «категория → топы»,
 // детерминированная: по убыванию числа приложений среза, затем по слагу.
 const categorySlugs = new Set(list.map((a) => a.slug));
-const relatedTops = getTops()
+const relatedTops = rankings
   .map((top) => {
     const cut = Array.isArray(top.order) ? top.order : [];
     const inCategory = cut.filter((s) => categorySlugs.has(s)).length;
@@ -120,25 +121,14 @@ const priceOf = (app: (typeof apps)[number]) =>
   </div>
   {relatedTops.length > 0 && (
     <div class="section">
-      <h2>Related tops</h2>
-      <p class="muted">
-        Curated lists with two or more apps from this category in their editorial ranking.
-      </p>
-      <ul class="crosslinks">
-        {relatedTops.map(({ top, inCategory }) => (
-          <li><a href={`/top/${top.slug}/`}>{top.title}</a> <span class="muted">({inCategory} apps here)</span></li>
-        ))}
-      </ul>
+      <h2>Related rankings</h2>
+      <GuideCards kind="top" items={relatedTops.map(({ top }) => rankingCard(top.slug))} compact />
     </div>
   )}
   {guides.length > 0 && (
     <div class="section">
       <h2>Category guides</h2>
-      <ul class="crosslinks">
-        {guides.map((g) => (
-          <li><a href={`/articles/${g.slug}/`}>Guide: {g.title}</a></li>
-        ))}
-      </ul>
+      <GuideCards kind="article" items={guides} compact />
     </div>
   )}
 
@@ -175,11 +165,6 @@ const priceOf = (app: (typeof apps)[number]) =>
 </BaseLayout>
 
 <style>
-  .crosslinks {
-    margin: 8px 0 0;
-    padding-left: 20px;
-    line-height: 1.9;
-  }
   .filters {
     display: flex;
     flex-wrap: wrap;
