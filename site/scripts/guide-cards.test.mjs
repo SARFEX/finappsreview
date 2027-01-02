@@ -5,6 +5,7 @@ import { parse } from 'parse5';
 import sharp from 'sharp';
 import { cardImageUrl, cardWidths } from '../src/data/guide-images.mjs';
 import { isListed } from '../src/data/ranking-criteria.mjs';
+import { filterApps, normalizeName } from '../src/client/category-filters.ts';
 
 const read = file => readFileSync(new URL(file, import.meta.url), 'utf8');
 const data = file => JSON.parse(read('../../data-site/' + file + '.json'));
@@ -81,12 +82,41 @@ test('listed logos resolve to decodable PNGs and exclude hosts and old placehold
   }
 });
 
+test('filter counts predict switching one choice while retaining the other conditions', () => {
+  const rows = [
+    { name: 'cafe', feature: ['offline', 'budget'], region: ['Spain'], platform: ['ios'], pricing: ['free'], os: ['1'] },
+    { name: 'cafepro', feature: ['budget'], region: ['Spain'], platform: ['ios'], pricing: ['paid'], os: [] },
+    { name: 'cafenotes', feature: ['offline'], region: ['Global'], platform: ['ios'], pricing: ['free'], os: ['1'] },
+    { name: 'cash', feature: [], region: ['Spain'], platform: ['web'], pricing: ['free'], os: [] },
+  ];
+  assert.equal(normalizeName('Café-Pro'), 'cafepro');
+  for (const state of [{}, { q: 'CAFÉ', region: 'Spain' },
+    { feature: 'offline', region: 'Spain', pricing: 'paid' },
+    { pricing: 'free', os: '1', platform: 'ios', feature: 'budget' }]) {
+    const { countFor, matches } = filterApps(rows, state);
+    const evaluate = filters => rows.filter(row => Object.entries(filters).every(([key, value]) =>
+      key === 'q' ? row.name.includes(normalizeName(value)) : row[key].includes(value)));
+    assert.deepEqual([...matches], evaluate(state));
+    for (const key of ['feature', 'platform', 'pricing', 'region', 'os']) {
+      for (const value of new Set(rows.flatMap(row => row[key]))) {
+        assert.equal(countFor(key, value), evaluate({ ...state, [key]: value }).length, key + ' ' + value);
+      }
+    }
+  }
+});
+
 test('category cards, feature shortcuts and filter values agree with the catalog', () => {
   const bySlug = new Map(apps.map(app => [app.slug, app]));
   for (const id of new Set(apps.map(app => app.category || 'unknown'))) {
     const doc = parse(read('../dist/category/' + id + '/index.html'));
     const form = find(doc, n => n.tagName === 'form' && attr(n, 'id') === 'filters')[0];
     assert.ok(form, id);
+    // Reserve room from the first paint. The controls become interactive after setup.
+    assert.equal(attr(form, 'hidden'), undefined, id);
+    assert.notEqual(attr(form, 'inert'), undefined, id);
+    for (const option of find(form, n => n.tagName === 'option' && attr(n, 'value'))) {
+      assert.ok(attr(option, 'data-label') && text(option).startsWith(attr(option, 'data-label') + ' ('), id);
+    }
     assert.deepEqual(find(form, n => n.tagName === 'select').map(n => attr(n, 'name')),
       ['feature', 'region', 'platform', 'pricing'], id);
     const tiles = find(doc, n => hasClass(n, 'app-card'));

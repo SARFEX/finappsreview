@@ -33,7 +33,8 @@ const countries = regionOptions.filter(({ value }) => !globalLabels.has(value));
 const other = regionOptions.filter(({ value }) => globalLabels.has(value));
 ---
 
-<form id="filters" role="search" aria-label="Find apps in this category" hidden>
+{/* Reserve the actual form height while the browser is still parsing the cards. */}
+<form id="filters" role="search" aria-label="Find apps in this category" inert>
   <div class="tasks" role="group" aria-label="Browse by task">
     {tasks.map(([key, title]) => (
       <button type="button" data-task={key} aria-pressed="false">{title} <span>{features.get(key)}</span></button>
@@ -59,29 +60,29 @@ const other = regionOptions.filter(({ value }) => globalLabels.has(value));
       <label>Feature
         <select name="feature">
           <option value="">All features</option>
-          {names(features, FEATURE_LABELS).map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+          {names(features, FEATURE_LABELS).map(({ value, label, count }) => <option value={value} data-label={label}>{label} ({count})</option>)}
         </select>
       </label>
       <label>Country or region
         <select name="region" aria-describedby="filter-help">
           <option value="">All regions</option>
-          {countries.map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+          {countries.map(({ value, label, count }) => <option value={value} data-label={label}>{label} ({count})</option>)}
           {other.length > 0 && <optgroup label="Other listings">
-            {other.map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+            {other.map(({ value, label, count }) => <option value={value} data-label={label}>{label} ({count})</option>)}
           </optgroup>}
         </select>
       </label>
       <label>Platform
         <select name="platform">
           <option value="">All platforms</option>
-          {desktopCount > 0 && <option value="desktop">Desktop ({desktopCount})</option>}
-          {names(platforms, PLATFORM_LABELS).map(({ value, label, count }) => <option value={value}>{label} ({count})</option>)}
+          {desktopCount > 0 && <option value="desktop" data-label="Desktop">Desktop ({desktopCount})</option>}
+          {names(platforms, PLATFORM_LABELS).map(({ value, label, count }) => <option value={value} data-label={label}>{label} ({count})</option>)}
         </select>
       </label>
       <label>Pricing
         <select name="pricing">
           <option value="">All pricing</option>
-          {names(prices, PRICING_MODEL_LABELS).map(({ value, label, count }) => <option value={value}>{value === 'unknown' ? 'Not listed' : label} ({count})</option>)}
+          {names(prices, { ...PRICING_MODEL_LABELS, unknown: 'Not listed' }).map(({ value, label, count }) => <option value={value} data-label={label}>{label} ({count})</option>)}
         </select>
       </label>
     </div>
@@ -89,7 +90,7 @@ const other = regionOptions.filter(({ value }) => globalLabels.has(value));
   <p id="filter-help">Country filters match explicit listings only. Check global listings separately. Free apps may charge transaction fees.</p>
   <div class="results">
     <span role="status" id="shownCount">{list.length} apps</span>
-    {openSource > 0 && <label class="check"><input type="checkbox" name="os" value="1" />Open source ({openSource})</label>}
+    {openSource > 0 && <label class="check"><input type="checkbox" name="os" value="1" /><span>Open source ({openSource})</span></label>}
     <button class="clear" type="reset" disabled>Reset</button>
   </div>
   <div class="empty" hidden>
@@ -104,6 +105,7 @@ const other = regionOptions.filter(({ value }) => globalLabels.has(value));
 
 <style>
   form { margin: 0 0 14px; }
+  @media (scripting: none) { form { display: none; } }
   .tasks, .results { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   .tasks { margin: 0 0 18px; }
   button, select, input { font: inherit; color: var(--text); }
