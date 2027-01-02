@@ -1,6 +1,6 @@
 {
  "slug": "top-debt-payoff-apps-freemium",
- "title": "Best Free Debt Payoff Apps 2026",
+ "title": "Best Free Apps for Tracking Debt Payments",
  "description": "A debt tracker may show what you owe without calculating the next payment. See which planning features come with a free budget app.",
  "intro": "Say your budget leaves $75 after this month’s minimum payments. A snowball plan puts the extra money toward the smallest balance. An avalanche plan targets the highest interest rate. The two can put different debts first.\n\nThese apps combine budgeting with debt planning, but a balance tracker may leave the calculations to you. Try recording one extra payment and check the remaining principal, next due date and projected payoff date before relying on the schedule.",
  "why": "A payoff plan drawn outside the budget gets its extra payments outbid by the bills that budget has already claimed, so this ranking admits only apps that do both jobs in one place: a payoff path — a named snowball or avalanche planner, or debt and loan tracking with payoff-style goals — joined to everyday budgeting, where the plan starts without an upfront payment — freemium for some, fully free for others. The order is the v3 Total, with purpose fit for the free-payoff job weighted heaviest and platform coverage, pricing honesty, liveness and privacy completing the base; one fifth of the score comes from a UX audit of real user reviews, and confirmed failures are reflected in UX scores and surface in 'lacked' notes. Candidates failed that audit or the free requirement outright: PocketGuard, whose 2026 users report unrequested charges and an upsell funnel that broke its free promise; WhizBudget, whose free core is too thin for real debts; Wallet by BudgetBakers, with bank sync broken for months; SuiShouJi, shadowed by its company's P2P lending fallout; and YNAB — the audit's payoff champion, with users clearing $70,000 in three years — which has no free tier at all, and this ranking is about free apps. Hunter Vault joins as the fifth entry after a targeted check confirmed a real snowball/avalanche planner and that the earlier card-payment tracking bug was fixed in v1.9 (April 2026).",
@@ -14,14 +14,25 @@
  "top3": [
   {
    "slug": "cashew",
-   "whyHere": "Cashew is the freemium execution that gives away the most before asking for money: the free tracker runs budgets, goals, subscriptions, multi-currency accounts and debt and loan tracking on Android, iOS and a web app, keeps data on the device by default, and publishes its code under GPL-3.0. Its UX audit is the strongest here — reviewers found premium features effectively free with payment optional, users call the developers the best of any app, and manual entry takes under a minute — backed by 4.9 on the App Store and 4.89 on Google Play across roughly 28,000 ratings. One documented flaw keeps the headline feature honest: logging a payment sometimes fails to deduct part of the debt, and payoff runs through loan tracking and goal-type balances rather than a named snowball or avalanche scheduler.",
+   "whyHere": "Cashew lets you assign one side of a transfer to a long-term loan. When you pay from a checking account, that link matters because recording the same payment again can inflate spending.",
    "strengths": [
-    "Genuinely free core: budgets, debt and loan tracking, goals, subscriptions, multi-currency accounts and reports work without paying; Pro is $1.49/month, $11.99/year or a one-time $19.99 lifetime unlock",
-    "UX audit confirms fast entry (under a minute) and optional pricing: premium features effectively free in practice, and users call the developers the best of any app",
-    "Open source under GPL-3.0 and local-first — no central server holds your financial data, backups and sync go to your own Google Drive, and no bank linking is required",
-    "Three platforms out of the box — Android, iOS and a web app — with Google sync and spreadsheet import/export"
+    "You can attach an existing transfer to a loan after entering it.",
+    "The US App Store lists Pro at $1.49 per month, $11.99 per year or $19.99 for lifetime access."
    ],
-   "lacked": "Debt tracking is the weak spot the audit caught: part of a debt sometimes is not deducted when you log a payment, there is no dedicated loans page, and no snowball or avalanche scheduler exists — payoff is approximated through loan tracking and goals, with past months' budget breakdowns paywalled behind Pro."
+   "lacked": "The tracker relies on your entries. Check the remaining balance against the lender’s statement after a partial payment, especially when part of it covers interest.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://cashewapp.web.app/faq.html",
+      "label": "Cashew loan guide"
+     },
+     {
+      "url": "https://apps.apple.com/us/app/cashew-expense-budget-tracker/id6463662930",
+      "label": "US App Store"
+     }
+    ]
+   }
   },
   {
    "slug": "alzex-finance",
@@ -49,14 +60,25 @@
  "apps": [
   {
    "slug": "cashew",
-   "whyHere": "Cashew is the freemium execution that gives away the most before asking for money: the free tracker runs budgets, goals, subscriptions, multi-currency accounts and debt and loan tracking on Android, iOS and a web app, keeps data on the device by default, and publishes its code under GPL-3.0. Its UX audit is the strongest here — reviewers found premium features effectively free with payment optional, users call the developers the best of any app, and manual entry takes under a minute — backed by 4.9 on the App Store and 4.89 on Google Play across roughly 28,000 ratings. One documented flaw keeps the headline feature honest: logging a payment sometimes fails to deduct part of the debt, and payoff runs through loan tracking and goal-type balances rather than a named snowball or avalanche scheduler.",
+   "whyHere": "Cashew lets you assign one side of a transfer to a long-term loan. When you pay from a checking account, that link matters because recording the same payment again can inflate spending.",
    "strengths": [
-    "Genuinely free core: budgets, debt and loan tracking, goals, subscriptions, multi-currency accounts and reports work without paying; Pro is $1.49/month, $11.99/year or a one-time $19.99 lifetime unlock",
-    "UX audit confirms fast entry (under a minute) and optional pricing: premium features effectively free in practice, and users call the developers the best of any app",
-    "Open source under GPL-3.0 and local-first — no central server holds your financial data, backups and sync go to your own Google Drive, and no bank linking is required",
-    "Three platforms out of the box — Android, iOS and a web app — with Google sync and spreadsheet import/export"
+    "You can attach an existing transfer to a loan after entering it.",
+    "The US App Store lists Pro at $1.49 per month, $11.99 per year or $19.99 for lifetime access."
    ],
-   "lacked": "Debt tracking is the weak spot the audit caught: part of a debt sometimes is not deducted when you log a payment, there is no dedicated loans page, and no snowball or avalanche scheduler exists — payoff is approximated through loan tracking and goals, with past months' budget breakdowns paywalled behind Pro."
+   "lacked": "The tracker relies on your entries. Check the remaining balance against the lender’s statement after a partial payment, especially when part of it covers interest.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://cashewapp.web.app/faq.html",
+      "label": "Cashew loan guide"
+     },
+     {
+      "url": "https://apps.apple.com/us/app/cashew-expense-budget-tracker/id6463662930",
+      "label": "US App Store"
+     }
+    ]
+   }
   },
   {
    "slug": "alzex-finance",

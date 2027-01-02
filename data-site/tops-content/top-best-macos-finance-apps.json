@@ -1,6 +1,6 @@
 {
  "slug": "top-best-macos-finance-apps",
- "title": "Best macOS Finance Apps 2026: MMEX, GnuCash",
+ "title": "Best Personal Finance Apps for Mac",
  "description": "Banktivity runs on Apple devices. Money Manager Ex and GnuCash also run on Windows and Linux. Compare offline budgets and reporting on Mac.",
  "intro": "If you use a Mac at home and a Windows PC at work, a cross-platform program such as Money Manager Ex or GnuCash can simplify the switch. If you stay within Apple devices, compare those options with Banktivity and check what sync costs.\n\nEach program here has a macOS version for tracking expenses. The comparison covers offline access, budgeting, reports, investments and multiple currencies. Check file compatibility before opening the same ledger on two computers.",
  "order": [
@@ -23,13 +23,25 @@
  "top3": [
   {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex tops the macOS field on Total: its card covers every depth feature — budgeting, reports and charts, offline mode, investment tracking and multi-currency — while the app stays free across five platforms. KMyMoney matches that depth but trails on platform count and a UX score of 12/20 against 14/20.",
+   "whyHere": "Money Manager Ex offers a universal macOS download for keeping a local set of accounts. It is useful if you want to review upcoming payments on a Mac and keep supporting documents with the entries.",
    "strengths": [
-    "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
-    "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
-    "Users keep recommending it as the free alternative to paid tools (r/actualbudgeting, 2025)"
+    "Recurring transactions can be scheduled for a future date.",
+    "You can attach receipts and invoices to transactions or accounts."
    ],
-   "lacked": "Development moves slowly and the interface adds clicks to common actions; on Android the cash-flow report only runs across all accounts rather than a selected one."
+   "lacked": "Plan how you will back up the database and its attachments. Before changing Macs, check that a restored copy opens with the documents you need.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://moneymanagerex.org/docs/downloads/latest",
+      "label": "Money Manager Ex downloads"
+     },
+     {
+      "url": "https://moneymanagerex.org",
+      "label": "Desktop features"
+     }
+    ]
+   }
   },
   {
    "slug": "gnucash",
@@ -56,13 +68,25 @@
  "apps": [
   {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex tops the macOS field on Total: its card covers every depth feature — budgeting, reports and charts, offline mode, investment tracking and multi-currency — while the app stays free across five platforms. KMyMoney matches that depth but trails on platform count and a UX score of 12/20 against 14/20.",
+   "whyHere": "Money Manager Ex offers a universal macOS download for keeping a local set of accounts. It is useful if you want to review upcoming payments on a Mac and keep supporting documents with the entries.",
    "strengths": [
-    "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
-    "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
-    "Users keep recommending it as the free alternative to paid tools (r/actualbudgeting, 2025)"
+    "Recurring transactions can be scheduled for a future date.",
+    "You can attach receipts and invoices to transactions or accounts."
    ],
-   "lacked": "Development moves slowly and the interface adds clicks to common actions; on Android the cash-flow report only runs across all accounts rather than a selected one."
+   "lacked": "Plan how you will back up the database and its attachments. Before changing Macs, check that a restored copy opens with the documents you need.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://moneymanagerex.org/docs/downloads/latest",
+      "label": "Money Manager Ex downloads"
+     },
+     {
+      "url": "https://moneymanagerex.org",
+      "label": "Desktop features"
+     }
+    ]
+   }
   },
   {
    "slug": "gnucash",
@@ -98,12 +122,25 @@
   },
   {
    "slug": "homebank-2",
-   "whyHere": "HomeBank runs natively on macOS with four of five depth features — the card lists no investment tracking — and keeps its ledger in a local file with bank reconciliation on the side. A 15/20 UX audit is the joint-best here, but desktop-only delivery across three platforms and no multi-currency leave it fifth.",
+   "whyHere": "HomeBank works on a Mac through Homebrew or MacPorts. The extra setup is worth considering if you prefer a local budget file and regularly import statements.",
    "strengths": [
-    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
-    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+    "You can split a purchase between categories and record transfers between accounts.",
+    "The project includes scheduled transactions and cash flow forecasts."
    ],
-   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+   "lacked": "The project directs Mac users to a package manager. Check the installation instructions before moving data, particularly on a work Mac with software restrictions.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gethomebank.org/en/downloads.php",
+      "label": "HomeBank Mac installation"
+     },
+     {
+      "url": "https://www.gethomebank.org/",
+      "label": "HomeBank features"
+     }
+    ]
+   }
   },
   {
    "slug": "kmymoney",

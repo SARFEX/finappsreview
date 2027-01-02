@@ -1,6 +1,6 @@
 {
  "slug": "top-best-retirement-planning-apps",
- "title": "Best Retirement Planning Apps 2026",
+ "title": "Best Retirement Planning Apps for Estimating Income",
  "description": "Moving your retirement date changes both savings and withdrawals. See which planning tools let you adjust assumptions and what advice costs.",
  "intro": "Try the same savings balance and monthly contributions in two retirement planners. If the results disagree, check the assumed inflation rate, investment return and whether the income figures use today’s money or future dollars.\n\nThis list includes standalone planning tools and retirement features in brokerage apps. Compare the assumptions you can adjust, the accounts you can include and the boundary between a free projection and a paid advisory service.",
  "why": "This revision re-ranks the pool under the v3 Total and differentiates the purpose factor (0–40) per the method's own definition — realistic projections, Monte Carlo and tax modeling — which the incoming pool had scored uniformly at maximum, so dedicated planning engines now outrank apps whose retirement feature is an account wrapper. The 0–20 UX factor comes from the real-user audit and replaces the store baseline, with confirmed failures and red flags reflected in the UX audit score: Paytm Money is excluded outright for a systemic failure (money debited while funds arrive weeks late and support stays unreachable), while Empower's advisory funnel, Boldin's scare-based free tier, Fintual's roughly 1.3% fund fees behind a 'free' label and Wealthfront's overly rosy Retirement Path are all reflected in their UX scores. Portfolio Charts is the only candidate with a spotless audit (16/20 UX, no failures, no red flags), and Fidelity leads on the strength of its free planner despite the 2025 redesign that buried the retirement score gauge.",
@@ -23,13 +23,21 @@
  "top3": [
   {
    "slug": "fidelity-investments",
-   "whyHere": "Fidelity Investments takes the first spot as the strongest all-around free retirement toolkit: the app carries full IRA and 401(k) management, $0-commission online trading of US stocks and ETFs, and the free planner in its Planning & Guidance Center — the vendor states there is no fee to generate a plan — which audited users lean on for decades-scale spending decisions ('I use the Fidelity Planner religiously'). It is also the most trusted app in this top by scale: a 4.8 App Store rating across roughly 3.4M ratings, with 2026 releases on web, iOS and Android. The documented caveat is the 2025 redesign — the retirement score gauge got buried and very conservative projection defaults produce results users describe as 'either dying with millions or broke'.",
+   "whyHere": "Fidelity separates two questions that come up at different stages of retirement planning. How much can you contribute to an IRA this year, and what income might your savings support in retirement?",
    "strengths": [
-    "Free full-service retirement stack: IRA/401(k) management, $0-commission online trading and the Planning & Guidance Center planner with no fee to generate a plan (vendor-verified)",
-    "Scale and trust confirmed in the audit: 4.8 App Store rating across ~3.4M ratings, strong support, 2026 releases on web, iOS and Android",
-    "Users rely on the planner for real-life spending decisions — rare reliability praise at this level"
+    "The IRA contribution calculator focuses on US retirement accounts.",
+    "The retirement income calculator and guaranteed income estimator cover different sources of future income."
    ],
-   "lacked": "The 2025 redesign buried the retirement score gauge and very conservative defaults swing projections between extremes, so plan around the new layout rather than the old one."
+   "lacked": "The examples and account rules are US-specific. Projections depend on your inputs, so compare several retirement dates and spending estimates.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.fidelity.com/retirement/retirement-planning",
+      "label": "Fidelity retirement planning tools"
+     }
+    ]
+   }
   },
   {
    "slug": "empower-personal-dashboard",
@@ -55,13 +63,21 @@
  "apps": [
   {
    "slug": "fidelity-investments",
-   "whyHere": "Fidelity Investments takes the first spot as the strongest all-around free retirement toolkit: the app carries full IRA and 401(k) management, $0-commission online trading of US stocks and ETFs, and the free planner in its Planning & Guidance Center — the vendor states there is no fee to generate a plan — which audited users lean on for decades-scale spending decisions ('I use the Fidelity Planner religiously'). It is also the most trusted app in this top by scale: a 4.8 App Store rating across roughly 3.4M ratings, with 2026 releases on web, iOS and Android. The documented caveat is the 2025 redesign — the retirement score gauge got buried and very conservative projection defaults produce results users describe as 'either dying with millions or broke'.",
+   "whyHere": "Fidelity separates two questions that come up at different stages of retirement planning. How much can you contribute to an IRA this year, and what income might your savings support in retirement?",
    "strengths": [
-    "Free full-service retirement stack: IRA/401(k) management, $0-commission online trading and the Planning & Guidance Center planner with no fee to generate a plan (vendor-verified)",
-    "Scale and trust confirmed in the audit: 4.8 App Store rating across ~3.4M ratings, strong support, 2026 releases on web, iOS and Android",
-    "Users rely on the planner for real-life spending decisions — rare reliability praise at this level"
+    "The IRA contribution calculator focuses on US retirement accounts.",
+    "The retirement income calculator and guaranteed income estimator cover different sources of future income."
    ],
-   "lacked": "The 2025 redesign buried the retirement score gauge and very conservative defaults swing projections between extremes, so plan around the new layout rather than the old one."
+   "lacked": "The examples and account rules are US-specific. Projections depend on your inputs, so compare several retirement dates and spending estimates.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.fidelity.com/retirement/retirement-planning",
+      "label": "Fidelity retirement planning tools"
+     }
+    ]
+   }
   },
   {
    "slug": "empower-personal-dashboard",
@@ -181,13 +197,21 @@
   },
   {
    "slug": "portfolio-visualizer",
-   "whyHere": "Portfolio Visualizer is the quantitative suite for portfolio-level retirement research: backtesting of funds, ETFs and stocks, Fama-French-style factor regression, Monte Carlo simulation, optimization and tactical allocation. Auditors confirm the free tier still covers basic backtests and that subscriptions don't auto-renew, but the 2024 paywall gated formerly free backtests and data downloads, leaving the free tier 'less useful' and pushing users toward alternatives.",
+   "whyHere": "Portfolio Visualizer lets you simulate withdrawals and backtest different allocations. For a retirement calculation, the length of available history matters as much as the number of funds in the portfolio.",
    "strengths": [
-    "Backtesting, factor regression, Monte Carlo, optimization and tactical allocation in one web suite",
-    "Free tier still covers basic backtests; subscriptions don't auto-renew",
-    "Serves both self-directed investors and advisors"
+    "Free backtests cover up to 15 assets with limited history.",
+    "Basic and Pro support up to 150 assets, with different limits on saved portfolio models."
    ],
-   "lacked": "The 2024 paywall cut formerly free backtests and data downloads, the free tier caps history at about 10 years, and longer studies push you to paid plans around $30 a month."
+   "lacked": "The free tier excludes the current month to date. With annual billing, Basic costs $30 per month for personal or educational use. Pro costs $55 per month and allows commercial use.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.portfoliovisualizer.com/pricing",
+      "label": "Portfolio Visualizer plan limits"
+     }
+    ]
+   }
   }
  ],
  "faq": [

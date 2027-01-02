@@ -1,6 +1,6 @@
 {
  "slug": "top-net-worth-investment-trackers",
- "title": "Best Net Worth Tracker Apps 2026",
+ "title": "Best Net Worth Trackers for Property and Investments",
  "description": "Track a mortgage alongside savings and brokerage accounts. Compare bank connections, currency support and the cost of keeping balances current.",
  "intro": "Suppose you transfer $500 from checking to a brokerage account. Your investments go up and your bank balance falls by the same amount. If your net worth jumps by $500, one account may be a day behind.\n\nThe trackers below combine assets and debts with investment tracking. PocketSmith supports accounts in several currencies. For assets such as a home or a private investment, look for a way to update valuations by hand and keep the original history.",
  "why": "This top applies the catalog's net-worth filter — the net worth and investment tracking tags on subscription products — to a pool of shortlist entries plus research candidates (PocketSmith, Tiller) and ranks the seven entries above by the v3 Total, with the 0–20 UX score from the real-user audit replacing the catalog estimate. Robo-advisors, neobanks and pocket-money apps were cut on purpose fit because they track only the money invested with themselves rather than a whole assets-plus-liabilities balance sheet, and StashAway was excluded outright after users documented its ERAA portfolios systematically trailing benchmarks through 2022–2023. Empower Personal Dashboard, Origin and Capitally were removed: Empower's advisor funnel and dashboard disclaimers, Origin's confirmed wrong tax advice from its AI advisor, and Capitally's thin evidence do not belong in a net-worth ranking.",
@@ -16,13 +16,25 @@
  "top3": [
   {
    "slug": "pocketsmith",
-   "whyHere": "PocketSmith is the multi-country net worth tracker of the pool (82/100): it syncs accounts across several countries — confirmed by the audit's multi-year users — into net worth statements with multi-currency balances, long-range forecasting and cashflow projection, on web, iOS and Android with 2026 releases. Pricing runs from a working free tier (manual import, 2 accounts, 12 budgets, 6-month projection) through Foundation $9.99/month billed annually to Fortune $26.66/month (annual), with a 14-day money-back guarantee. The audit scores it 13/20 with no red flags; the documented costs are fiddly bank integrations, a severely stripped-down mobile app and mortgage payment and interest handling that confuses users.",
+   "whyHere": "PocketSmith lets you link a mortgage to a property. A homeowner can track the loan balance and revise the home value separately, then see the equity alongside cash and investments.",
    "strengths": [
-    "Multi-country bank sync and multi-currency net worth statements — the core balance-sheet job — confirmed by users on multi-year timelines",
-    "Forecasting horizons run from 6 months on the free plan up to 60 years on paid tiers, alongside cashflow projection and clear reports (UX audit 13/20, no red flags)",
-    "Freemium with a usable free tier (manual import, 2 accounts, 12 budgets, 6-month projection); paid plans from Foundation $9.99/month billed annually; 14-day money-back guarantee"
+    "You can include vehicles and other assets that have no bank feed.",
+    "The free plan includes two accounts, 12 budgets and a six-month projection."
    ],
-   "lacked": "Bank integrations can be fiddly to maintain, the mobile app is severely stripped down versus the web version, and mortgage payment and interest handling confuses users."
+   "lacked": "You need to keep asset values up to date. Automatic bank feeds start on a paid plan, so count the banks and countries you need before subscribing.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.pocketsmith.com/tour/net-worth/",
+      "label": "PocketSmith net worth tools"
+     },
+     {
+      "url": "https://my.pocketsmith.com/plans",
+      "label": "Plan limits"
+     }
+    ]
+   }
   },
   {
    "slug": "copilot-money",
@@ -48,13 +60,25 @@
  "apps": [
   {
    "slug": "pocketsmith",
-   "whyHere": "PocketSmith is the multi-country net worth tracker of the pool (82/100): it syncs accounts across several countries — confirmed by the audit's multi-year users — into net worth statements with multi-currency balances, long-range forecasting and cashflow projection, on web, iOS and Android with 2026 releases. Pricing runs from a working free tier (manual import, 2 accounts, 12 budgets, 6-month projection) through Foundation $9.99/month billed annually to Fortune $26.66/month (annual), with a 14-day money-back guarantee. The audit scores it 13/20 with no red flags; the documented costs are fiddly bank integrations, a severely stripped-down mobile app and mortgage payment and interest handling that confuses users.",
+   "whyHere": "PocketSmith lets you link a mortgage to a property. A homeowner can track the loan balance and revise the home value separately, then see the equity alongside cash and investments.",
    "strengths": [
-    "Multi-country bank sync and multi-currency net worth statements — the core balance-sheet job — confirmed by users on multi-year timelines",
-    "Forecasting horizons run from 6 months on the free plan up to 60 years on paid tiers, alongside cashflow projection and clear reports (UX audit 13/20, no red flags)",
-    "Freemium with a usable free tier (manual import, 2 accounts, 12 budgets, 6-month projection); paid plans from Foundation $9.99/month billed annually; 14-day money-back guarantee"
+    "You can include vehicles and other assets that have no bank feed.",
+    "The free plan includes two accounts, 12 budgets and a six-month projection."
    ],
-   "lacked": "Bank integrations can be fiddly to maintain, the mobile app is severely stripped down versus the web version, and mortgage payment and interest handling confuses users."
+   "lacked": "You need to keep asset values up to date. Automatic bank feeds start on a paid plan, so count the banks and countries you need before subscribing.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.pocketsmith.com/tour/net-worth/",
+      "label": "PocketSmith net worth tools"
+     },
+     {
+      "url": "https://my.pocketsmith.com/plans",
+      "label": "Plan limits"
+     }
+    ]
+   }
   },
   {
    "slug": "copilot-money",
@@ -108,13 +132,21 @@
   },
   {
    "slug": "kubera",
-   "whyHere": "Kubera has the broadest verified asset coverage in this top (62/100, the best UX score of the audit at 15/20): the audit confirms it is the only product here with verified coverage of crypto, real estate, private notes and equity — the unusual assets rivals miss — refreshed reliably across countries, with fiat and crypto side by side in any currency on one personal balance sheet. Its purpose fit is narrower because it lacks the reports depth feature. Multi-year users call it worth $250/year, and flat pricing (Essentials $250/year for 2 users; Black $2,500/year with unlimited portfolios for trusts and entities) never scales with your wealth. It loses places on delivery, not substance: web-only with no native mobile app in 2026, no transaction import at all, and weak Canadian bank coverage.",
+   "whyHere": "Kubera puts assets and debts on a household balance sheet. The trial opens with the Black plan, so check which parts of your setup will still work if you switch to Essentials.",
    "strengths": [
-    "Confirmed coverage of crypto, real estate, private notes and equity in one balance sheet — asset classes the budgeting apps in this top do not model (UX audit 15/20, the best in this pool)",
-    "Refresh reliably repopulates accounts across countries; international accounts with any currencies, fiat and crypto side by side",
-    "Pricing is flat, never proportional to wealth: Essentials $250/year (2 portfolios, 2 users) or Black $2,500/year (unlimited portfolios, trusts and entities), with a 14-day trial covering all features"
+    "Essentials includes two portfolios and two users for $250 a year.",
+    "Black supports nested portfolios and ownership tags."
    ],
-   "lacked": "No native mobile app in 2026 — the product is web-only, a dealbreaker for some — there is no transaction import at all, Canadian bank coverage is weak, and the $250/year entry price is the steepest in this ranking."
+   "lacked": "The trial lasts 14 days. Black costs $2,500 per year, ten times the price of Essentials. Confirm the plan before the trial ends.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.kubera.com/#price",
+      "label": "Kubera plan comparison"
+     }
+    ]
+   }
   }
  ],
  "faq": [

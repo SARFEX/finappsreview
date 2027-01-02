@@ -1,6 +1,6 @@
 {
  "slug": "top-crypto-tax-services",
- "title": "Best Crypto Tax Software 2026: Recap, Koinly, Summ",
+ "title": "Best Crypto Tax Software for Calculating and Reporting Gains",
  "description": "Moving coins between your own wallets can look like a sale. Compare transfer matching, cost basis tools and the price of tax reports.",
  "intro": "A withdrawal from an exchange and a matching deposit in your own wallet can arrive as two unrelated transactions. Before paying for a crypto tax report, check whether the software links them and carries the original purchase cost forward.\n\nStart with the filing rules your country uses. Then count your trades, transfers and staking entries against the plan limit. A free preview can help you find missing purchases even when the downloadable forms cost extra.",
  "why": "Ranked by Total with the audited UX score replacing the base estimate: Recap leads at 81.5, Koinly follows at 81, then a five-way 80-point tie — Summ, Waltio, Kryptos, CoinTracker and CoinTracking — ordered inside the tie by UX audit, then purpose fit, followed by KoinX 69. Purpose fit is computed from card features: mandatory tax-filing and crypto features gate the ranking, and DeFi/staking plus portfolio analytics count as depth features. TurboTax is excluded: a general filing suite that delegates the crypto calculation to partner engines is not a crypto tax service for this top. ZenLedger (UX score 5: wrong tax reports, ghosted refunds, silent support) and CoinLedger (inflated gains in TurboTax exports, support silent since 2026, refunds denied after download, astroturfing accusations) were excluded as systemic failures; H&R Block, Abby and CoinGecko lack one of the top's two required features (crypto tax filing), and KoinX's cost-basis holes from closed exchanges hold it to the bottom place. TokenTax was removed from the ranking: opaque math and support complaints left its evidence too weak for a ranked place. Waltio remains ranked despite a January 2026 data breach that exposed emails and personal details of about 50,000 users — the vendor says no funds or private keys were affected and published an incident Q&A — logged as a security red flag rather than a product failure.",
@@ -17,13 +17,21 @@
  "top3": [
   {
    "slug": "recap",
-   "whyHere": "Recap is ranked with the best audited UX in this ranking (15/20) and its strongest privacy score: data is encrypted client-side, zero-knowledge, with only the user holding the keys. Users confirm the output — Trustpilot 4.7/5 (~129 reviews) with UK CGT and income reports called accurate and fast, US users confirming Form 8949 ('more than paid for itself'), and support called reliable in reviews. Pricing is first-party and honest: free calculators at the start, Basic £119/year, Pro £219/year and Company £349/year ex VAT, with a 30-day refund on the annual fee.",
+   "whyHere": "Recap shows your net gain or loss for each tax year before you pay. That gives you a chance to spot a missing exchange or wallet before you buy a detailed UK tax report.",
    "strengths": [
-    "Best audited UX of the ranking: Trustpilot 4.7/5 (~129 reviews) — UK CGT and income reports accurate and fast; US users confirm Form 8949 output and say it 'more than paid for itself'",
-    "Zero-knowledge encryption done client-side: records are encrypted on the user's own device and only the user holds the keys — the strongest privacy score in this pool",
-    "First-party published pricing — Basic £119/year, Pro £219/year, Company £349/year ex VAT — with a 30-day money-back guarantee and Self Assessment-ready output (SA108)"
+    "The Basic plan costs £119 a year including VAT and covers up to 5,000 transactions across all years.",
+    "Pro costs £219 a year including VAT and removes the transaction cap."
    ],
-   "lacked": "The free tier shows calculations but no downloadable report, the product is web-only and UK-first, and independent user feedback beyond Trustpilot is scarce."
+   "lacked": "The free calculation does not include downloadable tax reports. Check your full transaction history against the plan limit, even if you only need one tax year.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://recap.io/pricing",
+      "label": "Recap UK pricing"
+     }
+    ]
+   }
   },
   {
    "slug": "koinly",
@@ -48,13 +56,21 @@
  "apps": [
   {
    "slug": "recap",
-   "whyHere": "Recap is ranked with the best audited UX in this ranking (15/20) and its strongest privacy score: data is encrypted client-side, zero-knowledge, with only the user holding the keys. Users confirm the output — Trustpilot 4.7/5 (~129 reviews) with UK CGT and income reports called accurate and fast, US users confirming Form 8949 ('more than paid for itself'), and support called reliable in reviews. Pricing is first-party and honest: free calculators at the start, Basic £119/year, Pro £219/year and Company £349/year ex VAT, with a 30-day refund on the annual fee.",
+   "whyHere": "Recap shows your net gain or loss for each tax year before you pay. That gives you a chance to spot a missing exchange or wallet before you buy a detailed UK tax report.",
    "strengths": [
-    "Best audited UX of the ranking: Trustpilot 4.7/5 (~129 reviews) — UK CGT and income reports accurate and fast; US users confirm Form 8949 output and say it 'more than paid for itself'",
-    "Zero-knowledge encryption done client-side: records are encrypted on the user's own device and only the user holds the keys — the strongest privacy score in this pool",
-    "First-party published pricing — Basic £119/year, Pro £219/year, Company £349/year ex VAT — with a 30-day money-back guarantee and Self Assessment-ready output (SA108)"
+    "The Basic plan costs £119 a year including VAT and covers up to 5,000 transactions across all years.",
+    "Pro costs £219 a year including VAT and removes the transaction cap."
    ],
-   "lacked": "The free tier shows calculations but no downloadable report, the product is web-only and UK-first, and independent user feedback beyond Trustpilot is scarce."
+   "lacked": "The free calculation does not include downloadable tax reports. Check your full transaction history against the plan limit, even if you only need one tax year.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://recap.io/pricing",
+      "label": "Recap UK pricing"
+     }
+    ]
+   }
   },
   {
    "slug": "koinly",
@@ -107,13 +123,21 @@
   },
   {
    "slug": "cointracking",
-   "whyHere": "CoinTracking is the longest-running platform in the niche (since 2012) with the deepest feature set, named a top overall pick in 2026 specialist reviews: it produces IRS Form 8949 and Schedule D plus reports for the US, UK, Germany, France and beyond, and detects DeFi swaps, staking rewards, NFT trades and margin positions automatically. On the vendor's annual ladder, paid plans run Starter $49/year (200 transactions) to Pro $169/year (3,500), with a free plan capped at 200 transactions. The audit keeps it out of the top four: results have come out 'wildly wrong' even for users who invested hundreds of hours of upkeep, support is called 'RIDICULOUSLY slow', and the automatic depot-separation setting silently distorts tax reports.",
+   "whyHere": "CoinTracking separates portfolio tracking from tax reports. Someone with only 200 transactions still needs a paid plan to generate a tax report, even though the trial allows unlimited imports.",
    "strengths": [
-    "Running since 2012 — the longest track record in the niche — with the deepest feature set here, and a top overall pick in 2026 specialist reviews",
-    "Produces IRS Form 8949 and Schedule D alongside reports for the US, UK, Germany, France and more, and auto-detects DeFi swaps, staking rewards, NFT trades and margin positions",
-    "Detail-oriented engine with more accuracy checks than rivals, and some users find ticket support genuinely helpful"
+    "The US pricing page lists Starter at $49 per year for up to 200 transactions.",
+    "Pro covers up to 3,500 transactions for $169 per year and adds automatic synchronization."
    ],
-   "lacked": "Outputs have been 'wildly wrong' despite hundreds of hours of user upkeep, support is 'RIDICULOUSLY slow', the automatic depot-separation setting silently distorts tax reports, and the free plan stops at 200 transactions."
+   "lacked": "The free plan is for viewing your portfolio. Check transfers between your own wallets and fill gaps in the history before using a tax report.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://cointracking.info/pricing",
+      "label": "CoinTracking plans"
+     }
+    ]
+   }
   },
   {
    "slug": "koinx",

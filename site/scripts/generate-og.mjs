@@ -66,7 +66,7 @@ function svgFor(top) {
     .join('');
   const details = [
     top.order?.length && `${top.order.length} apps ranked`,
-    top.lastUpdated && `Updated ${top.lastUpdated}`,
+    top.lastUpdated && `Scores from ${top.lastUpdated}`,
   ].filter(Boolean).join(' · ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
   <rect width="${W}" height="${H}" fill="#0F172A"/>

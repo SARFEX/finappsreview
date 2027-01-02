@@ -1,8 +1,8 @@
 {
  "slug": "top-open-core-business-accounting",
- "title": "Best Open-Source Accounting Software 2026",
+ "title": "Best Open-Source Accounting Software for Business",
  "description": "GnuCash and Frappe Books run on a desktop. Other tools need a server. Find out which invoices and reports the free editions include.",
- "intro": "GnuCash and Frappe Books let you keep a ledger on a desktop. A team entering bills from several locations may prefer a shared server. That choice determines who installs updates, manages access and restores backups.\n\nThis list includes open-source projects and products with a free core and paid extras. Check the license for the edition you plan to use and whether it includes invoicing, statements and exports. The pricing and license notes reflect November 2026.",
+ "intro": "GnuCash and Frappe Books let you keep a ledger on a desktop. A team entering bills from several locations may prefer a shared server. That choice determines who installs updates, manages access and restores backups.\n\nThis list includes open-source projects and products with a free core and paid extras. Check the license for the edition you plan to use and whether it includes invoicing, statements and exports.",
  "why": "The case for open-core accounting is control without licence fees — but only when the free core is honest. Under methodology v3, purpose fit (an honestly open-source, self-hostable double-entry ledger) earns up to 40 of the 100 points, published prices, platform coverage, release liveness and privacy carry up to 40 more, and a 0–20 user-experience score from an audit of real user reviews replaces the baseline. This revision moved genuinely free ledger tools to the front and applied the exclusion rule where the honesty test fails: Akaunting left the ranking for a free edition capped at one user plus an accountant and 1,000 invoices, paid-only double-entry add-ons and a Business Source Licence, while clamped community editions and stalled forks were cut outright.",
  "order": [
   "gnucash",
@@ -19,23 +19,47 @@
  "top3": [
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash tops this ranking because its free core simply is the product: GPL-licensed since 1998, with no paid edition, no account requirement and no feature gates, and version 5.17 confirmed as the current release line in November 2026. The desktop program runs fully offline on Windows, macOS and Linux and covers the small-business cycle end to end — invoicing, journal entries, reconciliation, budgets, native multi-currency and the standard financial statements. Audited users hand it this ranking's joint-best UX score of 15/20, describing double-entry books solid enough that many have replaced paid QuickBooks and Sage with it for years.",
+   "whyHere": "GnuCash includes double-entry accounting, customer invoices and vendor bills in the free desktop application. A business can work through a full billing cycle without buying an invoicing module.",
    "strengths": [
-    "Complete double-entry coverage in the free core: general ledger, invoicing, reconciliation, budgets, investment portfolios, native multi-currency and full financial statements — with no paid edition to buy.",
-    "Joint-best UX score here (15/20): audited small-business users call the double-entry core near-flawless and report years of use in place of paid QuickBooks and Sage.",
-    "Runs fully offline on Windows, macOS and Linux with books stored in local files — no account, no telemetry and no upsell screens.",
-    "Continuous maintenance since 1998; version 5.17 is the current release line as of November 2026."
+    "Split transactions let you separate a payment into multiple ledger entries.",
+    "The reconciliation view helps match cleared transactions to a statement."
    ],
-   "lacked": "The honest core demands manual work: bank sync is effectively broken for many users, who download statements by hand; the Android companion app is rough, with broken import and wrong export signs; and there are no classes, cost centers or bulk editing."
+   "lacked": "The desktop workflow is easiest with one bookkeeper at a time. Teams that need simultaneous editing should check access and file sharing before moving their books.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gnucash.org",
+      "label": "GnuCash project"
+     },
+     {
+      "url": "https://www.gnucash.org/features.phtml",
+      "label": "Accounting features"
+     }
+    ]
+   }
   },
   {
    "slug": "frappe-books",
-   "whyHere": "The current Frappe Books is a free, self-hosted web app (AGPL-3.0) with double-entry accounting, invoicing, P&L, balance sheet and general ledger, actively released through late 2026.",
+   "whyHere": "Frappe Books has moved from a desktop application to a self-hosted web app. Use the current Frappe Framework edition when comparing it with accounting tools for a team.",
    "strengths": [
-    "Full double-entry ledger with invoicing and financial statements",
-    "UX audit 15/20 with no red flags"
+    "The current edition runs in a browser on a computer or phone.",
+    "You can turn a quote into an invoice and record the customer’s payment."
    ],
-   "lacked": "Self-hosted web deployment replaces the discontinued desktop build; there is no offline desktop app anymore."
+   "lacked": "Support for the old Electron desktop app has ended. The current edition needs a server and someone to maintain it. Check how to migrate your books before moving existing records.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://frappe.io/books",
+      "label": "Frappe Books"
+     },
+     {
+      "url": "https://github.com/frappe/books",
+      "label": "Archived desktop project"
+     }
+    ]
+   }
   },
   {
    "slug": "dolibarr",
@@ -50,23 +74,47 @@
  "apps": [
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash tops this ranking because its free core simply is the product: GPL-licensed since 1998, with no paid edition, no account requirement and no feature gates, and version 5.17 confirmed as the current release line in November 2026. The desktop program runs fully offline on Windows, macOS and Linux and covers the small-business cycle end to end — invoicing, journal entries, reconciliation, budgets, native multi-currency and the standard financial statements. Audited users hand it this ranking's joint-best UX score of 15/20, describing double-entry books solid enough that many have replaced paid QuickBooks and Sage with it for years.",
+   "whyHere": "GnuCash includes double-entry accounting, customer invoices and vendor bills in the free desktop application. A business can work through a full billing cycle without buying an invoicing module.",
    "strengths": [
-    "Complete double-entry coverage in the free core: general ledger, invoicing, reconciliation, budgets, investment portfolios, native multi-currency and full financial statements — with no paid edition to buy.",
-    "Joint-best UX score here (15/20): audited small-business users call the double-entry core near-flawless and report years of use in place of paid QuickBooks and Sage.",
-    "Runs fully offline on Windows, macOS and Linux with books stored in local files — no account, no telemetry and no upsell screens.",
-    "Continuous maintenance since 1998; version 5.17 is the current release line as of November 2026."
+    "Split transactions let you separate a payment into multiple ledger entries.",
+    "The reconciliation view helps match cleared transactions to a statement."
    ],
-   "lacked": "The honest core demands manual work: bank sync is effectively broken for many users, who download statements by hand; the Android companion app is rough, with broken import and wrong export signs; and there are no classes, cost centers or bulk editing."
+   "lacked": "The desktop workflow is easiest with one bookkeeper at a time. Teams that need simultaneous editing should check access and file sharing before moving their books.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gnucash.org",
+      "label": "GnuCash project"
+     },
+     {
+      "url": "https://www.gnucash.org/features.phtml",
+      "label": "Accounting features"
+     }
+    ]
+   }
   },
   {
    "slug": "frappe-books",
-   "whyHere": "The current Frappe Books is a free, self-hosted web app (AGPL-3.0) with double-entry accounting, invoicing, P&L, balance sheet and general ledger, actively released through late 2026.",
+   "whyHere": "Frappe Books has moved from a desktop application to a self-hosted web app. Use the current Frappe Framework edition when comparing it with accounting tools for a team.",
    "strengths": [
-    "Full double-entry ledger with invoicing and financial statements",
-    "UX audit 15/20 with no red flags"
+    "The current edition runs in a browser on a computer or phone.",
+    "You can turn a quote into an invoice and record the customer’s payment."
    ],
-   "lacked": "Self-hosted web deployment replaces the discontinued desktop build; there is no offline desktop app anymore."
+   "lacked": "Support for the old Electron desktop app has ended. The current edition needs a server and someone to maintain it. Check how to migrate your books before moving existing records.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://frappe.io/books",
+      "label": "Frappe Books"
+     },
+     {
+      "url": "https://github.com/frappe/books",
+      "label": "Archived desktop project"
+     }
+    ]
+   }
   },
   {
    "slug": "dolibarr",

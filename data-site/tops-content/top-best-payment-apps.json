@@ -1,6 +1,6 @@
 {
  "slug": "top-best-payment-apps",
- "title": "Best Payment Apps 2026: Apple Pay, RemitBee, Global66",
+ "title": "Best Payment Apps for Purchases and Money Transfers",
  "description": "Paying a friend in the same city and sending money abroad call for different services. Compare payment routes, exchange fees and limits.",
  "intro": "For a payment to a friend, start with the devices and accounts each person needs. For a transfer abroad, price the same amount with two services and compare how much the recipient gets in local currency after fees.\n\nThe list covers domestic payments and international transfers. Apple Cash has different eligibility rules from Apple Pay at checkout. For services such as RemitBee, the amount sent and the currency pair can change the total cost.",
  "why": "The formal filter is the catalog's payments category with P2P transfers in the feature set - hundreds of apps qualify - and the order combines six weighted factors: purpose fit (0-40), platforms (0-10), price (0-15), update liveness (0-10), privacy (0-5), plus a 0-20 UX rating measured in the real-user audit, which takes over from the base rating. An app whose audit documents a systemic failure - frozen or trapped funds, sudden closures with balances locked, a broken core feature - is excluded from the order regardless of score, which is why several formerly ranked wallets are gone in this revision: Skrill (a 6/20 audit score with week-long AML freezes and account closures without explanation) and Chipper Cash (5/20, with withdrawals stuck and a balance held under review) are the named exclusions behind that line. The biggest names stay but on honest places: their red flags - 180-day holds, sudden closures, freeze waves, denied scam refunds - are reflected in their UX audit scores.",
@@ -20,13 +20,21 @@
  "top3": [
   {
    "slug": "apple-pay",
-   "whyHere": "Apple Pay is ranked on the strongest audit record in the pool: 15/20 UX with no red flags, fast and widely accepted contactless payments, and device-specific tokenization so merchants never see the real card number. Apple's own documentation states it charges no fees when you pay in stores, online or in apps, and the catalog lists it on iOS, iPadOS and macOS across more than 90 countries with 2026 releases. The audit's only gripes are duplicate charges that are usually pending holds dropping off and payments failing when the billing address does not exactly match bank records.",
+   "whyHere": "Apple Pay works at checkout with eligible cards in Apple Wallet. Sending money to another person uses a separate service, Apple Cash. That distinction matters if you are choosing an app to repay a friend.",
    "strengths": [
-    "Device-specific tokenization with Face ID/Touch ID: a unique code per purchase, so card data never reaches the merchant",
-    "Apple charges users nothing for in-store, online and in-app payments, per the official Apple Pay page",
-    "Highest UX-audit score here (15/20) with no red flags; contactless payments fast and reliable day-to-day"
+    "You can pay in stores, in apps and on participating websites.",
+    "Some websites also let you scan a code in a third-party browser and confirm the payment on an iPhone."
    ],
-   "lacked": "Apple hardware only - no Android or Windows, though Apple Vision Pro also works - P2P via Apple Cash is limited to the United States, and pending-hold double charges plus billing-address mismatches cause occasional payment failures."
+   "lacked": "Apple Cash has US eligibility requirements. Before choosing it for a transfer, check both people’s location and device eligibility.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.apple.com/apple-pay/",
+      "label": "Apple Pay and Apple Cash FAQ"
+     }
+    ]
+   }
   },
   {
    "slug": "remitbee",
@@ -52,13 +60,21 @@
  "apps": [
   {
    "slug": "apple-pay",
-   "whyHere": "Apple Pay is ranked on the strongest audit record in the pool: 15/20 UX with no red flags, fast and widely accepted contactless payments, and device-specific tokenization so merchants never see the real card number. Apple's own documentation states it charges no fees when you pay in stores, online or in apps, and the catalog lists it on iOS, iPadOS and macOS across more than 90 countries with 2026 releases. The audit's only gripes are duplicate charges that are usually pending holds dropping off and payments failing when the billing address does not exactly match bank records.",
+   "whyHere": "Apple Pay works at checkout with eligible cards in Apple Wallet. Sending money to another person uses a separate service, Apple Cash. That distinction matters if you are choosing an app to repay a friend.",
    "strengths": [
-    "Device-specific tokenization with Face ID/Touch ID: a unique code per purchase, so card data never reaches the merchant",
-    "Apple charges users nothing for in-store, online and in-app payments, per the official Apple Pay page",
-    "Highest UX-audit score here (15/20) with no red flags; contactless payments fast and reliable day-to-day"
+    "You can pay in stores, in apps and on participating websites.",
+    "Some websites also let you scan a code in a third-party browser and confirm the payment on an iPhone."
    ],
-   "lacked": "Apple hardware only - no Android or Windows, though Apple Vision Pro also works - P2P via Apple Cash is limited to the United States, and pending-hold double charges plus billing-address mismatches cause occasional payment failures."
+   "lacked": "Apple Cash has US eligibility requirements. Before choosing it for a transfer, check both people’s location and device eligibility.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.apple.com/apple-pay/",
+      "label": "Apple Pay and Apple Cash FAQ"
+     }
+    ]
+   }
   },
   {
    "slug": "remitbee",

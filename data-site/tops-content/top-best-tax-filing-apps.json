@@ -1,6 +1,6 @@
 {
  "slug": "top-best-tax-filing-apps",
- "title": "Best Tax Filing Apps 2026",
+ "title": "Best Tax Filing Apps for Simple and Complex Returns",
  "description": "A free tax return can become a paid one when you add freelance income. Compare filing options by country, forms and level of support.",
  "intro": "Start with the country and tax year you need to file for. A Canadian return in Wealthsimple Tax and a US return in H&R Block use different forms, filing systems and eligibility rules. An app’s position here says little about whether it can accept your particular return.\n\nMake a list of the forms you need for employment, freelance income or investments. Check the price after adding those forms and any regional return, then see whether help from a tax professional costs extra.",
  "why": "This top covers apps whose primary job is preparing and e-filing personal income tax returns, drawn from the catalog's taxes category under the freemium filter and ordered by a weighted v3 total — purpose fit worth as much as 40 points, with platform, price, maintenance and privacy marks from the pool completing the base, and the audited 0–20 UX figure substituting for the catalog estimate. Seven candidates dropped out: ZenLedger, ClearTax, e-file.com, Taxfix and Liberty Tax failed the audit systemically (ghosted support, wrong tax figures that triggered a ₹2 lakh demand, an advertised-'free' bill near $100, a €90 fee on returns that owed nothing, and a $550k consumer-protection settlement), Kintsugi is a B2B sales-tax product outside this top's purpose, and Kryptos produced no independent user evidence at all; TaxAct, missing from the pool breakdown, was scored from its catalog card and research data. H&R Block leads by Total on platform coverage and filing breadth, with its audit failure load reflected in its UX score; Wealthsimple Tax and Pie Tax follow with the joint-best UX scores, and TurboTax and TaxAct stay in the order on scale and features with their documented bait-and-switch upsells reflected in their UX scores.",
@@ -23,13 +23,21 @@
  "top3": [
   {
    "slug": "h-r-block",
-   "whyHere": "H&R Block leads by Total (85 of 100: purpose 40, platforms 10 across web/iOS/Android/Windows/macOS, price 11, UX 14, liveness 10, privacy 0) — the audit records four failures reflected in its UX score: filing-day server overload that left a user unable to file on time, an online account stuck in Tax Pro mode with no way back to DIY, the Deluxe upgrade unpurchasable inside the app, and advanced forms (8938/1116) trailing TurboTax. The core product is genuinely strong: America's largest preparer network — 22 million clients served a year and about 60,000 tax professionals — stands behind the software, with users confirming $100–200 saved versus a paid preparer and years of problem-free filing.",
+   "whyHere": "H&R Block publishes a list of situations covered by its US Free Online edition. A W-2 may fit the free tier, but adding freelance income reported on Schedule C changes that calculation.",
    "strengths": [
-    "America's largest preparer network — 22 million clients a year, about 60,000 tax professionals — stands behind the software, and an online return can be handed to a human via Online Assist or continued in an office",
-    "Audit-confirmed cheap smooth DIY filing: users report $100–200 saved versus a paid preparer and multi-year problem-free filing; AI Tax Assist and form search praised as genuinely useful",
-    "Free Online $0; paid online plans Deluxe $65, Premium $105, Self-Employed $130 federal plus $49 per state; iOS app rated 4.8 across 116,000+ ratings"
+    "The free edition covers wages reported on Form W-2.",
+    "The eligibility list also specifies which interest, dividend and retirement income can qualify."
    ],
-   "lacked": "Advanced forms (8938/1116) trail TurboTax, the Deluxe upgrade cannot be bought inside the app, a filing-day server overload has blocked on-time filing, and accounts can get stuck in Tax Pro mode with no route back to DIY."
+   "lacked": "Itemized deductions, rental income and Schedule C are excluded from Free Online. Check every form you expect to file before starting a return.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.hrblock.com",
+      "label": "H&R Block Free Online eligibility"
+     }
+    ]
+   }
   },
   {
    "slug": "wealthsimple-tax",
@@ -55,13 +63,21 @@
  "apps": [
   {
    "slug": "h-r-block",
-   "whyHere": "H&R Block leads by Total (85 of 100: purpose 40, platforms 10 across web/iOS/Android/Windows/macOS, price 11, UX 14, liveness 10, privacy 0) — the audit records four failures reflected in its UX score: filing-day server overload that left a user unable to file on time, an online account stuck in Tax Pro mode with no way back to DIY, the Deluxe upgrade unpurchasable inside the app, and advanced forms (8938/1116) trailing TurboTax. The core product is genuinely strong: America's largest preparer network — 22 million clients served a year and about 60,000 tax professionals — stands behind the software, with users confirming $100–200 saved versus a paid preparer and years of problem-free filing.",
+   "whyHere": "H&R Block publishes a list of situations covered by its US Free Online edition. A W-2 may fit the free tier, but adding freelance income reported on Schedule C changes that calculation.",
    "strengths": [
-    "America's largest preparer network — 22 million clients a year, about 60,000 tax professionals — stands behind the software, and an online return can be handed to a human via Online Assist or continued in an office",
-    "Audit-confirmed cheap smooth DIY filing: users report $100–200 saved versus a paid preparer and multi-year problem-free filing; AI Tax Assist and form search praised as genuinely useful",
-    "Free Online $0; paid online plans Deluxe $65, Premium $105, Self-Employed $130 federal plus $49 per state; iOS app rated 4.8 across 116,000+ ratings"
+    "The free edition covers wages reported on Form W-2.",
+    "The eligibility list also specifies which interest, dividend and retirement income can qualify."
    ],
-   "lacked": "Advanced forms (8938/1116) trail TurboTax, the Deluxe upgrade cannot be bought inside the app, a filing-day server overload has blocked on-time filing, and accounts can get stuck in Tax Pro mode with no route back to DIY."
+   "lacked": "Itemized deductions, rental income and Schedule C are excluded from Free Online. Check every form you expect to file before starting a return.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.hrblock.com",
+      "label": "H&R Block Free Online eligibility"
+     }
+    ]
+   }
   },
   {
    "slug": "wealthsimple-tax",

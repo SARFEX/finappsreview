@@ -1,8 +1,8 @@
 {
  "slug": "top-best-multiuser-finance-apps",
- "title": "Best Budgeting Apps for Couples 2026: Actual Budget",
+ "title": "Best Budgeting Apps for Couples and Shared Households",
  "description": "Plan spending together in Actual Budget or settle up after a purchase in Tricount. See what each partner can view and edit.",
- "intro": "If you split groceries at the end of the week, a running balance in Tricount may be enough. If you need to know how much both of you can still spend on groceries today, a shared budget such as Actual Budget can answer that question.\n\nAll the apps below offer shared access. Check who can view accounts, edit transactions or invite another person. The prices and sharing options for the first three apps reflect vendor information from November 2026.",
+ "intro": "If you split groceries at the end of the week, a running balance in Tricount may be enough. If you need to know how much both of you can still spend on groceries today, a shared budget such as Actual Budget can answer that question.\n\nShared access can mean different things. Find out who can view accounts, edit transactions or invite another person, and what happens to each partner’s copy if one of you leaves the shared budget.",
  "why": "This top exists for one catalog flag: shared access — apps that more than one person can use as a household, couple or team — carried by 239 live apps across budgeting, expense splitting and family tracking. The v3 rerank adds a 0–20 UX score from a real-user audit on top of the pool breakdown, so products whose sharing is confirmed by couples — one synced budget file, a partner invite that works, six seats on one subscription — rank above apps whose sharing is only claimed on a marketing page. Documented failures and red flags are reflected in the UX audit score and in each entry's 'lacked' note; systemic failures exclude an app before scoring.",
  "order": [
   "actual-budget",
@@ -22,14 +22,21 @@
  "top3": [
   {
    "slug": "actual-budget",
-   "whyHere": "A couple can share one envelope budget through an Actual server. It keeps local copies and offers optional end-to-end encryption for the synced file. A server configured with OpenID can grant or revoke individual access to a budget. These options help explain the full privacy score and the high placement for shared finances.",
+   "whyHere": "Actual Budget lets a couple share selected budget files. Two partners can keep a household budget together while leaving personal budgets out of the shared workspace.",
    "strengths": [
-    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
-    "Local storage and optional end-to-end encryption for synced budget files",
-    "Grant or revoke access to a shared budget on a server configured with OpenID",
-    "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
+    "The server distinguishes basic users from administrators.",
+    "The administrator can grant access to specific budgets and transfer ownership."
    ],
-   "lacked": "Individual user management requires an OpenID provider. Anyone sharing a budget should agree on what goes in that file. Hosting and an optional bank data provider can add costs."
+   "lacked": "Separate user accounts require an OpenID provider. Someone needs to manage the server, backups and access when a partner changes devices.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://actualbudget.org/docs/config/multi-user/",
+      "label": "Actual multi-user setup"
+     }
+    ]
+   }
   },
   {
    "slug": "monee",
@@ -55,14 +62,21 @@
  "apps": [
   {
    "slug": "actual-budget",
-   "whyHere": "A couple can share one envelope budget through an Actual server. It keeps local copies and offers optional end-to-end encryption for the synced file. A server configured with OpenID can grant or revoke individual access to a budget. These options help explain the full privacy score and the high placement for shared finances.",
+   "whyHere": "Actual Budget lets a couple share selected budget files. Two partners can keep a household budget together while leaving personal budgets out of the shared workspace.",
    "strengths": [
-    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
-    "Local storage and optional end-to-end encryption for synced budget files",
-    "Grant or revoke access to a shared budget on a server configured with OpenID",
-    "Web app plus Windows, macOS and Linux builds, with offline mode, bank reconciliation, reports and shared access"
+    "The server distinguishes basic users from administrators.",
+    "The administrator can grant access to specific budgets and transfer ownership."
    ],
-   "lacked": "Individual user management requires an OpenID provider. Anyone sharing a budget should agree on what goes in that file. Hosting and an optional bank data provider can add costs."
+   "lacked": "Separate user accounts require an OpenID provider. Someone needs to manage the server, backups and access when a partner changes devices.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://actualbudget.org/docs/config/multi-user/",
+      "label": "Actual multi-user setup"
+     }
+    ]
+   }
   },
   {
    "slug": "monee",

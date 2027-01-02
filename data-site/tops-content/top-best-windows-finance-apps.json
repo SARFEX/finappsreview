@@ -1,6 +1,6 @@
 {
  "slug": "top-best-windows-finance-apps",
- "title": "Best Windows Finance Apps 2026: GnuCash, MMEX",
+ "title": "Best Personal Finance Software for Windows",
  "description": "Keep accounts in a desktop file, build a budget and run reports. Compare Windows programs including GnuCash and Money Manager Ex.",
  "intro": "GnuCash can produce financial statements, Money Manager Ex offers a simpler register and Actual Budget organizes spending into envelopes. All three have Windows installers and let you track expenses on a PC.\n\nIf you plan to keep years of records on one computer, try backing up the file and opening a copy before you switch. The comparison also covers budgeting, reports, offline access and accounts in several currencies.",
  "order": [
@@ -19,13 +19,25 @@
  "top3": [
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash takes first on Windows: its card covers every depth feature — budgeting, reports and charts, offline mode, financial statements and multi-currency — on a free licence, backed by the double-entry core audited users call near-flawless. UX score is 14/20; the learning curve is the price of that depth.",
+   "whyHere": "GnuCash is a practical Windows option for someone moving years of transactions out of another desktop program. Import one statement first and compare the closing balance with the original.",
    "strengths": [
-    "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
-    "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
-    "End-to-end small-business coverage: invoicing, reconciliation, budgets, investment tracking and native multi-currency"
+    "The project publishes a Windows installer and lists compatible Windows versions.",
+    "The import tools accept QIF and OFX files, and the register supports reconciliation."
    ],
-   "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
+   "lacked": "The double-entry register takes some setup. Check how transfers and split transactions are mapped before importing the rest of your history.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gnucash.org/download.phtml",
+      "label": "Windows downloads"
+     },
+     {
+      "url": "https://www.gnucash.org/features.phtml",
+      "label": "GnuCash import tools"
+     }
+    ]
+   }
   },
   {
    "slug": "money-manager-ex",
@@ -52,13 +64,25 @@
  "apps": [
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash takes first on Windows: its card covers every depth feature — budgeting, reports and charts, offline mode, financial statements and multi-currency — on a free licence, backed by the double-entry core audited users call near-flawless. UX score is 14/20; the learning curve is the price of that depth.",
+   "whyHere": "GnuCash is a practical Windows option for someone moving years of transactions out of another desktop program. Import one statement first and compare the closing balance with the original.",
    "strengths": [
-    "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
-    "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
-    "End-to-end small-business coverage: invoicing, reconciliation, budgets, investment tracking and native multi-currency"
+    "The project publishes a Windows installer and lists compatible Windows versions.",
+    "The import tools accept QIF and OFX files, and the register supports reconciliation."
    ],
-   "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
+   "lacked": "The double-entry register takes some setup. Check how transfers and split transactions are mapped before importing the rest of your history.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gnucash.org/download.phtml",
+      "label": "Windows downloads"
+     },
+     {
+      "url": "https://www.gnucash.org/features.phtml",
+      "label": "GnuCash import tools"
+     }
+    ]
+   }
   },
   {
    "slug": "money-manager-ex",
@@ -83,12 +107,25 @@
   },
   {
    "slug": "homebank-2",
-   "whyHere": "HomeBank covers four of five depth features — no financial statements on the card — and stays desktop-only with three platforms, yet a 15/20 UX audit keeps it fourth, ahead of hledger.",
+   "whyHere": "HomeBank publishes a Windows installer and focuses on day-to-day accounts. It suits someone moving from a spreadsheet who wants rules for recurring merchants and a check for duplicate imports.",
    "strengths": [
-    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
-    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+    "The project lists Windows 10 and 11 for its current installer.",
+    "You can use payee and category rules to sort transactions after importing a statement."
    ],
-   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+   "lacked": "HomeBank focuses on desktop accounts and spending. Check whether a separate portfolio tool is needed for investments.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gethomebank.org/en/downloads.php",
+      "label": "HomeBank downloads"
+     },
+     {
+      "url": "https://www.gethomebank.org/",
+      "label": "HomeBank features"
+     }
+    ]
+   }
   },
   {
    "slug": "hledger",

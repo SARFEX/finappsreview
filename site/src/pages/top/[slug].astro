@@ -48,7 +48,12 @@ export function getStaticPaths() {
 }
 
 const { top, list, order } = Astro.props;
-const topAppsByKey = new Map(((top as { apps?: { slug: string }[] }).apps ?? []).map((a) => [a.slug, a]));
+const topAppsByKey = new Map((top.apps ?? []).map(a => [a.slug, a]));
+// Only date the product notes that were checked. Preserve the scoring snapshot.
+const checks = (top.apps ?? []).filter(app => app.sourceCheck);
+const checkedOn = checks.map(app => app.sourceCheck!.date).sort().at(-1);
+const recent = checks.filter(app => app.sourceCheck!.date === checkedOn);
+const modified = [top.lastUpdated, checkedOn].filter(Boolean).sort().at(-1);
 const showImportTests = top.slug === 'top-best-budgeting-apps';
 const topSources = getSources('tops', top.slug);
 
@@ -104,7 +109,7 @@ const fmtDate = (iso: string) => {
 const hero = getHeroImage('top', top.slug);
 
 const webPageJsonLd =
-  top.lastUpdated || top.datePublished
+  modified || top.datePublished
     ? {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
@@ -115,7 +120,7 @@ const webPageJsonLd =
         inLanguage: 'en',
         publisher: { '@type': 'Organization', name: SITE.name },
         ...(top.datePublished ? { datePublished: top.datePublished } : {}),
-        ...(top.lastUpdated ? { dateModified: top.lastUpdated } : {}),
+        ...(modified ? { dateModified: modified } : {}),
         ...(hero ? { image: new URL(hero.src, Astro.site).href } : {}),
       }
     : null;
@@ -278,11 +283,20 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
     <PageHero image={hero}>
       <Fragment slot="heading">
         <h1>{top.title}</h1>
-        {/* Свежесть + редакционный байлайн (YMYL): привязаны к сверке из пакета контента. */}
         {top.lastUpdated && (
           <p class="byline">
-            Last updated: <time datetime={top.lastUpdated}>{fmtDate(top.lastUpdated)}</time>
+            Scores from <time datetime={top.lastUpdated}>{fmtDate(top.lastUpdated)}</time>
             {' · '}<a href="/about/#how-curated-lists-are-built">How we rank apps</a>
+            {checkedOn && (
+              <span class="latest-check">
+                Sources checked <time datetime={checkedOn}>{fmtDate(checkedOn)}</time> for{' '}
+                {recent.map(({ slug }, index) => (
+                  <>{index > 0 && (index === recent.length - 1 ? ' and ' : ', ')}
+                    <a href={'#review-' + slug}>{list.find(app => app.slug === slug)?.name}</a>
+                  </>
+                ))}
+              </span>
+            )}
           </p>
         )}
       </Fragment>
@@ -307,6 +321,7 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
       <div class="section">
         <h2>Scores for {scoreRows.length} apps</h2>
         <p class="muted">
+          {checkedOn && <>Prices and features reflect the original ranking unless a later source check appears below.{' '}</>}
           Each factor is shown out of 10. The weighted total is out of 100. Purpose fit accounts for 40 points,
           user experience for 20, price for 15, platforms and release activity for 10 each, and privacy for 5.
           Select a bonus to see the extra features. Bonuses do not affect the total.
@@ -403,16 +418,14 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
           {cut.map((app, i) => {
             const matchedFeatures = matchedFeaturesOf(app);
             const top3Pick = Array.isArray(top.top3) ? top.top3.find((p) => p.slug === app.slug) : undefined;
-            const detail = (topAppsByKey.get(app.slug) ?? undefined) as
-              | { whyHere: string; strengths: string[]; lacked: string }
-              | undefined;
+            const detail = topAppsByKey.get(app.slug);
             // Развёрнутая карточка: гарантированно у первых трёх позиций (top3),
             // у остальных — если редактор заполнил detail в top.apps.
             const expanded = i < 3 && top3Pick ? top3Pick : detail;
             // Бейдж «Why #N» — у любой редакционной позиции с карточкой (не только у топ-3).
             const whyBadge = order && expanded ? `Why #${i + 1}` : null;
             return (
-              <li class="card app-card top-item">
+              <li class="card app-card top-item" id={'review-' + app.slug}>
                 {order && <span class="rank">{i + 1}</span>}
                 <div class="top-item-head">
                   <AppIcon app={app} size={30} />
@@ -442,9 +455,16 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
                         </ul>
                       </div>
                     )}
-                    <p class="pick-lacked">
-                      <strong>What it lacks:</strong> {expanded.lacked}
-                    </p>
+                    <p class="pick-label">What to check</p>
+                    <p class="pick-lacked">{expanded.lacked}</p>
+                    {expanded.sourceCheck && (
+                      <p class="source-check">
+                        Sources checked <time datetime={expanded.sourceCheck.date}>{fmtDate(expanded.sourceCheck.date)}</time>
+                        {expanded.sourceCheck.sources.map(({ label, url }) => (
+                          <>{' · '}<a href={url} rel="noopener" target="_blank">{label}</a></>
+                        ))}
+                      </p>
+                    )}
                   </div>
                 )}
               </li>
@@ -518,6 +538,16 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
       color: var(--muted);
       font-size: 14px;
     }
+    .latest-check { display: block; margin-top: 3px; }
+    .top-item { scroll-margin-top: 90px; }
+    .source-check {
+      margin: 12px 0 0;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .source-check a { text-decoration: underline; text-underline-offset: 3px; }
     .score-table th:not(:first-child),
     .score-table td:not(:first-child) {
       text-align: center;
@@ -639,10 +669,11 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
       padding-top: 10px;
       border-top: 1px solid var(--border);
     }
-    .app-detail .pick-strengths .pick-label {
-      margin: 0 0 4px;
+    .app-detail .pick-label {
+      margin: 12px 0 4px;
       color: var(--muted);
       font-size: 13px;
+      font-weight: 600;
     }
     .app-detail ul {
       margin: 0;
@@ -655,7 +686,7 @@ const scoreRows = tableRows.map((row) => ({ ...row, score: scoreFor(row.app) }))
     .app-detail .pick-lacked {
       color: var(--muted);
       font-size: 14px;
-      margin-bottom: 0;
+      margin: 0;
     }
 
     /* Свернутый блок «полного соответствия каталогу» (хвост за пределами order) */

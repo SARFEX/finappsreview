@@ -1,9 +1,9 @@
 {
  "slug": "top-offline-budget-trackers-freemium",
- "title": "Best Offline Budget Tracker Apps 2026: Cashew",
+ "title": "Best Offline Budget Trackers with Free Plans",
  "description": "Build a budget across currencies without a bank connection. Cashew supports custom pay cycles. How do the other free plans compare?",
  "intro": "If you get paid every two weeks, a calendar month can be an awkward budget period. Cashew lets you choose your own dates. When traveling, can you enter a purchase in euros offline and still see what remains in your home currency?\n\nThe apps here support budgets, offline use and multiple currencies. The free versions differ in what they let you sync, back up or share. Check the limits on your device before you move your records.",
- "why": "An app must let you budget offline and keep accounts in more than one currency. Reports and charts add to the purpose score. You may still need a connection for an optional bank feed, exchange rate updates or backups. Prices for Cashew, AndroMoney and Alzex Finance reflect checks against store listings and developer sites in November 2026.",
+ "why": "An app must let you budget offline and keep accounts in more than one currency. Reports and charts add to the purpose score. You may still need a connection for an optional bank feed, exchange rate updates or backups. The original price comparison used November 2026 store listings for AndroMoney and Alzex Finance.",
  "order": [
   "cashew",
   "andromoney",
@@ -19,13 +19,25 @@
  "top3": [
   {
    "slug": "cashew",
-   "whyHere": "Cashew takes the top spot on free-tier completeness: budgets with custom cycles, savings goals, subscriptions, debts and credit tracking all run without payment, the source is public under GPL-3.0, and a single install covers Android, iOS and the web. The user-experience audit confirms the reputation — fast manual entry, an honest freemium where premium stays free if you never pay, and Google sync plus CSV import that work well. Cashew Pro is listed at $11.99 a year, $1.49 month-to-month, or a one-time $19.99 lifetime unlock, and Google Play shows a 4.89 rating across 28K+ reviews. Its Pro tier stays effectively free in practice, with advanced breakdowns as the main paid extra.",
+   "whyHere": "Cashew keeps records on the device. That suits someone who wants to log spending without a connection, but it also means a lost phone can take the only copy of the budget with it.",
    "strengths": [
-    "Budget periods follow real cash flow — weekly, monthly, yearly or a custom span such as a trip — while savings goals, subscriptions, borrowed and lent money sit beside everyday spending.",
-    "Multi-currency accounts with conversion run fully offline; records stay on the device with optional Google Drive backup, and CSV or Google Sheets import brings existing history over.",
-    "The source is public under GPL-3.0 with a release in 2026; auditors confirmed fast entry, an honest freemium and a working CSV/Google Sheets import."
+    "Android users can enable automatic Google Drive backups.",
+    "The guide explains how to check the sync settings on each device."
    ],
-   "lacked": "Bank sync is absent by design — every transaction is typed in or imported — and audited user reports note the export step can freeze the app until force-close, confusing goal transfers that push balances negative, and a paywall (~$20 lifetime) on past-months budget breakdowns."
+   "lacked": "There is no automatic bank feed. Make a backup and check how to restore it before switching phones.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://play.google.com/store/apps/details?id=com.budget.tracker_app",
+      "label": "Google Play"
+     },
+     {
+      "url": "https://cashewapp.web.app/faq.html",
+      "label": "Cashew guide"
+     }
+    ]
+   }
   },
   {
    "slug": "andromoney",
@@ -53,13 +65,25 @@
  "apps": [
   {
    "slug": "cashew",
-   "whyHere": "Cashew takes the top spot on free-tier completeness: budgets with custom cycles, savings goals, subscriptions, debts and credit tracking all run without payment, the source is public under GPL-3.0, and a single install covers Android, iOS and the web. The user-experience audit confirms the reputation — fast manual entry, an honest freemium where premium stays free if you never pay, and Google sync plus CSV import that work well. Cashew Pro is listed at $11.99 a year, $1.49 month-to-month, or a one-time $19.99 lifetime unlock, and Google Play shows a 4.89 rating across 28K+ reviews. Its Pro tier stays effectively free in practice, with advanced breakdowns as the main paid extra.",
+   "whyHere": "Cashew keeps records on the device. That suits someone who wants to log spending without a connection, but it also means a lost phone can take the only copy of the budget with it.",
    "strengths": [
-    "Budget periods follow real cash flow — weekly, monthly, yearly or a custom span such as a trip — while savings goals, subscriptions, borrowed and lent money sit beside everyday spending.",
-    "Multi-currency accounts with conversion run fully offline; records stay on the device with optional Google Drive backup, and CSV or Google Sheets import brings existing history over.",
-    "The source is public under GPL-3.0 with a release in 2026; auditors confirmed fast entry, an honest freemium and a working CSV/Google Sheets import."
+    "Android users can enable automatic Google Drive backups.",
+    "The guide explains how to check the sync settings on each device."
    ],
-   "lacked": "Bank sync is absent by design — every transaction is typed in or imported — and audited user reports note the export step can freeze the app until force-close, confusing goal transfers that push balances negative, and a paywall (~$20 lifetime) on past-months budget breakdowns."
+   "lacked": "There is no automatic bank feed. Make a backup and check how to restore it before switching phones.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://play.google.com/store/apps/details?id=com.budget.tracker_app",
+      "label": "Google Play"
+     },
+     {
+      "url": "https://cashewapp.web.app/faq.html",
+      "label": "Cashew guide"
+     }
+    ]
+   }
   },
   {
    "slug": "andromoney",

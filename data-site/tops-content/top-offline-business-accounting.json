@@ -1,6 +1,6 @@
 {
  "slug": "top-offline-business-accounting",
- "title": "Best Offline Business Accounting Apps 2026",
+ "title": "Best Offline Accounting Software for Small Businesses",
  "description": "Keep your books on a local computer. Compare invoicing, financial statements and currency support in GnuCash, Manager and other desktop tools.",
  "intro": "Can you finish the month’s books when the internet is down? Try entering a supplier bill in another currency, recording a partial payment and reopening the file offline. The unpaid balance should still be there.\n\nThese accounting tools support manual transactions, multiple currencies and offline work. For a business that sends invoices or needs financial statements, compare those features separately. GnuCash covers both, while a simpler ledger may need a second program.",
  "why": "Businesses that enter most transactions by hand and want the accounting file on their own hardware rather than a rented server — that is who this page is for, and every candidate is held to that test before anything else. The v3 UX audit is what reshuffled the order this year: audited real-user experience replaced the base scores, cloud-only and end-of-life products lost their rank outright, and reliability complaints — untested updates, unreachable paid support, advertised features users cannot find — are reflected in UX audit scores. Microsoft Dynamics GP still clears the three formal tests, but no new licenses have been sold since 2025 and support ends by 2029, so it holds no rank here. Frappe Books (its Electron desktop reached end of life in October 2026) and Solar Accounts (offline use is login- and subscription-gated) were removed outright. onbalance is the freelancer pick: it passes the formal gate with the strongest mobile experience here, but with no invoicing, financial statements or reports its purpose fit is narrower, so its Total places it below the full desktop ledgers; its entry says so plainly.",
@@ -18,13 +18,21 @@
  "top3": [
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash is the most consistent offline pick across expert roundups and r/Bookkeeping threads: free GPL double-entry accounting, published since 1998 and actively maintained (release 5.17 is the current download), running fully offline on Windows, macOS and Linux with no account, no ads and no upsells. The audit confirms what long-term users report — the double-entry core is called near-flawless, and people describe replacing paid QuickBooks and Sage with it and staying for years. Small-business coverage runs end-to-end: invoicing, journal entries, statement reconciliation, budgets, investment portfolios, native multi-currency and the standard financial statements.",
+   "whyHere": "GnuCash keeps invoices, supplier bills and the general ledger in the same desktop file. If a customer pays two invoices with one deposit, you can split the entry and reconcile the deposit against your statement.",
    "strengths": [
-    "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
-    "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
-    "End-to-end small-business coverage: invoicing, reconciliation, budgets, investment tracking and native multi-currency"
+    "Customer and vendor records link bills and payments to the right account.",
+    "A profit and loss report draws on the entries you already made."
    ],
-   "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
+   "lacked": "You need to understand double-entry bookkeeping. Check that your bank offers a compatible statement format before relying on file imports.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gnucash.org/features.phtml",
+      "label": "GnuCash features"
+     }
+    ]
+   }
   },
   {
    "slug": "blueseer",
@@ -38,25 +46,49 @@
   },
   {
    "slug": "manager",
-   "whyHere": "Manager is the free desktop ledger bookkeepers confirm running many clients on: sales and purchase invoices, journal entries, payroll pages, multi-currency accounts with exchange-rate tables and the standard financial statements on Windows, macOS and Linux, with no time, usage or ad limits. Its Total sits below GnuCash and Blueseer on price and UX factors. The self-hosted Server edition is free as well since late 2026 (source under FSL-1.1-Apache-2.0, release 26.11.5), and the only paid path left is the optional cloud at a flat $59/month for unlimited users and businesses. What pulls it down: updates ship untested and have broken reports and workflows, the UI is non-intuitive with redundant steps and a steep learning curve, and closed source disqualifies it for some users.",
+   "whyHere": "Manager gives you a choice between bookkeeping on one computer and a shared set of books. The Desktop edition works offline. If you add staff, you can move to a server you run yourself or pay for hosting.",
    "strengths": [
-    "Free desktop with no time, usage or ad limits on Windows, macOS and Linux; bookkeepers confirm running many clients on it",
-    "Full small-business cycle: invoicing, journal entries, payroll pages, multi-currency with exchange-rate tables, standard statements",
-    "Free self-hosted Server edition since late 2026 (FSL-1.1-Apache-2.0); the only paid path is cloud at a flat $59/month for unlimited users and businesses"
+    "The free Desktop edition includes invoicing, inventory and reports.",
+    "Manager Cloud lists $59 per month for unlimited users and businesses after a 14-day trial."
    ],
-   "lacked": "Updates ship untested and have broken submitted reports with no acknowledgement or diffs from the developer, and the UI demands patience with redundant steps and a steep learning curve."
+   "lacked": "Running the Server edition without monthly fees means taking responsibility for setup, maintenance and backups.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.manager.io",
+      "label": "Manager Desktop"
+     },
+     {
+      "url": "https://www.manager.io/server-edition/",
+      "label": "Server edition"
+     },
+     {
+      "url": "https://www.manager.cloud/",
+      "label": "Manager Cloud"
+     }
+    ]
+   }
   }
  ],
  "apps": [
   {
    "slug": "gnucash",
-   "whyHere": "GnuCash is the most consistent offline pick across expert roundups and r/Bookkeeping threads: free GPL double-entry accounting, published since 1998 and actively maintained (release 5.17 is the current download), running fully offline on Windows, macOS and Linux with no account, no ads and no upsells. The audit confirms what long-term users report — the double-entry core is called near-flawless, and people describe replacing paid QuickBooks and Sage with it and staying for years. Small-business coverage runs end-to-end: invoicing, journal entries, statement reconciliation, budgets, investment portfolios, native multi-currency and the standard financial statements.",
+   "whyHere": "GnuCash keeps invoices, supplier bills and the general ledger in the same desktop file. If a customer pays two invoices with one deposit, you can split the entry and reconcile the deposit against your statement.",
    "strengths": [
-    "Free under the GNU GPL with no accounts or upsells; runs fully offline on Windows, macOS and Linux, with release 5.17 as the current download",
-    "Double-entry core called near-flawless by audited users, with reports of replacing paid QuickBooks and Sage",
-    "End-to-end small-business coverage: invoicing, reconciliation, budgets, investment tracking and native multi-currency"
+    "Customer and vendor records link bills and payments to the right account.",
+    "A profit and loss report draws on the entries you already made."
    ],
-   "lacked": "Bank sync fails for many users who end up downloading statements by hand, the Android companion is rough with broken import and wrong export signs, and there are no classes or cost centers and no bulk editing."
+   "lacked": "You need to understand double-entry bookkeeping. Check that your bank offers a compatible statement format before relying on file imports.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gnucash.org/features.phtml",
+      "label": "GnuCash features"
+     }
+    ]
+   }
   },
   {
    "slug": "blueseer",
@@ -70,13 +102,29 @@
   },
   {
    "slug": "manager",
-   "whyHere": "Manager is the free desktop ledger bookkeepers confirm running many clients on: sales and purchase invoices, journal entries, payroll pages, multi-currency accounts with exchange-rate tables and the standard financial statements on Windows, macOS and Linux, with no time, usage or ad limits. Its Total sits below GnuCash and Blueseer on price and UX factors. The self-hosted Server edition is free as well since late 2026 (source under FSL-1.1-Apache-2.0, release 26.11.5), and the only paid path left is the optional cloud at a flat $59/month for unlimited users and businesses. What pulls it down: updates ship untested and have broken reports and workflows, the UI is non-intuitive with redundant steps and a steep learning curve, and closed source disqualifies it for some users.",
+   "whyHere": "Manager gives you a choice between bookkeeping on one computer and a shared set of books. The Desktop edition works offline. If you add staff, you can move to a server you run yourself or pay for hosting.",
    "strengths": [
-    "Free desktop with no time, usage or ad limits on Windows, macOS and Linux; bookkeepers confirm running many clients on it",
-    "Full small-business cycle: invoicing, journal entries, payroll pages, multi-currency with exchange-rate tables, standard statements",
-    "Free self-hosted Server edition since late 2026 (FSL-1.1-Apache-2.0); the only paid path is cloud at a flat $59/month for unlimited users and businesses"
+    "The free Desktop edition includes invoicing, inventory and reports.",
+    "Manager Cloud lists $59 per month for unlimited users and businesses after a 14-day trial."
    ],
-   "lacked": "Updates ship untested and have broken submitted reports with no acknowledgement or diffs from the developer, and the UI demands patience with redundant steps and a steep learning curve."
+   "lacked": "Running the Server edition without monthly fees means taking responsibility for setup, maintenance and backups.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.manager.io",
+      "label": "Manager Desktop"
+     },
+     {
+      "url": "https://www.manager.io/server-edition/",
+      "label": "Server edition"
+     },
+     {
+      "url": "https://www.manager.cloud/",
+      "label": "Manager Cloud"
+     }
+    ]
+   }
   },
   {
    "slug": "accountedge",

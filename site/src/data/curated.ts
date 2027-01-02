@@ -38,6 +38,14 @@ export interface TopCriteria {
   category?: string;
 }
 
+export interface RankedApp {
+  slug: string;
+  whyHere: string;
+  strengths: string[];
+  lacked: string;
+  sourceCheck?: { date: string; sources: { label: string; url: string }[] };
+}
+
 export interface TopEntry {
   slug: string;
   title: string;
@@ -53,16 +61,15 @@ export interface TopEntry {
   intro?: string;
   // Развёрнутые карточки «Top 3 picks»: whyHere — зачем приложение в топе,
   // strengths — сильные стороны, lacked — чего не хватает.
-  top3?: { slug: string; whyHere: string; strengths: string[]; lacked: string }[];
+  top3?: RankedApp[];
   // Блок FAQ внизу страницы + JSON-LD FAQPage в head.
   faq?: { q: string; a: string }[];
   // Развёрнутые карточки для приложений из order вне Top 3 (позиции 4+) и для
   // помеченных «вне формальных критериев». Тот же формат, что у top3.
-  apps?: { slug: string; whyHere: string; strengths: string[]; lacked: string }[];
+  apps?: RankedApp[];
   // Соседние топы для блока «Related tops» (внутренняя перелинковка кластера /top/).
   relatedTops?: { slug: string; note?: string }[];
-  // Свежесть (YMYL): дата последней сверки фактов и первая публикация, ISO YYYY-MM-DD.
-  // lastUpdated выводится под H1 («Last updated: …») и уходит в dateModified JSON-LD.
+  // Date of the ranking snapshot. Individual source checks do not recalculate scores.
   lastUpdated?: string;
   datePublished?: string;
 }

@@ -1,8 +1,8 @@
 {
  "slug": "top-best-corporate-finance-tools",
- "title": "Best Corporate Finance Tools 2026",
+ "title": "Best Corporate Finance Software for Planning and Forecasting",
  "description": "Compare budgeting, bank reconciliation and financial reporting across business units. See where a finance team may need extra modules.",
- "intro": "Closing a month across two currencies takes more than adding figures from two ledgers. A finance team needs to reconcile bank balances, account for exchange differences and trace a figure in the consolidated report back to its source.\n\nThe software below covers financial statements, budgets, cash forecasts, tax estimates, bank reconciliation and multiple currencies. Ask which modules a quote includes. The first three vendor comparisons reflect November 2026 pricing and feature information.",
+ "intro": "Closing a month across two currencies takes more than adding figures from two ledgers. A finance team needs to reconcile bank balances, account for exchange differences and trace a figure in the consolidated report back to its source.\n\nThe software below covers financial statements, budgets, cash forecasts, tax estimates, bank reconciliation and multiple currencies. Ask which modules a quote includes.",
  "why": "The v3 weights set the ranking: purpose fit for corporate finance work is scored out of 40, platforms out of 10, price transparency out of 15, release liveness out of 10 and privacy out of 5; the final 20 points come from a UX factor measured in real-user audits in place of the baseline, and vendor 'best of' lists are kept out of the score. Jedox leads by Total on full criteria coverage, the widest platform reach and a strong modelling engine; Workday Financial Management follows as the ERP core with full purpose fit and the strongest audited ERP-suite UX. SAP S/4HANA stays unranked — implementations run into the millions with consulting dwarfing license fees — and six-figure, consultant-heavy planning platforms (Anaplan) and Excel-bound planners with scaling complaints (Vena) fell below the cut.",
  "order": [
   "jedox",
@@ -19,13 +19,21 @@
  "top3": [
   {
    "slug": "jedox",
-   "whyHere": "Jedox leads by Total with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence is reflected in its UX score: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "whyHere": "Jedox suits finance teams that plan in Excel and need a shared model for several departments. A useful trial is to change a sales assumption and see which forecasts update without copying worksheets.",
    "strengths": [
-    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
-    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
-    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+    "The Excel 365 add-in lets people work through a familiar interface.",
+    "Scenario modeling lets a team compare several sets of assumptions."
    ],
-   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
+   "lacked": "An Excel interface still needs a working data model. Test refresh times with a full reporting period and check who can edit each assumption.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.jedox.com",
+      "label": "Jedox platform"
+     }
+    ]
+   }
   },
   {
    "slug": "workday-financial-management",
@@ -52,13 +60,21 @@
  "apps": [
   {
    "slug": "jedox",
-   "whyHere": "Jedox leads by Total with the widest platform coverage in the pool — web, Windows, iOS and Android — built on its own multidimensional in-memory database for budgets, forecasts, scenarios and reporting. Auditors credit a strong modelling engine, strongest in consolidations, with support and training generally praised (12/20). Usability evidence is reflected in its UX score: users report slow speeds and crashes on large datasets, a huge learning curve with reporting needing technical skills, and complex, unintuitive security setup.",
+   "whyHere": "Jedox suits finance teams that plan in Excel and need a shared model for several departments. A useful trial is to change a sales assumption and see which forecasts update without copying worksheets.",
    "strengths": [
-    "Strong modelling engine, strongest in consolidations, per auditors; support and training generally praised",
-    "Widest platform coverage in the ranking: web, Windows, iOS and Android; current 2026 release",
-    "Own multidimensional in-memory database for budgets, forecasts, scenarios and reporting; starting packages from ~$160/month per catalogs"
+    "The Excel 365 add-in lets people work through a familiar interface.",
+    "Scenario modeling lets a team compare several sets of assumptions."
    ],
-   "lacked": "Users report slow speeds and crashes on large datasets, a huge learning curve where reporting needs technical skills, complex and unintuitive security setup."
+   "lacked": "An Excel interface still needs a working data model. Test refresh times with a full reporting period and check who can edit each assumption.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.jedox.com",
+      "label": "Jedox platform"
+     }
+    ]
+   }
   },
   {
    "slug": "workday-financial-management",

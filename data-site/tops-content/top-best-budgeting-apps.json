@@ -1,6 +1,6 @@
 {
  "slug": "top-best-budgeting-apps",
- "title": "Best Budgeting Apps 2026",
+ "title": "Best Budgeting Apps for Planning Monthly Spending",
  "description": "Compare manual entry, bank sync and savings goals. In our import tests, three apps counted the same statement twice.",
  "intro": "Start with the way you want to enter spending. You can type amounts yourself, upload a statement or connect a bank. A free app can still cost money if you choose a paid bank feed. Check whether the app supports your bank, file format and devices before switching.\n\nEvery ranked app supports budgeting and expense tracking. Goals and reports earn extra purpose points. We also score cost, platform coverage, user experience, maintenance and privacy. The table shows where each app gains or loses ground.",
  "why": "An app has to support budgets and expense tracking to qualify. Goals and reports can raise its score. We tested statement imports separately so you can check how an app handles duplicate transactions before moving your budget.",
@@ -26,14 +26,25 @@
  "top3": [
   {
    "slug": "actual-budget",
-   "whyHere": "Actual Budget lets you fill envelopes and reconcile a statement on one computer without paying for a subscription. In [our import tests](/app/actual-budget/#import-tests), a four-row CSV left the balance $100 too high until we mapped the debit and credit columns separately. Its free software and local storage help it earn full points for price and privacy.",
+   "whyHere": "Actual Budget lets you assign money to envelopes and track spending locally. You can decide separately whether to share a budget across devices or download transactions from a bank.",
    "strengths": [
-    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
-    "Local storage and optional end-to-end encryption for synced budget files",
-    "Import CSV, OFX, QFX, QIF or CAMT files without sharing bank credentials",
-    "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
+    "Device sync keeps copies of the same budget in step through an Actual server.",
+    "With the bank connection set up, you can fetch transactions manually or enable automatic downloads."
    ],
-   "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens. For example, SimpleFIN Bridge in North America costs $15 a year plus applicable tax."
+   "lacked": "Bank sync requires a server and provider credentials. Budget encryption does not cover the bank sync tokens stored on the server.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://actualbudget.org",
+      "label": "Actual Budget"
+     },
+     {
+      "url": "https://actualbudget.org/docs/advanced/bank-sync/",
+      "label": "Bank sync documentation"
+     }
+    ]
+   }
   },
   {
    "slug": "cashew",
@@ -57,14 +68,25 @@
  "apps": [
   {
    "slug": "actual-budget",
-   "whyHere": "Actual Budget lets you fill envelopes and reconcile a statement on one computer without paying for a subscription. In [our import tests](/app/actual-budget/#import-tests), a four-row CSV left the balance $100 too high until we mapped the debit and credit columns separately. Its free software and local storage help it earn full points for price and privacy.",
+   "whyHere": "Actual Budget lets you assign money to envelopes and track spending locally. You can decide separately whether to share a budget across devices or download transactions from a bank.",
    "strengths": [
-    "Free envelope budgeting on one device, with optional hosting and bank feed costs",
-    "Local storage and optional end-to-end encryption for synced budget files",
-    "Import CSV, OFX, QFX, QIF or CAMT files without sharing bank credentials",
-    "Web app plus Windows, macOS and Linux desktop builds, with offline mode, bank reconciliation, reports and shared access"
+    "Device sync keeps copies of the same budget in step through an Actual server.",
+    "With the bank connection set up, you can fetch transactions manually or enable automatic downloads."
    ],
-   "lacked": "Bank feeds require provider setup and may involve fees. GoCardless Bank Account Data is closed to new sign-ups. End-to-end encryption for the budget does not cover bank sync tokens. For example, SimpleFIN Bridge in North America costs $15 a year plus applicable tax."
+   "lacked": "Bank sync requires a server and provider credentials. Budget encryption does not cover the bank sync tokens stored on the server.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://actualbudget.org",
+      "label": "Actual Budget"
+     },
+     {
+      "url": "https://actualbudget.org/docs/advanced/bank-sync/",
+      "label": "Bank sync documentation"
+     }
+    ]
+   }
   },
   {
    "slug": "cashew",

@@ -1,8 +1,8 @@
 {
  "slug": "top-subscription-trackers-offline",
- "title": "Best Offline Subscription Trackers 2026: Bills io",
+ "title": "Best Subscription Trackers for Offline Bill Reminders",
  "description": "An annual renewal can slip past a monthly budget. These trackers work offline and let you list recurring charges without linking a bank.",
- "intro": "A $120 annual subscription costs $10 a month on average, but the full $120 leaves your account on renewal day. Look for a tracker that shows the next payment date alongside monthly spending.\n\nThese apps let you keep a subscription list offline. Before entering every renewal, try setting a reminder for the last day you can cancel. The plan and platform details reflect November 2026 listings, and some free editions limit the number of subscriptions.",
+ "intro": "A $120 annual subscription costs $10 a month on average, but the full $120 leaves your account on renewal day. Look for a tracker that shows the next payment date alongside monthly spending.\n\nThese apps let you keep a subscription list offline. Before entering every renewal, try setting a reminder for the last day you can cancel. Some free editions cap the number of subscriptions you can track.",
  "why": "The criteria are untouched: a freemium personal-finance app qualifies only when its card lists subscription tracking and offline mode together, and that filter leaves exactly the fifteen apps ranked here. The same filter explains the absences: TrackMySubs, Subtracker and Chronicle have no offline mode on their cards, Fudget, Money Flow and Moon Invoice don't track subscriptions, the self-hosted Wallos costs nothing at all and so sits outside the freemium set, and Orbit's pricing is unknown. Inside the set, the v3 Total decides: fit for the job weighs up to 40 points, with platform coverage, honest pricing, liveness and privacy behind it, and the audited UX score replaces the base estimate. Bills io, Outflow and Subsee lead by Total; Cashew carries the pool's best confirmed experience (15/20) but a narrower purpose fit here because it lacks the bill-reminder depth feature, and Bobby sits in the tail on audit evidence that its reminders kept missing — paying Pro users included — until a December 2025 patch took aim at consistency. PayClear — third place in the previous ranking — is excluded outright: embedded AdMob ad SDKs and a Google Play data-safety disclosure of financial-information collection contradict its 'private/offline' pitch, a direct mismatch with this page's purpose. SubFind was removed after its privacy policy showed statements are uploaded to a server and passed to Google Gemini, and Subtrack and Recur fell on broken mandatory features.",
  "order": [
   "bills-io",
@@ -24,13 +24,25 @@
  "top3": [
   {
    "slug": "bills-io",
-   "whyHere": "Bills io has genuinely positive store feedback: its App Store listing holds 4.7 across 34 ratings, and reviewers call it easy to use and single out the tags ('I especially love the tags!'). The listing confirms the privacy design: no bank connection, data synced through iCloud with the claim that your financial data never touches the developer's servers, and payment reminders handled locally on the device. Every bill is entered by hand and shown on a calendar a month ahead, with shared groups covering households and a free Personal tier with no paywalls on the essentials. The Premium ladder — $0.99/month, $9.99/year or a $39.99 lifetime — is confirmed on the store listing itself.",
+   "whyHere": "Bills io lets you enter renewal dates yourself and receive reminders without connecting a bank. The Apple app and the shared web service publish different prices, which matters if a partner also needs access.",
    "strengths": [
-    "App Store users confirm the pitch: 4.7 across 34 ratings, praise for the tags and 'really easy to use'",
-    "No bank connection; reminders fire locally and data syncs via iCloud, with no developer servers in the middle",
-    "Store-confirmed Premium ladder — $0.99/month, $9.99/year or a one-time $39.99 — over a free Personal tier"
+    "The Apple app syncs through iCloud. US in-app purchases include $0.99 monthly, $9.99 annually and $39.99 lifetime options.",
+    "The web service offers free personal tracking and charges $2.99 a month or $29 a year per shared group."
    ],
-   "lacked": "The user base is tiny (34 ratings), so long-term reliability is unproven, and the company's web product prices households separately at $6.99 per group per month — a different, costlier model than the phone app's ladder."
+   "lacked": "Marking a bill paid records the payment only. You still have to pay the merchant and update the amount when a subscription changes.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://apps.apple.com/us/app/bills-io-subscription-tracker/id1499730119",
+      "label": "US App Store"
+     },
+     {
+      "url": "https://billsio.com/#pricing",
+      "label": "Bills io web pricing"
+     }
+    ]
+   }
   },
   {
    "slug": "outflow",
@@ -56,13 +68,25 @@
  "apps": [
   {
    "slug": "bills-io",
-   "whyHere": "Bills io has genuinely positive store feedback: its App Store listing holds 4.7 across 34 ratings, and reviewers call it easy to use and single out the tags ('I especially love the tags!'). The listing confirms the privacy design: no bank connection, data synced through iCloud with the claim that your financial data never touches the developer's servers, and payment reminders handled locally on the device. Every bill is entered by hand and shown on a calendar a month ahead, with shared groups covering households and a free Personal tier with no paywalls on the essentials. The Premium ladder — $0.99/month, $9.99/year or a $39.99 lifetime — is confirmed on the store listing itself.",
+   "whyHere": "Bills io lets you enter renewal dates yourself and receive reminders without connecting a bank. The Apple app and the shared web service publish different prices, which matters if a partner also needs access.",
    "strengths": [
-    "App Store users confirm the pitch: 4.7 across 34 ratings, praise for the tags and 'really easy to use'",
-    "No bank connection; reminders fire locally and data syncs via iCloud, with no developer servers in the middle",
-    "Store-confirmed Premium ladder — $0.99/month, $9.99/year or a one-time $39.99 — over a free Personal tier"
+    "The Apple app syncs through iCloud. US in-app purchases include $0.99 monthly, $9.99 annually and $39.99 lifetime options.",
+    "The web service offers free personal tracking and charges $2.99 a month or $29 a year per shared group."
    ],
-   "lacked": "The user base is tiny (34 ratings), so long-term reliability is unproven, and the company's web product prices households separately at $6.99 per group per month — a different, costlier model than the phone app's ladder."
+   "lacked": "Marking a bill paid records the payment only. You still have to pay the merchant and update the amount when a subscription changes.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://apps.apple.com/us/app/bills-io-subscription-tracker/id1499730119",
+      "label": "US App Store"
+     },
+     {
+      "url": "https://billsio.com/#pricing",
+      "label": "Bills io web pricing"
+     }
+    ]
+   }
   },
   {
    "slug": "outflow",

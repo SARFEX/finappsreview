@@ -1,6 +1,6 @@
 {
  "slug": "top-best-mobile-finance-apps",
- "title": "Best Mobile Finance Apps 2026",
+ "title": "Best Mobile Finance Apps for Tracking Everyday Spending",
  "description": "Record cash purchases and income on your phone. The list covers manual entry on iOS or Android, with options for travel and forecasting.",
  "intro": "How many steps does it take to record a cash purchase before you leave the store? Try entering the amount, choosing the account and correcting a mistake on your phone. A desktop app with a mobile companion may split those tasks between devices.\n\nThe ranked apps support manual income and expense entries on iOS, Android or both. Check your phone’s version for offline use, foreign currencies and forecasts. A high platform score tells you how many systems the app supports.",
  "order": [
@@ -18,13 +18,25 @@
  "top3": [
   {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex leads on breadth: a free open-source tracker with income and expense entry, budgets, reports and mobile apps beside the desktop versions. Its purpose fit is narrower than the forecast-first picks because cash-flow projection is missing, but platform reach and a strong audit keep it first.",
+   "whyHere": "Money Manager Ex has separate Android and iOS projects built around the desktop database format. That is useful if you record purchases on a phone and review the accounts on a computer.",
    "strengths": [
-    "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
-    "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
-    "Users keep recommending it as the free alternative to paid tools (r/actualbudgeting, 2025)"
+    "Android offers database synchronization through cloud services.",
+    "The iOS project documents local storage and support for encrypted MMEX databases."
    ],
-   "lacked": "Development moves slowly and the interface adds clicks to common actions; on Android the cash-flow report only runs across all accounts rather than a selected one."
+   "lacked": "Features and distribution differ between the mobile projects. Check availability in your store and try opening a backup copy of your database before switching devices.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://android.moneymanagerex.org/",
+      "label": "Android project"
+     },
+     {
+      "url": "https://moneymanagerex.org/mmex-ios/",
+      "label": "iOS project"
+     }
+    ]
+   }
   },
   {
    "slug": "onbalance",
@@ -50,13 +62,25 @@
  "apps": [
   {
    "slug": "money-manager-ex",
-   "whyHere": "Money Manager Ex leads on breadth: a free open-source tracker with income and expense entry, budgets, reports and mobile apps beside the desktop versions. Its purpose fit is narrower than the forecast-first picks because cash-flow projection is missing, but platform reach and a strong audit keep it first.",
+   "whyHere": "Money Manager Ex has separate Android and iOS projects built around the desktop database format. That is useful if you record purchases on a phone and review the accounts on a computer.",
    "strengths": [
-    "Free open source with no ads; builds for Windows, macOS and Linux plus Android and iOS apps",
-    "Stock and fixed-asset tracking and net worth alongside budgets, recurring transactions and budget-versus-actual reports",
-    "Users keep recommending it as the free alternative to paid tools (r/actualbudgeting, 2025)"
+    "Android offers database synchronization through cloud services.",
+    "The iOS project documents local storage and support for encrypted MMEX databases."
    ],
-   "lacked": "Development moves slowly and the interface adds clicks to common actions; on Android the cash-flow report only runs across all accounts rather than a selected one."
+   "lacked": "Features and distribution differ between the mobile projects. Check availability in your store and try opening a backup copy of your database before switching devices.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://android.moneymanagerex.org/",
+      "label": "Android project"
+     },
+     {
+      "url": "https://moneymanagerex.org/mmex-ios/",
+      "label": "iOS project"
+     }
+    ]
+   }
   },
   {
    "slug": "onbalance",

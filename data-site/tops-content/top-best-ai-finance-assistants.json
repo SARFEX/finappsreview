@@ -1,8 +1,8 @@
 {
  "slug": "top-best-ai-finance-assistants",
- "title": "Best AI Finance Assistants 2026",
+ "title": "Best AI Finance Assistants for Tracking Spending",
  "description": "Can a chatbot tell a refund from income? Look at the tasks finance assistants handle and the errors users report in their budgets.",
- "intro": "Ask a finance assistant how much you spent on groceries after a refund. With purchases of $60 and $25 and a $10 refund, the net cost is $75. A tool that records the refund as income can give you a plausible but wrong spending total.\n\nThe comparisons cover transaction cleanup, budget questions and errors users have reported. Look for a way to inspect the transactions behind an answer and undo a change. The price notes reflect November 2026 vendor listings.",
+ "intro": "Ask a finance assistant how much you spent on groceries after a refund. With purchases of $60 and $25 and a $10 refund, the net cost is $75. A tool that records the refund as income can give you a plausible but wrong spending total.\n\nThe comparisons cover transaction cleanup, budget questions and errors users have reported. Look for a way to inspect the transactions behind an answer and undo a change.",
  "why": "Kebo leads the Total ranking, Copilot Money follows with the strongest audited AI reception — its Money Assistant reached general availability with positive reception — and Hunter Vault is third; Balance Pro ranks fourth, its unproven usability capping the score, while Fina's AskFina answers questions over your data, Monarch's AI Assistant explains spending, cash flow and net worth, and Finny's hands-free logging is confirmed effortless by its users. Assistants with confirmed wrong advice or balance-draining charge reports were removed outright, and documented failures are reflected in UX scores and 'lacked' notes. External 'best AI' roundups were consulted but kept out of the score, because many are published by the AI apps themselves.",
  "order": [
   "kebo",
@@ -19,13 +19,25 @@
  "top3": [
   {
    "slug": "kebo",
-   "whyHere": "Kebo leads the ranking as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. Its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
+   "whyHere": "KeboWise answers questions about your spending. Kebo also lets you export the underlying entries, which makes it possible to check an answer against the transactions for the same dates.",
    "strengths": [
-    "Open source under Apache-2.0 with a reported 200k+ users in Latin America; all accounts — cash, cards, bank — in one register with real-time budget progress",
-    "KeboWise AI explains your spending; interface in Spanish, English and Portuguese on iOS and Android",
-    "Free download with Kebo Plus at €3.99/month or €34.99/year (7 days free) and regional pricing, e.g. ~14,500 COP/month in Colombia"
+    "You can export a selected period as CSV, Excel or PDF.",
+    "The interface supports Spanish, English and Portuguese."
    ],
-   "lacked": "The audit found KeboWise AI reportedly confuses income with expenses and produces wrong figures, so verify its numbers; the AI explains spending instead of planning it — no net worth, investment or goals features are on the card — and the 4.6 App Store rating carries no published count."
+   "lacked": "A transfer classified as income can distort a summary. Reconcile unusual answers with your account records before using them to plan spending.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://kebo.app",
+      "label": "Kebo features"
+     },
+     {
+      "url": "https://github.com/kebo-ai/kebo",
+      "label": "Kebo source code"
+     }
+    ]
+   }
   },
   {
    "slug": "copilot-money",
@@ -52,13 +64,25 @@
  "apps": [
   {
    "slug": "kebo",
-   "whyHere": "Kebo leads the ranking as the open-source regional pick: an Apache-2.0 app for Latin America that keeps cash, card and bank accounts in one register, builds budgets with real-time progress and explains spending through KeboWise AI, on iOS and Android in Spanish, English and Portuguese. The audit confirms it is practical and easy for daily expense control, with Spanish-speaking users reporting better finances and a reported 200k+ users across the region. Its AI is an explainer rather than a planner — and the audit caught KeboWise AI confusing income with expenses, so its figures need checking.",
+   "whyHere": "KeboWise answers questions about your spending. Kebo also lets you export the underlying entries, which makes it possible to check an answer against the transactions for the same dates.",
    "strengths": [
-    "Open source under Apache-2.0 with a reported 200k+ users in Latin America; all accounts — cash, cards, bank — in one register with real-time budget progress",
-    "KeboWise AI explains your spending; interface in Spanish, English and Portuguese on iOS and Android",
-    "Free download with Kebo Plus at €3.99/month or €34.99/year (7 days free) and regional pricing, e.g. ~14,500 COP/month in Colombia"
+    "You can export a selected period as CSV, Excel or PDF.",
+    "The interface supports Spanish, English and Portuguese."
    ],
-   "lacked": "The audit found KeboWise AI reportedly confuses income with expenses and produces wrong figures, so verify its numbers; the AI explains spending instead of planning it — no net worth, investment or goals features are on the card — and the 4.6 App Store rating carries no published count."
+   "lacked": "A transfer classified as income can distort a summary. Reconcile unusual answers with your account records before using them to plan spending.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://kebo.app",
+      "label": "Kebo features"
+     },
+     {
+      "url": "https://github.com/kebo-ai/kebo",
+      "label": "Kebo source code"
+     }
+    ]
+   }
   },
   {
    "slug": "copilot-money",
@@ -121,13 +145,21 @@
   },
   {
    "slug": "rocket-money",
-   "whyHere": "Rocket Money is the scale pick: more than 10 million users, a 4.5 Google Play rating from 141,000 ratings, AI-assisted bill negotiation and Rowan, a text-message AI assistant built on Anthropic models that watches your accounts, warns about upcoming bills and can cancel subscriptions after your go-ahead — locked in the $15/month Premium+ tier. The audit concedes the core works — even skeptics admit it finds recurring charges well, and negotiation lowered internet bills and freed money for debt for some users. Its red flags are reflected in its UX score: the advertised one-tap cancellation sits behind the Premium paywall, it shows subscriptions that do not exist, the Premium fee is pulled via the same authorization used to view accounts, and Reddit threads carry scam claims and stop-using warnings.",
+   "whyHere": "Rocket Money puts its Rowan assistant on Premium+. Check whether you need the assistant or simply want reminders for the subscriptions the app detects.",
    "strengths": [
-    "Finds recurring charges reliably — even the audit's skeptics concede it; bill negotiation saved real money for some users",
-    "Massive adoption: 10M+ users and a 4.5 rating from 141,000 Google Play ratings",
-    "Free core with pay-what-you-want Premium pricing; bill negotiation charges a commission only on savings"
+    "The free plan includes subscription tracking, bill reminders and spending reviews.",
+    "Premium+ includes Rowan and bill negotiation for $15 per month plus tax."
    ],
-   "lacked": "The advertised one-tap cancellation is locked behind Premium, users report phantom subscriptions that waste their time, the fee is charged through the same authorization used to view accounts, and multiple Reddit threads carry scam claims and stop-using warnings — red flags reflected in its UX score."
+   "lacked": "Premium+ is billed monthly. New negotiations have no additional success fee under the terms effective November 2, 2026. Older requests can still carry one.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost",
+      "label": "Rocket Money membership terms"
+     }
+    ]
+   }
   },
   {
    "slug": "fina",
@@ -165,7 +197,7 @@
   },
   {
    "q": "How much do AI finance assistants cost?",
-   "a": "The spread is wide: Finny Pro is $3.49/month or $24.99/year, Kebo Plus is €3.99/month or €34.99/year, Fina Premium is about $12/month or $99/year, Copilot Money is $18/month or a promotional $109/year, MoneyWiz Premium is $59.99/year, and Monarch runs about $99.99/year after its intro offer. Rocket Money's Rowan assistant sits in Premium+ at $15/month, and its bill negotiation takes a commission on savings. One-off prices are the safest bet in this niche: the subscription picks carry the audit's priciest complaints."
+   "a": "Check which plan actually includes the assistant. Rocket Money lists Rowan on Premium+ at $15 per month plus tax. The same plan covers new bill negotiations without an extra success fee. Copilot Money lists $18 per month or a promotional $109 per year. Compare the renewal price and billing period before you choose a plan."
   },
   {
    "q": "Is the AI in these apps real or just marketing?",

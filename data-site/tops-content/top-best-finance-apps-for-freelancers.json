@@ -1,6 +1,6 @@
 {
  "slug": "top-best-finance-apps-for-freelancers",
- "title": "Best Finance Apps for Freelancers 2026",
+ "title": "Best Finance Apps for Freelancers with Irregular Income",
  "description": "Track project costs and irregular income. See which apps also issue invoices, record client payments or estimate taxes.",
  "intro": "A freelancer can finish a project in March, invoice in April and receive payment in May. A useful tracker lets you record what you spent on the work and match the payment to the client when it arrives.\n\nEvery app below supports income tracking, expense tracking and manual entry. Check the individual profiles if you also need invoicing, tax estimates or payments in several currencies.",
  "order": [
@@ -24,14 +24,25 @@
  "top3": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising.",
+   "whyHere": "onbalance lets you separate project costs from day-to-day spending. If a client pays late, the projected balance helps you see which expenses fall due before the money arrives.",
    "strengths": [
-    "Core criteria fully covered: manual income and expense entry in one ledger, usable from the first launch without importing anything",
-    "Depth signals beyond the core: multi-currency accounts including crypto, offline mode, and a future-balance forecast built from recurring bills",
-    "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member"
+    "You can organize transactions by project, category and account.",
+    "The app supports several currencies, which helps when clients pay in a currency different from your own."
    ],
-   "lacked": "You need a separate tool for invoices and client payments. There is no bank feed or web interface. In September 2026 the developer confirmed a text export and said it was not CSV."
+   "lacked": "You need another tool to send invoices or collect payments. There is no bank feed, so you need to record the date the client actually pays.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://onbalance.app",
+      "label": "onbalance features"
+     },
+     {
+      "url": "https://apps.apple.com/us/app/onbalance-cash-flow-tracker/id6748141364",
+      "label": "US App Store"
+     }
+    ]
+   }
   },
   {
    "slug": "hledger",
@@ -58,14 +69,25 @@
  "apps": [
   {
    "slug": "onbalance",
-   "whyHere": "onbalance takes first place on the tie-break: its Total equals hledger's and the real-user UX audit scores it 13 against 11. The core criteria are covered by design — manual income and expense entry in one ledger — while the depth column adds multi-currency accounts including crypto, offline mode with on-device end-to-end encryption, and a cash-flow forecast from recurring bills that flags shortfalls before they hit. It is free with no in-app purchases and no advertising.",
+   "whyHere": "onbalance lets you separate project costs from day-to-day spending. If a client pays late, the projected balance helps you see which expenses fall due before the money arrives.",
    "strengths": [
-    "Core criteria fully covered: manual income and expense entry in one ledger, usable from the first launch without importing anything",
-    "Depth signals beyond the core: multi-currency accounts including crypto, offline mode, and a future-balance forecast built from recurring bills",
-    "Free with no in-app purchases and no advertising, per both store listings and the site's own free-forever FAQ",
-    "Organization invite links let several people share one ledger, and end-to-end encryption is preserved for every member"
+    "You can organize transactions by project, category and account.",
+    "The app supports several currencies, which helps when clients pay in a currency different from your own."
    ],
-   "lacked": "You need a separate tool for invoices and client payments. There is no bank feed or web interface. In September 2026 the developer confirmed a text export and said it was not CSV."
+   "lacked": "You need another tool to send invoices or collect payments. There is no bank feed, so you need to record the date the client actually pays.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://onbalance.app",
+      "label": "onbalance features"
+     },
+     {
+      "url": "https://apps.apple.com/us/app/onbalance-cash-flow-tracker/id6748141364",
+      "label": "US App Store"
+     }
+    ]
+   }
   },
   {
    "slug": "hledger",
@@ -110,13 +132,25 @@
   },
   {
    "slug": "avaza",
-   "whyHere": "Avaza turns time and expenses into client invoices. Its Revenue by Month report can show invoices by issue date or cash by payment date, so you can see whether a busy month has actually brought in cash. The report excludes sales tax. At 77 points, Avaza sits between Tiime and Bookipi on the UX tie-break.",
+   "whyHere": "Avaza suits a freelancer who bills by the hour and passes project expenses on to clients. A time entry can become an invoice line without retyping the hours.",
    "strengths": [
-    "Turn tracked time and project expenses into client invoices",
-    "Compare amounts billed with payments received in the Revenue by Month report",
-    "Group receipts by customer and see revenue before sales tax"
+    "The free plan allows ten customers and five active projects.",
+    "One person can log timesheets and expenses on the free plan."
    ],
-   "lacked": "Access to finance reports depends on your role. Payments shown in the report are linked to invoices, so check how you will record cash received outside the invoicing workflow."
+   "lacked": "The free allowance is five invoices and bills per month. A weekly billing schedule can exhaust it long before you reach the customer limit.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.avaza.com/pricing/",
+      "label": "Avaza plan comparison"
+     },
+     {
+      "url": "https://www.avaza.com",
+      "label": "Avaza features"
+     }
+    ]
+   }
   },
   {
    "slug": "bookipi",

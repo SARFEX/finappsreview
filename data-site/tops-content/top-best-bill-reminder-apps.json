@@ -1,6 +1,6 @@
 {
  "slug": "top-best-bill-reminder-apps",
- "title": "Best Bill Reminder Apps 2026",
+ "title": "Best Bill Reminder Apps for Recurring Payments",
  "description": "Some bill trackers read invoices from your inbox. Others let you set reminders by hand. Compare setup, costs and privacy.",
  "intro": "A utility invoice arrives by email on a different day each month. Rent is always due on the first. Billiant can pick up bills from an inbox, while a repeating reminder may be enough for rent without granting access to your email.\n\nLook at the notice period and how to mark a bill paid. For a shared household, check whether a payment recorded on one phone also clears the reminder on the other.",
  "why": "This top covers apps whose job is telling you a bill is due before the charge hits, drawn from the catalog's bill reminder pool and ranked by the v3 Total with the real-user UX score replacing the base estimate. Apps with systemic failures documented in the audit are excluded outright — Wallet's paid bank sync 'genuinely unusable' with bill reminders missing or duplicated on iOS, Bluevine's sudden business-account closures, MODO's checkout-time QR failures — and other red flags are reflected in UX scores and surface in 'lacked' notes. Bobby was removed outright: its reminders repeatedly failed to arrive, including for paying users — the exact failure this page exists to avoid. Every ranked entry carries a UX audit; SubFind and SubWatch were left out because reminder reliability is unproven in independent evidence, and external roundups were consulted for candidates only, never scored.",
@@ -22,13 +22,21 @@
  "top3": [
   {
    "slug": "billiant",
-   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main caveat behind its lead.",
+   "whyHere": "Billiant finds bills in a connected email account and sends reminders before they are due. It is most useful when several providers send invoices to the same inbox.",
    "strengths": [
-    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
-    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
-    "Clean interface showing what is owed and when; spending visualization included"
+    "The setup guide explains how to connect an email account to detect new bills.",
+    "Automatic categories and spending charts help compare bills over time."
    ],
-   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
+   "lacked": "This workflow depends on access to your inbox. Check what permissions you grant and keep a separate reminder for bills that arrive by post.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://billiant.app/",
+      "label": "Billiant setup guide"
+     }
+    ]
+   }
   },
   {
    "slug": "wallos",
@@ -54,13 +62,21 @@
  "apps": [
   {
    "slug": "billiant",
-   "whyHere": "Billiant pairs a 13/20 audited UX with the best free automation here: it connects to your email inbox, automatically recognizes new bills, categorizes them and reminds you of due dates, then visualizes spending to help you save — on iOS, Android and macOS with no ads and no in-app purchases. Users confirm the loop works and like seeing what is owed and when (4.6 App Store). The audit's failures are minor — UI sizing bugs on an iPhone 12 Pro and one report of the app stopping after an update — and the small base (365 ratings, 10k–100k users) is the main caveat behind its lead.",
+   "whyHere": "Billiant finds bills in a connected email account and sends reminders before they are due. It is most useful when several providers send invoices to the same inbox.",
    "strengths": [
-    "Automatic bill detection from your email inbox with categorization and due-date reminders, confirmed by users",
-    "Completely free with no ads and no in-app purchases, across iOS, Android and macOS",
-    "Clean interface showing what is owed and when; spending visualization included"
+    "The setup guide explains how to connect an email account to detect new bills.",
+    "Automatic categories and spending charts help compare bills over time."
    ],
-   "lacked": "The user base is small (365 App Store ratings), sizing bugs appear on some devices, and one user reports the app stopped working after an update — reliability at scale is unproven."
+   "lacked": "This workflow depends on access to your inbox. Check what permissions you grant and keep a separate reminder for bills that arrive by post.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://billiant.app/",
+      "label": "Billiant setup guide"
+     }
+    ]
+   }
   },
   {
    "slug": "wallos",
@@ -172,13 +188,21 @@
   },
   {
    "slug": "rocket-money",
-   "whyHere": "Rocket Money is the only app here whose free plan officially includes bill reminders — the vendor's help center names them among the free core tools next to subscription tracking — and the audit confirms its recurring-charge detection works, with bill negotiation saving users real money on internet and other bills (11/20 audited UX). Premium is pay-what-you-want (typically $7–$14/month) with a 7-day trial, and bill negotiation became exclusive to the fixed $15/month Premium+ tier on November 2, 2026. Trust is what holds it back: the audit documents phantom subscriptions — charges shown that don't exist, sending users hunting already-cancelled bills — one-tap cancellation that is actually gated behind Premium, and persistent 'scam' distrust across Reddit threads because fees pull through the same account authorization that reads your transactions.",
+   "whyHere": "Rocket Money includes bill reminders and recurring charge tracking on its free plan. If all you need is a warning before a renewal, you can start without a paid cancellation service.",
    "strengths": [
-    "The only app here whose free plan officially includes bill reminders, next to subscription tracking and spend reviews",
-    "Recurring-charge detection confirmed working; bill negotiation saves users real money",
-    "Premium is pay-what-you-want (typically $7–$14/month) with a 7-day free trial"
+    "You can review spending and subscription charges for free.",
+    "Premium adds cancellation help and lets you choose a price on a sliding scale."
    ],
-   "lacked": "Phantom subscriptions waste your time, cancellation and negotiation sit behind ~$15/month tiers (Premium+ only since November 2, 2026), and persistent 'scam' distrust — fees pulled via the same authorization that reads your accounts — shadows the experience."
+   "lacked": "For new requests since November 2, 2026, bill negotiation requires Premium+ at $15 per month plus tax. Earlier agreements may still include a success fee.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost",
+      "label": "Rocket Money plan comparison"
+     }
+    ]
+   }
   }
  ],
  "faq": [

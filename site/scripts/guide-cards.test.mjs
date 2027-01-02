@@ -187,6 +187,45 @@ test('directories show every guide once with its own summary and both responsive
   }
 });
 
+test('dated product checks link to the right summaries and never replace the scoring date', () => {
+  const titles = new Set();
+  for (const top of tops) {
+    const pkg = data('tops-content/' + top.slug);
+    for (const key of ['title', 'intro', 'order', 'top3', 'apps', 'faq', 'lastUpdated']) {
+      assert.deepEqual(top[key], pkg[key], top.slug + ' ' + key);
+    }
+    assert.ok(!titles.has(top.title), top.slug);
+    titles.add(top.title);
+    const doc = parse(read('../dist/top/' + top.slug + '/index.html'));
+    assert.equal(find(doc, n => n.tagName === 'h1').map(text).join(''), top.title);
+    const byline = find(doc, n => hasClass(n, 'byline'))[0];
+    const times = find(byline, n => n.tagName === 'time').map(n => attr(n, 'datetime'));
+    const checks = top.apps.filter(app => app.sourceCheck);
+    const latest = checks.map(app => app.sourceCheck.date).sort().at(-1);
+    assert.deepEqual(times, latest ? [top.lastUpdated, latest] : [top.lastUpdated], top.slug);
+    const page = find(doc, n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json')
+      .map(node => JSON.parse(text(node))).find(data => data['@type'] === 'WebPage');
+    assert.equal(page.dateModified, [top.lastUpdated, latest].filter(Boolean).sort().at(-1), top.slug);
+    const summaries = find(doc, n => hasClass(n, 'top-item'));
+    assert.deepEqual(summaries.map(n => attr(n, 'id')), top.order.map(slug => 'review-' + slug), top.slug);
+    const jumps = find(byline, n => attr(n, 'href')?.startsWith('#review-'));
+    assert.deepEqual(jumps.map(n => attr(n, 'href')),
+      checks.filter(app => app.sourceCheck.date === latest).map(app => '#review-' + app.slug), top.slug);
+    for (const app of checks) {
+      const { date, sources } = app.sourceCheck;
+      const matched = summaries.find(n => attr(n, 'id') === 'review-' + app.slug);
+      const note = find(matched, n => hasClass(n, 'source-check'))[0];
+      assert.equal(attr(find(note, n => n.tagName === 'time')[0], 'datetime'), date);
+      assert.equal(new Date(date).toISOString().slice(0, 10), date);
+      assert.ok(sources.length && sources.every(s => s.label && new URL(s.url).protocol === 'https:'), app.slug);
+      assert.deepEqual(find(note, n => n.tagName === 'a').map(n => [text(n), attr(n, 'href')]),
+        sources.map(s => [s.label, s.url]), app.slug);
+      const preview = top.top3.find(pick => pick.slug === app.slug);
+      if (preview) assert.deepEqual(preview, app, app.slug);
+    }
+  }
+});
+
 test('ranking directory structured data follows the visible cards in order', () => {
   const doc = parse(read('../dist/top/index.html'));
   const list = find(doc, n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json')

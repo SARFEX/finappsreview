@@ -1,6 +1,6 @@
 {
  "slug": "top-free-offline-finance-trackers",
- "title": "Best Free Offline Finance Tracker Apps in 2026",
+ "title": "Best Free Offline Expense Trackers for Personal Finance",
  "description": "Prefer a spreadsheet-style register or a plain text journal? Compare free tools for recording expenses in multiple currencies offline.",
  "intro": "With hledger you can enter purchases in a text file and import bank statements using rules. Money Manager Ex offers an account register with forms and reports. Both let you keep records without a bank connection.\n\nThe free options below support offline expense entry in multiple currencies. Before moving a year of transactions, try exporting a week and restoring it on another device. Offline access alone tells you little about backups.",
  "why": "A free download qualifies here only if you can record expenses offline without paying. AndroMoney and Money Manager Expense & Budget offer paid upgrades, but their free versions cover manual entry. The catalog also lists onbalance under [offline business accounting](/top/top-offline-business-accounting/). It meets the expense tracking requirements here but lacks built-in reports.",
@@ -21,14 +21,21 @@
  "top3": [
   {
    "slug": "hledger",
-   "whyHere": "Hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
+   "whyHere": "With hledger you can enter a purchase in a text editor, then run a spending report from the same journal. The file stays readable even if you stop using the software.",
    "strengths": [
-    "Rule-based CSV import rated extremely efficient by users (r/plaintextaccounting)",
-    "Plain-text double-entry journal — diffs and versions like source code, full data ownership",
-    "Multi-currency plus crypto, investments, time tracking and cash-flow projection, all offline",
-    "Audit verdict 15/20 with zero failures and zero red flags"
+    "You can import bank records or enter them by hand.",
+    "Reports can keep several currencies separate or convert them to a common unit."
    ],
-   "lacked": "Entry is manual in an editor or terminal, and users point out that Fava, the Beancount interface, looks more polished."
+   "lacked": "The first job is to learn the journal format and set up accounts. A phone app with a ready-made entry form takes less preparation.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://hledger.org",
+      "label": "hledger documentation"
+     }
+    ]
+   }
   },
   {
    "slug": "money-manager-ex",
@@ -42,25 +49,41 @@
   },
   {
    "slug": "homebank-2",
-   "whyHere": "The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
+   "whyHere": "HomeBank is a good fit for a weekly statement import. When the latest file overlaps the previous one, you can review possible duplicates before they affect your spending report.",
    "strengths": [
-    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
-    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+    "Rules can assign categories, payees and tags during an import or later.",
+    "HomeBank can suggest duplicate transactions even after you have finished importing."
    ],
-   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+   "lacked": "The project focuses on desktop use. If you enter cash purchases on a phone, plan how to move those entries into the desktop file.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gethomebank.org/",
+      "label": "HomeBank features"
+     }
+    ]
+   }
   }
  ],
  "apps": [
   {
    "slug": "hledger",
-   "whyHere": "Hledger takes the top spot on confirmed experience: in the plain-text accounting community its rule-based CSV import is described as extremely efficient, and users call the data dependable, local and easy to version-control. The ledger is a readable double-entry text journal that lives entirely offline on Windows, macOS and Linux, with reporting from the command line, a terminal UI or a built-in web interface — and multi-currency accounts, crypto, investment tracking, time tracking and cash-flow projection in the same toolset. It is free open source with 2026 releases, and the audit surfaced no failures and no red flags.",
+   "whyHere": "With hledger you can enter a purchase in a text editor, then run a spending report from the same journal. The file stays readable even if you stop using the software.",
    "strengths": [
-    "Rule-based CSV import rated extremely efficient by users (r/plaintextaccounting)",
-    "Plain-text double-entry journal — diffs and versions like source code, full data ownership",
-    "Multi-currency plus crypto, investments, time tracking and cash-flow projection, all offline",
-    "Audit verdict 15/20 with zero failures and zero red flags"
+    "You can import bank records or enter them by hand.",
+    "Reports can keep several currencies separate or convert them to a common unit."
    ],
-   "lacked": "Entry is manual in an editor or terminal, and users point out that Fava, the Beancount interface, looks more polished."
+   "lacked": "The first job is to learn the journal format and set up accounts. A phone app with a ready-made entry form takes less preparation.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://hledger.org",
+      "label": "hledger documentation"
+     }
+    ]
+   }
   },
   {
    "slug": "money-manager-ex",
@@ -74,12 +97,21 @@
   },
   {
    "slug": "homebank-2",
-   "whyHere": "The free open-source program has been in development since the mid-1990s under one responsive maintainer whose update rhythm is easy to verify — version 5.10.4 shipped in November 2026 — and its OFX, QIF and CSV statement import is rated strong. Budgets, bank reconciliation, multi-currency accounts, filters and charts all run offline on Linux, Windows and macOS.",
+   "whyHere": "HomeBank is a good fit for a weekly statement import. When the latest file overlaps the previous one, you can review possible duplicates before they affect your spending report.",
    "strengths": [
-    "Strong OFX, QIF and CSV import with bank reconciliation; everything stays on the local disk",
-    "One responsive maintainer with frequent releases — version 5.10.4 landed November 12, 2026; in development since the mid-1990s"
+    "Rules can assign categories, payees and tags during an import or later.",
+    "HomeBank can suggest duplicate transactions even after you have finished importing."
    ],
-   "lacked": "Desktop only — no mobile companion — and the catalog lists no investment tracking."
+   "lacked": "The project focuses on desktop use. If you enter cash purchases on a phone, plan how to move those entries into the desktop file.",
+   "sourceCheck": {
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "url": "https://www.gethomebank.org/",
+      "label": "HomeBank features"
+     }
+    ]
+   }
   },
   {
    "slug": "skrooge",
